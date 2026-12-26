@@ -139,3 +139,5 @@ Brojevi se odnose na čestice prema konačnom poglavlju pitanja. [Katalog 2026./
 | Ukupno | 125 | 34 | 13 | 1 |
 
 [Pregled 48 iznimaka](Iznimke-H12-H16.csv) izdvaja 34 zadatka u kojima se veza s autorom ili područjem može održati, ali pitanje traži dodatno djelo ili biografski podatak. Razvrstani su prema potrebnom predznanju i predloženoj uporabi. Primjerice, poznavanje drugih drama glembajevskog ciklusa ne treba učiniti preduvjetom za čitanje Gospode Glembajevih. Za 13 otvorenih čestica vrijedi [provjera zimskog roka](../pregled/Provjera-2010.md). Posebno je označen slučaj 2012-IA-39 s više opravdanih čitanja. [Alat za obnovu](../../../alati/hrv_lektire_iznimke.py) provjerava da sve oznake odgovaraju aktivnim vezama. Ne mijenja izvorne odluke ni zbroj potvrđenih veza.
+
+[Obje GitHub provjere za H12–H15 na c67185d](https://github.com/Maturiraj/skripte/actions/runs/51933748675) prošle su nakon ispravka broja stranice.

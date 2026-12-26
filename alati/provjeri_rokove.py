@@ -36,7 +36,7 @@ def check(entry):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('subject',choices=['LOG','FIL','VJE','PIG','LIU','HRV'])
+    parser.add_argument('subject',choices=['LOG','FIL','VJE','PIG','LIU','HRV','SOC','PSI'])
     args=parser.parse_args()
     packages={r['ID']:r['SHA256 paketa'] for r in rows('podaci/Paketi.csv')}
     source={r['ID paketa']:r for r in rows('rokovi/'+args.subject+'.csv')}
