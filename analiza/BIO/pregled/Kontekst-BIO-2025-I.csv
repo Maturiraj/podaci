@@ -1,0 +1,81 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2025-I-P1;6;6;BIO-12-004;BIO-11;Povezuje vlažnu kožu sa sposobnošću izmjene plinova.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P2;6;6;BIO-20-003;BIO-14;Prepoznaje mjesto fotoreceptora na shemi oka.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P3;7;7;BIO-27-002;BIO-17;Razlikuje proizvod ribosomske sinteze od drugih biomolekula.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P4;7;7;BIO-12-004;BIO-10;Povezuje građu probavne sluznice s njezinom površinom.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P5;7;7;BIO-12-002;BIO-18;Razlikuje kromosomske strukture i njihov broj u profazi mitoze.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P6;7;7;BIO-14-001;BIO-01;Reda organizacijske razine živoga svijeta prema složenosti.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P7;8;8;BIO-11-003;BIO-04;Prepoznaje obilježje zajedničko svim tipovima stanica.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P8;8;8;BIO-17-011;BIO-15;Prepoznaje tjelesni odgovor kojim se pojačava gubitak topline u vrućini.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P9;8;8;BIO-12-004;BIO-11;Određuje smjer krvi i njezinu oksigeniranost pri prolasku kroz pluća.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P10;9;9;BIO-17-011;BIO-15;Povezuje manjak inzulina s promjenama osmoze i krvnoga tlaka.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P11;9;9;BIO-18-005;BIO-13;Djelomično. Povezuje antigene i antitijela s reakcijom pri nekompatibilnoj transfuziji.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P12;10;10;BIO-20-004;BIO-14;Određuje dio neurona prema shemi prijenosa impulsa.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P13;10;10;BIO-20-004;BIO-14;Povezuje ionski prijenos kroz membranu s depolarizacijom neurona.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P14;11;11;BIO-23-007;BIO-19;Povezuje hormonalnu regulaciju s funkcijom dojke.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P15;11;11;BIO-12-003;BIO-05;Tumači prisutnost srodnog gena za razvoj oka u evolucijski udaljenih organizama.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P16;11;11;BIO-15-001;BIO-05;Prepoznaje dvobočnu simetriju na prikazu četiriju organizama.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P17;12;12;BIO-22-001;BIO-25;Prepoznaje zakonski strogo zaštićenu životinjsku vrstu.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P18;12;12;BIO-20-002;BIO-14;Povezuje smjer rasta biljnog organa s okolišnim podražajem.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P19;12;12;BIO-24-001;BIO-19;Povezuje biljku s načinom vegetativnog razmnožavanja.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P20;13;13;BIO-12-005;BIO-09;Povezuje građu organa mrkve s prezimljavanjem.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P21;13;13;BIO-25-006;BIO-19;Povezuje kontracepcijsku dijafragmu s mjestom djelovanja.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P22;13;13;BIO-26-006;BIO-18;Reda faze staničnoga ciklusa prema njihovu slijedu.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P23;13;13;BIO-12-002;BIO-18;Povezuje način razmnožavanja hidre s brojem kromosoma potomstva.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P24;14;14;BIO-24-006;BIO-18;Tumači posljedicu promjene ploidnosti pri razvoju iz neoplođene jajne stanice.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P25;14;14;BIO-27-002;BIO-17;Povezuje slijed nukleotida i rezultat translacije prema dijagramu genskoga koda.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P26;15;15;BIO-28-002;BIO-18;Povezuje razlike među tkivima s diferencijacijom i regulacijom gena.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P27;15;15;BIO-31-005;BIO-22;Povezuje uzgojene oblike povrća s umjetnom selekcijom.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P28;15;15;BIO-29-005;BIO-20;Iz fenotipa roditelja i djeteta zaključuje o ABO genotipovima.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P29;16;16;BIO-12-002;BIO-18;Iz kariograma zaključuje o broju i ploidnosti gameta pri oplodnji.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P30;16;16;BIO-31-003;BIO-22;Prepoznaje obilježje mitohondrija koje podupire endosimbiotsku teoriju.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P31;17;17;BIO-30-003;BIO-21;Tumači mutaciju gena za hemoglobin iz prikaza.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P32;17;17;BIO-20-003;BIO-14;Prepoznaje ljestvičastu građu živčanoga sustava u određenoj skupini.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P33;18;18;BIO-15-002;BIO-05;Pridružuje organizme granama kladograma prema prikazanim obilježjima.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P34;19;19;BIO-34-003;BIO-23;Uspoređuje širinu tolerancije organizama prema slanosti vode.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P35;19;19;BIO-34-003;BIO-23;Očitava temperaturnu toleranciju dviju prikazanih vrsta.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P36;20;20;BIO-20-008;BIO-23;Povezuje sezonsku promjenu ponašanja mrava s temperaturom mravinjaka.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P37;20;20;BIO-48-003;BIO-27;Iz prikazanih podataka prepoznaje fazu rasta populacije.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P38;21;21;BIO-40-007;BIO-10;Povezuje energetsku vrijednost namirnice s vrstom hranjivih tvari.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P39;21;21;BIO-41-004;BIO-10;Povezuje slinovnice s njihovim probavnim enzimom.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P40;21;21;BIO-19-006;BIO-14;Povezuje sezonski rast hrasta s izgledom godova.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;1;Potvrđeno
+BIO-2025-I-P41.1;22;22;BIO-43-003;BIO-24;Iz hranidbene mreže određuje moguće trofičke položaje bjelouške.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P41.2;22;22;BIO-43-006;BIO-24;Tumači razliku dostupne energije između dviju trofičkih razina.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P42.1;23;23;BIO-43-005;BIO-24;Povezuje članove hranidbene mreže s izvorom ugljika razlagačima.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P42.2;23;23;BIO-43-005;BIO-24;Povezuje izlučivanje dušika s dostupnošću hranjiva biljkama.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P43.1;24;24;BIO-22-003;BIO-25;Povezuje prikazana područja s kategorijom zaštite prirode.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P43.2;24;24;BIO-22-003;BIO-25;Djelomično. Povezuje geološku podlogu s prikazanim zaštićenim staništima.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P44.1;25;25;BIO-50-002;BIO-28;Povezuje antitumorsko djelovanje s namjenom prikazanog terapijskog modificiranja ljudskih limfocita.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P44.2;25;25;BIO-18-005;BIO-13;Povezuje prepoznavanje tumorskih stanica s imunosnim djelovanjem limfocita.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P45.1;26;26;BIO-32-004;BIO-22;Povezuje cijepljenje populacije s prirodnom selekcijom među varijantama virusa.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P45.2;26;26;BIO-32-001;BIO-22;Povezuje prirodnu pojavu nasljedne varijabilnosti s mogućnošću evolucije.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P46.1;26;27;BIO-46-003;BIO-26;Postavlja provjerljivu hipotezu istraživanja klijanja.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;2;Potvrđeno
+BIO-2025-I-P46.2;26;27;BIO-47-001;BIO-26;Označuje osi grafičkog prikaza prema varijablama istraživanja.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;3;Potvrđeno
+BIO-2025-I-P46.3;26;27;BIO-46-004;BIO-26;Objašnjava kako izostanak ponavljanja slabi pouzdanost zaključka.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;3;Potvrđeno
+BIO-2025-I-P47.1;28;28;BIO-43-001;BIO-24;Povezuje označenu razinu ekosustava s tipom proizvodnje.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;3;Potvrđeno
+BIO-2025-I-P47.2;28;28;BIO-48-002;BIO-27;Iz prikaza računa omjer biomase dviju trofičkih razina.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;3;Potvrđeno
+BIO-2025-I-P47.3;28;28;BIO-43-003;BIO-24;Povezuje zimsku piramidu biomase sa stanjem zaleđenog jezera.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;3;Potvrđeno
+BIO-2025-I-P48.1;29;29;BIO-38-004;BIO-03;Prepoznaje plazmolizu iz prikazanih promjena biljne stanice.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;3;Potvrđeno
+BIO-2025-I-P48.2;29;29;BIO-38-004;BIO-03;Povezuje koncentraciju otopine s održavanjem stanja prikazane stanice.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;3;Potvrđeno
+BIO-2025-I-P48.3;29;29;BIO-38-004;BIO-03;Iz sheme prepoznaje najveći turgor i određuje smjer osmoze.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;4;Potvrđeno
+BIO-2025-I-P49.1;30;30;BIO-12-004;BIO-10;Na shemi prati slijed probavne cijevi nakon usne šupljine.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;4;Potvrđeno
+BIO-2025-I-P49.2;30;30;BIO-12-004;BIO-10;Povezuje označeni organ s početkom probave proteina.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;4;Potvrđeno
+BIO-2025-I-P49.3;30;31;BIO-12-004;BIO-10;Uspoređuje ukupne apsorpcijske površine prikazanih dijelova probavila.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;4;Potvrđeno
+BIO-2025-I-P50.1;32;32;BIO-12-006;BIO-11;Uspoređuje učinkovitost dišnih površina prema prikazanoj građi pluća.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;4;Potvrđeno
+BIO-2025-I-P50.2;32;32;BIO-12-004;BIO-11;Povezuje prikazanu građu pluća s pripadnom skupinom organizama.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;4;Potvrđeno
+BIO-2025-I-P50.3;32;33;BIO-12-004;BIO-11;Povezuje vlažnost plućne površine s difuzijom plinova.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;4;Potvrđeno
+BIO-2025-I-P51.1;34;34;BIO-40-006;BIO-07;Prepoznaje prijenos elektrona na prikazu staničnog disanja.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;4;Potvrđeno
+BIO-2025-I-P51.2;34;34;BIO-40-006;BIO-07;Određuje smjer kretanja protona pri sintezi ATP-a u mitohondriju.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;5;Potvrđeno
+BIO-2025-I-P51.3;34;34;BIO-40-006;BIO-07;Povezuje naboranost mitohondrijske membrane s učinkovitom sintezom ATP-a.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;5;Potvrđeno
+BIO-2025-I-P52.1;35;35;BIO-12-002;BIO-18;Razlikuje haploidne i diploidne stadije na shemi ljudskog životnog ciklusa.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;5;Potvrđeno
+BIO-2025-I-P52.2;35;35;BIO-12-002;BIO-18;Određuje broj molekula DNA u označenoj ljudskoj stanici.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;5;Potvrđeno
+BIO-2025-I-P52.3;35;35;BIO-24-008;BIO-18;Prepoznaje označeni proces stanične diobe ili razvoja na shemi ciklusa.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;5;Potvrđeno
+BIO-2025-I-P53.1;36;36;BIO-29-005;BIO-20;Povezuje prikazani Mendelov postupak s kontroliranim križanjem.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;5;Potvrđeno
+BIO-2025-I-P53.2;36;36;BIO-29-005;BIO-20;Predviđa genotipove potomaka iz križanja homozigota i heterozigota.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;5;Potvrđeno
+BIO-2025-I-P53.3;36;37;BIO-29-005;BIO-20;Iz omjera fenotipova potomaka zaključuje o križanju graška.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;5;Potvrđeno
+BIO-2025-I-P54.1;38;38;BIO-29-005;BIO-20;Iz rodoslovlja određuje genotip s obzirom na recesivno nasljeđivanje.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;5;Potvrđeno
+BIO-2025-I-P54.2;38;38;BIO-46-004;BIO-26;Određuje dodatni kriterij za usporediv odabir ispitanika u istraživanju plućnog mikrobioma.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;5;Potvrđeno
+BIO-2025-I-P54.3;38;39;BIO-47-005;BIO-26;Primjenjuje pravila navođenja znanstvenoga rada iz knjige.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;6;Potvrđeno
+BIO-2025-I-P55.1;40;40;BIO-32-003;BIO-22;Povezuje sličnosti prilagodbi dvaju nesrodnih oprašivača s evolucijskim obrascem.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;6;Potvrđeno
+BIO-2025-I-P55.2;40;40;BIO-32-003;BIO-22;Iz prikazanih organizama izdvaja primjer analognih organa.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;6;Potvrđeno
+BIO-2025-I-P55.3;40;40;BIO-32-005;BIO-22;Povezuje uzajamni razvoj oblika cvijeta i kljuna s evolucijskim procesom.;aadb3a99614a4cc2c7c10c1b92e8eb163da2725237b68b3e8bebd25c48bb6a16;6;Potvrđeno
