@@ -31,7 +31,7 @@ def merged(repo):
     assert task['id']=='H29-uvod' and task['hint'] and task['a']==h29['tasks'][0]['a']
     h29['tasks'][0]['a']=task['a']=answer
     assert matos==base
-    assert apply(read(repo,'f4535a4'))==read(repo,'f668dce')
+    assert apply(read(repo,'f4535a4'))==read(repo,'82b9c07')
     result=apply(target)
     tasks=[t for c in result.values() for t in c['tasks']]
     assert len({t['id'] for t in tasks})==len(tasks)==206

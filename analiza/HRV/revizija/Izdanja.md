@@ -163,7 +163,7 @@ Nakon ispravka [provjera tablice](../../../alati/hrv_tablica.cjs) na obje širin
 |---|---|---|
 | [#41](https://github.com/Maturiraj/skripte/pull/41) 880d4aa | H29 i H27 povezuju tri cjelovite novele. Učenik prati kako se mijenja Forestova sumnja. | [Čitanje i poveznice](../../../alati/hrv_matos.cjs) |
 | [#42](https://github.com/Maturiraj/skripte/pull/42) 670c8a4 | H27 ima šest godišnjih tema s uputom gdje pronaći tekst. Dok nema ulomka u zahtjevu, ostaju opisni komentari. Nema brojčane procjene. | Simulirani AI odgovor s najvišim ocjenama prethodno je prikazivao 30/30. Regresije obuhvaćaju oba puta prikaza i očuvanje nacrta. Nije korišten živi AI servis. |
-| [#43](https://github.com/Maturiraj/skripte/pull/43) f668dce | [19 uputa](Citanje.txt) umjesto samih bibliografskih oznaka, uključujući nacrte D22-001, 002, 003 i 005 i razliku između indicija i priznanja u H16. | [42 vježbe](../../../alati/hrv_prizori.cjs) na obje širine, prikaz polazišta i oglednog odgovora. |
+| [#43](https://github.com/Maturiraj/skripte/pull/43) 82b9c07 | [19 uputa](Citanje.txt) umjesto samih bibliografskih oznaka, uključujući nacrte D22-001, 002, 003 i 005 i razliku između indicija i priznanja u H16. | [42 vježbe](../../../alati/hrv_prizori.cjs) na obje širine, prikaz polazišta i oglednog odgovora. |
 | [#44](https://github.com/Maturiraj/skripte/pull/44) bf60944 | H18 ispravlja primjere stiha, strofe i rime te skener. | [Primarni izvori i ograničenja](H18.md) i [provjera skenera](../../../alati/hrv_stih.cjs). |
 
 ### Prizori i izvori
@@ -173,6 +173,8 @@ Nakon ispravka [provjera tablice](../../../alati/hrv_tablica.cjs) na obje širin
 - [Gospoda Glembajevi, II. čin](https://archive.org/details/krleza-miroslav-gospoda-glembajevi-1999/page/n87/mode/1up) · u HRV-D15-004 i HRV-D21-004 razlikovati Leoneovu tvrdnju o Silberbrandtu i njegovo priznanje o vlastitom odnosu s barunicom. Priznanje nije dokaz prve tvrdnje.
 
 [Izvoz uputa](../../../alati/hrv_prizori.py) povezuje 14 zahtjeva D15, pet D16, 19 D21 i četiri D22 s konkretnim mjestima za čitanje. Isti se prizor koristi za više pitanja. Uputa upućuje na vlastito izdanje, a cjelovit tekst nije ugrađen u svaku vježbu.
+
+[Izvori uz 19 uputa](Provjera-citanja.md) objašnjavaju pet preciziranja u #43. Glasnik prepričava događaj u hramu, Melkior pomišlja na vagu, a Valpurga upozorava na Lucijinu poduku. U Strancu su odvojeni iskaz vratara i govor tužitelja. U Antigoni je uklonjena pretpostavka o više stražara.
 
 ### Zajednička provjera
 
