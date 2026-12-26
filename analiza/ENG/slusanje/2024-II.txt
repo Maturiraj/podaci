@@ -1,0 +1,45 @@
+A 2 0 152 14 Iz sposobnosti organizacije i konačnoga izbora izdvojiti željeno zanimanje.
+A 2 32 184 12 Povezati sportska iskustva i odluku o budućem poslu.
+A 2 62 214 14 Razlikovati nedostupan studij i konačnu odluku nakon razmatranja drugih mogućnosti.
+A 2 95 246 14 Odvojiti roditeljska očekivanja od interesa govornika za konkretan rad.
+A 2 119 269 12 Prepoznati završni izbor zanimanja među mogućnostima o kojima se razmišlja.
+A 4 0 32 14 Razlikovati osjećaj prije vozačkog ispita od kasnije reakcije.
+A 4 60 96 13 Glavni prigovor radu odvojiti od usputnih primjedbi o pravopisu i organizaciji.
+A 4 128 158 13 Razlučiti oko čega se sugovornici slažu, a oko čega se razilaze.
+A 4 190 223 12 Razlikovati korist koju govornica ističe od tuđih predviđanja.
+A 4 255 285 13 Razdvojiti izrečeni savjet i prehrambene navike o kojima se samo raspravlja.
+A 4 317 353 13 Prepoznati kojoj skupini je namijenjena najavljena pomoć.
+A 4 385 410 13 Razlikovati motiv govornika od razloga putovanja njegova brata.
+A 4 431 464 13 Usporediti pohvale i zamjerke za različita obilježja igre.
+A 6 0 174 13 ?Nazive tečajeva automatski prijepis zapisuje neujednačeno. Provjeriti koji nudi osnove prirodnih znanosti.
+A 6 40 214 13 Razlikovati obvezno usmjerenje i kasniju mogućnost izbora.
+A 6 61 235 13 Razlikovati uvjet za potvrdu o završetku i dodatnu mogućnost istraživačkoga rada.
+A 6 93 267 13 Odvojiti mjesto izvođenja i način sudjelovanja na daljinu.
+A 6 116 290 13 Usporediti propisano trajanje i prilagodbu tempa pojedincu.
+A 6 141 315 13 Razlučiti preduvjet za upis od znanja koje se tek stječe.
+A 8 0 166 13 Razlikovati razlog preseljenja od naknadno otkrivenih prednosti mjesta.
+A 8 29 195 13 Odabrati početni motiv uključivanja u projekt prije dodjele financiranja.
+A 8 55 221 13 Usporediti razdoblja posjećenosti i odrediti vrhunac.
+A 8 80 246 12 Pojedinačni incident odvojiti od stalnog izazova upravljanja centrom.
+A 8 109 275 13 Razdvojiti operativnu podršku i doprinos važnim odlukama.
+A 8 135 301 13 Razlikovati želje za razvoj centra i plan za predaju odgovornosti.
+B 2 0 75 5 Utvrditi što se od slušatelja očekuje u vezi s prešućivanjem problema.
+B 2 13 88 5 Iz tona i završnog ohrabrenja zaključiti svrhu poruke.
+B 2 24 101 5 Razdvojiti traženu radnju i najavljene posljedice.
+B 2 39 114 5 Odrediti što je hitno u poruci nakon liječničkoga poziva.
+B 2 55 130 5 Prepoznati odluku govornika o podjeli odgovornosti.
+B 4 0 30 7 ?Provjeriti različita vremena navedena u razgovoru o predstavi.
+B 4 57 92 7 Razlikovati prijedloge od prihvaćenoga plana za određenu večer.
+B 4 122 156 7 Razlučiti odgođenu emisiju i onu koja je izostavljena iz programa.
+B 4 186 225 6 Prepoznati glavni razlog za upis među pojedinostima obavijesti.
+B 4 257 284 7 ?Potrebno je potvrditi izgovor svakoga slova imena iz rezervacije.
+B 6 0 118 7 Razlikovati razdoblje treniranja i rada s polaznicima.
+B 6 17 135 6 Odvojiti dječju motivaciju od očekivanja odraslih.
+B 6 38 156 7 Usporediti trenerovo mišljenje s drugim preporukama o dobi za početak.
+B 6 62 180 7 Razlikovati ranije pokušaje i utjecaj na konačan izbor sporta.
+B 6 90 208 6 Prepoznati zamjerku trenera roditeljima i objasniti njezinu posljedicu.
+B 8 0 113 7 Razdvojiti mjesto preuzimanja putnika i početak vođenog obilaska.
+B 8 18 131 7 Razlikovati doživljaj koji je ostavio najjači dojam od drugih prizora.
+B 8 44 157 7 Razlikovati vremenske uvjete na dan uspona i idućega dana.
+B 8 66 179 8 Zaključiti o doživljenom naporu iz komentara o iskustvu i trajanju puta.
+B 8 82 195 7 ?Razlikovati stvarno plaćeni iznos, uključene troškove i cijenu druge ponude.
