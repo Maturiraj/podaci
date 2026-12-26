@@ -23,6 +23,7 @@ def generate():
         task,=[t for t in app[chapter.lower()]['tasks'] if t['id']==code]
         assert task['q'] and task['a']
         routes[code]=route(chapter,code)
+    blank={r['Ispit'] for r in rows(out+'Prazni-obrasci.csv')}
     by_exam=Counter()
     available=Counter()
     items=[]
@@ -32,6 +33,8 @@ def generate():
         old=matrix.get(item)
         new=decisions.get(item)
         status=keys[item]['Nalaz']
+        if edition in blank and q['Tip'] not in ('Sažetak','Esej'):
+            status='Prazan list odgovora · nedostaje ključ'
         if item in scans and scans[item]['Status']=='Potvrđeno':
             status='Vizualna provjera skena'
         if q['Status']=='Izuzeto':

@@ -36,7 +36,7 @@ Za 2023. [vizualna provjera 70 ćelija](../../analiza/HRV/pregled/Kljucevi-2023.
 
 ## Preostale provjere
 
-- **Zimski 2010.** U paketu su dostupni listovi LO-2 bez pouzdano očitanih oznaka. Njihovo postojanje ne potvrđuje da je objavljen ispunjeni ključ.
+- **Zimski 2010.** Oba lista LO-2 u objavljenim paketima su prazna. [Provjera kućica](Prazni-obrasci.csv) na četiri stranice potvrdila je 608 potpuno bijelih središta kućica, uz vizualni pregled stranica. Za 160 čestica tih dvaju ispita još treba pronaći zaseban službeni ključ.
 - **Stariji listovi i povezivanje.** Sustav traži dosljedne brojeve u stupcu ili pouzdano prepoznat zajednički broj grupe. Računa tamne i plave oznake u očekivanim kućicama. Nejasnoće mogu nastati zbog položaja, boje markiranja, preskoka broja, više dopuštenih odgovora ili naknadne službene odluke o bodovima. Rješenja eseja i sažetka određuje ljestvica.
 
 ## Obnova
@@ -47,6 +47,7 @@ Iz korijena repozitorija pokreni uz Python, PyMuPDF, NumPy, Pillow i Tesseract. 
 python alati/hrv_kljucevi.py
 python alati/hrv_ljestvice.py
 python alati/hrv_kontekst.py
+python alati/hrv_obrasci.py
 python alati/hrv_aktivne_veze.py
 python alati/napredak.py
 ~~~
