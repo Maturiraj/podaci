@@ -1,7 +1,7 @@
 """Izradi pregled 35 planova iz spremljenih izvještaja."""
 import csv
 from pathlib import Path
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 root = Path(__file__).resolve().parents[1]
 def rows(name):
@@ -68,10 +68,15 @@ def report():
     affected={r['Ispit'] for r in schedule if r['Nedostaju dijelovi']}
     excluded=[r for r in schedule if r['Status'].startswith('Isključiti')]
     yield f"[Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Broj nepotpunih nizova je {len(affected)}, a broj izdvojenih datoteka drugog predmeta {len(excluded)}.\n"
+    status=defaultdict(Counter)
+    reviewed_ids=defaultdict(set)
     checked=defaultdict(int)
     for row in rows(prefix+'Prosudbe.csv'):
         plan=row['ID'][:5] if row['ID'][:3] in ('MAT','ENG') else row['ID'][:3]
         assert row['ID'] in counts[plan]
+        assert row['ID'] not in reviewed_ids[plan]
+        reviewed_ids[plan].add(row['ID'])
+        status[plan][row['Status']]+=1
         checked[plan]+=1
         mapped[plan].discard(row['ID'])
         if row['Status'] not in ('Otvoreno','Skupina','Izuzeto u knjižici','Povijesna iznimka') and row['Ishod'] and row['Poglavlje']:
@@ -93,7 +98,7 @@ def report():
 1. Paketi s barem jednim prilogom / evidentirani paketi. Predmet može imati više inačica po roku. Za GLU se ovdje ubrajaju i paketi samo s PDF-om.
 2. Broj planiranih poglavlja. Poveznica vodi na plan za provjeru.
 3. Izdvojeni zapisi. Ovisno o predmetu uključuju skupine, glavne brojeve i podzadatke. Provjera izvornika i ključeva traje.
-4. Broj zapisa s barem jednim kandidatom za ishod i poglavlje. Uključuje programske prijedloge. U prosudbama Matematike, Engleskoga i izbornih predmeta nova veza zamjenjuje prijedlog. Otvorene prosudbe i uvodi u skupine isključeni su iz tog broja. Brojevi po statusima dostupni su u pregledu sastavnica.
+4. Veze s ishodom i poglavljem odvojene su prema vrsti dokaza. P su pune veze testnih zadataka, D djelomične, A još nepregledani programski prijedlozi. Brojevi ne uključuju upute za pisanje, skupine, iznimke i otvorene prosudbe. [Raspodjela za svih 35 planova](rokovi-obradeni/Dokazi-veza.csv) prikazuje i te zasebne skupine.
 5. Opseg dosadašnje revizije skripti.
 6. Dorade u repozitoriju skripti. PR je prijedlog za pregled.
 7. Ispiti i simulacije.
@@ -103,17 +108,30 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
 
 | Predmet i razina | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Sljedeća provjera |
 |---|---|---|---|---|---|---|---|---|---|'''
+    status['HRV'].update({dest:totals[src] for src,dest in [
+        ('Puna veza','Potvrđeno'),('Djelomična veza','Djelomična veza'),
+        ('Otvoren ključ','Otvoreno'),('Bod svima','Bod svima'),
+        ('Crtice','Crtice'),('Pisanje s ljestvicom','Pisanje'),('Pisanje bez ljestvice','Pisanje bez ljestvice')]})
+    reviewed_ids['HRV']={r['ID'] for r in reviewed}
+    fields=['Potvrđeno','Djelomična veza','Otvoreno','Skupina','Povijesna iznimka','Izuzeto u knjižici','Bod svima','Crtice','Pisanje','Pisanje bez ljestvice']
+    evidence=[]
     for p in plans:
         k=p['Plan']
+        by_status=status[k]
+        automatic=len(mapped[k]-reviewed_ids[k])
+        without=len(counts[k]-mapped[k]-reviewed_ids[k])
+        values=[by_status[f] for f in fields]
+        assert sum(values)+automatic+without==len(counts[k]),k
+        evidence.append([k,len(counts[k]),*values,automatic,without])
         a=archive[k]
         packaged=a['Dohvaćeni s prilogom']+'/'+a['Evidentirani paketi']
         cells=[p['Predmet'], link(packaged,'analiza/'+k+'/Ulazi.csv'),link(p['Poglavlja'],'predmeti/'+k+'.md')]
         inventory=prefix+'Skripte/'+k+'.csv'
         availability=next(rows(inventory))['Dostupnost']
         if k in sources:
-            cells.extend([link(len(counts[k]),sources[k]),str(len(mapped[k]))])
+            cells.extend([link(len(counts[k]),sources[k]),f"P {by_status['Potvrđeno']} · D {by_status['Djelomična veza']} · A {automatic}"])
             if k=='HRV':
-                cells.extend([link('65 primjera','analiza/HRV/revizija/Provjera-PR15.csv')+' · '+link('88 dopuna','analiza/HRV/revizija/Kurikulum.csv'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15) · [eseji PR 17](analiza/HRV/pisanje/README.md) · [PR 22](https://github.com/Maturiraj/skripte/pull/22)','—',link('Matrica i izdanja','analiza/HRV/revizija/Izdanja.md'),'Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze'])
+                cells.extend([link('65 primjera','analiza/HRV/revizija/Provjera-PR15.csv')+' · '+link('88 dopuna','analiza/HRV/revizija/Kurikulum.csv'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15) · [eseji PR 17](analiza/HRV/pisanje/README.md) · [PR 22](https://github.com/Maturiraj/skripte/pull/22) · [poveznice #32](https://github.com/Maturiraj/skripte/pull/32) · [primjena #33](https://github.com/Maturiraj/skripte/pull/33)','—',link('Matrica i izdanja','analiza/HRV/revizija/Izdanja.md'),'Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze'])
             elif k not in pilots:
                 tasks = {'GLU':'Provjeriti knjižice za 2023. i 2024. te prava na zvuk',
                          'LIU':'Usporediti ponovljene oznake sa slikovnim prilozima',
@@ -133,7 +151,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                 cells.extend([link(availability,inventory),'—','—','—',tasks.get(k.split('-')[0],default)+'. '+action+'.'])
             else:
                 review='pilot/skripte' + ('' if k[:3] in ('MAT','ENG','SOC','KEM') else '-ostali')+'.md'
-                pending={'MAT':'Provjeriti potpitanja i bodovanje','ENG':'Provjeriti slušanje i ključeve'}.get(k[:3],f'Provjeriti {len(counts[k]-mapped[k])} zapisa bez pune veze i ostale prijedloge')
+                pending={'MAT':'Provjeriti potpitanja i bodovanje','ENG':'Provjeriti slušanje i ključeve'}.get(k[:3],f"Otvoreno {by_status['Otvoreno']}, djelomično {by_status['Djelomična veza']}, bez pregleda {automatic+without}")
                 if checked[k]:
                     audit_link=link(str(checked[k])+' pregledano',prefix+'Status-sastavnica.csv')
                     cells[3]+=' · '+audit_link
@@ -161,6 +179,11 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
         else:
             cells.extend(['—']*6+['Razvrstati knjižice i ključeve te izdvojiti zadatke'])
         yield '| '+' | '.join(cells)+' |'
+
+    with (root/prefix/'Dokazi-veza.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        writer=csv.writer(f)
+        writer.writerow(['Plan','Zapisa',*fields,'Samo programski prijedlog','Bez prijedloga i pregleda'])
+        writer.writerows(evidence)
 
 if __name__=='__main__':
     (root/'NAPREDAK.md').write_text('\n'.join(report())+'\n',encoding='utf-8')

@@ -48,3 +48,20 @@ Na dan ove provjere, među 65 kataloških stavki šest nema punu vezu preko test
 | HRV-17-020 | H31 traži procjenu tvrdnje o svim učenicima, uz veličinu i sastav uzorka, grafičko isticanje postotka i interes oglašivača. | Povijesno pitanje o čitanju postotka samo po sebi ne dokazuje procjenu vjerodostojnosti. |
 
 Ponovljiva provjera kataloga i otisaka koristi `python alati/hrv_kriteriji.py` s lokalnim izvornicima. [Obje provjere PR-a 32](https://github.com/Maturiraj/skripte/actions/runs/51918797857) prošle su na 417ad69.
+
+## Primjena na novim primjerima · skripte #33
+
+U [34 ponovno razmotrene čestice](../../../rokovi-obradeni/HRV/Procjena-teksta.csv) nije potvrđena puna veza s preostala tri zahtjeva za procjenu. Na primjer, 2024-I-30 traži prepoznavanje obilježja koje pridonosi objektivnosti izlaganja. To nije provjera istinitosti iznesene tvrdnje. Pitanje 2025-II-26 traži ulogu uvoda, bez procjene koliko je odabrani ustroj uspješan. Uzorak obuhvaća srodne oznake iz postojećeg pregleda, bez tvrdnje da takvih pitanja drugdje nema. `python alati/hrv_procjena.py` provjerava otiske izvornika i stranice. Razlozi za zadržavanje ranije oznake zapisani su zasebno.
+
+[PR 33](https://github.com/Maturiraj/skripte/pull/33) na 7409a3e uvodi dodatnu vježbu nakon otvaranja oglednog odgovora za svih šest stavki. Učenik na novom primjeru provjerava može li odabrati bolje obrazloženje. Ostaje 206 osnovnih zadataka. Uspjeh u dopunskoj vježbi ne mijenja oznaku „Svladano”.
+
+| Vježba | Što se dodatno procjenjuje |
+|---|---|
+| HRV-17-018 | Kako upit na plakatu može djelovati na nove sudionike akcije čišćenja |
+| HRV-17-019 | Koja informacija mora doći prva u hitnoj obavijesti o polasku |
+| HRV-17-020 | Može li anketa o udobnosti potvrditi tvrdnju iz oglasa o utjecaju na zdravlje |
+| HRV-20-006 | Koje pojedinosti ne smiju nestati iz sažetka o uštedi vode |
+| HRV-21-007 | Kako obrazložiti Antigonin izbor preciznim glagolom i primjerenim stilom |
+| HRV-21-008 | Kako se dramska ironija povezuje s učinkom prizora u Noveli od Stanca |
+
+Lokalno je na zasebnoj grani prošlo 350 testova skripti i sigurnosti. Privremeni zajednički sastav s #32 imao je stablo 52286bc652fa0ce5a65727e775ab7b14b649e435 i prošao 351 test. Na oba sastava [Chromium](../../../alati/hrv_primjena.cjs) na širinama 375 i 1280 px prošao je po 18 izbora na svakoj širini te provjerio obnovu odabira, nacrta i samoprocjene nakon osvježavanja. Za zajednički sastav postaviti `S_POVEZNICAMA=1` da prijelazi unutar poglavlja idu izravno na novi fragment adrese. Ova provjera ne potvrđuje objavu.
