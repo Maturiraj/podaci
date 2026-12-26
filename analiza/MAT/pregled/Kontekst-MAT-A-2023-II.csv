@@ -1,0 +1,63 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-A-2023-II-1;4;4;MAT-A-11-006;MAT-A P02;Zadana potencija racionalnog eksponenta izračunava se pomoću korijena.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-2;4;4;MAT-A-11-007;MAT-A P03;Ponuđene jednakosti provjeravaju se razvijanjem izraza u zagradi.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-3;5;5;MAT-A-11-009;MAT-A P04;Postotak povrata na početnu cijenu računa se u odnosu na uvećanu cijenu.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-4;5;5;MAT-A-13-012;MAT-A P21;Vjerojatnost se određuje brojanjem povoljnih strana pravilne kockice.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-5;5;5;MAT-A-11-011;MAT-A P04|MAT-A P07;U ponuđenim jednadžbama provjerava se pripadnost zadanoga korijena.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-6;6;6;MAT-A-11-012;MAT-A P04|MAT-A P07;Iz oblika s kvadratom binoma prepoznaje se diskriminanta kvadratne jednadžbe.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-7;6;6;MAT-A-12-001;MAT-A P06;Na ponuđenim grafovima uspoređuju se nagib i odsječak zadane linearne funkcije.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-8;7;7;MAT-A-12-002;MAT-A P06;Dva podatka o proizvodnji određuju linearnu vremensku promjenu.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-9;7;7;MAT-A-13-006;MAT-A P10;Stalna ordinata i promjenjiva apscisa opisuju vodoravni pravac u koordinatnoj ravnini.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-10;8;8;MAT-A-13-005;MAT-A P12;Komponente nacrtanoga vektora očitavaju se s mreže i množe zadanim skalarom radi koordinata završne točke.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-11;8;8;MAT-A-13-007;MAT-A P10;Dovršavanjem kvadrata iz otvorenog oblika jednadžbe očitava se središte kružnice.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-12;9;9;MAT-A-13-001;MAT-A N1;Prepoznaje se karakteristična točka određena simetralama stranica trokuta.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-13;9;9;MAT-A-13-002;MAT-A N1;Omjer odgovarajućih duljina sličnih trokuta prenosi se kvadriranjem na omjer površina.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-14;9;9;MAT-A-13-003;MAT-A P13;Na skici s kružnicom označeni se kutovi povezuju preko pripadnih lukova.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-15;10;10;MAT-A-13-008;MAT-A P09;Najmanji se kut određuje prema kraćoj kateti i tangensu iz duljina kateta.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-16;10;10;MAT-A-13-009;MAT-A P09;Poznata stranica i kutovi omogućuju određivanje druge stranice poučkom o sinusima.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-17;10;10;MAT-A-13-004;MAT-A N2;Na skici kvadra utvrđuje se odnos izabranog pravca prema označenoj ravnini.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-18;11;11;MAT-A-13-010;MAT-A P11;Očuvani volumen pri pretaljivanju izjednačava volumen kocke i kugle.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-19;11;11;MAT-A-12-008;MAT-A P09;S položaja točke na brojevnoj kružnici prepoznaje se odgovarajući odnos trigonometrijskih vrijednosti.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-20;12;12;MAT-A-11-002|MAT-A-11-004;MAT-A P05|MAT-A P02;Periodičnost potencija imaginarne jedinice svodi eksponent na ostatak pri dijeljenju s četiri.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-21;12;12;MAT-A-12-012;MAT-A P14;Među ponuđenim nizovima traži se onaj kojemu razlike uzastopnih članova nisu stalne.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-22;12;12;MAT-A-12-004;MAT-A P06;Analiza ograničenja u formulama omogućuje izbor funkcije zadane prirodne domene.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-23;13;13;MAT-A-12-015;MAT-A P17;Djelomično. Derivira se umnožak argumenta i sinusa kao predvještina veze derivacije s tangentom ili brzinom.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-24;13;13;MAT-A-12-017;MAT-A P17;S grafa derivacije očitava se njezin predznak radi intervala monotonosti funkcije.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-25;14;14;MAT-A-11-010|MAT-A-11-008;MAT-A P04|MAT-A P01;Linearna se nejednadžba sređuje prema svojstvima poretka i zapisuje kao skup rješenja.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-26;14;14;MAT-A-11-005|MAT-A-11-007;MAT-A P02|MAT-A P03;Nazivnik s korijenom racionalizira se prikladnim faktorom uz izvornu domenu.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-27;14;14;MAT-A-13-009;MAT-A P09;Polovine dijagonala i stranica tvore trokut u kojemu se kut između dijagonala izvodi poučkom o kosinusu.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-28;14;14;MAT-A-11-002|MAT-A-11-003;MAT-A P05|MAT-A P01;Položaj negativnoga realnog broja određuje njegov modul i argument u trigonometrijskome zapisu.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-29;15;15;MAT-A-11-007;MAT-A P03;Dva izraza sređuju se primjenom algebarskog identiteta i operacija s razlomcima.;;;Skupina
+MAT-A-2023-II-29.1;15;15;MAT-A-11-007;MAT-A P03;Umnožak binoma i trinoma prepoznaje se kao identitet zbroja kubova.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-29.2;15;15;MAT-A-11-007;MAT-A P03;Dijeljenje algebarskih razlomaka pretvara se u množenje recipročnim razlomkom pa se krate faktori.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-30;15;15;MAT-A-11-004|MAT-A-11-001;MAT-A P02|MAT-A P01;Račun s potencijama služi za preoblikovanje izraza i određivanje zadnje znamenke.;;;Skupina
+MAT-A-2023-II-30.1;15;15;MAT-A-11-004;MAT-A P02;Primjenjuju se pravila za potenciranje potencije i kvocijenta.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-30.2;15;15;MAT-A-11-004|MAT-A-11-001;MAT-A P02|MAT-A P01;Posljednje znamenke potencija određuju se po ciklusu i zbrajaju uz zadržavanje posljednje znamenke.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-31;16;16;MAT-A-11-009;MAT-A P04;Dva podatka o masi služe za relativni pad količine i promjenu jedinične cijene.;;;Skupina
+MAT-A-2023-II-31.1;16;16;MAT-A-11-009;MAT-A P04;Iz razlike stare i nove količine određuje se postotno smanjenje u odnosu na staru masu.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-31.2;16;16;MAT-A-11-009;MAT-A P04;Uspoređuju se stare i nove cijene po jedinici mase za istu cijenu pakiranja.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-32;16;16;MAT-A-13-011;MAT-A N3;Iz iste tablice računaju se aritmetička sredina i medijan.;;;Skupina
+MAT-A-2023-II-32.1;16;16;MAT-A-13-011;MAT-A N3;Mjesečne vrijednosti očitane iz tablice zbrajaju se i računaju kao aritmetička sredina.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-32.2;16;16;MAT-A-13-011;MAT-A N3;Iz tabličnih podataka određuju se središnje vrijednosti nakon sortiranja radi medijana.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-33;17;17;MAT-A-13-002;MAT-A N1;Zasebno se primjenjuje sličnost na visinu i na stranicu trokuta.;;;Skupina
+MAT-A-2023-II-33.1;17;17;MAT-A-13-002;MAT-A N1;Odresci hipotenuze određuju visinu pravokutnoga trokuta iz odnosa sličnih trokuta.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-33.2;17;17;MAT-A-13-002;MAT-A N1;Paralelnost i poznate stranice na skici služe uspostavi odgovarajućeg omjera sličnosti.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-34;18;18;MAT-A-12-003|MAT-A-11-011;MAT-A P07|MAT-A P04;Ista kvadratna putanja određuje najvišu točku i mjesto pada lopte.;;;Skupina
+MAT-A-2023-II-34.1;18;18;MAT-A-12-003;MAT-A P07;Najviša točka putanje određuje se kao ordinata tjemena parabole.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-34.2;18;18;MAT-A-12-003|MAT-A-11-011;MAT-A P07|MAT-A P04;Povratak na tlo daje pozitivnu nultočku kvadratnog modela.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-35;18;18;MAT-A-12-006|MAT-A-12-011;MAT-A P08|MAT-A P06;Za istu eksponencijalnu funkciju računaju se slika i inverzna funkcija.;;;Skupina
+MAT-A-2023-II-35.1;18;18;MAT-A-12-006;MAT-A P08;Slika eksponencijalne funkcije određuje se iz pozitivnosti potencije i okomitog pomaka.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-35.2;18;18;MAT-A-12-006|MAT-A-12-011;MAT-A P08|MAT-A P06;Iz jednadžbe eksponencijalnog pravila izdvaja se nepoznati argument kao logaritamska inverzna funkcija.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-36;19;19;MAT-A-12-007|MAT-A-11-013;MAT-A P08;U istom eksponencijalnom modelu računaju se početni rezultat i vrijeme do traženog rezultata.;;;Skupina
+MAT-A-2023-II-36.1;19;19;MAT-A-12-007|MAT-A-11-013;MAT-A P08;Iz zadanoga eksponencijalnog modela zaboravljanja i kasnijeg rezultata izvodi se početni broj bodova.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-36.2;19;19;MAT-A-11-013|MAT-A-12-007;MAT-A P08;Zadani pad broja bodova pretvara se u jednadžbu za vrijeme u eksponencijalnom modelu.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-37;19;19;MAT-A-12-017|MAT-A-12-015;MAT-A P17;Za isti polinom iz derivacije se određuju lokalni minimum i nagib tangente.;;;Skupina
+MAT-A-2023-II-37.1;19;19;MAT-A-12-017;MAT-A P17;Stacionarne točke računaju se deriviranjem i razvrstavaju prema promjeni predznaka derivacije.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-37.2;19;19;MAT-A-12-015;MAT-A P17;Traženi nagib tangente dobiva se vrednovanjem derivacije u zadanoj apscisi.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-38;20;21;MAT-A-13-006|MAT-A-13-005;MAT-A P10|MAT-A P12;Odvojeno se primjenjuju jednadžba pravca za udaljenost i skalarni umnožak vektora.;;;Skupina
+MAT-A-2023-II-38.1;20;20;MAT-A-13-006;MAT-A P10;Jednadžba pravca kroz dva vrha služi za određivanje okomite udaljenosti trećega vrha.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-38.2;21;21;MAT-A-13-005;MAT-A P12;Skalarni umnožak vektora i zbroja s parametriziranim vektorom daje jednadžbu za parametar.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-39;22;25;MAT-A-12-012|MAT-A-12-009|MAT-A-11-014;MAT-A P14|MAT-A P09;Zasebno se povezuju aritmetički i geometrijski niz te određuju nultočke kosinusnog modela.;;;Skupina
+MAT-A-2023-II-39.1;22;23;MAT-A-12-012;MAT-A P14;Tri člana aritmetičkoga niza ispunjavaju uvjet geometrijskog niza, što određuje razliku i traženi član.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-39.2;24;25;MAT-A-12-009|MAT-A-11-014;MAT-A P09;S grafa se očitavaju parametri kosinusne funkcije pa se rješava jednadžba njezinih nultočaka.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno
+MAT-A-2023-II-40;26;27;MAT-A-13-001|MAT-A-13-003|MAT-A-13-008|MAT-A-13-010;MAT-A N1|MAT-A P13|MAT-A P09|MAT-A P11;Iz težišnice se određuju dimenzije jednakokračnog trokuta i polumjer njegove upisane kružnice. Zajednički nagib pobočki daje visinu piramide za volumen.;e0d1578172af421bd62ee89a7f9945221a8fa8d7cb81c0e29eafe9100cc86314;1;Potvrđeno

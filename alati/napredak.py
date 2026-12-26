@@ -67,7 +67,11 @@ def report():
         plan=row['ID'][:5] if row['ID'][:3] in ('MAT','ENG') else row['ID'][:3]
         assert row['ID'] in counts[plan]
         checked[plan]+=1
+        mapped[plan].discard(row['ID'])
+        if row['Status'] not in ('Otvoreno','Skupina') and row['Ishod'] and row['Poglavlje']:
+            mapped[plan].add(row['ID'])
     yield f"[Pregled po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je {sum(checked.values())} zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Slušanje se provjerava zasebno.\n"
+    yield "[Revizija Sociologije](analiza/SOC/Revizija.md) · 60 kataloških stavki, 57 različitih formulacija i jedno dostupno poglavlje.\n"
     exams=list(rows(prefix+'HRV/Pregled-rokova.csv'))
     pending=sum(int(e['Bez prosudbe']) for e in exams)
     assert len(reviewed)+pending==len(counts['HRV'])
@@ -82,7 +86,7 @@ def report():
 1. Paketi s barem jednim prilogom / evidentirani paketi. Predmet može imati više inačica po roku. Za GLU se ovdje ubrajaju i paketi samo s PDF-om.
 2. Broj planiranih poglavlja. Poveznica vodi na plan za provjeru.
 3. Izdvojeni zapisi. Ovisno o predmetu uključuju skupine, glavne brojeve i podzadatke. Provjera izvornika i ključeva traje.
-4. Broj zapisa s barem jednim kandidatom za ishod i poglavlje. Uključuje programske prijedloge. Potvrde i iznimke prate se u izvještajima predmeta.
+4. Broj zapisa s barem jednim kandidatom za ishod i poglavlje. Uključuje programske prijedloge. U prosudbama Matematike, Engleskoga i izbornih predmeta nova veza zamjenjuje prijedlog. Otvorene prosudbe i uvodi u skupine isključeni su iz tog broja. Brojevi po statusima dostupni su u pregledu sastavnica.
 5. Opseg dosadašnje revizije skripti.
 6. Dorade u repozitoriju skripti. PR je prijedlog za pregled.
 7. Ispiti i simulacije.
@@ -125,6 +129,9 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                 trial=k[:3] in ('MAT','ENG')
                 edit='[PR 16](https://github.com/Maturiraj/skripte/pull/16)' if trial else '—'
                 audit=link('pilot',review)
+                if k=='SOC':
+                    audit=link('60 stavki','analiza/SOC/Revizija.csv')
+                    pending='Uskladiti S01 s planom i izdvojiti cjeline S02–S29. Nastaviti pregled rokova.'
                 if availability=='Samo najava':
                     audit+=' · '+link('najava',inventory)
                 cells.extend([audit,edit,'—','CI i lokalno' if trial else '—',pending])

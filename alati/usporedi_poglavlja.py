@@ -21,6 +21,8 @@ REASONS = {
 OUT=root/'rokovi-obradeni'
 
 def main():
+    reviewed={r['ID']:r for r in rows(OUT/'Prosudbe.csv')}
+    seen=set()
     by_plan={}
     conflicts=defaultdict(set)
     related=defaultdict(set)
@@ -45,6 +47,23 @@ def main():
                 chapters=r['Poglavlje']
             identifier=r.get('ID') or r['Čestica']
             cat,titles=by_plan[p]
+            if identifier in reviewed:
+                if identifier in seen:
+                    continue
+                seen.add(identifier)
+                item=reviewed[identifier]
+                if item['Status'] in ('Otvoreno','Skupina'):
+                    continue
+                locations=set(filter(None,item['Poglavlje'].split('|')))
+                assert locations and locations<=titles.keys(),identifier
+                for code in filter(None,item['Ishod'].split('|')):
+                    related[p,code].add(identifier)
+                    # Uz više poglavlja nije zadano sparivanje po redoslijedu.
+                    # Prijavi samo ishod kojemu nijedno mjesto ne odgovara.
+                    if locations.isdisjoint(cat[code]['Plan'].split(', ')):
+                        for ch in locations:
+                            conflicts[p,code,ch,item['Status']].add(identifier)
+                continue
             for ch in filter(None,chapters.split(', ')):
                 assert ch in titles, (identifier,ch)
                 for code in filter(None,r['Ishod'].split('|')):
@@ -52,6 +71,7 @@ def main():
                     related[p,code].add(identifier)
                     if ch not in cat[code]['Plan'].split(', '):
                         conflicts[p,code,ch,state].add(identifier)
+    assert seen==reviewed.keys(), reviewed.keys()-seen
     with (OUT/'Razlike-poglavlja.csv').open('w',encoding='utf-8-sig',newline='') as f:
         writer=csv.writer(f)
         writer.writerow(['Plan','Ishod','Poglavlja u izvornom planu','Poglavlje uz zadatak','Naslov','Vrsta procjene','Zapisa','Primjer ID','Napomena za reviziju'])

@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2024-I-1;6;6;MAT-B-09-001;MAT-B P01;Jednake podjele brojevnog pravca daju razmak između označenih racionalnih brojeva.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-2;6;6;MAT-B-09-001;MAT-B P01;Ponuđene se vrijednosti prevode u usporedivi oblik radi odabira najveće.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-3;7;7;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Zadani prosjek pretvara se u zbroj kojim se određuje nepoznati član.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-4;7;7;MAT-B-09-002;MAT-B P03;Omjer znanstvenih zapisa računa se dijeljenjem koeficijenata i potencija desetice.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-5;7;7;MAT-B-09-002;MAT-B P03;Razlikuje se predznak ispred potencije od predznaka u njezinoj bazi.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-6;8;8;MAT-B-09-005;MAT-B P04;Primjenjuje se faktorizacija razlike kvadrata na binom u zagradi.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-7;8;8;MAT-B-09-007;MAT-B P02;Dva uzastopna postotna faktora primjenjuju se na različite međurezultate.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-8;8;8;MAT-B-10-002;MAT-B P08;Broj ruža određuje promjenjivi trošak, a usluga izrade fiksni dio linearnog modela.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-9;8;8;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Promjena argumenta prenosi se na vrijednost linearne funkcije pomoću koeficijenta smjera.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-10;9;9;MAT-B-09-009;MAT-B P06;Uvrštavanjem poznatoga korijena u kvadratnu jednadžbu izdvaja se koeficijent.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-11;9;9;MAT-B-09-010;MAT-B P06;Kvadratna jednadžba preuređuje se u standardni oblik prije računa diskriminante.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-12;9;9;MAT-B-10-005;MAT-B P17;Poznati članovi jednako su udaljeni po indeksu od traženoga člana aritmetičkog niza.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-13;9;9;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Uspoređuju se ograničenja prirodnih domena ponuđenih funkcija.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-14;10;10;MAT-B-10-007;MAT-B N1;Djelomično. Na kvadratnoj mreži uspoređuju se površine trokuta prema osnovicama i visinama, bez primjene sličnosti.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-15;10;10;MAT-B-10-008;MAT-B P13;Iz kateta se računa hipotenuza, koja je promjer kružnice opisane pravokutnom trokutu.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-16;10;10;MAT-B-10-008;MAT-B P13;Iz odnosa dvaju kutova nad istim lukom i njihove razlike proizlazi njihov zbroj.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-17;11;11;MAT-B-10-011|MAT-B-10-012;MAT-B P08|MAT-B P12;Nagib izveden iz jednadžbe povezuje se s tangensom priklonoga kuta.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-18;11;11;MAT-B-10-010;MAT-B P11;Prepoznaje se pravilo grafičkog zbrajanja vektora.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-19;11;11;MAT-B-10-012;MAT-B P12;Visina romba računa se iz duljine stranice i sinusa šiljastoga kuta.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-20;12;12;MAT-B-10-016|MAT-B-10-015;MAT-B N3|MAT-B P16;Broj učenika koji ispunjavaju oba uvjeta uspoređuje se s veličinom cijelog odjela.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-21;13;13;MAT-B-09-001;MAT-B P01;Prvi primjer traži iracionalan broj, a drugi broj u zadanom razredu ostataka.;;;Skupina
+MAT-B-2024-I-21.1;13;13;MAT-B-09-001;MAT-B P01;Nudi se konkretan primjer iracionalnoga broja unutar zadanih otvorenih granica.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-21.2;13;13;MAT-B-09-001;MAT-B P01;Traži se primjer broja u zadanom razredu ostataka pri dijeljenju.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-22;14;14;MAT-B-10-015|MAT-B-10-016;MAT-B P16|MAT-B N3;Isti grafikon učestalosti služi za prosjek i vjerojatnost slučajnog izbora.;;;Skupina
+MAT-B-2024-I-22.1;14;14;MAT-B-10-015;MAT-B P16;Prosjek se računa ponderiranjem broja grozdova učestalošću očitanom s grafikona.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-22.2;14;14;MAT-B-10-015|MAT-B-10-016;MAT-B P16|MAT-B N3;Iz učestalosti trsova računa se broj povoljnih grozdova i uspoređuje s ukupnim brojem.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-23;15;15;MAT-B-09-002|MAT-B-09-005;MAT-B P03|MAT-B P04;Zasebno se sređuje izraz i potencija preoblikuje na traženu bazu.;;;Skupina
+MAT-B-2024-I-23.1;15;15;MAT-B-09-002|MAT-B-09-005;MAT-B P03|MAT-B P04;Sređuju se potencije i drugi faktori uz očuvanje uvjeta definiranosti.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-23.2;15;15;MAT-B-09-002;MAT-B P03;Zadana se potencija preoblikuje na traženu bazu.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-24;15;15;MAT-B-09-005|MAT-B-09-008|MAT-B-09-006;MAT-B P04|MAT-B P05|MAT-B P01;Zasebno se krati algebarski razlomak i rješava nejednadžba.;;;Skupina
+MAT-B-2024-I-24.1;15;15;MAT-B-09-005;MAT-B P04;Brojnik i nazivnik algebarskog razlomka faktoriziraju se prije kraćenja.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-24.2;15;15;MAT-B-09-008|MAT-B-09-006;MAT-B P05|MAT-B P01;Nejednadžba se sređuje linearnim postupkom i rješenje se iskazuje intervalom.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-25;16;16;MAT-B-09-007;MAT-B P02;Ista preostala masa riže služi za račun mase pakiranja i skaliranje recepta.;;;Skupina
+MAT-B-2024-I-25.1;16;16;MAT-B-09-007;MAT-B P02;Iz iskorištenog dijela pakiranja i preostale mase određuje se ukupna masa.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-25.2;16;16;MAT-B-09-007;MAT-B P02;Zadani se recept skalira razmjerno masi preostale riže.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-26;16;16;MAT-B-09-011;MAT-B P10;Zasebno se određuje nultočka logaritamske funkcije i primjenjuju pravila logaritmiranja.;;;Skupina
+MAT-B-2024-I-26.1;16;16;MAT-B-09-011;MAT-B P10;Djelomično. Iz uvjeta da je logaritam nula dobiva se jednadžba za argument, bez konteksta modeliranja.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-26.2;16;16;MAT-B-09-011;MAT-B P10;Djelomično. Logaritam umnoška rastavlja se u zbroj poznatih logaritama, bez modeliranja.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-27;17;17;MAT-B-10-013;MAT-B P12;U istoj skici računaju se dvije duljine trigonometrijskim omjerima.;;;Skupina
+MAT-B-2024-I-27.1;17;17;MAT-B-10-013;MAT-B P12;Dvije poznate stranice i uključeni kut u trokutu EFG daju traženu stranicu poučkom o kosinusu.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-27.2;17;17;MAT-B-10-013;MAT-B P12;Iz dopunskoga kuta u točki E i zadanoga kuta kod D izvodi se duljina poučkom o sinusima.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-28;18;18;MAT-B-10-014|MAT-B-10-012;MAT-B P14|MAT-B P12;Ista piramida služi za račun volumena i kuta trokuta u bazi.;;;Skupina
+MAT-B-2024-I-28.1;18;18;MAT-B-10-014;MAT-B P14;Iz kateta se određuje površina trokutaste baze za volumen piramide.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-28.2;18;18;MAT-B-10-012;MAT-B P12;Najmanji kut baze nalazi se prema kraćoj kateti iz trigonometrijskog omjera.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-29;18;18;MAT-B-10-011|MAT-B-10-001|MAT-B-10-014;MAT-B P08|MAT-B P14;Zasebno se određuje jednadžba nacrtanog pravca i oplošje stošca.;;;Skupina
+MAT-B-2024-I-29.1;18;18;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Iz točaka nacrtanog pravca izvode se nagib, odsječak i jednadžba.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-29.2;18;18;MAT-B-10-014;MAT-B P14;Iz zadanih dimenzija stošca određuju se polumjer i površine baze i plašta.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-30;19;19;MAT-B-10-002|MAT-B-10-003;MAT-B P08|MAT-B P09;Model promjene uroda služi za prosječni prinos i maksimiziranje ukupnog uroda.;;;Skupina
+MAT-B-2024-I-30.1;19;19;MAT-B-10-002;MAT-B P08;Promjena broja stabala povezuje se s promjenom prosječnog uroda prema zakonitosti iz teksta.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno
+MAT-B-2024-I-30.2;19;19;MAT-B-10-003;MAT-B P09;Tjeme parabole modela ukupnog uroda određuje optimum unutar dopuštenog broja stabala.;c2a74a4afd591d621797cb7a8f8d6c0173f452f5b31315d7b9a7650adaf666b8;1;Potvrđeno

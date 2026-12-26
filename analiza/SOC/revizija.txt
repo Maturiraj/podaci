@@ -1,0 +1,60 @@
+09-001|597,1164|Pristup je prikazan na školskom neuspjehu. U scenariju tražiti i razlikovanje društvenih uvjeta od nedokazanih pretpostavki o učeniku.
+09-002|597,812-819,1255|Uz prepoznavanje naziva tražiti kratak opis veze između osobnog iskustva i strukture te kriterij za oba dijela.
+09-003|757-764,1259|Postoji primjer promatranja. Usporediti metode na istom problemu i dodati kvalitativne i kvantitativne podatke. Promatranje ne zahtijeva zajedničko stanovanje.
+09-004|597|Usporedba školske svakodnevice i mogućih objašnjenja treba i provjerljivu hipotezu, podatke te mogući protuprimjer.
+09-005|762|Spominjanje hipoteze u eksperimentu dopuniti redoslijedom faza od problema do prikaza i ograničenja rezultata.
+09-006|733-754,785|Razlučiti Durkheimovu solidarnost od Spencerovih tipova društva. Dodati usporedbu podjele rada na dva slučaja.
+09-007|683-686|Dodati razvrstavanje dvaju istraživanja istog problema prema jedinici analize uz obrazloženje.
+09-008|780-785,1260|Nastanak discipline i Comteove stadije razgraničiti od povijesti društava. Usporediti načine proizvodnje i organizacije.
+09-009|780,1170|Promjenu objasniti slijedom uzroka i posljedica. Ukloniti nedatiranu tvrdnju o rekordnoj stopi razvoda ili je provjeriti na vremenskoj seriji DZS-a.
+09-010|774|Usporediti dva primjera različitih pravila povezanih sa sličnom vrijednošću, bez generalizacije o cijelim kulturama.
+09-011|882-900,1339-1342|Postoji usporedba perspektiva. Umjesto pogađanja prema riječima iz primjera tražiti objašnjenje mehanizma.
+09-012|783-785,1256-1258|Provjeriti pripisivanje autora. Razlikovati Weberov doprinos razumijevanju djelovanja od razvoja simboličkog interakcionizma.
+09-013|600-610,675-688,1264|Dodati primjenu pojmova. Iz objašnjenja o Marxu ukloniti poistovjećivanje svih nadgradnih institucija s ideologijom.
+10-001|774|Proširiti opis normi i vrijednosti na jezik, simbole i materijalne elemente kulture.
+10-002|1339|Uz funkciju rituala usporediti značenje simbola i radnje u dvjema zajednicama.
+10-003||Razvrstati dvije supkulture prema pravilima pripadanja i simbolima te razlikovati kontrakulturu.
+10-004||Na dva primjera razlikovati odstupanje od norme od kršenja zakona.
+10-005|1169|Samoispunjujuće proročanstvo povezati s etiketiranjem i usporediti ga s učenjem devijantnog ponašanja.
+10-006||Usporediti reakcije na isto ponašanje u različitim društvenim okolnostima.
+10-007|1168|Razlikovati pojedinačnu razliku u resursima i trajan hijerarhijski poredak skupina.
+10-008|784,1168|Na istome primjeru usporediti Marxovo i Weberovo tumačenje te funkcionalističku perspektivu.
+10-009||Usporediti ropstvo, kaste, staleže i klase prema osnovi položaja i mogućnosti promjene.
+10-010||Razvrstati promjene zanimanja i statusa prema smjeru i generaciji. Odvojiti cilj od ostvarene promjene.
+10-011|772|Uz grupni identitet razviti razliku osobnog i društvenog identiteta na iskazu o pripadnosti.
+10-012|1166|Odvojiti upravljanje dojmom u situaciji od promjene identiteta tijekom životnog puta.
+10-013||Usporediti pripisane i izabrane sastavnice identiteta bez pretpostavke da jednu vrstu društva određuje samo jedna sastavnica.
+10-014|1168|Dodati čitanje tablice o zanimanjima s izračunom razlike udjela i ograničenjem zaključka o uzroku.
+10-015|773,894|Dopuniti usporedbu perspektiva prikazom prava, dužnosti, srodstva i skrbi u obitelji.
+10-016|1170|Razvrstati obitelji po sastavu, prebivalištu i srodstvu. Odvojiti kriterije tipologije.
+10-017|894,1342|Prepoznati skrb, potporu i socijalizaciju u scenariju, uz kriterij za svaku funkciju.
+10-018|1170|Prikazati datirane promjene sastava obitelji i razlikovati udio kućanstava od broja osoba.
+10-019|894,1341|Usporediti podjelu neplaćenoga rada, odlučivanje i očekivanja prema članovima obitelji.
+10-020|1170|Povezati dostupnost zaposlenja i institucija skrbi s promjenom obiteljskih uloga.
+10-021||Razlučiti broj istodobnih partnera i pravila izbora partnera na primjerima.
+10-022|1170|Usporediti brak, kohabitaciju i samački život. Razlikovati kućanstvo od obitelji.
+10-023||Na tablici obrazovanja partnera provjeriti prepoznavanje homogamije bez tvrdnje da korelacija dokazuje uzrok.
+11-001|675-680|Za Webera mora biti vidljiva usmjerenost prema ponašanju drugih. Udarac po stolu bez publike nije dovoljan primjer društvenog djelovanja.
+11-002|774|Uz svaku vrijednost izvesti pravilo i odgovarajuću sankciju.
+11-003|1166,1222|Primjer Goffmana proširiti zadatkom upravljanja dojmom s dvama bodovnim elementima i primjerom mreže poznanstava.
+11-004|772,775|Usporediti primarnu i sekundarnu grupu prema svrsi i bliskosti odnosa.
+11-005||Razlikovati prolazno okupljanje od relativno trajne grupe u dvama opisima.
+11-006||Razvrstati ponašanje gomile prema pravilima i cilju okupljanja.
+11-007||Prikazati organiziranje pokreta od zajedničkog problema do mobilizacije članstva.
+11-008|894,1342|Objasniti usvajanje normi kroz povratnu informaciju i model ponašanja.
+11-009|1342|Razlikovati primarnu, sekundarnu, anticipativnu socijalizaciju i resocijalizaciju u životopisu.
+11-010|894|Dodati obitelj, školu, vršnjake i medije kao izvore različitih poruka.
+11-011|1169|Prikazati kako se utjecaji nastavnika i vršnjaka mogu sukobiti u izboru ponašanja.
+11-012|768-775,1262|Razraditi vezu između položaja, uloge, grupe i institucije u jednoj školi.
+11-013|771|Usporediti više uloga istog nositelja položaja i sukob očekivanja.
+11-014|683-686|Povezati razgovor u učionici sa školskim pravilima i obrascima nejednakosti.
+11-015|773,892-894|Razvrstati temeljne institucije prema funkcijama i razlikovati ih od pojedinačnih organizacija.
+11-016|768-775,1262|Isti tekst zahtjeva kao 11-012. Povezati jedan zadatak s oba retka i brojiti ga jednom.
+11-017|770-771|Tražiti položaj i ponašanje odvojeno te razlikovati skup uloga od skupa statusa.
+11-018|683-686|Isti tekst zahtjeva kao 11-014. Dijeliti vježbu i kriterij o povezanosti razina.
+11-019|773,892-894|Isti tekst zahtjeva kao 11-015. Dijeliti zadatak razvrstavanja institucija.
+11-020|1170|Usporediti promjene institucije obitelji i obrazovanja u istom razdoblju.
+11-021|1170-1171|Dopuniti globalizaciju primjerima racionalizacije, informacijskoga društva i okolišnih promjena.
+11-022|1171|Od djelovanja transnacionalne tvrtke pratiti posljedice za rad, obrazovanje i obitelj.
+11-023||Povezati potrošačku kulturu i izgradnju identiteta s dvama kriterijima za produženi odgovor.
+11-024||Odvojiti opis digitalnog komuniciranja od zaključaka o zdravlju te vježbati tumačenje podataka o povezanosti.
