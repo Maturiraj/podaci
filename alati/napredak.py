@@ -68,8 +68,15 @@ def report():
     affected={r['Ispit'] for r in schedule if r['Nedostaju dijelovi']}
     excluded=[r for r in schedule if r['Status'].startswith('Isključiti')]
     times=list(rows('analiza/ENG/slusanje/Vremena.csv'))
+    repeats=list(rows('analiza/ENG/slusanje/Ponavljanja.csv'))
+    assert len({r['ID'] for r in times}) == len(times) == len(repeats)
+    for t, r in zip(times,repeats):
+        assert (t['ID'],t['Prvi prolaz s'],t['Ponavljanje s']) == (r['ID'],r['Prvi prolaz s'],r['Prijedlog ponavljanja s']), t['ID']
+        assert t['Status'] in {'Dvojba','Za preslušavanje'}
+    matched=sum(r['Signal']=='Podudaranje' for r in repeats)
+    doubts=sum(t['Status']=='Dvojba' for t in times)
     years=', '.join(sorted({r['ID'].split('-')[2]+'.' for r in times}))
-    yield f"[Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [{len(times)} čestica za preslušavanje ENG ({years})](analiza/ENG/slusanje/README.md) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Broj nepotpunih nizova je {len(affected)}, a broj izdvojenih datoteka drugog predmeta {len(excluded)}.\n"
+    yield f"[Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [{len(times)} čestica za preslušavanje ENG ({years})](analiza/ENG/slusanje/README.md) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Prema [usporedbi zvuka](analiza/ENG/slusanje/Ponavljanja.csv) podudara se {matched} od {len(times)} parova. Sadržajnih dvojbi ima {doubts}. Podudaranje samo po sebi ne potvrđuje ishod. Broj nepotpunih nizova je {len(affected)}, a broj izdvojenih datoteka drugog predmeta {len(excluded)}.\n"
     status=defaultdict(Counter)
     reviewed_ids=defaultdict(set)
     checked=defaultdict(int)
@@ -146,7 +153,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                 audit_link=link(str(checked[k])+' pregledano',prefix+'Status-sastavnica.csv')
                 cells[3]+=' · '+audit_link
             if k=='HRV':
-                cells.extend([link('65 primjera','analiza/HRV/revizija/Provjera-PR15.csv')+' · '+link('88 dopuna','analiza/HRV/revizija/Kurikulum.csv'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15) · [eseji PR 17](analiza/HRV/pisanje/README.md) · [PR 22](https://github.com/Maturiraj/skripte/pull/22) · [poveznice #32](https://github.com/Maturiraj/skripte/pull/32) · [primjena #33](https://github.com/Maturiraj/skripte/pull/33) · [10 primjera #36](https://github.com/Maturiraj/skripte/pull/36) · [H16 #37](https://github.com/Maturiraj/skripte/pull/37)','—',link('Matrica i izdanja','analiza/HRV/revizija/Izdanja.md'),'Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze'])
+                cells.extend([link('65 primjera','analiza/HRV/revizija/Provjera-PR15.csv')+' · '+link('88 dopuna','analiza/HRV/revizija/Kurikulum.csv'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15) · [eseji PR 17](analiza/HRV/pisanje/README.md) · [PR 22](https://github.com/Maturiraj/skripte/pull/22) · [poveznice #32](https://github.com/Maturiraj/skripte/pull/32) · [primjena #33](https://github.com/Maturiraj/skripte/pull/33) · [10 primjera #36](https://github.com/Maturiraj/skripte/pull/36) · [H16 #37](https://github.com/Maturiraj/skripte/pull/37) · [H12–H15 #38](https://github.com/Maturiraj/skripte/pull/38)','—',link('Matrica i izdanja','analiza/HRV/revizija/Izdanja.md'),'Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze'])
             elif k not in pilots:
                 tasks = {'GLU':'Provjeriti knjižice za 2023. i 2024. te prava na zvuk',
                          'LIU':'Usporediti ponovljene oznake sa slikovnim prilozima',

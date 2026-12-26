@@ -1,0 +1,45 @@
+A 2 3 157 12 Razlučiti smjenski rad i putovanje od aktivnosti zbog koje se bira šetnja.
+A 2 30 184 14 Usporediti napetost u uredu i usputnu korist tjelovježbe.
+A 2 59 212 12 Razlikovati uživanje u kretanju od društva koje govornik susreće.
+A 2 89 243 14 Provjeriti što odsutnost s radnog mjesta omogućuje unatoč dobrim kolegijalnim odnosima.
+A 2 122 275 12 Pratiti suprotnost između rada na nalazištu i rada u zatvorenoj prostoriji.
+A 4 3 42 13 Razdvojiti reakcije publike tijekom izvedbe i nakon nje.
+A 4 78 108 14 Usporediti pohvale Thomasu i završnu ogradu o njegovim osjećajima.
+A 4 136 165 14 Razlikovati razlog selidbe od prijedloga za posao uz studij.
+A 4 190 230 14 ?Odvojiti Janeine prigovore sebi od prijateljeva pokušaja da je razuvjeri.
+A 4 267 297 14 Usporediti neostvarene mogućnosti s osjećajem koji bi izazvalo preveliko opterećenje.
+A 4 326 356 11 Prepoznati o čemu sugovornici raspravljaju preko uloge izvještavanja o vlasti.
+A 4 385 415 14 Usporediti raniju pomisao na promjenu s odlukom nakon teškog dana.
+A 4 443 478 14 Razlikovati prigovor putnika od primjedbe druge osobe o komunikaciji agencije.
+A 6 13 217 14 Povezati slobodu s načinom stvaranja instalacije, odvojeno od ograničenja narudžbe.
+A 6 51 255 14 Razlikovati širinu publike od individualnog dojma ljepote.
+A 6 84 288 14 Usporediti osjećaj pri nastanku rada i trajnu snagu osobnog doživljaja.
+A 6 115 319 12 Usporediti društvene okolnosti s opisom idealiziranog svijeta.
+A 6 146 349 14 ?Razlučiti mogućnost promjene perspektive od izazovnosti nepoznatog.
+A 6 168 371 14 Provjeriti referent zamjenice pri procjeni trajnosti djela za pedeset godina.
+A 8 19 201 12 Povezati ranu znatiželju s kasnijim razvojem dizajnerske vještine.
+A 8 47 228 13 Negacija u pitanju zahtijeva usporedbu poteškoća i jednostavnoga koraka.
+A 8 73 255 13 Razlikovati inspiraciju drugih dizajnera od izravnog izvora ideja sugovornice.
+A 8 103 285 12 Razlučiti posebnost posljednje kolekcije od općenitoga stila autorice.
+A 8 128 310 14 Iz postupka nakon neuspjeha zaključiti što smatra vlastitom prednošću.
+A 8 154 336 12 Usporediti početni savjet mladima s onim što dizajnerica posebno naglašava za sebe.
+B 2 3 69 6 Razlučiti spomen pritiska od savjeta o tempu rada.
+B 2 13 79 6 Iz upozorenja o tuđim savjetima izdvojiti glavnu preporuku.
+B 2 27 93 6 Usporediti poruku o završetku rada s preporukom o redovitosti.
+B 2 40 106 8 Procijeniti odnos potrebnog truda i ohrabrenja govornika.
+B 2 52 118 6 Povezati uspoređivanje s drugima s reakcijom koju govornik preporučuje.
+B 4 3 36 7 ?Preračunati vrijeme polaska uz promet i razlikovati ga od termina predstavljanja knjige.
+B 4 66 105 7 ?Provjeriti slovkanje prezimena u oba prolaza izravno u zvuku.
+B 4 141 178 8 Iz primjera ponašanja zaključiti kakvi su bili polaznici likovnoga tečaja.
+B 4 211 242 8 Razlikovati savjet koji je Max već primijenio od sljedećeg koraka.
+B 4 271 304 6 Usporediti razlog odlaska u inozemstvo s onim što će Helen nedostajati.
+B 6 9 123 7 Razlikovati rodno mjesto od podrijetla roditelja i kasnijeg mjesta stanovanja.
+B 6 28 142 7 Odvojiti majčino fotografiranje od početka samostalnog fotografiranja.
+B 6 52 166 6 Usporediti dostupnost motiva s onim što fotografkinja želi prikazati.
+B 6 71 185 7 Razlučiti povod za zbirku portreta od sadržaja snimaka.
+B 6 101 214 8 Pratiti promjene motivacije od početka rada do sadašnjosti.
+B 8 3 107 7 ?Prebrojiti različite načine prijevoza na današnjem izletu, uz otkazivanje leta.
+B 8 21 124 7 Razlučiti zadnju etapu puta i usputne aktivnosti iz redoslijeda najava.
+B 8 49 154 7 Usporediti dubinu, položaj dna i kakvoću vode s onim po čemu se jezero ističe.
+B 8 75 180 7 Razlikovati sadašnju prijetnju obali od načina korištenja vode.
+B 8 86 190 7 Izdvojiti opis ceste od napomene o gradnji i zaustavljanju autobusa.

@@ -53,7 +53,7 @@ def main():
                     assert number.search(pages(book)[page]),ident
                     page+=1
             key,=[k['SHA256 kandidata'] for k in keys if k['SHA256 ispita']==book and k['Signal'].startswith('Ključ') and k['Paket']==item['Paket']]
-            key_page,=[i for i,t in enumerate(pages(key),1) if 'SLUŠANJE' in t and re.search(r'\b'+str(n)+r' [A-H]\b',t.split('SLUŠANJE')[-1])]
+            key_page,=[i for i,t in enumerate(pages(key),1) if 'SLUŠANJE' in t and re.search(r'\b'+str(n)+r'\.? [A-H]\b',t.split('SLUŠANJE')[-1])]
             year=int(f.stem[:4])
             school=f'{year-1}./{year}.'
             assert school in pages(key)[0] and school in pages(book)[0],ident
@@ -61,7 +61,7 @@ def main():
             chapter='ENG-A N1' if level=='A' else 'ENG-B 11'
             assert chapter in requirements[code]['Poglavlja'].split(', ')
             result.append([ident,part,start,repeat,'Dvojba' if note.startswith('?') else 'Za preslušavanje',code,chapter,note.lstrip('?'),page,key_page,h,book,key,row['NCVVO']])
-        assert set(counts.values())=={20,25}
+        assert counts=={'ENG-A-'+f.stem:25,'ENG-B-'+f.stem:20}, f
     with (directory/'Vremena.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f)
         w.writerow(['ID','Dio','Prvi prolaz s','Ponavljanje s','Status','Prijedlog ishoda','Prijedlog poglavlja','Provjeriti','PDF stranica','Stranica ključa','Snimka SHA256','Knjižica SHA256','Ključ SHA256','Paket NCVVO'])
