@@ -10,7 +10,7 @@ text=f"""# Matura 2027 · podaci za skripte
 
 **28 predmeta · 35 planova · 809 predloženih poglavlja** za školsku godinu 2026./2027. Razdvojene su razine matematike, engleskog, francuskog, njemačkog, španjolskog, talijanskog i latinskog jezika. Manjinski programi obuhvaćaju češki, srpski, mađarski te talijanski jezik i književnost. Talijanski kao strani jezik ima zaseban katalog.
 
-[Pokrivenost kataloga po predmetima](pokrice/README.md) · [Početna provjera i vanjske skripte](provjera/README.md) · [Plan poglavlja](podaci/Poglavlja-2027.csv) · [Katalozi i kalendari](podaci/Katalozi.csv) · [Usporedba priprema](Usporedba.md) · [Vanjski izvori](podaci/Izvori.csv) · [Obnova i Python](Obnova.md)
+[Analiza pitanja i skripti](analiza/README.md) · [Pokrivenost kataloga po predmetima](pokrice/README.md) · [Početna provjera i vanjske skripte](provjera/README.md) · [Plan poglavlja](podaci/Poglavlja-2027.csv) · [Katalozi i kalendari](podaci/Katalozi.csv) · [Usporedba priprema](Usporedba.md) · [Vanjski izvori](podaci/Izvori.csv) · [Obnova i Python](Obnova.md)
 
 Polazište su [službeni katalozi](https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/), [izmijenjeni prvi rok](https://www.ncvvo.hr/izmijenjen-kalendar-i-vremenik-provedbe-ispita-drzavne-mature-u-sk-god-2026-2027-prvi-rok/) i [drugi rok](https://www.ncvvo.hr/kalendar-i-vremenik-provedbe-ispita-drzavne-mature-prvi-i-drugi-rok-2026-2027/). Datumi su dan i mjesec u 2027. Dva datuma u jednom roku označavaju dva dana ispita. Broj poglavlja procijenjen je prema sadržaju i uključuje predložene dopune. NCVVO ne propisuje broj poglavlja.
 
