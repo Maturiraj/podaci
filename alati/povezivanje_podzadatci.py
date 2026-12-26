@@ -9,6 +9,11 @@ from napredak import rows, root
 from prosudbe import pages, dest
 
 def numbers(subject,year):
+    if subject=='LIU':
+        assert 2010<=year<=2026
+        if year<=2014:
+            return range(11,16)
+        return range(17,23 if year<=2021 else 27 if year<=2025 else 25)
     if subject=='VJE':
         return (13,14,15) if 2010<=year<=2016 else ()
     assert subject=='FIL' and 2010<=year<=2026
@@ -26,10 +31,20 @@ def groups(subject):
     for r in rows(dest/'Dodatni/Cestice.csv'):
         if r['Predmet']!=subject or r['Vrsta']=='esej':
             continue
+        if subject=='LIU' and not re.search(r'-P[0-9]+$',r['Čestica']):
+            continue
         n = int(r['Broj'])
         if n not in numbers(subject,int(r['Godina'])):
             continue
         page = texts(r['SHA256'])[int(r['PDF stranica'])-1]
+        if subject=='LIU':
+            if r['Čestica'] in {'LIU-2010-II-K1-P15','LIU-2011-II-K1-P15','LIU-2026-II-P18'}:
+                page+='\n'+texts(r['SHA256'])[int(r['PDF stranica'])]
+            flat=' '.join(page.split())
+            assert re.search(rf'(?<!\d){n}\.',flat) and 'F.' in flat,r['Čestica']
+            assert '1 do 4' in flat or '(4 boda)' in flat or all(f'{j}.' in flat for j in range(1,5)),r['Čestica']
+            yield r,'Likovno povezivanje'
+            continue
         labels = re.findall(r'(?m)^[ \t]*(\d+)\.[ \t]+(.*)$',page)
         # Broj skupine može biti jednak podbroju. Traži svih pet oznaka u nizu.
         indices = [i for i in range(len(labels)-4)
@@ -66,7 +81,11 @@ def generate(subject, count):
                 rec = reviewed.pop(ident)
                 parent = parents[pid]
                 assert parent['Izvor SHA256']==src['SHA256']
-                assert rec['Od stranice']==rec['Do stranice']==src['PDF stranica'],ident
+                if subject=='LIU':
+                    lo,hi=int(rec['Od stranice']),int(rec['Do stranice'])
+                    assert int(parent['Od stranice'])<=lo<=hi<=int(parent['Do stranice']),ident
+                else:
+                    assert rec['Od stranice']==rec['Do stranice']==src['PDF stranica'],ident
                 key, keypage = rec['Ključ SHA256'], rec['Stranica ključa']
                 assert key == parent['Ključ SHA256'] and 1<=int(keypage)<=pages(key),ident
                 code, plan, reason = rec['Ishod'], rec['Plan'], rec['Obrazloženje'].strip()
@@ -89,3 +108,4 @@ def generate(subject, count):
 if __name__=='__main__':
     generate('VJE',168)
     generate('FIL',328)
+    generate('LIU',920)

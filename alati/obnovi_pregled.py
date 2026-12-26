@@ -31,6 +31,7 @@ def main():
     run('prosudbe')
     run('log_protuprimjeri')
     run('povezivanje_podzadatci')
+    run('liu_eseji')
     run('fil_eseji')
     run('fil_sastavnice')
     run('usporedi_poglavlja')

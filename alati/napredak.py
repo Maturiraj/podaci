@@ -162,12 +162,14 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                     cells[3]+=' · '+link('16 izuzetih oznaka','analiza/LOG/Izuzeta-polja.csv')
                     cells[4]+=' · '+link('6 provjera','analiza/LOG/Protuprimjeri.csv')
                     cells.extend([link('5 nacrta vježbi','analiza/LOG/Provjera-zakljucaka.md'),link(availability,inventory),'—','—','Provjeriti formule i tablice. Izraditi lekcije prema planu.'])
-                if k in ('VJE','FIL'):
+                if k in ('VJE','FIL','LIU'):
                     subs=f'rokovi-obradeni/Dodatni/{k}-podzadatci.csv'
                     parts=list(rows(subs))
                     covered=sum(r['Status']!='Za pregled' for r in parts)
                     groups=len({r['Skupina'] for r in parts})
-                    cells[3]+=' · '+link(f'{covered}/{len(parts)} podzadataka povezivanja ({groups} skupine)',subs)
+                    cells[3]+=' · '+link(f'{covered}/{len(parts)} podzadataka povezivanja (broj skupina {groups})',subs)
+                if k=='LIU':
+                    cells[4]+=' · '+link('nesklad 57/63','analiza/LIU/Provjera-kataloga.md')+' · '+link('200 uputa iz 10 eseja, prijedlozi','analiza/LIU/Eseji.csv')
                 if k=='FIL':
                     cells[4]+=' · '+link(f'{len(no_scale)} eseja bez pune ljestvice','analiza/FIL/Eseji.csv')
                     ref='analiza/FIL/Otvoreni-zadatci.csv'

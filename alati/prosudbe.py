@@ -38,7 +38,7 @@ def inventory():
 def child_reviews():
     # Čitaj izvorne uredničke odluke, ne izvedeni CSV prethodnog pokretanja.
     from fil_sastavnice import assessments
-    for subject in ('FIL','VJE'):
+    for subject in ('FIL','VJE','LIU'):
         for file in sorted((root/'analiza'/subject/'podzadatci').glob('Kontekst-*.csv')):
             with file.open(encoding='utf-8-sig', newline='') as f:
                 for r in csv.DictReader(f,delimiter=';'):
