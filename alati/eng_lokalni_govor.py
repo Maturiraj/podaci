@@ -20,17 +20,21 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('model',type=Path)
     parser.add_argument('rokovi',nargs='+')
-    parser.add_argument('--dijelovi',type=int,nargs='+',required=True)
+    mode=parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--dijelovi',type=int,nargs='+')
+    mode.add_argument('--cijela',action='store_true',help='Jedna snimka, vremena od početka datoteke')
     args=parser.parse_args()
     assert sha(args.model/'model.bin')==model_sha
     cache=archive/'provjera-audio'/'radni-eng'/model_sha
     cache.mkdir(parents=True,exist_ok=True)
+    status='Jedna snimka' if args.cijela else 'Numerirani dio'
+    parts=[''] if args.cijela else [str(i) for i in args.dijelovi]
     with (root/'rokovi-obradeni/Raspored-snimki.csv').open(encoding='utf-8-sig',newline='') as f:
-        sources=[r for r in csv.DictReader(f) if r['Status']=='Numerirani dio' and r['Ispit'].startswith('ENG-')]
+        sources=[r for r in csv.DictReader(f) if r['Status']==status and r['Ispit'].startswith('ENG-')]
     model=None
     for exam in args.rokovi:
-        for i in args.dijelovi:
-            r,=[r for r in sources if r['Ispit']==exam and r['Broj dijela']==str(i)]
+        for i in parts:
+            r,=[r for r in sources if r['Ispit']==exam and r['Broj dijela']==i]
             h=r['Snimka SHA256']
             p=archive/'objekti'/h[:2]/h
             assert sha(p)==h
@@ -45,6 +49,6 @@ def main():
                 tmp=out.with_suffix('.tmp')
                 tmp.write_text(json.dumps(result,ensure_ascii=False),encoding='utf-8')
                 tmp.replace(out)
-            print(exam,i,h[:10],len(json.loads(out.read_text())),flush=True)
+            print(exam,i or 'cijela',h[:10],len(json.loads(out.read_text())),flush=True)
 if __name__=='__main__':
     main()

@@ -25,6 +25,8 @@ def duration(h):
 
 # Ručno provjerene skenirane stranice ključeva. OCR pogrešno čita dio oznaka.
 SCANS = {
+    'ENG-A-2012-I': ('D-S010', 'b855a62cf8fee818484470bbaff412869692cb2efc5308374b97172e4d83ce10', 25),
+    'ENG-B-2012-I': ('D-S011', '9d87a0ed8bc84524f8a35a7429706e0b04fec7953c1708a8a923f94fabd25738', 20),
     'ENG-A-2014-I': ('D-S019', '6b5a690d3536e8a98af9a8ea3cd8a360ae7756d79c153cf454a9456eb35a6105', 25),
     'ENG-B-2014-I': ('D-S019', '1ca63eb158f1327b305853f52e1dc9e0acda8f5aa835c8dd73a3aa6324e0e24b', 20),
     'ENG-A-2014-II': ('D-S020', '45d421cca7dba72d8c3c39eedea49263694c377d4a134551513e296e2b395606', 25),
@@ -66,7 +68,7 @@ def key_location(exam, book, key, n):
     if exam in SCANS:
         variant, expected, last = SCANS[exam]
         assert len(sheets) == 1 and key == expected and 1 <= n <= last, exam
-        booklet = 3 if year in (2014, 2015, 2016) and exam[4] == "A" else 2
+        booklet = 3 if year in (2012, 2014, 2015, 2016) and exam[4] == "A" else 2
         assert f"ENG {exam[4]} IK-{booklet} {variant}" in cover, exam
         return 1
     assert school in sheets[0], exam
@@ -114,7 +116,12 @@ def main():
                 if not number.search(text):
                     assert number.search(pages(book)[page]),ident
                     page+=1
-            key,=[k['SHA256 kandidata'] for k in keys if k['SHA256 ispita']==book and k['Signal'].startswith('Ključ') and k['Paket']==item['Paket']]
+            candidates = [k['SHA256 kandidata'] for k in keys if k['SHA256 ispita']==book
+                          and k['Signal'].startswith('Ključ') and k['Paket']==item['Paket']]
+            # Za prvi rok 2012. čitanje i slušanje imaju odvojene listove u istom paketu.
+            if exam in SCANS:
+                candidates = [hkey for hkey in candidates if hkey == SCANS[exam][1]]
+            key, = candidates
             key_page = key_location(exam, book, key, n)
             code=('ENG-A-10-' if level=='A' else 'ENG-B-46-')+outcome.zfill(3)
             chapter='ENG-A N1' if level=='A' else 'ENG-B 11'
