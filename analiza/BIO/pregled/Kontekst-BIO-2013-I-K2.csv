@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2013-I-K2-P45.1;4;4;BIO-11-003;BIO-04;Prepoznaje prokariotsku stanicu u prikazanoj skupini.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;1;Potvrđeno
+BIO-2013-I-K2-P45.2;4;4;BIO-11-003;BIO-04;Prepoznaje stanicu koja ima i jezgru i stijenku.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;1;Potvrđeno
+BIO-2013-I-K2-P45.3;4;4;BIO-38-004;BIO-03;Povezuje unos hrane fagocitozom s prikazanom vrstom stanice.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;1;Potvrđeno
+BIO-2013-I-K2-P45.4;4;4;BIO-11-001;BIO-02;Tumači funkciju označene stanice iz njezine građe.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;1;Potvrđeno
+BIO-2013-I-K2-P46.1;5;5;BIO-11-004;BIO-04;Povezuje vidljivost kromatina s fazom staničnoga ciklusa.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;1;Potvrđeno
+BIO-2013-I-K2-P46.2;5;5;BIO-12-002;BIO-18;Određuje broj molekula DNA u označenoj fazi.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;1;Potvrđeno
+BIO-2013-I-K2-P46.3;5;5;BIO-26-006;BIO-18;Povezuje razmicanje centriola s fazom mitoze.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;2;Potvrđeno
+BIO-2013-I-K2-P46.4;5;5;BIO-26-006;BIO-18;Navodi proces pripreme stanice u životnome ciklusu.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;2;Potvrđeno
+BIO-2013-I-K2-P47.1;6;6;BIO-43-005;BIO-24;Povezuje bakterije i razgradnju bjelančevina s amonifikacijom.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;2;Potvrđeno
+BIO-2013-I-K2-P47.2;6;6;BIO-43-005;BIO-24;Povezuje uzgoj mahunarki s prirodnim kruženjem dušika.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;2;Potvrđeno
+BIO-2013-I-K2-P47.3;6;6;BIO-43-005;BIO-24;Povezuje fiksaciju dušika s uvjetima za taj proces. Ključ sve nitrofiksatore smatra anaerobnima, iako su među njima i aerobne vrste.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;2;Otvoreno
+BIO-2013-I-K2-P47.4;6;6;BIO-43-005;BIO-24;Povezuje nitrifikaciju s dostupnošću dušika za biljke.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;2;Potvrđeno
+BIO-2013-I-K2-P48.1;7;7;BIO-16-002;BIO-09;Prepoznaje pojavu kapljica na rubovima lista.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;3;Potvrđeno
+BIO-2013-I-K2-P48.2;7;7;BIO-12-004;BIO-09;Povezuje rubnu raspodjelu kapljica s građom lista.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;3;Potvrđeno
+BIO-2013-I-K2-P48.3;7;7;BIO-16-002;BIO-09;Povezuje pojavu kapljica u zoru s okolišnim uvjetom.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;3;Potvrđeno
+BIO-2013-I-K2-P48.4;7;7;BIO-16-002;BIO-09;Prepoznaje proces gubitka vode kroz površinu lista.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;3;Potvrđeno
+BIO-2013-I-K2-P49.1;8;8;BIO-12-004;BIO-10;Prepoznaje položaj želuca u shemi probavila goveda.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;4;Potvrđeno
+BIO-2013-I-K2-P49.2;8;8;BIO-41-004;BIO-10;Razvrstava govedo prema načinu prehrane.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;4;Potvrđeno
+BIO-2013-I-K2-P49.3;8;8;BIO-41-004;BIO-10;Djelomično. Povezuje uzgoj goveda s vrstama proizvoda i ljudskom prehranom.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;4;Potvrđeno
+BIO-2013-I-K2-P49.4;8;8;BIO-15-001;BIO-05;Prepoznaje plošnjaka koji parazitira u govedu.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;4;Potvrđeno
+BIO-2013-I-K2-P50.1;9;9;BIO-13-003;BIO-01;Iz prikaza prepoznaje krvnu stanicu s jezgrom.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;4;Potvrđeno
+BIO-2013-I-K2-P50.2;9;9;BIO-11-001;BIO-02;Povezuje gubitak tvorbe eritrocita s ograničenim životnim vijekom.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;4;Potvrđeno
+BIO-2013-I-K2-P50.3;9;9;BIO-12-004;BIO-11;Povezuje sastavnicu krvi s prijenosom ugljikova dioksida.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;4;Potvrđeno
+BIO-2013-I-K2-P50.4;9;9;BIO-12-004;BIO-11;Povezuje bjelančevinu plazme sa zgrušavanjem.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;5;Potvrđeno
+BIO-2013-I-K2-P51.1;10;10;BIO-12-004;BIO-11;Na shemi prepoznaje deoksigeniranu izlaznu žilu.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;5;Potvrđeno
+BIO-2013-I-K2-P51.2;10;10;BIO-12-004;BIO-11;Povezuje građu srca s odvajanjem arterijske i venske krvi.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;5;Potvrđeno
+BIO-2013-I-K2-P51.3;10;10;BIO-12-004;BIO-11;Povezuje srčane zaliske s jednosmjernim protokom krvi.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;5;Potvrđeno
+BIO-2013-I-K2-P51.4;10;10;BIO-20-009;BIO-14;Povezuje spontanu aktivnost srca s njegovim sustavom stvaranja impulsa.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;5;Potvrđeno
+BIO-2013-I-K2-P52.1;11;11;BIO-29-005;BIO-20;Iz opisa nasljeđivanja izvodi genotipove roditelja za dva svojstva.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;5;Potvrđeno
+BIO-2013-I-K2-P52.2;11;11;BIO-29-005;BIO-20;Iz roditeljskih genotipova izvodi moguće gamete.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;5;Potvrđeno
+BIO-2013-I-K2-P52.3;11;11;BIO-29-005;BIO-20;Prikazuje kombinacije alela i genotipove potomaka.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;6;Potvrđeno
+BIO-2013-I-K2-P52.4;11;11;BIO-29-006;BIO-20;Računa vjerojatnost dvaju obilježja u sina uz spolno vezano nasljeđivanje.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;6;Potvrđeno
+BIO-2013-I-K2-P53.1;12;12;BIO-32-005;BIO-22;Povezuje raznolike ekološke niše zeba sa specijacijom.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;6;Potvrđeno
+BIO-2013-I-K2-P53.2;12;12;BIO-32-005;BIO-22;Povezuje tip specijacije s pripadnim izolacijskim mehanizmima.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;6;Potvrđeno
+BIO-2013-I-K2-P53.3;12;12;BIO-32-004;BIO-22;Povezuje promjenu alela u populaciji zeba s evolucijskim čimbenikom.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;6;Potvrđeno
+BIO-2013-I-K2-P53.4;12;12;BIO-45-004;BIO-26;Povezuje teoriju uporabe organa s poviješću evolucijske misli.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;6;Potvrđeno
+BIO-2013-I-K2-P54.1;13;13;BIO-42-003;BIO-15;Iz prikazanih životinja prepoznaje organizme nestalne tjelesne temperature.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;7;Potvrđeno
+BIO-2013-I-K2-P54.2;13;13;BIO-34-002;BIO-23;Iz prikazanoga ekosustava prepoznaje organizam vezan uz dno.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;7;Potvrđeno
+BIO-2013-I-K2-P54.3;13;13;BIO-43-003;BIO-24;Određuje primjer odnosa predatora i plijena u prikazanom sustavu.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;7;Potvrđeno
+BIO-2013-I-K2-P54.4;13;13;BIO-12-005;BIO-09;Prepoznaje vodenu biljku prema staništu i prikazanim prilagodbama.;cdf23a69709290649beba86baa164b429ef0135bd369b511a5963cab975a18c4;7;Potvrđeno

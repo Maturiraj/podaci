@@ -64,14 +64,18 @@ def generate():
                         assert transcripts[e,sha]==tr and (pack,tr) in packets,k
                         assert 1<=int(r['Prijepis od'])<=int(r['Prijepis do'])<=pages(tr),k
                     status=r['Status']
-                    assert status in ('Potvrđeno','Otvoreno','Pisanje','Skupina','Izuzeto u knjižici','Povijesna iznimka') and bool(r['Obrazloženje'].strip()),k
+                    if status=='Priznato svima':
+                        status='Bod svima'
+                    assert status in ('Bod svima','Potvrđeno','Otvoreno','Pisanje','Skupina','Izuzeto u knjižici','Povijesna iznimka') and bool(r['Obrazloženje'].strip()),k
                     assert (part=='Pisanje')==(status=='Pisanje'),k
                     codes,chapter=r['Ishod'],r['Plan']
                     if status=='Izuzeto u knjižici':
                         assert not codes and not chapter,k
                     if status=='Povijesna iznimka':
                         assert not codes and not chapter and r['Ključ SHA256'],k
-                    if status not in ('Otvoreno','Skupina','Izuzeto u knjižici','Povijesna iznimka') or codes:
+                    if status=='Bod svima':
+                        assert k in credit and not codes and not chapter and r['Ključ SHA256'],k
+                    if status not in ('Bod svima','Otvoreno','Skupina','Izuzeto u knjižici','Povijesna iznimka') or codes:
                         assert set(codes.split('|'))<=catalog[plan],(k,codes)
                         assert all((x.startswith(plan+' ') or x.startswith(plan+'-') or (plan=='SOC' and x.startswith('S') and x[1:].isdigit())) and x in chapters for x in chapter.split('|')),(k,chapter)
                     key,page=r['Ključ SHA256'],r['Stranica ključa']
@@ -85,7 +89,8 @@ def generate():
                         decision=credit[k]
                         assert decision['Knjižica SHA256']==sha,k
                         status='Bod svima'
-                        r['Obrazloženje']+=' Odluka NCVVO-a. '+decision['Opseg odluke']+'.'
+                        if codes:
+                            r['Obrazloženje']+=' Odluka NCVVO-a. '+decision['Opseg odluke']+'.'
                     seen.add(k)
                     result[k]=[k,e,part,status,codes,chapter,r['Obrazloženje'],old,prior,sha,r['Od stranice'],r['Do stranice'],key,page,url]
             sections={data[x][2] for x in seen}

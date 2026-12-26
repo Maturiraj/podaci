@@ -54,6 +54,9 @@ def main():
                 item=reviewed[identifier]
                 if item['Status'] in ('Otvoreno','Skupina','Izuzeto u knjižici','Povijesna iznimka'):
                     continue
+                if item['Status']=='Bod svima' and not item['Ishod']:
+                    assert not item['Poglavlje'],identifier
+                    continue
                 locations=set(filter(None,item['Poglavlje'].split('|')))
                 assert locations and locations<=titles.keys(),identifier
                 for code in filter(None,item['Ishod'].split('|')):

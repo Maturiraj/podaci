@@ -444,6 +444,16 @@ def extract_book(subject, objects, source, index):
             (Anchor(number, child, 0, page, 0, False, False, ocr=True), "")
             for child in children
         )
+    # BIO 2016-I, K2. Na djelomično čitljivim stranicama provjereni su i
+    # završni podzadatci (pdftoppm -scale-to 1900, tesseract --psm 6).
+    if digest == "5edb0431cbe9eaa342df036dee69899998ac448f0e928426e1d5ce1011293de4":
+        for number, child, page in [(51, 2, 4), (62, 4, 15)]:
+            found = {a.sub for a, _ in items if a.number == number and a.page == page}
+            if found == set(range(1, child + 1)):
+                continue
+            if found != set(range(1, child)):
+                raise ValueError(f"Neočekivan slijed oznaka za BIO {number}")
+            items.append((Anchor(number, child, 0, page, 0, False, False, ocr=True), ""))
     items.sort(key=lambda result: (result[0].number, result[0].sub))
     missing = sorted(set(range(chain[0].number, chain[-1].number + 1)) - printed)
     expected = EXPECTED.search(cover)

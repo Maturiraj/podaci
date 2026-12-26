@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2019-II-K2-P41.1;4;4;BIO-40-004;BIO-15;Uspoređuje omjer površine i volumena tijela dvaju sisavaca s njihovom frekvencijom srca.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P41.2;4;4;BIO-40-004;BIO-15;Relativnu površinu tijela povezuje s potrebom za održavanjem stalne temperature.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P42.1;5;5;BIO-26-006;BIO-18;Na prikazu faze određuje tvorbu i njezin sastav.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P42.2;5;5;BIO-11-004;BIO-04;Povezuje kondenziranje kromatina s potrebama podjele nasljednog materijala.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P43.1;6;6;BIO-28-005;BIO-18;Na prikazu razlikuje životinju iz koje potječe jezgra i životinju nastalu postupkom.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P43.2;6;6;BIO-28-005;BIO-18;Uspoređuje podrijetlo jezgrenoga i izvanjezgrenoga nasljednog materijala u klonu.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P44.1;7;7;BIO-43-003;BIO-24;Položaj vjeverica i lisica u hranidbenom lancu tumači prema razlikama u biomasi.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P44.2;7;7;BIO-38-001;BIO-24;U hranidbenom prikazu traži organizam koji uklanja organski otpad.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P45.1;8;8;BIO-11-001;BIO-02|BIO-03;Sastav označene stanične tvorbe povezuje s njezinom funkcijom.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P45.2;8;8;BIO-11-001;BIO-02|BIO-03;Iz prikaza stanice identificira skup organela u kojima je prisutna DNA.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P45.3;8;8;BIO-17-003;BIO-03;Veću metaboličku aktivnost povezuje s potrebom uklanjanja reaktivnih nusproizvoda.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P46.1;9;9;BIO-29-005;BIO-20;Na temelju odabranih članova rodoslovlja razlikuje dominantan i recesivan obrazac.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P46.2;9;9;BIO-29-005;BIO-20;Prema rodoslovlju određuje genotip određenog muškarca.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P46.3;9;9;BIO-29-005;BIO-20;Računa zajedničku vjerojatnost nasljednog obilježja i muškoga spola.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P47.1;10;10;BIO-20-007;BIO-22|BIO-23;Rasprostranjenost vrsta hrasta povezuje s različitim ekološkim zahtjevima.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P47.2;10;10;BIO-32-005;BIO-22;Zajedničko podrijetlo hrastova i razdvajanje njihovih obilježja tumači kao divergentnu evoluciju.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P47.3;10;10;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Kožast list crnike uspoređuje s listom lužnjaka prema uvjetima staništa.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P48.1;11;11;BIO-39-005;BIO-08;Uspoređuje pokazatelje fotosinteze u tablici pri dvjema koncentracijama ugljikova dioksida.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P48.2;11;11;BIO-39-005;BIO-08;Iz tablice određuje kojoj vrsti pad koncentracije odgovara povećanoj proizvodnji glukoze.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P48.3;11;11;BIO-48-003;BIO-27;Podatke o fotosintezi kukuruza koristi za procjenu posljedice pojačanog stakleničkog učinka.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;2;Potvrđeno
+BIO-2019-II-K2-P49.1;12;12;BIO-19-002;BIO-13;Na prikazu određuje kariku epidemiološkog lanca na koju utječe zadana mjera.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P49.2;13;13;BIO-18-005;BIO-13;Prepoznaje moguće ograničenje zaštite nakon cijepljenja u opisanom slučaju.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P49.3;13;13;BIO-19-002;BIO-13;Respiratorne simptome povezuje s tijekom infekcije i širenjem ospica.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P50.1;13;13;BIO-23-005;BIO-25;Smanjenje brojnosti supova povezuje s biotičkim čimbenikom iz opisa populacije.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P50.2;13;13;BIO-43-003;BIO-24;Ugrožavanje strvinara tumači prijenosom otrova kroz hranidbene veze.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P50.3;13;13;BIO-24-002;BIO-19;Opis gniježđenja i roditeljske skrbi povezuje s preživljavanjem mladih supova.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P51.1;14;14;BIO-46-003;BIO-26;U opisanom pokusu razlikuje što istraživači namjerno mijenjaju od mjerenog ishoda.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P51.2;14;14;BIO-46-004;BIO-26;Određuje kontrolni uzorak i objašnjava njegovu usporednu ulogu.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P51.3;15;15;BIO-32-004;BIO-22;Promjenu rezultata nakon višegodišnje uporabe antibiotika tumači selekcijom.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P52.1;16;16;BIO-20-007;BIO-22|BIO-23;Uspoređuje osmoregulaciju deve i konja prema dostupnosti vode u staništu.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P52.2;16;16;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Duljinu devinih nogu povezuje s utjecajem užarene podloge.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P52.3;16;16;BIO-16-004;BIO-23;Dnevne promjene tjelesne temperature deve povezuje s očuvanjem vode u pustinji.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P53.1;17;17;BIO-29-006;BIO-20;U tablicu unosi vrste gameta prema spolnim kromosomima i alelima roditelja.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P53.2;17;17;BIO-29-006;BIO-20;Iz zadanog križanja određuje genotip i fenotip ženki prve generacije.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P53.3;17;17;BIO-29-006;BIO-20;Prikazuje križanje jedinki prve generacije za spolno vezano obilježje.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P53.4;17;17;BIO-29-006;BIO-20;Među svim potomcima druge generacije računa udio mužjaka bijelih očiju.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P54.1;18;18;BIO-14-003;BIO-05;Primjenjuje niz dihotomskih kriterija na prikazane listove.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P54.2;18;18;BIO-15-001;BIO-05;Sa slike prepoznaje uzorak rasporeda lisnih žila.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P54.3;18;18;BIO-15-001;BIO-05;Prema nervaturi razvrstava prikazane biljke unutar kritosjemenjača.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno
+BIO-2019-II-K2-P54.4;19;19;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Oblik listova uspoređuje prema učinku vjetra i opterećenju površine lista.;e9bb0cc6b0d1bf57137debad149f3dc64f2d250113153a94e00726d11b4220bf;3;Potvrđeno

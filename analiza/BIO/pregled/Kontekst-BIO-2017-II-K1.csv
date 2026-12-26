@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2017-II-K1-P1;4;4;BIO-11-002;BIO-02|BIO-03;Poreda biološke molekule prema veličini njihove građe.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P2;4;4;BIO-47-002;BIO-26;Razlikuje dijelove biljne stanice prema vidljivosti svjetlosnim mikroskopom.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P3;4;4;BIO-31-003;BIO-22;Majčinski nasljedan organel povezuje s teorijom endosimbioze.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P4;4;4;BIO-16-004;BIO-23;Umor uz povišenu glukozu tumači razlikom između koncentracije u krvi i korištenja u stanicama.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P5;5;5;BIO-11-006;BIO-04;Djelomično. Na shemi bakteriofaga prepoznaje funkciju označenoga strukturnog dijela.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P6;5;5;BIO-14-001;BIO-01;Članove zajednice Jadranskog mora svrstava na odgovarajuću organizacijsku razinu.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P7;5;5;BIO-20-001;BIO-14;Probavu masti i apsorpciju produkata smješta u pripadni dio čovjekova probavila.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P8;6;6;BIO-39-005;BIO-08;Prepoznaje staničnu tvorbu koja omogućuje aerobnu proizvodnju energije.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P9;6;6;BIO-11-001;BIO-02|BIO-03;Na dijagramu membrane određuje ulogu označene sastavnice.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P10;7;7;BIO-29-006;BIO-20;Iz fenotipa potomaka retrivera zaključuje o spolno vezanim alelima roditelja.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P11;7;7;BIO-27-002;BIO-17;Iz tablice kodona određuje odgovarajući redoslijed aminokiselina.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P12;8;8;BIO-29-006;BIO-20;Iz prikazanih genotipova mačke tumači fenotip boje dlake.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P13;9;9;BIO-17-006;BIO-04;Konjugaciju povezuje s izmjenom nasljednoga materijala među bakterijama.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P14;10;10;BIO-24-005;BIO-19;U ciklusu leptira uspoređuje funkcije dvaju označenih razvojnih stadija.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P15;10;10;BIO-27-001;BIO-17;Komplementarnost baza povezuje s fazom umnažanja DNA.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P16;11;11;BIO-12-002;BIO-18;Tumači razlike broja kromosoma u različitim tkivima višnje.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P17;11;11;BIO-25-005;BIO-19;Hormonske promjene prije prve mjesečnice povezuje s razvojem spolnih obilježja.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;1;Potvrđeno
+BIO-2017-II-K1-P18;12;12;BIO-28-003;BIO-18|BIO-19;Iz tablice uspoređuje građu stanica i promjenu njihove mase.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P19;12;12;BIO-26-006;BIO-18;U prikazu ozračenih stanica razlikuje faze ciklusa pogođene zračenjem.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P20;13;13;BIO-32-003;BIO-22;Određuje jesu li krila označenih životinja homologna ili analogna.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P21;14;14;BIO-32-005;BIO-22;Kartu populacija zviždaka tumači kao primjer geografske diferencijacije.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P22;14;14;BIO-44-007;BIO-22;Prepoznaje vrstu produkata klasičnog pokusa kemijske evolucije.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P23;14;14;BIO-32-003;BIO-22;Procjenjuje koju strukturu praptice može očuvati proces okamenjivanja.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P24;15;15;BIO-32-003;BIO-22;Građu kostiju prednjih udova uspoređuje kao evolucijski dokaz.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P25;15;15;BIO-32-005;BIO-22;Među primjerima prepoznaje razdvajanje populacija geografskom preprekom.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P26;15;15;BIO-12-003;BIO-05;Iz razlika aminokiselinskih nizova izvodi stupanj srodnosti.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P27;16;16;BIO-13-002;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Prepoznaje obilježje zajedničko predstavnicima triju skupina sisavaca.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P28;16;16;BIO-41-004;BIO-10;Prema načinu prehrane određuje skupinu bacila sijena.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P29;16;16;BIO-20-003;BIO-14;Označene sinaptičke mjehuriće povezuje s prijenosom signala.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P30;17;17;BIO-39-005;BIO-08;Mjesto polimerizacije glukoze u škrob određuje prema građi kloroplasta.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P31;17;17;BIO-41-002;BIO-21;Promjenu otvorenog vina povezuje s biološkom pretvorbom u prisutnosti zraka.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P32;17;17;BIO-15-004;BIO-12|BIO-15;Iz krivulje određuje smjer promjene pH krvi pri ubrzavanju disanja.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P33;18;18;BIO-20-001;BIO-14;Mali krvotok prikazuje redoslijedom krvnih žila i traženoga tlaka.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P34;18;18;BIO-20-001;BIO-14;Označenu fazu razgradnje povezuje s pripadnim dijelom probavila.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P35;19;19;BIO-43-005;BIO-24;Na prikazu dušikova ciklusa prepoznaje označenu pretvorbu.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;2;Potvrđeno
+BIO-2017-II-K1-P36;19;19;BIO-43-003;BIO-24;Poreda trofičke članove prema očekivanom broju jedinki.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P37;20;20;BIO-43-001;BIO-24;Iz dvaju dijagrama uspoređuje biljnu biomasu i primarnu proizvodnju.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P38;20;20;BIO-32-004;BIO-22;Potrebu za novim antibioticima povezuje s evolucijom rezistencije.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P39;21;21;BIO-25-006;BIO-19;Prepoznaje tipičan put prijenosa gonoreje.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P40;21;21;BIO-18-005;BIO-13;Razlikuje specifične sastavnice imunološkog odgovora od nespecifičnih.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P41;21;21;BIO-19-006;BIO-14;Ovisnost tjelesne potpore o vodi povezuje s učinkom okolišne promjene.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P42;21;21;BIO-22-003;BIO-25;Nacionalni park identificira iz kombinacije staništa i zajednica.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P43;22;22;BIO-24-002;BIO-19;Vremensko usklađivanje razvoja ličinki s pupanjem hrasta tumači prema dostupnosti hrane.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P44;22;22;BIO-17-008;BIO-13;Prepoznaje primjer međuvrsnog odnosa s obostranom koristi.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P45;23;23;BIO-17-008;BIO-13;Iz vremenskog grafa tumači promjenu gustoće populacije na novom staništu.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P46;23;23;BIO-34-003;BIO-23;Ograničenje pastrve na hladnije vode povezuje s okolišnom tolerancijom.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P47;24;24;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Uspoređuje površinu ušiju lisica s gubitkom topline.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P48;25;25;BIO-25-005;BIO-19;Iz koncentracija spolnih hormona očitava događaj menstrualnog ciklusa.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P49;25;25;BIO-41-004;BIO-10;Uspoređuje prehranu punoglavaca i odraslih žaba.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K1-P50;25;25;BIO-45-004;BIO-26;Djelomično. Povijesnu atribuciju povezuje s pokusom kemijske evolucije.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno

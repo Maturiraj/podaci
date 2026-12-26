@@ -1,0 +1,45 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2013-I-K1-P1;4;4;BIO-45-004;BIO-26;Povezuje povijest stanične teorije sa znanstvenicima koji su je postavili.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P2;4;4;BIO-47-003;BIO-27;Računa ukupno povećanje mikroskopa iz dvaju pojedinačnih povećanja.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P3;4;4;BIO-11-002;BIO-02;Prepoznaje sastavne dijelove fosfolipida.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P4;4;4;BIO-11-002;BIO-02;Razvrstava škrob prema kemijskoj građi.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P5;5;5;BIO-11-002;BIO-02;Povezuje prikazanu biomolekulu s građom i funkcijom.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P6;5;5;BIO-11-002;BIO-02;Računa udio baza primjenom komplementarnosti DNA.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P7;5;5;BIO-11-001;BIO-02;Prepoznaje označeni organel na shemi stanice.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P8;6;6;BIO-38-004;BIO-03;Povezuje uklanjanje staničnoga materijala s vezikularnim prijenosom kroz membranu.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P9;6;6;BIO-12-002;BIO-18;Prepoznaje fazu mejoze prema položaju prikazanih kromosoma.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P10;6;6;BIO-18-005;BIO-13;Povezuje bakterijski uzrok bolesti s primjenom penicilina.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P11;7;7;BIO-27-007;BIO-04;Prepoznaje prikazani prirodni oblik razmjene nasljednoga materijala.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P12;7;7;BIO-11-003;BIO-04;Prepoznaje prokariotski organizam među navedenim vrstama.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P13;7;7;BIO-15-001;BIO-05;Povezuje pseudopodije s odgovarajućom skupinom protista.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P14;8;8;BIO-15-001;BIO-05;Prepoznaje gljivu prema obilježjima plodišta.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P15;8;8;BIO-15-001;BIO-05;Prepoznaje biljnu skupinu koja ne izgrađuje pravi plod.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P16;8;8;BIO-12-004;BIO-11;Razvrstava organizam prema tipu optjecajnoga sustava.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P17;8;8;BIO-18-005;BIO-13;Djelomično. Povezuje ABO i Rh fenotip s antigenima i protutijelima.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P18;8;8;BIO-19-001;BIO-13;Povezuje opisane simptome s mogućim razvojem bolesti.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P19;9;9;BIO-12-004;BIO-10;Prepoznaje funkciju gušterače u probavi i metabolizmu.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P20;9;9;BIO-13-003;BIO-01;Razlikuje vrste mišićnoga tkiva prema prugavosti.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P21;9;9;BIO-27-004;BIO-19;Povezuje proizvodnju spermija s dijelom spolnoga sustava.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P22;9;9;BIO-23-007;BIO-19;Povezuje sluznicu maternice s njezinom ulogom u razmnožavanju.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P23;9;9;BIO-18-006;BIO-13;Povezuje hormonsku terapiju sa smanjenjem alergijske reakcije.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P24;10;10;BIO-20-004;BIO-14;Povezuje izlučivanje neurotransmitera sa sinaptičkim prijenosom.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P25;10;10;BIO-20-003;BIO-14;Prepoznaje označeni dio oka na shemi.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P26;10;10;BIO-27-002;BIO-17;Identificira prikazani proces prijenosa nasljedne informacije.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P27;11;11;BIO-29-005;BIO-20;Iz fenotipskog omjera izvodi moguće roditeljske genotipove.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P28;11;11;BIO-30-003;BIO-21;Povezuje poremećaj broja kromosoma s brojem autosoma.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P29;11;11;BIO-32-002;BIO-22;Smješta dominantnu životinjsku skupinu u mezozoik.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P30;11;11;BIO-32-002;BIO-22;Smješta evolucijsku pojavu zadane skupine u geološko razdoblje.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P31;11;11;BIO-32-003;BIO-22;Prepoznaje primjer rudimentarnog organa čovjeka.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P32;12;12;BIO-34-002;BIO-23;Iz karte i okolišnog konteksta prepoznaje označeni biom.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P33;12;12;BIO-34-002;BIO-23;Reda biome prema geografskom položaju i klimi.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P34;12;12;BIO-43-005;BIO-24;Povezuje navedeni proces s ciklusom pripadnog biogenog elementa.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P35;13;13;BIO-43-003;BIO-24;Iz prikazanog lanca određuje potrošača s najmanjom biomasom.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P36;13;13;BIO-48-003;BIO-27;Iz podataka određuje utjecaj temperature vode na razvoj zametka pastrve.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P37;14;14;BIO-40-006;BIO-07;Povezuje navedene metaboličke procese s njihovim produktima.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P38;14;14;BIO-14-002;BIO-05;Povezuje sistematske kategorije s odgovarajućim obuhvatom.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P39;15;15;BIO-15-001;BIO-05;Povezuje autotrofne protiste s pripadnim obilježjima.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P40;15;15;BIO-40-006;BIO-07;Povezuje metaboličke procese s njihovim opisima.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P41;16;16;BIO-15-001;BIO-05;Povezuje zaštićene vrste s pripadnim razredima.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P42;16;16;BIO-16-005;BIO-10;Povezuje znakove nedostatka s odgovarajućim vitaminima.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P43;17;17;BIO-32-003;BIO-22;Prepoznaje skupine čija obilježja objedinjuje prijelazni oblik.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno
+BIO-2013-I-K1-P44;17;17;BIO-22-003;BIO-25;Povezuje nacionalne parkove s opisima njihovih prirodnih obilježja.;d41f8bed1209e220a26bd5b18f9acf3a4116391e4c572856e864c87cfc68fdb4;1;Potvrđeno

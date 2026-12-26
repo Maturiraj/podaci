@@ -1,0 +1,45 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2015-I-K1-P1;4;4;BIO-47-002;BIO-26;Prepoznaje označeni dio mikroskopa.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P2;4;4;BIO-45-004;BIO-26;Povezuje uvođenje binarne nomenklature s poviješću klasifikacije.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P3;4;4;BIO-11-002;BIO-02;Povezuje fosfolipide s biološkom ulogom.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P4;5;5;BIO-11-001;BIO-03;Prepoznaje označene tvorbe stanične membrane.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P5;5;5;BIO-11-002;BIO-02;Iz udjela baza u jednom lancu zaključuje o komplementarnom lancu.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P6;5;5;BIO-38-004;BIO-03;Povezuje povećanje turgora sa sastavom vanjske otopine.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P7;5;5;BIO-11-003;BIO-04;Razlikuje obilježja prokariotske i eukariotske stanice.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P8;6;6;BIO-24-006;BIO-18;Prati ponašanje homolognih kromosoma u anafazi I.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P9;6;6;BIO-12-002;BIO-18;Prepoznaje prikazanu fazu mejoze prema položaju kromosoma.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P10;6;6;BIO-18-005;BIO-13;Razlikuje uzročnike bolesti prema mogućnosti liječenja antibiotikom.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P11;7;7;BIO-27-007;BIO-04;Prepoznaje prikazani prirodni proces u bakterijskoj stanici.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P12;7;7;BIO-41-004;BIO-10;Povezuje parazitski odnos s načinom dobivanja energije.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P13;7;7;BIO-15-001;BIO-05;Prepoznaje skupinu algi na temelju pripadne biomolekule.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P14;8;8;BIO-14-004;BIO-05;Povezuje hrvatski endem s carstvom kojemu pripada.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P15;8;8;BIO-15-001;BIO-05;Prepoznaje sistematsku skupinu biljke prema prikazanim obilježjima.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P16;8;8;BIO-14-002;BIO-05;Određuje najužu sistematsku kategoriju prikazanih organizama.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P17;9;9;BIO-18-005;BIO-13;Djelomično. Povezuje zadanu ABO i Rh skupinu s antigenima i protutijelima.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P18;9;9;BIO-13-003;BIO-01;Prepoznaje vrstu krvne stanice iz slikovnog prikaza.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P19;9;9;BIO-40-008;BIO-15;Povezuje potrebu za inzulinom s poremećajem hormonske regulacije.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P20;9;9;BIO-20-009;BIO-14;Prepoznaje hormon čija se koncentracija značajno razlikuje prema spolu.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P21;10;10;BIO-13-003;BIO-01;Povezuje bjelančevinu kože sa zaštitom od gubitka vode.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P22;10;10;BIO-27-004;BIO-19;Povezuje sazrijevanje spermija s dijelom muškog spolnog sustava.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P23;10;10;BIO-23-007;BIO-19;Povezuje rodnicu s njezinom ulogom u reproduktivnom sustavu.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P24;10;10;BIO-20-003;BIO-14;Prepoznaje označeni dio oka na shemi.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Potvrđeno
+BIO-2015-I-K1-P25;11;11;BIO-20-004;BIO-14;Reda prijenos impulsa kroz sastavnice refleksnoga luka. Ponuđeni odgovori motorički neuron nazivaju mehaničkim.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;1;Otvoreno
+BIO-2015-I-K1-P26;11;11;BIO-27-002;BIO-17;Identificira prikazani korak u prijenosu genetičke informacije.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P27;11;11;BIO-27-002;BIO-17;Iz kodona mRNA zaključuje o odgovarajućem slijedu DNA.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P28;11;11;BIO-30-003;BIO-21;Prepoznaje strukturnu kromosomsku promjenu opisanu u mejozi.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P29;12;12;BIO-32-003;BIO-22;Povezuje obilježje kljunaša s evolucijskim srodstvom sisavaca.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P30;12;12;BIO-34-001;BIO-22;Povezuje ranu izradu oruđa s odgovarajućim hominidom.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P31;12;12;BIO-32-003;BIO-22;Prepoznaje primjer atavizma u čovjeka.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P32;12;12;BIO-34-002;BIO-23;Iz karte i klimatskog konteksta prepoznaje obilježeni biom.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P33;13;13;BIO-14-001;BIO-01;Povezuje više populacija u šumi s razinom organizacije.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P34;13;13;BIO-43-005;BIO-24;Povezuje opisani proces s ciklusom pripadnog kemijskog elementa.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P35;13;13;BIO-43-003;BIO-24;Iz hranidbenog lanca određuje potrošača s najvećom biomasom.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P36;14;14;BIO-48-003;BIO-27;Iz pokusa s pastrvom tumači utjecaj temperature na razvoj zametka.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P37;15;15;BIO-40-006;BIO-07;Povezuje navedene metaboličke procese s pripadnim reakcijama.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P38;15;15;BIO-11-003;BIO-04;Razvrstava skupine organizama prema tipu stanice.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P39;16;16;BIO-15-001;BIO-05;Povezuje autotrofne protiste s pripadajućim obilježjima.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P40;16;16;BIO-15-001;BIO-05;Razvrstava biljne vrste prema prepoznatljivim svojstvima.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;2;Potvrđeno
+BIO-2015-I-K1-P41;17;17;BIO-15-001;BIO-05;Povezuje zaštićene vrste životinja s taksonomskim skupinama.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K1-P42;17;17;BIO-16-005;BIO-10;Povezuje biogene elemente i njihovu ulogu u ljudskom tijelu.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K1-P43;18;18;BIO-20-007;BIO-23;Povezuje vrste prilagodba s pripadajućim primjerima.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K1-P44;18;18;BIO-23-004;BIO-25;Razlikuje održivi razvoj, bioraznolikost i zaštitu prirode.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno

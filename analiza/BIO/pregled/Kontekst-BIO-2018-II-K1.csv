@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2018-II-K1-P1;4;4;BIO-20-007;BIO-22|BIO-23;Uspoređuje masu i visinu pingvina iz različitih zemljopisnih područja.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P2;4;4;BIO-28-003;BIO-18|BIO-19;Uspoređuje omjer površine i volumena kockastih stanica prema tablici.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P3;5;5;BIO-39-005;BIO-08;Iz krivulje aktivnosti očitava pH optimum promatranog proteina.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P4;5;5;BIO-11-002;BIO-02|BIO-03;Povezuje obradu bjelanjka s ponašanjem proteina u pjeni.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P5;6;6;BIO-20-003;BIO-14;S dijagrama refleksa čita smjer prijenosa živčanog signala.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P6;7;7;BIO-13-003;BIO-01;S mikroskopskog prereza lista prepoznaje tkivo prema njegovu položaju.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P7;7;7;BIO-20-001;BIO-14;Na prikazu probavila određuje proces u označenom odjeljku.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P8;8;8;BIO-18-005;BIO-13;Povezuje sastav znoja s površinskom obranom od bakterija.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P9;8;8;BIO-20-003;BIO-14;Na prikazu uha povezuje označeni dio s osjetilnom ulogom.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P10;8;8;BIO-11-002;BIO-02|BIO-03;Prepoznaje lipidnu osnovu sinteze spolnih hormona.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P11;9;9;BIO-29-005;BIO-20;Iz krvne grupe prvog djeteta zaključuje o genotipovima roditelja i vjerojatnosti za sljedeće.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P12;9;9;BIO-27-002;BIO-17;Duljinu odgovarajuće kodirajuće sekvence izvodi iz aminokiselina i stop kodona.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P13;9;9;BIO-18-005;BIO-13;Iz uzorka aglutinacije tumači krvnu grupu i Rh-faktor.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P14;9;9;BIO-29-006;BIO-20;Recesivni alel za daltonizam povezuje s odgovarajućim spolnim kromosomom.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P15;10;10;BIO-29-005;BIO-20;Raspored obilježja u rodoslovlju koristi za određivanje obrasca nasljeđivanja.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P16;11;11;BIO-12-002;BIO-18;U ranim stadijima embrija razlikuje nastanak većeg broja stanica od promjene ploidnosti.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P17;11;11;BIO-12-002;BIO-18;Prema broju kromosoma u prikazu razlikuje vrste staničnih dioba.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P18;12;12;BIO-12-002;BIO-18;U anafazi mitoze razdvojene kromatide računa kao zasebne kromosome.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P19;12;12;BIO-20-004;BIO-14;Razlikuje hormonsku regulaciju pubertetskih obilježja.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P20;12;12;BIO-12-002;BIO-18;Broj kromatida u određenoj fazi izvodi iz diploidnog broja pande.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P21;12;12;BIO-24-005;BIO-19;Prepoznaje haploidne stadije u ciklusima različitih biljnih vrsta.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P22;12;12;BIO-32-003;BIO-22;Analogiju prepoznaje prema sličnoj funkciji i različitom podrijetlu organa.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P23;13;13;BIO-32-005;BIO-22;Promjenu populacija mušica povezuje s odvojenim hranidbenim uvjetima.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P24;14;14;BIO-17-008;BIO-13;Tumači promjene gustoća parazitoidne ose i domaćinske kućne muhe.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P25;14;14;BIO-34-001;BIO-22;Fosilne anatomske značajke povezuje s etapama evolucije čovjeka.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P26;15;15;BIO-11-001;BIO-02|BIO-03;Na slici kloroplasta identificira označene membranske i unutarnje dijelove.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P27;15;15;BIO-39-005;BIO-08;Prepoznaje molekulu koja izravno sudjeluje u prihvatu energije svjetlosti.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P28;15;15;BIO-38-004;BIO-03;Smjer osmotskoga kretanja vode povezuje s razlikom koncentracija oko metilja.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P29;16;16;BIO-17-007;BIO-01;Unos bakterije u papučicu povezuje s fagocitozom i hranidbenom vakuolom.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P30;16;16;BIO-20-001;BIO-14;Na grafičkom prikazu probave razlikuje označene etape razgradnje hrane.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P31;16;16;BIO-11-002;BIO-02|BIO-03;Krajnje produkte hidrolize inzulina povezuje s proteinskom građom.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P32;17;17;BIO-39-005;BIO-08;Masne kiseline povezuje s metaboličkim putem nakon razgradnje lipida.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P33;17;17;BIO-15-004;BIO-12|BIO-15;Ubrzano disanje nakon stresa povezuje s promjenom acidobazne ravnoteže.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P34;17;17;BIO-20-001;BIO-14;Prepoznaje dio probavnoga sustava koji obrađuje apsorbirane štetne tvari.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P35;17;17;BIO-20-001;BIO-14;Usklađuje vrstu probavnog enzima sa želučanim pH.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P36;17;17;BIO-38-003;BIO-06;Među procesima odabire onaj koji gradi složenije molekule.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;1;Potvrđeno
+BIO-2018-II-K1-P37;18;18;BIO-43-005;BIO-24;Pripremu akvarija povezuje s uspostavljanjem bioloških pretvorbi dušika.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P38;18;18;BIO-20-001;BIO-14;Prema građi nefrona povezuje označeno mjesto s pripadnim procesom.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P39;18;18;BIO-18-005;BIO-13;Odabire krvne grupe koje su kompatibilne s primateljem grupe B.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P40;19;19;BIO-43-003;BIO-24;Prema shemi provjerava odnos između članova prikazanog hranidbenog lanca.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P41;20;20;BIO-17-008;BIO-13;Iz vremenskih krivulja brojnosti dviju životinja prepoznaje međudjelovanje.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P42;21;21;BIO-43-002;BIO-24;Prati raspoloživu energiju od Sunčeva zračenja do različitih potrošača.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P43;22;22;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Razvijenost biljnog korijena povezuje s mjerljivim uvjetima staništa.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P44;23;23;BIO-43-003;BIO-24;Određuje međuovisnost vrsta prema strelicama u izoliranoj hranidbenoj mreži.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P45;23;23;BIO-20-006;BIO-22|BIO-23;Uvođenje crvenouhe kornjače povezuje s promjenama autohtone zajednice.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P46;24;24;BIO-20-002;BIO-14;Podražaj i obilježje gibanja biljnog organa koriste se za razlikovanje nastija.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P47;24;24;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Prikazanu građu i položaj puči povezuje s vlažnošću staništa.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P48;25;25;BIO-20-007;BIO-22|BIO-23;Tumači prilagodbu Weddellova tuljana antarktičkom staništu i uranjanju.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P49;25;25;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Zalihe kisika preko mioglobina povezuje s načinom života kralježnjaka.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K1-P50;25;25;BIO-12-003;BIO-05;Uspoređuje obrasce genetskih biljega u određivanju pripadnosti novorođenčeta.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno

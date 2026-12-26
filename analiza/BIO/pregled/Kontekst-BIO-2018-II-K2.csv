@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2018-II-K2-P51.1;4;4;BIO-24-001;BIO-19;Prepoznaje proces nastanka stanice označene na prikazu ranog razvoja.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P51.2;4;4;BIO-28-002;BIO-18|BIO-19;Razlikuje jednak nasljedni sadržaj i različitu aktivnost gena tijekom diferencijacije.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P52.1;5;5;BIO-20-003;BIO-14;Repolariziranu stanicu razlikuje prema raspodjeli iona s prikaza.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P52.2;5;5;BIO-20-001;BIO-14;Rad srčanog provodnog sustava povezuje sa stezanjem mišića u pripadnom dijelu srca.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P53.1;6;6;BIO-39-005;BIO-08;Održivost ploda nakon branja uspoređuje prema metaboličkim pokazateljima.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P53.2;6;6;BIO-39-005;BIO-08;Promjenu nutritivne vrijednosti povezuje s potrošnjom organskih zaliha ploda.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P54.1;7;7;BIO-11-002;BIO-02|BIO-03;Pohranu energije povezuje s kemijskim vezama ugljikovodika.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P54.2;7;7;BIO-22-002;BIO-25;Potrošnju naftnih derivata povezuje s emisijama i efektom staklenika.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P55.1;9;9;BIO-24-006;BIO-18;Na dijagramu identificira fazu rekombinacije homolognih kromosoma.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P55.2;9;9;BIO-24-006;BIO-18;Razdvajanje homologa i kromatida povezuje s raznolikošću nastalih gameta.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P55.3;9;9;BIO-12-002;BIO-18;Haploidnost gameta i stanje kromosoma povezuje s ponovnom uspostavom diploidnosti.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P56.1;10;10;BIO-47-003;BIO-27;Iz tablice pokusa očitava uvjete koji odgovaraju zadanom gubitku vode.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P56.2;10;10;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Utjecaj vjetra objašnjava promjenom mikroklime oko lista i transpiracije.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P56.3;10;10;BIO-46-004;BIO-26;Promjenu kontrolirane vlažnosti povezuje s usporedivošću rezultata pokusa.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P57.1;11;11;BIO-43-005;BIO-24;Učinak mahunarke na prinos kukuruza povezuje s dušikom u tlu.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P57.2;11;11;BIO-22-002;BIO-25;Rotaciju pšenice i drugih usjeva povezuje s promijenjenim uvjetima uzgoja.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P57.3;11;11;BIO-43-005;BIO-24;Zelenu gnojidbu povezuje s povratom organske tvari i hranjiva u tlo.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P58.1;12;12;BIO-20-002;BIO-14;Položaj kloroplasta sa slike povezuje sa svjetlosnim podražajem.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P58.2;12;12;BIO-35-002;BIO-23;Orijentaciju kloroplasta povezuje s količinom primljene svjetlosti i zaštitom stanice.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P58.3;12;12;BIO-39-005;BIO-08;Promjenu orijentacije kloroplasta povezuje s regulacijom fotosinteze.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P59.1;13;13;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Položaj trupa krokodila povezuje s građom udova i kopnenim gibanjem.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P59.2;13;13;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Bočno spljošten rep povezuje s potiskivanjem vode pri plivanju.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P59.3;13;13;BIO-20-008;BIO-22|BIO-23;Kretanje krokodila na velikim udaljenostima povezuje s uvjetima morskog okoliša.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P60.1;14;14;BIO-46-003;BIO-26;Identificira uvjet koji je namjerno mijenjan u pokusu s tijestom.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P60.2;14;14;BIO-39-005;BIO-08;Promjenu tijesta povezuje s oslobađanjem plinovitog produkta metabolizma kvasca.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P60.3;14;14;BIO-48-003;BIO-27;Iz rezultata izdvaja raspon s izraženim metabolizmom kvasca.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P61.1;15;15;BIO-20-001;BIO-14;Očitava stezanje srčanih odjeljaka tijekom prikazane faze ciklusa.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P61.2;15;15;BIO-20-001;BIO-14;Iz prikazanog toka krvi određuje prema kojim su žilama otvoreni zalisci.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P61.3;15;15;BIO-12-006;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Smjer izlaska krvi pod visokim tlakom povezuje s odgovarajućom srčanom komorom.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P61.4;15;15;BIO-20-001;BIO-14;Na prikazu žile određuje stupanj zasićenja krvi plinovima.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Potvrđeno
+BIO-2018-II-K2-P62.1;16;16;BIO-11-002;BIO-02|BIO-03;Ključ povezuje hitin gljivične stijenke i vanjskog skeleta životinje. Formulacija nespretno dovodi zajedničku tvar u vezu sa staničnom stijenkom kod obiju skupina.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;2;Otvoreno
+BIO-2018-II-K2-P62.2;16;16;BIO-19-001;BIO-13;Pojavu gljive na kukuruzu povezuje s posljedicama za prehranu životinja.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P62.3;16;16;BIO-19-006;BIO-14;Promjenu brojnosti gljiva razmatra prema uvjetima navedenim u zadatku.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P62.4;16;16;BIO-24-002;BIO-19;Uklanjanje mladih plodišta povezuje s mogućnošću širenja spora.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P63.1;17;17;BIO-29-006;BIO-20;Fenotip ženke povezuje s genotipom spolno vezane boje perja.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P63.2;17;17;BIO-29-006;BIO-20;Iz heterozigotnog stanja pijevca određuje njegove moguće gamete.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P63.3;17;17;BIO-29-006;BIO-20;Računa vjerojatnost određene boje među muškim potomcima.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P63.4;17;17;BIO-29-006;BIO-20;Iz zadane kombinacije roditelja izvodi mogućnost crvenog perja ženki.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P64.1;18;18;BIO-32-003;BIO-22;Prikazani prijelazni oblik povezuje s dvjema skupinama kralježnjaka.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P64.2;18;18;BIO-15-001;BIO-05;Na slici razlikuje obilježja dviju skupina prijelaznog oblika.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P64.3;18;18;BIO-32-003;BIO-22;Izraz živi fosil povezuje sa zadržavanjem starih morfoloških obilježja.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P64.4;18;18;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Građu peraja povezuje s kretanjem po plićaku.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P65.1;19;19;BIO-38-004;BIO-03;Odsutnost promjene jajeta tumači u kontekstu očuvane ljuske i osmotskih uvjeta.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P65.2;19;19;BIO-11-001;BIO-02|BIO-03;Djelomično. Sastav zaštitne strukture jajeta povezuje s učinkom kiseline.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P65.3;19;19;BIO-19-006;BIO-14;Rezultat pokusa s ljuskom koristi za objašnjenje zakiseljavanja i školjkaša.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P65.4;19;19;BIO-43-005;BIO-24;Povezuje zakiseljavanje i staklenički učinak s istim čimbenikom ciklusa ugljika.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P66.1;20;20;BIO-34-003;BIO-23;Širinu rasprostranjenosti komaraca povezuje s okolišnim tolerancijama.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P66.2;20;20;BIO-35-003;BIO-23;Klimatske promjene povezuje s promjenom gustoće populacija.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P66.3;20;20;BIO-36-001;BIO-23|BIO-25;Procjenjuje ekološke posljedice unošenja strane vrste ribe u kontekstu kontrole komaraca.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno
+BIO-2018-II-K2-P66.4;21;21;BIO-19-002;BIO-13;Čita shematski prikaz epidemiološkog istraživanja odnosa endosimbionta i vektora bolesti.;5e0b5f6f4297f3ec3bb33b3f0a195a044f2e3bb8917ff3af00b8f68d8a77adfd;3;Potvrđeno

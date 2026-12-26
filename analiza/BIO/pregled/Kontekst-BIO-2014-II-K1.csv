@@ -1,0 +1,45 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2014-II-K1-P1;4;4;BIO-14-004;BIO-05;Iz staničnih obilježja prepoznaje carstvo organizma.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P2;4;4;BIO-27-002;BIO-17;Primjenjuje pravilo komplementarnosti pri transkripciji.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P3;4;4;BIO-11-002;BIO-02;Povezuje vrstu biomolekule s nastankom spolnih hormona.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P4;4;4;BIO-11-001;BIO-02;Povezuje organel sa stvaranjem sekrecijskih mjehurića.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P5;5;5;BIO-15-001;BIO-05;Prepoznaje organizam prema prisutnosti klorofila.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P6;5;5;BIO-11-001;BIO-02;Povezuje stanični organel sa staničnom razgradnjom ili metabolizmom.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P7;5;5;BIO-40-006;BIO-07;Prepoznaje kataboličku reakciju među ponuđenim procesima.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P8;5;5;BIO-39-005;BIO-08;Povezuje kloroplast s pripadajućom fotosintetskom reakcijom.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P9;5;5;BIO-12-002;BIO-18;Razlikuje mejotičke faze prema ploidnosti stanice.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P10;6;6;BIO-18-005;BIO-13;Povezuje cijepljenje sa stvaranjem aktivne imunosti.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P11;6;6;BIO-27-007;BIO-04;Razlikuje prirodne oblike genske razmjene u bakterija.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P12;6;6;BIO-15-001;BIO-05;Povezuje rodoplaste sa skupinom kojoj alga pripada.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P13;6;6;BIO-45-004;BIO-26;Povezuje povijesno otkriće antibiotskog djelovanja plijesni sa znanstvenikom.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P14;6;6;BIO-24-001;BIO-19;Povezuje nastavak rasta odlomljene grančice s vegetativnim razmnožavanjem.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P15;7;7;BIO-12-004;BIO-11;Reda skupine životinja prema složenosti krvožilnog sustava.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P16;7;7;BIO-12-004;BIO-11;Prati protok krvi iz maloga optoka prema srcu.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P17;7;7;BIO-12-004;BIO-10;Povezuje žlijezdu i izlučevinu s neutralizacijom kiselog sadržaja.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P18;7;7;BIO-17-011;BIO-15;Povezuje hladnoću s termoregulacijskim odgovorom čovjeka.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P19;8;8;BIO-17-011;BIO-12;Povezuje označeni dio bubrega s njegovom funkcijom.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P20;8;8;BIO-17-011;BIO-12;Povezuje nastanak ureje s prethodnom metaboličkom pretvorbom.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P21;8;8;BIO-20-009;BIO-14;Povezuje upravljački hormon s izlučivanjem štitnjače.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P22;9;9;BIO-23-007;BIO-19;Povezuje regulacijske hormone sa spermatogenezom.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P23;9;9;BIO-25-006;BIO-19;Povezuje kontracepcijsku metodu sa zaštitom od spolnih infekcija.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P24;9;9;BIO-40-006;BIO-07;Prepoznaje metabolički proces u kojem se kisik troši kao reaktant.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P25;9;9;BIO-20-004;BIO-14;Prepoznaje označenu sinaptičku strukturu.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P26;10;10;BIO-29-005;BIO-20;Iz zadanih ABO krvnih grupa roditelja izvodi moguće skupine potomstva.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P27;10;10;BIO-29-005;BIO-20;Primjenjuje Mendelovo nasljeđivanje na prikazano križanje graška.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P28;10;10;BIO-24-001;BIO-19;Razlikuje spolno razmnožavanje u uzgoju biljaka.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P29;10;10;BIO-32-002;BIO-22;Tumači svojstvo pokusa koji modelira kemijsku evoluciju.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P30;10;10;BIO-32-005;BIO-22;Povezuje nasljedne osobine plijena s razlikama u preživljavanju.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P31;11;11;BIO-32-003;BIO-22;Razlikuje usporedbe koje čine odgovarajući evolucijski dokaz.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P32;11;11;BIO-12-005;BIO-16;Povezuje obilježje prikazane lisice s izvornim staništem.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P33;11;11;BIO-34-002;BIO-23;Razlikuje biotički od abiotičkoga čimbenika u okolišu.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P34;12;12;BIO-43-002;BIO-24;Prepoznaje funkcionalnu skupinu koja razgrađuje mrtvu organsku tvar.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P35;12;12;BIO-43-003;BIO-24;Iz prikazanog lanca određuje razinu potrošača.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P36;13;13;BIO-43-005;BIO-24;Razlikuje procese koji pripadaju kruženju ugljika.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P37;14;14;BIO-47-002;BIO-26;Povezuje biološke istraživačke metode s područjima njihove primjene.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P38;14;14;BIO-15-001;BIO-05;Razvrstava autotrofne vrste u pripadajuće skupine.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P39;15;15;BIO-15-001;BIO-05;Povezuje obilježja građe stanice s predstavnicima protista.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P40;15;15;BIO-15-001;BIO-05;Prepoznaje pripadnost ploda prema morfologiji i predstavniku.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P41;16;16;BIO-15-001;BIO-05;Povezuje karakteristične tjelesne privjeske sa skupinama beskralježnjaka.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;1;Potvrđeno
+BIO-2014-II-K1-P42;16;16;BIO-12-004;BIO-11;Povezuje dijelove dišnoga sustava s njihovim ulogama.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K1-P43;17;17;BIO-32-004;BIO-22;Povezuje evolucijske čimbenike s njihovim učincima.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K1-P44;17;17;BIO-12-005;BIO-09;Povezuje biljne vrste s obilježjima suhih, vlažnih i umjerenih staništa.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno

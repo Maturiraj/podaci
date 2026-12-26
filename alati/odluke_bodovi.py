@@ -53,6 +53,7 @@ def generate():
             index[sub['Podzadatak']]=index[sub['Roditeljska čestica']]
     math={r['ID roka']:r for r in rows(dest/'MAT/Rokovi.csv')}
     inspected={
+        'BIO-2018-I-K2-P55.2':('c2b54937','55.2. Kako se naziva i kojim je brojem','','','Bod priznat svima. Podzadatak nije bio u skladu s tadašnjim katalogom. Ne izvoditi vezu s današnjim ishodom iz odluke.'),
         'GEO-2012-I-K1-P28.4':('fb163505','pridružite mora','GEO-14-013','GEO-09','Dijelovi svjetskoga mora. Četvrta luka zasebna je čestica.'),
         'MAT-A-2023-I-20':('cadb0a75','volumen tijela koje nastaje rotacijom','MAT-A-13-010','MAT-A P11','Rotacijom nastaje valjak. Ponuđene jedinice označuju površinu, a traži se volumen.'),
         'MAT-B-2025-I-27':('a1fc8faa','upisana je kružnica','MAT-B-10-008','MAT-B P13','Podatci su geometrijski nemogući. Površina trokuta manja je od površine kruga koji bi trebao sadržavati.'),
@@ -88,9 +89,15 @@ def generate():
                 prefix,phrase,outcome,chapter,note=inspected[code]
                 book=math[row['ID roka']] if 'ID roka' in row else row
                 digest=book.get('SHA-256',book.get('SHA256'))
-                plan=outcome.rsplit('-',2)[0]
-                requirement,=[x for x in rows(dest/'Skripte'/(plan+'.csv')) if x['ID']==outcome]
-                assert chapter in requirement['Poglavlja']
+                if outcome:
+                    plan=outcome.rsplit('-',2)[0]
+                    requirement,=[x for x in rows(dest/'Skripte'/(plan+'.csv')) if x['ID']==outcome]
+                    assert chapter in requirement['Poglavlja']
+                else:
+                    assert not chapter and code=='BIO-2018-I-K2-P55.2' and comment.startswith('Bod svima')
+                    with fitz.open(file) as decision:
+                        text=' '.join(decision[0].get_text().split())
+                        assert '55.2. svim pristupnicima' in text and '55.2. nije u skladu' in text
                 page=int(row['PDF stranica'])
                 path=root.parent/'izvori-skripti'/'objekti'/digest[:2]/digest
                 assert digest.startswith(prefix) and hashlib.sha256(path.read_bytes()).hexdigest()==digest

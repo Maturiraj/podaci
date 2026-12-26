@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2016-II-K2-P51.1;4;4;BIO-40-004;BIO-15;Tablica uspoređuje unos kisika po kilogramu tjelesne mase triju sisavaca.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P51.2;4;4;BIO-40-004;BIO-15;Službeni ključ za jesenski rok kao kriterij koristi gubitak topline prema omjeru površine i obujma. Gotovo isti zadatak u ljetnom roku koristi drugi kriterij i daje suprotan odabir. Tablica ne daje granicu podnošenja hladnoće.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Otvoreno
+BIO-2016-II-K2-P52.1;5;5;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Pokrov gujavice povezuje s vlažnim uvjetima njezina staništa.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P52.2;5;5;BIO-50-002;BIO-28;Djelovanje gujavica na tlo povezuje s koristi u vrtlarstvu.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P53.1;5;5;BIO-29-005;BIO-20;Iz jedinstvenog međufenotipa prve generacije izvodi njezin genotip.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P53.2;5;5;BIO-29-005;BIO-20;Različite fenotipove potomaka povezuje s omjerima genotipova pri križanju.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P54.1;6;6;BIO-26-006;BIO-18;Iz prikazanog ponašanja kromosoma izvodi vrstu diobe.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P54.2;6;6;BIO-46-004;BIO-26;Razlikuje kontrolu i izloženi uzorak u predlošku genetičkog pokusa.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P55.1;7;7;BIO-26-006;BIO-18;Na prikazu prepoznaje anafazu prema odvajanju nasljednog materijala.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P55.2;7;7;BIO-11-004;BIO-04;Opisuje morfologiju kromosoma u označenoj fazi.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P55.3;7;7;BIO-12-002;BIO-18;Za faze diobe razlikuje broj kromosoma i broj molekula DNA.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P56.1;8;8;BIO-24-001;BIO-19;Postupak vegetativnog razmnožavanja povezuje s uzgojem voćke.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P56.2;8;8;BIO-13-003;BIO-01;Zadebljanje debla povezuje s djelovanjem postraničnog meristema.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P56.3;8;8;BIO-25-002;BIO-19;U cijepljenoj biljci razlikuje nasljedni doprinos podloge i plemke.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P57.1;8;8;BIO-20-001;BIO-14;Sastav limfe uspoređuje sa staničnim sastavom krvi.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P57.2;8;8;BIO-16-004;BIO-23;Odziv broja krvnih stanica povezuje s uvjetima koji utječu na opskrbu kisikom.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P57.3;8;8;BIO-18-005;BIO-13;U krvnoj grupi A Rh pozitivnoj određuje površinske antigene eritrocita.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P58.1;9;9;BIO-22-002;BIO-25;Razlikuje prijenos spojeva odgovornog elementa u kisele oborine.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P58.2;9;9;BIO-22-002;BIO-25;Promjenu krovne vegetacije povezuje s lokalnim unosom hranjiva.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P58.3;9;9;BIO-19-006;BIO-14;Razlike zakiseljavanja jezera tumači prema okolišnim uvjetima.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P59.1;10;10;BIO-43-007;BIO-25;Uspoređuje ekološki otisak dviju država u zadanom trenutku.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P59.2;11;11;BIO-43-007;BIO-25;Traži ljudsku promjenu koja je zajednički utjecala na porast otiska.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P59.3;11;11;BIO-48-003;BIO-27;Iz vremenskih krivulja uspoređuje smjer promjena kapaciteta obaju okoliša.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P60.1;11;11;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Opisano obilježje ptica funkcionalno povezuje s letenjem.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P60.2;11;11;BIO-39-004;BIO-01;Let guske iznad visokih planina povezuje s dopremom kisika.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P60.3;11;11;BIO-41-005;BIO-23;Način letenja grabljivica povezuje s ekonomičnim korištenjem energije.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P61.1;12;12;BIO-13-003;BIO-01;Na prikazu cvijeta identificira tvorbu koja štiti pup.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P61.2;12;12;BIO-24-005;BIO-19;Označenu tvorbu cvijeta povezuje s ulogom u životnom ciklusu.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P61.3;12;12;BIO-13-003;BIO-01;Prirast mase tuljana povezuje s akumulacijom određenoga tkiva.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
+BIO-2016-II-K2-P61.4;12;12;BIO-20-001;BIO-14;Pri duljem ronjenju predviđa raspodjelu ugljikova dioksida među tkivima.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P62.1;13;13;BIO-39-005;BIO-08;Plin u balonu povezuje s metaboličkim produktom kvasca.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P62.2;13;13;BIO-24-001;BIO-19;Prepoznaje uobičajeno nespolno razmnožavanje kvasaca u povoljnim uvjetima.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P62.3;13;13;BIO-39-005;BIO-08;Zaustavljanje punjenja balona tumači ograničenjem metaboličkog procesa.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P62.4;13;13;BIO-46-004;BIO-26;Ulogu tople vode razmatra kao zajednički uvjet obaju uzoraka.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P63.1;14;14;BIO-24-005;BIO-19;Razvrstava razvojni ciklus hrastova gubara prema tipu preobrazbe.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P63.2;14;14;BIO-24-002;BIO-19;Mjeru uklanjanja određuje prema sezoni prisutnosti razvojne faze na kori.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P63.3;14;14;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Način širenja gusjenica povezuje s građom koja pogoduje prijenosu vjetrom.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P63.4;14;14;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Na prikazu prepoznaje vanjsku prilagodbu koja smanjuje rizik od predatora.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P64.1;15;15;BIO-20-007;BIO-22|BIO-23;Današnji areal planinske vjeverice povezuje s promijenjenim okolišnim zahtjevima.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P64.2;15;15;BIO-32-005;BIO-22;Promjenu raspodjele dviju vjeverica tumači učincima odabira.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P64.3;16;16;BIO-12-003;BIO-05;Usporedbu uzoraka DNA povezuje s utvrđivanjem genske raznolikosti.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P64.4;16;16;BIO-48-003;BIO-27;Tumači što usporedba genetskih obilježja može pokazati o različitosti jedinki.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P65.1;17;17;BIO-19-006;BIO-14;Promjenu boje prekrivene trave povezuje sa svjetlosnim uvjetima.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P65.2;17;17;BIO-17-003;BIO-03;Promjenu boje tumači promjenom fotosintetskih staničnih struktura i pigmenata.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P65.3;17;17;BIO-39-005;BIO-08;Zelenu boju biljke povezuje s pigmentom fotosinteze.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P65.4;17;17;BIO-16-005;BIO-10;Nedostatak mineralnog kationa povezuje sa sintezom klorofila.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P66.1;18;18;BIO-20-004;BIO-14;Na prikazu prepoznaje žlijezdu povezanu s otpuštanjem ADH.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P66.2;18;18;BIO-20-004;BIO-14;ADH povezuje s očuvanjem vode u organizmu.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P66.3;18;18;BIO-16-003;BIO-03;Unos soli povezuje s promjenom osmotske koncentracije krvne plazme.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
+BIO-2016-II-K2-P66.4;19;19;BIO-20-001;BIO-14;Nakon slanoga obroka tumači regulirani prijenos vode u označenom organu.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;2;Potvrđeno
