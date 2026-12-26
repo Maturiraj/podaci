@@ -1,0 +1,44 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2016-I-1;4;4;MAT-B-09-001;MAT-B P01;Provjerava se prirodnost brojeva zadanih u različitim zapisima.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-2;4;4;MAT-B-09-001|MAT-B-09-006;MAT-B P01;Provjerava se pripadnost ponuđenih brojeva otvorenom intervalu.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-3;4;4;MAT-B-09-006;MAT-B P01;Uspoređuju se ponuđeni intervali prema pripadnosti dviju zadanih točaka.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-4;5;5;MAT-B-09-001;MAT-B P01;Razlomački dio broja vrednuje se i zaokružuje na zadane decimale.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-5;5;5;MAT-B-09-007;MAT-B P02;Iz snižene cijene i postotnog faktora smanjenja izvodi se početna cijena.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-6;5;5;MAT-B-09-007;MAT-B P02;Brzine se pretvaraju u jednake jedinice pa dijele radi omjera.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-7;6;6;MAT-B-09-001;MAT-B P01;Računaju se razlomačke i decimalne vrijednosti uz redoslijed operacija.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-8;6;6;MAT-B-09-005;MAT-B P04;Jednakost s razlomcima preuređuje se radi izdvajanja nepoznate veličine.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-9;7;7;MAT-B-09-002|MAT-B-09-005;MAT-B P03|MAT-B P04;Dijeljenje monoma sređuje se pravilima za eksponente.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-10;7;7;MAT-B-09-005;MAT-B P04;Razvijaju se razlika kvadrata i drugi kvadrat te reduciraju slični članovi.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-11;8;8;MAT-B-10-014;MAT-B P14;Djelomično. Prepoznaje se ravninski lik koji je pobočka pravilne piramide, kao priprema za oplošje.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-12;8;8;MAT-B-10-003;MAT-B P09;Tjeme parabole očitava se s koordinatne skice.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-13;9;9;MAT-B-10-002|MAT-B-09-007;MAT-B P08|MAT-B P02;Stalni trošak i prihod po proizvodu prevode se u linearnu ovisnost.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-14;9;9;MAT-B-10-012|MAT-B-09-007;MAT-B P12|MAT-B P02;Djelomično. Omjer stranica i dijagonala određuju visinu ekrana Pitagorinim poučkom.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-15;9;9;MAT-B-10-013|MAT-B-10-012;MAT-B P12;Kutovi i duljine sa skice određuju traženu stranicu u trokutu unutar paralelograma.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-16;10;10;MAT-B-09-007|MAT-B-10-001;MAT-B P02|MAT-B P08;Nacrtani pravci uspoređuju se s jednadžbama ponuđenih linearnih sustava.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-17;11;11;MAT-B-09-001;MAT-B P01;Računa se zadani brojevni izraz s decimalnim vrijednostima.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-18;11;11;MAT-B-09-007;MAT-B P02;Zadani postotak primjenjuje se kao udio u osnovici.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-19;11;11;MAT-B-09-005;MAT-B P04;Algebarski se razlomci svode na zajednički nazivnik i oduzimaju.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-20;11;11;MAT-B-09-007;MAT-B P02;Linearna se jednadžba sređuje i rješava uklanjanjem nazivnika.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-21;12;12;MAT-B-10-015;MAT-B P16;Iz početnih rezultata i zadanog ciljnog prosjeka određuje se sljedeći rezultat.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-22;12;12;MAT-B-09-007;MAT-B P02;Količine u receptu skaliraju se, a iz dviju kupnji određuju se cijene.;;;Skupina
+MAT-B-2016-I-22.1;12;12;MAT-B-09-007;MAT-B P02;Količine obiju namirnica skaliraju se prema novom broju osoba.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-22.2;12;12;MAT-B-09-007;MAT-B P02;Dvije kupnje daju linearni sustav za cijene dviju vrsta voća.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-23;13;13;MAT-B-10-001|MAT-B-10-011|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Iz linearnoga pravila crta se pravac i računa nultočka.;;;Skupina
+MAT-B-2016-I-23.1;13;13;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Iz pravila linearne funkcije određuju se točke za crtanje pravca. Ključ je grafički.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-23.2;13;13;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Nultočka linearnog pravila određuje se uvjetom da vrijednost bude nula.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-24;14;14;MAT-B-09-009|MAT-B-09-008;MAT-B P06|MAT-B P05;Rješavaju se jednadžba s umnoškom i linearna nejednadžba.;;;Skupina
+MAT-B-2016-I-24.1;14;14;MAT-B-09-009;MAT-B P06;Jednadžba s umnoškom sređuje se i određuju se svi dopušteni korijeni.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-24.2;14;14;MAT-B-09-008;MAT-B P05;Članovi s nepoznanicom grupiraju se radi rješavanja linearne nejednadžbe.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-25;14;14;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Vrednuje se eksponencijalni izraz i rješava eksponencijalna jednadžba.;;;Skupina
+MAT-B-2016-I-25.1;14;14;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Eksponencijalno se pravilo vrednuje za zadani argument, bez modeliranja.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-25.2;14;14;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Eksponencijalna se jednadžba rješava svođenjem potencija na bazu deset i izjednačavanjem eksponenata.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-26;15;15;MAT-B-09-007;MAT-B P02;Podatci o cisterni služe računima trajanja prijevoza i mase napunjene cisterne.;;;Skupina
+MAT-B-2016-I-26.1;15;15;MAT-B-09-007;MAT-B P02;Vrijeme prijevoza računa se obrnutom proporcionalnošću broju cisterna.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-26.2;15;15;MAT-B-09-007;MAT-B P02;Masa goriva dobiva se iz napunjenosti i mase po jedinici volumena te se dodaje prazna masa.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-27;15;15;MAT-B-10-010;MAT-B P11;Iz geometrijskih podataka odvojeno se računaju kut i udaljenost.;;;Skupina
+MAT-B-2016-I-27.1;15;15;;;Kut se određuje odnosima u jednakokračnom trokutu na skici. Zadatak nema izravan ishod u katalogu.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Povijesna iznimka
+MAT-B-2016-I-27.2;15;15;MAT-B-10-010;MAT-B P11;Djelomično. Udaljenost se određuje iz koordinatnih razlika kao duljina spojnice.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-28;16;17;MAT-B-10-015|MAT-B-10-014;MAT-B P16|MAT-B P14;Grafovi temperature i oborina koriste se za očitanja, usporedbu i izračun volumena vode.;;;Skupina
+MAT-B-2016-I-28.1;16;16;MAT-B-10-015;MAT-B P16;Iz temperaturne serije očitavaju se mjeseci s traženom vrijednošću.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-28.2;16;16;MAT-B-10-015;MAT-B P16;Dva uvjeta istodobno se provjeravaju na serijama temperature i padalina.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno
+MAT-B-2016-I-28.3;17;17;MAT-B-10-014|MAT-B-10-015;MAT-B P14|MAT-B P16;Iz očitane visine oborina i mjera prihvatne površine određuje se volumen vode.;4f1659dee7eccb7fbfa14eb6505464eba2bd6221ebac8d9e908fa40062363f99;1;Potvrđeno

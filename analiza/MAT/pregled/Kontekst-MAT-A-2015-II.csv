@@ -1,0 +1,59 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-A-2015-II-1;4;4;MAT-A-11-001;MAT-A P01;Ponuđene brojčane nejednakosti provjeravaju se svođenjem vrijednosti na usporedivi oblik.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-2;4;4;MAT-A-11-007;MAT-A P03;Formula se preuređuje radi izdvajanja tražene veličine.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-3;5;5;MAT-A-13-010|MAT-A-11-009;MAT-A P11|MAT-A P04;Promjer se prevodi u polumjer i volumen kugle pa se koristi zadana gustoća.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-4;5;5;MAT-A-11-012;MAT-A P04|MAT-A P07;Zbroj korijena povezuje se s koeficijentima i određuje se nepoznati vodeći član.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-5;5;5;MAT-A-11-001;MAT-A P01;Ponuđeni cijeli izrazi uspoređuju se prema ostatku pri dijeljenju zadanom broju.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-6;6;6;MAT-A-12-008;MAT-A P09;Iz položaja ili trigonometrijskoga uvjeta određuje se točka na brojevnoj kružnici.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-7;6;6;MAT-A-11-009;MAT-A P04;Dva razmjera cijena povezuju cijenu tehničke olovke s cijenom markera.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-8;6;6;MAT-A-13-005;MAT-A P12;Kut se računa iz skalarnog umnoška i modula dvaju vektora.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-9;7;7;MAT-A-13-003;MAT-A P13;Polumjeri i dvije tangente sa skice određuju označeni kut.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-10;7;7;MAT-A-12-004;MAT-A P06;Parnost se provjerava prema domeni i vrijednostima za suprotne argumente.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-11;8;8;MAT-A-12-004;MAT-A P06;Iz pravila zadane funkcije određuje se skup mogućih vrijednosti.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-12;8;8;MAT-A-11-005|MAT-A-11-010|MAT-A-11-008;MAT-A P02|MAT-A P04|MAT-A P01;Na mjestu znaka nejednakosti PDF prikazuje dvostruki prim. Službeni list ima označen odgovor, ali se precizan operator iz knjižice ne može potvrditi.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Otvoreno
+MAT-A-2015-II-13;8;8;;;Asimptota i pripadna točka daju jednadžbu hiperbole. Hiperbola nije obuhvaćena ishodima kataloga.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Povijesna iznimka
+MAT-A-2015-II-14;9;9;MAT-A-13-002;MAT-A N1;Paralelne presječnice određuju slične trokute i omjere površina dijelova.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-15;9;9;MAT-A-11-009;MAT-A P04;Dva uzastopna postotna udjela povezuju početnu količinu mlijeka i količinu mliječne masti.;d9eb49fd8a02e270ad107cbc6f672fe84e3a208e6c62e62bd960d59eb8ae9309;1;Potvrđeno
+MAT-A-2015-II-16;10;10;MAT-A-11-001|MAT-A-11-005;MAT-A P01|MAT-A P02;Brojevni se izraz vrednuje i zaokružuje na zadani broj decimala.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-17;10;10;MAT-A-11-011;MAT-A P04|MAT-A P07;Iz zadane nepotpune kvadratne jednadžbe računaju se dopušteni korijeni.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-18;10;10;MAT-A-11-009;MAT-A P04;Omjeri bombona u posudama povezuju njihove udjele i broj bombona.;;;Skupina
+MAT-A-2015-II-18.1;10;10;MAT-A-11-009;MAT-A P04;Dva udjela broja bombona zbrajaju se u odnosu na cijelu količinu.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-18.2;10;10;MAT-A-11-009;MAT-A P04;Iz poznatog odnosa udjela i ukupnog broja izvodi se količina u jednoj posudi.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-19;11;11;MAT-A-11-010|MAT-A-11-011|MAT-A-11-008;MAT-A P04|MAT-A P07|MAT-A P01;Rješenja linearne i kvadratne nejednadžbe određuju se zasebno.;;;Skupina
+MAT-A-2015-II-19.1;11;11;MAT-A-11-010;MAT-A P04;Linearna se nejednadžba s razlomcima sređuje uklanjanjem nazivnika.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-19.2;11;11;MAT-A-11-011|MAT-A-11-008;MAT-A P04|MAT-A P07|MAT-A P01;Nultočke i orijentacija kvadratnog izraza određuju intervale rješenja.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-20;11;11;MAT-A-11-002|MAT-A-11-003;MAT-A P05|MAT-A P01;Određuju se standardni oblik kompleksnog kvocijenta i primjer kubnog korijena.;;;Skupina
+MAT-A-2015-II-20.1;11;11;MAT-A-11-002;MAT-A P05;Kompleksni razlomak preračunava se na standardni oblik s realnim i imaginarnim dijelom.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-20.2;11;11;MAT-A-11-002|MAT-A-11-003;MAT-A P05|MAT-A P01;Traži se primjer kompleksnoga kubnog korijena, što se može provjeriti modulom i argumentom.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-21;12;12;MAT-A-11-006|MAT-A-11-007;MAT-A P02|MAT-A P03;Pravila potenciranja primjenjuju se uz korijene, a faktorizacija uz algebarske razlomke.;;;Skupina
+MAT-A-2015-II-21.1;12;12;MAT-A-11-006;MAT-A P02;Potencije i korijeni prevode se u jedan eksponent zadane pozitivne baze.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-21.2;12;12;MAT-A-11-007;MAT-A P03;Dijeljenje razlomaka pretvara se u množenje recipročnim razlomkom pa se krate faktori.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-22;12;12;MAT-A-13-008;MAT-A P09;Iz zasebnih skica određuju se tražena dužina i kut.;;;Skupina
+MAT-A-2015-II-22.1;12;12;MAT-A-13-008;MAT-A P09;Djelomično. Na skici se pravokutni trokuti koriste za izračun nedostajuće dužine.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-22.2;12;12;MAT-A-13-008;MAT-A P09;Podatci sa skice određuju omjer stranica za račun kuta pravokutnog trokuta.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-23;13;13;MAT-A-13-013|MAT-A-11-006|MAT-A-12-012|MAT-A-12-013;MAT-A P15|MAT-A P02|MAT-A P14;Binomni razvoj i beskonačan umnožak zasebni su postupci.;;;Skupina
+MAT-A-2015-II-23.1;13;13;MAT-A-13-013;MAT-A P15;Određuje se indeks iz jednakosti binomnih koeficijenata pa se izdvaja traženi član razvoja.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-23.2;13;13;MAT-A-11-006|MAT-A-12-012|MAT-A-12-013;MAT-A P02|MAT-A P14;Ugniježđeni kubni korijeni daju eksponente u geometrijskom nizu. Granična vrijednost eksponenta omogućuje određivanje nepoznanice.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-24;14;14;MAT-A-12-001|MAT-A-13-006|MAT-A-12-005|MAT-A-12-004;MAT-A P06|MAT-A P10;Graf linearnog pravila i čitanje monotonosti drugoga grafa ispituju se zasebno.;;;Skupina
+MAT-A-2015-II-24.1;14;14;MAT-A-12-001|MAT-A-13-006;MAT-A P06|MAT-A P10;Dva zadana funkcijska podatka određuju točke za crtanje pravca. Ključ je grafički.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-24.2;14;14;MAT-A-12-005|MAT-A-12-004;MAT-A P06;S grafa se izdvajaju dijelovi koji istodobno zadovoljavaju zadane uvjete na monotonost i vrijednosti.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-25;15;15;MAT-A-12-015|MAT-A-13-006;MAT-A P17|MAT-A P10;Računaju se derivacija složenog tangensa i jednadžba tangente.;;;Skupina
+MAT-A-2015-II-25.1;15;15;MAT-A-12-015;MAT-A P17;Djelomično. Derivira se tangens složenoga argumenta kao predvještina veze derivacije s tangentom ili brzinom.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-25.2;15;15;MAT-A-12-015|MAT-A-13-006;MAT-A P17|MAT-A P10;Iz derivacije i vrijednosti funkcije u zadanoj apscisi piše se tangentna jednadžba.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-26;15;15;MAT-A-12-009|MAT-A-11-014;MAT-A P09;Period i traženi prvi pozitivan argument čitaju se iz svojstava sinusoide.;;;Skupina
+MAT-A-2015-II-26.1;15;15;MAT-A-12-009;MAT-A P09;Temeljni period očitava se prema razmaku odgovarajućih ponovljenih točaka.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-26.2;15;15;MAT-A-12-009|MAT-A-11-014;MAT-A P09;S grafa ili iz pravila funkcije određuje se prvi pozitivan argument s traženom ordinatom.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-27;16;16;MAT-A-11-013|MAT-A-12-006|MAT-A-11-014;MAT-A P08|MAT-A P09;Rješavaju se eksponencijalna, logaritamska i trigonometrijska jednadžba.;;;Skupina
+MAT-A-2015-II-27.1;16;16;MAT-A-11-013|MAT-A-12-006;MAT-A P08;Eksponencijalna se jednadžba rješava logaritmiranjem po zadanoj bazi.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-27.2;16;16;MAT-A-11-013|MAT-A-12-006;MAT-A P08;Razlika logaritama prevodi se u logaritam kvocijenta uz provjeru pozitivnosti argumenata.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-27.3;16;16;MAT-A-11-014;MAT-A P09;Iz osnovnoga rješenja jednadžbe tangensa zapisuje se opći skup periodičnih rješenja.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-28;17;17;MAT-A-12-005|MAT-A-12-004;MAT-A P06;Zasebno se ispituju presjek s osi, kompozicija i crtež funkcije.;;;Skupina
+MAT-A-2015-II-28.1;17;17;MAT-A-12-005|MAT-A-12-004;MAT-A P06;Presjek s ordinatnom osi određuje se vrednovanjem pravila u nuli.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-28.2;17;17;MAT-A-12-004;MAT-A P06;Vrijednost unutarnje funkcije uvrštava se u vanjsko pravilo i provjerava domena.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-28.3;17;17;MAT-A-12-005;MAT-A P06;Zadani funkcijski izraz crta se prema karakterističnim točkama i pomaku. Ključ je grafički.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;1;Potvrđeno
+MAT-A-2015-II-29;18;21;MAT-A-13-001|MAT-A-13-009|MAT-A-13-004|MAT-A-13-010|MAT-A-13-007|MAT-A-13-006;MAT-A N1|MAT-A P09|MAT-A N2|MAT-A P11|MAT-A P10;Čestice obuhvaćaju trokut s težišnicom, presjek kocke, tangentu kružnice i žarišta elipse.;;;Skupina
+MAT-A-2015-II-29.1;18;18;MAT-A-13-001|MAT-A-13-009;MAT-A N1|MAT-A P09;Podatci o težišnici i stranicama povezuju se u računu nepoznate stranice trokuta.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;2;Potvrđeno
+MAT-A-2015-II-29.2;19;19;MAT-A-13-004|MAT-A-13-010;MAT-A N2|MAT-A P11;Ravnina presjeka kocke određuje oblik manjeg dijela potrebnog za račun volumena.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;2;Potvrđeno
+MAT-A-2015-II-29.3;20;20;MAT-A-13-007|MAT-A-13-006;MAT-A P10;Uvjet tangiranja i zadani nagib određuju pravac, a okomiti polumjer njegovu točku dodira.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;2;Potvrđeno
+MAT-A-2015-II-29.4;21;21;;;Iz jednadžbe elipse određuju se poluosi, žarišta i opseg trokuta. Elipsa nije obuhvaćena ishodima kataloga.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;2;Povijesna iznimka
+MAT-A-2015-II-30;22;23;MAT-A-12-012|MAT-A-11-011;MAT-A P14|MAT-A P04|MAT-A P07;Uvjeti na geometrijski i aritmetički dio prevode se u jednadžbe i provjeravaju se dopušteni četverci.;e70f5e9a2af5b14476fcf0d7d6b332aecfe80c7b6fe3141189290e2c70b3cabf;2;Potvrđeno

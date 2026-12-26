@@ -1,0 +1,44 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2016-II-1;4;4;MAT-B-09-001;MAT-B P01;Ponuđene se vrijednosti razvrstavaju prema cjelobrojnosti.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-2;4;4;MAT-B-09-006;MAT-B P01;Stroga donja i uključiva gornja granica prevode se u odgovarajući interval.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-3;5;5;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Vremenski se raspon rastavlja na dijelove dana i preostale sate i minute.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-4;5;5;MAT-B-09-007;MAT-B P02;Mase se izražavaju istom jedinicom i od ukupne se oduzimaju poznate sastavnice.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-5;5;5;MAT-B-09-002|MAT-B-09-001;MAT-B P03|MAT-B P01;Vrednuje se brojevni izraz s potencijom i rezultat se zaokružuje.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-6;5;5;MAT-B-09-001;MAT-B P01;Verbalno zadane računske operacije provode se nad decimalnim brojevima.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-7;6;6;MAT-B-09-007;MAT-B P02;Količina šećera računa se razmjerno volumenu soka.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-8;6;6;MAT-B-09-007;MAT-B P02;Dnevna udaljenost određuje se skaliranjem prema broju potrebnih papirnatih maramica. Zatim se uspoređuju ukupne godišnje udaljenosti za dva formata pakiranja.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-9;6;6;MAT-B-10-008;MAT-B P13;Stranica kvadrata daje promjer upisane kružnice i njezin opseg.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-10;7;7;MAT-B-10-012;MAT-B P12;Djelomično. Iz poznatih duljina na skici dobiva se visina za račun površine trokuta.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-11;7;7;MAT-B-09-005|MAT-B-09-008;MAT-B P04|MAT-B P05;Dva se izraza sređuju i uspoređuju uz predznak zadane varijable.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-12;8;8;MAT-B-09-007;MAT-B P02;Vrijeme vožnje dobiva se oduzimanjem trajanja pripreme od ukupnog vremena, a udaljenost i vrijeme daju prosječnu brzinu.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-13;8;8;MAT-B-10-011|MAT-B-10-001;MAT-B P08;S grafa se očitava nagib, koji se zadržava za paralelni pravac kroz zadanu točku.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-14;9;9;MAT-B-10-014;MAT-B P14;Iste dimenzije baze i visine povezuju volumene stošca i valjka te preostalu vodu.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-15;9;9;MAT-B-09-009;MAT-B P06;Zadani opseg i površina određuju zbroj i umnožak stranica pravokutnika.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-16;10;10;MAT-B-10-003;MAT-B P09;S ponuđenih grafova parabola prepoznaje se najveći zadani koeficijent.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-17;11;11;MAT-B-09-007;MAT-B P02;Zadani postotak primjenjuje se kao udio u osnovici.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-18;11;11;MAT-B-09-005;MAT-B P04;Iz formule s razlomkom izdvaja se traženi nazivnik.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-19;11;11;MAT-B-09-007;MAT-B P02;Linearni se sustav rješava uvrštavanjem ili eliminacijom.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-20;12;12;;;Jednake stranice na skici određuju jednakokračni trokut. Traženi se kut dobiva odnosom kutova pri osnovici i zbrojem unutarnjih kutova, za što nema zasebnog ishoda.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Povijesna iznimka
+MAT-B-2016-II-21;12;12;MAT-B-09-005|MAT-B-09-002;MAT-B P04|MAT-B P03;Kvadrat binoma razvija se uz računanje potencija monoma.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-22;12;12;MAT-B-09-007|MAT-B-09-008;MAT-B P02|MAT-B P05;Rješavaju se linearna jednadžba i nejednadžba s razlomačkim koeficijentima.;;;Skupina
+MAT-B-2016-II-22.1;12;12;MAT-B-09-007;MAT-B P02;Linearni se članovi grupiraju nakon otvaranja zagrada.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-22.2;12;12;MAT-B-09-008;MAT-B P05;Linearna se nejednadžba s razlomcima sređuje u ekvivalentan uvjet.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-23;13;13;MAT-B-09-005|MAT-B-09-001|MAT-B-09-002;MAT-B P04|MAT-B P01|MAT-B P03;Razvija se umnožak binoma i uspoređuju se broj, recipročna vrijednost i potencija.;;;Skupina
+MAT-B-2016-II-23.1;13;13;MAT-B-09-005;MAT-B P04;Izraz se pojednostavnjuje množenjem binoma i reduciranjem članova.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-23.2;13;13;MAT-B-09-001|MAT-B-09-002;MAT-B P01|MAT-B P03;Na zadanom intervalu uspoređuju se broj, recipročna vrijednost i potencija.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-24;14;14;MAT-B-10-001|MAT-B-10-011|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Graf linearnoga pravila crta se i koristi za dopunjavanje tablice.;;;Skupina
+MAT-B-2016-II-24.1;14;14;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Pravac se crta prema nagibu i odsječku. Ključ je grafički.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-24.2;14;14;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Odgovarajuća apscisa i ordinata očitavaju se s grafa za dopunu tablice.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-25;15;15;MAT-B-09-009|MAT-B-09-005|MAT-B-09-011;MAT-B P06|MAT-B P04|MAT-B P10;Razlomačka se jednadžba svodi na kvadratnu, a eksponencijalna na logaritamski račun.;;;Skupina
+MAT-B-2016-II-25.1;15;15;MAT-B-09-009|MAT-B-09-005;MAT-B P06|MAT-B P04;Uklanjanjem nazivnika dobiva se kvadratna jednadžba uz provjeru domene.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-25.2;15;15;MAT-B-09-011;MAT-B P10;Djelomično. Eksponencijalna se jednadžba rješava prevođenjem u logaritamski zapis, bez modeliranja.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-26;15;15;MAT-B-09-001|MAT-B-09-005;MAT-B P01|MAT-B P04;Zasebno se broje znamenke brojeva stranica i vrednuje apsolutna vrijednost.;;;Skupina
+MAT-B-2016-II-26.1;15;15;MAT-B-09-001;MAT-B P01;Stranice se grupiraju prema broju znamenaka i zbrajaju se utrošene znamenke.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-26.2;15;15;MAT-B-09-001|MAT-B-09-005;MAT-B P01|MAT-B P04;Uvrštava se negativna vrijednost i primjenjuje definicija apsolutne vrijednosti.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-27;16;16;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Tablični tečajevi služe pretvorbi valuta, a postotni odnosi usporedbi s različitim osnovicama.;;;Skupina
+MAT-B-2016-II-27.1;16;16;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Dvije valute povezuju se preko odgovarajućih kupovnih i prodajnih tečajeva iz tablice.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-27.2;16;16;MAT-B-09-007;MAT-B P02;Dva postotna odnosa s različitim osnovicama preoblikuju se u izravnu relativnu usporedbu.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-28;17;17;MAT-B-10-015;MAT-B P16;Graf količine goriva služi očitanju količine, brojenju točenja i računu potrošnje.;;;Skupina
+MAT-B-2016-II-28.1;17;17;MAT-B-10-015;MAT-B P16;S grafičkog prikaza količine goriva očitava se vrijednost za zadano vrijeme.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-28.2;17;17;MAT-B-10-015;MAT-B P16;Broje se porasti grafa koji predstavljaju ulijevanje goriva.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
+MAT-B-2016-II-28.3;17;17;MAT-B-10-015;MAT-B P16;Iz promjena između točenja i krajnjih količina zbraja se ukupna potrošnja.;faf764da8e8dc7bf2a8391150db4461216c3acd3e5ecf10137178ced9b3489f5;1;Potvrđeno
