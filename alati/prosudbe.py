@@ -17,11 +17,12 @@ def pages(digest):
         return len(pdf)
 
 def inventory():
-    prior={r['Čestica']:r for r in rows(dest/'Izborni/Veze.csv')}
-    for r in rows(dest/'Izborni/Cestice.csv'):
-        k=r['Čestica']
-        b=prior[k]
-        yield k,r['Knjižica ID'],r['Predmet'],'Knjižica',r['Paket'],r['SHA256'],r['NCVVO'],b['Ishod'],b['Poglavlje']
+    for group in ('Izborni','Dodatni'):
+        prior={r['Čestica']:r for r in rows(dest/group/'Veze.csv')}
+        for r in rows(dest/group/'Cestice.csv'):
+            k=r['Čestica']
+            b=prior[k]
+            yield k,r['Knjižica ID'],r['Predmet'],'Knjižica',r['Paket'],r['SHA256'],r['NCVVO'],b['Ishod'],b['Poglavlje']
     books={r['ID roka']:r for r in rows(dest/'MAT/Rokovi.csv')}
     for r in rows(dest/'MAT/Zadatci.csv'):
         e=r['ID roka']

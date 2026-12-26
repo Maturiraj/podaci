@@ -130,6 +130,9 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
         availability=next(rows(inventory))['Dostupnost']
         if k in sources:
             cells.extend([link(len(counts[k]),sources[k]),f"P {by_status['Potvrđeno']} · D {by_status['Djelomična veza']} · A {automatic}"])
+            if checked[k]:
+                audit_link=link(str(checked[k])+' pregledano',prefix+'Status-sastavnica.csv')
+                cells[3]+=' · '+audit_link
             if k=='HRV':
                 cells.extend([link('65 primjera','analiza/HRV/revizija/Provjera-PR15.csv')+' · '+link('88 dopuna','analiza/HRV/revizija/Kurikulum.csv'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15) · [eseji PR 17](analiza/HRV/pisanje/README.md) · [PR 22](https://github.com/Maturiraj/skripte/pull/22) · [poveznice #32](https://github.com/Maturiraj/skripte/pull/32) · [primjena #33](https://github.com/Maturiraj/skripte/pull/33)','—',link('Matrica i izdanja','analiza/HRV/revizija/Izdanja.md'),'Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze'])
             elif k not in pilots:
@@ -152,9 +155,6 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
             else:
                 review='pilot/skripte' + ('' if k[:3] in ('MAT','ENG','SOC','KEM') else '-ostali')+'.md'
                 pending={'MAT':'Provjeriti potpitanja i bodovanje','ENG':'Provjeriti slušanje i ključeve'}.get(k[:3],f"Otvoreno {by_status['Otvoreno']}, djelomično {by_status['Djelomična veza']}, bez pregleda {automatic+without}")
-                if checked[k]:
-                    audit_link=link(str(checked[k])+' pregledano',prefix+'Status-sastavnica.csv')
-                    cells[3]+=' · '+audit_link
                 trial=k[:3] in ('MAT','ENG')
                 edit='[PR 16](https://github.com/Maturiraj/skripte/pull/16)' if trial else '—'
                 audit=link('pilot',review)
