@@ -1,4 +1,4 @@
-name: Provjera šifrirane arhive
+name: Sigurnosna kopija NCVVO
 on:
   push:
     paths: ['.github/workflows/arhiva.yml']
@@ -6,16 +6,20 @@ on:
 permissions:
   contents: write
 jobs:
-  provjera:
+  spremi:
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        godina: [2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011, 2010]
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Šifriraj popis i spremi u nacrt
+      - run: python3 -m pip install requests beautifulsoup4
+      - name: Dohvati, provjeri, šifriraj i prenesi
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          gpg --batch --import podaci/javni-kljuc.asc
-          gpg --batch --trust-model always -r 'Arhiva Maturiraj 2027' -o popis.csv.gpg --encrypt podaci/Rokovi.csv
-          gh release upload matura-2027-v1 popis.csv.gpg --clobber
+        run: python3 alati/kopija.py ${{ matrix.godina }}
