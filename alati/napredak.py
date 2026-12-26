@@ -76,7 +76,7 @@ def report():
         mapped[plan].discard(row['ID'])
         if row['Status'] not in ('Otvoreno','Skupina','Izuzeto u knjižici','Povijesna iznimka') and row['Ishod'] and row['Poglavlje']:
             mapped[plan].add(row['ID'])
-    yield f"[Pregled po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je {sum(checked.values())} zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Slušanje se provjerava zasebno.\n"
+    yield f"[Pregled po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je {sum(checked.values())} zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Za [slušanje prema službenim prijepisima](analiza/ENG/pregled/Slusanje.md) posebno se vodi provjera zvuka.\n"
     yield "[Revizija Sociologije](analiza/SOC/Revizija.md) · 60 kataloških stavki, 57 različitih formulacija i jedno dostupno poglavlje.\n"
     exams=list(rows(prefix+'HRV/Pregled-rokova.csv'))
     pending=sum(int(e['Bez prosudbe']) for e in exams)
@@ -145,7 +145,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                     pending='Dopuniti 5 poglavlja, izraditi preostale cjeline te nastaviti pregled rokova.'
                 if k=='SOC':
                     audit=link('60 stavki','analiza/SOC/Revizija.csv')
-                    pending='Uskladiti S01 s planom i izdvojiti cjeline S02–S29. Nastaviti pregled rokova.'
+                    pending=link('13 dvojbi i 90 iznimaka','analiza/SOC/pregled/README.md')+'. Uskladiti S01 s planom i izdvojiti cjeline S02–S29.'
                 if availability=='Samo najava':
                     audit+=' · '+link('najava',inventory)
                 cells.extend([audit,edit,'—','CI i lokalno' if trial else (link('lokalno','analiza/KEM/Revizija.md') if k=='KEM' else '—'),pending])

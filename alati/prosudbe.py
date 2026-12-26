@@ -45,10 +45,12 @@ def generate():
     catalog={p:{r['ID'] for r in rows(dest/'Skripte'/(p+'.csv'))} for p in {v[1] for v in data.values()}}
     credit={r['ID ili kandidat']:r for r in rows(dest/'Odluke-bodovanje.csv')
             if r['Provjera']=='Provjerena odluka i knjižica' and r['Opseg odluke'].startswith('Bod svima')}
+    transcripts={(r['Ispit'],r['Knjižica SHA256']):r['Prijepis SHA256'] for r in rows(dest/'Prijepisi.csv')}
     result={}
     for subject in sorted({v[1][:3] for v in data.values()}):
-        for file in sorted((root/'analiza'/subject/'pregled').glob('Kontekst-*.csv')):
-            edition=file.stem.removeprefix('Kontekst-')
+        folder=root/'analiza'/subject/'pregled'
+        for file in sorted([*folder.glob('Kontekst-*.csv'),*folder.glob('Slusanje-*.csv')]):
+            kind,edition=file.stem.split('-',1)
             seen=set()
             with file.open(encoding='utf-8-sig',newline='') as f:
                 for r in csv.DictReader(f,delimiter=';'):
@@ -56,6 +58,11 @@ def generate():
                     e,plan,part,pack,sha,url,old,prior=data[k]
                     assert e==edition and plan[:3]==subject and k not in result,k
                     assert (pack,sha) in packets and 1<=int(r['Od stranice'])<=int(r['Do stranice'])<=pages(sha),k
+                    assert (part=='Slušanje')==(kind=='Slusanje'),k
+                    if part=='Slušanje':
+                        tr=r['Prijepis SHA256']
+                        assert transcripts[e,sha]==tr and (pack,tr) in packets,k
+                        assert 1<=int(r['Prijepis od'])<=int(r['Prijepis do'])<=pages(tr),k
                     status=r['Status']
                     assert status in ('Potvrđeno','Otvoreno','Pisanje','Skupina','Izuzeto u knjižici','Povijesna iznimka') and bool(r['Obrazloženje'].strip()),k
                     assert (part=='Pisanje')==(status=='Pisanje'),k

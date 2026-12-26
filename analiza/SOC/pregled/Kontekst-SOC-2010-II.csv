@@ -1,0 +1,42 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2010-II-P1;4;4;SOC-11-014;S06;Autor teorije prepoznaje se prema povezivanju djelovanja i strukture.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P2;4;4;SOC-09-007;S06;U situaciji neposredne interakcije izdvaja se širi društveni obrazac koji proučava makrorazina.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P3;4;4;SOC-09-004;S02;Zdravorazumsko se tumačenje razlikuje od zaključka utemeljenog na sustavnom istraživanju.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P4;4;4;SOC-11-004|SOC-11-012;S21|S24;Primjer se razlikuje prema tome predstavlja li skupina formalno organizirane odnose.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P5;5;5;SOC-11-002;S09;Stav prema prepisivanju povezuje se s vrijednostima koje određuju prikladno ponašanje.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P6;5;5;SOC-10-002;S10;Djelomično. Ponašanje navijača klasificira se prema ponavljanim zajedničkim obrednim elementima.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P7;5;5;SOC-10-001;S09;Kulturni se simbol razlikuje od znaka prema načinu na koji prenosi značenje.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P8;5;5;SOC-11-004;S21;Sekundarna se grupa određuje prema namjeni i stupnju osobne bliskosti odnosa.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P9;5;5;SOC-10-014;S16;Društveno ponašanje povezano sa spolom razmatra se u odnosu na pripisani društveni status.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P10;6;6;SOC-11-012;S24;Djelomično. Prepoznaje se uži pristup odnosima na radnom mjestu prema ulozi međuljudskih odnosa u organizaciji.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P11;6;6;SOC-11-015;S25;Djelomično. Prakse izvan izravne državne kontrole povezuju se s javnim organiziranjem u civilnome društvu.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P12;6;6;SOC-11-021;S26;Koncept se prepoznaje po smanjivanju štetnih učinaka razvoja i obnovi resursa.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P13;6;6;SOC-09-006;S05;Tip se udruživanja povezuje s obilježjima odnosa u urbanome modernom društvu.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Potvrđeno
+SOC-2010-II-P14;6;6;;;Traži se razlikovanje postavki određene političke ideologije bez analize društvenih odnosa ili institucija.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;1;Povijesna iznimka
+SOC-2010-II-P15;7;7;SOC-09-003;S03;Iz ponuđenih metoda izdvajaju se metode prikladne za kvalitativno istraživanje.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P16;7;7;SOC-09-013;S08;Durkheimovi se razlozi samoubojstva prepoznaju prema stupnju društvene integracije i regulacije.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P17;7;7;SOC-09-013;S08;Iz ponuđenih tvrdnji odvajaju se one koje pripadaju Weberovu sociološkom tumačenju.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P18;7;7;SOC-11-017;S24;Stečeni se položaji razlikuju od položaja pripisanih rođenjem.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P19;8;8;SOC-10-011;S16;Izvori primarnoga identiteta razlikuju se od onih stečenih kasnijim izborima.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P20;8;8;SOC-10-007;S13;Kulturni kapital identificira se prema resursima koje djeca nejednako stječu prije škole.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P21;8;8;SOC-10-008;S14;Klase se prepoznaju prema vrsti odnosa i gospodarskim razlikama među njima.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P22;8;8;SOC-10-018;S19;Suvremena se obitelj prepoznaje prema promjenama sastava i međuodnosa članova.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P23;9;9;SOC-11-015;S25;Djelomično. Politički se poredak razlikuje prema opsegu i načinu državne kontrole.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P24;9;9;SOC-09-008;S05;Promjena strukture zanimanja prepoznaje se prema važnosti znanja i tehnologije.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P25;10;10;SOC-11-012;S24;Djelomično. Povezuju se disfunkcije birokracije i njihovi konkretni učinci na ustroj i postupanje.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P26;10;10;SOC-11-015;S25;Primjeri se razvrstavaju u pripadajuće vrste društvenih institucija.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P27;11;11;SOC-10-005;S12;Teorije devijantnosti povezuju se s mehanizmima kojima objašnjavaju postupanje i reakcije.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;2;Potvrđeno
+SOC-2010-II-P28;11;11;SOC-10-021;S18;Vrste braka razvrstavaju se prema broju i odnosu supružnika.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Potvrđeno
+SOC-2010-II-P29;12;12;;;Traži se povezivanje posebnih vrsta religijskih organizacija s njihovim obilježjima, bez usporedbe temeljnih institucija.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Povijesna iznimka
+SOC-2010-II-P30;14;16;;;Traži se naziv demografskog pokazatelja odnosa mladih i starih, bez usporedbe brojčanih podataka.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Povijesna iznimka
+SOC-2010-II-P31;16;16;SOC-10-017;S17;Prepoznaje se obiteljska funkcija prema funkcionalističkom tumačenju industrijskog društva.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Potvrđeno
+SOC-2010-II-P32;16;16;SOC-10-022;S18;Suvremeni neformalni oblik zajedničkog života razlikuje se od braka.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Potvrđeno
+SOC-2010-II-P33;13;16;SOC-09-008;S05;Djelomično. Imenuje se demografska teorija koja povezuje pad nataliteta s industrijalizacijom i modernizacijom.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Potvrđeno
+SOC-2010-II-P34;13;17;SOC-11-021;S26;Proces se prepoznaje prema povezivanju svijeta u jedan sustav i dosegu njegovih društvenih učinaka.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Potvrđeno
+SOC-2010-II-P35;18;18;;;Traži se definicijska demografska razlika između rođenih i umrlih, bez obrade podataka.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Povijesna iznimka
+SOC-2010-II-P36;18;18;SOC-10-016;S17;Obitelj se prepoznaje prema sastavu, neovisno o drugim suvremenim oblicima kućanstva.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Potvrđeno
+SOC-2010-II-P37;13;18;;;Traži se izdvajanje povijesnog događaja iz demografskog teksta, bez tumačenja njegovih društvenih učinaka.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Povijesna iznimka
+SOC-2010-II-P38;13;18;;;Traži se definicija depopulacije iz polaznog teksta, bez obrade pokazatelja ili tumačenja društvenih posljedica.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;3;Povijesna iznimka
+SOC-2010-II-P39;14;19;SOC-11-021;S26;Djelomično. Uspoređuju se dva razdoblja pomoću tablica, uz brojčanu potvrdu i dodatnu usporedbu desetljeća. Zadatak je prikladan i za S28.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;4;Potvrđeno
+SOC-2010-II-P40;13;19;SOC-10-018|SOC-10-016;S19|S17;Obiteljski se oblik povezuje s povijesnim polazištem. Promjene se opisuju na temelju teksta i tablica, uz razlikovanje nataliteta od sastava obitelji.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;5;Potvrđeno
+SOC-2010-II-P41;14;20;SOC-11-021|SOC-11-020;S26|S25;Djelomično. Očitavaju se pokazatelji starenja i izvode posljedice za društvene institucije. Definicijski prag iz teksta pripada užem demografskom sadržaju.;458f32600bd6f5ad71b28a40e171555f3c2c3f5597c0a564eb069b582b1dc2d6;5;Potvrđeno

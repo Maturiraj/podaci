@@ -64,7 +64,7 @@ BIO,BIO-2025-II,Knjižica,80,0,0,0,0,0,0,0,0,80
 BIO,BIO-2026-I,Knjižica,70,0,0,0,0,0,0,0,0,70
 BIO,BIO-2026-II,Knjižica,70,0,0,0,0,0,0,0,0,70
 ENG-A,ENG-A-2010-I,Pisanje,1,0,0,0,0,0,0,0,0,1
-ENG-A,ENG-A-2010-I,Slušanje,25,0,0,0,0,0,0,0,0,25
+ENG-A,ENG-A-2010-I,Slušanje,25,24,0,1,0,0,0,0,0,0
 ENG-A,ENG-A-2010-I,Čitanje,40,0,0,0,0,0,0,0,0,40
 ENG-A,ENG-A-2010-II,Pisanje,1,0,0,0,0,0,0,0,0,1
 ENG-A,ENG-A-2010-II,Slušanje,25,0,0,0,0,0,0,0,0,25
@@ -79,7 +79,7 @@ ENG-A,ENG-A-2011-II,Pisanje,1,0,0,0,0,0,0,0,0,1
 ENG-A,ENG-A-2011-II,Slušanje,25,0,0,0,0,0,0,0,0,25
 ENG-A,ENG-A-2011-II,Čitanje,40,0,0,0,0,0,0,0,0,40
 ENG-A,ENG-A-2011-zimski,Pisanje,1,0,0,0,0,0,0,0,0,1
-ENG-A,ENG-A-2011-zimski,Slušanje,25,0,0,0,0,0,0,0,0,25
+ENG-A,ENG-A-2011-zimski,Slušanje,25,25,0,0,0,0,0,0,0,0
 ENG-A,ENG-A-2011-zimski,Čitanje,40,0,0,0,0,0,0,0,0,40
 ENG-A,ENG-A-2012-I,Pisanje,1,0,0,0,0,0,0,0,0,1
 ENG-A,ENG-A-2012-I,Slušanje,25,0,0,0,0,0,0,0,0,25
@@ -175,7 +175,7 @@ ENG-A,ENG-A-2026-II,Pisanje,1,0,0,0,1,0,0,0,0,0
 ENG-A,ENG-A-2026-II,Slušanje,25,0,0,0,0,0,0,0,0,25
 ENG-A,ENG-A-2026-II,Čitanje,40,39,0,1,0,0,0,0,0,0
 ENG-B,ENG-B-2010-I,Pisanje,1,0,0,0,0,0,0,0,0,1
-ENG-B,ENG-B-2010-I,Slušanje,20,0,0,0,0,0,0,0,0,20
+ENG-B,ENG-B-2010-I,Slušanje,20,19,0,1,0,0,0,0,0,0
 ENG-B,ENG-B-2010-I,Čitanje,30,0,0,0,0,0,0,0,0,30
 ENG-B,ENG-B-2010-II,Pisanje,1,0,0,0,0,0,0,0,0,1
 ENG-B,ENG-B-2010-II,Slušanje,20,0,0,0,0,0,0,0,0,20
@@ -190,7 +190,7 @@ ENG-B,ENG-B-2011-II,Pisanje,1,0,0,0,0,0,0,0,0,1
 ENG-B,ENG-B-2011-II,Slušanje,20,0,0,0,0,0,0,0,0,20
 ENG-B,ENG-B-2011-II,Čitanje,30,0,0,0,0,0,0,0,0,30
 ENG-B,ENG-B-2011-zimski,Pisanje,1,0,0,0,0,0,0,0,0,1
-ENG-B,ENG-B-2011-zimski,Slušanje,20,0,0,0,0,0,0,0,0,20
+ENG-B,ENG-B-2011-zimski,Slušanje,20,19,0,1,0,0,0,0,0,0
 ENG-B,ENG-B-2011-zimski,Čitanje,30,0,0,0,0,0,0,0,0,30
 ENG-B,ENG-B-2012-I,Pisanje,1,0,0,0,0,0,0,0,0,1
 ENG-B,ENG-B-2012-I,Slušanje,20,0,0,0,0,0,0,0,0,20
@@ -647,10 +647,10 @@ PSI,PSI-2025-I,Knjižica,44,0,0,0,0,0,0,0,0,44
 PSI,PSI-2025-II,Knjižica,44,0,0,0,0,0,0,0,0,44
 PSI,PSI-2026-I,Knjižica,44,0,0,0,0,0,0,0,0,44
 PSI,PSI-2026-II,Knjižica,44,0,0,0,0,0,0,0,0,44
-SOC,SOC-2010-I,Knjižica,41,0,0,0,0,0,0,0,0,41
-SOC,SOC-2010-II,Knjižica,41,0,0,0,0,0,0,0,0,41
-SOC,SOC-2011-I,Knjižica,41,0,0,0,0,0,0,0,0,41
-SOC,SOC-2011-II,Knjižica,41,0,0,0,0,0,0,0,0,41
+SOC,SOC-2010-I,Knjižica,41,27,11,1,0,0,0,2,0,0
+SOC,SOC-2010-II,Knjižica,41,27,8,0,0,0,0,6,0,0
+SOC,SOC-2011-I,Knjižica,41,25,11,0,0,0,0,5,0,0
+SOC,SOC-2011-II,Knjižica,41,30,9,0,0,0,0,2,0,0
 SOC,SOC-2012-I,Knjižica,60,40,13,0,0,0,0,7,0,0
 SOC,SOC-2012-II,Knjižica,60,46,9,2,0,0,0,3,0,0
 SOC,SOC-2013-I,Knjižica,60,50,8,0,0,0,0,2,0,0

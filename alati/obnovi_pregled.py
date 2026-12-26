@@ -27,10 +27,10 @@ def main():
     run('odluke_bodovi')
     run('kljucevi_rokova')
     run('kem_revizija')
+    run('prijepisi')
     run('prosudbe')
     run('usporedi_poglavlja')
     run('soc_revizija')
-    run('prijepisi')
     run('napredak')
     files = ROOT/'rokovi-obradeni'
     def read(rel):

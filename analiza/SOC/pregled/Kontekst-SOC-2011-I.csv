@@ -1,0 +1,42 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2011-I-P1;4;4;SOC-09-013;S08;Durkheimove se društvene činjenice prepoznaju po vanjskom i prinudnom djelovanju na pojedinca.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P2;4;4;SOC-09-007;S06;Razina se razlikuje prema dugotrajnosti i širokom obuhvatu društvenih procesa.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P3;4;4;SOC-11-001;S20;Smisleno usmjeravanje ponašanja prema drugima služi prepoznavanju Weberova pojma.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P4;4;4;SOC-09-013;S08;Weberove se vrste djelovanja razlikuju od ponašanja koja ne pripadaju njegovu modelu.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P5;5;5;SOC-11-014;S06;Teorija se prepoznaje prema uzajamnom djelovanju pojedinaca i društvene strukture.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P6;5;5;SOC-10-001;S09;Kumulativnost kulture prepoznaje se prema prijenosu i nadograđivanju stečenih sadržaja.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P7;5;5;SOC-10-011;S16;Vrsta grupnoga identiteta identificira se prema zajedničkim kulturnim obilježjima.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P8;5;5;SOC-11-006;S22;Gomila se razlikuje prema kratkotrajnosti i načinu povezanosti okupljenih.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P9;5;5;SOC-09-012;S08;Autor se prepoznaje po dramaturškom tumačenju društvene interakcije.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P10;6;6;SOC-11-015;S25;Djelomično. Tip političke institucije razlikuje se prema dosegu kontrole društva.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P11;6;6;SOC-11-007;S22;Prave se tipologije pokreta razlikuju od podjele koja opisuje drugu društvenu pojavu.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P12;6;6;SOC-09-008;S05;Djelomično. Autor se prepoznaje po specifičnom suvremenom spoju tumačenja kapitalizma i industrijskoga društva.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P13;6;6;SOC-09-008;S05;Djelomično. Kronologija posebnih faza korporacijskoga kapitalizma služi razlikovanju oblika gospodarstva.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P14;6;6;SOC-09-004;S02;Djelomično. Razmatraju se elementi ideologije u znanosti, bez izravne usporedbe znanstvenoga i zdravorazumskog pristupa.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P15;7;7;SOC-09-008;S05;Iz ponuđenih se parova izdvajaju uvriježene podjele povijesnih tipova društva.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P16;7;7;SOC-10-001;S09;Materijalne se sastavnice razlikuju od nematerijalnih kulturnih sadržaja.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;1;Potvrđeno
+SOC-2011-I-P17;7;7;SOC-11-023;S26;Prepoznaju se procesi kojima nastaju, šire se ili nestaju kulturni obrasci.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P18;7;7;SOC-11-002;S09;Norme se razlikuju prema obvezatnosti i težini reakcije na kršenje.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P19;8;8;SOC-11-009;S23;Dvije vrste socijalizacije povezuju se s kasnijim učenjem novih društvenih uloga.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P20;8;8;SOC-10-009;S14;Društveni tipovi razlikuju se prema načinu zauzimanja i promjene društvenih položaja.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P21;8;8;SOC-10-008;S14;Weberovo se objašnjenje stratifikacije prepoznaje po razlikovanju više osnova položaja.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P22;8;8;SOC-10-010;S15;Izdvajaju se promjene položaja koje ne uključuju prelazak u viši ili niži sloj.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P23;9;9;SOC-11-022;S26;Djelomično. Tip grada određuje se prema položaju u globalnim gospodarskim tokovima.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P24;9;9;SOC-09-013;S07;Marxov se pojam otuđenja prepoznaje prema dvama odnosima radnika u kapitalističkoj proizvodnji.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P25;10;10;SOC-09-006|SOC-09-013;S05|S08;Klasični autori povezuju se s pojmovima za opis prijelaza iz tradicionalnog u moderno društvo.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P26;10;10;SOC-10-001;S09;Primjeri se razvrstavaju prema različitim vrstama kulture u suvremenome društvu.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P27;11;11;SOC-10-005;S12;Pojedine društvene funkcije devijantnosti povezuju se s primjerima.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P28;11;11;SOC-10-007|SOC-10-008;S13|S14;Autori se povezuju s pojedinim teorijskim objašnjenjima obrazovanja i nejednakosti.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P29;12;12;SOC-09-013;S08;Različita teorijska tumačenja religije povezuju se s njihovim autorima.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P30;13;15;SOC-09-006;S05;Djelomično. Provjerava se autorstvo para pojmova kojim se tumači prijelaz u moderno društvo.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P31;13;15;SOC-11-003;S20;Djelomično. U tekstu je potrebno identificirati suradnju kao odnos koji autor suprotstavlja natjecanju.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Potvrđeno
+SOC-2011-I-P32;13;15;;;Pita se Simmelovo posebno tumačenje izvorne naravi novca, bez analize aktualne sociološke razrade.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Povijesna iznimka
+SOC-2011-I-P33;13;15;;;Iz teksta se izvlači poseban naziv vrste novca, bez tumačenja društvenih promjena ili odnosa.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Povijesna iznimka
+SOC-2011-I-P34;13;16;;;Iz teksta se izdvaja naziv političke ideologije, bez njegove primjene na sociološki pojam.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;2;Povijesna iznimka
+SOC-2011-I-P35;13;17;;;Traži se poseban autorov naziv za ekonomiju u citiranom odlomku, bez prenosive teorijske razrade.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;3;Povijesna iznimka
+SOC-2011-I-P36;13;17;SOC-10-007;S13;Djelomično. Izdvaja se zahtjev za političkom jednakošću kao tumačenje normativnog stajališta u tekstu.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;3;Potvrđeno
+SOC-2011-I-P37;13;17;;;Traži se poseban autorov opis odnosa države i bankovnoga novca, bez analize društvenih institucija prema ishodu.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;3;Povijesna iznimka
+SOC-2011-I-P38;13;17;SOC-11-012;S24;Djelomično. Iz teksta se prepoznaje povezanost ekonomskih resursa s društvenom moći.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;3;Potvrđeno
+SOC-2011-I-P39;13;18;SOC-11-021;S26;Djelomično. Tumači se autorova posebna vizija promjene odnosa novca i rada, koja nije katalogiziran tip društva.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;3;Potvrđeno
+SOC-2011-I-P40;13;18;SOC-11-021|SOC-10-007;S26|S13;Djelomično. Iz teksta se povezuje autorova procjena gospodarske moći i promjena u društvenoj nejednakosti.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;3;Potvrđeno
+SOC-2011-I-P41;13;19;SOC-10-007;S13;Iz odlomka se rekonstruira autorovo tumačenje nastanka i produbljivanja hijerarhijskih podjela.;f1b0b94a5e76ed72494dfde4e68f030947b04172ce7c27a847228685d67ac3f1;3;Potvrđeno
