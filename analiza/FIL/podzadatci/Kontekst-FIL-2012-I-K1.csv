@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIL-2012-I-K1-P1.1;4;4;FIL-09-004;FIL-01;Opće određenje razlikuje se od pojedinačnog slučaja.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P1.2;4;4;FIL-11-001|FIL-11-004;FIL-06|FIL-07;Neovisnost o pojedinačnom iskustvu razlikuje apriorno od aposteriornog. Na skenu je prethodna oznaka prepravljena uz jasnu novu oznaku.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P1.3;4;4;FIL-09-004;FIL-01|FIL-02;Apsolutno se razlikuje od onoga što ovisi o uvjetima ili odnosima.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P1.4;4;4;FIL-09-004|FIL-11-001;FIL-01|FIL-06;Objekt spoznaje razlikuje se od subjekta koji spoznaje.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P2.1;5;5;FIL-13-001;FIL-12;Epikurov se ideal mudraca povezuje s razboritim odnosom prema užitku i miru.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P2.2;5;5;FIL-09-004|FIL-09-005;FIL-01|FIL-03;Djelomično. Ključ ideal stvaratelja veže uz Bruna. Homo faber ima i druge, izravnije novovjekovne atribucije.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P2.3;5;5;FIL-14-006|FIL-14-008;FIL-18|FIL-19;Renesansna utopija razlikuje se prema autoru prikaza idealno uređene zajednice.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P2.4;5;5;FIL-14-006|FIL-09-005;FIL-03|FIL-18;Augustinova Božja država razlikuje se od projekata svjetovne utopije.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P3.1;5;5;FIL-09-005|FIL-09-004;FIL-02|FIL-05;Heideggerova briga tumači se kao struktura opstanka, ne kao povremeno raspoloženje.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P3.2;5;5;FIL-09-005|FIL-12-010;FIL-05|FIL-11;Kierkegaardova strepnja povezuje se s mogućnošću i slobodnim izborom.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P3.3;5;5;FIL-09-005|FIL-09-004;FIL-02|FIL-05;Sartreova mučnina tumači se prema susretu s kontingentnim postojanjem.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno
+FIL-2012-I-K1-P3.4;5;5;FIL-09-005|FIL-14-006;FIL-05|FIL-20;Blochova nada povezuje se s budućnošću i još neostvarenim mogućnostima.;c482b9117e4d155a945564176e368ae9a80310bdbdfc5f51d86f2f2d7d6a1bc2;1;Potvrđeno

@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIL-2015-I-K1-P1.1;4;4;FIL-09-001;FIL-02;Prepoznaje područje kojemu pripada pitanje o nužnosti ili slučajnosti zbivanja.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P1.2;4;4;FIL-09-001;FIL-01;Djelomično. Razvrstava konzistentnost kao pojam valjanosti mišljenja. Formalna logika nije zasebni dio aktualnog kataloga FIL-a.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P1.3;4;4;FIL-12-006;FIL-12;Razvrstava krepost prema području koje proučava karakter i djelovanje.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P1.4;4;4;FIL-09-001;FIL-01;Djelomično. Razvrstava ljepotu prema filozofskoj disciplini. Estetika nije izdvojeno područje aktualnog kataloga.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P2.1;5;5;FIL-11-004;FIL-09;Povezuje holističko određenje istine s odgovarajućim filozofom.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P2.2;5;5;FIL-11-004;FIL-09;Povezuje tezu o odnosu objavljene i razumske istine s odgovarajućim autorom.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P2.3;5;5;FIL-11-004;FIL-09;Povezuje neskrivenost bitka s autorovim shvaćanjem istine.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P2.4;5;5;FIL-11-004;FIL-09;Povezuje jasnoću i razgovijetnost ideje s kriterijem istine odgovarajućega filozofa.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P3.1;5;5;FIL-11-001;FIL-06;Djelomično. Povezuje antičkoga autora s djelom o rasuđivanju. Traži se bibliografsko prepoznavanje, bez tumačenja postupka zaključivanja.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P3.2;5;5;FIL-14-006;FIL-18;Djelomično. Povezuje Spinozu s djelom o religiji i političkoj vlasti. Izravno provjerava naslov djela.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P3.3;5;5;FIL-11-003;FIL-08;Djelomično. Povezuje Bacona s djelom o novoj metodi istraživanja. Izravno provjerava naslov djela.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno
+FIL-2015-I-K1-P3.4;5;5;FIL-11-002;FIL-06;Djelomično. Povezuje Wittgensteina s djelom o logičkoj ulozi jezika. Izravno se traži naslov djela.;8670b4e4ed8deebe5e60a163ae765e83d3a0cea3372965505566b07dd3e3fff1;1;Potvrđeno

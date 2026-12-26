@@ -1,46 +1,60 @@
 ﻿Plan,Ishod,Poglavlja u izvornom planu,Poglavlje uz zadatak,Naslov,Vrsta procjene,Zapisa,Primjer ID,Napomena za reviziju
-FIL,FIL-09-002,"FIL-01, FIL-02",FIL-04,Supstancija i uzročnost,Potvrđeno,1,FIL-2014-I-K1-P22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-09-002,"FIL-01, FIL-02",FIL-04,Supstancija i uzročnost,Potvrđeno,2,FIL-2011-II-K1-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-09-002,"FIL-01, FIL-02",FIL-06,"Mišljenje, vjerovanje i opravdanje",Potvrđeno,1,FIL-2014-I-K1-P19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-09-004,"FIL-01, FIL-02",FIL-03,Zbilja i pojava,Potvrđeno,2,FIL-2012-I-K1-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-09-004,"FIL-01, FIL-02",FIL-04,Supstancija i uzročnost,Potvrđeno,12,FIL-2012-I-K1-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-09-004,"FIL-01, FIL-02",FIL-03,Zbilja i pojava,Potvrđeno,3,FIL-2010-I-K1-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-09-004,"FIL-01, FIL-02",FIL-04,Supstancija i uzročnost,Potvrđeno,13,FIL-2011-II-K1-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-09-004,"FIL-01, FIL-02",FIL-05,Sloboda i nužnost,Potvrđeno,1,FIL-2010-I-K1-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-09-004,"FIL-01, FIL-02",FIL-06,"Mišljenje, vjerovanje i opravdanje",Potvrđeno,1,FIL-2014-II-K1-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-09-004,"FIL-01, FIL-02",FIL-07,Osjetila i razum,Potvrđeno,2,FIL-2013-I-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-09-004,"FIL-01, FIL-02",FIL-08,Skepticizam i granice spoznaje,Potvrđeno,2,FIL-2014-I-K1-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-09-004,"FIL-01, FIL-02",FIL-10,Od problema do usporedbe autora,Potvrđeno,1,FIL-2014-II-K1-P6,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-09-004,"FIL-01, FIL-02",FIL-16,Čovjek i politička zajednica,Potvrđeno,2,FIL-2013-II-K1-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-09-004,"FIL-01, FIL-02",FIL-20,Sloboda pojedinca i zajedničko dobro,Potvrđeno,2,FIL-2013-II-K1-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-09-005,"FIL-03, FIL-04, FIL-05",FIL-01,Filozofsko pitanje i pojam,Potvrđeno,1,FIL-2010-II-K1-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-09-005,"FIL-03, FIL-04, FIL-05",FIL-02,"Bitak, biće i postajanje",Potvrđeno,4,FIL-2010-II-K1-P22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-09-005,"FIL-03, FIL-04, FIL-05",FIL-16,Čovjek i politička zajednica,Potvrđeno,1,FIL-2011-II-K1-P5,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-09-005,"FIL-03, FIL-04, FIL-05",FIL-21,Rekonstrukcija argumenta iz izvornika,Potvrđeno,1,FIL-2011-II-K1-P6,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-10-003,"FIL-03, FIL-04, FIL-05",FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,1,FIL-2020-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-10-004,FIL-21,FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,1,FIL-2023-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-10-006,FIL-23,FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,2,FIL-2020-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-10-007,FIL-23,FIL-03,Zbilja i pojava,Potvrđeno,1,FIL-2014-II-K1-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-10-007,FIL-23,FIL-04,Supstancija i uzročnost,Potvrđeno,1,FIL-2014-II-K1-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-10-007,FIL-23,FIL-21,Rekonstrukcija argumenta iz izvornika,Potvrđeno,1,FIL-2014-II-K1-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-11-003,"FIL-08, FIL-09",FIL-07,Osjetila i razum,Potvrđeno,1,FIL-2012-I-K1-P21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-11-003,"FIL-08, FIL-09",FIL-10,Od problema do usporedbe autora,Potvrđeno,1,FIL-2012-I-K1-P21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-11-003,"FIL-08, FIL-09",FIL-01,Filozofsko pitanje i pojam,Potvrđeno,1,FIL-2010-II-K1-P27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-11-003,"FIL-08, FIL-09",FIL-03,Zbilja i pojava,Potvrđeno,1,FIL-2010-II-K1-P21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-11-003,"FIL-08, FIL-09",FIL-07,Osjetila i razum,Potvrđeno,4,FIL-2010-II-K1-P21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-11-003,"FIL-08, FIL-09",FIL-10,Od problema do usporedbe autora,Potvrđeno,2,FIL-2011-I-K1-P19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-11-004,"FIL-08, FIL-09",FIL-04,Supstancija i uzročnost,Potvrđeno,1,FIL-2013-I-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-11-004,"FIL-08, FIL-09",FIL-07,Osjetila i razum,Potvrđeno,1,FIL-2013-I-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-12-001,FIL-10,FIL-07,Osjetila i razum,Potvrđeno,1,FIL-2013-I-K1-P19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-001,FIL-10,FIL-03,Zbilja i pojava,Potvrđeno,1,FIL-2010-II-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-001,FIL-10,FIL-04,Supstancija i uzročnost,Potvrđeno,1,FIL-2010-II-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-001,FIL-10,FIL-07,Osjetila i razum,Potvrđeno,2,FIL-2010-I-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-12-001,FIL-10,FIL-08,Skepticizam i granice spoznaje,Djelomična veza,1,FIL-2013-II-K1-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-12-001,FIL-10,FIL-08,Skepticizam i granice spoznaje,Potvrđeno,7,FIL-2012-I-K1-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-001,FIL-10,FIL-08,Skepticizam i granice spoznaje,Potvrđeno,12,FIL-2010-I-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-12-001,FIL-10,FIL-09,Istina i mjerila istinitosti,Djelomična veza,1,FIL-2013-II-K1-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-12-001,FIL-10,FIL-09,Istina i mjerila istinitosti,Potvrđeno,6,FIL-2012-I-K1-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-12-010,"FIL-11, FIL-12",FIL-01,Filozofsko pitanje i pojam,Potvrđeno,1,FIL-2013-I-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-12-010,"FIL-11, FIL-12",FIL-02,"Bitak, biće i postajanje",Potvrđeno,2,FIL-2013-I-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-001,FIL-10,FIL-09,Istina i mjerila istinitosti,Potvrđeno,10,FIL-2010-II-K1-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-009,"FIL-11, FIL-12",FIL-13,Dužnost i autonomija,Potvrđeno,1,FIL-2011-II-K1-P17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-010,"FIL-11, FIL-12",FIL-01,Filozofsko pitanje i pojam,Potvrđeno,3,FIL-2010-I-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-010,"FIL-11, FIL-12",FIL-02,"Bitak, biće i postajanje",Potvrđeno,3,FIL-2010-I-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-12-010,"FIL-11, FIL-12",FIL-04,Supstancija i uzročnost,Potvrđeno,1,FIL-2013-I-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-12-010,"FIL-11, FIL-12",FIL-05,Sloboda i nužnost,Potvrđeno,2,FIL-2013-I-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-12-010,"FIL-11, FIL-12",FIL-13,Dužnost i autonomija,Potvrđeno,2,FIL-2012-II-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-010,"FIL-11, FIL-12",FIL-05,Sloboda i nužnost,Potvrđeno,3,FIL-2010-I-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-010,"FIL-11, FIL-12",FIL-06,"Mišljenje, vjerovanje i opravdanje",Potvrđeno,1,FIL-2011-II-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-010,"FIL-11, FIL-12",FIL-13,Dužnost i autonomija,Potvrđeno,5,FIL-2010-I-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-12-010,"FIL-11, FIL-12",FIL-16,Čovjek i politička zajednica,Potvrđeno,1,FIL-2014-I-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-01,Filozofsko pitanje i pojam,Potvrđeno,1,FIL-2012-I-K1-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-03,Zbilja i pojava,Potvrđeno,2,FIL-2013-I-K1-P17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-05,Sloboda i nužnost,Potvrđeno,1,FIL-2014-I-K1-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-06,"Mišljenje, vjerovanje i opravdanje",Potvrđeno,1,FIL-2013-II-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-11,Dobro i smisao djelovanja,Potvrđeno,1,FIL-2013-II-K1-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-12,Vrlina i dobar život,Potvrđeno,12,FIL-2012-I-K1-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-12-010,"FIL-11, FIL-12",FIL-18,"Moć, vlast i legitimnost",Potvrđeno,1,FIL-2010-II-K1-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-01,Filozofsko pitanje i pojam,Potvrđeno,2,FIL-2011-II-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-02,"Bitak, biće i postajanje",Potvrđeno,1,FIL-2010-II-K1-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-03,Zbilja i pojava,Potvrđeno,3,FIL-2010-II-K1-P6,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-04,Supstancija i uzročnost,Potvrđeno,1,FIL-2010-II-K1-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-05,Sloboda i nužnost,Potvrđeno,2,FIL-2010-II-K1-P6,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-06,"Mišljenje, vjerovanje i opravdanje",Potvrđeno,2,FIL-2010-II-K1-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-11,Dobro i smisao djelovanja,Potvrđeno,2,FIL-2010-I-K1-P22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-12,Vrlina i dobar život,Potvrđeno,18,FIL-2010-I-K1-P22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-17,Podrijetlo države i društveni ugovor,Potvrđeno,1,FIL-2014-II-K1-P26,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-19,Pravednost i jednakost,Potvrđeno,2,FIL-2013-I-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-13-001,"FIL-13, FIL-14, FIL-15",FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,3,FIL-2020-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-13-003,"FIL-13, FIL-14, FIL-15",FIL-01,Filozofsko pitanje i pojam,Potvrđeno,1,FIL-2012-I-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-13-003,"FIL-13, FIL-14, FIL-15",FIL-12,Vrlina i dobar život,Potvrđeno,3,FIL-2012-I-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-13-003,"FIL-13, FIL-14, FIL-15",FIL-12,Vrlina i dobar život,Potvrđeno,4,FIL-2010-II-K1-P18,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-13-003,"FIL-13, FIL-14, FIL-15",FIL-18,"Moć, vlast i legitimnost",Potvrđeno,1,FIL-2012-I-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-13-004,"FIL-13, FIL-14, FIL-15",FIL-12,Vrlina i dobar život,Potvrđeno,1,FIL-2012-I-K1-P8,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-13-004,"FIL-13, FIL-14, FIL-15",FIL-22,Usporedba dvaju tekstova,Potvrđeno,1,FIL-2012-I-K1-P8,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
@@ -49,11 +63,12 @@ FIL,FIL-13-005,FIL-21,FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,
 FIL,FIL-13-007,FIL-23,FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,1,FIL-2022-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-13-008,FIL-23,FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,3,FIL-2020-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-14-006,"FIL-18, FIL-19, FIL-20",FIL-01,Filozofsko pitanje i pojam,Potvrđeno,1,FIL-2014-I-K1-P12,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-14-006,"FIL-18, FIL-19, FIL-20",FIL-02,"Bitak, biće i postajanje",Potvrđeno,1,FIL-2011-II-K1-P5,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-14-006,"FIL-18, FIL-19, FIL-20",FIL-11,Dobro i smisao djelovanja,Potvrđeno,1,FIL-2013-II-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-14-006,"FIL-18, FIL-19, FIL-20",FIL-12,Vrlina i dobar život,Potvrđeno,1,FIL-2014-II-K1-P26,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-14-006,"FIL-18, FIL-19, FIL-20",FIL-13,Dužnost i autonomija,Potvrđeno,1,FIL-2014-I-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-14-006,"FIL-18, FIL-19, FIL-20",FIL-16,Čovjek i politička zajednica,Potvrđeno,3,FIL-2013-II-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-FIL,FIL-14-006,"FIL-18, FIL-19, FIL-20",FIL-17,Podrijetlo države i društveni ugovor,Potvrđeno,1,FIL-2014-II-K1-P26,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-14-006,"FIL-18, FIL-19, FIL-20",FIL-16,Čovjek i politička zajednica,Potvrđeno,5,FIL-2010-I-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+FIL,FIL-14-006,"FIL-18, FIL-19, FIL-20",FIL-17,Podrijetlo države i društveni ugovor,Potvrđeno,3,FIL-2010-I-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-14-006,"FIL-18, FIL-19, FIL-20",FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,1,FIL-2022-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-14-009,"FIL-18, FIL-19, FIL-20",FIL-16,Čovjek i politička zajednica,Potvrđeno,1,FIL-2012-II-K1-P7,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-14-009,"FIL-18, FIL-19, FIL-20",FIL-17,Podrijetlo države i društveni ugovor,Potvrđeno,1,FIL-2012-II-K1-P7,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.

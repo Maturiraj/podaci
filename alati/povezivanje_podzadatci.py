@@ -71,8 +71,10 @@ def generate(subject, count):
                 assert key == parent['Ključ SHA256'] and 1<=int(keypage)<=pages(key),ident
                 code, plan, reason = rec['Ishod'], rec['Plan'], rec['Obrazloženje'].strip()
                 status = rec['Status']
-                assert reason and status in ('Potvrđeno','Otvoreno','Djelomična veza'),ident
-                if status!='Otvoreno' or code or plan:
+                assert reason and status in ('Potvrđeno','Otvoreno','Djelomična veza','Povijesna iznimka'),ident
+                if status=='Povijesna iznimka':
+                    assert not code and not plan,ident
+                elif status!='Otvoreno' or code or plan:
                     assert set(code.split('|'))<=outcomes and set(plan.split('|'))<=plans,ident
                 if status=='Potvrđeno' and reason.startswith('Djelomično.'):
                     status='Djelomična veza'

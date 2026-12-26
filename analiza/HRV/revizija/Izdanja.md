@@ -77,3 +77,5 @@ U H31 učenik povezuje izabrani stilski postupak s učinkom na čitatelja, uspor
 Na zasebnoj grani prošlo je 347 testova. [Preglednička provjera](../../../alati/hrv_dokaz.cjs) na širinama 375 i 1280 px otvorila je svih deset primjera, provjerila objašnjenje, izmjenu, glavni odgovor, zadržavanje teksta nakon osvježavanja i nepromijenjen pokazatelj napretka. Ponoviti uz `PORT=3340 node alati/hrv_dokaz.cjs` i odgovarajući lokalni sastav aplikacije. Tablicu veza generira `python alati/hrv_dodatna_primjena.py ../hrvdok27`.
 
 Zajednički lokalni sastav aplikacije 996ac36 uključio je prijedloge skripti #27, #32–36 (stablo 8792c2d28d0c2db63aa6570664b03646f28df456) i ispiti #8 d3d7c6f. Prošao je 361 test skripti i sigurnosti. Na obje širine prošla je provjera deset novih vježbi i šest iz #33, uključujući odabir svih 18 mogućnosti i povratne informacije. To je privremeni sastav, bez spajanja ili produkcijske objave.
+
+[Obje GitHub provjere za #36](https://github.com/Maturiraj/skripte/actions/runs/51924623014) prošle su na a935140.

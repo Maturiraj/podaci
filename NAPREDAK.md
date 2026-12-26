@@ -4,7 +4,7 @@ U 35 planova izdvojeno je 62.780 zapisa. Uključeni su podzadatci i oznake skupi
 
 [Revizija registra skripti po zahtjevu](rokovi-obradeni/Skripte/README.md) · [Ljestvice pisanja od 2016.](rokovi-obradeni/HRV/Ljestvice.csv)
 
-[Zahtjevi bez kandidata za vezu](rokovi-obradeni/Zahtjevi-bez-veze.csv) obuhvaćaju 955 kataloških stavki te dodatne popise i priloge. To znači da u izvatku nema povezanoga starog pitanja. Za nova djela i druge zahtjeve bez primjera treba napisati vlastite vježbe. [Razlike u poglavljima](rokovi-obradeni/Razlike-poglavlja.csv) mogu značiti da pitanje pripada posebnoj lekciji dok plan upućuje na širi pregled.
+[Zahtjevi bez kandidata za vezu](rokovi-obradeni/Zahtjevi-bez-veze.csv) obuhvaćaju 954 kataloških stavki te dodatne popise i priloge. To znači da u izvatku nema povezanoga starog pitanja. Za nova djela i druge zahtjeve bez primjera treba napisati vlastite vježbe. [Razlike u poglavljima](rokovi-obradeni/Razlike-poglavlja.csv) mogu značiti da pitanje pripada posebnoj lekciji dok plan upućuje na širi pregled.
 
 [Odluke o bodovanju](rokovi-obradeni/Odluke-bodovanje.csv) · [podzadatci povezivanja](rokovi-obradeni/Povezivanje.csv) · [ograničenja i primjeri](rokovi-obradeni/Iznimke.md) · [knjižice polaznih tekstova Hrvatskoga](rokovi-obradeni/HRV/Polazni-tekstovi.csv)
 
@@ -12,7 +12,7 @@ U 35 planova izdvojeno je 62.780 zapisa. Uključeni su podzadatci i oznake skupi
 
 [Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [90 čestica za preslušavanje ENG 2024.](analiza/ENG/slusanje/README.md) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Broj nepotpunih nizova je 1, a broj izdvojenih datoteka drugog predmeta 1.
 
-[Pregled po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je 24336 zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Za [slušanje prema službenim prijepisima](analiza/ENG/pregled/Slusanje.md) posebno se vodi provjera zvuka.
+[Pregled po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je 24452 zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Za [slušanje prema službenim prijepisima](analiza/ENG/pregled/Slusanje.md) posebno se vodi provjera zvuka.
 
 [Lokalna provjera i objava app #54](provjera/Skripte-2027.md) · Hrvatski, Matematika, Engleski i Kemija.
 
@@ -56,7 +56,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
 | Likovna umjetnost | [69/74](analiza/LIU/Ulazi.csv) | [26](predmeti/LIU.md) | [2220](rokovi-obradeni/Dodatni/README.md) | P 0 · D 0 · A 324 | [Samo najava](rokovi-obradeni/Skripte/LIU.csv) | — | — | — | Usporediti ponovljene oznake sa slikovnim prilozima. Izraditi lekcije prema planu. |
 | Njemački jezik · A | [74/80](analiza/NJEM-A/Ulazi.csv) | [22](predmeti/NJEM-A.md) | [2376](rokovi-obradeni/Jezici/README.md) | P 0 · D 0 · A 2376 | [Samo najava](rokovi-obradeni/Skripte/NJEM-A.csv) | — | — | — | Povezati slušanje i ključeve. Izraditi lekcije prema planu. |
 | Njemački jezik · B | [84/90](analiza/NJEM-B/Ulazi.csv) | [18](predmeti/NJEM-B.md) | [1887](rokovi-obradeni/Jezici/README.md) | P 0 · D 0 · A 1887 | [Samo najava](rokovi-obradeni/Skripte/NJEM-B.csv) | — | — | — | Potražiti dijelove 1–4 za 2014-II. Izraditi lekcije prema planu. |
-| Filozofija | [54/60](analiza/FIL/Ulazi.csv) | [24](predmeti/FIL.md) | [906](rokovi-obradeni/Dodatni/README.md) · [790 pregledano](rokovi-obradeni/Status-sastavnica.csv) · [0/328 podzadataka povezivanja (82 skupine)](rokovi-obradeni/Dodatni/FIL-podzadatci.csv) | P 670 · D 76 · A 0 · otvoreno 14 | [Samo najava](rokovi-obradeni/Skripte/FIL.csv) | — | — | — | Provjeriti izdvajanje eseja i smjernica. Izraditi lekcije prema planu. |
+| Filozofija | [54/60](analiza/FIL/Ulazi.csv) | [24](predmeti/FIL.md) | [906](rokovi-obradeni/Dodatni/README.md) · [906 pregledano](rokovi-obradeni/Status-sastavnica.csv) · [328/328 podzadataka povezivanja (82 skupine)](rokovi-obradeni/Dodatni/FIL-podzadatci.csv) · [284 polja i 8 zajedničkih odgovora](analiza/FIL/Otvoreni-zadatci.csv) | P 769 · D 88 · A 0 · otvoreno 15 · [33 eseja bez pune ljestvice](analiza/FIL/Eseji.csv) | [Samo najava](rokovi-obradeni/Skripte/FIL.csv) | — | — | — | Potražiti opisivače bodovanja te razdvojiti sastavnice otvorenih zadataka. Izraditi lekcije prema planu. |
 | Španjolski jezik · A | [50/56](analiza/SPA-A/Ulazi.csv) | [20](predmeti/SPA-A.md) | [1891](rokovi-obradeni/Jezici/README.md) | P 0 · D 0 · A 1891 | [Samo najava](rokovi-obradeni/Skripte/SPA-A.csv) | — | — | — | Izostaviti englesku snimku iz 2025-II i provjeriti redoslijed. Izraditi lekcije prema planu. |
 | Španjolski jezik · B | [22/26](analiza/SPA-B/Ulazi.csv) | [17](predmeti/SPA-B.md) | [561](rokovi-obradeni/Jezici/README.md) | P 0 · D 0 · A 561 | [Samo najava](rokovi-obradeni/Skripte/SPA-B.csv) | — | — | — | Povezati slušanje i ključeve. Izraditi lekcije prema planu. |
 | Logika | [46/52](analiza/LOG/Ulazi.csv) | [21](predmeti/LOG.md) | [1784](rokovi-obradeni/Dodatni/README.md) | P 0 · D 0 · A 771 | [Samo najava](rokovi-obradeni/Skripte/LOG.csv) | — | — | — | Provjeriti formule i tablice. Izraditi lekcije prema planu. |

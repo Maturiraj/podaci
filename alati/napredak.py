@@ -71,12 +71,13 @@ def report():
     status=defaultdict(Counter)
     reviewed_ids=defaultdict(set)
     checked=defaultdict(int)
+    no_scale={r['ID'] for r in rows('analiza/FIL/Eseji.csv') if r['Dokaz o bodovanju']!='Razrađeni kriteriji teme'}
     for row in rows(prefix+'Prosudbe.csv'):
         plan=row['ID'][:5] if row['ID'][:3] in ('MAT','ENG') else row['ID'][:3]
         assert row['ID'] in counts[plan]
         assert row['ID'] not in reviewed_ids[plan]
         reviewed_ids[plan].add(row['ID'])
-        status[plan][row['Status']]+=1
+        status[plan]['Pisanje bez ljestvice' if row['ID'] in no_scale else row['Status']]+=1
         checked[plan]+=1
         mapped[plan].discard(row['ID'])
         if row['Status'] not in ('Otvoreno','Skupina','Izuzeto u knjižici','Povijesna iznimka') and row['Ishod'] and row['Poglavlje']:
@@ -140,7 +141,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
             elif k not in pilots:
                 tasks = {'GLU':'Provjeriti knjižice za 2023. i 2024. te prava na zvuk',
                          'LIU':'Usporediti ponovljene oznake sa slikovnim prilozima',
-                         'FIL':'Provjeriti izdvajanje eseja i smjernica',
+                         'FIL':'Potražiti opisivače bodovanja te razdvojiti sastavnice otvorenih zadataka',
                          'ETI':'Odvojiti esej i kriterije procjene',
                          'LOG':'Provjeriti formule i tablice',
                          'PIG':'Označiti promjene propisa i izbornih sustava',
@@ -154,6 +155,9 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                     covered=sum(r['Status']!='Za pregled' for r in parts)
                     groups=len({r['Skupina'] for r in parts})
                     cells[3]+=' · '+link(f'{covered}/{len(parts)} podzadataka povezivanja ({groups} skupine)',subs)
+                if k=='FIL':
+                    cells[4]+=' · '+link(f'{len(no_scale)} eseja bez pune ljestvice','analiza/FIL/Eseji.csv')
+                    cells[3]+=' · '+link('284 polja i 8 zajedničkih odgovora','analiza/FIL/Otvoreni-zadatci.csv')
                 if k=='NJEM-B':
                     default='Potražiti dijelove 1–4 za 2014-II'
                 elif k=='SPA-A':

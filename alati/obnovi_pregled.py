@@ -30,6 +30,8 @@ def main():
     run('prijepisi')
     run('prosudbe')
     run('povezivanje_podzadatci')
+    run('fil_eseji')
+    run('fil_sastavnice')
     run('usporedi_poglavlja')
     run('soc_revizija')
     run('napredak')
