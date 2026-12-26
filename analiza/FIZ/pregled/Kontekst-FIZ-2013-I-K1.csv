@@ -1,0 +1,25 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2013-I-K1-P1;4;4;FIZ-D22-006|FIZ-D22-010;FIZ-02|FIZ-04;Najveća akceleracija uspoređuje se po nagibu zadanih grafova brzine.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P2;4;4;FIZ-D22-010;FIZ-04;Prva dionica iz mirovanja daje ubrzanje, koje se zatim upotrebljava za drugi vremenski interval.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P3;5;5;FIZ-D22-011|FIZ-D22-013;FIZ-06;Prekid vučne niti mijenja rezultantu sila i stoga kasnije gibanje tijela.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P4;5;5;FIZ-D23-004|FIZ-D23-007;FIZ-08;Uspoređuju se početna potencijalna i udarna kinetička energija radi utvrđivanja gubitka.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P5;5;5;FIZ-D22-014;FIZ-05;Jednaka početna visina i različite vodoravne brzine omogućuju usporedbu hica po komponentama.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P6;6;6;FIZ-D24-001;FIZ-13|FIZ-14;Pri stalnom obujmu omjer tlakova dobiva se iz temperatura u kelvinima.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P7;6;6;FIZ-D24-003;FIZ-15;Zadani odnosi toplinskih kapaciteta određuju razmjenu topline pri jednakim masama.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P8;6;6;FIZ-D24-003;FIZ-15;Toplinska bilanca dviju količina vode daje konačnu temperaturu smjese.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P9;6;6;FIZ-D24-007;FIZ-16;Naboj atoma helija dobiva se zbrajanjem naboja protona i elektrona, uz neutralne neutrone.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P10;7;7;FIZ-D24-007|FIZ-D28-026;FIZ-16|FIZ-03;Vektori sila na označeni elektron zbrajaju se u geometriji jednakostraničnog trokuta.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P11;7;7;FIZ-D24-014|FIZ-D24-015|FIZ-D24-016;FIZ-18|FIZ-19;U serijskom spoju promjena podesivog otpora mijenja zajedničku struju i snage žarulja.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P12;8;8;FIZ-D25-003|FIZ-D25-004;FIZ-20;Magnetska sila pri okomitom ulazu mijenja smjer brzine elektrona, dok iznos ostaje stalan.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P13;8;8;FIZ-D25-010;FIZ-22;Skica jednostavnog njihala povezuje označene položaje s harmonijskim gibanjem.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P14;8;8;FIZ-D26-001;FIZ-25;Slika osobe u ravnom zrcalu prepoznaje se po svojstvima virtualne ravninske slike.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P15;8;8;FIZ-D26-004;FIZ-21|FIZ-23;Vrijeme prijenosa radiosignala u vakuumu dobiva se iz udaljenosti i brzine svjetlosti.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P16;9;9;FIZ-D26-003|FIZ-D30-011;FIZ-24|FIZ-32;Promjena razmaka Youngovih pruga povezuje se s promjenom valne duljine i geometrije uređaja.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P17;9;9;FIZ-D25-009|FIZ-D23-004;FIZ-22|FIZ-08;Kinetička energija pri prolasku ravnotežom odgovara elastičnoj energiji na krajnjem otklonu.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P18;9;9;FIZ-D26-013;FIZ-26;Dijelovi okna paralelni gibanju broda kontrahiraju se, a poprečne dimenzije ostaju iste.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P19;9;9;FIZ-D26-005;FIZ-21|FIZ-23;Djelomično. Položaj maksimuma zračenja uspoređuje se pri dvjema temperaturama izravnom primjenom Wienova zakona.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P20;10;10;FIZ-D26-013;FIZ-26;Brzina laserskog signala jednaka je brzini svjetlosti i kad se izvor udaljava od promatrača.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P21;10;10;FIZ-D26-009;FIZ-29;Broj nukleona izravno se očitava iz masenog broja jezgre.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P22;10;10;FIZ-D23-001;FIZ-06;Sila ruke na stol i reakcija stola na ruku čine par međudjelovanja.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P23;10;10;FIZ-D25-008|FIZ-D22-006;FIZ-21|FIZ-02;Nagibi grafova induktivnog otpora daju usporedbu induktiviteta dviju zavojnica.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K1-P24;11;11;FIZ-D26-009|FIZ-D26-012;FIZ-29;Uspoređuje se utjecaj različitih radioaktivnih emisija na broj protona u jezgri.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno

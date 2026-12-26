@@ -172,8 +172,12 @@ FIZ,FIZ-09-007,Kataloška stavka,primijeniti zakon gravitacije i analizirati gib
 FIZ,FIZ-09-008,Kataloška stavka,primijeniti zakone statike fluida (FIZ SŠ B.2.1.),FIZ-11,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-009,Kataloška stavka,primijeniti zakone dinamike fluida (FIZ SŠ C.2.2.),FIZ-12,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-010,Kataloška stavka,primijeniti model čestične građe tvari (FIZ SŠ C.2.3.),"FIZ-13, FIZ-14",https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
+FIZ,FIZ-09-011,Kataloška stavka,analizirati i primijeniti zakone idealnoga plina i molekulsko-kinetički model plina (FIZ SŠ D.2.4.),"FIZ-13, FIZ-14",https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-012,Kataloška stavka,analizirati termodinamičke procese i sustave (FIZ SŠ D.2.5.),FIZ-15,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-013,Kataloška stavka,"objasniti elektrostatičke pojave, primijeniti koncepte i zakone elektrostatike (FIZ SŠ B.2.6.)",FIZ-16,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
+FIZ,FIZ-09-014,Kataloška stavka,opisati električno polje (FIZ SŠ B.2.7.),FIZ-16,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
+FIZ,FIZ-09-015,Kataloška stavka,primijeniti zakone elektrodinamike u električnome strujnom krugu (FIZ SŠ C.2.8.),"FIZ-18, FIZ-19",https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
+FIZ,FIZ-09-016,Kataloška stavka,opisati svojstva magneta i analizirati vezu između električne struje i magnetizma (FIZ SŠ B.3.1.),FIZ-20,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-017,Kataloška stavka,analizirati magnetsko međudjelovanje i objasniti primjene (FIZ SŠ B.3.2.),FIZ-20,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-018,Kataloška stavka,analizirati elektromagnetsku indukciju i primjene (FIZ SŠ B.3.3.),FIZ-21,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-020,Kataloška stavka,"objasniti nastanak vala i analizirati valna svojstva (FIZ SŠ C.3.5., FIZ SŠ D.3.5.)",FIZ-23,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
@@ -189,7 +193,6 @@ FIZ,FIZ-D22-001,Fizička analiza,rješava problemske situacije fizičkih pojava 
 FIZ,FIZ-D22-002,Fizička analiza,numerički ili algebarski rješava problemske situacije primjenom fizičkih zakona,FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=22
 FIZ,FIZ-D22-003,Fizička analiza,grafički prikazuje podatke iz tabličnoga prikaza,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=22
 FIZ,FIZ-D22-005,Fizička analiza,tablično prikazuje podatke iz grafičkoga prikaza,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=22
-FIZ,FIZ-D22-007,Fizička analiza,ustanovljuje fizički izraz (matematičku formulaciju) na temelju danoga grafičkog prikaza,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=22
 FIZ,FIZ-D27-001,Razrada fizike,vizualizira problemsku situaciju,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=27
 FIZ,FIZ-D27-002,Razrada fizike,identificira ciljeve rješavanja problema,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=27
 FIZ,FIZ-D27-003,Razrada fizike,izabire potrebne informacije i primjenjiva fizička načela,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=27
@@ -202,7 +205,6 @@ FIZ,FIZ-D27-009,Razrada fizike,primjenjuje i pretvara mjerne jedinice,FIZ-32,htt
 FIZ,FIZ-D27-010,Razrada fizike,vrednuje postupak i rezultat,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=27
 FIZ,FIZ-D28-004,Razrada fizike,upotrebljavati zapis broja uz pomoć potencije broja 10,FIZ-01,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-005,Razrada fizike,"poznavati i ispravno upotrebljavati dekadske prefikse mjernih jedinica (piko, nano, mikro, mili, centi, deci, deka, hekto, kilo, mega)",FIZ-01,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
-FIZ,FIZ-D28-009,Razrada fizike,iskazati rezultat mjerenja s pripadajućom pogreškom,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-010,Razrada fizike,grafički prikazati međuovisnost izmjerenih veličina,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-013,Razrada fizike,nacrtati graf međuovisnosti dviju veličina na temelju podataka,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-015,Razrada fizike,upotrebljavati osnovna matematička znanja u fizičkim problemima:,FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
@@ -245,7 +247,6 @@ FIZ,FIZ-D29-025,Preporučeni pokus,Analizira utjecaj broja namotaja zavojnice na
 FIZ,FIZ-D29-026,Preporučeni pokus,Mjeri magnetsko polje Zemlje.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-027,Preporučeni pokus,Istražuje ovisnost induciranoga napona o broju zavoja transformatora.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-028,Preporučeni pokus,Mjeri ovisnost perioda titranja o duljini njihala.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
-FIZ,FIZ-D29-029,Preporučeni pokus,Mjeri akceleraciju slobodnoga pada uz pomoć njihala.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D30-001,Preporučeni pokus,Mjeri ovisnost perioda titranja opruge o masi utega.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
 FIZ,FIZ-D30-002,Preporučeni pokus,Istražuje ogib i interferenciju valova na vodi.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
 FIZ,FIZ-D30-003,Preporučeni pokus,Istražuje uvjete u kojima nastaje stojni val zvuka.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30

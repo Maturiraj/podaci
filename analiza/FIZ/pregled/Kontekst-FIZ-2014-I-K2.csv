@@ -1,0 +1,12 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2014-I-K2-P25;4;4;FIZ-D23-002|FIZ-D22-006;FIZ-06|FIZ-07|FIZ-02;Impuls sile tijekom zadanog intervala određuje se površinom ispod grafa sile u vremenu.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;1;Potvrđeno
+FIZ-2014-I-K2-P26;5;5;FIZ-D22-010;FIZ-04;Ključ računa ubrzanje formulom za stalnu akceleraciju. Dva iznosa brzine i put bez trajanja ili zakona promjene brzine ne određuju srednju akceleraciju.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;1;Otvoreno
+FIZ-2014-I-K2-P27;5;5;FIZ-D24-002;FIZ-13|FIZ-14;Srednja kinetička energija nasumičnog gibanja čestice daje apsolutnu temperaturu.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;1;Potvrđeno
+FIZ-2014-I-K2-P28;6;6;FIZ-D24-007;FIZ-16;Novi razmak naboja određuje se iz traženog omjera sila uz nepromijenjene naboje.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;1;Potvrđeno
+FIZ-2014-I-K2-P29;6;6;FIZ-D26-003;FIZ-24;Konstanta optičke rešetke proizlazi iz valne duljine, reda maksimuma i kuta.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;2;Potvrđeno
+FIZ-2014-I-K2-P30;7;7;FIZ-D26-008;FIZ-28;Energijska razlika dviju razina vodika daje frekvenciju emitiranog fotona.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;2;Potvrđeno
+FIZ-2014-I-K2-P31;7;7;FIZ-D23-008|FIZ-D22-012;FIZ-09|FIZ-06;Na vrhu ispupčenog mosta reakcija podloge i težina određuju radijalnu rezultantu.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;2;Potvrđeno
+FIZ-2014-I-K2-P32;8;8;FIZ-D24-001|FIZ-D24-003;FIZ-13|FIZ-14|FIZ-15;Rad stlačivanja pri stalnom tlaku daje početni volumen potreban za usporedbu temperatura.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;2;Potvrđeno
+FIZ-2014-I-K2-P33;8;8;FIZ-D24-013;FIZ-18|FIZ-19;Iz duljine, otpora i otpornosti dobiva se presjek žice, pa volumen i masa.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;2;Potvrđeno
+FIZ-2014-I-K2-P34;9;9;FIZ-D25-009|FIZ-D23-004;FIZ-22|FIZ-08;Iz amplitude, elongacije i energije opruge određuje se kinetička energija odnosno brzina utega.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;3;Potvrđeno
+FIZ-2014-I-K2-P35;9;9;FIZ-D26-005;FIZ-21|FIZ-23;Djelomično. Ključ primjenjuje Stefan-Boltzmannov zakon kao za crno tijelo koje zrači jednom plohom. Emisivnost i broj ploha koje zrače nisu zadani.;cb45583efeb365c7d52c41a3bbc614cd32918af12b150fc727ee385527e91b6a;3;Otvoreno

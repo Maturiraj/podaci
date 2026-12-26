@@ -1,0 +1,25 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2010-I-K1-P1;4;4;FIZ-D22-006|FIZ-D22-010;FIZ-02|FIZ-04;Prirast brzine od mirovanja određuje se iz površine pod vremenskim grafom akceleracije.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P2;5;5;FIZ-D23-008|FIZ-D23-010;FIZ-09|FIZ-10;Obodne brzine Zemlje i Mjeseca uspoređuju se prema omjerima polumjera i perioda orbita.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P3;5;5;FIZ-D23-003;FIZ-06|FIZ-07;Ukupna količina gibanja nakon sudara jednaka je početnoj količini gibanja pokretne kugle.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P4;5;5;FIZ-D23-012|FIZ-D23-013;FIZ-11;Ishodi nakon puštanja dvaju uronjenih tijela daju njihove gustoće u odnosu na vodu.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P5;5;5;FIZ-D28-003;FIZ-01;Temperatura izmjerena u kelvinima pretvara se u Celzijeve stupnjeve.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P6;6;6;FIZ-D24-002;FIZ-13|FIZ-14;Izdvaja se tvrdnja koja je nespojiva s čestičnim modelom idealnog plina.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P7;6;6;FIZ-D24-001;FIZ-13|FIZ-14;Pri istom obujmu željeni omjer tlakova ostvaruje se odgovarajućim omjerom apsolutnih temperatura.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P8;6;6;FIZ-D24-007;FIZ-16;Nabijena vodljiva kugla mijenja raspodjelu naboja na susjednoj početno neutralnoj kugli.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P9;7;7;FIZ-D24-014|FIZ-D24-015;FIZ-18|FIZ-19;Očitana struja i spojevi otpornika sa slike određuju napon između označenih točaka.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P10;7;7;FIZ-D24-012|FIZ-D24-007;FIZ-18|FIZ-19|FIZ-16;Struja i trajanje prolaska daju ukupni naboj za određivanje broja elektrona.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P11;8;8;FIZ-D24-008;FIZ-16;Relativni iznosi električnog polja određuju se iz gustoće silnica na označenim položajima.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P12;8;8;FIZ-D25-002;FIZ-20;Uz stalnu struju magnetska indukcija ravnog vodiča obrnuto je razmjerna udaljenosti.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P13;8;8;FIZ-D26-002;FIZ-25;Slika konvergentne leće prepoznaje se za realni predmet unutar žarišne daljine.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P14;9;9;FIZ-D26-003;FIZ-24;Iz valne duljine i poznatoga kuta prvog maksimuma određuje se svojstvo optičke rešetke.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P15;9;9;FIZ-D25-009|FIZ-D28-012;FIZ-22|FIZ-02;Najveća elongacija od ravnotežnog položaja očitava se na grafu titranja.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P16;9;9;FIZ-D25-013|FIZ-D25-014;FIZ-23;Na granici dvaju sredstava frekvencija ostaje ista i povezuje brzine s valnim duljinama.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P17;10;10;FIZ-D25-009|FIZ-D23-004;FIZ-22|FIZ-08;Ukupna energija neprigušenog oscilatora raspodjeljuje se između kinetičke i elastične energije.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P18;10;10;FIZ-10-004;FIZ-28;Prijelaz elektrona u niže energijsko stanje tumači se emisijom fotona.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P19;10;10;FIZ-D26-009|FIZ-D26-012;FIZ-29;Beta minus raspad identificira se prema vrsti emitirane čestice.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P20;10;10;FIZ-D26-009;FIZ-29;Protonski i maseni brojevi određuju se očuvanjem tih veličina u zadanoj nuklearnoj reakciji.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P21;10;10;FIZ-D26-006;FIZ-27;Od energije fotona oduzima se izlazni rad za račun kinetičke energije fotoelektrona.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P22;11;11;FIZ-D23-001|FIZ-D23-009;FIZ-06|FIZ-10;Sile između jabuke i Zemlje pripadaju paru međudjelovanja na različitim tijelima.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P23;11;11;FIZ-D22-014;FIZ-05;Okomita komponenta gibanja jednaka je pri slobodnom padu i vodoravnom hicu iz iste visine.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K1-P24;11;11;FIZ-D26-007;FIZ-27;Jednake de Brogliejeve valne duljine odgovaraju jednakom iznosu količine gibanja.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno

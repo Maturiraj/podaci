@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2010-I-K2-P25;4;4;FIZ-D23-004|FIZ-D23-007;FIZ-08;Razlika početne gravitacijske i udarne kinetičke energije daje energiju utrošenu protiv otpora.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K2-P26;4;4;FIZ-D23-009;FIZ-10;Masa i polumjer Marsa određuju gravitacijsku silu na kamen na njegovoj površini.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K2-P27;5;5;FIZ-D24-003;FIZ-15;Rad pri stalnom tlaku daje povećanje obujma plina.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;1;Potvrđeno
+FIZ-2010-I-K2-P28;5;5;FIZ-D25-008;FIZ-21;Suprotne reaktancije zavojnice i kondenzatora određuju ukupni otpor idealiziranog serijskog spoja.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;2;Potvrđeno
+FIZ-2010-I-K2-P29;6;6;FIZ-D25-011;FIZ-22;Frekvencija ugađanja radio prijamnika povezuje induktivitet i kapacitet LC kruga.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;2;Potvrđeno
+FIZ-2010-I-K2-P30;6;6;FIZ-D26-013;FIZ-26;Poznati omjer laboratorijskog i svojstvenog vremena života čestice određuje njezinu relativističku brzinu.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;2;Potvrđeno
+FIZ-2010-I-K2-P31;7;7;FIZ-D22-012|FIZ-D22-013;FIZ-06;Uz uvjete zadane za koloturu i nit razmatra se zajedničko gibanje dvaju povezanih tijela.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;2;Potvrđeno
+FIZ-2010-I-K2-P32;7;7;FIZ-D24-003;FIZ-15;Toplinska bilanca uključuje vodu i aluminijski lonac koji se istodobno zagrijavaju.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;3;Potvrđeno
+FIZ-2010-I-K2-P33.1;8;8;FIZ-D25-005|FIZ-D25-006;FIZ-21;Iznos napona na krajevima pokretnog štapa određuje se geometrijom gibanja u magnetskom polju.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;3;Potvrđeno
+FIZ-2010-I-K2-P33.2;8;8;FIZ-D25-003|FIZ-D25-005;FIZ-20|FIZ-21;Smjer magnetske sile na naboje u pokretnom štapu određuje polaritet njegovih krajeva.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;3;Potvrđeno
+FIZ-2010-I-K2-P34;9;9;FIZ-D28-007|FIZ-D28-008|FIZ-D28-009|FIZ-D30-011;FIZ-02|FIZ-32;Ponovljena mjerenja valne duljine u Youngovu pokusu obrađuju se sredinom i pripadnom pogreškom.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;3;Potvrđeno
+FIZ-2010-I-K2-P35;9;9;FIZ-D26-005;FIZ-21|FIZ-23;Djelomično. Maksimum spektra zadanom valnom duljinom daje temperaturu. Snaga se dalje određuje s pomoću Stefan-Boltzmannova zakona.;eaae7644f6c3e2e228a463bae7f67f484a068c180dc4b962199bcb3ace0abe28;4;Potvrđeno
