@@ -1,6 +1,6 @@
 # Francuski jezik · B · 2026./27.
 
-[Plan poglavlja](../predmeti/FRA-B.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/FRA-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/FRA-B.md) · [Plan poglavlja](../predmeti/FRA-B.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/FRA-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

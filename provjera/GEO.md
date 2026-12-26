@@ -1,6 +1,6 @@
 # Geografija · 2026./27.
 
-[Plan poglavlja](../predmeti/GEO.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/GEO-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/GEO.md) · [Plan poglavlja](../predmeti/GEO.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/GEO-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

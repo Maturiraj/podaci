@@ -1,6 +1,6 @@
 # Hrvatski jezik · 2026./27.
 
-[Plan poglavlja](../predmeti/HRV.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/HRV.md) · [Plan poglavlja](../predmeti/HRV.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

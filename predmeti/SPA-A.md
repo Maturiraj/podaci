@@ -1,6 +1,6 @@
 # Španjolski jezik · A
 
-[Provjera ishoda i skripti](../provjera/SPA-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/SPA-A.md) · [Početna provjera i izvori](../provjera/SPA-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 20 · Prvi rok 9. 6. · Drugi rok 2. 9.
 
@@ -20,7 +20,7 @@ Na B provjeriti cjelovitost odgovora od 60–80 riječi. Na A tražiti koherentn
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Jezična preciznost (9)
 
@@ -29,7 +29,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | SPAA-01 | Indefinido, imperfecto i perfecto | Novo |  |
 | SPAA-02 | Slijed prošlih događaja | Novo |  |
 | SPAA-03 | Futur i kondicional | Novo |  |
-| SPAA-04 | Subjuntivo i izrazi stava | Novo |  |
+| SPAA-04 | Subjuntivo i izrazi stava | Novo | Izraziti isti stav u dva konteksta. Objasniti izbor između indikativa i subjunktiva pa ga upotrijebiti u tekstu. |
 | SPAA-05 | Uvjetne rečenice | Novo |  |
 | SPAA-06 | Objektne zamjenice i udvajanje | Novo |  |
 | SPAA-07 | Uporabe se | Novo |  |
@@ -76,10 +76,29 @@ RAE i ASALE za standard i uporabu, kataloški dodatci za gramatički opseg.
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/SPA-A.csv) · 44 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/SPA-A.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/SPA-A.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| SPAA-01 | 0 | 0 |
+| SPAA-02 | 0 | 0 |
+| SPAA-03 | 0 | 0 |
+| SPAA-04 | 0 | 0 |
+| SPAA-05 | 0 | 0 |
+| SPAA-06 | 0 | 0 |
+| SPAA-07 | 0 | 0 |
+| SPAA-08 | 0 | 0 |
+| SPAA-09 | 0 | 0 |
+| SPAA-10 | 11 | 0 |
+| SPAA-11 | 11 | 0 |
+| SPAA-12 | 11 | 0 |
+| SPAA-13 | 11 | 0 |
+| SPAA-14 | 8 | 0 |
+| SPAA-15 | 8 | 0 |
+| SPAA-16 | 8 | 0 |
+| SPAA-17 | 8 | 0 |
+| SPAA-18 | 8 | 0 |
+| SPAA-19 | 8 | 0 |
+| SPAA-20 | 0 | 0 |

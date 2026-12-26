@@ -1,6 +1,6 @@
 # Fizika
 
-[Provjera ishoda i skripti](../provjera/FIZ.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/FIZ.md) · [Početna provjera i izvori](../provjera/FIZ.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 32 · Prvi rok 7. 6. · Drugi rok 26. 8.
 
@@ -20,7 +20,7 @@ Bodovati skicu, zakon, pretvorbu u SI, račun i fizički smisao prema tipu zadat
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Mjerenje i prikaz podataka (3)
 
@@ -80,14 +80,14 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | FIZ-27 | Fotoni i fotoelektrični učinak | Novo |  |
 | FIZ-28 | Atomski spektri i valovi materije | Novo |  |
 | FIZ-29 | Jezgra, radioaktivnost i energija | Novo |  |
-| FIZ-30 | Nastanak i struktura svemira | Novo |  |
+| FIZ-30 | Nastanak i struktura svemira | Novo | Model nastanka i strukture svemira. Razlučiti opažanje pomaka spektralnih linija od zaključka o širenju svemira. |
 
 ### Primjena (2)
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
 | FIZ-31 | Odabir formule i prikaz postupka | Novo |  |
-| FIZ-32 | Analiza pokusa i probni ispit | Novo |  |
+| FIZ-32 | Analiza pokusa i probni ispit | Novo | Za svaku preporučenu vježbu odrediti zavisnu i nezavisnu veličinu, kontrolu, mjernu pogrešku i zaključak koji mjerenje dopušta. |
 
 ## Rad s izvorima
 
@@ -103,10 +103,41 @@ NCVVO formule i ishodi, PhET za provjeru ponašanja modela. Zabilježiti pretpos
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/FIZ.csv) · 80 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/FIZ.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/FIZ.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| FIZ-01 | 0 | 4 |
+| FIZ-02 | 0 | 16 |
+| FIZ-03 | 0 | 2 |
+| FIZ-04 | 1 | 2 |
+| FIZ-05 | 0 | 1 |
+| FIZ-06 | 3 | 6 |
+| FIZ-07 | 1 | 2 |
+| FIZ-08 | 1 | 4 |
+| FIZ-09 | 1 | 1 |
+| FIZ-10 | 1 | 2 |
+| FIZ-11 | 1 | 3 |
+| FIZ-12 | 1 | 1 |
+| FIZ-13 | 2 | 4 |
+| FIZ-14 | 2 | 4 |
+| FIZ-15 | 1 | 4 |
+| FIZ-16 | 2 | 4 |
+| FIZ-17 | 0 | 1 |
+| FIZ-18 | 1 | 5 |
+| FIZ-19 | 1 | 5 |
+| FIZ-20 | 2 | 4 |
+| FIZ-21 | 2 | 6 |
+| FIZ-22 | 1 | 4 |
+| FIZ-23 | 3 | 7 |
+| FIZ-24 | 1 | 1 |
+| FIZ-25 | 1 | 2 |
+| FIZ-26 | 1 | 1 |
+| FIZ-27 | 1 | 2 |
+| FIZ-28 | 1 | 1 |
+| FIZ-29 | 2 | 4 |
+| FIZ-30 | 1 | 1 |
+| FIZ-31 | 0 | 15 |
+| FIZ-32 | 0 | 55 |

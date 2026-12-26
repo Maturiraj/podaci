@@ -1,6 +1,6 @@
 # Hrvatski jezik
 
-[Provjera ishoda i skripti](../provjera/HRV.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/HRV.md) · [Početna provjera i izvori](../provjera/HRV.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 32 · Prvi rok 16. 6., 17. 6. · Drugi rok 23. 8., 24. 8.
 
@@ -20,7 +20,7 @@ Odvojiti čitanje, jezične zadatke, sažetak i esej. Provjeriti svih šest godi
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Svjetska književnost (10)
 
@@ -72,7 +72,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | H25 | Pravopis | Zadržati |  |
 | H26 | Interpunkcija | Zadržati |  |
-| H27 | Školski esej | Doraditi | Interpretacijski esej, 440 riječi i službene sastavnice. Povezati svih šest godišnjih jedinica. |
+| H27 | Školski esej | Doraditi | Interpretacijski esej, 440 riječi i službene sastavnice. Povezati svih šest godišnjih jedinica. Za esej 2026./27. obraditi Stranca, Zločin i kaznu, Novelu od Stanca, Matošev izbor novela, Hamleta i Šimićev izbor poezije. Za svaki naslov izraditi tezu, dvije tekstualne potvrde i usporedni zadatak. |
 | H28 | Sažetak | Doraditi | Provjeriti duljinu oglednih sažetaka, 200–250 riječi. |
 
 ### Dopune za 2027. (4)
@@ -81,8 +81,8 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | H29 | Matoš • Camao, Cvijet sa raskršća i Kip domovine leta 188* | Novo |  |
 | H30 | Šimić • izbor iz poezije | Novo |  |
-| H31 | Čitanje neknjiževnih tekstova i grafičkih prikaza | Novo |  |
-| H32 | Čitanje nepoznatog književnog ulomka | Novo |  |
+| H31 | Čitanje neknjiževnih tekstova i grafičkih prikaza | Novo | Kultura i mediji. Razlikovati činjenice, stavove i prikrivene poruke, usporediti učinak dvaju prikaza istog događaja i obrazložiti vezu s kulturnim identitetom. |
+| H32 | Čitanje nepoznatog književnog ulomka | Novo | Uz nepoznati ulomak označiti doslovni podatak pa izvesti zaključak koji nije izravno naveden. |
 
 ## Rad s izvorima
 
@@ -97,12 +97,41 @@ e-Lektire za provjeru izdanja i ulomaka, Hrvatski pravopis IHJJ-a za normu. Zabi
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/HRV.csv) · 72 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/HRV.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-Starije razine A i B služe za vježbanje pojedinačnih vještina. Format aktualnog ispita određuje katalog za 2027.
-
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/HRV.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| H01 | 4 | 0 |
+| H02 | 4 | 0 |
+| H03 | 4 | 0 |
+| H04 | 4 | 0 |
+| H05 | 4 | 0 |
+| H06 | 4 | 0 |
+| H07 | 4 | 0 |
+| H08 | 4 | 0 |
+| H09 | 4 | 0 |
+| H10 | 4 | 0 |
+| H11 | 0 | 0 |
+| H12 | 0 | 0 |
+| H13 | 0 | 2 |
+| H14 | 0 | 2 |
+| H15 | 0 | 2 |
+| H16 | 0 | 2 |
+| H17 | 1 | 0 |
+| H18 | 1 | 0 |
+| H19 | 4 | 4 |
+| H20 | 4 | 4 |
+| H21 | 4 | 4 |
+| H22 | 2 | 4 |
+| H23 | 1 | 4 |
+| H24 | 0 | 4 |
+| H25 | 1 | 0 |
+| H26 | 1 | 0 |
+| H27 | 9 | 31 |
+| H28 | 9 | 4 |
+| H29 | 0 | 3 |
+| H30 | 0 | 3 |
+| H31 | 20 | 12 |
+| H32 | 18 | 33 |

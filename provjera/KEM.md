@@ -1,6 +1,6 @@
 # Kemija · 2026./27.
 
-[Plan poglavlja](../predmeti/KEM.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/KEM-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/KEM.md) · [Plan poglavlja](../predmeti/KEM.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/KEM-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

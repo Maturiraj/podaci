@@ -1,6 +1,6 @@
 # Talijanski jezik · B
 
-[Provjera ishoda i skripti](../provjera/TAL-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/TAL-B.md) · [Početna provjera i izvori](../provjera/TAL-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 17 · Prvi rok 23. 6. · Drugi rok 3. 9.
 
@@ -20,7 +20,7 @@ Na B vježbati poruku od 60–80 riječi. Na A 150–180 riječi uz provjeru gla
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Svakodnevna komunikacija (3)
 
@@ -48,7 +48,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | TALB-11 | Obavijesti i upute | Novo |  |
 | TALB-12 | Dopunjavanje kratkog teksta | Novo |  |
-| TALB-13 | Slušanje vremena i smjera | Novo |  |
+| TALB-13 | Slušanje vremena i smjera | Novo | Iz razgovora izdvojiti prvotni prijedlog i naknadno izmijenjeno vrijeme sastanka. |
 | TALB-14 | Zaključivanje iz dijaloga | Novo |  |
 
 ### Pisanje (3)
@@ -72,10 +72,26 @@ Treccani za jezične dvojbe, službeni primjeri za vrstu teksta. Ne koristiti ka
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/TAL-B.csv) · 31 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/TAL-B.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/TAL-B.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| TALB-01 | 0 | 0 |
+| TALB-02 | 0 | 0 |
+| TALB-03 | 0 | 0 |
+| TALB-04 | 0 | 0 |
+| TALB-05 | 0 | 0 |
+| TALB-06 | 0 | 0 |
+| TALB-07 | 0 | 0 |
+| TALB-08 | 0 | 0 |
+| TALB-09 | 0 | 0 |
+| TALB-10 | 0 | 0 |
+| TALB-11 | 9 | 0 |
+| TALB-12 | 9 | 0 |
+| TALB-13 | 6 | 0 |
+| TALB-14 | 6 | 0 |
+| TALB-15 | 6 | 0 |
+| TALB-16 | 6 | 0 |
+| TALB-17 | 0 | 0 |

@@ -1,6 +1,6 @@
 # Engleski jezik · A
 
-[Provjera ishoda i skripti](../provjera/ENG-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/ENG-A.md) · [Početna provjera i izvori](../provjera/ENG-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 21 · Prvi rok 18. 6. · Drugi rok 27. 8.
 
@@ -20,7 +20,7 @@ Na A odvojiti raspravljački esej 200–250 riječi od ostalih žanrova. Na B od
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Uvod i orijentacija (2)
 
@@ -53,7 +53,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
-| ENG-A 13 | Esej — argumentacija | Zadržati |  |
+| ENG-A 13 | Esej — argumentacija | Zadržati | U eseju razraditi obje strane zadanog pitanja, svaki razlog potkrijepiti primjerom i povezati zaključak s početnim stavom. |
 | ENG-A 14 | Esej — bodovanje i greške | Doraditi | Ukloniti proturječno bodovanje eseja ispod 70 riječi. |
 | ENG-A 15 | E-mail i formalno pismo | Dodatak | Označiti kao proširenje pisanja. |
 | ENG-A 16 | Članak i recenzija | Dodatak | Odvojiti od obveznog eseja. |
@@ -91,10 +91,30 @@ NCVVO snimke i knjižice za format, Cambridge Dictionary za kolokacije i uporabu
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/ENG-A.csv) · 110 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/ENG-A.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/ENG-A.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| ENG-A 01 | 0 | 0 |
+| ENG-A 02 | 0 | 0 |
+| ENG-A 03 | 0 | 0 |
+| ENG-A 04 | 0 | 0 |
+| ENG-A 05 | 0 | 0 |
+| ENG-A 06 | 0 | 0 |
+| ENG-A 07 | 0 | 0 |
+| ENG-A 08 | 0 | 0 |
+| ENG-A 09 | 0 | 0 |
+| ENG-A 10 | 0 | 0 |
+| ENG-A 11 | 0 | 0 |
+| ENG-A 12 | 0 | 0 |
+| ENG-A 13 | 10 | 0 |
+| ENG-A 14 | 10 | 0 |
+| ENG-A 15 | 0 | 0 |
+| ENG-A 16 | 0 | 0 |
+| ENG-A 17 | 12 | 0 |
+| ENG-A 18 | 12 | 0 |
+| ENG-A 19 | 0 | 0 |
+| ENG-A 20 | 0 | 0 |
+| ENG-A N1 | 8 | 0 |

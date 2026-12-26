@@ -1,6 +1,6 @@
 # Francuski jezik · B
 
-[Provjera ishoda i skripti](../provjera/FRA-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/FRA-B.md) · [Početna provjera i izvori](../provjera/FRA-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 17 · Prvi rok 3. 6. · Drugi rok 19. 8.
 
@@ -20,7 +20,7 @@ B traži 60–80, A 150–180 riječi. Razlikovati pogrešno prepoznatu govornu 
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Svakodnevna komunikacija (3)
 
@@ -48,7 +48,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | FRAB-11 | Obavijesti i dopisivanje | Novo |  |
 | FRAB-12 | Izbor riječi iz konteksta | Novo |  |
-| FRAB-13 | Slušanje brojeva i najava | Novo |  |
+| FRAB-13 | Slušanje brojeva i najava | Novo | U najavi promjene termina razlikovati dva slična broja i upisati konačni datum i sat. |
 | FRAB-14 | Razgovor i promjena plana | Novo |  |
 
 ### Pisanje (3)
@@ -72,10 +72,26 @@ Dictionnaire de l’Académie française za oblike i značenje, NCVVO za odredni
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/FRA-B.csv) · 17 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/FRA-B.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/FRA-B.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| FRAB-01 | 0 | 0 |
+| FRAB-02 | 0 | 0 |
+| FRAB-03 | 0 | 0 |
+| FRAB-04 | 0 | 0 |
+| FRAB-05 | 0 | 0 |
+| FRAB-06 | 0 | 0 |
+| FRAB-07 | 0 | 0 |
+| FRAB-08 | 0 | 0 |
+| FRAB-09 | 0 | 0 |
+| FRAB-10 | 0 | 0 |
+| FRAB-11 | 8 | 0 |
+| FRAB-12 | 8 | 0 |
+| FRAB-13 | 6 | 0 |
+| FRAB-14 | 6 | 0 |
+| FRAB-15 | 8 | 0 |
+| FRAB-16 | 8 | 0 |
+| FRAB-17 | 0 | 0 |

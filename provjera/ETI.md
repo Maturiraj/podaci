@@ -1,6 +1,6 @@
 # Etika · 2026./27.
 
-[Plan poglavlja](../predmeti/ETI.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/ETI-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/ETI.md) · [Plan poglavlja](../predmeti/ETI.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/ETI-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

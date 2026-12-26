@@ -1,6 +1,6 @@
 # Biologija
 
-[Provjera ishoda i skripti](../provjera/BIO.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/BIO.md) · [Početna provjera i izvori](../provjera/BIO.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 28 · Prvi rok 10. 6. · Drugi rok 31. 8.
 
@@ -20,14 +20,14 @@ Odvojiti opažanje od zaključka. Uz svaku tvrdnju navesti podatak i mogući dru
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Organizacija živoga svijeta (5)
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
 | BIO-01 | Biološke razine i svojstva života | Novo |  |
-| BIO-02 | Biomolekule i organizacija stanice | Novo |  |
+| BIO-02 | Biomolekule i organizacija stanice | Novo | Usporediti kemijski sastav tjelesnih tekućina i morske vode. Povezati s postankom prvih stanica i ulogom staničnih dijelova te objasniti selektivnu propusnost u BIO-03. |
 | BIO-03 | Membrane i prijenos tvari | Novo |  |
 | BIO-04 | Prokarioti, eukarioti i virusi | Novo |  |
 | BIO-05 | Raznolikost i srodnost organizama | Novo |  |
@@ -48,7 +48,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | BIO-10 | Prehrana i probava | Novo |  |
 | BIO-11 | Izmjena plinova i krvotok | Novo |  |
 | BIO-12 | Izlučivanje i osmoregulacija | Novo |  |
-| BIO-13 | Imunost i zdravlje | Novo |  |
+| BIO-13 | Imunost i zdravlje | Novo | Na primjeru epidemijskog lanca odrediti način prijenosa, preventivnu mjeru i njezino ograničenje. Razlikovati prevenciju i prvu pomoć. |
 | BIO-14 | Živčani sustav i osjetila | Novo |  |
 | BIO-15 | Hormonska regulacija | Novo |  |
 | BIO-16 | Potpora i kretanje | Novo |  |
@@ -61,7 +61,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | BIO-18 | Stanični ciklus, mitoza i mejoza | Novo |  |
 | BIO-19 | Razmnožavanje i razvoj | Novo |  |
 | BIO-20 | Križanja i zaključivanje iz rodoslovlja | Novo |  |
-| BIO-21 | Mutacije i varijabilnost | Novo |  |
+| BIO-21 | Mutacije i varijabilnost | Novo | Odvojiti varijabilnost i mutacije od genetičkog inženjerstva. Odvagnuti rizike i koristi biotehnologije na konkretnim podacima. |
 | BIO-22 | Evolucija i prirodna selekcija | Novo |  |
 
 ### Ekosustavi (3)
@@ -78,7 +78,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | BIO-26 | Hipoteza, varijable i kontrole | Novo |  |
 | BIO-27 | Grafovi, mjerenja i zaključci | Novo |  |
-| BIO-28 | Povezivanje procesa u ispitnoj knjižici | Novo |  |
+| BIO-28 | Povezivanje procesa u ispitnoj knjižici | Novo | Uključiti bioetiku, pouzdanost izvora, odgovornost za zdravlje i razliku između rezultata istraživanja i vrijednosnog suda. |
 
 ## Rad s izvorima
 
@@ -94,10 +94,37 @@ Kataloške tablice i odobreni udžbenici za opseg, OpenStax Biology 2e za dodatn
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/BIO.csv) · 87 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/BIO.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/BIO.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| BIO-01 | 12 | 0 |
+| BIO-02 | 4 | 0 |
+| BIO-03 | 10 | 0 |
+| BIO-04 | 7 | 0 |
+| BIO-05 | 8 | 0 |
+| BIO-06 | 2 | 0 |
+| BIO-07 | 7 | 0 |
+| BIO-08 | 4 | 0 |
+| BIO-09 | 6 | 0 |
+| BIO-10 | 13 | 0 |
+| BIO-11 | 5 | 0 |
+| BIO-12 | 12 | 0 |
+| BIO-13 | 22 | 0 |
+| BIO-14 | 13 | 0 |
+| BIO-15 | 15 | 0 |
+| BIO-16 | 5 | 0 |
+| BIO-17 | 14 | 0 |
+| BIO-18 | 18 | 0 |
+| BIO-19 | 16 | 0 |
+| BIO-20 | 4 | 0 |
+| BIO-21 | 11 | 0 |
+| BIO-22 | 29 | 0 |
+| BIO-23 | 28 | 0 |
+| BIO-24 | 11 | 0 |
+| BIO-25 | 28 | 0 |
+| BIO-26 | 13 | 0 |
+| BIO-27 | 4 | 0 |
+| BIO-28 | 4 | 0 |

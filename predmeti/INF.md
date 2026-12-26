@@ -1,6 +1,6 @@
 # Informatika
 
-[Provjera ishoda i skripti](../provjera/INF.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/INF.md) · [Početna provjera i izvori](../provjera/INF.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 24 · Prvi rok 11. 6. · Drugi rok 1. 9.
 
@@ -20,7 +20,7 @@ Za isti algoritam tražiti predviđanje i obrazloženje. Vježbati i zatvorene i
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Informacije i tehnologija (7)
 
@@ -28,7 +28,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | INF-01 | Komponente računala | Novo |  |
 | INF-02 | Memorija i veličina podataka | Novo |  |
-| INF-03 | Mape, datoteke i formati | Novo |  |
+| INF-03 | Mape, datoteke i formati | Novo | Sažimanje datoteka sa i bez gubitaka. Odabrati metodu za tekst i sliku, izračunati uštedu prostora i provjeriti mogućnost potpune obnove. |
 | INF-04 | Brojevni sustavi | Novo |  |
 | INF-05 | Zapis brojeva i znakova | Novo |  |
 | INF-06 | Logičke operacije i sklopovi | Novo |  |
@@ -57,7 +57,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | INF-19 | Vrednovanje izvora i digitalna suradnja | Novo |  |
 | INF-20 | Internetske usluge i dijeljenje sadržaja | Novo |  |
 | INF-21 | Privatnost, autorska prava i e-društvo | Novo |  |
-| INF-22 | Zaštita digitalnog identiteta | Novo |  |
+| INF-22 | Zaštita digitalnog identiteta | Novo | Razlikovati zlonamjerne programe, elektroničke napade i krađu identiteta. Na opisu incidenta odabrati zaštitnu mjeru. |
 
 ### Primjena (2)
 
@@ -79,10 +79,33 @@ NCVVO izdanje iz studenoga 2026. ima prednost. Dokumentacija odabranog jezika sl
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/INF.csv) · 77 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/INF.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/INF.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| INF-01 | 1 | 0 |
+| INF-02 | 0 | 0 |
+| INF-03 | 2 | 0 |
+| INF-04 | 1 | 0 |
+| INF-05 | 1 | 0 |
+| INF-06 | 1 | 0 |
+| INF-07 | 0 | 0 |
+| INF-08 | 1 | 0 |
+| INF-09 | 1 | 0 |
+| INF-10 | 1 | 0 |
+| INF-11 | 1 | 0 |
+| INF-12 | 1 | 0 |
+| INF-13 | 1 | 0 |
+| INF-14 | 2 | 0 |
+| INF-15 | 1 | 0 |
+| INF-16 | 1 | 0 |
+| INF-17 | 1 | 0 |
+| INF-18 | 1 | 0 |
+| INF-19 | 3 | 0 |
+| INF-20 | 3 | 0 |
+| INF-21 | 2 | 0 |
+| INF-22 | 1 | 0 |
+| INF-23 | 0 | 0 |
+| INF-24 | 0 | 0 |

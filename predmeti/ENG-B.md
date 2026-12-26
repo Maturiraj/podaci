@@ -1,6 +1,6 @@
 # Engleski jezik · B
 
-[Provjera ishoda i skripti](../provjera/ENG-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/ENG-B.md) · [Početna provjera i izvori](../provjera/ENG-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 16 · Prvi rok 18. 6. · Drugi rok 27. 8.
 
@@ -20,7 +20,7 @@ Na A odvojiti raspravljački esej 200–250 riječi od ostalih žanrova. Na B od
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Gramatika (7)
 
@@ -56,7 +56,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
-| ENG-B N1 | Slušanje bez prijepisa i provjera nakon pokušaja | Novo |  |
+| ENG-B N1 | Slušanje bez prijepisa i provjera nakon pokušaja | Novo | Razlikovati doslovnu i implicitnu poruku. Iz kratkog dijaloga izvesti namjeru govornika pa označiti ključni izraz u prijepisu. |
 
 ## Rad s izvorima
 
@@ -71,10 +71,25 @@ NCVVO snimke i knjižice za format, Cambridge Dictionary za kolokacije i uporabu
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/ENG-B.csv) · 120 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/ENG-B.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/ENG-B.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| ENG-B 01 | 0 | 0 |
+| ENG-B 02 | 0 | 0 |
+| ENG-B 03 | 0 | 0 |
+| ENG-B 04 | 0 | 0 |
+| ENG-B 05 | 0 | 0 |
+| ENG-B 06 | 0 | 0 |
+| ENG-B 07 | 0 | 0 |
+| ENG-B 08 | 0 | 0 |
+| ENG-B 09 | 10 | 0 |
+| ENG-B 10 | 8 | 0 |
+| ENG-B 11 | 8 | 0 |
+| ENG-B 12 | 0 | 0 |
+| ENG-B 13 | 0 | 0 |
+| ENG-B 14 | 0 | 0 |
+| ENG-B 15 | 0 | 0 |
+| ENG-B N1 | 8 | 0 |

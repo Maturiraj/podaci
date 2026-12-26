@@ -1,6 +1,6 @@
 # Glazbena umjetnost · 2026./27.
 
-[Plan poglavlja](../predmeti/GLU.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/GLU-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/GLU.md) · [Plan poglavlja](../predmeti/GLU.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/GLU-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

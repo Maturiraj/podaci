@@ -1,6 +1,6 @@
 # Talijanski jezik · A · 2026./27.
 
-[Plan poglavlja](../predmeti/TAL-A.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/TAL-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/TAL-A.md) · [Plan poglavlja](../predmeti/TAL-A.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/TAL-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

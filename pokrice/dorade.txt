@@ -1,0 +1,50 @@
+SOC|1|Sociološka imaginacija na primjeru prekida školovanja. Razlikovati osobnu teškoću od strukturnog problema.
+SOC|15|Razlikovati horizontalnu, vertikalnu, unutar- i međugeneracijsku pokretljivost. Izraditi tablicu zanimanja dviju generacija.
+HRV|27|Za esej 2026./27. obraditi Stranca, Zločin i kaznu, Novelu od Stanca, Matošev izbor novela, Hamleta i Šimićev izbor poezije. Za svaki naslov izraditi tezu, dvije tekstualne potvrde i usporedni zadatak.
+HRV|31|Kultura i mediji. Razlikovati činjenice, stavove i prikrivene poruke, usporediti učinak dvaju prikaza istog događaja i obrazložiti vezu s kulturnim identitetom.
+HRV|32|Uz nepoznati ulomak označiti doslovni podatak pa izvesti zaključak koji nije izravno naveden.
+MAT-A|23|Usporediti dva modela slučajnog pokusa, obrazložiti prostor ishoda i provjeriti račun komplementom.
+MAT-B|24|Na malom skupu jednako mogućih ishoda označiti povoljne i provjeriti da je rezultat između nule i jedan.
+ENG-A|13|U eseju razraditi obje strane zadanog pitanja, svaki razlog potkrijepiti primjerom i povezati zaključak s početnim stavom.
+ENG-B|16|Razlikovati doslovnu i implicitnu poruku. Iz kratkog dijaloga izvesti namjeru govornika pa označiti ključni izraz u prijepisu.
+KEM|9|Uključiti razdvajanje smjesa, koloide i koligativna svojstva. Pri jednakoj temperaturi usporediti učinak broja otopljenih čestica na vrelište i ledište.
+KEM|26|Elektroliza. Iz jakosti struje i vremena odrediti naboj, zatim količinu elektrona i promjenu mase elektrode.
+KEM|45|Izbor pribora, piktogrami opasnosti i očitavanje mjerenja. Odvojiti opažanje od zaključka na podacima iz kataloških primjera pokusa.
+FIZ|30|Model nastanka i strukture svemira. Razlučiti opažanje pomaka spektralnih linija od zaključka o širenju svemira.
+FIZ|32|Za svaku preporučenu vježbu odrediti zavisnu i nezavisnu veličinu, kontrolu, mjernu pogrešku i zaključak koji mjerenje dopušta.
+BIO|2|Usporediti kemijski sastav tjelesnih tekućina i morske vode. Povezati s postankom prvih stanica i ulogom staničnih dijelova te objasniti selektivnu propusnost u BIO-03.
+BIO|13|Na primjeru epidemijskog lanca odrediti način prijenosa, preventivnu mjeru i njezino ograničenje. Razlikovati prevenciju i prvu pomoć.
+BIO|21|Odvojiti varijabilnost i mutacije od genetičkog inženjerstva. Odvagnuti rizike i koristi biotehnologije na konkretnim podacima.
+BIO|28|Uključiti bioetiku, pouzdanost izvora, odgovornost za zdravlje i razliku između rezultata istraživanja i vrijednosnog suda.
+FRA-A|4|U pisanom argumentu odabrati subjonctif ili indikativ i objasniti kako promjena izraza mijenja izbor načina.
+FRA-B|13|U najavi promjene termina razlikovati dva slična broja i upisati konačni datum i sat.
+LAT-A|1|Prije deklinacija usporediti klasični i tradicionalni izgovor na istim riječima. Označiti naglasak i primijeniti oba pravila na novom primjeru.
+LAT-A|16|Prozodija. Prepoznati daktilski heksametar i elegijski distih, u stihu označiti granice stopa i razlikovati heksametar od pentametra.
+LAT-B|1|Pročitati isti zapis klasično i tradicionalno, označiti mjesto naglaska te razliku objasniti pravilom.
+LIU|25|Za svih 30 primjera izraditi identifikacijsku karticu s nazivom, autorom kada je poznat, datacijom, lokalitetom i vidljivim stilskim obilježjem.
+NJEM-A|21|U završnoj redakturi eseja obrazložiti položaj glagola u glavnoj i zavisnoj rečenici te provjeriti povezanost odlomaka.
+NJEM-B|15|U dijalogu zaključiti što govornik namjerava i potkrijepiti zaključak jezičnim signalom iz snimke.
+FIL|22|Isti problem riješiti iz perspektive dviju teorija i obrazložiti koja različita pretpostavka dovodi do kojeg zaključka.
+SPA-A|4|Izraziti isti stav u dva konteksta. Objasniti izbor između indikativa i subjunktiva pa ga upotrijebiti u tekstu.
+SPA-B|13|Iz govorne najave izdvojiti početnu cijenu i cijenu nakon popusta te prepoznati koja je trenutačno važeća.
+LOG|20|U istom argumentu pronaći dvije pogreške. Za svaku navesti spornu premisu ili prijelaz i predložiti ispravak.
+POV|31|Usporediti dva izvora o razvoju Hrvatske, Europe i svijeta u 21. stoljeću. Razdvojiti neslaganje oko činjenica od razlike u interpretaciji.
+PSI|22|Prosocijalno ponašanje. Za situaciju isključivanja vršnjaka osmisliti pomoć, objasniti ulogu prisutnosti drugih i predvidjeti učinak postupka.
+INF|3|Sažimanje datoteka sa i bez gubitaka. Odabrati metodu za tekst i sliku, izračunati uštedu prostora i provjeriti mogućnost potpune obnove.
+INF|22|Razlikovati zlonamjerne programe, elektroničke napade i krađu identiteta. Na opisu incidenta odabrati zaštitnu mjeru.
+PIG|15|Politička i gospodarska tranzicija Republike Hrvatske. Na vremenskoj crti povezati višestranačje i institucionalne promjene s promjenama vlasništva i tržišnim reformama. Razlikovati pokazatelj od tumačenja.
+GEO|1|Uvodna cjelina Zemlja u svemiru. Na dva prikaza razlikovati strukturu svemira i Sunčeva sustava, odrediti položaj Zemlje te povezati tehnološka dostignuća s istraživanjem svemira i primjerima utjecaja iz svemira na Zemlju.
+GEO|20|Multinacionalne kompanije. Kartirati proizvodni lanac između sjedišta, proizvodnje i tržišta pa protumačiti njegovu ulogu u svjetskom gospodarstvu.
+GRK|17|Grčko kulturno nasljeđe u Hrvatskoj. Na karti povezati Issu i Pharos s današnjim lokalitetima, arheološkim tragom i oblikom naseljavanja.
+GRK|18|Prozodija grčkog stiha. Označiti duge i kratke slogove, izabrati shemu propisane stope i obrazložiti izbor.
+TAL-A|4|U odlomku o stavu i uvjetu razlikovati congiuntivo i condizionale te provjeriti slaganje vremena.
+TAL-B|13|Iz razgovora izdvojiti prvotni prijedlog i naknadno izmijenjeno vrijeme sastanka.
+GLU|12|Usporediti multimedijalne glazbene vrste po odnosu glazbe, pokreta, prizora i teksta te opravdati klasifikaciju.
+GLU|21|Za svih 60 primjera povezati skladatelja, djelo, traženi stavak ili ulomak i stilsko razdoblje s dvama slušnim obilježjima.
+VJE|19|Drugi vatikanski koncil. Na izvorima usporediti stanje prije i nakon Koncila te navesti promjene u liturgiji i odnosu prema drugim kršćanima.
+ETI|18|Ponuditi vlastiti primjer koji podupire etičku tezu. Objasniti vezu s načelom i odgovoriti na mogući protuprimjer.
+CES|17|Pri reviziji rukopisa provjeriti čitljivost, češki pravopis i interpunkciju. Potkrijepiti ispravke pravilima.
+SRP|1|Povijest srpskog jezika i početci slavenske pismenosti. Usporediti pisma, jezične promjene i ulogu reformatora na vremenskoj crti uz propisane izvore.
+SRP|16|Filmska izražajna sredstva. Na primjeru objasniti učinak kadra, plana i montaže. Usporediti filmski prikaz s načinom pripovijedanja.
+MAG|8|Prepoznati karakteristične citate i izreke, pridružiti ih propisanom djelu i autoru te obrazložiti značenje u kontekstu.
+ITA|15|U vlastitom talijanskom tekstu provjeriti pisanje velikog slova, eliziju, apokopu i interpunkciju. Objasniti svaku ispravku.

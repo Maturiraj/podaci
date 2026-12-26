@@ -1,6 +1,6 @@
 # Njemački jezik · B
 
-[Provjera ishoda i skripti](../provjera/NJEM-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/NJEM-B.md) · [Početna provjera i izvori](../provjera/NJEM-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 18 · Prvi rok 8. 6. · Drugi rok 20. 8.
 
@@ -20,7 +20,7 @@ Na B provjeriti sve točke odgovora od 80–100 riječi. Na A ocijeniti argument
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Jezik svakodnevice (4)
 
@@ -50,7 +50,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | NJEMB-12 | Poruke i povezivanje informacija | Novo |  |
 | NJEMB-13 | Dopunjavanje teksta | Novo |  |
 | NJEMB-14 | Slušanje najava i promjena termina | Novo |  |
-| NJEMB-15 | Razgovori i namjera govornika | Novo |  |
+| NJEMB-15 | Razgovori i namjera govornika | Novo | U dijalogu zaključiti što govornik namjerava i potkrijepiti zaključak jezičnim signalom iz snimke. |
 
 ### Pisanje i priprema (3)
 
@@ -73,10 +73,27 @@ Duden za rekciju i oblike, NCVVO za razine, tonske primjere i kriterije. Snimiti
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/NJEM-B.csv) · 78 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/NJEM-B.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/NJEM-B.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| NJEMB-01 | 0 | 0 |
+| NJEMB-02 | 0 | 0 |
+| NJEMB-03 | 0 | 0 |
+| NJEMB-04 | 0 | 0 |
+| NJEMB-05 | 0 | 0 |
+| NJEMB-06 | 0 | 0 |
+| NJEMB-07 | 0 | 0 |
+| NJEMB-08 | 0 | 0 |
+| NJEMB-09 | 0 | 0 |
+| NJEMB-10 | 0 | 0 |
+| NJEMB-11 | 11 | 0 |
+| NJEMB-12 | 11 | 0 |
+| NJEMB-13 | 11 | 0 |
+| NJEMB-14 | 10 | 0 |
+| NJEMB-15 | 10 | 0 |
+| NJEMB-16 | 10 | 0 |
+| NJEMB-17 | 10 | 0 |
+| NJEMB-18 | 0 | 0 |

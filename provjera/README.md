@@ -1,6 +1,8 @@
-# Pokrivenost planova za državnu maturu 2026./27.
+# Početna usporedba prije dopuna · 2026./27.
 
-**Potpunu pokrivenost ne možemo potvrditi.** U 10 planova pronađeno je 16 zahtjeva kojih nema izrijekom u naslovima ili napomenama. To je donja granica. Za 44 od 2090 izdvojenih stavki postoji obrazložen nalaz. Za preostalih 2046 postoji prijedlog za provjeru. Planovi nemaju puni nastavni tekst iz kojega bi se mogla ocijeniti izvedba.
+[Aktualna provjera i dopune svih planova](../pokrice/README.md). Ovdje su sačuvani prvi nalazi i usporedba vanjskih skripti prije izmjena.
+
+**Stanje prije dopuna** U 10 planova pronađeno je 16 zahtjeva kojih nema izrijekom u naslovima ili napomenama. To je donja granica. Za 44 od 2090 izdvojenih stavki postoji obrazložen nalaz. Za preostalih 2046 postoji prijedlog za provjeru. Planovi nemaju puni nastavni tekst iz kojega bi se mogla ocijeniti izvedba.
 
 [Obrazloženi nalazi i dopune](Nalazi.csv) · [Cijela matrica](Matrica.csv) · [Izbor izvora](Izbor-izvora.csv) · [Pregled po planovima](Pregled.csv) · [Svih 809 poglavlja](Po-poglavlju.csv)
 

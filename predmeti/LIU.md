@@ -1,6 +1,6 @@
 # Likovna umjetnost
 
-[Provjera ishoda i skripti](../provjera/LIU.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/LIU.md) · [Početna provjera i izvori](../provjera/LIU.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 26 · Prvi rok 7. 6. · Drugi rok 26. 8.
 
@@ -20,7 +20,7 @@ Odvojiti točnost oznake, terminologiju i dokaz na slici. Provjeriti varijantu z
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Vizualna analiza (4)
 
@@ -75,7 +75,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | LIU-22 | Antička i srednjovjekovna baština | Novo |  |
 | LIU-23 | Renesansa, barok i 19. stoljeće | Novo |  |
 | LIU-24 | Moderna i suvremena umjetnost | Novo |  |
-| LIU-25 | Hrvatski primjeri u europskom kontekstu | Novo |  |
+| LIU-25 | Hrvatski primjeri u europskom kontekstu | Novo | Za svih 30 primjera izraditi identifikacijsku karticu s nazivom, autorom kada je poznat, datacijom, lokalitetom i vidljivim stilskim obilježjem. |
 | LIU-26 | Usporedna analiza i pisani odgovor | Novo |  |
 
 ## Rad s izvorima
@@ -91,10 +91,35 @@ Kataloški likovni primjeri i muzejski zapisi uz autora, datum, tehniku, inventa
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/LIU.csv) · 63 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/LIU.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/LIU.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| LIU-01 | 1 | 0 |
+| LIU-02 | 1 | 0 |
+| LIU-03 | 2 | 0 |
+| LIU-04 | 1 | 0 |
+| LIU-05 | 2 | 0 |
+| LIU-06 | 1 | 0 |
+| LIU-07 | 0 | 0 |
+| LIU-08 | 1 | 0 |
+| LIU-09 | 1 | 0 |
+| LIU-10 | 1 | 0 |
+| LIU-11 | 1 | 0 |
+| LIU-12 | 3 | 0 |
+| LIU-13 | 3 | 0 |
+| LIU-14 | 1 | 0 |
+| LIU-15 | 3 | 0 |
+| LIU-16 | 2 | 0 |
+| LIU-17 | 2 | 0 |
+| LIU-18 | 1 | 0 |
+| LIU-19 | 2 | 0 |
+| LIU-20 | 5 | 0 |
+| LIU-21 | 2 | 0 |
+| LIU-22 | 0 | 30 |
+| LIU-23 | 0 | 30 |
+| LIU-24 | 0 | 30 |
+| LIU-25 | 7 | 30 |
+| LIU-26 | 7 | 30 |

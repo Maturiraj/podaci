@@ -77,7 +77,7 @@ for k, p in plans.items():
     rr = [r for r in units if r[0] == k]
     md = [
         f"# {p['name']} · 2026./27.",
-        f"[Plan poglavlja](../predmeti/{k}.md) · [Katalog]({p['cat']}) · [Metoda i svi nalazi](README.md)",
+        f"[Aktualni plan prema ishodima](../pokrice/{k}.md) · [Plan poglavlja](../predmeti/{k}.md) · [Katalog]({p['cat']}) · [Metoda i svi nalazi](README.md)",
         "## Usporedba i preporuke",
     ]
     details = [
@@ -188,9 +188,11 @@ table = "\n".join(
     f"| [{name}]({k}.md) | {kind} | {total} | {checks} | {missing} | {left} |"
     for k, name, kind, total, checks, missing, left in summary
 )
-(root / "README.md").write_text(f"""# Pokrivenost planova za državnu maturu 2026./27.
+(root / "README.md").write_text(f"""# Početna usporedba prije dopuna · 2026./27.
 
-**Potpunu pokrivenost ne možemo potvrditi.** U {len(set(r[0] for r in gaps))} planova pronađeno je {len(gaps)} zahtjeva kojih nema izrijekom u naslovima ili napomenama. To je donja granica. Za {len(findings)} od {len(units)} izdvojenih stavki postoji obrazložen nalaz. Za preostalih {len(audit)-len(findings)} postoji prijedlog za provjeru. Planovi nemaju puni nastavni tekst iz kojega bi se mogla ocijeniti izvedba.
+[Aktualna provjera i dopune svih planova](../pokrice/README.md). Ovdje su sačuvani prvi nalazi i usporedba vanjskih skripti prije izmjena.
+
+**Stanje prije dopuna** U {len(set(r[0] for r in gaps))} planova pronađeno je {len(gaps)} zahtjeva kojih nema izrijekom u naslovima ili napomenama. To je donja granica. Za {len(findings)} od {len(units)} izdvojenih stavki postoji obrazložen nalaz. Za preostalih {len(audit)-len(findings)} postoji prijedlog za provjeru. Planovi nemaju puni nastavni tekst iz kojega bi se mogla ocijeniti izvedba.
 
 [Obrazloženi nalazi i dopune](Nalazi.csv) · [Cijela matrica](Matrica.csv) · [Izbor izvora](Izbor-izvora.csv) · [Pregled po planovima](Pregled.csv) · [Svih 809 poglavlja](Po-poglavlju.csv)
 

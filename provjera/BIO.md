@@ -1,6 +1,6 @@
 # Biologija · 2026./27.
 
-[Plan poglavlja](../predmeti/BIO.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/BIO-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/BIO.md) · [Plan poglavlja](../predmeti/BIO.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/BIO-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

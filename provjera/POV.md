@@ -1,6 +1,6 @@
 # Povijest · 2026./27.
 
-[Plan poglavlja](../predmeti/POV.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/POV-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/POV.md) · [Plan poglavlja](../predmeti/POV.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/POV-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

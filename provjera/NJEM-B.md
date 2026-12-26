@@ -1,6 +1,6 @@
 # Njemački jezik · B · 2026./27.
 
-[Plan poglavlja](../predmeti/NJEM-B.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/NJEM-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/NJEM-B.md) · [Plan poglavlja](../predmeti/NJEM-B.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/NJEM-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

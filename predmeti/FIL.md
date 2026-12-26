@@ -1,6 +1,6 @@
 # Filozofija
 
-[Provjera ishoda i skripti](../provjera/FIL.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/FIL.md) · [Početna provjera i izvori](../provjera/FIL.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 24 · Prvi rok 8. 6. · Drugi rok 23. 8.
 
@@ -20,7 +20,7 @@ Ocijeniti razumijevanje izvora, upotrebu pojmova, argumentaciju i odgovor na pri
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Postojanje i svijet (5)
 
@@ -67,7 +67,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
 | FIL-21 | Rekonstrukcija argumenta iz izvornika | Novo |  |
-| FIL-22 | Usporedba dvaju tekstova | Novo |  |
+| FIL-22 | Usporedba dvaju tekstova | Novo | Isti problem riješiti iz perspektive dviju teorija i obrazložiti koja različita pretpostavka dovodi do kojeg zaključka. |
 | FIL-23 | Teza, protuargument i odgovor | Novo |  |
 | FIL-24 | Probni esej prema sastavnicama vrednovanja | Novo |  |
 
@@ -84,10 +84,33 @@ Kataloški tekstovi i provjerena izdanja autora za citate, Stanford Encyclopedia
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/FIL.csv) · 48 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/FIL.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/FIL.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| FIL-01 | 4 | 0 |
+| FIL-02 | 4 | 0 |
+| FIL-03 | 4 | 0 |
+| FIL-04 | 4 | 0 |
+| FIL-05 | 4 | 0 |
+| FIL-06 | 2 | 0 |
+| FIL-07 | 2 | 0 |
+| FIL-08 | 4 | 0 |
+| FIL-09 | 4 | 0 |
+| FIL-10 | 1 | 0 |
+| FIL-11 | 5 | 0 |
+| FIL-12 | 5 | 0 |
+| FIL-13 | 4 | 0 |
+| FIL-14 | 4 | 0 |
+| FIL-15 | 4 | 0 |
+| FIL-16 | 5 | 0 |
+| FIL-17 | 5 | 0 |
+| FIL-18 | 4 | 0 |
+| FIL-19 | 4 | 0 |
+| FIL-20 | 4 | 0 |
+| FIL-21 | 3 | 0 |
+| FIL-22 | 5 | 0 |
+| FIL-23 | 11 | 0 |
+| FIL-24 | 0 | 0 |

@@ -1,6 +1,6 @@
 # Povijest
 
-[Provjera ishoda i skripti](../provjera/POV.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/POV.md) · [Početna provjera i izvori](../provjera/POV.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 31 · Prvi rok 10. 6. · Drugi rok 31. 8.
 
@@ -20,7 +20,7 @@ Od učenika tražiti tvrdnju, citat ili vidljiv detalj i ograničenje izvora. Pr
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Povijesno mišljenje (2)
 
@@ -81,7 +81,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
-| POV-31 | Karte, usporedba izvora i probni ispit | Novo |  |
+| POV-31 | Karte, usporedba izvora i probni ispit | Novo | Usporediti dva izvora o razvoju Hrvatske, Europe i svijeta u 21. stoljeću. Razdvojiti neslaganje oko činjenica od razlike u interpretaciji. |
 
 ## Rad s izvorima
 
@@ -97,10 +97,40 @@ Hrvatski državni arhiv za dokumente i Hrvatska enciklopedija za kontekst. Čuva
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/POV.csv) · 72 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/POV.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/POV.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| POV-01 | 4 | 0 |
+| POV-02 | 20 | 0 |
+| POV-03 | 35 | 0 |
+| POV-04 | 35 | 0 |
+| POV-05 | 35 | 0 |
+| POV-06 | 35 | 0 |
+| POV-07 | 35 | 0 |
+| POV-08 | 35 | 0 |
+| POV-09 | 35 | 0 |
+| POV-10 | 35 | 0 |
+| POV-11 | 35 | 0 |
+| POV-12 | 35 | 0 |
+| POV-13 | 35 | 0 |
+| POV-14 | 35 | 0 |
+| POV-15 | 35 | 0 |
+| POV-16 | 35 | 0 |
+| POV-17 | 27 | 0 |
+| POV-18 | 27 | 0 |
+| POV-19 | 27 | 0 |
+| POV-20 | 27 | 0 |
+| POV-21 | 27 | 0 |
+| POV-22 | 27 | 0 |
+| POV-23 | 37 | 0 |
+| POV-24 | 37 | 0 |
+| POV-25 | 37 | 0 |
+| POV-26 | 37 | 0 |
+| POV-27 | 37 | 0 |
+| POV-28 | 37 | 0 |
+| POV-29 | 37 | 0 |
+| POV-30 | 37 | 0 |
+| POV-31 | 22 | 0 |

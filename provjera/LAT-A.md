@@ -1,6 +1,6 @@
 # Latinski jezik · A · 2026./27.
 
-[Plan poglavlja](../predmeti/LAT-A.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/LAT-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/LAT-A.md) · [Plan poglavlja](../predmeti/LAT-A.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/LAT-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

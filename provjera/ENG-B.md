@@ -1,6 +1,6 @@
 # Engleski jezik · B · 2026./27.
 
-[Plan poglavlja](../predmeti/ENG-B.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/ENG-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/ENG-B.md) · [Plan poglavlja](../predmeti/ENG-B.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/ENG-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

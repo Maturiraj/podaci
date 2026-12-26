@@ -1,6 +1,6 @@
 # Sociologija
 
-[Provjera ishoda i skripti](../provjera/SOC.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/SOC.md) · [Početna provjera i izvori](../provjera/SOC.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 29 · Prvi rok 4. 6. · Drugi rok 30. 8.
 
@@ -20,13 +20,13 @@ Prepoznati perspektivu, imenovati pojam i potkrijepiti odgovor podatkom. Za prob
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Sociološka imaginacija · 1.1 • SOC A.1. (4)
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
-| S01 | Sociološka imaginacija | Doraditi |  |
+| S01 | Sociološka imaginacija | Doraditi | Sociološka imaginacija na primjeru prekida školovanja. Razlikovati osobnu teškoću od strukturnog problema. |
 | S02 | Znanstveni pristup i zdrav razum | Novo |  |
 | S03 | Metode istraživanja i uzorak | Novo |  |
 | S04 | Od istraživačkog pitanja do zaključka | Novo |  |
@@ -55,7 +55,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | S13 | Nejednakost i povijesni sustavi stratifikacije | Novo |  |
 | S14 | Teorije društvenog raslojavanja | Novo |  |
-| S15 | Vrste društvene pokretljivosti | Novo |  |
+| S15 | Vrste društvene pokretljivosti | Novo | Razlikovati horizontalnu, vertikalnu, unutar- i međugeneracijsku pokretljivost. Izraditi tablicu zanimanja dviju generacija. |
 | S16 | Identiteti i društvene razlike | Novo |  |
 
 ### Obitelj i brak · 2.4 • SOC B.2. (3)
@@ -104,10 +104,38 @@ DZS i Eurostat za izvorne tablice te Hrčak za istraživanja. Zabilježiti popul
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/SOC.csv) · 51 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/SOC.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/SOC.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| S01 | 2 | 0 |
+| S02 | 1 | 0 |
+| S03 | 1 | 0 |
+| S04 | 1 | 0 |
+| S05 | 3 | 0 |
+| S06 | 3 | 0 |
+| S07 | 3 | 0 |
+| S08 | 3 | 0 |
+| S09 | 4 | 0 |
+| S10 | 2 | 0 |
+| S11 | 2 | 0 |
+| S12 | 1 | 0 |
+| S13 | 2 | 0 |
+| S14 | 2 | 0 |
+| S15 | 1 | 0 |
+| S16 | 4 | 0 |
+| S17 | 3 | 0 |
+| S18 | 3 | 0 |
+| S19 | 4 | 0 |
+| S20 | 2 | 0 |
+| S21 | 1 | 0 |
+| S22 | 3 | 0 |
+| S23 | 4 | 0 |
+| S24 | 4 | 0 |
+| S25 | 3 | 0 |
+| S26 | 3 | 0 |
+| S27 | 1 | 0 |
+| S28 | 0 | 0 |
+| S29 | 0 | 0 |

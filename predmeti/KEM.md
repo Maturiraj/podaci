@@ -1,6 +1,6 @@
 # Kemija
 
-[Provjera ishoda i skripti](../provjera/KEM.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/KEM.md) · [Početna provjera i izvori](../provjera/KEM.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 45 · Prvi rok 4. 6. · Drugi rok 25. 8.
 
@@ -20,7 +20,7 @@ Provjeriti jednadžbu, postupak, jedinicu i zaključak iz mjerenja zasebno. Anal
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Temelji kemije (5)
 
@@ -39,7 +39,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | KEM-06 | Mol i molarna masa | Razraditi naslov |  |
 | KEM-07 | Stehiometrija | Razraditi naslov |  |
 | KEM-08 | Idealni plinovi | Razraditi naslov |  |
-| KEM-09 | Otopine i koncentracije | Razraditi naslov |  |
+| KEM-09 | Otopine i koncentracije | Razraditi naslov | Uključiti razdvajanje smjesa, koloide i koligativna svojstva. Pri jednakoj temperaturi usporediti učinak broja otopljenih čestica na vrelište i ledište. |
 | KEM-10 | Limitirajući reaktant | Razraditi naslov |  |
 | KEM-11 | Prinos i čistoća | Razraditi naslov |  |
 
@@ -71,7 +71,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | KEM-23 | Redoks reakcije | Razraditi naslov |  |
 | KEM-24 | Elektrokemijski niz napona | Razraditi naslov |  |
 | KEM-25 | Galvanski članak | Razraditi naslov |  |
-| KEM-26 | Elektroliza | Razraditi naslov |  |
+| KEM-26 | Elektroliza | Razraditi naslov | Elektroliza. Iz jakosti struje i vremena odrediti naboj, zatim količinu elektrona i promjenu mase elektrode. |
 
 ### Organska kemija — temelji (5)
 
@@ -110,7 +110,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | KEM-42 | Brzina reakcije i katalizatori | Novo |  |
 | KEM-43 | Entalpija i toplinski učinci | Novo |  |
 | KEM-44 | Energijski dijagrami i izračuni | Novo |  |
-| KEM-45 | Od mjerenja do zaključka o pokusu | Novo |  |
+| KEM-45 | Od mjerenja do zaključka o pokusu | Novo | Izbor pribora, piktogrami opasnosti i očitavanje mjerenja. Odvojiti opažanje od zaključka na podacima iz kataloških primjera pokusa. |
 
 ## Rad s izvorima
 
@@ -125,10 +125,54 @@ Primjeri pokusa iz kataloga i IUPAC Gold Book za definicije. Vrijednosti i oznak
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/KEM.csv) · 82 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/KEM.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/KEM.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| KEM-01 | 1 | 0 |
+| KEM-02 | 2 | 0 |
+| KEM-03 | 6 | 0 |
+| KEM-04 | 4 | 0 |
+| KEM-05 | 3 | 0 |
+| KEM-06 | 5 | 0 |
+| KEM-07 | 4 | 1 |
+| KEM-08 | 1 | 0 |
+| KEM-09 | 12 | 2 |
+| KEM-10 | 1 | 0 |
+| KEM-11 | 1 | 0 |
+| KEM-12 | 2 | 1 |
+| KEM-13 | 4 | 0 |
+| KEM-14 | 4 | 0 |
+| KEM-15 | 2 | 1 |
+| KEM-16 | 3 | 0 |
+| KEM-17 | 3 | 0 |
+| KEM-18 | 1 | 1 |
+| KEM-19 | 4 | 0 |
+| KEM-20 | 4 | 0 |
+| KEM-21 | 2 | 1 |
+| KEM-22 | 1 | 0 |
+| KEM-23 | 1 | 0 |
+| KEM-24 | 1 | 1 |
+| KEM-25 | 3 | 0 |
+| KEM-26 | 3 | 1 |
+| KEM-27 | 5 | 1 |
+| KEM-28 | 6 | 0 |
+| KEM-29 | 6 | 0 |
+| KEM-30 | 8 | 0 |
+| KEM-31 | 8 | 0 |
+| KEM-32 | 8 | 0 |
+| KEM-33 | 4 | 1 |
+| KEM-34 | 4 | 0 |
+| KEM-35 | 4 | 1 |
+| KEM-36 | 0 | 0 |
+| KEM-37 | 1 | 0 |
+| KEM-38 | 0 | 0 |
+| KEM-39 | 0 | 0 |
+| KEM-40 | 2 | 0 |
+| KEM-41 | 7 | 0 |
+| KEM-42 | 4 | 1 |
+| KEM-43 | 5 | 1 |
+| KEM-44 | 2 | 0 |
+| KEM-45 | 5 | 3 |

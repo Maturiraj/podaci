@@ -1,6 +1,6 @@
 # Informatika · 2026./27.
 
-[Plan poglavlja](../predmeti/INF.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/11/INF_2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/INF.md) · [Plan poglavlja](../predmeti/INF.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/11/INF_2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

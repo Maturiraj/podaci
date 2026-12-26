@@ -1,6 +1,6 @@
 # Vjeronauk
 
-[Provjera ishoda i skripti](../provjera/VJE.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/VJE.md) · [Početna provjera i izvori](../provjera/VJE.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 22 · Prvi rok 25. 6. · Drugi rok 20. 8.
 
@@ -20,7 +20,7 @@ Provjeriti izvor, tumačenje i primjenu u situaciji. Ocjenjivati znanje o nauku 
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Čovjek i svijet u Božjem naumu (5)
 
@@ -59,7 +59,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
 | VJE-18 | Prve zajednice i poslanje Crkve | Novo |  |
-| VJE-19 | Crkveni sabori, podjele i obnove | Novo |  |
+| VJE-19 | Crkveni sabori, podjele i obnove | Novo | Drugi vatikanski koncil. Na izvorima usporediti stanje prije i nakon Koncila te navesti promjene u liturgiji i odnosu prema drugim kršćanima. |
 | VJE-20 | Kršćanstvo u hrvatskoj povijesti | Novo |  |
 | VJE-21 | Ekumenizam i suvremeni izazovi | Novo |  |
 | VJE-22 | Čitanje izvora i probni ispit | Novo |  |
@@ -78,10 +78,31 @@ Biblija KS za knjigu, poglavlje i redak, službeni dokumenti Crkve za točku nau
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/VJE.csv) · 34 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/VJE.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/VJE.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| VJE-01 | 1 | 0 |
+| VJE-02 | 6 | 0 |
+| VJE-03 | 5 | 0 |
+| VJE-04 | 4 | 0 |
+| VJE-05 | 7 | 0 |
+| VJE-06 | 5 | 0 |
+| VJE-07 | 7 | 0 |
+| VJE-08 | 0 | 0 |
+| VJE-09 | 10 | 0 |
+| VJE-10 | 5 | 0 |
+| VJE-11 | 1 | 0 |
+| VJE-12 | 19 | 0 |
+| VJE-13 | 11 | 0 |
+| VJE-14 | 7 | 0 |
+| VJE-15 | 11 | 0 |
+| VJE-16 | 6 | 0 |
+| VJE-17 | 2 | 0 |
+| VJE-18 | 10 | 0 |
+| VJE-19 | 8 | 0 |
+| VJE-20 | 8 | 0 |
+| VJE-21 | 1 | 0 |
+| VJE-22 | 0 | 0 |

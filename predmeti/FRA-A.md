@@ -1,6 +1,6 @@
 # Francuski jezik · A
 
-[Provjera ishoda i skripti](../provjera/FRA-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/FRA-A.md) · [Početna provjera i izvori](../provjera/FRA-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 21 · Prvi rok 3. 6. · Drugi rok 19. 8.
 
@@ -20,7 +20,7 @@ B traži 60–80, A 150–180 riječi. Razlikovati pogrešno prepoznatu govornu 
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Jezična preciznost (10)
 
@@ -29,7 +29,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | FRAA-01 | Slaganje participa | Novo |  |
 | FRAA-02 | Vremena pripovijedanja | Novo |  |
 | FRAA-03 | Futur i conditionnel | Novo |  |
-| FRAA-04 | Subjonctif u kontekstu | Novo |  |
+| FRAA-04 | Subjonctif u kontekstu | Novo | U pisanom argumentu odabrati subjonctif ili indikativ i objasniti kako promjena izraza mijenja izbor načina. |
 | FRAA-05 | Zamjenice y i en | Novo |  |
 | FRAA-06 | Odnosne zamjenice | Novo |  |
 | FRAA-07 | Poredak zamjenica | Novo |  |
@@ -76,10 +76,30 @@ Dictionnaire de l’Académie française za oblike i značenje, NCVVO za odredni
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/FRA-A.csv) · 42 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/FRA-A.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/FRA-A.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| FRAA-01 | 0 | 0 |
+| FRAA-02 | 0 | 0 |
+| FRAA-03 | 0 | 0 |
+| FRAA-04 | 0 | 0 |
+| FRAA-05 | 0 | 0 |
+| FRAA-06 | 0 | 0 |
+| FRAA-07 | 0 | 0 |
+| FRAA-08 | 0 | 0 |
+| FRAA-09 | 0 | 0 |
+| FRAA-10 | 0 | 0 |
+| FRAA-11 | 9 | 0 |
+| FRAA-12 | 9 | 0 |
+| FRAA-13 | 9 | 0 |
+| FRAA-14 | 9 | 0 |
+| FRAA-15 | 6 | 0 |
+| FRAA-16 | 6 | 0 |
+| FRAA-17 | 6 | 0 |
+| FRAA-18 | 10 | 0 |
+| FRAA-19 | 10 | 0 |
+| FRAA-20 | 10 | 0 |
+| FRAA-21 | 0 | 0 |

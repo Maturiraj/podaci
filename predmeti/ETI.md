@@ -1,6 +1,6 @@
 # Etika
 
-[Provjera ishoda i skripti](../provjera/ETI.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/ETI.md) · [Početna provjera i izvori](../provjera/ETI.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 20 · Prvi rok 25. 6. · Drugi rok 20. 8.
 
@@ -20,7 +20,7 @@ Ocjenjivati argument i primjenu načela. Dvije različite odluke mogu biti obraz
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Moralno i etičko promišljanje (8)
 
@@ -53,7 +53,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | ETI-16 | Dionici i sukob vrijednosti | Novo |  |
 | ETI-17 | Usporedba dvaju etičkih pristupa | Novo |  |
-| ETI-18 | Argument, prigovor i obrazloženje izbora | Novo |  |
+| ETI-18 | Argument, prigovor i obrazloženje izbora | Novo | Ponuditi vlastiti primjer koji podupire etičku tezu. Objasniti vezu s načelom i odgovoriti na mogući protuprimjer. |
 | ETI-19 | Esej uz polazni tekst | Novo |  |
 | ETI-20 | Probni ispit i primjena kriterija | Novo |  |
 
@@ -71,10 +71,29 @@ Izvorni odlomci iz provjerenih izdanja i stručne natuknice iz etike. Posebno oz
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/ETI.csv) · 43 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/ETI.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/ETI.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| ETI-01 | 7 | 0 |
+| ETI-02 | 7 | 0 |
+| ETI-03 | 7 | 0 |
+| ETI-04 | 7 | 0 |
+| ETI-05 | 10 | 0 |
+| ETI-06 | 10 | 0 |
+| ETI-07 | 10 | 0 |
+| ETI-08 | 9 | 0 |
+| ETI-09 | 9 | 0 |
+| ETI-10 | 9 | 0 |
+| ETI-11 | 8 | 0 |
+| ETI-12 | 8 | 0 |
+| ETI-13 | 8 | 0 |
+| ETI-14 | 7 | 0 |
+| ETI-15 | 7 | 0 |
+| ETI-16 | 3 | 0 |
+| ETI-17 | 3 | 0 |
+| ETI-18 | 4 | 0 |
+| ETI-19 | 2 | 0 |
+| ETI-20 | 0 | 0 |

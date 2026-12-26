@@ -1,6 +1,6 @@
 # Francuski jezik · A · 2026./27.
 
-[Plan poglavlja](../predmeti/FRA-A.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/FRA-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/FRA-A.md) · [Plan poglavlja](../predmeti/FRA-A.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/FRA-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

@@ -1,6 +1,6 @@
 # Latinski jezik · B
 
-[Provjera ishoda i skripti](../provjera/LAT-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/LAT-B.md) · [Početna provjera i izvori](../provjera/LAT-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 18 · Prvi rok 3. 6. · Drugi rok 3. 9.
 
@@ -20,13 +20,13 @@ B vodi kroz kraći odlomak i prepoznavanje oblika. A uklanja pomoć i traži obr
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Jezična pismenost (8)
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
-| LATB-01 | Čitanje i rječnički oblik | Novo |  |
+| LATB-01 | Čitanje i rječnički oblik | Novo | Pročitati isti zapis klasično i tradicionalno, označiti mjesto naglaska te razliku objasniti pravilom. |
 | LATB-02 | Imenice i padeži | Novo |  |
 | LATB-03 | Pridjevi i slaganje | Novo |  |
 | LATB-04 | Zamjenice i brojevi | Novo |  |
@@ -68,10 +68,27 @@ Katalog zasebno za A i B, kritičko izdanje teksta i Perseus za usporedbu oblika
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/LAT-B.csv) · 29 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/LAT-B.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/LAT-B.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| LATB-01 | 5 | 5 |
+| LATB-02 | 5 | 0 |
+| LATB-03 | 5 | 0 |
+| LATB-04 | 5 | 0 |
+| LATB-05 | 5 | 0 |
+| LATB-06 | 5 | 0 |
+| LATB-07 | 5 | 0 |
+| LATB-08 | 5 | 0 |
+| LATB-09 | 3 | 0 |
+| LATB-10 | 3 | 0 |
+| LATB-11 | 3 | 0 |
+| LATB-12 | 3 | 0 |
+| LATB-13 | 2 | 0 |
+| LATB-14 | 5 | 4 |
+| LATB-15 | 7 | 0 |
+| LATB-16 | 7 | 0 |
+| LATB-17 | 7 | 0 |
+| LATB-18 | 0 | 0 |

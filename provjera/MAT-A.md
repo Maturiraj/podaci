@@ -1,6 +1,6 @@
 # Matematika · A · 2026./27.
 
-[Plan poglavlja](../predmeti/MAT-A.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/MAT-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/MAT-A.md) · [Plan poglavlja](../predmeti/MAT-A.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/MAT-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

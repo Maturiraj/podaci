@@ -1,6 +1,6 @@
 # Talijanski jezik · A
 
-[Provjera ishoda i skripti](../provjera/TAL-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/TAL-A.md) · [Početna provjera i izvori](../provjera/TAL-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 21 · Prvi rok 23. 6. · Drugi rok 3. 9.
 
@@ -20,7 +20,7 @@ Na B vježbati poruku od 60–80 riječi. Na A 150–180 riječi uz provjeru gla
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Jezična preciznost (10)
 
@@ -29,7 +29,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | TALA-01 | Sustav prošlih vremena | Novo |  |
 | TALA-02 | Slaganje participa | Novo |  |
 | TALA-03 | Condizionale i uljudnost | Novo |  |
-| TALA-04 | Congiuntivo i stav | Novo |  |
+| TALA-04 | Congiuntivo i stav | Novo | U odlomku o stavu i uvjetu razlikovati congiuntivo i condizionale te provjeriti slaganje vremena. |
 | TALA-05 | Pogodbene rečenice | Novo |  |
 | TALA-06 | Združene zamjenice | Novo |  |
 | TALA-07 | Ci i ne | Novo |  |
@@ -76,10 +76,30 @@ Treccani za jezične dvojbe, službeni primjeri za vrstu teksta. Ne koristiti ka
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/TAL-A.csv) · 39 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/TAL-A.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/TAL-A.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| TALA-01 | 0 | 0 |
+| TALA-02 | 0 | 0 |
+| TALA-03 | 0 | 0 |
+| TALA-04 | 0 | 0 |
+| TALA-05 | 0 | 0 |
+| TALA-06 | 0 | 0 |
+| TALA-07 | 0 | 0 |
+| TALA-08 | 0 | 0 |
+| TALA-09 | 0 | 0 |
+| TALA-10 | 0 | 0 |
+| TALA-11 | 8 | 0 |
+| TALA-12 | 8 | 0 |
+| TALA-13 | 8 | 0 |
+| TALA-14 | 8 | 0 |
+| TALA-15 | 5 | 0 |
+| TALA-16 | 5 | 0 |
+| TALA-17 | 5 | 0 |
+| TALA-18 | 9 | 0 |
+| TALA-19 | 9 | 0 |
+| TALA-20 | 9 | 0 |
+| TALA-21 | 0 | 0 |

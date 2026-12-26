@@ -1,6 +1,6 @@
 # Srpski jezik · 2026./27.
 
-[Plan poglavlja](../predmeti/SRP.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/SRP-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/SRP.md) · [Plan poglavlja](../predmeti/SRP.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/SRP-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

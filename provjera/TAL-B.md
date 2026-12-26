@@ -1,6 +1,6 @@
 # Talijanski jezik · B · 2026./27.
 
-[Plan poglavlja](../predmeti/TAL-B.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/TAL-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/TAL-B.md) · [Plan poglavlja](../predmeti/TAL-B.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/TAL-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

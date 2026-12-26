@@ -1,6 +1,6 @@
 # Mađarski jezik i književnost
 
-[Provjera ishoda i skripti](../provjera/MAG.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/MAG.md) · [Početna provjera i izvori](../provjera/MAG.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 19 · Prvi rok 1. 6., 2. 6. · Drugi rok 18. 8., 19. 8.
 
@@ -20,7 +20,7 @@ Odvojiti razumijevanje polaznog teksta, jezičnu analizu i vrednovanje eseja pre
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Književnost (8)
 
@@ -33,7 +33,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | MAG-05 | Starija mađarska književnost | Novo |  |
 | MAG-06 | 19. stoljeće | Novo |  |
 | MAG-07 | Moderna i suvremena književnost | Novo |  |
-| MAG-08 | Tumačenje djela s popisa | Novo |  |
+| MAG-08 | Tumačenje djela s popisa | Novo | Prepoznati karakteristične citate i izreke, pridružiti ih propisanom djelu i autoru te obrazložiti značenje u kontekstu. |
 
 ### Jezik i društvo (6)
 
@@ -71,10 +71,28 @@ Mađarski katalog i Magyar Elektronikus Könyvtár za provjeru izdanja uz jezič
 
 Naslovi su radni prijevodi. Jezični recenzent treba provjeriti izvorni katalog i popis djela prije izrade skripte.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/MAG.csv) · 20 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/MAG.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/MAG.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| MAG-01 | 11 | 0 |
+| MAG-02 | 11 | 0 |
+| MAG-03 | 11 | 0 |
+| MAG-04 | 11 | 0 |
+| MAG-05 | 5 | 0 |
+| MAG-06 | 5 | 0 |
+| MAG-07 | 5 | 0 |
+| MAG-08 | 12 | 44 |
+| MAG-09 | 6 | 0 |
+| MAG-10 | 6 | 7 |
+| MAG-11 | 6 | 7 |
+| MAG-12 | 6 | 7 |
+| MAG-13 | 5 | 7 |
+| MAG-14 | 3 | 7 |
+| MAG-15 | 5 | 0 |
+| MAG-16 | 6 | 0 |
+| MAG-17 | 3 | 13 |
+| MAG-18 | 4 | 13 |
+| MAG-19 | 3 | 13 |

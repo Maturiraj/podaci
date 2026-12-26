@@ -1,6 +1,6 @@
 # Logika
 
-[Provjera ishoda i skripti](../provjera/LOG.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/LOG.md) · [Početna provjera i izvori](../provjera/LOG.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 21 · Prvi rok 9. 6. · Drugi rok 27. 8.
 
@@ -20,7 +20,7 @@ Zasebno ocijeniti formalizaciju i valjanost. Prihvatiti ekvivalentne zapise prem
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Običan jezik i jezici logike (6)
 
@@ -60,7 +60,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | LOG-18 | Premise, zaključak i skrivene pretpostavke | Novo |  |
 | LOG-19 | Struktura argumenta u tekstu | Novo |  |
-| LOG-20 | Pogreške u zaključivanju | Novo |  |
+| LOG-20 | Pogreške u zaključivanju | Novo | U istom argumentu pronaći dvije pogreške. Za svaku navesti spornu premisu ili prijelaz i predložiti ispravak. |
 | LOG-21 | Probni ispit s obrazloženjem postupka | Novo |  |
 
 ## Rad s izvorima
@@ -77,10 +77,30 @@ Oznake uskladiti s NCVVO-om. Stanford Encyclopedia of Philosophy za stručnu pro
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/LOG.csv) · 40 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/LOG.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/LOG.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| LOG-01 | 1 | 0 |
+| LOG-02 | 1 | 0 |
+| LOG-03 | 1 | 0 |
+| LOG-04 | 1 | 0 |
+| LOG-05 | 1 | 0 |
+| LOG-06 | 3 | 0 |
+| LOG-07 | 1 | 0 |
+| LOG-08 | 3 | 0 |
+| LOG-09 | 2 | 0 |
+| LOG-10 | 1 | 0 |
+| LOG-11 | 1 | 0 |
+| LOG-12 | 3 | 0 |
+| LOG-13 | 1 | 0 |
+| LOG-14 | 0 | 0 |
+| LOG-15 | 3 | 0 |
+| LOG-16 | 1 | 0 |
+| LOG-17 | 6 | 0 |
+| LOG-18 | 4 | 0 |
+| LOG-19 | 4 | 0 |
+| LOG-20 | 2 | 0 |
+| LOG-21 | 0 | 0 |

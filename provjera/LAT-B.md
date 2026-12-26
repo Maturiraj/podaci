@@ -1,6 +1,6 @@
 # Latinski jezik · B · 2026./27.
 
-[Plan poglavlja](../predmeti/LAT-B.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/LAT-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/LAT-B.md) · [Plan poglavlja](../predmeti/LAT-B.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/LAT-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

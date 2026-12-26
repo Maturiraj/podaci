@@ -1,6 +1,6 @@
 # Srpski jezik
 
-[Provjera ishoda i skripti](../provjera/SRP.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/SRP.md) · [Početna provjera i izvori](../provjera/SRP.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 19 · Prvi rok 1. 6., 2. 6. · Drugi rok 18. 8., 19. 8.
 
@@ -20,13 +20,13 @@ Prema katalogu provjeriti jezik, poznavanje propisanih tekstova i kriterije pisa
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Jezik (6)
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
-| SRP-01 | Pisma i pravopis | Novo |  |
+| SRP-01 | Pisma i pravopis | Novo | Povijest srpskog jezika i početci slavenske pismenosti. Usporediti pisma, jezične promjene i ulogu reformatora na vremenskoj crti uz propisane izvore. |
 | SRP-02 | Glasovni sustav | Novo |  |
 | SRP-03 | Oblici riječi | Novo |  |
 | SRP-04 | Tvorba i značenje | Novo |  |
@@ -51,7 +51,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
-| SRP-16 | Tumačenje zadanog ulomka | Novo |  |
+| SRP-16 | Tumačenje zadanog ulomka | Novo | Filmska izražajna sredstva. Na primjeru objasniti učinak kadra, plana i montaže. Usporediti filmski prikaz s načinom pripovijedanja. |
 | SRP-17 | Dokazivanje tvrdnje | Novo |  |
 | SRP-18 | Struktura eseja i jezična revizija | Novo |  |
 | SRP-19 | Probni ispit | Novo |  |
@@ -71,10 +71,28 @@ Izvorni srpski katalog i izdanja Narodne biblioteke Srbije. Provjeriti pismo i i
 
 Naslovi su radni prijevodi. Jezični recenzent treba provjeriti izvorni katalog i popis djela prije izrade skripte.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/SRP.csv) · 35 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/SRP.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/SRP.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| SRP-01 | 10 | 4 |
+| SRP-02 | 3 | 12 |
+| SRP-03 | 5 | 2 |
+| SRP-04 | 6 | 3 |
+| SRP-05 | 6 | 10 |
+| SRP-06 | 8 | 4 |
+| SRP-07 | 11 | 10 |
+| SRP-08 | 12 | 0 |
+| SRP-09 | 18 | 0 |
+| SRP-10 | 22 | 0 |
+| SRP-11 | 9 | 0 |
+| SRP-12 | 11 | 0 |
+| SRP-13 | 9 | 0 |
+| SRP-14 | 9 | 0 |
+| SRP-15 | 13 | 76 |
+| SRP-16 | 22 | 10 |
+| SRP-17 | 21 | 0 |
+| SRP-18 | 10 | 9 |
+| SRP-19 | 0 | 0 |

@@ -1,6 +1,6 @@
 # Vjeronauk · 2026./27.
 
-[Plan poglavlja](../predmeti/VJE.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/VJE-2027.pdf) · [Metoda i svi nalazi](README.md)
+[Aktualni plan prema ishodima](../pokrice/VJE.md) · [Plan poglavlja](../predmeti/VJE.md) · [Katalog](https://www.ncvvo.hr/wp-content/uploads/2026/09/VJE-2027.pdf) · [Metoda i svi nalazi](README.md)
 
 ## Usporedba i preporuke
 

@@ -1,6 +1,6 @@
 # Latinski jezik · A
 
-[Provjera ishoda i skripti](../provjera/LAT-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/LAT-A.md) · [Početna provjera i izvori](../provjera/LAT-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 24 · Prvi rok 3. 6. · Drugi rok 3. 9.
 
@@ -20,13 +20,13 @@ B vodi kroz kraći odlomak i prepoznavanje oblika. A uklanja pomoć i traži obr
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Jezična pismenost (7)
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
-| LATA-01 | Deklinacije i iznimke | Novo |  |
+| LATA-01 | Deklinacije i iznimke | Novo | Prije deklinacija usporediti klasični i tradicionalni izgovor na istim riječima. Označiti naglasak i primijeniti oba pravila na novom primjeru. |
 | LATA-02 | Zamjenice, brojevi i pridjevi | Novo |  |
 | LATA-03 | Komparacija i prilozi | Novo |  |
 | LATA-04 | Glagolske osnove i konjugacije | Novo |  |
@@ -51,7 +51,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
 | LATA-15 | Vođena analiza proze | Novo |  |
-| LATA-16 | Red riječi i stilske figure u stihu | Novo |  |
+| LATA-16 | Red riječi i stilske figure u stihu | Novo | Prozodija. Prepoznati daktilski heksametar i elegijski distih, u stihu označiti granice stopa i razlikovati heksametar od pentametra. |
 | LATA-17 | Vokabular i etimologija | Novo |  |
 | LATA-18 | Interpretacija u kontekstu | Novo |  |
 
@@ -79,10 +79,33 @@ Katalog zasebno za A i B, kritičko izdanje teksta i Perseus za usporedbu oblika
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/LAT-A.csv) · 25 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/LAT-A.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/LAT-A.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| LATA-01 | 8 | 0 |
+| LATA-02 | 6 | 0 |
+| LATA-03 | 6 | 0 |
+| LATA-04 | 6 | 0 |
+| LATA-05 | 6 | 0 |
+| LATA-06 | 6 | 0 |
+| LATA-07 | 6 | 0 |
+| LATA-08 | 3 | 0 |
+| LATA-09 | 3 | 0 |
+| LATA-10 | 3 | 0 |
+| LATA-11 | 3 | 0 |
+| LATA-12 | 3 | 0 |
+| LATA-13 | 3 | 0 |
+| LATA-14 | 3 | 0 |
+| LATA-15 | 7 | 0 |
+| LATA-16 | 5 | 0 |
+| LATA-17 | 11 | 10 |
+| LATA-18 | 2 | 0 |
+| LATA-19 | 24 | 0 |
+| LATA-20 | 6 | 0 |
+| LATA-21 | 6 | 0 |
+| LATA-22 | 18 | 0 |
+| LATA-23 | 18 | 0 |
+| LATA-24 | 0 | 0 |

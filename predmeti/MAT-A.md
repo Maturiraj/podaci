@@ -1,6 +1,6 @@
 # Matematika · A
 
-[Provjera ishoda i skripti](../provjera/MAT-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/MAT-A.md) · [Početna provjera i izvori](../provjera/MAT-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 26 · Prvi rok 24. 6. · Drugi rok 30. 8.
 
@@ -20,7 +20,7 @@ A uvodi dokaz i bodovanje koraka uz 45 zadataka. B vježba račun, graf i kratki
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Uvod (2)
 
@@ -83,7 +83,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 
 | Oznaka | Tema | Odluka | Napomena |
 |---|---|---|---|
-| MAT-A P21 | Vjerojatnost | Zadržati |  |
+| MAT-A P21 | Vjerojatnost | Zadržati | Usporediti dva modela slučajnog pokusa, obrazložiti prostor ishoda i provjeriti račun komplementom. |
 
 ### Dopune uz postojeće cjeline (3)
 
@@ -108,10 +108,35 @@ Službene formule MAT-T i preporuke NCVVO-a. Drugi recenzent rješava bez uvida 
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/MAT-A.csv) · 98 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/MAT-A.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/MAT-A.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| MAT-A P00A | 0 | 0 |
+| MAT-A P00B | 0 | 0 |
+| MAT-A P01 | 3 | 0 |
+| MAT-A P02 | 3 | 0 |
+| MAT-A P03 | 1 | 0 |
+| MAT-A P04 | 4 | 0 |
+| MAT-A P05 | 1 | 0 |
+| MAT-A P06 | 5 | 0 |
+| MAT-A P07 | 3 | 0 |
+| MAT-A P08 | 3 | 0 |
+| MAT-A P09 | 6 | 0 |
+| MAT-A P10 | 2 | 0 |
+| MAT-A P11 | 1 | 0 |
+| MAT-A P12 | 1 | 0 |
+| MAT-A P13 | 1 | 0 |
+| MAT-A P14 | 2 | 0 |
+| MAT-A P15 | 1 | 0 |
+| MAT-A P16 | 1 | 0 |
+| MAT-A P17 | 3 | 0 |
+| MAT-A P18 | 0 | 0 |
+| MAT-A P19 | 0 | 0 |
+| MAT-A P20 | 0 | 0 |
+| MAT-A P21 | 2 | 0 |
+| MAT-A N1 | 2 | 0 |
+| MAT-A N2 | 1 | 0 |
+| MAT-A N3 | 1 | 0 |

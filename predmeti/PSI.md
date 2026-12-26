@@ -1,6 +1,6 @@
 # Psihologija
 
-[Provjera ishoda i skripti](../provjera/PSI.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/PSI.md) · [Početna provjera i izvori](../provjera/PSI.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 24 · Prvi rok 11. 6. · Drugi rok 25. 8.
 
@@ -20,7 +20,7 @@ Provjeriti razumijevanje na novom scenariju, posebno zamjenu korelacije i uzroč
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Znanstveno-istraživački pristup (5)
 
@@ -62,7 +62,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 | PSI-19 | Socijalna percepcija i atribucije | Novo |  |
 | PSI-20 | Stavovi, stereotipi i predrasude | Novo |  |
 | PSI-21 | Konformizam, poslušnost i grupa | Novo |  |
-| PSI-22 | Komunikacija, sukobi i pomaganje | Novo |  |
+| PSI-22 | Komunikacija, sukobi i pomaganje | Novo | Prosocijalno ponašanje. Za situaciju isključivanja vršnjaka osmisliti pomoć, objasniti ulogu prisutnosti drugih i predvidjeti učinak postupka. |
 
 ### Primjena (2)
 
@@ -84,10 +84,33 @@ APA Dictionary za razlikovanje pojmova, recenzirani članci za nacrt istraživan
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/PSI.csv) · 73 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/PSI.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/PSI.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| PSI-01 | 3 | 0 |
+| PSI-02 | 2 | 0 |
+| PSI-03 | 2 | 0 |
+| PSI-04 | 2 | 0 |
+| PSI-05 | 1 | 0 |
+| PSI-06 | 0 | 0 |
+| PSI-07 | 1 | 0 |
+| PSI-08 | 1 | 0 |
+| PSI-09 | 1 | 0 |
+| PSI-10 | 1 | 0 |
+| PSI-11 | 3 | 0 |
+| PSI-12 | 4 | 0 |
+| PSI-13 | 3 | 0 |
+| PSI-14 | 1 | 0 |
+| PSI-15 | 3 | 0 |
+| PSI-16 | 3 | 0 |
+| PSI-17 | 5 | 0 |
+| PSI-18 | 3 | 0 |
+| PSI-19 | 2 | 0 |
+| PSI-20 | 6 | 0 |
+| PSI-21 | 4 | 0 |
+| PSI-22 | 7 | 0 |
+| PSI-23 | 1 | 0 |
+| PSI-24 | 0 | 0 |

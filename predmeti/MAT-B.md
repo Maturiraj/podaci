@@ -1,6 +1,6 @@
 # Matematika · B
 
-[Provjera ishoda i skripti](../provjera/MAT-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/MAT-B.md) · [Početna provjera i izvori](../provjera/MAT-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 24 · Prvi rok 24. 6. · Drugi rok 30. 8.
 
@@ -20,7 +20,7 @@ A uvodi dokaz i bodovanje koraka uz 45 zadataka. B vježba račun, graf i kratki
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Uvod (2)
 
@@ -89,7 +89,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | MAT-B N1 | Sličnost i karakteristične točke trokuta | Novo |  |
 | MAT-B N2 | Položaji u prostoru | Novo |  |
-| MAT-B N3 | Vjerojatnost na konkretnim događajima | Novo |  |
+| MAT-B N3 | Vjerojatnost na konkretnim događajima | Novo | Na malom skupu jednako mogućih ishoda označiti povoljne i provjeriti da je rezultat između nule i jedan. |
 
 ## Rad s izvorima
 
@@ -106,10 +106,33 @@ Službene formule MAT-T i preporuke NCVVO-a. Drugi recenzent rješava bez uvida 
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/MAT-B.csv) · 131 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/MAT-B.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/MAT-B.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| MAT-B P00A | 0 | 0 |
+| MAT-B P00B | 0 | 0 |
+| MAT-B P01 | 2 | 0 |
+| MAT-B P02 | 1 | 0 |
+| MAT-B P03 | 3 | 0 |
+| MAT-B P04 | 1 | 0 |
+| MAT-B P05 | 1 | 0 |
+| MAT-B P06 | 2 | 0 |
+| MAT-B P07 | 0 | 0 |
+| MAT-B P08 | 4 | 0 |
+| MAT-B P09 | 2 | 0 |
+| MAT-B P10 | 2 | 0 |
+| MAT-B P11 | 1 | 0 |
+| MAT-B P12 | 2 | 0 |
+| MAT-B P13 | 1 | 0 |
+| MAT-B P14 | 1 | 0 |
+| MAT-B P15 | 0 | 0 |
+| MAT-B P16 | 1 | 0 |
+| MAT-B P17 | 1 | 0 |
+| MAT-B P18 | 0 | 0 |
+| MAT-B P19 | 0 | 0 |
+| MAT-B N1 | 2 | 0 |
+| MAT-B N2 | 1 | 0 |
+| MAT-B N3 | 1 | 0 |

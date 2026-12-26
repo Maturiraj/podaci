@@ -1,6 +1,6 @@
 # Španjolski jezik · B
 
-[Provjera ishoda i skripti](../provjera/SPA-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Obveze po ishodima](../pokrice/SPA-B.md) · [Početna provjera i izvori](../provjera/SPA-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 17 · Prvi rok 9. 6. · Drugi rok 2. 9.
 
@@ -20,7 +20,7 @@ Na B provjeriti cjelovitost odgovora od 60–80 riječi. Na A tražiti koherentn
 
 ## Redoslijed i opseg
 
-Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Za potvrdu pojedinačnog ishoda upisati točan redak u [radnu tablicu](../podaci/Poglavlja-2027.csv).
+Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upućivanje na stranicu predstavlja početak područja u katalogu. Oznake stavki uz poglavlja nalaze se u [radnoj tablici](../podaci/Poglavlja-2027.csv). Poglavlja bez oznaka dodatna su priprema ili sistematizacija.
 
 ### Svakodnevna komunikacija (3)
 
@@ -48,7 +48,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 |---|---|---|---|
 | SPAB-11 | Rasporedi i oglasi | Novo |  |
 | SPAB-12 | Povezivanje kratkih tekstova | Novo |  |
-| SPAB-13 | Slušanje cijena i satnice | Novo |  |
+| SPAB-13 | Slušanje cijena i satnice | Novo | Iz govorne najave izdvojiti početnu cijenu i cijenu nakon popusta te prepoznati koja je trenutačno važeća. |
 | SPAB-14 | Dijalog i namjera | Novo |  |
 
 ### Pisanje (3)
@@ -73,10 +73,26 @@ RAE i ASALE za standard i uporabu, kataloški dodatci za gramatički opseg.
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
-## Povezani rokovi
+## Obveze iz kataloga
 
-[Popis izvornih poveznica za ovaj plan](../rokovi/SPA-B.csv) · 16 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+[Stavke, zadatci i poveznice na stranice PDF-a](../pokrice/SPA-B.md) · [Raspored po poglavljima](../pokrice/Po-poglavlju.csv)
 
-## Radni list za provjeru
-
-[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/SPA-B.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.
+| Poglavlje | Broj pridruženih stavki | Dodatci |
+|---|---:|---:|
+| SPAB-01 | 0 | 0 |
+| SPAB-02 | 0 | 0 |
+| SPAB-03 | 0 | 0 |
+| SPAB-04 | 0 | 0 |
+| SPAB-05 | 0 | 0 |
+| SPAB-06 | 0 | 0 |
+| SPAB-07 | 0 | 0 |
+| SPAB-08 | 0 | 0 |
+| SPAB-09 | 0 | 0 |
+| SPAB-10 | 0 | 0 |
+| SPAB-11 | 11 | 0 |
+| SPAB-12 | 11 | 0 |
+| SPAB-13 | 8 | 0 |
+| SPAB-14 | 8 | 0 |
+| SPAB-15 | 7 | 0 |
+| SPAB-16 | 7 | 0 |
+| SPAB-17 | 0 | 0 |
