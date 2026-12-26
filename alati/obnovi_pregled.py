@@ -19,9 +19,11 @@ def main():
     run('hrv_prosudbe')
     run('hrv_izvoz','--provjeri')
     run('hrv_primjeri_pisanja','--provjeri')
+    run('hrv_tekstovi')
     run('hrv_kontekst')
     run('hrv_aktivne_veze')
     run('usporedi_poglavlja')
+    run('odluke_bodovi')
     run('napredak')
     files = ROOT/'rokovi-obradeni'
     def read(rel):
