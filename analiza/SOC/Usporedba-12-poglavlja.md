@@ -15,7 +15,8 @@ Izvor: `skripte` main. Potpuna tablica: [Usporedba-12-poglavlja.csv](Usporedba-1
 - „Narod i vlast (2017.), 450.000 potpisa”: bez izvora. Vjerojatno „Narod odlučuje” (2018., 405.342 i 407.469 predanih potpisa).
 - Naslovi „maturalni zadaci 2010.–2025.” nemaju oznake roka i treba ih ukloniti ili potkrijepiti.
 
-## Prijedlog nove podjele (15 poglavlja i priprema za ispit)
+## Odobrena podjela (15 poglavlja i priprema za ispit)
+Vlasnik ju je odobrio (prenio orkestrator, 26. 12. 2026.). Obrazovanje, religija i rad obvezni su dijelovi poglavlja 14 o institucijama. Pisanje i preslagivanje još ne počinju. Razrada po cjelini je u [Plan.csv](Plan.csv), stupci „Novo poglavlje” i „Novi naslov”; `alati/analiza.py` pri ponovnoj izradi te stupce briše.
 Svaka stavka je u točno jednom poglavlju. S = spojeno poglavlje na mainu, D = dopunsko (#75, #84).
 
 | # | Poglavlje | Stavke (SOC-) | Građa |
@@ -37,7 +38,7 @@ Svaka stavka je u točno jednom poglavlju. S = spojeno poglavlje na mainu, D = d
 | 15 | Globalizacija, kultura, tehnologija i zdravlje | 11-021 11-022 11-023 11-024 | S11, D12 |
 | 16 | Priprema za ispit: zadatci uz tekst i grafikon | bez vlastitih stavki | novo |
 
-Višak se seli u neobvezni dio „Za one koji žele više”, ne briše se. Skripta se ne mijenja dok vlasnik ne odobri.
+Višak se seli u neobvezni dio „Za one koji žele više”, ne briše se. Skripta se ne mijenja dok se ne dovrši zajednička logika.
 
 ## Alat
 `python alati/tragovi_ishoda.py SOC [--repo ../skripte] [--ref origin/main]` radi za svaki predmet koji ima `analiza/<PREDMET>/Katalog.csv`.
