@@ -1,7 +1,7 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 MAT-A-2022-I-1;4;4;MAT-A-12-008|MAT-A-11-001;MAT-A P09|MAT-A P01;Brojevni izraz sa sinusom vrednuje se i zaokružuje na zadani broj decimala.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
 MAT-A-2022-I-2;4;4;MAT-A-11-009|MAT-A-11-001;MAT-A P04|MAT-A P01;Pretvorba između litara i kubnih metara temelji se na odnosu kubnih jedinica.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
-MAT-A-2022-I-3;4;4;MAT-A-11-001|MAT-A-11-007;MAT-A P01|MAT-A P03;Razlomak se preuređuje u ekvivalentan zapis uz uvjet definiranosti.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
+MAT-A-2022-I-3;4;4;MAT-A-11-004|MAT-A-11-006;MAT-A P02;Sve se potencije prevode na istu bazu i sređuje se kvocijent s realnim eksponentom.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
 MAT-A-2022-I-4;5;5;MAT-A-11-007;MAT-A P03;Faktorizacijom brojnika i nazivnika određuje se brojnik skraćenoga razlomka.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
 MAT-A-2022-I-5;5;5;MAT-A-11-004|MAT-A-11-009;MAT-A P02|MAT-A P04;Razmjer između promjera i pretvorba mikrometara daju znanstveni zapis rezultata.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
 MAT-A-2022-I-6;5;5;MAT-A-12-002;MAT-A P06;U linearnom modelu kvalificira se promjena traženog trajanja pri porastu temperature za jedan stupanj.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
@@ -25,10 +25,10 @@ MAT-A-2022-I-23;12;12;MAT-A-12-017|MAT-A-12-004;MAT-A P17|MAT-A P06;Intervali ra
 MAT-A-2022-I-24;12;12;MAT-A-11-007|MAT-A-11-001;MAT-A P03|MAT-A P01;Nakon razvijanja izraza zaključuje se o vrijednosti za prirodni argument.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
 MAT-A-2022-I-25;13;13;MAT-A-11-002;MAT-A P05;Iz realnog i imaginarnog dijela kompleksnog broja računa se njegova apsolutna vrijednost.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
 MAT-A-2022-I-26;13;13;MAT-A-11-004|MAT-A-11-006;MAT-A P02;Umnožak s korijenom zapisuje se kao jedna potencija.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
-MAT-A-2022-I-27;13;13;MAT-A-11-001;MAT-A P01;Računa se zadana brojčana operacija s velikim cijelim brojevima.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
+MAT-A-2022-I-27;13;13;MAT-A-11-007|MAT-A-11-004;MAT-A P03|MAT-A P02;Razvijanjem razlike dvaju kvadrata izlučuje se zadana velika potencija i skraćuje s nazivnikom.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
 MAT-A-2022-I-28;13;13;MAT-A-12-012;MAT-A P14;Iz uzastopnih članova izvodi se stalna razlika te se zapisuje opći član aritmetičkog niza.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
-MAT-A-2022-I-29;14;14;MAT-A-13-009|MAT-A-11-011|MAT-A-11-008;MAT-A P09|MAT-A P04|MAT-A P07|MAT-A P01;Odvojeno se računa stranica trokuta i rješava kvadratna nejednadžba.;;;Skupina
-MAT-A-2022-I-29.1;14;14;MAT-A-13-009;MAT-A P09;Poznati podatci sa skice omogućuju račun treće stranice trokuta.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
+MAT-A-2022-I-29;14;14;MAT-A-13-008|MAT-A-11-011|MAT-A-11-008;MAT-A P09|MAT-A P04|MAT-A P07|MAT-A P01;Odvojeno se računa stranica trokuta i rješava kvadratna nejednadžba.;;;Skupina
+MAT-A-2022-I-29.1;14;14;MAT-A-13-008;MAT-A P09;Djelomično. Poznate katete sa skice određuju hipotenuzu Pitagorinim poučkom, bez trigonometrijskih omjera.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
 MAT-A-2022-I-29.2;14;14;MAT-A-11-011|MAT-A-11-008;MAT-A P04|MAT-A P07|MAT-A P01;Kvadratna se nejednadžba rješava pomoću nultočaka i predznaka parabole.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno
 MAT-A-2022-I-30;15;15;MAT-A-13-011;MAT-A N3;Iz istog prikaza temperature računaju se raspon i uvjetovani prosjek.;;;Skupina
 MAT-A-2022-I-30.1;15;15;MAT-A-13-011;MAT-A N3;Očitavaju se krajnje vrijednosti temperature i računa njihov raspon.;040b65851cd50d52c9ae8cde44a8dcda0a84f7680aa4b83ae494a9ca1e31fb80;1;Potvrđeno

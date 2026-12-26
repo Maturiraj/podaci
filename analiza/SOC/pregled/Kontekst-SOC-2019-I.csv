@@ -1,0 +1,47 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2019-I-P1;4;4;SOC-09-002;S01;Millsov se pojam prepoznaje po povezivanju pojedinčeva života s osobinama društva.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P2;4;4;SOC-09-013;S08;Autor se identificira prema razradi triju stadija društvenog razvoja.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P3;4;4;SOC-09-003;S03;Metoda se određuje prema provjeri uzročne veze u kontroliranim uvjetima.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P4;4;4;SOC-11-004;S21;Primarna se grupa prepoznaje prema bliskosti i trajnosti odnosa članova.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P5;5;5;SOC-11-015;S25;Obitelj i brak razvrstavaju se u širi sustav temeljnih društvenih institucija.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P6;5;5;SOC-10-009;S14;Sustav stratifikacije prepoznaje se prema ustroju feudalnoga društva.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P7;5;5;SOC-10-005;S12;Funkcija devijantnosti povezuje se s Durkheimovim objašnjenjem reakcije društva na prekršaj norma.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P8;5;5;SOC-10-019;S19;Izvor identiteta povezuje se s očekivanjima o tradicionalnim obiteljskim ulogama.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P9;5;5;SOC-11-010;S23;Traži se temeljni čimbenik koji usmjerava socijalizaciju tijekom više faza života.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P10;6;6;SOC-11-023;S26;Primjeri uvođenja novih kulturnih praksi i tehnologije služe određivanju mehanizma promjene.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P11;6;6;;;Traži se naziv oblika religije prema načinu postizanja etičke izvrsnosti. Nema usporedbe kulturnih obrazaca ili institucija.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Povijesna iznimka
+SOC-2019-I-P12;6;6;SOC-09-013;S08;Autor se prepoznaje prema povezivanju religijskih vrijednosti s nastankom kapitalizma.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P13;6;6;SOC-11-007;S22;Pokret se razvrstava prema djelovanju usmjerenom na promjenu postojećih prava.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P14;6;6;SOC-11-021;S26;Djelomično. Potrebno je prepoznati autora pojma o razlikama među informacijskim društvima.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P15;7;7;SOC-11-007;S22;Pokret se prepoznaje prema zaštiti prirode i očuvanju raznolikosti vrsta.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P16;8;8;SOC-10-010;S15;Određuje se smjer i međugeneracijska dimenzija promjene položaja u primjeru.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P17;8;8;SOC-09-008;S05;Povijesni tip društva određuje se prema masovnoj proizvodnji i formalizaciji institucija.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P18;8;8;SOC-10-005;S12;Tip devijantnosti razvrstava se prema tome je li ponašanje izazvalo označavanje pojedinca.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P19;8;8;SOC-10-002;S10;Djelomično. Traži se vrsta rituala prema funkciji javnoga komemoriranja.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P20;9;9;SOC-10-016;S17;Obitelj se određuje prema mjestu stanovanja nakon sklapanja braka.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P21;9;9;SOC-09-008;S05;Tip se društva prepoznaje prema prevlasti usluga, informacija i znanja.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;1;Potvrđeno
+SOC-2019-I-P22;10;10;SOC-09-011;S07;Treba razlikovati objašnjenje društva preko neposrednih interakcija od objašnjenja preko sukoba društvenih skupina.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;2;Potvrđeno
+SOC-2019-I-P23;10;10;SOC-11-007;S22;Traži se objašnjenje Touraineove kategorije pokreta i primjer kolektivnog djelovanja.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;2;Potvrđeno
+SOC-2019-I-P24;11;11;SOC-10-011|SOC-11-011;S16|S23;Rodni identitet treba opisati i objasniti njegov razvoj učenjem kulturnih očekivanja.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;3;Potvrđeno
+SOC-2019-I-P25;11;11;SOC-09-008;S05;Djelomično. Dva se modela industrijske proizvodnje uspoređuju prema standardizaciji proizvoda.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;3;Potvrđeno
+SOC-2019-I-P26;12;12;SOC-10-005;S12;Objašnjava se kako početna društvena procjena može oblikovati postupanje prema pojedincu i njegova postignuća.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;4;Potvrđeno
+SOC-2019-I-P27;12;12;SOC-11-021;S26;Suvremeni društveni rizici razmatraju se prema autoru pojma i obilježju kojim se razlikuju od prijašnjih.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;4;Potvrđeno
+SOC-2019-I-P28.1;13;13;SOC-09-003;S03;Djelomično. Određuje se istraživački pristup za konkretan primjer primjene analize sadržaja.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;5;Potvrđeno
+SOC-2019-I-P28.2;13;13;SOC-09-007;S06;Uspoređuje se razina analize društvenih činjenica s razinom analize smislenoga djelovanja.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;5;Potvrđeno
+SOC-2019-I-P29.1;14;14;SOC-10-007;S13;Pojam strukturirane nejednakosti utvrđuje se prema razlikama u bogatstvu, ugledu i moći.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;6;Potvrđeno
+SOC-2019-I-P29.2;14;14;SOC-10-008;S14;Uspoređuju se Marxov kriterij položaja u proizvodnji i Weberovi dodatni kriteriji raslojavanja.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;6;Potvrđeno
+SOC-2019-I-P30.1;15;15;SOC-11-002;S09;Djelomično. Ocjenjivanje se razvrstava prema formalnosti društvene kontrole.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;7;Potvrđeno
+SOC-2019-I-P30.2;15;15;SOC-11-009|SOC-11-017;S23|S24;Tip socijalizacije treba povezati s promjenom položaja i uloge iz teksta.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;7;Potvrđeno
+SOC-2019-I-P31.1;16;16;SOC-11-021;S26;Djelomično. Traži se čitanje rastuće linije o udjelu gradskog stanovništva. Čestica je prikladna i za S28.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;7;Potvrđeno
+SOC-2019-I-P31.2;16;17;SOC-11-022;S26;Djelomično. Opis tipa grada povezuje se s učincima društvenih promjena i globalnim gospodarstvom prikazanim u popratnom sadržaju.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;7;Potvrđeno
+SOC-2019-I-P32.1;18;18;SOC-10-007;S13;Djelomično. Prepoznaje se specifično konfliktno tumačenje formalnih kvalifikacija i obrazovne nejednakosti.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;8;Potvrđeno
+SOC-2019-I-P32.2;18;18;SOC-11-015;S25;Djelomično. Objašnjavaju se dvije funkcije samo jedne institucije i njihova uloga u društvenoj integraciji.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;8;Potvrđeno
+SOC-2019-I-P33.1;20;21;SOC-09-013;S07;Iz polaznog se teksta prepoznaje Marxov pojam o razdvajanju pojedinca od uvjeta ili proizvoda rada.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;9;Potvrđeno
+SOC-2019-I-P33.2;20;21;SOC-09-013;S07;Razlikuju se proizvodni odnosi i pojave koje Marx veže uz šire društveno ustrojstvo.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;9;Potvrđeno
+SOC-2019-I-P33.3;20;21;SOC-09-013;S07;Treba imenovati i objasniti Marxovo tumačenje povijesnog razvoja na temelju materijalnih odnosa.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;9;Potvrđeno
+SOC-2019-I-P34.1;22;23;SOC-10-001;S09;Grafit se razvrstava prema kulturnom obliku i društvenom kontekstu iz teksta.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;9;Potvrđeno
+SOC-2019-I-P34.2;22;23;SOC-10-001;S09;Grafitu se pripisuje kulturna sastavnica prema njegovu značenju u zajednici.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;9;Potvrđeno
+SOC-2019-I-P34.3;22;23;SOC-10-003;S10;Skupinu treba imenovati i opisati prema odnosu njezinih vrijednosti prema dominantnoj kulturi.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;9;Potvrđeno
+SOC-2019-I-P35.1;24;25;SOC-10-008;S14;Teorijska se perspektiva identificira prema kritici nejednakog pristupa obrazovanju.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;10;Potvrđeno
+SOC-2019-I-P35.2;24;25;SOC-10-008;S14;Funkcionalističko se vrednovanje obrazovnih postignuća prepoznaje prema kriteriju rada i znanja.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;10;Potvrđeno
+SOC-2019-I-P35.3;24;25;SOC-10-007;S13;Potrebno je objasniti teorijski mehanizam koji povezuje društveni sloj i različita obrazovna postignuća.;dbf610ea49cb1f1ec050e9e78100634811dfd212debc6a773a62be0f12498688;10;Potvrđeno

@@ -52,7 +52,7 @@ def main():
                     continue
                 seen.add(identifier)
                 item=reviewed[identifier]
-                if item['Status'] in ('Otvoreno','Skupina','Povijesna iznimka'):
+                if item['Status'] in ('Otvoreno','Skupina','Izuzeto u knjižici','Povijesna iznimka'):
                     continue
                 locations=set(filter(None,item['Poglavlje'].split('|')))
                 assert locations and locations<=titles.keys(),identifier

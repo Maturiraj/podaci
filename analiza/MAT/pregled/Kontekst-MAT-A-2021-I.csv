@@ -20,8 +20,8 @@ MAT-A-2021-I-16.2;10;10;MAT-A-11-011|MAT-A-11-002;MAT-A P04|MAT-A P07|MAT-A P05;
 MAT-A-2021-I-17;10;10;MAT-A-12-007|MAT-A-11-013;MAT-A P08;Isti model poribljavanja služi za početno stanje i vrijeme do cilja.;;;Skupina
 MAT-A-2021-I-17.1;10;10;MAT-A-12-007;MAT-A P08;Početni broj riba dobiva se vrednovanjem eksponencijalnog modela u početnom trenutku.;be21dcac69b1862e1161092ffe366b91202889dd18f699938c3f391e47af97f1;1;Potvrđeno
 MAT-A-2021-I-17.2;10;10;MAT-A-11-013|MAT-A-12-007;MAT-A P08;Model poribljavanja izjednačava se s ciljnim brojem radi određivanja vremena.;be21dcac69b1862e1161092ffe366b91202889dd18f699938c3f391e47af97f1;1;Potvrđeno
-MAT-A-2021-I-18;11;11;MAT-A-11-011|MAT-A-13-005;MAT-A P04|MAT-A P07|MAT-A P12;Dva odvojena zadatka povezuju rješenja jednadžbe i udaljenost točaka.;;;Skupina
-MAT-A-2021-I-18.1;11;11;MAT-A-11-011;MAT-A P04|MAT-A P07;Iz zadane jednadžbe dobiva se uvjet za dva korijena i provjeravaju se oba rješenja.;be21dcac69b1862e1161092ffe366b91202889dd18f699938c3f391e47af97f1;1;Potvrđeno
+MAT-A-2021-I-18;11;11;MAT-A-11-001|MAT-A-11-009|MAT-A-13-005|MAT-A-11-011;MAT-A P01|MAT-A P04|MAT-A P12|MAT-A P07;Dva odvojena zadatka povezuju rješenja jednadžbe i udaljenost točaka.;;;Skupina
+MAT-A-2021-I-18.1;11;11;MAT-A-11-001|MAT-A-11-009;MAT-A P01|MAT-A P04;Jednadžba s apsolutnom vrijednošću rastavlja se na dvije linearne jednadžbe.;be21dcac69b1862e1161092ffe366b91202889dd18f699938c3f391e47af97f1;1;Potvrđeno
 MAT-A-2021-I-18.2;11;11;MAT-A-13-005|MAT-A-11-011;MAT-A P12|MAT-A P04|MAT-A P07;Formula koordinatne udaljenosti daje kvadratni uvjet za apscisu, uz izbor pozitivnoga kandidata.;be21dcac69b1862e1161092ffe366b91202889dd18f699938c3f391e47af97f1;1;Potvrđeno
 MAT-A-2021-I-19;11;11;MAT-A-13-009|MAT-A-13-006;MAT-A P09|MAT-A P10;Zasebno se određuju kut trokuta i udaljenost točke od pravca.;;;Skupina
 MAT-A-2021-I-19.1;11;11;MAT-A-13-009;MAT-A P09;Poznati odnosi na skici trokuta povezuju se s računom označenoga kuta.;be21dcac69b1862e1161092ffe366b91202889dd18f699938c3f391e47af97f1;1;Potvrđeno

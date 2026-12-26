@@ -2,14 +2,14 @@ ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica klju�
 MAT-B-2022-I-1;4;4;MAT-B-09-001;MAT-B P01;Uspoređuju se tvrdnje o brojevnim skupovima i njihovim svojstvima.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-2;4;4;MAT-B-10-012|MAT-B-09-001;MAT-B P12|MAT-B P01;Izračunava se zadani brojevni izraz sa sinusom i zaokružuje.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-3;4;4;MAT-B-09-002|MAT-B-09-007;MAT-B P03|MAT-B P02;Razmjer između promjera i pretvorba mikrometara daju znanstveni zapis rezultata.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
-MAT-B-2022-I-4;5;5;MAT-B-09-001;MAT-B P01;Racionalni zapis pojednostavnjuje se radi usporedbe ponuđenih vrijednosti.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
+MAT-B-2022-I-4;5;5;MAT-B-09-002;MAT-B P03;Kvocijent se sređuje prevođenjem svih potencija na istu bazu.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-5;5;5;MAT-B-10-005;MAT-B P17;Iz trećega člana i kvocijenta računa se prvi član geometrijskoga niza.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-6;5;5;MAT-B-10-015;MAT-B P16;S dviju serija na grafikonu očitavaju se usporedni migracijski podatci.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-7;6;6;MAT-B-09-007;MAT-B P02;Dvije kombinacije trajanja poslova i isplata daju linearni sustav za satnice.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-8;6;6;MAT-B-09-008;MAT-B P05;Ušteda i prilozi iz teksta postavljaju linearnu nejednadžbu.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-9;6;6;MAT-B-10-016;MAT-B N3;Broje se sve lozinke s potpuno jednakim znamenkama, uz jednak izgled odabira.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-10;6;6;MAT-B-10-006|MAT-B-10-008;MAT-B N1|MAT-B P13;Prepoznaje se geometrijsko značenje polumjera opisane kružnice trokuta.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
-MAT-B-2022-I-11;7;7;MAT-B-10-008;MAT-B P13;Iz odnosa označenih kutova na skici određuje se traženi kut.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
+MAT-B-2022-I-11;7;7;MAT-B-10-013;MAT-B P12;Sve tri duljine stranica zadane na skici omogućuju račun označenoga kuta poučkom o kosinusu.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-12;7;7;MAT-B-10-012;MAT-B P12;Dijagonale pravokutnika određuju jednakokračni trokut. Polovica središnjeg kuta i poznata stranica daju drugu stranicu.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-13;8;8;MAT-B-10-014;MAT-B P14;Iz volumena kockice određuje se brid kockice pa brid i oplošje složene kocke.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-14;8;8;MAT-B-09-005;MAT-B P04;Faktorizacijom brojnika i nazivnika određuje se brojnik skraćenoga razlomka.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
@@ -37,15 +37,15 @@ MAT-B-2022-I-25.2;14;14;MAT-B-10-015;MAT-B P16;Prema zadanom pragu izdvajaju se 
 MAT-B-2022-I-26;15;15;MAT-B-09-006|MAT-B-09-009;MAT-B P01|MAT-B P06;Zasebno se daje primjer iz presjeka i rješava kvadratna nejednadžba.;;;Skupina
 MAT-B-2022-I-26.1;15;15;MAT-B-09-006;MAT-B P01;Traži se primjer člana presjeka dvaju intervala.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-26.2;15;15;MAT-B-09-009|MAT-B-09-006;MAT-B P06|MAT-B P01;Kvadratna se nejednadžba rješava pomoću nultočaka i predznaka parabole.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
-MAT-B-2022-I-27;16;16;MAT-B-10-013;MAT-B P12;Zasebno se traže stranice dvaju trokuta s različitim zadanim podatcima.;;;Skupina
-MAT-B-2022-I-27.1;16;16;MAT-B-10-013;MAT-B P12;Poznati podatci sa skice omogućuju račun treće stranice trokuta.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
+MAT-B-2022-I-27;16;16;MAT-B-10-012|MAT-B-10-013;MAT-B P12;Zasebno se traže stranice dvaju trokuta s različitim zadanim podatcima.;;;Skupina
+MAT-B-2022-I-27.1;16;16;MAT-B-10-012;MAT-B P12;Djelomično. Poznate katete sa skice određuju hipotenuzu Pitagorinim poučkom, bez trigonometrijskih omjera.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-27.2;16;16;MAT-B-10-013;MAT-B P12;Iz omjera kutova dobivaju se njihove mjere, a poučak o sinusima povezuje najkraću i najdulju stranicu.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-28;17;17;MAT-B-10-011|MAT-B-10-010;MAT-B P08|MAT-B P11;Zasebno se određuje paralelni pravac i parametar suprotnih vektora.;;;Skupina
 MAT-B-2022-I-28.1;17;17;MAT-B-10-011;MAT-B P08;Za usporedni pravac zadržava se nagib zadane jednadžbe.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-28.2;17;17;MAT-B-10-010;MAT-B P11;Suprotnost vektora provjerava se suprotnim vrijednostima obiju komponenata.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-29;18;18;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Iz tablice se određuje pravilo prve funkcije, a domena druge iz njezina izraza.;;;Skupina
 MAT-B-2022-I-29.1;18;18;MAT-B-10-001;MAT-B P08;Iz tablice koordinata utvrđuju se nagib i odsječak linearnog pravila.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
-MAT-B-2022-I-29.2;18;18;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Provjerava se može li nazivnik zadanog razlomka poprimiti vrijednost nula.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
+MAT-B-2022-I-29.2;18;18;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Uz stalno pozitivan nazivnik radikand se ograničava uvjetom na brojnik.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-30;19;19;MAT-B-09-005|MAT-B-09-002|MAT-B-10-007;MAT-B P04|MAT-B P03|MAT-B N1;Zasebno se računa brojevni izraz i primjenjuje proporcionalnost uz paralelne pravce.;;;Skupina
 MAT-B-2022-I-30.1;19;19;MAT-B-09-005|MAT-B-09-002;MAT-B P04|MAT-B P03;Primjenjuje se razlika dvaju kvadrata na izraze sa zajedničkom potencijom, koja se zatim skrati.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
 MAT-B-2022-I-30.2;19;19;MAT-B-10-007;MAT-B N1;Na skici s paralelnim pravcima primjenjuje se proporcionalnost odgovarajućih dužina.;c6a5314a05abc262f5710da6f3ebbc93f8cc10b7ce460d7c68843c65c0cddfd4;1;Potvrđeno
