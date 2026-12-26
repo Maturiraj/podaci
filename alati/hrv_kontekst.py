@@ -26,7 +26,7 @@ def main():
     keys=index(out+'Provjera-ključeva.csv')
     seen=set()
     result=[]
-    scales={(r['Matura'],r['Poglavlje']):r for r in rows(out+'Ljestvice.csv')}
+    scales={(r['Matura'],r['Poglavlje'],r['Razina']):r for r in rows(out+'Ljestvice.csv')}
     scans=index(hr+'pregled/Kljucevi-2023.csv')
     for record in decisions(root/hr/'pregled'):
         q=record['ID']
@@ -48,15 +48,20 @@ def main():
             assert q.startswith('2023-') and scans[q]['Status']=='Potvrđeno' and k['SHA-256']
             keypage=scans[q]['Stranica']
             assert keypage in ('1','2','3')
+        elif k['Nalaz']=='Arhivski ključ označava izuzimanje ili crtice':
+            assert q.startswith(('2020-IA-', '2020-IB-')) and source['Tip']=='Izbor' and k['SHA-256'] in source['Izvor ključa']
         else:
             assert k['Nalaz']=='Podudara se s postojećim zapisom' and k['SHA-256'] in source['Izvor ključa']
         previous=(m['Prijedlog ishoda'],m['Plan pitanja'])
         change='Potvrđeno' if previous==(code,chapter) else 'Ispravak'
-        scale=scales.get((q[:4],chapter)) if writing else None
+        level=source['Ispit'][-1] if int(q[:4])<=2022 else 'jedinstvena'
+        scale=scales.get((q[:4],chapter,level)) if writing else None
         if writing:
             change='Zahtjevi iz upute · povijesna ljestvica' if scale else 'Zahtjevi iz upute · provjeriti ljestvicu'
         if record['Obrazloženje'].startswith('Djelomično.'):
             change='Povijesna razlika · djelomično'
+        if 'crtice' in k['Nalaz']:
+            change='Samo vježba · crtice u ključu'
         result.append([q,*previous,code,chapter,change,record['Obrazloženje'],'|'.join(lessons[c]['Mjesto'] for c in codes),
                        source['SHA256'],record['Od stranice'],record['Do stranice'],k['SHA-256'],keypage,source['URL paketa'],scale['NCVVO'] if scale else ''])
     for edition in {questions[q]['Ispit'] for q in seen}:

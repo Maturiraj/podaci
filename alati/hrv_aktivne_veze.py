@@ -1,0 +1,68 @@
+"""Pregled za urednika. Prvenstvo imaju pojedinačne prosudbe, a ne radni prijedlozi."""
+import csv
+import json
+from collections import Counter
+from hrv_kontekst import index,root,rows
+
+def route(chapter, code):
+    slug=chapter.lower()
+    return '/skripte/hrv/'+slug+('/vjezbe' if int(slug[1:])<=28 else '')+'#'+code
+
+def generate():
+    hr='analiza/HRV/'
+    out='rokovi-obradeni/HRV/'
+    matrix=index(hr+'Radna-matrica.csv')
+    keys=index(out+'Provjera-ključeva.csv')
+    scans=index(hr+'pregled/Kljucevi-2023.csv')
+    decisions=index(out+'Provjerene-veze.csv')
+    lessons=index(hr+'skripta/Matrica.csv')
+    app=json.loads((root.parent/'skripte/app/skripte/data/hrv-components/vjezbe2027.json').read_text())
+    routes={}
+    for code,lesson in lessons.items():
+        chapter=lesson['Dopuna']
+        task,=[t for t in app[chapter.lower()]['tasks'] if t['id']==code]
+        assert task['q'] and task['a']
+        routes[code]=route(chapter,code)
+    by_exam=Counter()
+    available=Counter()
+    items=[]
+    for q in rows(hr+'Pitanja.csv'):
+        item=q['ID']
+        edition=q['Ispit']
+        old=matrix.get(item)
+        new=decisions.get(item)
+        status=keys[item]['Nalaz']
+        if item in scans and scans[item]['Status']=='Potvrđeno':
+            status='Vizualna provjera skena'
+        if q['Status']=='Izuzeto':
+            assert not old and not new
+            review='Izuzeto u knjižici'
+            code=chapter=''
+        elif new:
+            review=new['Odluka']
+            code=new['Ishod']
+            chapter=new['Plan']
+        else:
+            review='Bez pojedinačne prosudbe u novom pregledu'
+            code=old['Prijedlog ishoda']
+            chapter=old['Plan pitanja']
+        if 'crtice' in status and old:
+            status='Tekst postoji, u ključu crtice. Ne bodovati automatski.'
+        links=' | '.join(routes[c] for c in code.split('|') if c)
+        by_exam[edition,review]+=1
+        if new and review in ('Potvrđeno','Ispravak'):
+            available[code]+=1
+        items.append([item,edition,q['Tip'],q['PDF stranica'],review,status,code,chapter,links])
+    assert len(items)==len(keys)==5222 and len(matrix)==5206
+    def write(file,header,data):
+        with (root/out/file).open('w',encoding='utf-8-sig',newline='') as f:
+            w=csv.writer(f)
+            w.writerow(header)
+            w.writerows(data)
+    write('Aktivne-veze.csv',['ID','Ispit','Tip','Stranica','Pregled','Ključ ili kriterij','Ishod','Poglavlje pitanja','Srodna vježba u PR-u 15'],items)
+    write('Stanje-po-ispitu.csv',['Ispit','Pregled','Broj'],[(*k,v) for k,v in sorted(by_exam.items())])
+    write('Ishodi-aplikacija.csv',['ID','Zahtjev','Poglavlje vježbe','Ruta PR 15','Pojedinačno pregledani primjeri iz zatvorenih zadataka','NCVVO'],
+          [[k,r['Zahtjev'],r['Dopuna'],routes[k],available[k],r['NCVVO']] for k,r in lessons.items()])
+    print(len(items),'zapisa,',len(decisions),'prosudbi,',len(routes),'odredišta')
+if __name__=='__main__':
+    generate()

@@ -24,9 +24,13 @@ Od **2.601 postojećih zapisa**, **2.569** podudara se s izvorom i **32** nose c
 
 ## Pojedinačni pregled
 
+[Aktivne veze](Aktivne-veze.csv) obuhvaćaju sve izvorne ID-eve, uključujući izuzete. [Status po ispitu](Stanje-po-ispitu.csv) razdvaja programske prijedloge, pojedinačne prosudbe i iznimke. [Odredišta vježbi](Ishodi-aplikacija.csv) provjeravaju se prema podacima iz PR-a 15. To su rute kandidata za izdanje. Broj pregledanih primjera ne dokazuje da je lekcija potpuna. Više pitanja može voditi na istu vježbu.
+
+U 2020. godini razlikujemo 16 čestica koje su izuzete u jesenskim knjižicama i 16 ljetnih pitanja s tekstom, ali s crticama u ključu. Ni za jednu od tih dviju skupina nije potvrđen odgovor za automatsko bodovanje.
+
 [Pojedinačne prosudbe više rokova](Provjerene-veze.csv) vode do izvornika i stranice. Za drugi rok 2026. provjereno je svih 57 samostalnih pitanja, pet podzadataka i dvije upute za pisanje. Od 62 zatvorena zapisa potvrđena je 41 dodjela, 18 je ispravljeno, a tri su djelomične veze sa zahtjevima novoga kataloga. Izbor poglavlja prati gradivo, dok srodna vježba može biti u drugome poglavlju. Za pisanje su izdvojeni zahtjevi upute. Ne pripisuje se automatski cijela nova ljestvica starim zadatcima. [Obrazloženja](../../analiza/HRV/pregled/Kontekst.csv) čuvaju sadržajne odluke. Python pridružuje izvore i provjerava veze s ključevima.
 
-[Ljestvice za 2023. – 2027.](Ljestvice.csv) vežu upute za pisanje uz katalog godine ispita. Izdanje 2025. izrijekom navodi najmanje jedan bod za sadržaj sažetka odnosno središnju tvrdnju eseja. Izdanje 2027. mijenja opis usmjerenosti razrade i izričito vrednuje povezivanje s književnopovijesnim kontekstom u argumentaciji. [Dopune H27 i H28 u skriptama](https://github.com/Maturiraj/skripte/pull/15) uključuju primjere. Povijesni zadatak ne potvrđuje svaki kriterij aktualnoga izdanja.
+[Ljestvice za 2016. – 2027.](Ljestvice.csv) vežu upute za pisanje uz katalog godine ispita. Do 2022. razlikuj razine A i B i povijesnih 40 bodova za esej. U [ranijim godinama](Nedostupni-katalozi.csv) službene ljestvice nisu potvrđene. Izdanje 2025. izrijekom navodi najmanje jedan bod za sadržaj sažetka odnosno središnju tvrdnju eseja. Izdanje 2027. mijenja opis usmjerenosti razrade i izričito vrednuje povezivanje s književnopovijesnim kontekstom u argumentaciji. [Dopune H27 i H28 u skriptama](https://github.com/Maturiraj/skripte/pull/15) uključuju primjere. Povijesni zadatak ne potvrđuje svaki kriterij aktualnoga izdanja.
 
 Za 2023. [vizualna provjera 70 ćelija](../../analiza/HRV/pregled/Kljucevi-2023.csv) dopunjuje strojno očitanje dvaju skenova. Tablica prikazuje samo stranicu i status čitljivosti. Sirova evidencija strojnog postupka ostaje neizmijenjena.
 
@@ -43,6 +47,7 @@ Iz korijena repozitorija pokreni uz Python, PyMuPDF, NumPy, Pillow i Tesseract. 
 python alati/hrv_kljucevi.py
 python alati/hrv_ljestvice.py
 python alati/hrv_kontekst.py
+python alati/hrv_aktivne_veze.py
 python alati/napredak.py
 ~~~
 

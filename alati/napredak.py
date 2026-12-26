@@ -44,9 +44,11 @@ def report():
                     mapped[plan].add(key)
     assert pilots <= sources.keys() and sources.keys() <= archive.keys()
     sources['HRV']='analiza/HRV/Faze.md'
-    for row in rows('analiza/HRV/Radna-matrica.csv'):
+    for row in rows(prefix+'HRV/Aktivne-veze.csv'):
+        if row['Pregled']=='Izuzeto u knjižici':
+            continue
         counts['HRV'].add(row['ID'])
-        if row['Prijedlog ishoda'] and row['Plan pitanja']:
+        if row['Ishod'] and row['Poglavlje pitanja']:
             mapped['HRV'].add(row['ID'])
     reviewed = list(rows(prefix+'HRV/Provjerene-veze.csv'))
     assert len({r['ID'] for r in reviewed})==len(reviewed)
@@ -54,8 +56,8 @@ def report():
     assert len(sources)==35
     yield '# Maturiraj · matura 2026./2027.\n'
     yield f"U {len(sources)} planova izdvojeno je {sum(map(len,counts.values())):,} zapisa. Uključeni su podzadatci i oznake skupina. Broj nije zbroj samostalnih ispitnih pitanja.\n".replace(',', '.')
-    yield '[Revizija registra skripti po zahtjevu](rokovi-obradeni/Skripte/README.md) · [Ljestvice pisanja od 2023.](rokovi-obradeni/HRV/Ljestvice.csv)\n'
-    yield f"Hrvatski · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za {len(reviewed)} zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija."
+    yield '[Revizija registra skripti po zahtjevu](rokovi-obradeni/Skripte/README.md) · [Ljestvice pisanja od 2016.](rokovi-obradeni/HRV/Ljestvice.csv)\n'
+    yield f"Hrvatski · [aktivne veze](rokovi-obradeni/HRV/Aktivne-veze.csv) · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za {len(reviewed)} zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija."
     yield '''
 
 [Provjera kataloga i vremenika](rokovi-obradeni/Katalozi/README.md) · [Arhiva](rokovi-obradeni/Arhiva.csv) · [Problemi s prilozima](rokovi-obradeni/Problemi.csv)

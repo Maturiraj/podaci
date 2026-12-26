@@ -2,9 +2,9 @@
 
 U 35 planova izdvojeno je 62.762 zapisa. Uključeni su podzadatci i oznake skupina. Broj nije zbroj samostalnih ispitnih pitanja.
 
-[Revizija registra skripti po zahtjevu](rokovi-obradeni/Skripte/README.md) · [Ljestvice pisanja od 2023.](rokovi-obradeni/HRV/Ljestvice.csv)
+[Revizija registra skripti po zahtjevu](rokovi-obradeni/Skripte/README.md) · [Ljestvice pisanja od 2016.](rokovi-obradeni/HRV/Ljestvice.csv)
 
-Hrvatski · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za 384 zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija.
+Hrvatski · [aktivne veze](rokovi-obradeni/HRV/Aktivne-veze.csv) · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za 836 zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija.
 
 
 [Provjera kataloga i vremenika](rokovi-obradeni/Katalozi/README.md) · [Arhiva](rokovi-obradeni/Arhiva.csv) · [Problemi s prilozima](rokovi-obradeni/Problemi.csv)
@@ -23,7 +23,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
 | Predmet i razina | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Sljedeća provjera |
 |---|---|---|---|---|---|---|---|---|---|
 | Sociologija | [57/62](analiza/SOC/Ulazi.csv) | [29](predmeti/SOC.md) | [1594](rokovi-obradeni/Izborni/README.md) | 412 | [pilot](pilot/skripte.md) | — | — | — | Provjeriti 1182 zapisa bez pune veze i ostale prijedloge |
-| Hrvatski jezik | [84/98](analiza/HRV/Ulazi.csv) | [32](predmeti/HRV.md) | [5206](analiza/HRV/Faze.md) | 5120 | [28 pogl.](analiza/HRV/revizija/README.md) | [PR 15](https://github.com/Maturiraj/skripte/pull/15) | — | CI i lokalno | Usporediti sljedeći rok s izvornikom i kriterijima |
+| Hrvatski jezik | [84/98](analiza/HRV/Ulazi.csv) | [32](predmeti/HRV.md) | [5206](analiza/HRV/Faze.md) | 5140 | [28 pogl.](analiza/HRV/revizija/README.md) | [PR 15](https://github.com/Maturiraj/skripte/pull/15) | — | CI i lokalno | Usporediti sljedeći rok s izvornikom i kriterijima |
 | Matematika · A | [104/110](analiza/MAT-A/Ulazi.csv) | [26](predmeti/MAT-A.md) | [2163](rokovi-obradeni/MAT/README.md) | 1168 | [pilot](pilot/skripte.md) | [PR 16](https://github.com/Maturiraj/skripte/pull/16) | — | CI i lokalno | Provjeriti potpitanja i bodovanje |
 | Matematika · B | [137/143](analiza/MAT-B/Ulazi.csv) | [24](predmeti/MAT-B.md) | [1637](rokovi-obradeni/MAT/README.md) | 773 | [pilot](pilot/skripte.md) | [PR 16](https://github.com/Maturiraj/skripte/pull/16) | — | CI i lokalno | Provjeriti potpitanja i bodovanje |
 | Engleski jezik · A | [116/122](analiza/ENG-A/Ulazi.csv) | [21](predmeti/ENG-A.md) | [2442](rokovi-obradeni/ENG/README.md) | 2442 | [pilot](pilot/skripte.md) | [PR 16](https://github.com/Maturiraj/skripte/pull/16) | — | CI i lokalno | Provjeriti slušanje i ključeve |
