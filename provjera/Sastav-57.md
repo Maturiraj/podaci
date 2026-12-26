@@ -15,3 +15,5 @@ Stablo probnog modula bilo je `6289716d3ae562d74ac99fc8877c1b23e94e6f14`. Za pon
 Prošlo je svih 2.844 testova u 170 datoteka putem `node scripts/integration/provjera.mjs`. Skener `node scripts/security/exam-secret-scan.mjs` prošao je provjere uvoza, ranijih pragova i javnih podataka ispita. U sastavu je provjerena podudarnost pet ključnih datoteka s probnim modulom. Nije promijenjen sigurnosni popis.
 
 To je lokalna integracijska provjera. Sam app #57 ne sadrži navedenih pet izmjena. Nakon odobrenja i spajanja modula treba ažurirati zaključanu verziju u aplikaciji, ponoviti provjere i prije objave dobiti odobrenje za točno izdanje. Nisu korišteni stvarni Standard i Pro računi.
+
+U dodatnom lokalnom sastavu istih pet izmjena uz [ispiti #8](https://github.com/Maturiraj/ispiti/pull/8) na d3d7c6f prošlo je svih 358 testova skripti i sigurnosti te sva tri sloja skenera. Ovaj uži prolaz nije ponavljanje svih 2.844 testova. Skripte Povijesti, Fizike i Psihologije provjerene su [zasebno](../analiza/Uvoz/Provjera-kvizova-PR8.md).
