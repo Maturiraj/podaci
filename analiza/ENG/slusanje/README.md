@@ -1,6 +1,6 @@
 # Engleski · orijentacijska vremena slušanja
 
-[Vremena](Vremena.csv) za prva dva roka obiju razina 2011., sva tri roka 2012. i oba roka od 2013. do 2026. obuhvaćaju 825 čestica na višoj i 660 na osnovnoj razini. Sve su prijedlozi za preslušavanje. **Nijedna nije pribrojena potvrđenim vezama.** Za te knjižice nisu pronađeni službeni prijepisi. [Službeni prijepisi](../pregled/Slusanje.md) vode se zasebno.
+[Vremena](Vremena.csv) za drugi i zimski rok 2010., prva dva roka 2011., sva tri roka 2012. i oba roka od 2013. do 2026. obuhvaćaju 875 čestica na višoj i 700 na osnovnoj razini. Sve su prijedlozi za preslušavanje. **Nijedna nije pribrojena potvrđenim vezama.** Za te knjižice nisu pronađeni službeni prijepisi. [Službeni prijepisi](../pregled/Slusanje.md) vode se zasebno.
 
 Sekunde se mjere unutar pojedine datoteke. Oznaka 0 u stupcu Dio označava vrijeme od početka cjelovite snimke. Prvi prolaz i ponavljanje približni su početci konteksta za slušanje, a ne granice za rezanje audiozapisa. Na drugom zadatku svaka se situacija odmah ponavlja. U ostalima se vraća cijeli niz ili razgovor. Prijepis može netočno prepoznati negaciju, ime, brojku ili granicu govornika. Prijedlog ishoda temelji se na radnom prijepisu, knjižici i usporedbi s ključem. Neovisno treba provjeriti zvuk, redoslijed i jasnoću.
 
@@ -40,7 +40,7 @@ Za oba roka 2021. oznaka inačice povezuje naslovnicu knjižice s pripadajućim 
 
 ## Obnova
 
-Iz korijena podaci pokrenuti `python alati/eng_vremena.py`. Skripta provjerava otiske 228 snimki, 66 knjižica i 66 ključeva, trajanje, oznake u PDF-u, sastavnice i valjanost oznaka ishoda. Svaki ulaz, uključujući [2024-I.txt](2024-I.txt) i [2024-II.txt](2024-II.txt), sadrži razinu, broj datoteke, dva vremena, završni broj ishoda i razlog za provjeru. Upitnik označuje dvojbu. Vrijedi za ovdje pregledani format knjižica i ključeva.
+Iz korijena podaci pokrenuti `python alati/eng_vremena.py`. Skripta provjerava otiske 232 snimke, 70 knjižica i 70 ključeva, trajanje, oznake u PDF-u, sastavnice i valjanost oznaka ishoda. Svaki ulaz, uključujući [2024-I.txt](2024-I.txt) i [2024-II.txt](2024-II.txt), sadrži razinu, broj datoteke, dva vremena, završni broj ishoda i razlog za provjeru. Upitnik označuje dvojbu. Vrijedi za ovdje pregledani format knjižica i ključeva.
 
 Za lokalnu pripremu radnog prijepisa upotrijebljeni su FFmpeg, faster-whisper 1.2.1, CTranslate2 4.9.5 i Systran/faster-whisper-base.en s provjerom otiska težina. Primjer naredbe je `python alati/eng_lokalni_govor.py /put/do/modela ENG-A-2024-I ENG-B-2024-I --dijelovi 2 4 6 8`. Predmemorija je u lokalnoj arhivi izvornika. Ne učitavati snimke, ključeve ili prijepise u javni repozitorij.
 
@@ -69,9 +69,9 @@ Za 2014.–2020. identitet ključa provjerava se otiskom iz istoga paketa i seri
 
 Za B16 prvog roka 2020. treba razlikovati trajanje cijeloga izleta od vremena provedenog u samom parku. Za B10 drugog roka 2017. provjeriti uključuje li krajnji rok i granični trenutak. Vremena uz povezivanje u trećem zadatku mogu biti izvan redoslijeda jer se na isti dio razgovora odnosi više tvrdnji.
 
-## Preostali rokovi 2010.–2013.
+## Rani rokovi 2010.–2013.
 
-Od 495 čestica [službeni prijepisi](../pregled/Slusanje.md) pokrivaju 90. Od njih je 87 potvrđeno, a tri su otvorene. Ostalih 405 još nema prosudbu. [Raspored](../../../rokovi-obradeni/Raspored-snimki.csv) za prvi rok 2012. dopušta obradu numeriranih dijelova na obje razine. Za [45 prijedloga iz prvog roka 2012.](2012-I.txt) očitan je drugi list za odgovore na obje razine. A23 traži provjeru odnosa između oporavka nakon bolesti i onoga što sugovornica ističe kao posljedicu svoje karijere. Tih 45 još je uključeno u 405 bez završne prosudbe. Za 20 knjižica s cjelovitim snimkama uvedeno je mjerenje od početka datoteke. Za osam knjižica iz 2012. i 2013. uneseno je 180 vremenskih parova. Za četiri knjižice iz 2011. uneseno je 90 parova. Za prvi rok 2010. i zimski rok 2011. postoje službeni prijepisi. Na drugom i zimskom roku 2010. još treba obraditi 90 čestica.
+Od 495 čestica [službeni prijepisi](../pregled/Slusanje.md) pokrivaju 90. Od njih je 87 potvrđeno, a tri su otvorene. Ostalih 405 još nema prosudbu. [Raspored](../../../rokovi-obradeni/Raspored-snimki.csv) za prvi rok 2012. dopušta obradu numeriranih dijelova na obje razine. Za [45 prijedloga iz prvog roka 2012.](2012-I.txt) očitan je drugi list za odgovore na obje razine. A23 traži provjeru odnosa između oporavka nakon bolesti i onoga što sugovornica ističe kao posljedicu svoje karijere. Tih 45 još je uključeno u 405 bez završne prosudbe. Za 20 knjižica s cjelovitim snimkama uvedeno je mjerenje od početka datoteke. Za osam knjižica iz 2012. i 2013. uneseno je 180 vremenskih parova. Za četiri knjižice iz 2011. uneseno je 90 parova. Za prvi rok 2010. i zimski rok 2011. postoje službeni prijepisi. Na drugom i zimskom roku 2010. uneseno je 90 parova. Svaka od 1665 čestica ima vremenske oznake ili zasebnu prosudbu prema prijepisu.
 
 - Za prvi rok 2011. uz slušanje upotrijebiti svibanjske listove. U travanjskom paketu su čitanje i pisanje.
 - Za drugi i zimski rok 2012. provjeriti drugu stranicu popunjenog lista. Za drugi rok 2013. provjeriti prvu stranicu na višoj i drugu na osnovnoj razini. Položaj lista nije potvrda odgovora.
@@ -110,3 +110,9 @@ Na osnovnoj razini pregledano je 40 oznaka. Na [prvom roku](2011-I-B.txt) B6 tra
 ## Sedam slabijih podudaranja
 
 [Mjerenje po četiri sekunde](../../../alati/eng_odsjeci.py) dodatno ispituje [21 odsječak](Odsjecci.csv) iz sedam slabije usklađenih parova. U šest parova sva tri odsječka imaju korelaciju iznad 0,65 i odstupanje manje od 1,13 s. Na prvom roku 2013. kod A3 prva dva odsječka odstupaju −0,46 s, a treći +7,17 s. Promjena od 7,63 s odgovara ranije uočenom ponavljanju dijela iskaza. Pomicanjem početka pogoršala bi se prva dva podudaranja. Zadržane su izvorne oznake i svih sedam upozorenja do preslušavanja.
+
+## Cjelovite snimke 2010.
+
+- Na drugom roku [više razine](2010-II-A.txt) svih 25 čestica uspoređeno je s tekstualnim ključem, a na [osnovnoj razini](2010-II-B.txt) svih 20. Kod B6 posebno treba poslušati slovkanje, a kod B7 razlučiti iznos od trajanja parkiranja.
+- Na zimskom roku [osnovne razine](2010-zimski-B.txt) svih 20 prijedloga podudara se s oznakama u ključu. Na [višoj razini](2010-zimski-A.txt) otvoreni su A17–19. Knjižica D-S003, str. 7 PDF-a, i ključ, str. 1, provjereni su i vizualno. Na [popisu izvora](Lokacije.csv) nalaze se otisci tih dokumenata.
+- Kod A17 usporediti radno vrijeme između obroka (1080 i 1207 s), kod A18 širinu ponude (1097 i 1224 s), a kod A19 cijene drugih dvaju restorana (1108 i 1235 s). Redoslijed iz legende ostaje isti u oba bloka pitanja. Zamjena oznaka poremetila bi i uspješna podudaranja u A14–16. Konačan izbor mjesta razlikuje se od razloga navedenih tijekom dogovora. Oba radna prijepisa odstupaju od očekivanja prema ključu. Prije bodovanja treba izravno preslušati zvuk i provjeriti postoji li službeni ispravak. Službeni ključ ostaje neizmijenjen.

@@ -1,0 +1,25 @@
+A 0 88 226 12 Razlikuj zašto govornica putuje u Madrid od brige kako će se slagati s ljudima kod kojih će stanovati.
+A 0 115 253 12 Usporedi što stipendija pokriva i što bi govornik izvan tečaja morao sam financirati.
+A 0 138 276 14 Razlikuj udaljenost od kuće od osjećaja kojeg se govornik zbog te udaljenosti pribojava.
+A 0 161 299 13 Odvoji slušanje predavanja na stranom jeziku od onoga što govornik smatra zahtjevnijim pri pisanju.
+A 0 193 331 12 Razluči komentar o duljini putovanja od mjera opreza koje govornik planira nakon dolaska.
+A 0 442 474 14 Odvoji težinu ispita i reakciju nekih učenika od Janine ocjene uvjeta pod kojima su svi pisali.
+A 0 501 531 13 Razlikuj Jackov stvarni razlog odlaska na obalu od sugovornikovih pretpostavki o odmoru i kasnijem druženju.
+A 0 559 593 11 Utvrdi koja se svrha provlači kroz sve primjere upotrebe mobitela, elektroničke pošte i internetskih poziva.
+A 0 625 656 14 Odvoji majčinu zabrinutost i pretpostavku o olakšanju od onoga što Martha kaže da očekuje od veze.
+A 0 685 713 13 Razlikuj gdje borave prijatelji, gdje Greg inače voli boraviti i kamo će otići ovaj put.
+A 0 739 772 14 Poveži što je Norma očekivala prije natjecanja s time kako je doživjela drugo mjesto. Podršku prijateljice razmotri kao zasebnu okolnost.
+A 0 809 845 13 Razlikuj što učitelj izričito traži da učenici ponesu od preporuke o hrani i plaćanja neobvezne aktivnosti.
+A 0 871 906 14 Odvoji reakciju roditelja na izbor studija od njihove reakcije na vijest o upisu.
+A 0 1018 1152 13 Razlikuj što sugovornici kažu o nominacijama od konkretne negativne ocjene koju prenose iz kritike.
+A 0 1029 1163 13 Razlikuj dodijeljenu nagradu od nominacija i od usputnog objašnjenja tko odlučuje o nagradama.
+A 0 1057 1191 13 Pronađi dokaz o popularnosti u onome što sugovornici govore o prodaji ulaznica i uspjehu filma.
+A 0 1070 1204 14 Iz slijeda događaja između dvoje likova izvedi kakav je završetak, neovisno o dojmu sugovornika o filmu.
+A 0 1085 1219 14 Iz usporedbe termina početka i planiranog povratka zaključi koji film traje dulje.
+A 0 1106 1240 13 Različite preporuke sugovornika odvoji od one pripisane prijateljici koja je već vidjela film.
+A 0 1344 1501 13 Razlikuj dob koju Rosy navodi, broj djece u vlastitoj obitelji i uobičajen broj djece u drugim obiteljima.
+A 0 1362 1519 14 Odredi vrstu teksta prema temi i duljini. Odvoji zadatak za prijavu od onoga što je Rosy dotad pisala.
+A 0 1391 1548 13 Razluči što je Rosy naučila kroz igru i što ju je majka izravno podučila.
+A 0 1414 1571 13 Odvoji ranije ponašanje djece i bratovu reakciju od izvora iz kojeg je Rosy doznala više o predrasudama.
+A 0 1437 1594 13 Razlikuj tjelesnu udobnost i zaklon od vremena od razloga koji Rosy izričito navodi za želju da ima svoje mjesto.
+A 0 1460 1617 14 Usporedi što Rosy ima u stanu i kako se u njemu osjeća. Odvoji njezin komentar o moru i blizini prirode.
