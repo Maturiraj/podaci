@@ -43,7 +43,12 @@ def report():
         counts['HRV'].add(row['ID'])
         if row['Prijedlog ishoda'] and row['Plan pitanja']:
             mapped['HRV'].add(row['ID'])
-    yield '''# Maturiraj · matura 2026./2027.
+    reviewed = list(rows(prefix+'HRV/Provjerene-veze.csv'))
+    assert len({r['ID'] for r in reviewed})==len(reviewed)
+    assert all(r['ID'] in counts['HRV'] for r in reviewed)
+    yield '# Maturiraj · matura 2026./2027.\n'
+    yield f"Hrvatski · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za {len(reviewed)} zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija."
+    yield '''
 
 [Provjera kataloga i vremenika](rokovi-obradeni/Katalozi/README.md) · [Arhiva](rokovi-obradeni/Arhiva.csv) · [Problemi s prilozima](rokovi-obradeni/Problemi.csv)
 
@@ -68,11 +73,13 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
         if k in sources:
             cells.extend([link(len(counts[k]),sources[k]),str(len(mapped[k]))])
             if k=='HRV':
-                cells.extend([link('28 pogl.','analiza/HRV/revizija/README.md'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15)','—','CI i lokalno','Provjeriti kontekst i ključeve te veze s H32'])
+                cells.extend([link('28 pogl.','analiza/HRV/revizija/README.md'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15)','—','CI i lokalno','Provjeriti ljestvice pisanja i idući rok te 2019. II. A'])
             else:
                 review='pilot/skripte' + ('' if k[:3] in ('MAT','ENG','SOC','KEM') else '-ostali')+'.md'
                 pending={'MAT':'Provjeriti potpitanja i bodovanje','ENG':'Provjeriti slušanje i ključeve'}.get(k[:3],f'Provjeriti {len(counts[k]-mapped[k])} zapisa bez pune veze i ostale prijedloge')
-                cells.extend([link('pilot',review),'—','—','—',pending])
+                trial=k[:3] in ('MAT','ENG')
+                edit='[PR 16](https://github.com/Maturiraj/skripte/pull/16)' if trial else '—'
+                cells.extend([link('pilot',review),edit,'—','CI i lokalno' if trial else '—',pending])
         else:
             cells.extend(['—']*6+['Razvrstati knjižice i ključeve te izdvojiti zadatke'])
         yield '| '+' | '.join(cells)+' |'
