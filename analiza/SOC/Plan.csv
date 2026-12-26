@@ -1,30 +1,30 @@
-﻿Poglavlje,Naslov,Stavke,Dodatci
-S01,Sociološka imaginacija,"SOC-09-001, SOC-09-002",
-S02,Znanstveni pristup i zdrav razum,SOC-09-004,
-S03,Metode istraživanja i uzorak,SOC-09-003,
-S04,Od istraživačkog pitanja do zaključka,SOC-09-005,
-S05,Tradicionalno i moderno društvo,"SOC-09-006, SOC-09-008, SOC-09-009",
-S06,"Mikrorazina, makrorazina i društvena promjena","SOC-09-007, SOC-11-014, SOC-11-018",
-S07,"Marx, Durkheim i Weber","SOC-09-011, SOC-09-012, SOC-09-013",
-S08,"Funkcionalizam, konfliktna i interakcionistička perspektiva","SOC-09-011, SOC-09-012, SOC-09-013",
-S09,"Kultura, norme i vrijednosti","SOC-09-010, SOC-10-001, SOC-10-003, SOC-11-002",
-S10,"Simboli, rituali i supkulture","SOC-10-002, SOC-10-003",
-S11,"Devijantnost, sankcije i društvena kontrola","SOC-10-004, SOC-10-006",
-S12,Teorije devijantnosti i uloga institucija,SOC-10-005,
-S13,Nejednakost i povijesni sustavi stratifikacije,"SOC-10-007, SOC-10-009",
-S14,Teorije društvenog raslojavanja,"SOC-10-008, SOC-10-009",
-S15,Vrste društvene pokretljivosti,SOC-10-010,
-S16,Identiteti i društvene razlike,"SOC-10-011, SOC-10-012, SOC-10-013, SOC-10-014",
-S17,Oblici i funkcije obitelji,"SOC-10-015, SOC-10-016, SOC-10-017",
-S18,"Brak, obrazovanje i stratifikacija","SOC-10-021, SOC-10-022, SOC-10-023",
-S19,Promjene obiteljskih uloga i stilova života,"SOC-10-018, SOC-10-019, SOC-10-020, SOC-10-023",
-S20,Interakcija i mreže društvenih odnosa,"SOC-11-001, SOC-11-003",
-S21,Primarne i sekundarne grupe,SOC-11-004,
-S22,Kolektivno ponašanje i društveni pokreti,"SOC-11-005, SOC-11-006, SOC-11-007",
-S23,Vrste i čimbenici socijalizacije,"SOC-11-008, SOC-11-009, SOC-11-010, SOC-11-011",
-S24,"Položaji, uloge i društvena struktura","SOC-11-012, SOC-11-013, SOC-11-016, SOC-11-017",
-S25,Institucije i njihove međusobne veze,"SOC-11-015, SOC-11-019, SOC-11-020",
-S26,Globalizacija i kulturne promjene,"SOC-11-021, SOC-11-022, SOC-11-023",
-S27,"Tehnologija, komunikacija i zdravlje",SOC-11-024,
-S28,Tumačenje grafikona i skupina zadataka uz tekst,,
-S29,Probni ispit i analiza pogrešaka,,
+﻿Poglavlje,Naslov,Stavke,Dodatci,Novo poglavlje,Novi naslov
+S01,Sociološka imaginacija,"SOC-09-001, SOC-09-002",,1,Sociološki pogled i imaginacija
+S02,Znanstveni pristup i zdrav razum,SOC-09-004,,2,"Znanost, metode i etape istraživanja"
+S03,Metode istraživanja i uzorak,SOC-09-003,,2,"Znanost, metode i etape istraživanja"
+S04,Od istraživačkog pitanja do zaključka,SOC-09-005,,2,"Znanost, metode i etape istraživanja"
+S05,Tradicionalno i moderno društvo,"SOC-09-006, SOC-09-008, SOC-09-009",,4,"Društva, promjena i razine analize"
+S06,"Mikrorazina, makrorazina i društvena promjena","SOC-09-007, SOC-11-014, SOC-11-018",,4,"Društva, promjena i razine analize"
+S07,"Marx, Durkheim i Weber","SOC-09-011, SOC-09-012, SOC-09-013",,3,Teorijske perspektive i klasici
+S08,"Funkcionalizam, konfliktna i interakcionistička perspektiva","SOC-09-011, SOC-09-012, SOC-09-013",,3,Teorijske perspektive i klasici
+S09,"Kultura, norme i vrijednosti","SOC-09-010, SOC-10-001, SOC-10-003, SOC-11-002",,5,"Kultura, norme, vrijednosti i supkulture"
+S10,"Simboli, rituali i supkulture","SOC-10-002, SOC-10-003",,5,"Kultura, norme, vrijednosti i supkulture"
+S11,"Devijantnost, sankcije i društvena kontrola","SOC-10-004, SOC-10-006",,6,Devijantnost i društvena kontrola
+S12,Teorije devijantnosti i uloga institucija,SOC-10-005,,6,Devijantnost i društvena kontrola
+S13,Nejednakost i povijesni sustavi stratifikacije,"SOC-10-007, SOC-10-009",,7,"Nejednakost, stratifikacija i pokretljivost"
+S14,Teorije društvenog raslojavanja,"SOC-10-008, SOC-10-009",,7,"Nejednakost, stratifikacija i pokretljivost"
+S15,Vrste društvene pokretljivosti,SOC-10-010,,7,"Nejednakost, stratifikacija i pokretljivost"
+S16,Identiteti i društvene razlike,"SOC-10-011, SOC-10-012, SOC-10-013, SOC-10-014",,8,Identitet
+S17,Oblici i funkcije obitelji,"SOC-10-015, SOC-10-016, SOC-10-017",,9,"Obitelj, uloge i promjene"
+S18,"Brak, obrazovanje i stratifikacija","SOC-10-021, SOC-10-022, SOC-10-023",,10,Brak i životni stilovi
+S19,Promjene obiteljskih uloga i stilova života,"SOC-10-018, SOC-10-019, SOC-10-020, SOC-10-023",,9,"Obitelj, uloge i promjene"
+S20,Interakcija i mreže društvenih odnosa,"SOC-11-001, SOC-11-003",,11,"Djelovanje, interakcija i grupe"
+S21,Primarne i sekundarne grupe,SOC-11-004,,11,"Djelovanje, interakcija i grupe"
+S22,Kolektivno ponašanje i društveni pokreti,"SOC-11-005, SOC-11-006, SOC-11-007",,12,Kolektivno ponašanje i pokreti
+S23,Vrste i čimbenici socijalizacije,"SOC-11-008, SOC-11-009, SOC-11-010, SOC-11-011",,13,Socijalizacija
+S24,"Položaji, uloge i društvena struktura","SOC-11-012, SOC-11-013, SOC-11-016, SOC-11-017",,14,"Struktura, položaji, uloge i institucije (uz obvezno: obrazovanje, religija i rad kao institucije)"
+S25,Institucije i njihove međusobne veze,"SOC-11-015, SOC-11-019, SOC-11-020",,14,"Struktura, položaji, uloge i institucije (uz obvezno: obrazovanje, religija i rad kao institucije)"
+S26,Globalizacija i kulturne promjene,"SOC-11-021, SOC-11-022, SOC-11-023",,15,"Globalizacija, kultura, tehnologija i zdravlje"
+S27,"Tehnologija, komunikacija i zdravlje",SOC-11-024,,15,"Globalizacija, kultura, tehnologija i zdravlje"
+S28,Tumačenje grafikona i skupina zadataka uz tekst,,,16,Priprema za ispit: zadatci uz tekst i grafikon
+S29,Probni ispit i analiza pogrešaka,,,16,Priprema za ispit: zadatci uz tekst i grafikon

@@ -1,0 +1,61 @@
+﻿ID,Zahtjev,Plan,Udio u gradivu,Mjesto gradiva,Udio u pitanjima,Mjesto pitanja,Nalaz
+SOC-09-001,prepoznati sociološki pogled na društvo,S01,1.0,sociologija/poglavlje01.js:657,0.67,sociologija/poglavlje01.js:963,bez pitanja
+SOC-09-002,opisati sociološku imaginaciju,S01,1.0,sociologija/poglavlje01.js:1,1.0,sociologija/poglavlje01.js:981,kandidat postoji
+SOC-09-003,prepoznati na primjeru osnovne metode i vrste istraživanja u sociologiji,S03,0.75,sociologija/poglavlje01.js:655,1.0,sociologija/poglavlje02.js:715,bez gradiva
+SOC-09-004,razlikovati zdravorazumski pristup od znanstvenoga pristupa,S02,0.5,sociologija/poglavlje01.js:727,0.5,sociologija/poglavlje01.js:1578,bez gradiva i pitanja
+SOC-09-005,navesti osnovne etape sociološkoga istraživanja,S04,1.0,sociologija/poglavlje02.js:539,0.67,sociologija/poglavlje01.js:1268,bez pitanja
+SOC-09-006,usporediti značajke modernih i tradicionalnih društava,S05,0.75,sociologija/poglavlje01.js:1380,1.0,sociologija/poglavlje03.js:991,bez gradiva
+SOC-09-007,opisati društvenu mikrorazinu i društvenu makrorazinu,S06,0.33,sociologija/poglavlje01.js:672,0.67,sociologija/poglavlje01.js:1000,bez gradiva i pitanja
+SOC-09-008,opisati povijesni razvoj društava,S05,0.67,sociologija/poglavlje01.js:660,0.67,sociologija/poglavlje03.js:991,bez gradiva i pitanja
+SOC-09-009,opisati društvenu promjenu,S05,1.0,sociologija/poglavlje01.js:672,1.0,sociologija/poglavlje01.js:991,kandidat postoji
+SOC-09-010,usporediti norme i vrijednosti različitih društava,S09,0.67,sociologija/poglavlje01.js:939,0.67,sociologija/poglavlje01.js:1475,bez gradiva i pitanja
+SOC-09-011,usporediti osnovne teorijske perspektive u sociologiji,"S07, S08",1.0,sociologija/poglavlje01.js:1137,1.0,sociologija/poglavlje01.js:1538,kandidat postoji
+SOC-09-012,imenovati ključne autore pojedinih perspektiva,"S07, S08",0.75,sociologija/poglavlje01.js:1297,0.75,sociologija/poglavlje01.js:1537,bez gradiva i pitanja
+SOC-09-013,opisati temeljne pojmove klasičnih autora u sociologiji,"S07, S08",1.0,sociologija/poglavlje10.js:625,0.67,sociologija/poglavlje01.js:1537,bez pitanja
+SOC-10-001,opisati kulturu i njezine sastavnice,S09,0.33,sociologija/poglavlje01.js:661,0.67,sociologija/poglavlje02.js:908,bez gradiva i pitanja
+SOC-10-002,usporediti simbole i rituale različitih društava,S10,0.67,sociologija/poglavlje01.js:1389,0.67,sociologija/poglavlje04.js:757,bez gradiva i pitanja
+SOC-10-003,usporediti različite supkulture,"S09, S10",1.0,sociologija/poglavlje07.js:345,1.0,sociologija/poglavlje04.js:647,kandidat postoji
+SOC-10-004,prepoznati na primjeru devijantnost,S11,1.0,sociologija/poglavlje01.js:661,1.0,sociologija/poglavlje04.js:350,kandidat postoji
+SOC-10-005,usporediti različita objašnjenja devijantnosti,S12,1.0,sociologija/poglavlje04.js:562,1.0,sociologija/poglavlje04.js:795,kandidat postoji
+SOC-10-006,opisati povezanost devijantnoga ponašanja i različitih društvenih institucija,S11,1.0,sociologija/poglavlje04.js:465,1.0,sociologija/poglavlje05.js:765,kandidat postoji
+SOC-10-007,usporediti društvenu nejednakost i stratifikaciju,S13,1.0,sociologija/poglavlje01.js:1350,0.67,sociologija/poglavlje06.js:538,bez pitanja
+SOC-10-008,razlikovati teorijske perspektive u tumačenju društvene stratifikacije,S14,0.6,sociologija/poglavlje01.js:1137,0.6,sociologija/poglavlje01.js:991,bez gradiva i pitanja
+SOC-10-009,opisati povijesne i suvremene oblike stratifikacije,"S13, S14",0.75,sociologija/poglavlje06.js:287,0.5,sociologija/poglavlje08.js:612,bez gradiva i pitanja
+SOC-10-010,razlikovati vrste društvene pokretljivosti,S15,0.67,sociologija/poglavlje01.js:1360,0.67,sociologija/poglavlje06.js:842,bez gradiva i pitanja
+SOC-10-011,opisati vrste identiteta,S16,1.0,sociologija/poglavlje05.js:466,1.0,sociologija/poglavlje04.js:799,kandidat postoji
+SOC-10-012,opisati promjene identiteta u suvremenome društvu,S16,0.75,sociologija/poglavlje05.js:232,0.75,sociologija/poglavlje04.js:792,bez gradiva i pitanja
+SOC-10-013,usporediti identitet u tradicionalnome i modernome društvu,S16,1.0,sociologija/poglavlje01.js:1380,1.0,sociologija/poglavlje04.js:796,kandidat postoji
+SOC-10-014,opisati povezanost društvenoga identiteta i društvene nejednakosti i stratifikacije,S16,1.0,sociologija/poglavlje05.js:608,0.75,sociologija/poglavlje07.js:754,bez pitanja
+SOC-10-015,opisati obitelj kao društvenu instituciju,S17,1.0,sociologija/poglavlje01.js:937,1.0,sociologija/poglavlje05.js:765,kandidat postoji
+SOC-10-016,usporediti vrste obitelji,S17,1.0,sociologija/poglavlje03.js:382,1.0,sociologija/poglavlje04.js:799,kandidat postoji
+SOC-10-017,prepoznati na primjeru funkcije suvremene obitelji,S17,1.0,sociologija/poglavlje08.js:273,1.0,sociologija/poglavlje08.js:671,kandidat postoji
+SOC-10-018,opisati promjene u suvremenoj obitelji,S19,1.0,sociologija/poglavlje07.js:585,1.0,sociologija/poglavlje08.js:825,kandidat postoji
+SOC-10-019,opisati društvenu uvjetovanost uloga u obitelji,S19,0.75,sociologija/poglavlje01.js:1373,0.75,sociologija/poglavlje07.js:754,bez gradiva i pitanja
+SOC-10-020,opisati povezanost promjena unutar obitelji s promjenama u ostalim društvenim institucijama,S19,0.5,sociologija/poglavlje01.js:850,0.83,sociologija/poglavlje08.js:825,bez gradiva i pitanja
+SOC-10-021,razlikovati vrste braka,S18,0.5,sociologija/poglavlje01.js:667,1.0,sociologija/poglavlje08.js:824,bez gradiva
+SOC-10-022,usporediti različite bračne i obiteljske stilove života u suvremenome društvu,S18,0.83,sociologija/poglavlje08.js:507,0.83,sociologija/poglavlje08.js:831,bez gradiva i pitanja
+SOC-10-023,prepoznati povezanost društvene stratifikacije i obrazovanja s društvenom institucijom braka,"S18, S19",0.8,sociologija/poglavlje01.js:668,0.6,sociologija/poglavlje01.js:1472,bez gradiva i pitanja
+SOC-11-001,objasniti društveno djelovanje,S20,1.0,sociologija/poglavlje01.js:744,1.0,sociologija/poglavlje01.js:1004,kandidat postoji
+SOC-11-002,opisati povezanost norma i vrijednosti,S09,1.0,sociologija/poglavlje01.js:939,1.0,sociologija/poglavlje01.js:1475,kandidat postoji
+SOC-11-003,opisati ljudsku interakciju i mreže društvenih odnosa,S20,0.8,sociologija/poglavlje01.js:1397,0.6,sociologija/poglavlje01.js:1535,bez gradiva i pitanja
+SOC-11-004,objasniti primarne i sekundarne društvene grupe,S21,1.0,sociologija/poglavlje04.js:356,1.0,sociologija/poglavlje05.js:765,kandidat postoji
+SOC-11-005,razlikovati kolektivno ponašanje od ponašanja u društvenim grupama,S22,0.75,sociologija/poglavlje12.js:466,0.75,sociologija/poglavlje01.js:1006,bez gradiva i pitanja
+SOC-11-006,opisati osnovne oblike kolektivnoga ponašanja,S22,0.67,sociologija/poglavlje10.js:625,1.0,sociologija/poglavlje01.js:1475,bez gradiva
+SOC-11-007,opisati društvene pokrete,S22,1.0,sociologija/poglavlje02.js:327,0.5,sociologija/poglavlje01.js:981,bez pitanja
+SOC-11-008,objasniti socijalizaciju,S23,1.0,sociologija/poglavlje01.js:662,1.0,sociologija/poglavlje01.js:1470,kandidat postoji
+SOC-11-009,razlikovati vrste socijalizacije,S23,1.0,sociologija/poglavlje05.js:467,1.0,sociologija/poglavlje04.js:799,kandidat postoji
+SOC-11-010,razlikovati čimbenike socijalizacije,S23,0.5,sociologija/poglavlje01.js:662,0.5,sociologija/poglavlje01.js:1470,bez gradiva i pitanja
+SOC-11-011,objasniti utjecaj različitih čimbenika na socijalizaciju pojedinca,S23,0.67,sociologija/poglavlje11.js:467,0.67,sociologija/poglavlje04.js:798,bez gradiva i pitanja
+SOC-11-012,opisati sastavnice društvene strukture,S24,0.67,sociologija/poglavlje01.js:850,0.67,sociologija/poglavlje01.js:1474,bez gradiva i pitanja
+SOC-11-013,razlikovati društvene uloge,S24,1.0,sociologija/poglavlje01.js:932,1.0,sociologija/poglavlje01.js:1572,kandidat postoji
+SOC-11-014,povezati mikrorazinu i makrorazinu društvene strukture,S06,0.5,sociologija/poglavlje01.js:850,0.5,sociologija/poglavlje01.js:1000,bez gradiva i pitanja
+SOC-11-015,razlikovati temeljne društvene institucije,S25,1.0,sociologija/poglavlje01.js:850,1.0,sociologija/poglavlje01.js:1572,kandidat postoji
+SOC-11-016,opisati sastavnice društvene strukture,S24,0.67,sociologija/poglavlje01.js:850,0.67,sociologija/poglavlje01.js:1474,bez gradiva i pitanja
+SOC-11-017,razlikovati društvene uloge od društvenih položaja,S24,0.67,sociologija/poglavlje01.js:932,1.0,sociologija/poglavlje01.js:1572,bez gradiva
+SOC-11-018,povezati mikrorazinu i makrorazinu društvene strukture,S06,0.5,sociologija/poglavlje01.js:850,0.5,sociologija/poglavlje01.js:1000,bez gradiva i pitanja
+SOC-11-019,razlikovati temeljne društvene institucije,S25,1.0,sociologija/poglavlje01.js:850,1.0,sociologija/poglavlje01.js:1572,kandidat postoji
+SOC-11-020,opisati promjene društvenih institucija u suvremenome društvu,S25,0.8,sociologija/poglavlje01.js:850,1.0,sociologija/poglavlje08.js:825,bez gradiva
+SOC-11-021,prepoznati suvremene društvene procese i promjene,S26,0.75,sociologija/poglavlje01.js:1347,0.75,sociologija/poglavlje08.js:825,bez gradiva i pitanja
+SOC-11-022,opisati povezanost globalnih promjena i temeljnih društvenih institucija,S26,0.75,sociologija/poglavlje01.js:850,0.75,sociologija/poglavlje01.js:1572,bez gradiva i pitanja
+SOC-11-023,prepoznati kulturne promjene u suvremenome društvu,S26,0.75,sociologija/poglavlje01.js:1403,1.0,sociologija/poglavlje08.js:825,bez gradiva
+SOC-11-024,prepoznati na primjeru utjecaj tehnološkoga razvoja i suvremenoga načina života na komunikaciju i zdravlje,S27,0.38,sociologija/poglavlje03.js:556,0.38,sociologija/poglavlje01.js:1570,bez gradiva i pitanja
