@@ -26,6 +26,7 @@ def main():
     run('hrv_obrazlozenja')
     run('odluke_bodovi')
     run('kljucevi_rokova')
+    run('kem_revizija')
     run('prosudbe')
     run('usporedi_poglavlja')
     run('soc_revizija')

@@ -1,0 +1,61 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2013-I-P1;4;4;SOC-09-001;S01;Djelomično. Provjerava se srodna znanost prema interesu za društvene odnose i interakcije.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P2;4;4;SOC-09-007;S06;Šira sastavnica društvene strukture razlikuje se od svakodnevne interakcije.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P3;4;4;SOC-09-012;S07;Teoretičar se povezuje s perspektivom prema tumačenju sukoba u grupi.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P4;4;4;SOC-09-007;S06;Mikrorazina se identificira prema obuhvatu neposrednoga školskog odnosa.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P5;5;5;SOC-09-003;S03;Metoda se prepoznaje po neposrednom proučavanju svakodnevice štićenika.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P6;5;5;SOC-11-014;S06;Suvremeno se tumačenje prepoznaje prema uzajamnoj vezi pojedinca i društvene strukture.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P7;5;5;SOC-11-004;S21;Primarna grupa određuje se prema bliskosti i trajnosti odnosa članova.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P8;5;5;SOC-11-020;S25;Religijski se obrasci promatraju u odnosu na promjene institucionalne uloge vjere u modernosti.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P9;5;5;SOC-09-013;S08;Prepoznaje se element Weberova idealnog tipa formalne organizacije.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P10;6;6;SOC-10-009;S14;Stratifikacijski se sustav razvrstava prema načinu raspoređivanja položaja u modernom društvu.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P11;6;6;SOC-10-010;S15;Pokretljivost se određuje prema promjenama unutar osobne karijere.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P12;6;6;SOC-11-015;S25;Prepoznaje se temeljna institucija važna i za formalno uređivanje osobnih odnosa.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P13;6;6;SOC-11-007;S22;Pokret se prepoznaje po trajanju i djelovanju ljudi radi društvene promjene.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P14;6;6;SOC-09-013;S08;Durkheimova se anomija povezuje s nedostatnom regulacijom ponašanja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P15;7;7;SOC-11-009;S23;Učenje se identificira prema smjeru prijenosa znanja između naraštaja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P16;7;7;SOC-11-010;S23;Prepoznaje se čimbenik koji može utjecati na najveći broj pojedinaca istodobno.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P17;7;7;SOC-10-012;S16;Identitet se razlikuje prema trajnosti i promjenjivosti.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P18;7;7;SOC-10-001;S09;Djelomično. Vrste kulture uspoređuju se prema posebnoj kritici frankfurtske škole.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P19;7;7;SOC-10-011;S16;Identitet se određuje prema izvoru pripadnosti društvenoj skupini.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P20;8;8;SOC-10-016;S17;Obitelj karakteristična za moderno društvo određuje se prema njezinim obilježjima.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P21;8;8;SOC-10-022;S18;Djelomično. Suvremeni obiteljski stil razmatra se prema posebnom konzervativnom stajalištu.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P22;8;8;SOC-10-008;S14;Razlikuje se teorijska perspektiva koja podržava raspodjelu položaja prema obrazovnom postignuću.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P23;8;8;SOC-09-008;S05;Djelomično. Prepoznaje se određen način organizacije rada u industrijskom kapitalizmu.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P24;8;8;;;Traži se naziv ideologije koja se povezuje s demokracijom, bez analize društvenih institucija ili perspektiva.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Povijesna iznimka
+SOC-2013-I-P25;9;9;SOC-11-015;S25;Institucija se prepoznaje prema opsegu kontrole koji ima u totalitarnom poretku.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P26;9;9;SOC-09-013;S08;Durkheimovo objašnjenje religije povezuje se s osnovom izdvajanja svetoga.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P27;9;9;SOC-11-020;S25;Sekularizacija se prepoznaje prema smanjenju institucionalnog utjecaja religije.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P28;9;9;SOC-09-008;S05;Djelomično. Faza kapitalističkog razvoja razlikuje se prema posebnom obliku vlasništva prije nastanka korporacija.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P29;9;9;;;Pita se poseban tip grada karakterističan za suvremenu urbanizaciju, bez objašnjenja procesa ili društvenih posljedica.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Povijesna iznimka
+SOC-2013-I-P30;10;10;SOC-09-008|SOC-11-024;S05|S27;Gospodarska se organizacija povezuje s promjenom koju omogućava komunikacijska tehnologija.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P31;11;11;SOC-09-003|SOC-09-011;S03|S08;Uspoređuju se istraživački pristupi prema vrstama pitanja i podataka kojima se služe.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P32;11;11;SOC-09-013;S08;Navode se Weberovo metodološko sredstvo i postupak za tumačenje smisla djelovanja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P33;11;11;SOC-09-012;S08;Razlikuju se prethodnik i predstavnik iste teorijske perspektive.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P34;11;11;SOC-09-008;S05;Djelomično. Traže se točni nazivi dviju sastavnica Castellsova modela suvremenoga društva.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P35;12;12;SOC-11-004;S21;Navode se dvije Cooleyeve vrste društvenih grupa.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P36;12;12;SOC-11-017;S24;Razlikuju se mjesto u društvu i očekivano ponašanje koje iz njega proizlazi.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P37;12;12;SOC-10-008;S14;Povezuje se Marxova definicija klase s drugim klasičnim tumačenjem položaja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P38;12;12;SOC-11-005;S22;Razlikuju se dva strukturna obilježja stabilnih grupa i kolektivnoga ponašanja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P39;12;12;SOC-10-005;S12;Povezuju se nedostatak društvene regulacije i funkcionalistička teorija devijantnosti.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P40;13;13;SOC-11-009|SOC-11-012;S23|S24;Tip se institucije povezuje s izmjenom već naučenih obrazaca.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P41;13;13;SOC-10-011;S16;Navode se dvije vrste identiteta oblikovane neposrednim iskustvima odrastanja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;1;Potvrđeno
+SOC-2013-I-P42;13;13;SOC-11-008;S23;Imenuje se učenje društvenih obrazaca i objašnjava zašto je ono važno za društvo.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P43;13;13;SOC-10-011;S16;Identiteti se povezuju s različitim vidovima ranoga obiteljskog iskustva.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P44;13;13;SOC-10-016;S17;Razlikuju se veličina kućanstva i raspodjela moći među partnerima.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P45;14;14;SOC-11-009|SOC-10-008;S23|S14;Povezuju se vrsta socijalizacije u školi i perspektiva prema ulozi obrazovanja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P46;14;14;SOC-09-008;S05;Povijesni se tipovi razlikuju prema prevladavajućem gospodarskom sektoru.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P47;14;14;SOC-09-013|SOC-11-015;S08|S25;Uspoređuju se temelj legitimnosti i oblik modernoga političkog odlučivanja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P48;14;14;SOC-10-008;S14;Perspektiva se prepoznaje prema tumačenju obrazovanja kao održavanja stratifikacije.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P49;14;14;SOC-11-020;S25;Djelomično. Navode se suvremeni oblici religioznosti relevantni za promjenu uloge religije, bez objašnjenja procesa.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P50;15;15;SOC-11-022;S26;Djelomično. Tip grada imenuje se prema ulozi u svjetskoj ekonomiji i mreži veza.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P51;16;16;SOC-09-013;S08;Objašnjava se čemu služe kolektivni i za pojedinca vanjski obrasci ponašanja u sociološkom tumačenju.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P52;16;16;SOC-11-014|SOC-11-012|SOC-11-001;S06|S24|S20;Definiraju se struktura i djelovanje te se objašnjava teorija njihova uzajamnog utjecaja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P53;17;17;SOC-09-008;S05;Imenuje se povijesni tip i objašnjavaju gospodarske i društvene promjene koje ga obilježavaju.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P54;17;17;SOC-10-007|SOC-10-008;S13|S14;Razlučuju se stratifikacija i diferencijacija te objašnjava struktura nejednakosti.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;2;Potvrđeno
+SOC-2013-I-P55;18;18;SOC-11-010;S23;Funkcionalističkim objašnjenjem integracije određuju se dva ključna čimbenika socijalizacije.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;3;Potvrđeno
+SOC-2013-I-P56;18;18;SOC-10-001|SOC-11-023;S09|S26;Vrste suvremene kulture povezuju se s procesima njezina nastanka i širenja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;3;Potvrđeno
+SOC-2013-I-P57;19;19;SOC-11-007|SOC-09-008;S22|S05;Novi se pokreti povezuju s tipom društva, ciljevima i načinom organiziranja.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;3;Potvrđeno
+SOC-2013-I-P58;19;19;SOC-10-008|SOC-11-015;S14|S25;Objašnjava se održavanje postojećih društvenih odnosa kroz obrazovanje.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;3;Potvrđeno
+SOC-2013-I-P59;20;20;SOC-09-008|SOC-11-022;S05|S26;Castellsov se model identificira prema globalnom gospodarstvu i aspektima društvene strukture.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;3;Potvrđeno
+SOC-2013-I-P60;20;20;SOC-11-021;S26;Povezuju se autorstvo i povijesna promjena percepcije suvremenih društvenih rizika.;3b8427160e2bc2c714a4b4baa0cf8ff5d5fc6624a698997d3bfa8f0eaac82df8;3;Potvrđeno

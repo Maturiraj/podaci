@@ -139,12 +139,16 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                 trial=k[:3] in ('MAT','ENG')
                 edit='[PR 16](https://github.com/Maturiraj/skripte/pull/16)' if trial else '—'
                 audit=link('pilot',review)
+                if k=='KEM':
+                    audit=link('22 povezane od 123','analiza/KEM/Revizija.csv')
+                    edit='[PR 18](https://github.com/Maturiraj/skripte/pull/18)'
+                    pending='Dopuniti 5 poglavlja, izraditi preostale cjeline te nastaviti pregled rokova.'
                 if k=='SOC':
                     audit=link('60 stavki','analiza/SOC/Revizija.csv')
                     pending='Uskladiti S01 s planom i izdvojiti cjeline S02–S29. Nastaviti pregled rokova.'
                 if availability=='Samo najava':
                     audit+=' · '+link('najava',inventory)
-                cells.extend([audit,edit,'—','CI i lokalno' if trial else '—',pending])
+                cells.extend([audit,edit,'—','CI i lokalno' if trial else (link('lokalno','analiza/KEM/Revizija.md') if k=='KEM' else '—'),pending])
         else:
             cells.extend(['—']*6+['Razvrstati knjižice i ključeve te izdvojiti zadatke'])
         yield '| '+' | '.join(cells)+' |'

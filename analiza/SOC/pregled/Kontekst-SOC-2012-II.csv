@@ -1,0 +1,61 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2012-II-P1;4;4;SOC-09-013;S08;Durkheimov se pojam prepoznaje prema prinudnom djelovanju društvenih pojava na pojedinca.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P2;4;4;SOC-09-011;S08;Perspektiva se razvrstava prema analizi širih društvenih odnosa.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P3;4;4;SOC-09-011;S08;Teorija etiketiranja povezuje se s perspektivom svakodnevne interakcije.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P4;4;4;SOC-09-013;S08;Prepoznaje se autor koji anomijom objašnjava slabljenje društvenih pravila.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P5;5;5;SOC-09-003;S03;Metoda se prepoznaje prema načinu rada s podatcima o samoubojstvima.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P6;5;5;SOC-09-012;S08;Merton se razvrstava u teorijsku perspektivu.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P7;5;5;SOC-11-004;S21;Primarna grupa prepoznaje se prema emocionalnoj bliskosti i učestaloj interakciji.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P8;5;5;SOC-11-017;S24;Položaj se u meritokratskom okviru povezuje s osobnim postignućima.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P9;5;5;SOC-11-013;S24;Uloga se određuje prema normama i ponašanjima koja se od osobe očekuju.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P10;6;6;SOC-10-009;S14;Sustav stratifikacije razvrstava se prema mogućnosti promjene mjesta u hijerarhiji.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P11;6;6;SOC-11-006;S22;Raspršeni oblici kolektivnoga ponašanja razlikuju se od zajedničkoga okupljanja na jednom mjestu.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P12;6;6;SOC-11-012;S24;Djelomično. Organizacija se u posebnoj tipologiji prepoznaje prema vrijednosnoj motivaciji članova.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P13;6;6;SOC-10-008;S14;Prepoznaje se dimenzija nejednakosti zajednička dvama klasičnim autorima.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P14;6;6;SOC-10-001;S09;Kulturno se djelo razvrstava prema priznatom umjetničkom statusu.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P15;7;7;SOC-10-011;S16;Nacionalna pripadnost povezuje se s kulturnim obilježjem koje je podupire.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P16;7;7;SOC-11-023;S26;Djelomično. Pitanje opisuje potpuni gubitak izvornih kulturnih obilježja, dok ključ odabire akulturaciju. Preuzimanje novih obrazaca samo po sebi ne zahtijeva potpuni gubitak starih.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Otvoreno
+SOC-2012-II-P17;7;7;SOC-10-002;S10;Djelomično. Obred se razlikuje prema prijelazu u novi društveni položaj.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P18;7;7;SOC-11-009;S23;Vrsta socijalizacije povezuje se s usvajanjem novih uloga pri odlasku u mirovinu.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P19;7;7;SOC-11-010;S23;Prepoznaje se čimbenik koji je najvažniji u ranome učenju društvenih obrazaca.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P20;8;8;SOC-10-022;S18;Određuje se tip partnerstva na temelju suživota bez formalnoga braka.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P21;8;8;SOC-09-013;S07;Marxov se pojam prepoznaje prema posljedici kapitalističke organizacije rada.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P22;8;8;SOC-10-007;S13;Obrazovni se ishod povezuje s teorijom koja naglašava utjecaj društvenog položaja.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P23;8;8;SOC-11-020;S25;Razlikuju se pokazatelji slabljenja javne uloge religije od drugih promjena.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P24;8;8;;;Traži se poseban naziv religioznosti vezane uz svjetovne simbole. Ne traži se analiza kulturnih ili institucionalnih promjena.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Povijesna iznimka
+SOC-2012-II-P25;9;9;SOC-11-015;S25;Djelomično. Organizacija civilnoga društva identificira se prema djelovanju u javnoj sferi.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P26;9;9;;;Traži se naziv političke ideologije prema odnosu prema obiteljskim i religijskim vrijednostima.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Povijesna iznimka
+SOC-2012-II-P27;9;9;SOC-11-015;S25;Djelomično. Prepoznaje se jedna institucionalna pretpostavka modernoga političkog poretka.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P28;9;9;SOC-11-007;S22;Pokret se prepoznaje po cilju suprotstavljanja dominaciji multinacionalnih kompanija.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P29;9;9;SOC-11-021;S26;Proces se identificira prema širenju veza preko državnih granica.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P30;10;10;SOC-11-021;S26;Prostorna promjena prepoznaje se prema preseljenju iz grada u predgrađe.;74503e6dc01671e6a75b7fd370919c05c8ce2b1e9576e2892d3460431c0b8bc2;1;Potvrđeno
+SOC-2012-II-P31;11;11;SOC-09-013;S07;Navode se dva dijela društvene strukture prema Marxovu tumačenju.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;1;Potvrđeno
+SOC-2012-II-P32;11;11;SOC-09-013;S08;Razlikuju se tipovi solidarnosti prema osnovi društvene povezanosti.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;1;Potvrđeno
+SOC-2012-II-P33;11;11;SOC-11-021;S26;Navode se dva obilježja suvremenih društveno proizvedenih rizika.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;1;Potvrđeno
+SOC-2012-II-P34;11;11;SOC-11-010;S23;Čimbenici socijalizacije razlikuju se prema formalnom ili neformalnom prijenosu znanja.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;1;Potvrđeno
+SOC-2012-II-P35;12;12;SOC-11-006;S22;Uspoređuju se oblici okupljanja koji se mogu preobraziti u nasilnu gomilu.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;2;Potvrđeno
+SOC-2012-II-P36;12;12;SOC-11-002;S09;Djelomično. Dvije društvene reakcije razlikuju se prema formalnosti i pozitivnom ili negativnom učinku.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;2;Potvrđeno
+SOC-2012-II-P37;12;12;SOC-10-007;S13;Strukturirana se nejednakost imenuje i navode se dvije osnove na kojima se pojavljuje.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;2;Potvrđeno
+SOC-2012-II-P38;12;12;SOC-10-016;S17;Djelomično. Ključ svakom pravilu stanovanja dodjeljuje jedan sastav obitelji. Pravilo stanovanja i veličina odnosno sastav kućanstva različiti su kriteriji.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;2;Otvoreno
+SOC-2012-II-P39;12;12;SOC-10-010;S15;Napredovanje se određuje prema smjeru i vremenu promjene unutar života pojedinca.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;2;Potvrđeno
+SOC-2012-II-P40;13;13;SOC-10-011|SOC-09-010;S16|S09;Prepoznaje se pripadnost prema kulturnim obilježjima i stav prema drugim kulturama.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;3;Potvrđeno
+SOC-2012-II-P41;13;13;SOC-11-002;S09;Norme se razlikuju prema institucijama koje ih provode i težini reakcije na kršenje.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;3;Potvrđeno
+SOC-2012-II-P42;13;13;SOC-11-014|SOC-09-012;S06|S08;Povezuju se autorstvo teorije i dvije razine analize koje teorija spaja.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;3;Potvrđeno
+SOC-2012-II-P43;13;13;SOC-10-011;S16;Razlikuju se aspekti identiteta prema jedinstvenosti osobe i pripadnosti skupini.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;3;Potvrđeno
+SOC-2012-II-P44;13;13;SOC-10-005|SOC-09-011;S12|S08;Objašnjenje učenja devijantnosti povezuje se s teorijskom perspektivom.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;3;Potvrđeno
+SOC-2012-II-P45;14;14;SOC-11-011|SOC-10-007;S23|S13;Različita uporaba jezika povezuje se s razlikama u školskom uspjehu.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;4;Potvrđeno
+SOC-2012-II-P46;14;14;SOC-11-015;S25;Djelomično. Provjeravaju se dvije funkcije samo jedne institucije u funkcionalističkom pristupu.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;4;Potvrđeno
+SOC-2012-II-P47;14;14;SOC-11-015;S25;Djelomično. Uspoređuje se položaj civilnog društva u dvama oblicima političkoga poretka.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;4;Potvrđeno
+SOC-2012-II-P48;14;14;;;Uspoređuju se stavovi dviju političkih ideologija prema gospodarskoj politici, bez sociološkog objašnjenja.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;4;Povijesna iznimka
+SOC-2012-II-P49;14;14;SOC-11-007;S22;Pokreti se razlikuju prema vrijednosnoj osnovi i primjeru djelovanja.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;4;Potvrđeno
+SOC-2012-II-P50;15;15;SOC-11-022;S26;Djelomično. Naziv grada relevantan je utoliko što opisuje njegovu ulogu u globalnome gospodarstvu.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;5;Potvrđeno
+SOC-2012-II-P51;16;16;SOC-09-013;S08;Objašnjavaju se Comteov pozitivizam i njegovo prosvjetiteljsko uporište.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;6;Potvrđeno
+SOC-2012-II-P52;16;16;SOC-09-006;S05;Tipovi društva razlikuju se prema Tönniesovu tumačenju veza između pojedinaca.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;6;Potvrđeno
+SOC-2012-II-P53;17;17;SOC-09-013;S08;Imenovanje i objašnjenje Weberova idealnog tipa podupiru se primjerima.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;7;Potvrđeno
+SOC-2012-II-P54;17;17;SOC-10-008;S14;Uspoređuju se tri teorijska tumačenja društvenih nejednakosti.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;7;Potvrđeno
+SOC-2012-II-P55;18;18;SOC-11-008|SOC-11-002;S23|S09;Objašnjava se učenje društvenih norma i utjecaj njihova usvajanja na potrebu za sankcijama.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;8;Potvrđeno
+SOC-2012-II-P56;18;18;SOC-10-001;S09;Vrste kulture razlikuju se prema publici, vrednovanju i načinu proizvodnje.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;8;Potvrđeno
+SOC-2012-II-P57;19;19;SOC-09-013;S08;Uspoređuju se moć, legitimitet i tri osnove prihvaćanja vlasti.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;9;Potvrđeno
+SOC-2012-II-P58;19;19;SOC-10-007|SOC-10-010;S13|S15;Objašnjava se zahtjev za formalnim kvalifikacijama i njegov učinak na napredovanje.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;9;Potvrđeno
+SOC-2012-II-P59;20;20;SOC-09-008|SOC-11-024;S05|S27;Uspoređuju se Bellov i Castellsov tip društva te se objašnjava veza tehnologije i izvora produktivnosti.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;10;Potvrđeno
+SOC-2012-II-P60;20;20;SOC-11-022;S26;Djelomično. Prenosiv je dio koji se odnosi na globalno gospodarsko povezivanje gradova, uz posebnu urbanističku tipologiju.;29eb8650fd361ea44145f01b21627f9d830eb961bc94b344f41e0dc268356eb7;10;Potvrđeno
