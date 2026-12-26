@@ -7,6 +7,7 @@
 | [Objava app #54](https://github.com/Maturiraj/app/commit/8872ca32851832953863bf200b3b1e1c427adc0a) | 00288b0 | 206 | 65 | [Zabilježena provjera izdanja](../../../provjera/Skripte-2027.md) |
 | [Prijedlog app #57](https://github.com/Maturiraj/app/commit/d618c162d62e524820da7928f828ad3cd3c04cc5) | f4535a4 | 206 | 153 | [21 nalaz u kodu](Nalazi-App57.csv) i usporedba sadržaja s izvozom |
 | [Ispravak skripte #32](https://github.com/Maturiraj/skripte/pull/32) | 417ad69 | 206 | 153 | Lokalna provjera odabira zadatka u pregledniku |
+| [Upute #39](https://github.com/Maturiraj/skripte/pull/39) | 63ae43f | 206 | 206 | 53 nove upute uz postojeće zadatke |
 
 [Prvih 65 primjera](Provjera-PR15.csv) zadržava isti uvod, pitanje, uputu, polazište, odgovor i rutu u oba zaključana izdanja. [Dodatnih 88](Kurikulum.csv) proširuje postojeće vježbe. To nije 88 novih zahtjeva NCVVO-a. Za usporedbu su korištene zaključane verzije modula, bez zaključivanja o trenutačnoj produkciji na temelju stanja grane. Prijedlog #57 ne uključuje kasnije ispravke skripti #27 i #32.
 
@@ -109,3 +110,32 @@ Lokalno je prošlo 355 testova skripti i sigurnosti te provjera zaštite ključe
 Na samom PR-u prošla su 352 lokalna testa i zaštita ispitnih ključeva. U pregledniku se na 375 px na osnovi f4535a4 pojavio povremeno prazan prikaz H15. U lokalnom sastavu s promjenom ChapterWrapper iz [#34](https://github.com/Maturiraj/skripte/pull/34) svih osam kombinacija poglavlja i širina 375 i 1280 px prošlo je [provjeru Chromiumom](../../../alati/hrv_lektire.cjs). Provjeravaju se otvaranje kartica, sadržaj pregleda radnje, 40 zapisa u dinamičkom citatniku, kopiranje u međuspremnik, pojmovnik, otvaranje kviza i horizontalno prelijevanje stranice. U H12 dodatno pretraga i filtar. Pokrenuti `PORT=3352 node alati/hrv_lektire.cjs` uz lokalni sastav. Provjera ne potvrđuje svaki pojedinačni navod izvan opisanih mjesta. Prije izdanja ponoviti s odobrenim verzijama modula.
 
 [Obje provjere za H12–H15 na GitHubu](https://github.com/Maturiraj/skripte/actions/runs/51932029438) prošle su.
+
+## Upute za 53 dodatne vježbe · skripte #39
+
+[Prijedlog 63ae43f](https://github.com/Maturiraj/skripte/commit/63ae43f80daa6c38bf1f18028ce3e667fa2cc0b4) zadržava svih 206 oznaka i redoslijed iz izdanja f4535a4. Svih 153 zadatka s ranijim uputama ostala su nepromijenjena. Dodatne [upute](../upute-primjena.txt) odnose se na 32 uvodne vježbe, osam prepričanih prizora i 13 zadataka uz tekstove i podatke. Broj 206 označava vježbe. Njime se ne mjeri broj ishoda ni njihovo ostvarenje u nastavi.
+
+[Devet dorada oglednih odgovora](../dorade-primjena.txt) obuhvaća sljedeća mjesta.
+
+- H01-E1 razlikuje srdžbu prema Agamemnonu na početku [Ilijade](https://www.gutenberg.org/ebooks/2199) od postupanja prema Hektoru i susreta s Prijamom u XXIV. pjevanju. H04-E8 razlikuje pobunu od Daut-pašine naredbe u [Osmanu](https://archive.org/details/ivan-gundulic-osman-1999), XX., stihovi 349–368.
+- H06 i H21 razlučuju službu zamjenice i način zamjene objektne surečenice. H08 razlikuje Gregorovo prvo pitanje od kasnijih briga oko posla. H12 objašnjava što se može zaključiti iz dvaju datuma. H16 odvaja događaj od zaključka o krivnji.
+- H28 zadržava trajanje pokusa i razlog za oprez. H32-B6 povezuje ključ iz omotnice s povratnom kartom prema radnjama koje tekst izrijekom navodi. Pitanje imenuje oba ulomka. U H31-B3 pitanje sada traži provjeru prosjeka ulazaka po polasku.
+
+[Izvoz](../../../alati/hrv_upute.py) nadograđuje nepromijenjeni izvoz PR-a 22. Za usporedbu s kodom pozvati `python alati/hrv_upute.py PUT_DO_VJEZBE2027_JSON --provjeri`. Za pokrenutu lokalnu aplikaciju pozvati `PORT=3352 node alati/hrv_upute.cjs PUT_DO_VJEZBE2027_JSON`. [Chromium](../../../alati/hrv_upute.cjs) na širinama 375 i 1280 px provjerio je 53 zadatka, otvaranje pomoći prije prikaza rješenja, očuvanje unosa, prikaz rješenja i širinu stranice. U H12 i H32 provjeren je i nacrt nakon osvježavanja. Nakon zadnje dorade odgovora H01 i H04 ponovljena je provjera svih sedam dodatnih zadataka tih dvaju poglavlja na objema širinama.
+
+Lokalna provjera modula za #39 obuhvatila je 346 testova i provjeru zaštite ključeva. [GitHub provjere](https://github.com/Maturiraj/skripte/actions/runs/51933377118) prošle su.
+
+## Povijesne iznimke uz H12–H16
+
+Brojevi se odnose na čestice prema konačnom poglavlju pitanja. [Katalog 2026./2027., tablica 4](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=15) na tiskanoj stranici 13 navodi Dubravku, Smrt Smail-age Čengića, Prijana Lovru i Gospodu Glembajeve. [Napomena o epovima](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=18) na tiskanoj stranici 16 uključuje Juditu i Osmana. [Godišnji izbor za školski esej](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=22) nalazi se na tiskanoj stranici 20. U #38 [c67185d](https://github.com/Maturiraj/skripte/commit/c67185dd38855f458307ccf90005fd0033dba9ca) ažurirana je uputnica u H12. Pregled u Chromiumu odnosi se na prethodni commit, bez te promjene jedne rečenice.
+
+| Poglavlje | Puna veza iz ranije prosudbe | Djelomična veza | Bez ključa | Bod svima |
+|---|---:|---:|---:|---:|
+| H12 | 20 | 0 | 2 | 0 |
+| H13 | 23 | 1 | 0 | 0 |
+| H14 | 18 | 0 | 0 | 0 |
+| H15 | 13 | 13 | 0 | 0 |
+| H16 | 51 | 20 | 11 | 1 |
+| Ukupno | 125 | 34 | 13 | 1 |
+
+[Pregled 48 iznimaka](Iznimke-H12-H16.csv) izdvaja 34 zadatka u kojima se veza s autorom ili područjem može održati, ali pitanje traži dodatno djelo ili biografski podatak. Razvrstani su prema potrebnom predznanju i predloženoj uporabi. Primjerice, poznavanje drugih drama glembajevskog ciklusa ne treba učiniti preduvjetom za čitanje Gospode Glembajevih. Za 13 otvorenih čestica vrijedi [provjera zimskog roka](../pregled/Provjera-2010.md). Posebno je označen slučaj 2012-IA-39 s više opravdanih čitanja. [Alat za obnovu](../../../alati/hrv_lektire_iznimke.py) provjerava da sve oznake odgovaraju aktivnim vezama. Ne mijenja izvorne odluke ni zbroj potvrđenih veza.

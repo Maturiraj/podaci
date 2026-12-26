@@ -23,6 +23,39 @@ def pages(h):
 def duration(h):
     return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',source(h)]))
 
+# Ručno provjerene skenirane stranice prvog roka. OCR pogrešno čita dio oznaka.
+SCANS = {
+    'ENG-A-2021-I': ('D-S039', 'c8887f9dde90b2eeb7204d144dba3260c2cf6198946b9667802b4988efd71a48', 25),
+    'ENG-B-2021-I': ('D-S050', 'd946f65e429232f2ff64eada3fe00130edd4962bdf217f8fde3f2c699f1cab35', 20),
+}
+
+
+def key_location(exam, book, key, n):
+    cover = pages(book)[0]
+    sheets = pages(key)
+    year = int(exam.split('-')[2])
+    school = f'{year-1}./{year}.'
+    if exam in SCANS:
+        variant, expected, last = SCANS[exam]
+        assert len(sheets) == 1 and key == expected and 1 <= n <= last, exam
+        assert f'ENG {exam[4]} IK-2 {variant}' in cover, exam
+        return 1
+    assert school in sheets[0], exam
+    if year == 2021:
+        variant = {'A': 'D-S043', 'B': 'D-S054'}[exam[4]]
+        assert f'ENG {exam[4]} IK-2 {variant}' in cover, exam
+        assert f'ENG {exam[4]} {variant}' in sheets[0], exam
+    else:
+        assert school in cover, exam
+    matches = []
+    for i, text in enumerate(sheets, 1):
+        parts = re.split('SLUŠANJ[AE]', text)
+        if len(parts)>1 and re.search(r'\b'+str(n)+r'\.? [A-H]\b', parts[-1]):
+            matches.append(i)
+    assert len(matches) == 1, (exam, n, matches)
+    return matches[0]
+
+
 def main():
     audio={(r['Ispit'],int(r['Broj dijela'])):r for r in rows('rokovi-obradeni/Raspored-snimki.csv') if r['Status']=='Numerirani dio'}
     items={r['Čestica']:r for r in rows('rokovi-obradeni/ENG/Cestice.csv') if r['Sastavnica']=='Slušanje'}
@@ -53,10 +86,7 @@ def main():
                     assert number.search(pages(book)[page]),ident
                     page+=1
             key,=[k['SHA256 kandidata'] for k in keys if k['SHA256 ispita']==book and k['Signal'].startswith('Ključ') and k['Paket']==item['Paket']]
-            key_page,=[i for i,t in enumerate(pages(key),1) if 'SLUŠANJE' in t and re.search(r'\b'+str(n)+r'\.? [A-H]\b',t.split('SLUŠANJE')[-1])]
-            year=int(f.stem[:4])
-            school=f'{year-1}./{year}.'
-            assert school in pages(key)[0] and school in pages(book)[0],ident
+            key_page = key_location(exam, book, key, n)
             code=('ENG-A-10-' if level=='A' else 'ENG-B-46-')+outcome.zfill(3)
             chapter='ENG-A N1' if level=='A' else 'ENG-B 11'
             assert chapter in requirements[code]['Poglavlja'].split(', ')

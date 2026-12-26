@@ -1,0 +1,45 @@
+A 2 2 151 12 Razlikovati što je govornica željela raditi izvan nastave od onoga što joj je stvarno otežalo boravak.
+A 2 30 179 12 Razlučiti zašto je izostala željena vježba razgovora od naknadnoga pokušaja nastavnika da pomognu.
+A 2 55 204 14 Iz usporedbe razgovora u razredu i večernjih izlazaka zaključiti zašto se govornik teško uklapao u večernje planove.
+A 2 94 243 12 Odvojiti opis zahtjevne nastave i dojmove o Londonu od konkretnoga razočaranja uvjetima boravka.
+A 2 122 271 12 Povezati opis nastave s govornikovim prigovorom i odvojiti ga od aktivnosti koje su mu olakšale boravak.
+A 4 2 36 14 Pratiti posljednji dokaz da je telefon bio uz govornicu i prvo mjesto na kojem primjećuje da ga nema.
+A 4 66 101 14 Razlikovati dojam o veličini dvorane i rasvjeti od konačne ocjene same izvedbe.
+A 4 134 170 13 Razdvojiti prvotni razlog uzimanja novca od naknadne kazne i njezine posljedice.
+A 4 199 233 11 Prepoznati vrstu događaja iz onoga što su gledatelji uočili na terenu i rasprave o ishodu.
+A 4 264 299 14 Odvojiti početne pretpostavke sugovornica od njihova završnog tumačenja prijateljičine reakcije.
+A 4 328 363 14 Razlučiti trenutnu reakciju kad je dobila poziv od onoga što sada osjeća dok iščekuje susret.
+A 4 395 432 13 Odvojiti mišljenje pripovjedačice o ocu od stavova koje pripisuje majci i baki.
+A 4 465 498 14 Povezati Frederickov komentar o vlastitom životu s planovima trojice drugih učenika.
+A 6 1 162 13 Pronaći izravnu usporedbu starosti ustanova. Odvojiti je od obiteljske povezanosti i blizine doma.
+A 6 45 206 13 Razlikovati sadašnji položaj na ljestvici od prethodnog položaja i od osobne naklonosti.
+A 6 55 216 13 Pratiti relativan trošak smještaja za sve tri ustanove i odvojiti ga od opisa kvalitete soba.
+A 6 79 240 13 Usporediti ponudu klubova, izjavu prijatelja o društvenom životu i napomenu o blizini Londona.
+A 6 103 264 13 Razlikovati pobjedu na pojedinom natjecanju od opće procjene sportskih mogućnosti.
+A 6 129 290 13 Usporediti dostupnost kampusa prema iskustvu s putovanja, uz odvajanje dojma o okolnom krajoliku.
+A 8 1 162 13 Razlikovati prvi poticaj zanimanju od učenja osnova i kasnijeg usavršavanja.
+A 8 32 193 13 Odvojiti Patovo istraživačko pitanje od onih koje pripisuje fizičarima ili antropolozima.
+A 8 55 216 13 Pronaći kako Pat opisuje dosadašnje stjecanje znanja i razlikovati ga od planiranog studija.
+A 8 83 244 12 Izdvojiti što je Pat spoznao volontiranjem od opisa publike i aktivnosti koje sada obavlja.
+A 8 111 272 13 Razlikovati početno financiranje i već izvedene zahvate od sadašnjega cilja kampanje.
+A 8 139 300 13 Poredati što Pat već radi, što će učiniti na sastanku i što planira poslije povratka.
+B 2 2 64 5 Utvrditi što pošiljatelj traži od druge osobe prema opisu svojega raspoloženja.
+B 2 18 80 5 Razlikovati raniji pokušaj uspostave kontakta od onoga na što pošiljatelj sada upozorava.
+B 2 26 88 5 Pratiti dvije različite informacije o dogovoru i utvrditi što pošiljatelj želi razjasniti.
+B 2 38 100 5 Odvojiti odluku o telefonskom ugovoru od postupka koji pošiljatelj neposredno traži.
+B 2 48 110 5 Razlikovati obavijest o adresi od završnoga očekivanja izraženog prema osobi kojoj je poruka upućena.
+B 4 3 32 8 Povezati vrijeme početka sajma s prijedlogom prijevoza i planom da budu ondje na vrijeme.
+B 4 55 93 7 ?Izravno provjeriti slovkanje prezimena. Radni prijepis različito zapisuje izgovorenu riječ i pojedina slova.
+B 4 126 163 7 Razlikovati odbačeni prijedlog izleta od konačnog odredišta i usputnog komentara o vremenu.
+B 4 195 232 7 Odvojiti Corin strah od ponovnoga kašnjenja od postupka koji ju je toga dana zadržao.
+B 4 265 301 8 Iz Joeova komentara o odgovornosti protumačiti njegov osjećaj i razlikovati ga od mišljenja instruktora.
+B 6 10 118 7 Razlikovati dječju igru, prve poduke na instrumentu i kasniji prelazak na drugi instrument.
+B 6 25 133 8 Razlikovati što prijatelji sada znaju od reakcije koju Julian tek očekuje kad saznaju.
+B 6 43 151 7 Usporediti dio koncerta u kojem nastupa Julian s nastupom ostatka sastava i njegovim željama.
+B 6 60 168 7 Odvojiti stvarnu promjenu u svakodnevici od majčine zabrinutosti i mogućih prihoda.
+B 6 78 186 7 Razlikovati vještinu koju Julian ističe pri nastupu od onih u kojima prednost daje ocu.
+B 8 3 109 7 Odvojiti broj mjesta od dviju dobnih granica.
+B 8 11 117 7 Razlikovati uvjet upisa od razloga zbog kojega učenici ne plaćaju školovanje.
+B 8 27 133 7 Razlikovati svrhu učeničkih nastupa od vrsta događanja na kojima se održavaju.
+B 8 40 146 7 Povezati svako razdoblje s događajem koji mu pripada, od osnutka do preobrazbe škole.
+B 8 72 178 7 Odvojiti što se govori o sadašnjoj dostupnosti knjižnice od upotrebe prostora za snimanje i budućih događanja.

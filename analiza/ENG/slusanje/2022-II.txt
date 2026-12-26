@@ -1,0 +1,45 @@
+A 2 1 175 14 Iz dodira s gostima i svakodnevnih poslova za pultom izvesti o kojem je zanimanju riječ.
+A 2 30 204 14 Povezati izbor ponuda, promjene rezervacija i odlazak klijenta na odredište u profil zanimanja.
+A 2 75 249 14 Prepoznati zanimanje po organiziranju vremena i poslovnih ili privatnih obveza nadređenih.
+A 2 106 280 14 Povezati isporuku pošiljaka, hodanje i redovit obilazak naselja.
+A 2 137 311 14 Razlikovati javno predstavljanje poduzeća od administrativnih i prodajnih zadataka.
+A 4 2 39 13 Iz poveznice s nesrećom izdvojiti razlog početka treninga, uz razlikovanje kasnijeg druženja i jačanja tijela.
+A 4 73 107 13 Usporediti izravne komentare o veličini, brzini i očekivanoj cijeni automobila.
+A 4 136 165 14 Razlikovati poziv na izlet, želju za predahom i stvarnu obvezu za vikend.
+A 4 190 227 12 Iz argumenata o odmoru, radu od kuće i troškovima izdvojiti središnji predmet rasprave.
+A 4 262 296 14 Zaključiti o promjeni stava nakon sastanka prema završnoj procjeni, uz razlikovanje ranijih sastanaka.
+A 4 324 361 13 Odvojiti stvarni razlog promjene posla od napomene o plaći i učestalosti putovanja.
+A 4 394 431 14 ?Završnu primjedbu o odnosu prema školskom radu odvojiti od početnih dojmova i opisa humora. Radni prijepis prvoga prolaza mijenja zamjenicu.
+A 4 467 501 13 Odvojiti izrečeni prigovor od broja epizoda koji usput navodi i od pozitivne procjene vjerodostojnosti zapleta.
+A 6 27 180 13 Izdvojiti učestalost nastupa uživo uz razlikovanje izdavanja albuma i sjećanja na ranije koncerte.
+A 6 41 195 13 Povezati podatke o dijeljenju uloga pri pjevanju s opisom stvaranja pjesama.
+A 6 50 203 13 Razlikovati trajne izmjene postave od jednokratne promjene bubnjara drugoga sastava.
+A 6 94 248 13 Usporediti uobičajena mjesta nastupa, uz razlikovanje ranog nastupa u malom prostoru.
+A 6 114 268 14 ?Ključnu tvrdnju treba zaključiti iz opisa bavljenja ozbiljnim društvenim pitanjima. Snimka ne naziva pjesme izravno prosvjednima.
+A 6 130 284 13 Razlikovati pokazatelj komercijalnog uspjeha od osobne naklonosti sugovornika.
+A 8 15 177 13 Razlikovati dugogodišnju želju za putovanjem od presudnog susreta i ranijeg studijskog izbora.
+A 8 42 204 13 Izdvojiti prednost odlučivanja o vlastitom radu i razlikovati je od broja radnih sati ili zanimljivosti putovanja.
+A 8 70 232 13 Razlikovati uobičajeni radni dan od jučerašnjeg trajanja i podatka o drugim radnicima.
+A 8 92 254 13 Razlikovati sadašnju naviku koja pomaže pri radu od nekadašnje aktivnosti i razgovora koji ometaju.
+A 8 114 276 13 Razlikovati praktično iskustvo koje cijene suradnici od studijske diplome i napomene o samokontroli.
+A 8 136 298 14 ?Razlikovati prvi neposredni korak, sljedeće odredište i kasnije pisanje. Odredište je spomenuto prije planiranog predaha.
+B 2 1 73 5 Prepoznati da govornik želi dati do znanja kako mu pomoć nije bila teret, uz razlikovanje usputnog poziva.
+B 2 11 83 5 Odvojiti obavijest o trenutačnoj odsutnosti od mogućnosti naknadnog susreta.
+B 2 24 95 5 Izdvojiti molbu za nabavu predmeta iz opisa kvara i napomene o dolasku kući.
+B 2 42 113 5 Razlikovati upozorenje da se požuri od glavne obavijesti da rok još traje.
+B 2 54 126 5 Prepoznati poruku primatelju da se može zadržati jer je briga o psu riješena.
+B 4 2 46 7 ?Radni prijepis izdvaja slovkani oblik prezimena. Izravno provjeriti redoslijed izgovorenih slova.
+B 4 86 116 8 Odvojiti opis govornika od sestrina ponašanja o kojem se zaključuje iz njegovih prigovora.
+B 4 144 182 8 Iz reakcije na visinu zaključiti što ga odvraća od izleta, uz razlikovanje plivanja i svađe s prijateljem.
+B 4 216 254 8 Iz postupka prema ozlijeđenom susjedu zaključiti zašto su roditelji ponosni. Napomena o ocjenama ima drugu ulogu.
+B 4 292 327 7 Razlikovati obveznu školsku zadaću od izborne aktivnosti i one koja se preskače.
+B 6 1 118 7 Razlikovati trajanje stručnog rada od dječje dobi, odluke o zanimanju i očeva staža.
+B 6 26 144 7 Odvojiti prvi posao u kuhinji od grada školovanja i prvog radnog mjesta u ulozi glavnog kuhara.
+B 6 50 168 7 Izdvojiti osobu koja ga je ohrabrila, uz razlikovanje ljudi koji su ga savjetovali protiv toga.
+B 6 66 184 7 Razlikovati istaknuto zadovoljstvo stvaranjem jela od radne atmosfere i suradnje.
+B 6 87 206 7 Odvojiti dugogodišnju zamisao od izrijekom odbačenih razloga zarade i slave.
+B 8 2 114 7 Razlikovati trajanje izleta od duljine praznika i broja noćenja.
+B 8 16 128 7 Odvojiti ono što cijena već pokriva od usluga koje se doplaćuju.
+B 8 40 152 7 Razlikovati preporučenu obuću od dviju vrsta obuće koje nisu nužne.
+B 8 62 174 7 Pratiti nabrajanje gradova i odmarališta, uz provjeru koje je mjesto izostavljeno iz konačnog plana.
+B 8 84 196 8 Izvesti vrijeme dolaska u zračnu luku iz vremena leta i vremena potrebnog za prijavu. Ne zamijeniti ga s polaskom od kuće.

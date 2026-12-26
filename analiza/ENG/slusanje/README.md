@@ -1,6 +1,6 @@
 # Engleski · orijentacijska vremena slušanja
 
-[Vremena](Vremena.csv) za oba roka od 2023. do 2026. obuhvaćaju 200 čestica na višoj i 160 na osnovnoj razini. Sve su prijedlozi za preslušavanje. **Nijedna nije pribrojena potvrđenim vezama.** Za te knjižice nisu pronađeni službeni prijepisi. [Službeni prijepisi](../pregled/Slusanje.md) vode se zasebno.
+[Vremena](Vremena.csv) za oba roka od 2021. do 2026. obuhvaćaju 300 čestica na višoj i 240 na osnovnoj razini. Sve su prijedlozi za preslušavanje. **Nijedna nije pribrojena potvrđenim vezama.** Za te knjižice nisu pronađeni službeni prijepisi. [Službeni prijepisi](../pregled/Slusanje.md) vode se zasebno.
 
 Sekunde se mjere unutar pojedine numerirane datoteke. Prvi prolaz i ponavljanje približni su početci konteksta za slušanje, a ne granice za rezanje audiozapisa. Na drugom zadatku svaka se situacija odmah ponavlja. U ostalima se vraća cijeli niz ili razgovor. Prijepis može netočno prepoznati negaciju, ime, brojku ili granicu govornika. Prijedlog ishoda temelji se na radnom prijepisu, knjižici i usporedbi s ključem. Neovisno treba provjeriti zvuk, redoslijed i jasnoću.
 
@@ -10,6 +10,14 @@ Sekunde se mjere unutar pojedine numerirane datoteke. Prvi prolaz i ponavljanje 
 - [2025. drugi rok](2025-II.txt) · B6 slovkanje, B9 usporedba cijena i B20 vrijeme iduće prognoze.
 - [2026. prvi rok](2026-I.txt) · A13 negacija, B7 slovkanje i B10 odnos roka i financiranja.
 - [2026. drugi rok](2026-II.txt) · A9 razlika između vlastite procjene i utjehe prijatelja, A18 promjena perspektive, B6 računanje polaska, B7 slovkanje i B16 broj različitih načina prijevoza.
+
+## Posebne dvojbe 2021. i 2022.
+
+- [2021. prvi rok](2021-I.txt) · B6 i [2021. drugi rok](2021-II.txt) · B7 zahtijevaju izravnu provjeru slovkanja.
+- [2022. prvi rok](2022-I.txt) · A17 naziv modela, B7 slovkanje.
+- [2022. drugi rok](2022-II.txt) · A12 referent zamjenice u opisu nastavnika, A18 zaključak iz opisa društvenih tema, A25 redoslijed planova i B6 slovkanje.
+
+Za oba roka 2021. oznaka inačice povezuje naslovnicu knjižice s pripadajućim ključem. Prvi rok nosi oznake D-S039 (A) i D-S050 (B). U objema skeniranim datotekama vizualno su provjereni godina, razina, oznaka, naslov donjega odjeljka i rasponi od 1 do 25 odnosno 1 do 20 na jedinoj stranici. OCR na tim stranicama zamjenjuje pojedina slova brojkama. Iznimka se primjenjuje samo na provjerene otiske datoteka. Za drugi rok (D-S043 i D-S054) provjerava se tekst odjeljka „Ispit slušanja”. Za 2021. i 2022. prošlo je svih 180 provjera ponavljanja zvuka.
 
 ## Posebne dvojbe 2023.
 
@@ -32,7 +40,7 @@ Sekunde se mjere unutar pojedine numerirane datoteke. Prvi prolaz i ponavljanje 
 
 ## Obnova
 
-Iz korijena podaci pokrenuti `python alati/eng_vremena.py`. Skripta provjerava otiske 32 snimke i osam knjižica s ključevima, trajanje, oznake u PDF-u, sastavnice i valjanost oznaka ishoda. Svaki ulaz, uključujući [2024-I.txt](2024-I.txt) i [2024-II.txt](2024-II.txt), sadrži razinu, broj datoteke, dva vremena, završni broj ishoda i razlog za provjeru. Upitnik označuje dvojbu. Vrijedi za ovdje pregledani format knjižica i ključeva.
+Iz korijena podaci pokrenuti `python alati/eng_vremena.py`. Skripta provjerava otiske 96 snimki, 24 knjižice i 24 ključa, trajanje, oznake u PDF-u, sastavnice i valjanost oznaka ishoda. Svaki ulaz, uključujući [2024-I.txt](2024-I.txt) i [2024-II.txt](2024-II.txt), sadrži razinu, broj datoteke, dva vremena, završni broj ishoda i razlog za provjeru. Upitnik označuje dvojbu. Vrijedi za ovdje pregledani format knjižica i ključeva.
 
 Za lokalnu pripremu radnog prijepisa upotrijebljeni su FFmpeg, faster-whisper 1.2.1, CTranslate2 4.9.5 i Systran/faster-whisper-base.en s provjerom otiska težina. Primjer naredbe je `python alati/eng_lokalni_govor.py /put/do/modela ENG-A-2024-I ENG-B-2024-I --dijelovi 2 4 6 8`. Predmemorija je u lokalnoj arhivi izvornika. Ne učitavati snimke, ključeve ili prijepise u javni repozitorij.
 
@@ -43,4 +51,4 @@ Nakon stvaranja tablice vremena pokrenuti `OPENBLAS_NUM_THREADS=1 python alati/e
 Za 2023. prošlo je 89 od 90 parova. Ostaje viša razina prvog roka, čestica 22. Za 2024. prošlo je 87 od 90 parova. Za višu razinu prvog roka (9 i 13) te osnovnu razinu drugog roka (13) ostaviti ručnu provjeru zbog slabije korelacije. Iznimke u zvuku i sadržajne dvojbe iz tablice vremena vode se odvojeno.
 
 
-Za 2025. prošlo je 89 od 90 parova, za 2026. svih 90. Na prvom roku 2025. za A16 korelacija je 0,588 u standardnom prozoru od 12 sekundi. Kraći prozor daje bolji rezultat, ali za usporedivost zadržana je prva mjera. Ukupno je 355 od 360 podudaranja zvuka i 27 posebno označenih sadržajnih dvojbi. Sve čestice ostaju za preslušavanje.
+Za 2025. prošlo je 89 od 90 parova, za 2026. svih 90. Na prvom roku 2025. za A16 korelacija je 0,588 u standardnom prozoru od 12 sekundi. Kraći prozor daje bolji rezultat, ali za usporedivost zadržana je prva mjera. Ukupno je 535 od 540 podudaranja zvuka i 35 posebno označenih sadržajnih dvojbi. Sve čestice ostaju za preslušavanje.

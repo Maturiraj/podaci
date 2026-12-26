@@ -1,0 +1,45 @@
+A 2 0 172 12 Prepoznati vrstu obilaska iz više postaja i predmeta koje govornik usput opisuje.
+A 2 40 212 12 Odvojiti središnji dio obilaska od pogodnosti koje su uključene u ponudu.
+A 2 78 250 12 Povezati niz znamenitosti s načinom njihova razgledavanja.
+A 2 111 283 12 Razlikovati način na koji je govornik razgledavao okolinu od prijevoza nakon obilaska.
+A 2 135 307 12 Razlikovati svrhu posjeta od sporednoga podatka kojim govornik objašnjava gužvu.
+A 4 0 38 13 Odvojiti razlog prihvaćanja ponude od okolnosti snimanja i naknadnih opravdanja.
+A 4 74 107 13 Usporediti prvotni raspored i redoslijed kojim je govornik postupio nakon kašnjenja leta.
+A 4 137 171 13 Razlikovati pokušaj koji nije pomogao od postupka kojim je govornica svladala strah.
+A 4 202 241 12 Prepoznati zajedničku temu iza razgovora o rođendanu, dobi i neočekivanim interesima.
+A 4 277 316 14 Pronaći što sugovornici dijele u procjeni kandidata unatoč različitim stavovima o njegovoj sposobnosti.
+A 4 353 389 13 Razlikovati razlog putovanja od planova i poznanstava koje govornica usput spominje.
+A 4 418 454 13 Razlučiti što gost zamjera restoranu od pohvale cijeni i pretpostavke o dojmu njegova prijatelja.
+A 4 488 521 13 Razlikovati prvu reakciju na kvar od odgovora trgovine i naknadne namjere kupca.
+A 6 0 164 13 Povezati podatak o mjestu školovanja s osobom kojoj pripada.
+A 6 18 182 13 Razlikovati uspjeh na konkretnom testu od općeg dojma o pojedinim kandidatima.
+A 6 53 217 13 Prepoznati čiji opis školovanja i radnog iskustva pokazuje da osoba tek ulazi u svijet rada.
+A 6 72 236 13 Razlikovati područje dosadašnjega rada od područja posla za koji se kandidati natječu.
+A 6 108 272 13 Odvojiti procjenu kvalitete portfelja od njegova opsega i drugih postignuća kandidata.
+A 6 139 303 13 Povezati dizajnersko priznanje s odgovarajućim kandidatom i razlikovati ga od procjene portfelja.
+A 8 0 166 13 Razlikovati prvotni motiv pristupanja organizaciji od koristi koju je govornik uočio tek poslije.
+A 8 38 204 13 Razlučiti opis problema na nedavnoj misiji od teškoće koja je brzo riješena i one koje se govornik samo pribojavao.
+A 8 63 229 13 Razlikovati uobičajeno trajanje misije od pravila za vrstu posla kojom se govornik bavi.
+A 8 86 252 13 Razlučiti govornikov dojam o stvarnom smještaju od prvotnog plana i pojedinosti o lokaciji.
+A 8 108 274 13 Utvrditi koju promjenu govornik predlaže i razlikovati je od uvjeta koje već smatra zadovoljavajućima.
+A 8 132 298 13 Razlikovati promjenu u načinu gledanja na svijet od drugih mogućih koristi volontiranja.
+B 2 0 58 5 Prepoznati svrhu poruke prema dogovoru o dolasku i mjestu susreta.
+B 2 9 67 5 Razlikovati savjet o izboru pjesme od pukog opisa predstojeće svečanosti.
+B 2 20 78 5 Odrediti što govornik želi poručiti osobi od koje je ranije tražio pomoć.
+B 2 31 89 5 Prepoznati što govornik očekuje od sugovornika i čemu mu to treba.
+B 2 42 100 5 Izdvojiti glavnu molbu među pojedinostima o prethodnim pokušajima poziva.
+B 4 0 34 7 ?Pratiti redoslijed slova koja gost izgovara nakon što kaže prezime. Lokalni ASR ne daje jednak slijed pri oba slušanja.
+B 4 64 107 7 Razlikovati konačan dogovor od ranije predloženih sati i vremena završetka sastanka.
+B 4 144 180 8 Iz predviđanja o Tomovu budućem ponašanju zaključiti kakvo mišljenje Lilly o njemu ima.
+B 4 209 246 7 Odvojiti preporuku utemeljenu na istraživanju od uvjerenja koja govornik navodi kao zablude.
+B 4 280 318 7 Razlučiti konačnu cijenu od tražene cijene i troška koji spominje prodavač.
+B 6 0 134 7 Odvojiti razlog za promjenu posla od okolnosti u kojima je govornik naišao na novi posao.
+B 6 24 158 7 Razlikovati izvor oglasa za posao od izvora ranije priče i prijateljeva savjeta.
+B 6 52 186 7 Pratiti kome je na otoku nedostajala koja svakodnevna aktivnost.
+B 6 75 209 7 Razlikovati razlog prestanka rada od promjena u obitelji koje su se dogodile oko istog vremena.
+B 6 97 231 7 Uočiti da govornik razlikuje sadašnju namjenu svojega bivšeg radnog mjesta od namjene drugih svjetionika.
+B 8 0 106 7 Razlučiti početak aktivnosti od datuma prijave za sredstva i razdoblja pripreme.
+B 8 15 121 7 Razlikovati države iz kojih sudionici dolaze od broja gradova koji sudjeluju.
+B 8 34 140 7 Razlikovati prvu aktivnost od one koja je najuzbudljivija i one koja slijedi poslije.
+B 8 52 158 7 Pratiti razliku između vođenja cijelog projekta i odgovornosti za pojedine sudionike ili aktivnosti.
+B 8 79 185 7 Razlikovati izvor koji je odmah dostupan od izvora koji će biti dostupni poslije.
