@@ -1,0 +1,25 @@
+A 0 89 224 12 Osjećaj nepripadanja skupini glavni je problem. Sporazumijevanje gestama opisuje kao zabavno.
+A 0 113 248 12 Kritizira nedostatak tumačenja tijekom obilazaka, a ishod zahtjevne nastave ocjenjuje dobro.
+A 0 144 279 14 Izvor umora je noćna buka na hodniku. Poteškoće na nastavi tek su posljedica.
+A 0 169 304 12 Izostanak napretka povezuje se s preniskom razinom nastave. Cijena pojačava nezadovoljstvo.
+A 0 194 329 12 Bojazan zbog prijevoza pokazala se neutemeljenom. Izlaske je ograničio trošak boravka.
+A 0 437 469 14 Početni poticaj proizlazi iz zajedničke odluke djevojaka. Mršavljenje je tuđi motiv, a snaga naknadni učinak.
+A 0 497 531 14 Završni pristanak odnosi se na prvotni poziv nakon dopuštenja da se pridruži još jedna osoba.
+A 0 564 597 14 Prednosti se zaključuju iz popisa bliskih sadržaja i vremena putovanja na posao.
+A 0 627 664 11 Dva izvora stakleničkih plinova povezuje posljedica na temperaturu.
+A 0 697 731 14 San i neizvjesnost odaju sadašnje stanje. Smirenost je tek cilj na dan ispita.
+A 0 762 793 13 Prijateljeva molba prethodi odluci. Novac za ljetovanje i iskustvo stečeni su naknadno.
+A 0 822 854 13 ?Ključ ističe što čitateljica uči, ali ona potvrđuje i da ima mnogo za čitanje. Pitanje o njezinu mišljenju ne traži izričito najvažniju kvalitetu.
+A 0 884 917 14 Pojedine rečenice i tema prihvatljive su, a primjedba o prijelazima otkriva nedostatak plana.
+A 0 1029 1160 14 Žanr se izvodi iz mjesta radnje u udaljenoj galaksiji.
+A 0 1049 1180 14 Usporedba kinoprojekcije i čitanja izvornika podrazumijeva da ekranizacija postoji.
+A 0 1060 1191 14 Jezik izvornika i drugi jezik nagrađene knjige upućuju na prijevod.
+A 0 1086 1217 14 Prihvaćenost među čitateljima procjenjuje se po ljestvici prodaje, odvojeno od književnih nagrada.
+A 0 1103 1234 13 Približan broj stranica povezuje se s procjenom koliko će čitanje trajati.
+A 0 1118 1249 14 Usporedba cijena mekog i tvrdog uveza omogućuje izdvajanje skuplje knjige.
+A 0 1347 1509 13 Sadašnji obrazac gledatelji već poznaju. Promjena je preporuka recenzenta.
+A 0 1374 1536 12 Nakon nabrajanja uobičajenih prednosti izdvaja se čimbenik koji emisiju razlikuje od konkurencije.
+A 0 1389 1551 13 Razlikuju se prijašnji termin, trenutačni prijenos uživo i repriza.
+A 0 1422 1584 13 Ključ slijedi mjesto rođenja i odrastanja. Boravak u inozemstvu i stil kuhanja zasebni su podatci.
+A 0 1441 1603 13 Sadržaj knjige opisan je u opreci s međunarodnim receptima iz televizijske emisije.
+A 0 1479 1641 14 Već sastavljen popis gostiju upućuje na idući projekt. Moguć nastavak knjige tek je pretpostavka.

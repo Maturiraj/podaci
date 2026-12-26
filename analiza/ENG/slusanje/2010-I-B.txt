@@ -1,0 +1,20 @@
+B 0 85 149 8 Odsutnost jedne linije i blizina postaje upućuju na preporučeni način dolaska.
+B 0 98 162 8 ?Zahtjev za novostima i posjet internetskom kafiću upućuju na elektroničku komunikaciju, ali kanal slanja nije jednoznačno naveden.
+B 0 110 174 5 Govorna radnja prepoznaje se po izrazu zahvalnosti za pomoć pri učenju.
+B 0 121 185 5 Uputa da osoba ne ustaje glavna je poruka uz uvjetni savjet o lijeku.
+B 0 135 199 5 Preporuka što ponijeti proizlazi iz upozorenja o temperaturi u planinama usred ljeta.
+B 0 269 295 7 Sricanje nakon zahtjeva recepcionara određuje točan poredak samoglasnika.
+B 0 321 348 7 Od sastojaka koji su već kod kuće izdvaja se tek dogovorena kupnja za desert.
+B 0 371 392 7 Treba razlikovati dnevnu i noćnu liniju te broj linije od trajanja čekanja.
+B 0 410 442 8 Iznimka u radnom vremenu za taj dan mijenja odluku nakon prijedloga za piće.
+B 0 473 502 7 Za jedno noćenje ne vrijedi popust, a gost odbija dodatnu uslugu.
+B 0 601 684 6 Seminar služi stjecanju novih ideja. Radno mjesto objašnjava tko je uputio putnicu, posjet je usputan.
+B 0 615 698 7 Dan polaska navodi se u rasponu putovanja i provjerava u odnosu na početak seminara.
+B 0 628 711 7 Od ukupnog broja noćenja treba odvojiti noćenje kod prijateljice.
+B 0 638 721 7 Stvarni položaj hotela razlikuje se od dviju željenih lokacija.
+B 0 653 736 8 Osobni trošak putnice ovisi o tome tko plaća račun, bez obzira na visoku cijenu.
+B 0 813 880 7 Od polazne ulice i ulice kojom prolaze razlikuje se adresa odredišta.
+B 0 823 890 7 Nakon odbacivanja dviju mogućnosti vodič izrijekom navodi odabrani prijevoz.
+B 0 833 900 7 Današnja ponuda razlikuje se od nekadašnje i od sadržaja u susjedstvu.
+B 0 849 916 7 Preporuka se prepoznaje po naglašenoj pohvali jedne od više dostupnih mogućnosti.
+B 0 864 931 7 Treba razlučiti zatvaranje trgovina, raniji odlazak skupine i kasniju večeru.

@@ -1,0 +1,20 @@
+B 0 90 150 5 Preporuka se temelji na poznavanju filmskoga ukusa sugovornika.
+B 0 101 161 5 Odsutnost roditelja uklanja prepreku posjetu i objašnjava dopuštenje.
+B 0 113 173 5 Već obavljen posao i prepuštanje odluke drugome isključuju obvezu.
+B 0 122 182 5 Ograničenje kruga uzvanika razlog je odgode susreta.
+B 0 133 193 5 Posljedica nedolaska na trening potvrđuje obveznost sudjelovanja.
+B 0 271 307 7 Nakon izgovora prezimena slijedi sricanje koje uklanja dvojbu o zapisu.
+B 0 341 378 7 Treba povezati cijenu po osobi s brojem gostiju i konačnim izborom nakon razgovora o hrani.
+B 0 413 444 8 Odjevni predmet kupljen je drugdje. Književna nagrada i odlazak na blagajnu otkrivaju gdje se sada nalaze.
+B 0 473 499 7 Odgađanje i umor okolnosti su koje prethode izravnom objašnjenju izostanka zadaće.
+B 0 523 557 7 U provjeri zaliha razlikuje se ono što tek treba kupiti od onoga što drugi donose.
+B 0 657 761 7 Predmet nagrade treba odvojiti od informacije o tome tko je glasovao.
+B 0 676 780 6 Sugovornik ističe uzrok ponašanja o kojem ga voditelj pita kao središnju temu svojega rada.
+B 0 697 801 7 Prve naučene akorde treba razlikovati od igre s predmetom i početka formalne poduke.
+B 0 729 833 7 Profesionalni nastup određuje naknada. Raniji nastup u školi bio je besplatan.
+B 0 738 842 8 Redoslijed se izvodi iz preduvjeta za dovršetak albuma prije promidžbe.
+B 0 938 1041 7 Polazište određuje koju od tri slično označene prometnice treba izdvojiti.
+B 0 950 1053 8 Sat zatvaranja za utorak treba umanjiti za propisani razmak do posljednjeg ulaska.
+B 0 966 1069 7 ?Ključ traži susret s instruktorom prije prvog posjeta. Objava uvjetuje korištenje opreme, a procjenu smješta u prvi posjet. Vremenski uvjeti nisu istovjetni.
+B 0 984 1087 7 Pravilo za članove razlikuje se od opće naknade za izradu programa.
+B 0 1008 1111 8 Poziv za javljanje odnosi se na pomoć gostima, dok se zaposleni instruktori samo opisuju.

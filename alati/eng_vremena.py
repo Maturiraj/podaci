@@ -1,5 +1,6 @@
 """Orijentacijski početci odlomaka prema lokalnom ASR-u. Ne mijenja Prosudbe.csv."""
-import csv,hashlib,re,subprocess
+import csv,hashlib,re
+from provjeri_snimke import inspect as inspect_audio
 from collections import Counter
 from functools import cache
 import fitz
@@ -21,7 +22,10 @@ def pages(h):
 
 @cache
 def duration(h):
-    return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',source(h)]))
+    # Provjera otiska ostaje obvezna i pri čitanju spremljenog trajanja.
+    status, seconds = inspect_audio(h)
+    assert status == 'Dekodirano' and float(seconds) > 0, (h, status)
+    return float(seconds)
 
 # Ručno provjerene skenirane stranice ključeva. OCR pogrešno čita dio oznaka.
 SCANS = {
@@ -88,6 +92,9 @@ def key_location(exam, book, key, n):
 
 
 def build():
+    # Vremena ne smiju promijeniti prosudbu prema službenom prijepisu.
+    reviewed = {r['ID']:r for r in rows('rokovi-obradeni/Prosudbe.csv')
+                if r['Sastavnica']=='Slušanje' and r['Ispit'].startswith('ENG-')}
     locations = {r['Ispit']:r for r in rows('analiza/ENG/slusanje/Lokacije.csv')}
     audio = {}
     for r in rows('rokovi-obradeni/Raspored-snimki.csv'):
@@ -151,6 +158,14 @@ def build():
                 key_page = key_location(exam, book, key, n)
             code=('ENG-A-10-' if level=='A' else 'ENG-B-46-')+outcome.zfill(3)
             chapter='ENG-A N1' if level=='A' else 'ENG-B 11'
+            if ident in reviewed:
+                record = reviewed[ident]
+                assert (code, book, key, str(key_page)) == (
+                    record['Ishod'], record['Izvor SHA256'], record['Ključ SHA256'],
+                    record['Stranica ključa']), ident
+                assert note.lstrip('?') == record['Obrazloženje'], ident
+                assert note.startswith('?') == (record['Status']!='Potvrđeno'), ident
+                chapter = record['Poglavlje']
             assert chapter in requirements[code]['Poglavlja'].split(', ')
             result.append([ident,part,start,repeat,'Dvojba' if note.startswith('?') else 'Za preslušavanje',code,chapter,note.lstrip('?'),page,key_page,h,book,key,row['NCVVO']])
         expected = {'ENG-'+l+'-'+period:25 if l=='A' else 20 for l in (only or 'AB')}
