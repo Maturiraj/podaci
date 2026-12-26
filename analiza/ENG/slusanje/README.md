@@ -23,3 +23,9 @@ Sekunde se mjere unutar pojedine numerirane datoteke. Prvi prolaz i ponavljanje 
 Iz korijena podaci pokrenuti `python alati/eng_vremena.py`. Skripta provjerava otiske 16 snimki i četiriju knjižica s ključevima, trajanje, oznake u PDF-u, sastavnice i valjanost oznaka ishoda. Svaki ulaz, [2024-I.txt](2024-I.txt) i [2024-II.txt](2024-II.txt), sadrži razinu, broj datoteke, dva vremena, završni broj ishoda i razlog za provjeru. Upitnik označuje dvojbu. Vrijedi za ovdje pregledani format knjižica i ključeva.
 
 Za lokalnu pripremu radnog prijepisa upotrijebljeni su FFmpeg, faster-whisper 1.2.1, CTranslate2 4.9.5 i Systran/faster-whisper-base.en s provjerom otiska težina. Primjer naredbe je `python alati/eng_lokalni_govor.py /put/do/modela ENG-A-2024-I ENG-B-2024-I --dijelovi 2 4 6 8`. Predmemorija je u lokalnoj arhivi izvornika. Ne učitavati snimke, ključeve ili prijepise u javni repozitorij.
+
+## Neovisna provjera vremenskih oznaka
+
+Nakon stvaranja tablice vremena pokrenuti `OPENBLAS_NUM_THREADS=1 python alati/eng_ponavljanje.py` uz SciPy, NumPy i FFmpeg. [Mjerenja](Ponavljanja.csv) uspoređuju do 12 sekundi izvornoga zvuka na 4 kHz s okolinom predloženog ponavljanja (±8 sekundi). Traži se najveća normalizirana korelacija. Radni kriterij je najmanje 0,65 uz odstupanje najviše četiri sekunde. To je provjera ponavljanja istog zvuka. Ne dokazuje da je odabran pravi dio pitanja niti da je ishod ispravan.
+
+Za 2024. prošlo je 87 od 90 parova. Za višu razinu prvog roka (9 i 13) te osnovnu razinu drugog roka (13) ostaviti ručnu provjeru zbog slabije korelacije. Iznimke u zvuku i sadržajne dvojbe iz tablice vremena vode se odvojeno.

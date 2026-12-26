@@ -125,68 +125,78 @@ LAT-A,LAT-A-10-009,"LATA-15, LATA-16",LATA-14,"Vremenske, pogodbene i odnosne re
 LAT-A,LAT-A-10-009,"LATA-15, LATA-16",LATA-14,"Vremenske, pogodbene i odnosne rečenice",Uputa skupine,132,LAT-A-2012-I-35,Uz analizu proze i stiha u 15 i 16 posebno uvježbati vrste zavisnih rečenica u 13 i 14. Odabir ovisi o vrsti rečenice.
 LAT-B,LAT-B-33-007,"LATB-02, LATB-03, LATB-04, LATB-05, LATB-06, LATB-07, LATB-08",LATB-12,Prepoznavanje konstrukcija,Tematski prijedlog,1,LAT-B-2025-I-45,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 MAG,MAG-15-006,MAG-18,MAG-17,Plan interpretacije,Veza na sastavnicu,13,MAG-2010-I-E,"U 17 isplanirati više gledišta, zatim u 18 obrazložiti i povezati zaključke."
-PIG,PIG-09-002,PIG-01,PIG-02,"Država, suverenitet i ustav",Potvrđeno,3,PIG-2016-II-P32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-002,PIG-01,PIG-02,"Država, suverenitet i ustav",Djelomična veza,1,PIG-2012-I-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-002,PIG-01,PIG-02,"Država, suverenitet i ustav",Potvrđeno,7,PIG-2010-I-P55,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-002,PIG-01,PIG-03,Demokratski i nedemokratski sustavi,Potvrđeno,1,PIG-2018-I-P32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-002,PIG-01,PIG-05,Izbori i izborni sustavi,Djelomična veza,1,PIG-2012-I-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-002,PIG-01,PIG-08,Europske institucije i međunarodni odnosi,Potvrđeno,1,PIG-2017-I-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-002,PIG-01,PIG-18,Građansko sudjelovanje i udruge,Potvrđeno,1,PIG-2016-I-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-002,PIG-01,PIG-20,Politička kultura i odgovornost vlasti,Potvrđeno,2,PIG-2016-I-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-003,PIG-04,PIG-01,"Politika, moć i legitimnost",Potvrđeno,1,PIG-2019-I-P32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-003,PIG-04,PIG-02,"Država, suverenitet i ustav",Potvrđeno,1,PIG-2019-I-P32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-003,PIG-04,PIG-01,"Politika, moć i legitimnost",Potvrđeno,3,PIG-2010-I-P44,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-003,PIG-04,PIG-02,"Država, suverenitet i ustav",Potvrđeno,4,PIG-2010-I-P44,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-009,PIG-06,PIG-05,Izbori i izborni sustavi,Potvrđeno,2,PIG-2017-I-P44,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-009,PIG-06,PIG-08,Europske institucije i međunarodni odnosi,Djelomična veza,1,PIG-2018-I-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-009,PIG-06,PIG-08,Europske institucije i međunarodni odnosi,Potvrđeno,3,PIG-2017-I-P44,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-010,PIG-06,PIG-08,Europske institucije i međunarodni odnosi,Potvrđeno,1,PIG-2017-I-P8,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-011,PIG-06,PIG-01,"Politika, moć i legitimnost",Djelomična veza,1,PIG-2018-I-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-011,PIG-06,PIG-01,"Politika, moć i legitimnost",Potvrđeno,9,PIG-2012-II-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-011,PIG-06,PIG-01,"Politika, moć i legitimnost",Potvrđeno,20,PIG-2010-I-P42,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-011,PIG-06,PIG-03,Demokratski i nedemokratski sustavi,Potvrđeno,1,PIG-2011-II-P41,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-011,PIG-06,PIG-16,"Prava, slobode i odgovornosti",Djelomična veza,1,PIG-2018-I-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-011,PIG-06,PIG-16,"Prava, slobode i odgovornosti",Potvrđeno,2,PIG-2012-II-P26,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-011,PIG-06,PIG-16,"Prava, slobode i odgovornosti",Potvrđeno,8,PIG-2010-I-P42,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-011,PIG-06,PIG-18,Građansko sudjelovanje i udruge,Potvrđeno,1,PIG-2011-I-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-012,PIG-07,PIG-02,"Država, suverenitet i ustav",Potvrđeno,1,PIG-2016-II-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-012,PIG-07,PIG-03,Demokratski i nedemokratski sustavi,Potvrđeno,3,PIG-2017-II-P35,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-012,PIG-07,PIG-03,Demokratski i nedemokratski sustavi,Potvrđeno,4,PIG-2010-II-P59,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-012,PIG-07,PIG-04,"Ideologije, stranke i politički pluralizam",Potvrđeno,1,PIG-2018-II-P37,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-012,PIG-07,PIG-05,Izbori i izborni sustavi,Djelomična veza,3,PIG-2012-II-P30,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-012,PIG-07,PIG-05,Izbori i izborni sustavi,Potvrđeno,9,PIG-2016-II-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-012,PIG-07,PIG-06,Dioba vlasti u Hrvatskoj,Potvrđeno,1,PIG-2019-II-P47,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-012,PIG-07,PIG-05,Izbori i izborni sustavi,Djelomična veza,4,PIG-2010-I-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-012,PIG-07,PIG-05,Izbori i izborni sustavi,Potvrđeno,13,PIG-2010-II-P59,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-012,PIG-07,PIG-06,Dioba vlasti u Hrvatskoj,Potvrđeno,2,PIG-2011-I-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-012,PIG-07,PIG-18,Građansko sudjelovanje i udruge,Potvrđeno,1,PIG-2011-II-P44,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-012,PIG-07,PIG-19,Mediji i javno mnijenje,Potvrđeno,1,PIG-2018-II-P34,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-013,PIG-02,PIG-05,Izbori i izborni sustavi,Djelomična veza,15,PIG-2012-II-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-013,PIG-02,PIG-05,Izbori i izborni sustavi,Potvrđeno,22,PIG-2016-I-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-013,PIG-02,PIG-06,Dioba vlasti u Hrvatskoj,Potvrđeno,4,PIG-2016-I-P30,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-013,PIG-02,PIG-05,Izbori i izborni sustavi,Djelomična veza,21,PIG-2010-I-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-013,PIG-02,PIG-05,Izbori i izborni sustavi,Potvrđeno,33,PIG-2010-II-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-013,PIG-02,PIG-06,Dioba vlasti u Hrvatskoj,Djelomična veza,1,PIG-2012-I-P30,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-013,PIG-02,PIG-06,Dioba vlasti u Hrvatskoj,Potvrđeno,8,PIG-2010-II-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-013,PIG-02,PIG-07,Lokalna i područna samouprava,Potvrđeno,4,PIG-2016-I-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-013,PIG-02,PIG-08,Europske institucije i međunarodni odnosi,Djelomična veza,5,PIG-2016-I-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-013,PIG-02,PIG-08,Europske institucije i međunarodni odnosi,Potvrđeno,7,PIG-2016-I-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-013,PIG-02,PIG-16,"Prava, slobode i odgovornosti",Djelomična veza,2,PIG-2016-I-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-013,PIG-02,PIG-16,"Prava, slobode i odgovornosti",Potvrđeno,2,PIG-2017-I-P34,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-013,PIG-02,PIG-16,"Prava, slobode i odgovornosti",Djelomična veza,3,PIG-2010-II-P8,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-013,PIG-02,PIG-16,"Prava, slobode i odgovornosti",Potvrđeno,3,PIG-2011-II-P18,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-013,PIG-02,PIG-17,"Jednakost, diskriminacija i manjine",Djelomična veza,2,PIG-2016-II-P31,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-09-013,PIG-02,PIG-18,Građansko sudjelovanje i udruge,Potvrđeno,2,PIG-2016-I-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-013,PIG-02,PIG-18,Građansko sudjelovanje i udruge,Potvrđeno,3,PIG-2012-I-P45,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-013,PIG-02,PIG-19,Mediji i javno mnijenje,Djelomična veza,2,PIG-2018-I-P36,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-014,PIG-16,PIG-02,"Država, suverenitet i ustav",Potvrđeno,1,PIG-2010-I-P30,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-09-014,PIG-16,PIG-06,Dioba vlasti u Hrvatskoj,Potvrđeno,1,PIG-2010-I-P30,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-003,PIG-10,PIG-09,"Oskudnost, izbor i oportunitetni trošak",Djelomična veza,1,PIG-2019-II-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-003,PIG-10,PIG-09,"Oskudnost, izbor i oportunitetni trošak",Potvrđeno,22,PIG-2012-II-P19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-003,PIG-10,PIG-11,Poduzetništvo i oblici konkurencije,Potvrđeno,8,PIG-2012-II-P35,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-003,PIG-10,PIG-12,"Rad, dohodak i nezaposlenost",Potvrđeno,2,PIG-2017-I-P49,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-003,PIG-10,PIG-09,"Oskudnost, izbor i oportunitetni trošak",Potvrđeno,33,PIG-2010-I-P36,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-003,PIG-10,PIG-11,Poduzetništvo i oblici konkurencije,Potvrđeno,13,PIG-2010-I-P36,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-003,PIG-10,PIG-12,"Rad, dohodak i nezaposlenost",Potvrđeno,3,PIG-2011-II-P60,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-003,PIG-10,PIG-13,"Novac, banke i inflacija",Potvrđeno,2,PIG-2019-II-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-003,PIG-10,PIG-14,Proračun i porezi,Potvrđeno,2,PIG-2017-II-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-003,PIG-10,PIG-15,"BDP, rast i međunarodna razmjena",Potvrđeno,5,PIG-2016-I-P36,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-003,PIG-10,PIG-14,Proračun i porezi,Potvrđeno,3,PIG-2010-II-P19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-003,PIG-10,PIG-15,"BDP, rast i međunarodna razmjena",Potvrđeno,6,PIG-2012-I-P55,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-003,PIG-10,PIG-22,Solidarnost i održivi razvoj,Potvrđeno,1,PIG-2018-I-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-004,PIG-09,PIG-10,"Tržište, ponuda i potražnja",Potvrđeno,1,PIG-2017-I-P21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-004,PIG-09,PIG-14,Proračun i porezi,Potvrđeno,1,PIG-2017-I-P21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-005,PIG-09,PIG-11,Poduzetništvo i oblici konkurencije,Djelomična veza,4,PIG-2012-II-P40,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-005,PIG-09,PIG-11,Poduzetništvo i oblici konkurencije,Potvrđeno,10,PIG-2012-II-P38,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-004,PIG-09,PIG-10,"Tržište, ponuda i potražnja",Potvrđeno,2,PIG-2010-I-P33,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-004,PIG-09,PIG-14,Proračun i porezi,Potvrđeno,2,PIG-2010-I-P33,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-005,PIG-09,PIG-11,Poduzetništvo i oblici konkurencije,Djelomična veza,5,PIG-2012-I-P22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-005,PIG-09,PIG-11,Poduzetništvo i oblici konkurencije,Potvrđeno,16,PIG-2010-I-P18,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-005,PIG-09,PIG-13,"Novac, banke i inflacija",Djelomična veza,1,PIG-2018-II-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-005,PIG-09,PIG-13,"Novac, banke i inflacija",Potvrđeno,3,PIG-2016-II-P38,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-005,PIG-09,PIG-15,"BDP, rast i međunarodna razmjena",Djelomična veza,2,PIG-2012-II-P40,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-005,PIG-09,PIG-13,"Novac, banke i inflacija",Potvrđeno,5,PIG-2010-I-P18,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-005,PIG-09,PIG-15,"BDP, rast i međunarodna razmjena",Djelomična veza,3,PIG-2012-I-P22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-005,PIG-09,PIG-23,"Aktualni propisi, izvori i probni ispit",Djelomična veza,1,PIG-2016-I-P22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-005,PIG-09,PIG-23,"Aktualni propisi, izvori i probni ispit",Potvrđeno,6,PIG-2012-II-P38,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-005,PIG-09,PIG-23,"Aktualni propisi, izvori i probni ispit",Potvrđeno,9,PIG-2010-II-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-008,PIG-11,PIG-09,"Oskudnost, izbor i oportunitetni trošak",Potvrđeno,1,PIG-2017-I-P49,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-008,PIG-11,PIG-12,"Rad, dohodak i nezaposlenost",Potvrđeno,1,PIG-2017-I-P49,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-009,PIG-14,PIG-07,Lokalna i područna samouprava,Potvrđeno,1,PIG-2019-II-P56,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-009,PIG-14,PIG-13,"Novac, banke i inflacija",Potvrđeno,1,PIG-2019-II-P56,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-013,PIG-15,PIG-08,Europske institucije i međunarodni odnosi,Djelomična veza,3,PIG-2016-I-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-013,PIG-15,PIG-08,Europske institucije i međunarodni odnosi,Djelomična veza,4,PIG-2011-II-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-013,PIG-15,PIG-08,Europske institucije i međunarodni odnosi,Potvrđeno,2,PIG-2016-II-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-10-013,PIG-15,PIG-13,"Novac, banke i inflacija",Djelomična veza,2,PIG-2016-I-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-10-013,PIG-15,PIG-13,"Novac, banke i inflacija",Djelomična veza,3,PIG-2011-II-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-013,PIG-15,PIG-13,"Novac, banke i inflacija",Potvrđeno,2,PIG-2016-II-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-10-013,PIG-15,PIG-14,Proračun i porezi,Djelomična veza,1,PIG-2016-II-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-11-002,PIG-21,PIG-12,"Rad, dohodak i nezaposlenost",Potvrđeno,7,PIG-2016-II-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-11-002,PIG-21,PIG-09,"Oskudnost, izbor i oportunitetni trošak",Potvrđeno,1,PIG-2011-II-P60,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-11-002,PIG-21,PIG-12,"Rad, dohodak i nezaposlenost",Potvrđeno,10,PIG-2010-I-P35,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-11-002,PIG-21,PIG-14,Proračun i porezi,Potvrđeno,1,PIG-2018-I-P51,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-11-002,PIG-21,PIG-16,"Prava, slobode i odgovornosti",Potvrđeno,4,PIG-2016-II-P36,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-11-002,PIG-21,PIG-15,"BDP, rast i međunarodna razmjena",Potvrđeno,1,PIG-2010-I-P35,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-11-002,PIG-21,PIG-16,"Prava, slobode i odgovornosti",Potvrđeno,5,PIG-2010-II-P46,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-11-002,PIG-21,PIG-18,Građansko sudjelovanje i udruge,Potvrđeno,1,PIG-2017-II-P33,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-11-002,PIG-21,PIG-23,"Aktualni propisi, izvori i probni ispit",Potvrđeno,1,PIG-2016-II-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-11-007,PIG-16,PIG-02,"Država, suverenitet i ustav",Potvrđeno,1,PIG-2016-I-P31,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
@@ -194,30 +204,36 @@ PIG,PIG-11-007,PIG-16,PIG-05,Izbori i izborni sustavi,Djelomična veza,2,PIG-201
 PIG,PIG-11-007,PIG-16,PIG-06,Dioba vlasti u Hrvatskoj,Djelomična veza,1,PIG-2016-II-P53,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-11-007,PIG-16,PIG-08,Europske institucije i međunarodni odnosi,Potvrđeno,1,PIG-2016-I-P31,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-11-007,PIG-16,PIG-17,"Jednakost, diskriminacija i manjine",Djelomična veza,3,PIG-2016-II-P31,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-11-011,PIG-18,PIG-02,"Država, suverenitet i ustav",Djelomična veza,1,PIG-2011-I-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-11-011,PIG-18,PIG-05,Izbori i izborni sustavi,Potvrđeno,2,PIG-2016-I-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-11-011,PIG-18,PIG-06,Dioba vlasti u Hrvatskoj,Djelomična veza,1,PIG-2011-I-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-11-011,PIG-18,PIG-07,Lokalna i područna samouprava,Potvrđeno,2,PIG-2016-I-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-11-011,PIG-18,PIG-08,Europske institucije i međunarodni odnosi,Potvrđeno,2,PIG-2016-I-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-002,PIG-06,PIG-02,"Država, suverenitet i ustav",Potvrđeno,1,PIG-2019-II-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-002,PIG-06,PIG-16,"Prava, slobode i odgovornosti",Potvrđeno,1,PIG-2019-II-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-002,PIG-06,PIG-02,"Država, suverenitet i ustav",Potvrđeno,3,PIG-2011-I-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-002,PIG-06,PIG-03,Demokratski i nedemokratski sustavi,Potvrđeno,1,PIG-2012-I-P17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-002,PIG-06,PIG-16,"Prava, slobode i odgovornosti",Potvrđeno,2,PIG-2011-I-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-12-003,PIG-07,PIG-02,"Država, suverenitet i ustav",Djelomična veza,1,PIG-2012-II-P47,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-003,PIG-07,PIG-02,"Država, suverenitet i ustav",Potvrđeno,3,PIG-2012-II-P52,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-003,PIG-07,PIG-04,"Ideologije, stranke i politički pluralizam",Potvrđeno,4,PIG-2016-I-P43,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-003,PIG-07,PIG-05,Izbori i izborni sustavi,Potvrđeno,2,PIG-2016-II-P48,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-003,PIG-07,PIG-06,Dioba vlasti u Hrvatskoj,Djelomična veza,6,PIG-2012-II-P17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-003,PIG-07,PIG-06,Dioba vlasti u Hrvatskoj,Potvrđeno,69,PIG-2012-II-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-003,PIG-07,PIG-08,Europske institucije i međunarodni odnosi,Djelomična veza,1,PIG-2012-II-P47,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-003,PIG-07,PIG-02,"Država, suverenitet i ustav",Potvrđeno,4,PIG-2010-II-P47,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-003,PIG-07,PIG-04,"Ideologije, stranke i politički pluralizam",Potvrđeno,6,PIG-2010-I-P48,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-003,PIG-07,PIG-05,Izbori i izborni sustavi,Potvrđeno,4,PIG-2011-I-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-003,PIG-07,PIG-06,Dioba vlasti u Hrvatskoj,Djelomična veza,8,PIG-2010-I-P32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-003,PIG-07,PIG-06,Dioba vlasti u Hrvatskoj,Potvrđeno,101,PIG-2010-I-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-003,PIG-07,PIG-08,Europske institucije i međunarodni odnosi,Djelomična veza,2,PIG-2010-I-P32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-12-003,PIG-07,PIG-08,Europske institucije i međunarodni odnosi,Potvrđeno,8,PIG-2016-I-P49,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-12-003,PIG-07,PIG-11,Poduzetništvo i oblici konkurencije,Potvrđeno,1,PIG-2016-I-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-12-003,PIG-07,PIG-13,"Novac, banke i inflacija",Potvrđeno,1,PIG-2019-II-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-12-003,PIG-07,PIG-14,Proračun i porezi,Potvrđeno,4,PIG-2012-II-P50,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-12-003,PIG-07,PIG-16,"Prava, slobode i odgovornosti",Djelomična veza,2,PIG-2017-II-P43,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-003,PIG-07,PIG-16,"Prava, slobode i odgovornosti",Potvrđeno,16,PIG-2012-II-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-003,PIG-07,PIG-16,"Prava, slobode i odgovornosti",Potvrđeno,25,PIG-2010-I-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-12-003,PIG-07,PIG-22,Solidarnost i održivi razvoj,Djelomična veza,1,PIG-2016-I-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-005,PIG-06,PIG-02,"Država, suverenitet i ustav",Potvrđeno,1,PIG-2012-I-P46,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-005,PIG-06,PIG-18,Građansko sudjelovanje i udruge,Potvrđeno,1,PIG-2012-I-P46,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-12-008,PIG-02,PIG-08,Europske institucije i međunarodni odnosi,Djelomična veza,1,PIG-2018-I-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-009,PIG-15,PIG-02,"Država, suverenitet i ustav",Djelomična veza,2,PIG-2018-I-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-009,PIG-15,PIG-02,"Država, suverenitet i ustav",Potvrđeno,2,PIG-2012-II-P53,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-009,PIG-15,PIG-06,Dioba vlasti u Hrvatskoj,Djelomična veza,2,PIG-2018-I-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-009,PIG-15,PIG-02,"Država, suverenitet i ustav",Djelomična veza,3,PIG-2012-I-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-009,PIG-15,PIG-02,"Država, suverenitet i ustav",Potvrđeno,4,PIG-2010-I-P47,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-009,PIG-15,PIG-04,"Ideologije, stranke i politički pluralizam",Potvrđeno,1,PIG-2010-II-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-009,PIG-15,PIG-06,Dioba vlasti u Hrvatskoj,Djelomična veza,3,PIG-2012-I-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-12-009,PIG-15,PIG-06,Dioba vlasti u Hrvatskoj,Potvrđeno,1,PIG-2012-II-P53,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-PIG,PIG-12-009,PIG-15,PIG-08,Europske institucije i međunarodni odnosi,Potvrđeno,1,PIG-2016-I-P40,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+PIG,PIG-12-009,PIG-15,PIG-08,Europske institucije i međunarodni odnosi,Potvrđeno,2,PIG-2010-I-P47,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 POV,POV-21-010,"POV-23, POV-24, POV-25, POV-26, POV-27, POV-28, POV-29, POV-30",POV-02,"Autor, perspektiva i pouzdanost izvora",Potvrđeno,1,POV-2024-I-P27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 POV,POV-21-010,"POV-23, POV-24, POV-25, POV-26, POV-27, POV-28, POV-29, POV-30",POV-22,Imperijalizam i Prvi svjetski rat,Potvrđeno,1,POV-2024-I-P27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
