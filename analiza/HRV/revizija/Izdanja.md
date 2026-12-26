@@ -194,3 +194,24 @@ U lokalnom sastavu Hrvatskog s tim izmjenama, H18, ispravcima H27 i vježbama #3
 U H24 su nepotvrđeni književni navodi zamijenjeni izvornim nastavnim primjerima. Za prepoznavanje se uspoređuje više obilježja. [Štokavsko narječje](https://www.enciklopedija.hr/clanak/stokavsko-narjecje) dijeli zamjeničku riječ što ili šta s dijelom drugih govora. [Čakavsko narječje](https://www.enciklopedija.hr/clanak/cakavsko-narjecje) ima posebne oblike pomoćnoga glagola u kondicionalu, a u [kajkavskome](https://www.enciklopedija.hr/clanak/kajkavsko-narjecje) buduća radnja može se izraziti oblikom bum i glagolskim pridjevom radnim. Navedeni su primjeri za učenje, bez određivanja mjesta podrijetla pojedinoga govornika.
 
 U H21 usporediti redoviti poredak i inverziju te ograničavajuću i dopunsku ulogu atributne surečenice prema [Hrvatskom pravopisu](https://pravopis.hr/pravilo/zarez/60/). Pravopis je naveden u [katalogu, str. 6 PDF-a](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=6).
+
+## Sadržaj vježbi pisanja
+
+- [#49 · H27](https://github.com/Maturiraj/skripte/pull/49) na `09c8fe7` obrađuje [40 pitanja o eseju](H27-kviz.md). Nema obveznog rasporeda razrade u četiri odlomka ni brojčanoga praga za ponavljanje iste riječi. Obrazloženja razdvajaju kvalitetu argumentacije, organizaciju i rječnik.
+- [#50 · H28](https://github.com/Maturiraj/skripte/pull/50) na `bccc91c` obrađuje [40 pitanja o sažetku](H28-kviz.md). Od 80 minuta za sažetak lekcija predlaže 10 za čitanje. To je prijedlog raspodjele vremena. Učenik prenosi autorov stav i pazi na logički slijed, bez dodavanja vlastita komentara.
+- Samostalno je za svaki prijedlog prošlo 120 testova i provjera ispitnih ključeva. U lokalnom sastavu s #42 i #48 provjereno je po 50 odgovora za H27 i H28 na svakoj širini (375 i 1280 px). U svaki je broj uključeno deset pitanja iz mješovitoga kviza. U oba je poglavlja za promjenu položaja točnog odgovora potreban i #48.
+
+## Zbirke pitanja i sastav modula
+
+| PR | Što provjeriti | Dokaz |
+|---|---|---|
+| [#51](https://github.com/Maturiraj/skripte/pull/51) a58f80b | Preporučeni zapis, značenje, glasovi, pravopisni znakovi i kratice | [H25, pet skupina i izvori](H25-kviz.md) |
+| [#52](https://github.com/Maturiraj/skripte/pull/52) fc9647c | 95 pitanja, upravni govor, približna vrijednost, rasponi i lektorska vježba | [Nalazi H26](H26-kviz.md). Nakon spajanja u probnoj kopiji s #48 stari test izdvajao je samo tekst jedne varijable te nije vidio uvezenu funkciju. Sada učitava poglavlje i provjerava i primjere u lekciji. |
+| [#53](https://github.com/Maturiraj/skripte/pull/53) f0f9bed | Prije promjene prva opcija davala je 10/10 u dijagnostici H11 i 20/20 u kvizu. Zajednički je prikaz unaprijed odbacivao pitanja 21–30. Sada se uzorak ograničava nakon miješanja i čuva se izvorni poredak za kartice. | [Kontrolirana promjena mjesta odgovora](../../../alati/hrv_odabir.cjs) u H11, H27 i H28 na 375 i 1280 px. Ograničenja pristupa i sigurnosni popis ostali su isti. |
+| [#54](https://github.com/Maturiraj/skripte/pull/54) 225ed81 | [Deset sadržajnih nalaza u 125 pitanja](H01-H05-kviz.md) | 134 testa modula s novim provjerama odgovora i obrazloženja. |
+
+[Alat za sastavljanje](../../../alati/hrv_sastav.py) učitava pojedinačne revizije iz lokalnog repozitorija skripti. Drugi argument je nova mapa za izlaz koja sadržava samo izmijenjene datoteke. Uz opciju `--provjeri` uspoređuje svaku od tih datoteka s postojećom kopijom sastavljene aplikacije. U ranijoj užoj provjeri H12–H16 bili su na osnovnoj verziji. Nakon uključivanja #37 i #38 te #45–54, u sastavu 22 prijedloga prošla su 203 testa u 24 datoteke. Izolirano okružje Happy DOM prijavilo je upozorenja o asinkronim zahtjevima nakon zatvaranja prozora. Provjere u Chromiumu vode se zasebno.
+
+[Statički pregled](../../../alati/hrv_kvizovi.cjs) prima put do sastavljene aplikacije. U [56 nizova](Kvizovi.csv) u H01–H28 utvrđena su 1143 zapisa, uključujući dijagnostiku. Svi imaju valjan indeks odgovora. Broj prvih opcija odnosi se na izvorni zapis prije miješanja. U 90 zapisa nema zasebnoga objašnjenja u poljima `exp` ili `e`. Treba provjeriti što učenik vidi nakon odgovora i dopuniti obrazloženja. Oznaka interpunkcije može se odnositi na oznaku rednoga broja ili godinu ispred upitnika. To je poziv na pregled, bez automatskog ispravljanja. Ovaj pregled ne potvrđuje točnost sadržaja svih pitanja niti pokriće svih ishoda.
+
+[Kontrola H12–H16](H12-H16-kviz.md) uspoređuje stari kviz sa stvarnim granama #37 i #38. U svih 14 redaka obuhvaćenih prvotnim nalazima već su uneseni ispravci. U sastavljenoj kopiji ponovljene su provjere kartica H12–H15, čitanja i kopiranja zapisa, 48 kartica u H16 te analizatora ulomka na objema širinama. Na isti se način ponovno provjerila promjena redoslijeda u H11, H27 i H28.
