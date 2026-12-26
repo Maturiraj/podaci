@@ -1,0 +1,46 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2024-I-P1;6;6;INF-09-001;INF-01;Povezuje grafičku obradu s ulogom odgovarajuće računalne komponente.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P2;6;6;INF-09-001;INF-01;Razlikuje sastavne dijelove središnjeg procesora od ostalih dijelova računala.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P3;6;6;INF-09-001;INF-01;Prepoznaje sklop koji omogućuje komunikaciju između komponenata.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P4;6;6;INF-09-001;INF-01;Objašnjava zašto podaci u hlapljivoj radnoj memoriji ne ostaju dostupni nakon prekida napajanja.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P5;7;7;INF-09-001;INF-01;Tumači frekvenciju osvježavanja zaslona kao mjeru ponašanja izlaznoga uređaja.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P6;7;7;INF-09-002;INF-03;Povezuje datotečni nastavak dokumenta s programom za njegovu obradu.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P7;7;7;INF-09-004;INF-05;Zapisuje negativan broj u dvojnom komplementu i broji nule u registru zadane širine.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P8;7;7;INF-09-005;INF-06;Određuje koji je izraz lažan pri svim vrijednostima logičkih varijabli.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P9;8;8;INF-09-005;INF-06;Preoblikuje uvjete i alternative za putovanje na utakmicu u izraz s logičkim operatorima.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P10;8;8;INF-09-007;INF-09;Prepoznaje zagrade potrebne za točan programski zapis razlomaka u formuli.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P11;9;9;INF-09-008;INF-12;Prati uvjet izlaska iz petlje koji se ne ostvaruje u Pythonu. U prikazanoj C inačici neograničenu izvedbu prekida problem prekoračenja raspona predznačenog cijelog broja.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Otvoreno
+INF-2024-I-P12;9;9;INF-09-008;INF-11;Dopunjuje brojačku petlju odgovarajućim rasponom i korakom prema zadanom nizu.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P13;10;10;INF-09-008;INF-12;Bira ulaz za koji uvjet vrijedi samo prije prve iteracije.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P14;10;11;INF-09-008;INF-10;Prati grananje prema zadanoj parnosti i usporedbama znamenaka te primjenjuje odgovarajuće pravilo za svaku granu.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P15;12;12;INF-09-008;INF-13;Utvrđuje niz vrijednosti koje varijabla poprima u ugniježđenim petljama.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P16;13;13;INF-09-013;INF-22;Procjenjuje rizik od instalacije zlonamjernoga softvera među ponuđenim korisničkim postupcima.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P17;13;13;INF-09-009;INF-18;Tumači prikaz skrivene oznake u Wordu razlikovanjem novog odlomka i prijeloma retka.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P18;14;15;INF-09-009;INF-18;Uspoređuje vrijednosti u tablici s ponuđenim grafikonima i prepoznaje koji ih prikazuje.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P19;16;16;INF-09-004;INF-05;Određuje broj fotografija koji stane u mapu tako da usporedi njihov kapacitet i veličinu pojedinačne datoteke.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P20;16;16;INF-09-005;INF-06;Računa vrijednost složenoga logičkog izraza za sve retke u tablici istinitosti.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P21;17;17;INF-09-004;INF-05;Iz širine proširenoga ASCII koda određuje broj različitih mogućih znakova.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P22;17;17;INF-09-008;INF-10;Prati aritmetičku promjenu vrijednosti prije provjere uvjeta za ispis.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P23;18;18;INF-09-008;INF-12;Prati promjene varijabli i određuje završnu vrijednost nakon uvjetne petlje.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P24;18;18;INF-09-010;INF-20;Djelomično. Povezuje količinu prometa po jedinici vremena s ograničenjem internetske pretplate.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P25;19;19;INF-09-012;INF-21;Djelomično. Prepoznaje uvjete licence koji odgovaraju načinu na koji autor dopušta uporabu i dijeljenje sadržaja.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P26.1;19;19;INF-09-004;INF-05;Iz veličine stranice i širine kodiranja izvodi broj znakova po stranici.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P26.2;19;19;INF-09-004;INF-05;Preračunava odnos veličine knjige i kodiranoga teksta na pojedinoj stranici.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
+INF-2024-I-P27.1;20;20;INF-09-004;INF-04;Primjenjuje binarno zbrajanje i prijenos viška u susjedno mjesto.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P27.2;20;20;INF-09-004;INF-05;Čita predznačenu vrijednost 8-bitovnoga zapisa u dvojnom komplementu.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P28.1;20;20;INF-09-004;INF-04;Pretvara zadani heksadekadski zapis u binarni prema skupinama bitova.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P28.2;20;20;INF-09-004;INF-04;Pronalazi sljedbenika u heksadekadskom sustavu uz prijenos na više mjesto.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P29.1;21;21;INF-09-007;INF-09;Računa završnu vrijednost prve tražene varijable iz aritmetičkih izraza i pridruživanja.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P29.2;21;21;INF-09-007;INF-09;Određuje vrijednost druge varijable uz prethodne promjene operanada.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P30.1;22;22;INF-09-008;INF-11;Prati promjenu prve varijable kroz zadani broj iteracija.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P30.2;22;22;INF-09-008;INF-11;Prati završnu vrijednost druge varijable iste brojačke petlje.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P31.1;23;23;INF-09-008;INF-12;Utvrđuje vrijednost ulazne varijable pri izlasku iz uvjetne petlje.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P31.2;23;23;INF-09-008;INF-13;Prati akumuliranje vrijednosti kroz uvjete unutar petlje.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P32.1;24;24;INF-09-008;INF-15;Određuje završno stanje brojača prema parnosti zadanih ulaza.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P32.2;24;24;INF-09-008;INF-15;Određuje zbroj odabranih ulaza praćenjem uvjetnoga akumulatora.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P33.1;25;25;INF-09-008;INF-12;Prati promjene prve varijable i uvjet koji zaustavlja petlju.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P33.2;25;25;INF-09-008;INF-15;Prati povećavanje brojača do izlaska iz petlje.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P34.1;26;27;INF-09-008;INF-14;Djelomično. Iz rasporeda kružnica izvodi kut zakreta potreban za planiranje poziva modula za crtanje.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P34.2;26;27;INF-09-008;INF-14;Piše program koji pozivima zadanih funkcija smješta kružnice prema crtežu.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;2;Potvrđeno
+INF-2024-I-P35;28;28;INF-09-008;INF-15;Piše program koji zbraja unesene brojeve do zadanoga praga, broji unose i računa razliku prema pragu.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;3;Potvrđeno
+INF-2024-I-P36;29;29;INF-09-008;INF-15;Piše program koji računa prosječan broj minuta u vrtu i broji dane s trajanjem iznad praga.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;3;Potvrđeno

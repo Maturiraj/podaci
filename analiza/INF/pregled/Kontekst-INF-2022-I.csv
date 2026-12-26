@@ -1,0 +1,37 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2022-I-P1;4;4;INF-09-001;INF-01;Razlikuje glavne funkcionalne dijelove središnjeg procesora.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P2;4;4;INF-09-004;INF-05;Povezuje digitalni prikaz boje zaslonskog piksela s komponentama modela boja.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P3;4;4;INF-09-001;INF-01;Prepoznaje ulogu operacijskoga sustava pri upravljanju resursima računala.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P4;5;5;INF-09-002;INF-03;Čita stablo mapa i određuje potpunu putanju do zadane datoteke.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P5;5;5;INF-09-002;INF-03;Prepoznaje nastavak koji označuje zvučnu datoteku.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P6;5;5;INF-09-004;INF-04;Pretvara dekadske oktete adrese u binarni zapis zadane širine.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P7;6;6;INF-09-004;INF-05;Pretvara heksadekadske komponente RGB boje u dekadske vrijednosti radi prijenosa iste boje u drugi alat.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P8;6;6;INF-09-004;INF-05;Određuje donju granicu brojeva predstavljivih dvojnom komplementom zadane širine.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P9;7;7;INF-09-005;INF-06;Prevodi uvjete prijava, dostupnosti konja i broja sponzora u složeni logički izraz.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P10;7;7;INF-09-007;INF-09;Prepoznaje programski zapis formule prema prioritetu operatora i položaju zagrada.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P11;8;8;INF-09-007;INF-09;Prati aritmetičke izraze i cjelobrojne operacije kako bi odredio ispis.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P12;8;9;INF-09-008;INF-11;Uspoređuje petlje za zbrajanje pravih djelitelja prema broju potrebnih iteracija.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P13;10;11;INF-09-008;INF-13;Bira algoritam koji izdvaja znamenke i zbraja samo neparne.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P14;11;11;INF-09-008;INF-12;Dopunjuje petlju koja uzastopnim dijeljenjem gradi binarni zapis.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P15;12;12;INF-09-008;INF-12;Utvrđuje da zadani ulaz ne dovodi do izlaska iz Pythonove petlje. U C inačici ključ ne uzima u obzir prekoračenje raspona predznačenog cijelog broja.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Otvoreno
+INF-2022-I-P16;12;13;INF-09-009;INF-18;Povezuje tablične vrijednosti gustoće s grafičkim prikazom.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P17;13;13;INF-09-009;INF-18;Određuje opseg primjene naredbe za promjenu proreda u odlomku.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P18;14;14;INF-09-012;INF-21;Djelomično. Povezuje dopuštenja za korištenje objavljenoga videa s oznakama licence.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P19;15;15;INF-09-003;INF-03;Primjenjuje pravilo sažimanja uzastopnih ponavljanja znakova i prati veličinu nastalog niza.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P20;15;15;INF-09-005;INF-06;Iz tablice ulaza određuje koliko je kombinacija za koje složeni izraz vrijedi.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P21;16;16;INF-09-005;INF-06;Popunjava tablicu istinitosti izračunavanjem izlaza za sve kombinacije ulaznih varijabli.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P22;16;16;INF-09-008;INF-12;Prati promjene varijable do ispunjenja uvjeta izlaska iz petlje.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P23;17;17;INF-09-008;INF-13;Prati varijablu u kombinaciji vanjske i unutarnje petlje.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P24;17;17;INF-09-013;INF-22;Prepoznaje zaštitnu komponentu koja nadzire i filtrira mrežni promet.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P25;17;17;INF-09-010;INF-20;Djelomično. Iz brzine veze i veličine kodiranoga teksta računa trajanje prijenosa.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P26;18;18;INF-09-004;INF-05;Povezuje veličinu bitmape, dubinu boje i broj piksela u oba podzadatka.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P27;18;18;INF-09-004;INF-04;Ograničenja binarnoga zapisa provjerava pri odabiru najmanjega prikladnog heksadekadskog broja i njegovoj pretvorbi.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P28;19;19;INF-09-004;INF-05;Zbraja binarne brojeve i čita dekadsku vrijednost zapisa u dvojnom komplementu.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P29;20;20;INF-09-008;INF-10;Prati aritmetičke promjene i obje tražene vrijednosti nakon grananja.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P30;21;21;INF-09-008;INF-12;Prati obje varijable kroz uvjetnu petlju do isteka broja prolaza.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P31;22;22;INF-09-008;INF-13;Prati obradu znamenaka kontroliranu brojačkom petljom s unutarnjim uvjetom.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
+INF-2022-I-P32;23;23;INF-09-008;INF-10;Određuje učinak višestrukih usporedbi učitanih vrijednosti i ispisa.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;2;Potvrđeno
+INF-2022-I-P33;24;24;INF-09-008;INF-15;Prati dva rezultata koja se uvjetno ažuriraju pri obradi uzastopnih ulaza.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;2;Potvrđeno
+INF-2022-I-P34;25;26;INF-09-008;INF-14;Određuje zakret potreban za planiranje crtanja i programom crta peterokut pozivima zadanih funkcija.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;2;Potvrđeno
+INF-2022-I-P35;27;27;INF-09-008;INF-10;Piše program koji grananjem uspoređuje zbrojeve i razrješava izjednačenje prema dodatnom kriteriju.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;3;Potvrđeno
+INF-2022-I-P36;28;28;INF-09-008;INF-11;Programom gradi niz umnožaka prethodnih članova. Ključ bezuvjetno ispisuje dva člana i za dopušteni ulaz N jednak jedan. C primjer upotrebljava i nedeklariranu varijablu.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;3;Otvoreno

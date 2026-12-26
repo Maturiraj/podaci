@@ -18,3 +18,5 @@ U Matematici B oznake u ključu već su odgovarale izvornicima. Problemi su nast
 - Na prvom lokalnom pokretanju 2469 testova prošlo je i jedan je pao jer stari izvor nije odgovarao novom zapisu. Nakon dopune izvora generator je obnovio 70 ispita s 3009 pitanja, a ciljna datoteka bila je bajt po bajt jednaka predanoj. Na zajedničkom sastavu svih 19 popravaka prošlo je 2470 testova u 126 datoteka i provjera zaštite ključeva bez povećanja dopuštenih iznimaka. Pojedinačne provjere u kojima je drugi modul na staroj verziji nisu dokaz za zajednički sastav.
 
 Izmjene još nisu spojene ni objavljene. Popis se odnosi na dostavljene prijave, a ne na potpunu provjeru svih povijesnih zadataka.
+
+Na GitHubu je prošao PR 5. Na pojedinačnim provjerama PR-ova 13 i 6 palo je točno jedno uspoređivanje izvora s generiranim zapisom za isti zadatak. Drugi par PR-ova [ispiti 14](https://github.com/Maturiraj/ispiti/pull/14) i [sadrzaj 7](https://github.com/Maturiraj/sadrzaj/pull/7) naknadno je zahvatio iste datoteke. Prije spajanja treba usporediti izmjene i izabrati jedinstven izvor za objavu.

@@ -1,0 +1,46 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2025-II-P1;6;6;INF-09-001;INF-01;Razvrstava prikazane uređaje prema njihovoj ulozi i prepoznaje izlazne jedinice.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P2;6;6;INF-09-001;INF-01;Povezuje vrstu trajne poluvodičke memorije s memorijskim ključićima i SSD-ovima.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P3;6;6;INF-09-002;INF-03;Čita stablo mapa i određuje putanju dokumenta nakon premještanja u drugu podmapu.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P4;7;7;INF-09-003;INF-03;Primjenjuje sažimanje RLE na prikazanom nizu i prepoznaje nizove uzastopnih jednakih znakova.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P5;7;7;INF-09-004;INF-05;Djelomično. Iz kapaciteta izraženoga u GiB izvodi najmanju širinu adrese pojedinačnog bajta. Adresiranje je primjena potencija broja dva i mjernih jedinica za podatke.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P6;7;7;INF-09-004;INF-04;Pretvara dekadsku masku u binarni zapis i povezuje položaje aktivnih bitova s brojevima prostorija.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P7;8;8;INF-09-005;INF-06;Prepoznaje izraz ekvivalentan zadanome izrazu s logičkom konjunkcijom.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P8;8;8;INF-09-005;INF-06;Određuje vrijednosti koje zadovoljavaju spoj konjunkcija i disjunkcija brojčanih nejednakosti.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P9;8;8;INF-09-005;INF-06;Prevodi alternativne uvjete za odlazak u kino u odgovarajući složeni logički izraz.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P10;9;9;INF-09-007;INF-09;Prepoznaje redoslijed aritmetičkih operacija i zagrade potrebne za programski zapis formule.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P11;9;9;INF-09-007;INF-09;Prati aritmetičke izraze s cjelobrojnim količnikom i ostatkom te određuje ispis.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P12;10;10;INF-09-008;INF-10;Određuje granu ispisa nakon nekoliko aritmetičkih izračuna i provjere logičkog uvjeta.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P13;10;10;INF-09-008;INF-13;Objašnjava algoritam koji izdvaja znamenke i uvjetno ih pribraja akumulatoru.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P14;11;11;INF-09-008;INF-11;Dopunjuje petlju njezinim rasponom i korakom prema zadanom nizu višekratnika.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P15;11;11;INF-09-008;INF-12;Odabire ulaz koji dopušta jednu iteraciju i odmah zatim zaustavlja uvjetnu petlju.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P16;12;12;INF-09-013;INF-22;Prepoznaje vrstu štetnoga softvera prema prikupljanju podataka bez znanja korisnika.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P17;12;13;INF-09-009;INF-18;Uspoređuje tablične podatke o izvorima električne energije s prikazima njihovih udjela.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P18;14;14;INF-09-009;INF-18;Tumači kako naredba za promjenu uvlake djeluje na odlomak u uređivaču teksta.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P19;15;15;INF-09-005;INF-06;Izračunava izlaz složenoga logičkog izraza za svaku kombinaciju u tablici istinitosti.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P20;16;16;INF-09-002;INF-03;U izborniku datotečnoga sustava prepoznaje naredbu za prikaz veličine odabrane mape.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P21;16;16;INF-09-004;INF-04;Pretvara heksadekadski zapis u binarni i prebrojava jedinice.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P22;17;17;INF-09-008;INF-13;Prati ažuriranje zbroja unutar dviju ugniježđenih brojačkih petlji.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P23;17;17;INF-09-008;INF-13;Iz slijeda znamenaka i uvjeta unutar petlje zaključuje koji ulaz vodi do traženog ispisa.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P24;18;18;INF-09-010;INF-20;Djelomično. Procjenjuje vrijeme prijenosa slike iz veličine datoteke i brzine veze. Čestica je računska primjena mrežnoga prijenosa.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P25;18;18;INF-09-012;INF-21;Djelomično. Iz uvjeta dijeljenja programa prepoznaje tražena licencna dopuštenja u kontekstu zadatka.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;1;Potvrđeno
+INF-2025-II-P26.1;18;18;INF-09-004;INF-04;Računa dekadsku vrijednost nenegativnoga broja iz binarnog zapisa.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P26.2;18;18;INF-09-004;INF-04;Zbraja dva broja u binarnome sustavu uz prijenos na više znamenke.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P27.1;19;19;INF-09-004;INF-04;Pretvara sadržaj registra u heksadekadski zapis grupiranjem bitova.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P27.2;19;19;INF-09-004;INF-05;Iz zapisa u dvojnom komplementu određuje dekadsku vrijednost broja s predznakom.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P28.1;19;19;INF-09-004;INF-05;Računa veličinu teksta prema broju stranica, znakova i bitova po znaku.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P28.2;19;19;INF-09-004;INF-05;Iz kapaciteta i širine kodiranja nalazi broj znakova koji mogu stati u tekstualnu datoteku.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P29.1;20;20;INF-09-008;INF-13;Prati postupne promjene prve varijable u petlji s unutarnjim grananjem.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P29.2;20;20;INF-09-008;INF-13;Prati drugu varijablu kroz odgovarajuće grane do završetka petlje.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P30.1;21;21;INF-09-008;INF-11;Računa završno stanje prve varijable nakon zadanoga broja iteracija.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P30.2;21;21;INF-09-008;INF-11;Prati ažuriranje druge varijable kroz iste iteracije brojačke petlje.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P31.1;22;22;INF-09-008;INF-12;Određuje vrijednost prve varijable kada ažuriranja dovedu do prestanka uvjeta petlje.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P31.2;22;22;INF-09-008;INF-12;Utvrđuje kako druga varijabla utječe na uvjet i koju vrijednost poprima pri izlasku.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P32.1;23;23;INF-09-008;INF-15;Iz slijeda ulaza određuje vrijednost brojača koji se ažurira prema uvjetu.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P32.2;23;23;INF-09-008;INF-15;Prati uvjetno ažuriranje drugog rezultata uz zadani slijed ulaznih vrijednosti.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P33.1;24;24;INF-09-008;INF-17;Locira pogrešku pri ažuriranju maksimuma. C odsječak ne deklarira varijablu za maksimum, iako uputa traži jednu pogrešku.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Otvoreno
+INF-2025-II-P33.2;24;24;INF-09-008;INF-16;Ispravlja ažuriranje trenutačnog maksimuma. C odsječak i nakon ispravka retka iz ključa nema deklaraciju te varijable.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Otvoreno
+INF-2025-II-P34.1;26;26;INF-09-008;INF-14;Djelomično. Povezuje vanjski kut između uzastopnih stranica kvadrata s naredbom za zakretanje olovke.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P34.2;26;27;INF-09-008;INF-14;Piše program koji pozivima funkcija modula crta dva kvadrata uz zadane položaje i veličine.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Potvrđeno
+INF-2025-II-P35;28;28;INF-09-008;INF-15;Računa ukupan unos i broj dana bez unosa. U C primjeru iz ključa brojač se koristi prije inicijalizacije.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;2;Otvoreno
+INF-2025-II-P36;29;29;INF-09-008;INF-12;Modelira prijenos nepotrošenih minuta među danima i granicu promatranja. Ključ ne prihvaća dosezanje cilja petoga dana jer odluku veže uz broj dana.;5a852b63fde9d7a535950c3b4279cae737853599f0f3cfcad9dd0effb5d80261;3;Otvoreno

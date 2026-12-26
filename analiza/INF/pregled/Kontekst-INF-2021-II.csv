@@ -1,0 +1,37 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2021-II-P1;4;4;INF-09-012;INF-21;Djelomično. Prepoznaje primjer operacijskoga sustava otvorena koda. Čestica se odnosi na dostupnost izvornog koda.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P2;4;4;INF-09-001;INF-01;Djelomično. Opisuje učinak formatiranja na podatke pohranjene na disku. Čestica provjerava postupak pripreme medija za pohranu.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P3;4;4;INF-09-013;INF-22;Razlikuje sigurnosno svojstvo HTTPS-a od svojstva nezaštićene komunikacije.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P4;5;5;INF-09-009;INF-18;Odabire tabličnu funkciju i raspon za zbroj označenih ćelija.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P5;6;6;INF-09-013;INF-22;Procjenjuje obilježja prijevare u primljenoj elektroničkoj poruci i bira opreznu reakciju.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P6;6;6;INF-09-001;INF-01;Povezuje inicijalni program za pokretanje računala s vrstom memorije u kojoj je pohranjen.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P7;7;7;INF-09-004;INF-05;Iz veličine zapisa i širine kodiranja računa broj znakova.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P8;7;7;INF-09-001;INF-01;Prepoznaje osnovno svojstvo procesora.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P9;7;7;INF-09-004;INF-04;Provjerava jesu li znamenke dopuštene u bazama koje su navedene uz brojeve.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P10;7;7;INF-09-004;INF-04;Uspoređuje brojeve prema broju nula u binarnome prikazu.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P11;8;8;INF-09-004;INF-05;Iz širine registra i zadanoga prikaza s predznakom izvodi najveću cijelu vrijednost.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P12;8;8;INF-09-005;INF-06;Primjenjuje De Morganovo pravilo na prikazani logički izraz.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P13;8;8;INF-09-005;INF-06;Određuje koliko kombinacija triju istinitosnih vrijednosti zadovoljava složeni izraz.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P14;9;9;INF-09-005;INF-06;Određuje koji je od ponuđenih logičkih izraza ekvivalentan zadanome.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P15;9;9;INF-09-007;INF-09;Prepoznaje matematičku formulu koja odgovara pseudokodu s korijenima i zagradama.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P16;10;10;INF-09-005;INF-06;Preoblikuje kombinaciju nejednakosti s logičkim operatorima u matematički interval.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P17;10;10;INF-09-008;INF-12;Dopunjuje uvjet koji zaustavlja uklanjanje znamenaka kada ostane ona prva slijeva.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P18;11;11;INF-09-008;INF-15;Prepoznaje algoritam koji učitava deset brojeva i množi ih akumulatorom pravilno inicijaliziranim za umnožak.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P19;12;12;INF-09-009;INF-18;Prepoznaje naredbu za prijenos oblikovanja s odabranog stiha na druge retke.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P20;12;12;INF-09-010;INF-20;Djelomično. Iz veličine preuzete datoteke i trajanja prijenosa računa prosječnu brzinu veze.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P21;13;13;INF-09-004;INF-04;Iz širine zapisa u bazi osam i početne znamenke zaključuje koliko je znamenaka potrebno u bazi šesnaest.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P22;13;13;INF-09-004;INF-05;Računa koliko nedjeljivih datoteka stane na pojedini medij, a zatim broj potrebnih medija.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P23;13;13;INF-09-004;INF-05;Iz ukupne veličine i veličine slike računa preostali kapacitet i broj kodiranih znakova.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P24;14;14;INF-09-007;INF-09;Prati cjelobrojni količnik, ostatak i zbrajanje znamenaka u pseudokodu.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P25;14;14;INF-09-008;INF-16;Dopunjuje usporedbe u višestrukom grananju za određivanje maksimuma triju različitih vrijednosti.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P26;15;15;INF-09-008;INF-13;Prati završna stanja dviju varijabli nakon izvršavanja ugniježđenih brojačkih petlji.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P27;16;16;INF-09-008;INF-10;Prati promjene vrijednosti kroz zadano grananje i određuje tražene rezultate.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P28;16;16;INF-09-008;INF-12;Prati učinak uzastopnoga oduzimanja na ispis za dva ulaza.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;1;Potvrđeno
+INF-2021-II-P29;17;17;INF-09-008;INF-15;Prati uvjetna ažuriranja i akumuliranje tijekom brojačke petlje.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;2;Potvrđeno
+INF-2021-II-P30;18;18;INF-09-004;INF-05;Računa s registrima u dvojnom komplementu i tumači predznačene zapise.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;2;Potvrđeno
+INF-2021-II-P31;18;18;INF-09-004;INF-05;Pretvara kapacitete u usporedive jedinice te određuje krajnosti.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;2;Potvrđeno
+INF-2021-II-P32;19;19;INF-09-004;INF-04;Pretvara zadani dekadski broj s razlomljenim dijelom u binarni i heksadekadski zapis.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;2;Potvrđeno
+INF-2021-II-P33;19;19;INF-09-005;INF-06;Čita logički sklop i izražava ponašanje izlaza logičkim izrazima.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;2;Potvrđeno
+INF-2021-II-P34;20;20;INF-09-009;INF-18;Organiziranjem bodova po natjecateljima i primjenom tabličnih formula izračunava tražene pokazatelje.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;2;Potvrđeno
+INF-2021-II-P35;21;21;INF-09-008;INF-16;Piše algoritam koji određuje najveću među uzastopno učitanim temperaturama.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;2;Potvrđeno
+INF-2021-II-P36;22;22;INF-09-008;INF-10;Piše program koji raspoređuje količinu u veće i manje spremnike uz uvjet za preostalu količinu.;c51c910a6e2aee2ef5df7ccbc647464218906b25ab1a9ad2be26ce798e38aa10;2;Potvrđeno

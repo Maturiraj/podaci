@@ -1,0 +1,37 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2019-I-P1;4;4;INF-09-012;INF-21;Djelomično. Bira polje za zaštitu privatnosti adresa primatelja skupne pozivnice.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P2;4;4;INF-09-010;INF-20;Djelomično. Razvrstava mrežne protokole prema sloju na kojemu djeluju.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P3;5;5;INF-09-012;INF-21;Djelomično. Povezuje uvjete besplatne privatne i naplatne poslovne uporabe s licencom programa.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P4;5;5;INF-09-002;INF-03;Iz prikazanih mapa odabire mjesto na kojemu se uobičajeno nalaze instalirani programi.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P5;6;6;INF-09-009;INF-18;Odabire postupak za prikaz općeg uspjeha zaokruživanjem izračunatog prosjeka.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P6;6;6;INF-09-001;INF-01;Razlikuje osnovne funkcionalne jedinice središnjeg procesora.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P7;6;6;INF-09-005;INF-06;Primjenjuje De Morganovo pravilo na prikazanu logičku operaciju.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P8;6;6;INF-09-004;INF-04;Zbraja binarne brojeve uključujući prijenos između mjesta.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P9;7;7;INF-09-004;INF-04;Određuje prethodnika broja i izražava ga u drugoj bazi.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P10;7;7;INF-09-004;INF-05;Iz broja znakova kodiranih proširenim ASCII kodom računa veličinu zapisa u bitovima.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P11;7;7;INF-09-004;INF-04;Uspoređuje brojeve zapisane u različitim bazama prema njihovim vrijednostima.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P12;7;7;INF-09-004;INF-04;Pretvara dekadski broj s razlomljenim dijelom u binarni zapis.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P13;8;8;INF-09-005;INF-06;Prepoznaje ekvivalentan izraz s manjim brojem logičkih operacija.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P14;8;8;INF-09-005;INF-06;Očitava vezu logičkih vrata i prepoznaje jednadžbu prikazanoga sklopa.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P15;9;9;INF-09-007;INF-09;Prepoznaje programski zapis formule prema prioritetu operatora i položaju zagrada.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P16;9;9;INF-09-005;INF-06;Pretvara ograničenja dvaju vremenskih trenutaka u logički uvjet.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P17;10;10;INF-09-008;INF-12;Prati uvjete i promjene varijabli kako bi pronašao petlju s traženim brojem izvršavanja.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P18;10;10;INF-09-008;INF-15;Dopunjuje algoritam koji u akumulator pribraja pojedine znamenke.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P19;11;11;INF-09-009;INF-18;Prepoznaje ikonu za privremeni prikaz oznaka odlomka i drugih skrivenih znakova.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P20;12;12;INF-09-009;INF-18;Očitava raspon ćelija i računa rezultat funkcije za brojanje popunjenih ćelija.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P21;12;12;INF-09-004;INF-04;Pretvara zadani broj u binarni zapis i broji zadane uzastopne parove bitova.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P22;12;12;INF-09-005;INF-06;Pojednostavnjuje složeni izraz uz očuvanje istih istinitosnih vrijednosti.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P23;13;13;INF-09-004;INF-05;Računa preostali kapacitet medija iz veličina pohranjenih datoteka.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P24;13;13;INF-09-007;INF-09;Izračunava cjelobrojne operacije, relacije i logičke operatore u zadanom izrazu.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P25;13;13;INF-09-007;INF-09;Prati cjelobrojne izraze, usporedbe i logički spoj do tražene vrijednosti.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P26;14;14;INF-09-008;INF-10;Prati grane programa koje se odabiru prema broju znamenaka ulaza.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P27;14;14;INF-09-008;INF-12;Prati petlju koja završava pronalaskom zajedničkog višekratnika.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P28;15;15;INF-09-008;INF-13;Prati brojač i akumulator kroz brojačku petlju uz provjeru znamenaka.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P29;16;16;INF-09-008;INF-13;Prati rezultate u dvjema ugniježđenim petljama i njihova unutarnja grananja.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P30;16;16;INF-09-003|INF-09-004;INF-03|INF-05;Iz dimenzija i broja bajtova po pikselu računa veličinu nekomprimirane slike, a iz omjera sažimanja veličinu izlazne datoteke.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P31;17;17;INF-09-004;INF-05;Tumači i mijenja broj kodiran metodom predznaka i apsolutne vrijednosti u registru zadane širine.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P32;17;17;INF-09-004;INF-05;Djelomično. Tumači pomak eksponenta i dekadsku vrijednost binarnog zapisa prema standardu IEEE 754.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P33;18;18;INF-09-005;INF-06;Iz tablice istinitosti izvodi logički izraz prema zadanim kriterijima.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;1;Potvrđeno
+INF-2019-I-P34;19;19;INF-09-009;INF-18;Organiziranjem brojčanih podataka i pisanjem tabličnih formula izračunava tražene pokazatelje.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;2;Potvrđeno
+INF-2019-I-P35;20;20;INF-09-008;INF-16;Piše algoritam koji grananjem bira osobu s najmanje glasova među trima unosima.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;2;Potvrđeno
+INF-2019-I-P36;22;22;INF-09-008;INF-13;Piše program koji izdvaja posljednje dvije znamenke i broji ulaze s jednakim znamenkama.;98a35f2daa1b8ccd9a18826c7ba22d695de7c4937b7feec67b69d04eb32768a1;2;Potvrđeno

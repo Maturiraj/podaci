@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+GEO-2015-II-K1-P1;4;4;GEO-21-003;GEO-01;Razlikuje zvijezde prema vidljivoj boji i površinskoj temperaturi.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P2;4;4;;;Traži naziv postupka ažuriranja sadržaja karte. Nema zasebnog zahtjeva o izradi karata.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Povijesna iznimka
+GEO-2015-II-K1-P3;4;4;GEO-13-002;GEO-05;Razlikuje vulkansku stijenu od dubinskih i drugih skupina stijena.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P4;4;4;GEO-23-010|GEO-23-011;GEO-08;Veže lateritna tla u Brazilu uz rasprostranjenu biljnu zajednicu.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P5;5;5;GEO-16-008|GEO-16-009;GEO-12;Uspoređuje dugoročnu promjenu udjela stanovništva svjetskih regija.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P6;5;5;GEO-19-007;GEO-17;Djelomično. Identificira vodeći kontinent po eksploataciji ugljena u povijesnom razdoblju bez danih podataka.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P7;5;5;GEO-18-008;GEO-15;Djelomično. Traži pojedino drevno urbano središte prema kronološkom kriteriju koji ovisi o definiciji naselja.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P8;5;5;GEO-11-004|GEO-25-003;GEO-13|GEO-16;Povezuje depopulaciju i neobradu zemljišta s društvenim oblikom ugara.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P9;5;5;GEO-10-002;GEO-20;Djelomično. Povezuje promjenu statusa pojedinoga teritorija s matičnom državom EU-a.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P10;6;6;GEO-10-002|GEO-20-008;GEO-20|GEO-18;Djelomično. Traži sjedište OECD-a bez tumačenja uloge organizacije.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P11;6;6;GEO-15-013|GEO-20-006;GEO-09|GEO-18;Prepoznaje grad uz donji tok i ušće velike sjevernoameričke rijeke.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P12;6;6;GEO-13-007;GEO-06;Djelomično. Pridružuje najviši afrički vrh državi bez tumačenja reljefa.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P13;6;6;GEO-15-008|GEO-22-009;GEO-09|GEO-23;Djelomično. Traži povijesnu klasifikaciju kakvoće konkretnoga zaljeva bez podataka za provjeru.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P14;6;6;GEO-22-006;GEO-24;Razlikuje hrvatske parkove prirode prema površini.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P15;7;7;GEO-20-007|GEO-20-006;GEO-18;Djelomično. Uspoređuje grane prema povijesnom udjelu teretnog prometa, bez tabličnog priloga.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P16;7;7;GEO-13-006;GEO-06;Prepoznaje proces i mikrooblik nastao na riječnim terasama.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P17;8;8;GEO-13-001;GEO-05;Razlikuje obilježja stabilnih dijelova kontinentalne kore.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P18;8;8;GEO-12-001|GEO-13-005;GEO-05;Povezuje reljefne cjeline s hercinskim izdizanjem.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P19;8;8;GEO-16-011;GEO-13;Djelomično. Uspoređuje migracijski tip pojedinih država prema stanju u referentnom razdoblju ispita.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P20;8;8;GEO-20-006|GEO-20-007;GEO-18|GEO-03;Djelomično. Raspoznaje države s najdužim mrežama plovnih putova bez podataka za tumačenje.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P21;9;9;;;Prepoznaje regionalnu pripadnost pojedinih otoka. Katalog nema izravan zahtjev o toj podjeli Antila.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Povijesna iznimka
+GEO-2015-II-K1-P22;9;9;GEO-10-002|GEO-20-008;GEO-20|GEO-18;Djelomično. Razlikuje međunarodne organizacije prema lokaciji sjedišta bez analize njihovih zadaća.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P23;9;9;GEO-15-007;GEO-09;Veže umjetna jezera uz hrvatsku gorsku regiju.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P24;9;9;GEO-16-012|GEO-11-004;GEO-13;Uspoređuje tadašnje udjele starijeg stanovništva po hrvatskim županijama.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P25;10;10;GEO-14-013;GEO-09;Povezuje tjesnace s morskim cjelinama koje razdvajaju i povezuju.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P26;10;10;GEO-14-003;GEO-07;Razlikuje hrvatske lokalne vjetrove prema smjeru.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P27;11;11;GEO-19-012|GEO-19-014;GEO-19;Povezuje poznata središta hodočašća s državama i vrstom turizma.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P28;11;11;GEO-18-008;GEO-15;Djelomično. Povezuje britanska konurbacijska središta s imenima konurbacija bez analize procesa srastanja.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;1;Potvrđeno
+GEO-2015-II-K1-P29;12;12;;;Usklađuje četiri azijske države s glavnim gradovima. Aktualni katalog nema izravan zahtjev za taj skup imena.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Povijesna iznimka
+GEO-2015-II-K1-P30;12;12;GEO-13-007;GEO-06;Djelomično. Poznaje položaje četiriju europskih planinskih cjelina bez objašnjenja reljefnih obilježja.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno
+GEO-2015-II-K1-P31;13;13;GEO-15-006;GEO-09;Djelomično. Povezuje hrvatska ušća i županije, bez šire usporedbe obilježja rijeka.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno
+GEO-2015-II-K1-P32;13;13;GEO-13-009|GEO-13-011;GEO-07;Prostorno razvrstava hrvatske klimatske podtipove na obalnim, nizinskim i planinskim primjerima.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno
+GEO-2015-II-K1-P33;14;14;GEO-13-006|GEO-14-006;GEO-06|GEO-22;Tumači potopljenu valnu potkapinu kao dokaz promjene relativne morske razine.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno
+GEO-2015-II-K1-P34;14;14;GEO-15-004;GEO-09;Razlikuje dijeljenje otjecanja između dviju odvodnih cjelina.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno
+GEO-2015-II-K1-P35;14;14;GEO-20-004|GEO-13-009;GEO-19|GEO-07;Povezuje sezonske klimatske uvjete Azurne obale s turističkom privlačnošću.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno
+GEO-2015-II-K1-P36;14;14;GEO-19-003|GEO-19-007;GEO-20|GEO-17;Povezuje crpljenje nafte s konvencionalnom podjelom industrije i sektora u razdoblju ispita.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno
+GEO-2015-II-K1-P37;15;15;GEO-15-007|GEO-15-010;GEO-09;Djelomično. Locira ostatke promijenjenoga jezera prema državama bez analize navodnjavanja ili procesa.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno
+GEO-2015-II-K1-P38;15;15;GEO-23-012|GEO-17-008;GEO-23|GEO-11;Prepoznaje širenje pustinjskih uvjeta na primjeru Sahela.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno
+GEO-2015-II-K1-P39;15;15;GEO-15-013|GEO-20-006;GEO-09|GEO-18;Veže prometni koridor kroz Hrvatsku uz riječnu dolinu koju prati.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno
+GEO-2015-II-K1-P40;15;15;GEO-22-006|GEO-22-005;GEO-24;Razlikuje kategoriju visoke zaštite na hrvatskom primjeru.;ad6c2be8d9f370616894879fcf3324af0439f9d641b649f6ad3034b2c55b4add;2;Potvrđeno

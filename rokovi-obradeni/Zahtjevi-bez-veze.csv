@@ -168,6 +168,7 @@ FIZ,FIZ-09-003,Kataloška stavka,primijeniti II. Newtonov zakon (FIZ SŠ B.1.3.)
 FIZ,FIZ-09-004,Kataloška stavka,primijeniti III. Newtonov zakon i zakon očuvanja količine gibanja (FIZ SŠ B.1.4.),"FIZ-06, FIZ-07",https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-005,Kataloška stavka,primijeniti zakon očuvanja energije (FIZ SŠ D.1.5.),FIZ-08,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-006,Kataloška stavka,analizirati kružno gibanje (FIZ SŠ C.1.6.),FIZ-09,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
+FIZ,FIZ-09-007,Kataloška stavka,primijeniti zakon gravitacije i analizirati gibanje Zemlje i nebeskih tijela (FIZ SŠ C.1.7.),FIZ-10,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-008,Kataloška stavka,primijeniti zakone statike fluida (FIZ SŠ B.2.1.),FIZ-11,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-009,Kataloška stavka,primijeniti zakone dinamike fluida (FIZ SŠ C.2.2.),FIZ-12,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-010,Kataloška stavka,primijeniti model čestične građe tvari (FIZ SŠ C.2.3.),"FIZ-13, FIZ-14",https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
@@ -177,6 +178,7 @@ FIZ,FIZ-09-018,Kataloška stavka,analizirati elektromagnetsku indukciju i primje
 FIZ,FIZ-09-020,Kataloška stavka,"objasniti nastanak vala i analizirati valna svojstva (FIZ SŠ C.3.5., FIZ SŠ D.3.5.)",FIZ-23,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-021,Kataloška stavka,"analizirati valna svojstva zvuka (FIZ SŠ C.3.6., FIZ SŠ D.3.6.)",FIZ-23,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
 FIZ,FIZ-09-022,Kataloška stavka,"primijeniti zakone geometrijske optike (FIZ SŠ C.3.7., FIZ SŠ D.3.7.)",FIZ-25,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=9
+FIZ,FIZ-10-001,Kataloška stavka,"analizirati valnu prirodu svjetlosti (FIZ SŠ C.4.1., FIZ SŠ D.4.1.)",FIZ-24,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=10
 FIZ,FIZ-10-002,Kataloška stavka,"objasniti nastanak, svojstva i primjene elektromagnetskih valova (FIZ SŠ C.4.2., FIZ SŠ D.4.2.)","FIZ-21, FIZ-23",https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=10
 FIZ,FIZ-10-003,Kataloška stavka,"analizirati valno-čestični model svjetlosti i tvari (FIZ SŠ A.4.3., FIZ SŠ D.4.3.)",FIZ-27,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=10
 FIZ,FIZ-10-008,Kataloška stavka,"opisati model nastanka i strukturu svemira (FIZ SŠ B.4.8., FIZ SŠ D.4.8.).",FIZ-30,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=10
@@ -186,12 +188,6 @@ FIZ,FIZ-D22-003,Fizička analiza,grafički prikazuje podatke iz tabličnoga prik
 FIZ,FIZ-D22-004,Fizička analiza,povezuje grafičke prikaze fizičkih pojava,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=22
 FIZ,FIZ-D22-005,Fizička analiza,tablično prikazuje podatke iz grafičkoga prikaza,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=22
 FIZ,FIZ-D22-007,Fizička analiza,ustanovljuje fizički izraz (matematičku formulaciju) na temelju danoga grafičkog prikaza,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=22
-FIZ,FIZ-D22-008,Fizička analiza,ustanovljuje fizički izraz (matematičku formulaciju) na temelju danoga tabličnog prikaza.,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=22
-FIZ,FIZ-D22-011,Razrada fizike,primjenjuje koncept I. Newtonova zakona,FIZ-06,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=22
-FIZ,FIZ-D23-001,Razrada fizike,primjenjuje koncept III. Newtonova zakona,FIZ-06,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=23
-FIZ,FIZ-D26-010,Razrada fizike,fizički analizira načelo ekvivalentnosti mase i energije,FIZ-29,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=26
-FIZ,FIZ-D26-012,Razrada fizike,fizički analizira vrste ionizirajućega zračenja i njihov učinak na žive organizme,FIZ-29,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=26
-FIZ,FIZ-D26-014,Razrada fizike,opisuje model nastanka i strukturu svemira,FIZ-30,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=26
 FIZ,FIZ-D27-001,Razrada fizike,vizualizira problemsku situaciju,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=27
 FIZ,FIZ-D27-002,Razrada fizike,identificira ciljeve rješavanja problema,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=27
 FIZ,FIZ-D27-003,Razrada fizike,izabire potrebne informacije i primjenjiva fizička načela,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=27
@@ -203,13 +199,10 @@ FIZ,FIZ-D27-008,Razrada fizike,interpretira i primjenjuje različite prikaze fiz
 FIZ,FIZ-D27-009,Razrada fizike,primjenjuje i pretvara mjerne jedinice,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=27
 FIZ,FIZ-D27-010,Razrada fizike,vrednuje postupak i rezultat,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=27
 FIZ,FIZ-D28-001,Razrada fizike,primijeniti simbole i SI mjerne jedinice fizičkih veličina,FIZ-01,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
-FIZ,FIZ-D28-003,Razrada fizike,pretvarati mjerne jedinice,FIZ-01,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-004,Razrada fizike,upotrebljavati zapis broja uz pomoć potencije broja 10,FIZ-01,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-005,Razrada fizike,"poznavati i ispravno upotrebljavati dekadske prefikse mjernih jedinica (piko, nano, mikro, mili, centi, deci, deka, hekto, kilo, mega)",FIZ-01,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
-FIZ,FIZ-D28-006,Razrada fizike,osmisliti jednostavne pokuse i mjerenja,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-009,Razrada fizike,iskazati rezultat mjerenja s pripadajućom pogreškom,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-010,Razrada fizike,grafički prikazati međuovisnost izmjerenih veličina,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
-FIZ,FIZ-D28-012,Razrada fizike,očitati vrijednosti veličina iz grafa,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-013,Razrada fizike,nacrtati graf međuovisnosti dviju veličina na temelju podataka,FIZ-02,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-015,Razrada fizike,upotrebljavati osnovna matematička znanja u fizičkim problemima:,FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-016,Razrada fizike,upotrebljavati džepno računalo,FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
@@ -222,9 +215,9 @@ FIZ,FIZ-D28-022,Razrada fizike,transformirati matematički izraz,FIZ-31,https://
 FIZ,FIZ-D28-023,Razrada fizike,riješiti sustav linearnih jednadžba s više nepoznanica,FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-024,Razrada fizike,riješiti kvadratnu jednadžbu s jednom nepoznanicom,FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-025,Razrada fizike,primijeniti proporcionalnost i obrnutu proporcionalnost,FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
-FIZ,FIZ-D28-026,Razrada fizike,zbrajati i oduzimati vektore,FIZ-03,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-027,Razrada fizike,upotrebljavati trigonometrijske funkcije,FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-028,Razrada fizike,upotrebljavati logaritamske i eksponencijalne funkcije,FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
+FIZ,FIZ-D28-029,Razrada fizike,"izračunati površinu i opseg trokuta, kruga i pravokutnika",FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D28-030,Razrada fizike,"izračunati oplošje i obujam kvadra, valjka i kugle",FIZ-31,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=28
 FIZ,FIZ-D29-001,Preporučeni pokus,Istražuje nejednoliko gibanje (uvođenje trenutačne brzine).,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-002,Preporučeni pokus,Istražuje gibanja pod djelovanjem stalne sile.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
@@ -235,7 +228,6 @@ FIZ,FIZ-D29-006,Preporučeni pokus,Primjenjuje zakon očuvanja energije.,FIZ-32,
 FIZ,FIZ-D29-007,Preporučeni pokus,Primjenjuje zakon očuvanja količine gibanja.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-008,Preporučeni pokus,Istražuje gibanja nebeskih tijela uz pomoć računalne simulacije.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-009,Preporučeni pokus,Istražuje ovisnost dometa horizontalnoga hitca o početnoj brzini.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
-FIZ,FIZ-D29-010,Preporučeni pokus,Mjeri gustoću tijela/tekućine uz pomoć uzgona.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-011,Preporučeni pokus,Mjeri silu uzgona.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-012,Preporučeni pokus,Istražuje Pascalov zakon i njegove primjene.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-013,Preporučeni pokus,Istražuje ovisnosti tlaka plina o volumenu uz konstantnu temperaturu.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
@@ -243,7 +235,6 @@ FIZ,FIZ-D29-014,Preporučeni pokus,Mjeri ovisnosti volumena plina o temperaturi 
 FIZ,FIZ-D29-015,Preporučeni pokus,Istražuje promjene unutarnje energije tijela prijelazom topline.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-016,Preporučeni pokus,"Istražuje ovisnosti otpora o vrsti materijala, površini poprečnoga presjeka i duljini vodiča.",FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-017,Preporučeni pokus,Mjeri strujno-naponska svojstva žaruljice.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
-FIZ,FIZ-D29-018,Preporučeni pokus,Mjeri unutarnji otpor baterije.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-019,Preporučeni pokus,Istražuje pretvorbe električne energije u toplinu.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-020,Preporučeni pokus,Istražuje protjecanje fluida.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
 FIZ,FIZ-D29-021,Preporučeni pokus,Istražuje ovisnost tlaka plina o temperaturi uz stalan obujam.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=29
@@ -260,12 +251,9 @@ FIZ,FIZ-D30-002,Preporučeni pokus,Istražuje ogib i interferenciju valova na vo
 FIZ,FIZ-D30-003,Preporučeni pokus,Istražuje uvjete u kojima nastaje stojni val zvuka.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
 FIZ,FIZ-D30-004,Preporučeni pokus,Mjeri brzinu zvuka metodom odjeka.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
 FIZ,FIZ-D30-005,Preporučeni pokus,Mjeri brzinu zvuka uz pomoć glazbene vilice i stupca zraka.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
-FIZ,FIZ-D30-006,Preporučeni pokus,Mjeri indeks loma stakla/plastike.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
 FIZ,FIZ-D30-007,Preporučeni pokus,Istražuje odbijanje svjetlosti i sliku u ravnome zrcalu.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
-FIZ,FIZ-D30-008,Preporučeni pokus,Mjeri žarišnu daljinu sabirne leće.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
 FIZ,FIZ-D30-009,Preporučeni pokus,Mjeri ovisnost valne duljine zvučnih valova o frekvenciji.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
 FIZ,FIZ-D30-010,Preporučeni pokus,Istražuje učinak Faradayeva kaveza.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
-FIZ,FIZ-D30-011,Preporučeni pokus,Istražuje Youngove pruge interferencije.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
 FIZ,FIZ-D30-012,Preporučeni pokus,Mjeri konstantu optičke rešetke.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
 FIZ,FIZ-D30-013,Preporučeni pokus,Mjeri Brewsterov kut za staklo.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
 FIZ,FIZ-D30-014,Preporučeni pokus,Mjeri zakret ravnine polarizacije.,FIZ-32,https://www.ncvvo.hr/wp-content/uploads/2026/09/FIZ-2027.pdf#page=30
