@@ -173,7 +173,7 @@ ENG-A-2017-I,ENG-A,Čitanje,1,povezivanje,4,12
 ENG-A-2017-I,ENG-A,Čitanje,2,višestruki izbor,6,6
 ENG-A-2017-I,ENG-A,Čitanje,3,umetanje rečenica,9,6
 ENG-A-2017-I,ENG-A,Čitanje,4,dopuna s odabirom,12,8
-ENG-A-2017-I,ENG-A,Čitanje,5,dopuna ponuđenim riječima,15,8
+ENG-A-2017-I,ENG-A,Čitanje,5,dopuna bez ponuđenih riječi,15,8
 ENG-A-2017-I,ENG-A,Slušanje,1,povezivanje,4,5
 ENG-A-2017-I,ENG-A,Slušanje,2,višestruki izbor,5,8
 ENG-A-2017-I,ENG-A,Slušanje,3,višestruko povezivanje,7,6
@@ -183,7 +183,7 @@ ENG-A-2017-II,ENG-A,Čitanje,1,povezivanje,4,12
 ENG-A-2017-II,ENG-A,Čitanje,2,višestruki izbor,6,6
 ENG-A-2017-II,ENG-A,Čitanje,3,umetanje rečenica,9,6
 ENG-A-2017-II,ENG-A,Čitanje,4,dopuna s odabirom,12,8
-ENG-A-2017-II,ENG-A,Čitanje,5,dopuna ponuđenim riječima,15,8
+ENG-A-2017-II,ENG-A,Čitanje,5,dopuna bez ponuđenih riječi,15,8
 ENG-A-2017-II,ENG-A,Slušanje,1,povezivanje,4,5
 ENG-A-2017-II,ENG-A,Slušanje,2,višestruki izbor,5,8
 ENG-A-2017-II,ENG-A,Slušanje,3,višestruko povezivanje,7,6
@@ -193,7 +193,7 @@ ENG-A-2018-I,ENG-A,Čitanje,1,povezivanje,4,12
 ENG-A-2018-I,ENG-A,Čitanje,2,višestruki izbor,6,6
 ENG-A-2018-I,ENG-A,Čitanje,3,umetanje rečenica,9,6
 ENG-A-2018-I,ENG-A,Čitanje,4,dopuna s odabirom,12,8
-ENG-A-2018-I,ENG-A,Čitanje,5,dopuna ponuđenim riječima,15,8
+ENG-A-2018-I,ENG-A,Čitanje,5,dopuna bez ponuđenih riječi,15,8
 ENG-A-2018-I,ENG-A,Slušanje,1,povezivanje,4,5
 ENG-A-2018-I,ENG-A,Slušanje,2,višestruki izbor,5,8
 ENG-A-2018-I,ENG-A,Slušanje,3,višestruko povezivanje,7,6
@@ -203,7 +203,7 @@ ENG-A-2018-II,ENG-A,Čitanje,1,povezivanje,4,12
 ENG-A-2018-II,ENG-A,Čitanje,2,višestruki izbor,6,6
 ENG-A-2018-II,ENG-A,Čitanje,3,umetanje rečenica,9,6
 ENG-A-2018-II,ENG-A,Čitanje,4,dopuna s odabirom,12,8
-ENG-A-2018-II,ENG-A,Čitanje,5,dopuna ponuđenim riječima,15,8
+ENG-A-2018-II,ENG-A,Čitanje,5,dopuna bez ponuđenih riječi,15,8
 ENG-A-2018-II,ENG-A,Slušanje,1,povezivanje,4,5
 ENG-A-2018-II,ENG-A,Slušanje,2,višestruki izbor,5,8
 ENG-A-2018-II,ENG-A,Slušanje,3,višestruko povezivanje,7,6
@@ -213,7 +213,7 @@ ENG-A-2019-I,ENG-A,Čitanje,1,povezivanje,4,12
 ENG-A-2019-I,ENG-A,Čitanje,2,višestruki izbor,6,6
 ENG-A-2019-I,ENG-A,Čitanje,3,umetanje rečenica,9,6
 ENG-A-2019-I,ENG-A,Čitanje,4,dopuna s odabirom,12,8
-ENG-A-2019-I,ENG-A,Čitanje,5,dopuna ponuđenim riječima,15,8
+ENG-A-2019-I,ENG-A,Čitanje,5,dopuna bez ponuđenih riječi,15,8
 ENG-A-2019-I,ENG-A,Slušanje,1,povezivanje,4,5
 ENG-A-2019-I,ENG-A,Slušanje,2,višestruki izbor,5,8
 ENG-A-2019-I,ENG-A,Slušanje,3,višestruko povezivanje,7,6
@@ -223,7 +223,7 @@ ENG-A-2019-II,ENG-A,Čitanje,1,povezivanje,4,12
 ENG-A-2019-II,ENG-A,Čitanje,2,višestruki izbor,6,6
 ENG-A-2019-II,ENG-A,Čitanje,3,umetanje rečenica,9,6
 ENG-A-2019-II,ENG-A,Čitanje,4,dopuna s odabirom,12,8
-ENG-A-2019-II,ENG-A,Čitanje,5,dopuna ponuđenim riječima,15,8
+ENG-A-2019-II,ENG-A,Čitanje,5,dopuna bez ponuđenih riječi,15,8
 ENG-A-2019-II,ENG-A,Slušanje,1,povezivanje,4,5
 ENG-A-2019-II,ENG-A,Slušanje,2,višestruki izbor,5,8
 ENG-A-2019-II,ENG-A,Slušanje,3,višestruko povezivanje,7,6
@@ -233,7 +233,7 @@ ENG-A-2020-I,ENG-A,Čitanje,1,povezivanje,4,12
 ENG-A-2020-I,ENG-A,Čitanje,2,višestruki izbor,6,6
 ENG-A-2020-I,ENG-A,Čitanje,3,umetanje rečenica,9,6
 ENG-A-2020-I,ENG-A,Čitanje,4,dopuna s odabirom,12,8
-ENG-A-2020-I,ENG-A,Čitanje,5,dopuna ponuđenim riječima,15,8
+ENG-A-2020-I,ENG-A,Čitanje,5,dopuna bez ponuđenih riječi,15,8
 ENG-A-2020-I,ENG-A,Slušanje,1,povezivanje,4,5
 ENG-A-2020-I,ENG-A,Slušanje,2,višestruki izbor,5,8
 ENG-A-2020-I,ENG-A,Slušanje,3,višestruko povezivanje,7,6
@@ -243,7 +243,7 @@ ENG-A-2020-II,ENG-A,Čitanje,1,povezivanje,4,12
 ENG-A-2020-II,ENG-A,Čitanje,2,višestruki izbor,6,6
 ENG-A-2020-II,ENG-A,Čitanje,3,umetanje rečenica,9,6
 ENG-A-2020-II,ENG-A,Čitanje,4,dopuna s odabirom,12,8
-ENG-A-2020-II,ENG-A,Čitanje,5,dopuna ponuđenim riječima,15,8
+ENG-A-2020-II,ENG-A,Čitanje,5,dopuna bez ponuđenih riječi,15,8
 ENG-A-2020-II,ENG-A,Slušanje,1,povezivanje,4,5
 ENG-A-2020-II,ENG-A,Slušanje,2,višestruki izbor,5,8
 ENG-A-2020-II,ENG-A,Slušanje,3,višestruko povezivanje,7,6
@@ -253,7 +253,7 @@ ENG-A-2021-I,ENG-A,Čitanje,1,povezivanje,4,12
 ENG-A-2021-I,ENG-A,Čitanje,2,višestruki izbor,6,6
 ENG-A-2021-I,ENG-A,Čitanje,3,umetanje rečenica,9,6
 ENG-A-2021-I,ENG-A,Čitanje,4,dopuna s odabirom,12,8
-ENG-A-2021-I,ENG-A,Čitanje,5,dopuna ponuđenim riječima,15,8
+ENG-A-2021-I,ENG-A,Čitanje,5,dopuna bez ponuđenih riječi,15,8
 ENG-A-2021-I,ENG-A,Slušanje,1,povezivanje,4,5
 ENG-A-2021-I,ENG-A,Slušanje,2,višestruki izbor,5,8
 ENG-A-2021-I,ENG-A,Slušanje,3,višestruko povezivanje,7,6
@@ -263,7 +263,7 @@ ENG-A-2021-II,ENG-A,Čitanje,1,povezivanje,4,12
 ENG-A-2021-II,ENG-A,Čitanje,2,višestruki izbor,6,6
 ENG-A-2021-II,ENG-A,Čitanje,3,umetanje rečenica,9,6
 ENG-A-2021-II,ENG-A,Čitanje,4,dopuna s odabirom,12,8
-ENG-A-2021-II,ENG-A,Čitanje,5,dopuna ponuđenim riječima,15,8
+ENG-A-2021-II,ENG-A,Čitanje,5,dopuna bez ponuđenih riječi,15,8
 ENG-A-2021-II,ENG-A,Slušanje,1,povezivanje,4,5
 ENG-A-2021-II,ENG-A,Slušanje,2,višestruki izbor,5,8
 ENG-A-2021-II,ENG-A,Slušanje,3,višestruko povezivanje,7,6
@@ -561,7 +561,7 @@ ENG-B-2017-I,ENG-B,Čitanje,2,višestruki izbor,5,5
 ENG-B-2017-I,ENG-B,Čitanje,3,upis kratkog odgovora,7,5
 ENG-B-2017-I,ENG-B,Čitanje,4,umetanje dijelova rečenica,8,5
 ENG-B-2017-I,ENG-B,Čitanje,5,dopuna s odabirom,10,5
-ENG-B-2017-I,ENG-B,Čitanje,6,dopuna ponuđenim riječima,12,5
+ENG-B-2017-I,ENG-B,Čitanje,6,dopuna bez ponuđenih riječi,12,5
 ENG-B-2017-I,ENG-B,Slušanje,1,povezivanje,5,5
 ENG-B-2017-I,ENG-B,Slušanje,2,višestruki izbor,6,5
 ENG-B-2017-I,ENG-B,Slušanje,3,višestruki izbor,8,5
@@ -572,7 +572,7 @@ ENG-B-2017-II,ENG-B,Čitanje,2,višestruki izbor,5,5
 ENG-B-2017-II,ENG-B,Čitanje,3,upis kratkog odgovora,7,5
 ENG-B-2017-II,ENG-B,Čitanje,4,umetanje dijelova rečenica,8,5
 ENG-B-2017-II,ENG-B,Čitanje,5,dopuna s odabirom,10,5
-ENG-B-2017-II,ENG-B,Čitanje,6,dopuna ponuđenim riječima,12,5
+ENG-B-2017-II,ENG-B,Čitanje,6,dopuna bez ponuđenih riječi,12,5
 ENG-B-2017-II,ENG-B,Slušanje,1,povezivanje,5,5
 ENG-B-2017-II,ENG-B,Slušanje,2,višestruki izbor,6,5
 ENG-B-2017-II,ENG-B,Slušanje,3,višestruki izbor,8,5
@@ -583,7 +583,7 @@ ENG-B-2018-I,ENG-B,Čitanje,2,višestruki izbor,5,5
 ENG-B-2018-I,ENG-B,Čitanje,3,upis kratkog odgovora,7,5
 ENG-B-2018-I,ENG-B,Čitanje,4,umetanje dijelova rečenica,8,5
 ENG-B-2018-I,ENG-B,Čitanje,5,dopuna s odabirom,10,5
-ENG-B-2018-I,ENG-B,Čitanje,6,dopuna ponuđenim riječima,12,5
+ENG-B-2018-I,ENG-B,Čitanje,6,dopuna bez ponuđenih riječi,12,5
 ENG-B-2018-I,ENG-B,Slušanje,1,povezivanje,5,5
 ENG-B-2018-I,ENG-B,Slušanje,2,višestruki izbor,6,5
 ENG-B-2018-I,ENG-B,Slušanje,3,višestruki izbor,8,5
@@ -594,7 +594,7 @@ ENG-B-2018-II,ENG-B,Čitanje,2,višestruki izbor,5,5
 ENG-B-2018-II,ENG-B,Čitanje,3,upis kratkog odgovora,7,5
 ENG-B-2018-II,ENG-B,Čitanje,4,umetanje dijelova rečenica,8,5
 ENG-B-2018-II,ENG-B,Čitanje,5,dopuna s odabirom,10,5
-ENG-B-2018-II,ENG-B,Čitanje,6,dopuna ponuđenim riječima,12,5
+ENG-B-2018-II,ENG-B,Čitanje,6,dopuna bez ponuđenih riječi,12,5
 ENG-B-2018-II,ENG-B,Slušanje,1,povezivanje,5,5
 ENG-B-2018-II,ENG-B,Slušanje,2,višestruki izbor,6,5
 ENG-B-2018-II,ENG-B,Slušanje,3,višestruki izbor,8,5
@@ -605,7 +605,7 @@ ENG-B-2019-I,ENG-B,Čitanje,2,višestruki izbor,5,5
 ENG-B-2019-I,ENG-B,Čitanje,3,upis kratkog odgovora,8,5
 ENG-B-2019-I,ENG-B,Čitanje,4,umetanje dijelova rečenica,9,5
 ENG-B-2019-I,ENG-B,Čitanje,5,dopuna s odabirom,10,5
-ENG-B-2019-I,ENG-B,Čitanje,6,dopuna ponuđenim riječima,12,5
+ENG-B-2019-I,ENG-B,Čitanje,6,dopuna bez ponuđenih riječi,12,5
 ENG-B-2019-I,ENG-B,Slušanje,1,povezivanje,5,5
 ENG-B-2019-I,ENG-B,Slušanje,2,višestruki izbor,6,5
 ENG-B-2019-I,ENG-B,Slušanje,3,višestruki izbor,8,5
@@ -616,7 +616,7 @@ ENG-B-2019-II,ENG-B,Čitanje,2,višestruki izbor,5,5
 ENG-B-2019-II,ENG-B,Čitanje,3,upis kratkog odgovora,8,5
 ENG-B-2019-II,ENG-B,Čitanje,4,umetanje dijelova rečenica,9,5
 ENG-B-2019-II,ENG-B,Čitanje,5,dopuna s odabirom,10,5
-ENG-B-2019-II,ENG-B,Čitanje,6,dopuna ponuđenim riječima,12,5
+ENG-B-2019-II,ENG-B,Čitanje,6,dopuna bez ponuđenih riječi,12,5
 ENG-B-2019-II,ENG-B,Slušanje,1,povezivanje,5,5
 ENG-B-2019-II,ENG-B,Slušanje,2,višestruki izbor,6,5
 ENG-B-2019-II,ENG-B,Slušanje,3,višestruki izbor,8,5
@@ -627,7 +627,7 @@ ENG-B-2020-I,ENG-B,Čitanje,2,višestruki izbor,5,5
 ENG-B-2020-I,ENG-B,Čitanje,3,upis kratkog odgovora,8,5
 ENG-B-2020-I,ENG-B,Čitanje,4,umetanje dijelova rečenica,9,5
 ENG-B-2020-I,ENG-B,Čitanje,5,dopuna s odabirom,10,5
-ENG-B-2020-I,ENG-B,Čitanje,6,dopuna ponuđenim riječima,12,5
+ENG-B-2020-I,ENG-B,Čitanje,6,dopuna bez ponuđenih riječi,12,5
 ENG-B-2020-I,ENG-B,Slušanje,1,povezivanje,5,5
 ENG-B-2020-I,ENG-B,Slušanje,2,višestruki izbor,6,5
 ENG-B-2020-I,ENG-B,Slušanje,3,višestruki izbor,8,5
@@ -638,7 +638,7 @@ ENG-B-2020-II,ENG-B,Čitanje,2,višestruki izbor,5,5
 ENG-B-2020-II,ENG-B,Čitanje,3,upis kratkog odgovora,8,5
 ENG-B-2020-II,ENG-B,Čitanje,4,umetanje dijelova rečenica,9,5
 ENG-B-2020-II,ENG-B,Čitanje,5,dopuna s odabirom,10,5
-ENG-B-2020-II,ENG-B,Čitanje,6,dopuna ponuđenim riječima,12,5
+ENG-B-2020-II,ENG-B,Čitanje,6,dopuna bez ponuđenih riječi,12,5
 ENG-B-2020-II,ENG-B,Slušanje,1,povezivanje,5,5
 ENG-B-2020-II,ENG-B,Slušanje,2,višestruki izbor,6,5
 ENG-B-2020-II,ENG-B,Slušanje,3,višestruki izbor,8,5
@@ -649,7 +649,7 @@ ENG-B-2021-I,ENG-B,Čitanje,2,višestruki izbor,5,5
 ENG-B-2021-I,ENG-B,Čitanje,3,upis kratkog odgovora,8,5
 ENG-B-2021-I,ENG-B,Čitanje,4,umetanje dijelova rečenica,9,5
 ENG-B-2021-I,ENG-B,Čitanje,5,dopuna s odabirom,10,5
-ENG-B-2021-I,ENG-B,Čitanje,6,dopuna ponuđenim riječima,12,5
+ENG-B-2021-I,ENG-B,Čitanje,6,dopuna bez ponuđenih riječi,12,5
 ENG-B-2021-I,ENG-B,Slušanje,1,povezivanje,5,5
 ENG-B-2021-I,ENG-B,Slušanje,2,višestruki izbor,6,5
 ENG-B-2021-I,ENG-B,Slušanje,3,višestruki izbor,8,5
@@ -660,7 +660,7 @@ ENG-B-2021-II,ENG-B,Čitanje,2,višestruki izbor,5,5
 ENG-B-2021-II,ENG-B,Čitanje,3,upis kratkog odgovora,8,5
 ENG-B-2021-II,ENG-B,Čitanje,4,umetanje dijelova rečenica,9,5
 ENG-B-2021-II,ENG-B,Čitanje,5,dopuna s odabirom,10,5
-ENG-B-2021-II,ENG-B,Čitanje,6,dopuna ponuđenim riječima,12,5
+ENG-B-2021-II,ENG-B,Čitanje,6,dopuna bez ponuđenih riječi,12,5
 ENG-B-2021-II,ENG-B,Slušanje,1,povezivanje,5,5
 ENG-B-2021-II,ENG-B,Slušanje,2,višestruki izbor,6,5
 ENG-B-2021-II,ENG-B,Slušanje,3,višestruki izbor,8,5

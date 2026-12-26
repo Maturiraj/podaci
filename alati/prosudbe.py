@@ -17,6 +17,11 @@ def pages(digest):
         return len(pdf)
 
 def inventory():
+    prior={r['Čestica']:r for r in rows(dest/'Izborni/Veze.csv')}
+    for r in rows(dest/'Izborni/Cestice.csv'):
+        k=r['Čestica']
+        b=prior[k]
+        yield k,r['Knjižica ID'],r['Predmet'],'Knjižica',r['Paket'],r['SHA256'],r['NCVVO'],b['Ishod'],b['Poglavlje']
     books={r['ID roka']:r for r in rows(dest/'MAT/Rokovi.csv')}
     for r in rows(dest/'MAT/Zadatci.csv'):
         e=r['ID roka']
@@ -38,8 +43,10 @@ def generate():
     packets={(r['Paket'],r['SHA256']) for r in rows('podaci/PDF.csv')}
     chapters={r['Oznaka'] for r in rows('podaci/Poglavlja-2027.csv')}
     catalog={p:{r['ID'] for r in rows(dest/'Skripte'/(p+'.csv'))} for p in {v[1] for v in data.values()}}
+    credit={r['ID ili kandidat']:r for r in rows(dest/'Odluke-bodovanje.csv')
+            if r['Provjera']=='Provjerena odluka i knjižica' and r['Opseg odluke'].startswith('Bod svima')}
     result={}
-    for subject in ('ENG','MAT'):
+    for subject in sorted({v[1][:3] for v in data.values()}):
         for file in sorted((root/'analiza'/subject/'pregled').glob('Kontekst-*.csv')):
             edition=file.stem.removeprefix('Kontekst-')
             seen=set()
@@ -47,7 +54,7 @@ def generate():
                 for r in csv.DictReader(f,delimiter=';'):
                     k=r['ID']
                     e,plan,part,pack,sha,url,old,prior=data[k]
-                    assert e==edition and plan.startswith(subject+'-') and k not in result,k
+                    assert e==edition and plan[:3]==subject and k not in result,k
                     assert (pack,sha) in packets and 1<=int(r['Od stranice'])<=int(r['Do stranice'])<=pages(sha),k
                     status=r['Status']
                     assert status in ('Potvrđeno','Otvoreno','Pisanje','Skupina') and bool(r['Obrazloženje'].strip()),k
@@ -55,7 +62,7 @@ def generate():
                     codes,chapter=r['Ishod'],r['Plan']
                     if status not in ('Otvoreno','Skupina') or codes:
                         assert set(codes.split('|'))<=catalog[plan],(k,codes)
-                        assert all(x.startswith(plan+' ') and x in chapters for x in chapter.split('|')),(k,chapter)
+                        assert all((x.startswith(plan+' ') or x.startswith(plan+'-') or (plan=='SOC' and x.startswith('S') and x[1:].isdigit())) and x in chapters for x in chapter.split('|')),(k,chapter)
                     key,page=r['Ključ SHA256'],r['Stranica ključa']
                     if key:
                         assert key!=sha and (pack,key) in packets and 1<=int(page)<=pages(key),(k,key)
@@ -63,6 +70,11 @@ def generate():
                         assert not page and status!='Potvrđeno',k
                     if status=='Potvrđeno' and r['Obrazloženje'].startswith('Djelomično.'):
                         status='Djelomična veza'
+                    if k in credit:
+                        decision=credit[k]
+                        assert decision['Knjižica SHA256']==sha,k
+                        status='Bod svima'
+                        r['Obrazloženje']+=' Odluka NCVVO-a. '+decision['Opseg odluke']+'.'
                     seen.add(k)
                     result[k]=[k,e,part,status,codes,chapter,r['Obrazloženje'],old,prior,sha,r['Od stranice'],r['Do stranice'],key,page,url]
             sections={data[x][2] for x in seen}
@@ -76,7 +88,7 @@ def generate():
         totals[plan,exam,part][result[k][3] if k in result else 'Preostalo']+=1
     with (dest/'Status-sastavnica.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f)
-        groups=['Potvrđeno','Djelomična veza','Otvoreno','Pisanje','Skupina','Preostalo']
+        groups=['Potvrđeno','Djelomična veza','Otvoreno','Pisanje','Skupina','Bod svima','Preostalo']
         w.writerow(['Plan','Ispit','Sastavnica','Zapisa',*groups])
         for key,c in sorted(totals.items()):
             w.writerow([*key,c.total(),*(c[x] for x in groups)])

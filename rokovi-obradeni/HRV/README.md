@@ -19,7 +19,7 @@ Od **2.601 postojećih zapisa**, **2.569** podudara se s izvorom i **32** nose c
 
 ## Pojedinačni pregled
 
-Pregledano je svih 5.206 aktivnih zapisa. Kod 4.825 testnih zadataka postoji puna veza s ishodom. Kod 107 veza je djelomična. U zasebnim skupinama vodi se 11 službeno priznatih bodova i 16 zadataka s crticama u ključu. Od 161 neriješene oznake ključa, 160 se odnosi na zimski rok 2010. Za česticu 2010-IA-45 sken sadrži dvije oznake bez priložene odluke. Od 86 uputa za pisanje njih 44 imaju povezanu povijesnu ljestvicu. Preostalima još nedostaje cjelovita ljestvica.
+Za svih 5.206 aktivnih zapisa evidentirana je pojedinačna prosudba. Raspodjela potpunih i djelomičnih veza ažurira se u [pregledu](../../NAPREDAK.md). Zasebno se vodi 11 službeno priznatih bodova i 16 zadataka s crticama u ključu. Od 161 neriješene oznake ključa, 160 se odnosi na zimski rok 2010. Za česticu 2010-IA-45 sken sadrži dvije oznake bez priložene odluke. Od 86 uputa za pisanje njih 44 imaju povezanu povijesnu ljestvicu. Preostalima još nedostaje cjelovita ljestvica.
 
 ## Provjera dvaju nesklada
 
@@ -81,3 +81,5 @@ Za skenirane ključeve pojedinačne datoteke u [pregledu](../../analiza/HRV/preg
 Za 18 ispitnih inačica iz 2010. do 2015. pronađeno je [26 ocjenjivačkih obrazaca](Obrasci-eseja.csv). Na prvoj stranici svakoga obrasca provjereni su redci kućica, uključujući nulu. U svim je slučajevima raspodjela 20, 6 i 14 bodova, ukupno 40. U starijoj skupini B ima raspodjelu 3 + 2 + 1 i C ima 4 + 5 + 5. Na novijim obrascima B ima 1 + 4 + 1 i C ima 4 + 6 + 2 + 2. Usporedba pokazuje zašto se i kod jednakoga ukupnog broja bodova opisi ne mogu prenositi između godina.
 
 Za četiri zadatka iz prvoga roka 2011. izdvojeni su [izvorni opisi i adrese](Opisivaci-2011.csv). Službena objava za taj ispit potvrđuje dopušteno odstupanje od donje granice za 10 %. Povezani PDF-ovi nisu dostupni na arhivskim adresama. Upute o duljini i zbroj kućica ne zamjenjuju cjelovite ljestvice. Za ponovnu mrežnu provjeru pokreni `python alati/hrv_opisivaci.py`.
+
+Za [višu razinu prvoga roka 2012.](Obrazlozenja-2012-IA.csv) povezane su i stranice službenih obrazloženja za 72 glavna broja, odnosno 80 testnih čestica uključujući dijelove skupina 51 i 52. Povijesna formulacija ishoda ne prenosi se automatski u 2027. Kod 16 čestica koje traže dodatne podatke o književnicima i djelima izvan navedenoga izbora veza je označena kao djelomična. Tumačenje nepoznatog teksta ostaje primjenjivo ako je za odgovor dovoljan tekst.

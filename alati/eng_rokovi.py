@@ -195,7 +195,7 @@ def oblik_skupine(plan, vrsta, broj, tekst):
     zaglavlje = QUESTION_RANGE.search(tekst)
     uputa = ' '.join(tekst[zaglavlje.end():].split())[:380].lower()
     if vrsta == 'R' and (plan, broj) in {('ENG-A', 5), ('ENG-B', 6)}:
-        if re.search(r'write your answer only here|fill each space.{0,30}with one word|write one word for each space', uputa):
+        if re.search(r'write your answer only here|fill each space.{0,30}with one word|write one word (?:for each space|(?:that|which) best completes)', uputa):
             return 'dopuna bez ponuđenih riječi'
     if plan == 'ENG-B' and vrsta == 'R' and broj == 3:
         if 'complete the form' in uputa:

@@ -16,3 +16,11 @@ Samo kandidati s provjerenim opsegom mogu se razmatrati za povijesnu simulaciju.
 Skripta `python alati/povezivanje.py` koristi tekstni sloj, numeraciju od jedan i slovne oznake na istoj stranici u skupinama Izborni i Dodatni. Zadaci sa slikama, nastavkom na drugoj stranici ili drugom vrstom oznake mogu izostati. Lokalna predmemorija sadržava identifikatore i reference bez prijepisa. Nakon promjene izvora prvo obnovi tu tablicu, zatim pokreni `python alati/obnovi_pregled.py`.
 
 [Zasebne knjižice Hrvatskoga](HRV/Polazni-tekstovi.csv) povezuju oznaku obrasca, razinu, otisak testa i otisak polaznih tekstova za svih dvanaest izdanja iz 2010. i 2011. Izvor potvrđuje naslovnica. Naziv datoteke može sadržavati drukčiji broj knjižice.
+
+## Izvori za provjeru
+
+[Popis mogućih ključeva](Kandidati-kljuceva.csv) povezuje svaku knjižicu s datotekama iz istog paketa. Naziv nije dokaz da je list ispunjen ili da odgovara razini. Pri pregledu potvrdi oznaku obrasca, broj zadatka, stranicu i moguću odluku o bodovanju.
+
+Za BIO 2010-I K2 i FIZ 2013-II K1 zamijenjene su talijanske knjižice hrvatskima. Kod BIO su na skenu provjerene oznake 41.1–56.4, bez prijenosa prijedloga ishoda iz druge inačice. Kod ENG su u oba roka 2017.–2021. na obje razine posljednje skupine čitanja tražile samostalan upis riječi.
+
+[Provjeru snimki](Snimke.csv) obnavlja `python alati/provjeri_snimke.py` uz FFmpeg. Program provjerava otisak pri svakom pokretanju i sprema lokalnu potvrdu uspješnog dekodiranja po otisku. Vrijeme završetka nije trajanje ispita. Provjera ne potvrđuje razumljivost, cjelovitost govora ni ispravnost dodjele pojedinog zapisa.

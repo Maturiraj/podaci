@@ -23,8 +23,10 @@ def main():
     run('hrv_bodovi_eseja')
     run('hrv_kontekst')
     run('hrv_aktivne_veze')
+    run('hrv_obrazlozenja')
     run('usporedi_poglavlja')
     run('odluke_bodovi')
+    run('kljucevi_rokova')
     run('prosudbe')
     run('napredak')
     files = ROOT/'rokovi-obradeni'

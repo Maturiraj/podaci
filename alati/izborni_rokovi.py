@@ -34,7 +34,7 @@ WRITING_PLAN = {"FIL": "FIL-24", "ETI": "ETI-19", "LIU": "LIU-26"}
 ALL_SUBJECTS = SUBJECTS | DODATNI
 
 FOREIGN = re.compile(
-    r"(?<![a-z])(?:ita|ital|tal|mag|mad|hun|srb|srp|sr|ces|cze|slo)(?![a-z])"
+    r"(?:ita|srp|mag|hun|srb|ces)\.zip$|(?<![a-z])(?:ita|ital|tal|mag|mad|hun|srb|srp|sr|ces|cze|slo)(?![a-z])"
 )
 SUPPLEMENT = re.compile(
     r"ispunjen|s[a]?\s*(?:tocn\w*\s*)?odgovor|rjesenj|kljuc|tablic|pomoc|periodn|prilog|formul|\bpse\b|\bkoncept\b|\buput[aeiou]|\blo\b|distraktor|prag|(?:^|/)\._|\bt d(?:\b|[-_])"
@@ -374,10 +374,24 @@ def extract_book(subject, objects, source, index):
     lines, cover, pages = lines_from_pdf(objects, digest)
     if int(index["Broj stranica"]) != pages:
         raise ValueError("Broj stranica ne odgovara PDF indeksu")
+    # BIO 2010-I, druga knjižica je sken. Na svakoj stranici 4–19
+    # potvrđene su sve četiri oznake OCR-om (pdftoppm -scale-to 1800
+    # -gray i tesseract --psm 6). Ne zaključuj o ishodu iz skena.
+    if digest == "eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec":
+        if (subject, part, pages) != ("BIO", 2, 20):
+            raise ValueError("Pogrešan indeks skenirane knjižice")
+        return dict(
+            name=name, digest=digest, source=source, part=part,
+            design="D-S002", parents=16, first=41, last=56, signal="",
+            items=[
+                (Anchor(n, child, 0, n - 37, 0, False, False, ocr=True), "")
+                for n in range(41, 57) for child in range(1, 5)
+            ], pages=pages,
+        )
     if len(cover) < 70:
         raise ValueError("Premalo strojno čitljiva sadržaja")
     if re.search(
-        r"\b(?:prova di maturita|drzavna matura na srpskom jeziku|erettsegi vizsga)\b",
+        r"\b(?:prova di maturita|fisica fascicolo|fascicolo d.esame|drzavna matura na srpskom jeziku|erettsegi vizsga)\b",
         cover,
     ):
         raise ValueError("Naslovnica pokazuje da je knjižica prijevod")
