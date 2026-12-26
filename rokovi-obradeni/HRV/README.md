@@ -39,6 +39,13 @@ Za 2023. [vizualna provjera 70 ćelija](../../analiza/HRV/pregled/Kljucevi-2023.
 - **Zimski 2010.** Oba lista LO-2 u objavljenim paketima su prazna. [Provjera kućica](Prazni-obrasci.csv) na četiri stranice potvrdila je 608 potpuno bijelih središta kućica, uz vizualni pregled stranica. Za 160 čestica tih dvaju ispita još treba pronaći zaseban službeni ključ.
 - **Stariji listovi i povezivanje.** Sustav traži dosljedne brojeve u stupcu ili pouzdano prepoznat zajednički broj grupe. Računa tamne i plave oznake u očekivanim kućicama. Nejasnoće mogu nastati zbog položaja, boje markiranja, preskoka broja, više dopuštenih odgovora ili naknadne službene odluke o bodovima. Rješenja eseja i sažetka određuje ljestvica.
 
+## Primjeri pisanja
+
+- [Hamlet](../../analiza/HRV/pisanje/Hamlet.md) sadrži uputu za čitanje, izvorni esej od 494 riječi i četiri provjere.
+- [Kome odgovara dulji rad knjižnice?](../../analiza/HRV/pisanje/Knjiznica.md) donosi zamišljeni primjer istraživanja, članak, sažetak od 212 riječi i četiri provjere. Broj riječi računa se razdvajanjem po bjelinama.
+
+Za izvoz u H27 i H28 upotrijebi `python alati/hrv_primjeri_pisanja.py`. Opcija `--provjeri` uspoređuje već izvezenu inačicu.
+
 ## Obnova
 
 Iz korijena repozitorija pokreni uz Python, PyMuPDF, NumPy, Pillow i Tesseract. Zadana arhiva je `../izvori-skripti/objekti`. Za drugi put koristi `--arhiva`, a za obradu bez prepoznavanja slike `--bez-ocr`. Generiranje s OCR-om može trajati nekoliko minuta.

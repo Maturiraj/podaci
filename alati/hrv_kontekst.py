@@ -49,11 +49,11 @@ def main():
             keypage=scans[q]['Stranica']
             assert keypage in ('1','2','3')
         elif k['Nalaz']=='Arhivski ključ označava izuzimanje ili crtice':
-            assert q.startswith(('2020-IA-', '2020-IB-')) and source['Tip']=='Izbor' and k['SHA-256'] in source['Izvor ključa']
-        elif k['Nalaz']=='Izdvojeno iz digitalnoga ključa':
+            assert q.startswith(('2020-IA-', '2020-IB-')) and source['Tip']=='Izbor' and k['SHA-256'] in source['Izvor ključa'],(q,k['Nalaz'])
+        elif k['Nalaz']=='Izdvojeno iz arhivskog ključa':
             assert k['SHA-256'] and keypage and not source['Ključ']
         else:
-            assert k['Nalaz']=='Podudara se s postojećim zapisom' and k['SHA-256'] in source['Izvor ključa']
+            assert k['Nalaz']=='Podudara se s postojećim zapisom' and k['SHA-256'] in source['Izvor ključa'],(q,k['Nalaz'])
         previous=(m['Prijedlog ishoda'],m['Plan pitanja'])
         change='Potvrđeno' if previous==(code,chapter) else 'Ispravak'
         level=source['Ispit'][-1] if int(q[:4])<=2022 else 'jedinstvena'
