@@ -15,6 +15,7 @@ def main():
         raise RuntimeError('Pokreni bez opcije -O')
     run('provjeri_analizu')
     run('provjeri_faze')
+    run('hrv_citanje')
     run('hrv_izvoz','--provjeri')
     run('hrv_primjeri_pisanja','--provjeri')
     run('hrv_kontekst')

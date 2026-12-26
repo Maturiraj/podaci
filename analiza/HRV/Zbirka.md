@@ -1381,13 +1381,17 @@ Povezati odnos prema hrani, tijelu i ratnoj prijetnji.
 
 ### [HRV-D15-006](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=15) · H32, H29
 
-Matoš, Antun Gustav, Camao, Cvijet sa raskršća, Kip domovine leta 188*
+A. G. Matoš, Camao · Kamenski promatra portret. „[...] mrke, nespokojne oči uperio je sa slike na njega kao ždrijela pune dvocijevke.”<br>
+<br>
+A. G. Matoš, Cvijet sa raskršća · Prepričan prizor. Izabela želi ostati sa Solusom. Putnik je privučen djevojkom, no odlučuje nastaviti put sam.<br>
+<br>
+A. G. Matoš, Kip domovine leta 188* · Pepica odbija pobjeći pred vojskom. „Nedem, Joškec, nedem! Kaj mi moreju ovi grintavci? Ja nis’ niš kriva!” U završnici pripovjedač kaže „I nju i njega zakopaše krišom – krišom, dragi čitaoče, krišom…”
 
-Kako se u trima novelama mijenja odnos stvarnosti i zamišljenoga?
+Što u opisu portreta otkriva doživljaj opasnosti u Kamenskoga? Usporedi ga s Pepičinim odnosom prema prijetnji.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Usporediti ulogu papige u noveli „Camao”, susret s Izabelom u Cvijetu sa raskršća i simbolički prikaz domovine u Kipu domovine leta 188*.
+Oči su uspoređene s cijevima napunjene puške. Kamenski nepomičan portret doživljava kao oružje upereno u sebe. Pepici prijeti stvarna vojska, ali ona se poziva na svoju nedužnost. U prvome prizoru strah oživljava sliku, a u drugome povjerenje u pravednost potiskuje strah.
 
 </details>
 
@@ -1441,13 +1445,18 @@ Povezati obrazovanje, materijalne prepreke i društveni položaj.
 
 ### [HRV-D15-011](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=15) · H32, H30
 
-Šimić, Antun Branko, izbor iz poezije
+A. B. Šimić, Zapuštena · ulomak<br>
+<br>
+I dok žena stojeći po strani<br>
+Čeka<br>
+vučje lice jelo proguta<br>
+i ode
 
-Kako raspored stihova usmjerava čitanje odabrane pjesme?
+Prepiši ulomak kao jednu rečenicu. Što se mijenja kad glagol „Čeka” prestane biti zaseban stih?
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Imenovati pjesmu te obrazložiti učinak dvaju prijeloma stiha ili grafičkih isticanja.
+U prozi pogled odmah prelazi s čekanja na jelo. U pjesmi zaseban redak zadržava čitatelja uz ženinu radnju. Glagoli „proguta” i „ode” zatim u dva kratka koraka dovršavaju dolazak drugoga lika. Razlika u trajanju naglašava neravnopravnost susreta.
 
 </details>
 
@@ -1635,13 +1644,17 @@ Povezati odnos prema hrani, tijelu i ratnoj prijetnji. Svaki argument mora imati
 
 ### [HRV-D21-006](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=21) · H27, H29
 
-Matoš, Antun Gustav, izbor iz novela
+A. G. Matoš, Camao · Kamenski promatra portret. „[...] mrke, nespokojne oči uperio je sa slike na njega kao ždrijela pune dvocijevke.”<br>
+<br>
+A. G. Matoš, Cvijet sa raskršća · Prepričan prizor. Izabela želi ostati sa Solusom. Putnik je privučen djevojkom, no odlučuje nastaviti put sam.<br>
+<br>
+A. G. Matoš, Kip domovine leta 188* · Pepica odbija pobjeći pred vojskom. „Nedem, Joškec, nedem! Kaj mi moreju ovi grintavci? Ja nis’ niš kriva!” U završnici pripovjedač kaže „I nju i njega zakopaše krišom – krišom, dragi čitaoče, krišom…”
 
-Pripremi tezu i dva argumenta za esej. Kako se u trima novelama mijenja odnos stvarnosti i zamišljenoga?
+Kako Matoš gradi napetost između želje za bliskošću i opasnosti ili gubitka? Oblikuj tezu i dva argumenta za Camao i Cvijet sa raskršća.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Usporediti ulogu papige u noveli „Camao”, susret s Izabelom u Cvijetu sa raskršća i simbolički prikaz domovine u Kipu domovine leta 188*. Svaki argument mora imati uporište u djelu i tumačenje.
+Teza može glasiti da oba susreta nose nagovještaj prekida, ali se zapreka pojavljuje na različitim mjestima. U Camau pogled naslikanoga muža prodire u intimni prostor. Usporedba s oružjem najavljuje nasilje. U Cvijetu sa raskršća zapreka je Solusova odluka. Njegov odlazak pokazuje koliko mu je vlastita sloboda važna čak i kada mu se nudi bliskost.
 
 </details>
 
@@ -1695,13 +1708,28 @@ Povezati obrazovanje, materijalne prepreke i društveni položaj. Svaki argument
 
 ### [HRV-D21-011](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=21) · H27, H30
 
-Šimić, Antun Branko, izbor iz poezije
+A. B. Šimić, Opomena · početak i završetak<br>
+<br>
+Čovječe pazi<br>
+da ne ideš malen<br>
+ispod zvijezda!<br>
+[…]<br>
+Na svom koncu<br>
+mjesto u prah<br>
+pređi sav u zvijezde!<br>
+<br>
+A. B. Šimić, Zapuštena · ulomak<br>
+<br>
+I dok žena stojeći po strani<br>
+Čeka<br>
+vučje lice jelo proguta<br>
+i ode
 
-Pripremi tezu i dva argumenta za esej. Kako raspored stihova usmjerava čitanje odabrane pjesme?
+Kako prijelomi stihova usmjeravaju pozornost na ljudski život? Oblikuj tezu i pokaži učinak jednoga prijeloma iz svake pjesme.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Imenovati pjesmu te obrazložiti učinak dvaju prijeloma stiha ili grafičkih isticanja. Svaki argument mora imati uporište u djelu i tumačenje.
+Šimić izdvajanjem riječi daje težinu onome što bi u običnome govoru moglo proći nezapaženo. U Opomeni stanka nakon „malen” odgađa otkrivanje mjerila čovjekove malenosti. Tek sljedeći stih otvara prostor zvijezda. U Zapuštenoj se čekanje izdvaja u cijeli stih pa se čitatelj mora zadržati na onome što drugi lik jedva primjećuje.
 
 </details>
 
@@ -1865,13 +1893,17 @@ Povezati Dživinu ulogu, Stančevu lakovjernost i preoblačenje mladića s učin
 
 ### [HRV-D22-004](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=22) · H27, H29
 
-Matoš, Antun Gustav, izbor iz novela (Camao, Cvijet sa raskršća, Kip domovine leta 188*)
+A. G. Matoš, Camao · Kamenski promatra portret. „[...] mrke, nespokojne oči uperio je sa slike na njega kao ždrijela pune dvocijevke.”<br>
+<br>
+A. G. Matoš, Cvijet sa raskršća · Prepričan prizor. Izabela želi ostati sa Solusom. Putnik je privučen djevojkom, no odlučuje nastaviti put sam.<br>
+<br>
+A. G. Matoš, Kip domovine leta 188* · Pepica odbija pobjeći pred vojskom. „Nedem, Joškec, nedem! Kaj mi moreju ovi grintavci? Ja nis’ niš kriva!” U završnici pripovjedač kaže „I nju i njega zakopaše krišom – krišom, dragi čitaoče, krišom…”
 
-Sastavi nacrt eseja za 2026./27. Kako se čitateljeva očekivanja mijenjaju u završetcima triju Matoševih novela?
+Sastavi nacrt eseja o tome kako završetci triju novela mijenjaju smisao ranijih prizora. Poveži barem dva prizora u istom argumentu.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Za svaku novelu navesti očekivanje i završni obrat ili promjenu perspektive. Razlikovati osobni doživljaj od alegorije domovine.
+Teza. Završetak čitatelju otkriva što su likovi podcijenili i što su spremni izgubiti. Prvi argument. U Camau nasilni rasplet daje težinu slici oružja, a u Kipu domovine leta 188* tajni pokop pobija Pepičino uvjerenje da će je nedužnost zaštititi. Ponavljanje riječi „krišom” i obraćanje čitatelju iznose u javnost upravo ono što se pokušalo skriti. Drugi argument. Solus sam bira odlazak. Zato se raskršće naknadno može čitati kao mjesto izbora između prisnosti i slobode. Zaključak neka poveže različit stupanj slobode likova s posljedicama njihovih odluka.
 
 </details>
 
@@ -1889,12 +1921,27 @@ Razlikovati glumljeno ludilo od predstave na dvoru i obrazložiti kako svaka utj
 
 ### [HRV-D22-006](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=22) · H27, H30
 
-Šimić, Antun Branko, izbor iz poezije.
+A. B. Šimić, Opomena · početak i završetak<br>
+<br>
+Čovječe pazi<br>
+da ne ideš malen<br>
+ispod zvijezda!<br>
+[…]<br>
+Na svom koncu<br>
+mjesto u prah<br>
+pređi sav u zvijezde!<br>
+<br>
+A. B. Šimić, Zapuštena · ulomak<br>
+<br>
+I dok žena stojeći po strani<br>
+Čeka<br>
+vučje lice jelo proguta<br>
+i ode
 
-Sastavi nacrt eseja za 2026./27. Kako Šimićev izraz mijenja čitateljev doživljaj čovjekove prolaznosti?
+Sastavi nacrt eseja o tome može li čovjek izići iz svoje skučenosti u Opomeni i Zapuštenoj. Poveži govor, pjesničku sliku i oblik stiha.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Odabrati dvije pjesme, imenovati ih i usporediti učinak pjesničkih slika, slobodnoga stiha i prostornoga rasporeda.
+Teza. Opomena poziva svakoga čovjeka da nadiđe vlastitu malenost, dok Zapuštena prikazuje ženu kojoj svakodnevica sužava mogućnost promjene. U prvome argumentu poveži izravno obraćanje i imperative s prijelazom od položaja ispod zvijezda do mogućega prelaska u zvijezde. U drugome suprotstavi ženin izdvojeni stih o čekanju i sliku vučjega lica koje hranu brzo guta. U zaključku objasni razliku između poziva na promjenu i prikaza rutine.
 
 </details>

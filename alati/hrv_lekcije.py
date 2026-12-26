@@ -79,7 +79,7 @@ def generate():
                 source = f' · [Tekst {sources[src]}](#tekst-{sources[src].lower()})'
             sections.extend([f'## {vid}', f"[{x['Vrsta']}]({x['NCVVO']}){source}"])
             if tag=='Djelo':
-                sections.append(src)
+                sections.append(src.replace("\n","<br>\n"))
             sections.extend([x['Zadatak'],answer(x['Odgovor ili kriterij'])])
             matrix.append([uid,x['Vrsta'],catalog[uid]['Zahtjev'],x['Plan'],h,vid,
                            h+'.md#'+vid.lower(),link,evidence.get(uid,{}).get('Nalaz','Dodatak'),x['NCVVO']])

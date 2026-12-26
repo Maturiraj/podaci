@@ -1,5 +1,6 @@
 """Autorski materijali za provjeru zahtjeva. Bez simuliranja službenih zadataka."""
 
+from hrv_citanje import VJEZBE
 from analiza import read, write, root
 from collections import Counter
 import re
@@ -238,6 +239,9 @@ def generate():
         if preferred.get(key) in checked:
             ref = preferred[key]
         context = name if src == "Djelo" else texts.get(src, "")
+        if key in VJEZBE:
+            assert src=="Djelo"
+            context,q,a=VJEZBE[key]
         if src == "S":
             context += " " + texts["N"]
         if src == "L" and "L i R" in q:
@@ -293,7 +297,7 @@ def generate():
             [
                 f"### [{key}]({url}) · {ch}",
                 "",
-                name,
+                context.replace("\n","<br>\n") if key in VJEZBE else name,
                 "",
                 ("**Polazište " + src + "** · " if src in texts else "") + q,
                 "",
