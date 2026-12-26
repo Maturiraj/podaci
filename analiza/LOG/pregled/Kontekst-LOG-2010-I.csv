@@ -1,0 +1,50 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2010-I-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjera zamjene egzistencijalnog dosega općim sudom o ponovnom suđenju.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjera zamjene disjunkcije konjunkcijom suđenja i kažnjavanja.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Egzistencijalni protuprimjer zabrani ponovnog postupka.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P2.1;5;5;LOG-09-004;LOG-06;Oblik koji spaja opis kraljevića i usmjerenu relaciju.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P2.2;5;5;LOG-09-004;LOG-06;Smjer pogodbe i raspored Hamleta te Guildensterna u odnosima.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P2.3;5;5;LOG-09-004;LOG-06;Opseg nijekanja uz dvije tvrdnje o nadmudrivanju i dvije protuusmjerene tvrdnje.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P3.1;6;6;LOG-09-004;LOG-06;Egzistencijalna tvrdnja sa svojstvom kraljevića i radnjom prema Guildensternu.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P3.2;6;6;LOG-09-004;LOG-06;Razlikovanje egzistencijalnog svjedoka i općeg nijekanja.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P3.3;6;6;LOG-09-004;LOG-06;Provjera obrata dvomjesnih predikata i položaja negacije.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P4.1;7;7;LOG-12-008;LOG-18;Izdvajanje završnog suda o pravednosti i istini.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P4.2;7;7;LOG-12-008;LOG-18;Provjera odgovara li sažetak premise raspodjeli vrijednosti u tekstu.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P4.3;7;7;LOG-12-008;LOG-18;Provjera predložene opće poveznice u krnjem argumentu.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P5.1;8;8;LOG-11-005;LOG-17;Preoblikovanje opće zabrane u zaključak s uvjetom.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P5.2;8;8;LOG-11-005;LOG-17;Očuvanje odnosa između dvaju nijekanih uvjeta u antecedentu.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P5.3;8;8;LOG-11-005;LOG-17;Provjera slijedi li iz nijekanja dostatnog uvjeta neslaganje o ocjenama.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P5.4;8;8;LOG-11-005;LOG-17;Prepoznavanje posljedice dviju općih tvrdnji o deontičkim logikama.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P6.1;9;9;LOG-12-004;LOG-18;Izvod od kritičkog preispitivanja do mogućnosti sukoba.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P6.2;9;9;LOG-12-004;LOG-18;Provjera smjera uvjeta između sukoba i kritičkog mišljenja.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P6.3;9;9;LOG-12-004;LOG-18;Provjera postoji li relevantni svjedok na temelju premisa.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P7.1;10;10;LOG-10-010;LOG-09;Usporedba opsega pojma i oblika misli u ponuđenoj definiciji.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P7.2;10;10;LOG-10-010;LOG-09;Uloga koordiniranosti članova pri procjeni razdiobe.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P7.3;10;10;LOG-10-010;LOG-09;Razlikovanje definicije i suda kao logičkih oblika.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P7.4;10;10;LOG-10-010;LOG-09;Razlikovanje cjeline koja se dijeli i osnove diobe.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P8.1;11;11;LOG-10-010;LOG-09;Razlikovanje opisa izvođenja i izričite definicije.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P8.2;11;11;LOG-10-010;LOG-09;Provjera može li se opis iz ulomka pripisati određenju suda.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P9.1;12;12;LOG-09-006|LOG-10-011;LOG-08;Provjera dopušta li ucrtani svjedok uključenje A u C.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P9.2;12;12;LOG-09-006|LOG-10-011;LOG-08;Provjera dopušta li praznina i raspored svjedoka nadređenost A nad obama pojmovima.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P10;13;13;LOG-09-007|LOG-10-011;LOG-08;Ucrtavanje nadređenosti među vrstama sudova i vrstama zaključaka, uključujući prijelazne veze.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;2;Potvrđeno
+LOG-2010-I-P11.1;14;14;LOG-11-002;LOG-15;Provjera je li iskaz o osobi koja se šali na tuđi ali ne na vlastiti račun protuprimjer općem sudu.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P11.2;14;14;LOG-11-002;LOG-15;Usporedba dvaju općih sudova s razmijenjenim ulogama uvjeta o vlastitom i tuđem računu.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P11.3;14;14;LOG-11-002;LOG-15;Provjera odnosa kontrapozicije prvoga suda i zadanoga egzistencijalnog iskaza.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P12.1;15;15;LOG-10-004|LOG-10-006;LOG-12|LOG-13;Djelomično. Knjižica traži vrednovanje koje zadovoljava sva tri suda. Odgovarajuća vrednovanja u ključu su pomaknuta u redak 12.2.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P12.2;15;15;LOG-10-006;LOG-12;Djelomično. Ova alternativna grana o nezadovoljivom skupu ne primjenjuje se na zadane formule. Redak ključa objedinjuje vrednovanja za 12.1 i prazna polja za 12.2.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P13.1;16;16;LOG-11-003;LOG-15;Prepoznavanje opetovanja iz ranije pretpostavke.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;2;Potvrđeno
+LOG-2010-I-P13.2;16;16;LOG-11-003;LOG-15;Pravilo kojim se zatvara unutarnja pretpostavka i uvodi pogodba.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;2;Potvrđeno
+LOG-2010-I-P13.3;16;16;LOG-11-003;LOG-15;Pravilo kojim se zatvara preostala pretpostavka i dovršava vanjska pogodba.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;2;Potvrđeno
+LOG-2010-I-P14.1;17;17;LOG-10-001;LOG-16;Ocjena istinitosti druge premise o vrstama misli.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P14.2;17;17;LOG-10-001;LOG-16;Ocjena konkluzije prema statusu istinosne vrijednosti nesudova.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P14.3;17;17;LOG-11-005;LOG-17;Provjera jamče li premise konkluziju i bez dodatne poveznice.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;1;Potvrđeno
+LOG-2010-I-P15.1;18;18;LOG-09-006;LOG-08;Označavanje praznog presjeka C i B.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;2;Potvrđeno
+LOG-2010-I-P15.2;18;18;LOG-09-006;LOG-08;Ucrtavanje svjedoka u presjeku A i C.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;2;Potvrđeno
+LOG-2010-I-P15.3;18;18;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Izražavanje očitanog odnosa A i B u traženome zanijekanom obliku.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;3;Potvrđeno
+LOG-2010-I-P16;19;19;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Nijekanje konjunkcije o spoznatljivosti i spoznatosti istina zahtijeva pogodbenu formulaciju.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;3;Potvrđeno
+LOG-2010-I-P17.1;20;20;LOG-10-010;LOG-09;Izdvajanje definiranog tipa sustava klasifikacije.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;2;Potvrđeno
+LOG-2010-I-P17.2;20;20;LOG-10-010;LOG-09;Određivanje najbližeg roda u definiciji prema opisu vremenskih zona.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;2;Potvrđeno
+LOG-2010-I-P18.1;20;20;LOG-10-010;LOG-09;Utvrđivanje razdiobne cjeline Shostakove tipologije.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;2;Potvrđeno
+LOG-2010-I-P18.2;20;20;LOG-10-010;LOG-09;Prepoznavanje broja kriterija iz načina nastanka tipova.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;2;Potvrđeno
+LOG-2010-I-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Vrednovanje nijekane konjunkcije i bikondicionala s disjunkcijom po navedenim redcima.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;3;Potvrđeno
+LOG-2010-I-P20;22;22;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Sastavljanje jedne formule za argument o ozonskom sloju i njegovim učincima, s odvojenim premisama i konkluzijom.;fb7a3c2473830654bee8ba53cf8139df3ab0363eb4a3906db5f8eb04d7b3ff5d;3;Potvrđeno

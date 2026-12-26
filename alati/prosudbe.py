@@ -22,7 +22,7 @@ def inventory():
         for r in rows(dest/group/'Cestice.csv'):
             k=r['Čestica']
             b=prior[k]
-            essay = r['Predmet']=='FIL' and r['Vrsta']=='esej'
+            essay = r['Predmet'] in ('FIL','LIU') and r['Vrsta']=='esej'
             yield k,r['Knjižica ID'],r['Predmet'],'Pisanje' if essay else 'Knjižica',r['Paket'],r['SHA256'],r['NCVVO'],b['Ishod'],b['Poglavlje']
     books={r['ID roka']:r for r in rows(dest/'MAT/Rokovi.csv')}
     for r in rows(dest/'MAT/Zadatci.csv'):
