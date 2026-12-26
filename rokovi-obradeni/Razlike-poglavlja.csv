@@ -1,4 +1,140 @@
 ﻿Plan,Ishod,Poglavlja u izvornom planu,Poglavlje uz zadatak,Naslov,Vrsta procjene,Zapisa,Primjer ID,Napomena za reviziju
+ETI,ETI-09-001,"ETI-01, ETI-02",ETI-03,"Sloboda, savjest i odgovornost",Potvrđeno,6,ETI-2012-II-K1-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-001,"ETI-01, ETI-02",ETI-04,"Osoba, identitet i dostojanstvo",Potvrđeno,1,ETI-2017-I-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-001,"ETI-01, ETI-02",ETI-05,"Dobro, sreća i vrlina",Potvrđeno,13,ETI-2011-I-K1-P8,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-001,"ETI-01, ETI-02",ETI-06,Dužnost i moralni zakon,Potvrđeno,3,ETI-2011-II-K1-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-001,"ETI-01, ETI-02",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,1,ETI-2020-II-K1-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-001,"ETI-01, ETI-02",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,6,ETI-2010-II-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-001,"ETI-01, ETI-02",ETI-10,Diskriminacija i solidarnost,Potvrđeno,2,ETI-2015-I-K1-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-001,"ETI-01, ETI-02",ETI-15,Životinje i moralni status,Potvrđeno,2,ETI-2014-I-K1-P18,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-002,"ETI-01, ETI-02",ETI-03,"Sloboda, savjest i odgovornost",Potvrđeno,1,ETI-2011-II-K1-P8,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-002,"ETI-01, ETI-02",ETI-05,"Dobro, sreća i vrlina",Potvrđeno,1,ETI-2011-I-K1-P6,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-002,"ETI-01, ETI-02",ETI-06,Dužnost i moralni zakon,Potvrđeno,2,ETI-2010-II-K1-P8,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-002,"ETI-01, ETI-02",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,1,ETI-2010-II-K1-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-003,"ETI-01, ETI-02",ETI-03,"Sloboda, savjest i odgovornost",Potvrđeno,4,ETI-2011-I-K1-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-003,"ETI-01, ETI-02",ETI-04,"Osoba, identitet i dostojanstvo",Potvrđeno,1,ETI-2015-I-K1-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-003,"ETI-01, ETI-02",ETI-06,Dužnost i moralni zakon,Potvrđeno,2,ETI-2011-II-K1-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-003,"ETI-01, ETI-02",ETI-10,Diskriminacija i solidarnost,Potvrđeno,1,ETI-2018-II-K1-P21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-004,"ETI-01, ETI-02",ETI-03,"Sloboda, savjest i odgovornost",Potvrđeno,4,ETI-2010-I-K1-P21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-004,"ETI-01, ETI-02",ETI-05,"Dobro, sreća i vrlina",Potvrđeno,16,ETI-2014-I-K1-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-004,"ETI-01, ETI-02",ETI-06,Dužnost i moralni zakon,Potvrđeno,8,ETI-2016-II-K1-P19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-004,"ETI-01, ETI-02",ETI-07,Korist i posljedice,Potvrđeno,3,ETI-2023-I-K1-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-004,"ETI-01, ETI-02",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,4,ETI-2020-II-K1-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-004,"ETI-01, ETI-02",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,2,ETI-2022-I-K1-P19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-004,"ETI-01, ETI-02",ETI-16,Dionici i sukob vrijednosti,Potvrđeno,1,ETI-2017-II-K1-P21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-005,"ETI-01, ETI-02",ETI-03,"Sloboda, savjest i odgovornost",Potvrđeno,8,ETI-2016-I-K1-P9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-005,"ETI-01, ETI-02",ETI-05,"Dobro, sreća i vrlina",Potvrđeno,2,ETI-2023-II-K1-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-005,"ETI-01, ETI-02",ETI-06,Dužnost i moralni zakon,Potvrđeno,2,ETI-2021-II-K1-P6,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-005,"ETI-01, ETI-02",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,7,ETI-2016-I-K1-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-005,"ETI-01, ETI-02",ETI-16,Dionici i sukob vrijednosti,Potvrđeno,8,ETI-2016-II-K1-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-005,"ETI-01, ETI-02",ETI-18,"Argument, prigovor i obrazloženje izbora",Potvrđeno,1,ETI-2012-II-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-006,"ETI-01, ETI-02",ETI-03,"Sloboda, savjest i odgovornost",Potvrđeno,1,ETI-2024-I-K1-P9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-007,"ETI-01, ETI-02",ETI-03,"Sloboda, savjest i odgovornost",Potvrđeno,1,ETI-2018-II-K1-P7,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-007,"ETI-01, ETI-02",ETI-06,Dužnost i moralni zakon,Potvrđeno,4,ETI-2021-II-K1-P8,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-007,"ETI-01, ETI-02",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,5,ETI-2020-I-K1-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-007,"ETI-01, ETI-02",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,2,ETI-2026-II-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-007,"ETI-01, ETI-02",ETI-10,Diskriminacija i solidarnost,Potvrđeno,1,ETI-2026-II-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-007,"ETI-01, ETI-02",ETI-16,Dionici i sukob vrijednosti,Potvrđeno,2,ETI-2021-I-K1-P17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-09-008,"ETI-03, ETI-04",ETI-01,"Moral, etika i vrijednosti",Potvrđeno,1,ETI-2025-II-P3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-003,"ETI-03, ETI-04",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,3,ETI-2022-II-K1-P19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-004,"ETI-03, ETI-04",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,1,ETI-2024-II-K1-P5,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-005,"ETI-03, ETI-04",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,2,ETI-2024-I-K1-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-006,"ETI-05, ETI-06, ETI-07",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,22,ETI-2011-I-K1-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-006,"ETI-05, ETI-06, ETI-07",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,31,ETI-2010-I-K1-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-006,"ETI-05, ETI-06, ETI-07",ETI-10,Diskriminacija i solidarnost,Potvrđeno,9,ETI-2014-I-K1-P9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-007,"ETI-05, ETI-06, ETI-07",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,13,ETI-2010-II-K1-P4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-007,"ETI-05, ETI-06, ETI-07",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,4,ETI-2021-II-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-009,"ETI-05, ETI-06, ETI-07",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,3,ETI-2012-II-K1-P30,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-009,"ETI-05, ETI-06, ETI-07",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,4,ETI-2010-I-K1-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-10-009,"ETI-05, ETI-06, ETI-07",ETI-10,Diskriminacija i solidarnost,Potvrđeno,2,ETI-2022-I-K1-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-001,"ETI-05, ETI-06, ETI-07",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,9,ETI-2010-II-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-001,"ETI-05, ETI-06, ETI-07",ETI-10,Diskriminacija i solidarnost,Potvrđeno,2,ETI-2022-I-K1-P9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-001,"ETI-05, ETI-06, ETI-07",ETI-13,Bioetičke dvojbe i autonomija,Potvrđeno,1,ETI-2018-II-K1-P22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-002,"ETI-05, ETI-06, ETI-07",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,13,ETI-2013-I-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-002,"ETI-05, ETI-06, ETI-07",ETI-10,Diskriminacija i solidarnost,Potvrđeno,1,ETI-2025-I-P9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-003,"ETI-05, ETI-06, ETI-07",ETI-04,"Osoba, identitet i dostojanstvo",Potvrđeno,1,ETI-2013-I-K1-P18,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-003,"ETI-05, ETI-06, ETI-07",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,5,ETI-2011-II-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-004,"ETI-05, ETI-06, ETI-07",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,1,ETI-2025-II-P9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-004,"ETI-05, ETI-06, ETI-07",ETI-11,Odgovornost u javnom prostoru,Potvrđeno,1,ETI-2026-I-P8,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-005,"ETI-05, ETI-06, ETI-07",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,3,ETI-2014-II-K1-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-005,"ETI-05, ETI-06, ETI-07",ETI-10,Diskriminacija i solidarnost,Potvrđeno,3,ETI-2021-II-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-005,"ETI-05, ETI-06, ETI-07",ETI-12,"Znanost, tehnologija i privatnost",Potvrđeno,1,ETI-2018-I-K1-P6,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-005,"ETI-05, ETI-06, ETI-07",ETI-13,Bioetičke dvojbe i autonomija,Potvrđeno,1,ETI-2020-II-K1-P9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-006,"ETI-08, ETI-09, ETI-10",ETI-11,Odgovornost u javnom prostoru,Potvrđeno,17,ETI-2013-II-K1-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-006,"ETI-08, ETI-09, ETI-10",ETI-13,Bioetičke dvojbe i autonomija,Potvrđeno,10,ETI-2011-I-K1-P28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-007,"ETI-08, ETI-09, ETI-10",ETI-13,Bioetičke dvojbe i autonomija,Potvrđeno,2,ETI-2015-I-K1-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-008,"ETI-08, ETI-09, ETI-10",ETI-11,Odgovornost u javnom prostoru,Potvrđeno,2,ETI-2011-II-K1-P30,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-008,"ETI-08, ETI-09, ETI-10",ETI-13,Bioetičke dvojbe i autonomija,Potvrđeno,2,ETI-2016-I-K1-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-009,"ETI-08, ETI-09, ETI-10",ETI-11,Odgovornost u javnom prostoru,Potvrđeno,1,ETI-2026-I-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-009,"ETI-08, ETI-09, ETI-10",ETI-13,Bioetičke dvojbe i autonomija,Potvrđeno,3,ETI-2012-I-K1-P9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-010,"ETI-08, ETI-09, ETI-10",ETI-11,Odgovornost u javnom prostoru,Potvrđeno,5,ETI-2022-II-K1-P17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-11-012,"ETI-08, ETI-09, ETI-10",ETI-11,Odgovornost u javnom prostoru,Potvrđeno,1,ETI-2023-II-K1-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-12-002,"ETI-11, ETI-12, ETI-13",ETI-15,Životinje i moralni status,Potvrđeno,1,ETI-2024-II-K1-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-12-003,"ETI-11, ETI-12, ETI-13",ETI-15,Životinje i moralni status,Potvrđeno,2,ETI-2023-I-K1-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-12-004,"ETI-11, ETI-12, ETI-13",ETI-14,Okoliš i odgovornost prema budućima,Potvrđeno,2,ETI-2011-II-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-12-006,"ETI-11, ETI-12, ETI-13",ETI-14,Okoliš i odgovornost prema budućima,Potvrđeno,15,ETI-2010-I-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-12-006,"ETI-11, ETI-12, ETI-13",ETI-15,Životinje i moralni status,Potvrđeno,19,ETI-2010-II-K1-P14,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-12-007,"ETI-11, ETI-12, ETI-13",ETI-14,Okoliš i odgovornost prema budućima,Potvrđeno,5,ETI-2012-I-K1-P27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-12-007,"ETI-11, ETI-12, ETI-13",ETI-15,Životinje i moralni status,Potvrđeno,1,ETI-2016-I-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-12-008,"ETI-11, ETI-12, ETI-13",ETI-14,Okoliš i odgovornost prema budućima,Potvrđeno,2,ETI-2017-I-K1-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-12-008,"ETI-11, ETI-12, ETI-13",ETI-15,Životinje i moralni status,Potvrđeno,3,ETI-2010-I-K1-P29,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-001,"ETI-14, ETI-15",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,4,ETI-2015-II-K1-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-003,"ETI-14, ETI-15",ETI-06,Dužnost i moralni zakon,Potvrđeno,5,ETI-2010-II-K1-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-003,"ETI-14, ETI-15",ETI-07,Korist i posljedice,Potvrđeno,1,ETI-2015-II-K1-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-004,"ETI-14, ETI-15",ETI-01,"Moral, etika i vrijednosti",Potvrđeno,59,ETI-2010-I-K1-P15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-004,"ETI-14, ETI-15",ETI-02,Činjenice i vrijednosni sudovi,Potvrđeno,3,ETI-2012-II-K1-P9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-004,"ETI-14, ETI-15",ETI-03,"Sloboda, savjest i odgovornost",Potvrđeno,7,ETI-2012-I-K1-P22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-004,"ETI-14, ETI-15",ETI-04,"Osoba, identitet i dostojanstvo",Potvrđeno,5,ETI-2013-II-K1-P17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-004,"ETI-14, ETI-15",ETI-05,"Dobro, sreća i vrlina",Potvrđeno,51,ETI-2010-I-K1-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-004,"ETI-14, ETI-15",ETI-06,Dužnost i moralni zakon,Potvrđeno,38,ETI-2010-I-K1-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-004,"ETI-14, ETI-15",ETI-07,Korist i posljedice,Potvrđeno,31,ETI-2010-I-K1-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-004,"ETI-14, ETI-15",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,10,ETI-2012-I-K1-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-004,"ETI-14, ETI-15",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,10,ETI-2011-II-K1-P6,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-004,"ETI-14, ETI-15",ETI-12,"Znanost, tehnologija i privatnost",Potvrđeno,2,ETI-2012-I-K1-P17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-005,"ETI-14, ETI-15",ETI-01,"Moral, etika i vrijednosti",Potvrđeno,39,ETI-2010-I-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-005,"ETI-14, ETI-15",ETI-02,Činjenice i vrijednosni sudovi,Potvrđeno,1,ETI-2015-II-K1-P7,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-005,"ETI-14, ETI-15",ETI-03,"Sloboda, savjest i odgovornost",Potvrđeno,2,ETI-2011-I-K1-P30,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-005,"ETI-14, ETI-15",ETI-05,"Dobro, sreća i vrlina",Potvrđeno,11,ETI-2010-I-K1-P30,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-005,"ETI-14, ETI-15",ETI-06,Dužnost i moralni zakon,Potvrđeno,25,ETI-2010-I-K1-P17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-005,"ETI-14, ETI-15",ETI-07,Korist i posljedice,Potvrđeno,19,ETI-2010-II-K1-P27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-005,"ETI-14, ETI-15",ETI-08,"Pravednost, prava i jednakost",Potvrđeno,2,ETI-2015-I-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-005,"ETI-14, ETI-15",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,1,ETI-2015-I-K1-P14,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-006,"ETI-14, ETI-15",ETI-01,"Moral, etika i vrijednosti",Potvrđeno,2,ETI-2014-I-K1-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-006,"ETI-14, ETI-15",ETI-03,"Sloboda, savjest i odgovornost",Potvrđeno,3,ETI-2020-II-K1-P17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-006,"ETI-14, ETI-15",ETI-04,"Osoba, identitet i dostojanstvo",Potvrđeno,2,ETI-2015-I-K1-P19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-006,"ETI-14, ETI-15",ETI-05,"Dobro, sreća i vrlina",Potvrđeno,6,ETI-2011-I-K1-P29,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-006,"ETI-14, ETI-15",ETI-06,Dužnost i moralni zakon,Potvrđeno,3,ETI-2012-II-K1-P27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-006,"ETI-14, ETI-15",ETI-07,Korist i posljedice,Potvrđeno,9,ETI-2011-I-K1-P27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-006,"ETI-14, ETI-15",ETI-09,"Odnosi, zajednica i različitost",Potvrđeno,1,ETI-2015-II-K1-P21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-007,"ETI-14, ETI-15",ETI-06,Dužnost i moralni zakon,Potvrđeno,1,ETI-2010-II-K1-P26,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-13-007,"ETI-14, ETI-15",ETI-13,Bioetičke dvojbe i autonomija,Potvrđeno,1,ETI-2012-II-K1-P11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-001,ETI-16,ETI-08,"Pravednost, prava i jednakost",Potvrđeno,1,ETI-2020-II-K1-P16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-002,ETI-16,ETI-02,Činjenice i vrijednosni sudovi,Potvrđeno,12,ETI-2010-I-K1-P2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-005,ETI-17,ETI-05,"Dobro, sreća i vrlina",Potvrđeno,1,ETI-2018-II-K1-P5,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-005,ETI-17,ETI-08,"Pravednost, prava i jednakost",Pisanje,1,ETI-2023-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-005,ETI-17,ETI-09,"Odnosi, zajednica i različitost",Pisanje,2,ETI-2019-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-005,ETI-17,ETI-12,"Znanost, tehnologija i privatnost",Pisanje,1,ETI-2024-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-005,ETI-17,ETI-19,Esej uz polazni tekst,Pisanje,4,ETI-2019-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-006,ETI-17,ETI-15,Životinje i moralni status,Potvrđeno,1,ETI-2018-II-K1-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-007,ETI-18,ETI-05,"Dobro, sreća i vrlina",Pisanje,1,ETI-2024-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-007,ETI-18,ETI-12,"Znanost, tehnologija i privatnost",Pisanje,1,ETI-2025-II-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-007,ETI-18,ETI-15,Životinje i moralni status,Pisanje,1,ETI-2026-II-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-007,ETI-18,ETI-19,Esej uz polazni tekst,Pisanje,10,ETI-2010-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-05,"Dobro, sreća i vrlina",Pisanje,1,ETI-2018-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-06,Dužnost i moralni zakon,Pisanje,1,ETI-2022-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-08,"Pravednost, prava i jednakost",Pisanje,2,ETI-2021-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-10,Diskriminacija i solidarnost,Pisanje,1,ETI-2020-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-11,Odgovornost u javnom prostoru,Pisanje,1,ETI-2022-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-12,"Znanost, tehnologija i privatnost",Pisanje,1,ETI-2023-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-13,Bioetičke dvojbe i autonomija,Pisanje,1,ETI-2020-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-15,Životinje i moralni status,Pisanje,1,ETI-2018-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-16,Dionici i sukob vrijednosti,Pisanje,1,ETI-2021-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-17,Usporedba dvaju etičkih pristupa,Pisanje,1,ETI-2019-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-17,Usporedba dvaju etičkih pristupa,Potvrđeno,1,ETI-2021-I-K1-P23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-009,ETI-18,ETI-19,Esej uz polazni tekst,Pisanje,20,ETI-2010-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-011,ETI-19,ETI-11,Odgovornost u javnom prostoru,Potvrđeno,1,ETI-2020-I-K1-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-011,ETI-19,ETI-13,Bioetičke dvojbe i autonomija,Potvrđeno,2,ETI-2019-I-K1-P25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+ETI,ETI-14-011,ETI-19,ETI-15,Životinje i moralni status,Potvrđeno,1,ETI-2020-I-K1-P24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-09-002,"FIL-01, FIL-02",FIL-04,Supstancija i uzročnost,Potvrđeno,2,FIL-2011-II-K1-P20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-09-002,"FIL-01, FIL-02",FIL-06,"Mišljenje, vjerovanje i opravdanje",Potvrđeno,1,FIL-2014-I-K1-P19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-09-004,"FIL-01, FIL-02",FIL-03,Zbilja i pojava,Potvrđeno,3,FIL-2010-I-K1-P10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.

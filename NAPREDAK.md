@@ -4,7 +4,7 @@ U 35 planova izdvojeno je 62.764 zapisa. Uključeni su podzadatci i oznake skupi
 
 [Revizija registra skripti po zahtjevu](rokovi-obradeni/Skripte/README.md) · [Ljestvice pisanja od 2016.](rokovi-obradeni/HRV/Ljestvice.csv)
 
-[Zahtjevi bez kandidata za vezu](rokovi-obradeni/Zahtjevi-bez-veze.csv) obuhvaćaju 923 kataloških stavki te dodatne popise i priloge. To znači da u izvatku nema povezanoga starog pitanja. Za nova djela i druge zahtjeve bez primjera treba napisati vlastite vježbe. [Razlike u poglavljima](rokovi-obradeni/Razlike-poglavlja.csv) mogu značiti da pitanje pripada posebnoj lekciji dok plan upućuje na širi pregled.
+[Zahtjevi bez kandidata za vezu](rokovi-obradeni/Zahtjevi-bez-veze.csv) obuhvaćaju 881 kataloških stavki te dodatne popise i priloge. To znači da u izvatku nema povezanoga starog pitanja. Za nova djela i druge zahtjeve bez primjera treba napisati vlastite vježbe. [Razlike u poglavljima](rokovi-obradeni/Razlike-poglavlja.csv) mogu značiti da pitanje pripada posebnoj lekciji dok plan upućuje na širi pregled.
 
 [Odluke o bodovanju](rokovi-obradeni/Odluke-bodovanje.csv) · [podzadatci povezivanja](rokovi-obradeni/Povezivanje.csv) · [ograničenja i primjeri](rokovi-obradeni/Iznimke.md) · [knjižice polaznih tekstova Hrvatskoga](rokovi-obradeni/HRV/Polazni-tekstovi.csv)
 
@@ -16,7 +16,7 @@ U 35 planova izdvojeno je 62.764 zapisa. Uključeni su podzadatci i oznake skupi
 
 [Ograničenja prema podzadatcima](rokovi-obradeni/Ogranicenja-skupina.csv) čuvaju polaznu i zbirnu procjenu. Kad je pojedini odgovor otvoren, i cijeli zadatak ostaje otvoren. Djelomične i povijesne veze ne ulaze u pune potvrde.
 
-[Pregled po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je 28440 zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Za [slušanje prema službenim prijepisima](analiza/ENG/pregled/Slusanje.md) posebno se vodi provjera zvuka.
+[Pregled po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je 29354 zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Za [slušanje prema službenim prijepisima](analiza/ENG/pregled/Slusanje.md) posebno se vodi provjera zvuka.
 
 [Lokalna provjera i objava app #54](provjera/Skripte-2027.md) · Hrvatski, Matematika, Engleski i Kemija.
 
@@ -74,7 +74,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
 | Talijanski jezik · B | [37/43](analiza/TAL-B/Ulazi.csv) | [17](predmeti/TAL-B.md) | [1479](rokovi-obradeni/Jezici/README.md) | P 0 · D 0 · A 1479 | [Samo najava](rokovi-obradeni/Skripte/TAL-B.csv) | — | — | — | Povezati slušanje i ključeve. Izraditi lekcije prema planu. |
 | Glazbena umjetnost | [38/45](analiza/GLU/Ulazi.csv) | [24](predmeti/GLU.md) | [1518](rokovi-obradeni/Dodatni/README.md) | P 0 · D 0 · A 36 | [Samo najava](rokovi-obradeni/Skripte/GLU.csv) | — | — | — | Provjeriti knjižice za 2023. i 2024. te prava na zvuk. Izraditi lekcije prema planu. |
 | Vjeronauk | [40/45](analiza/VJE/Ulazi.csv) · [40 istih otisaka](analiza/VJE/Ponovni-dohvat.csv) | [22](predmeti/VJE.md) | [1248](rokovi-obradeni/Dodatni/README.md) · [1248 pregledano](rokovi-obradeni/Status-sastavnica.csv) · [168/168 podzadataka povezivanja (broj skupina 42)](rokovi-obradeni/Dodatni/VJE-podzadatci.csv) | P 1115 · D 111 · A 0 · otvoreno 20 | [Samo najava](rokovi-obradeni/Skripte/VJE.csv) | — | — | — | Provjeriti izvore citata i ponuđene odgovore. Izraditi lekcije prema planu. |
-| Etika | [49/54](analiza/ETI/Ulazi.csv) | [20](predmeti/ETI.md) | [914](rokovi-obradeni/Dodatni/README.md) | P 0 · D 0 · A 21 | [Samo najava](rokovi-obradeni/Skripte/ETI.csv) | — | — | — | Odvojiti esej i kriterije procjene. Izraditi lekcije prema planu. |
+| Etika | [49/54](analiza/ETI/Ulazi.csv) | [20](predmeti/ETI.md) | [914](rokovi-obradeni/Dodatni/README.md) · [914 pregledano](rokovi-obradeni/Status-sastavnica.csv) | P 865 · D 0 · A 0 · otvoreno 15 | [Samo najava](rokovi-obradeni/Skripte/ETI.csv) | — | — | — | Odvojiti esej i kriterije procjene. Izraditi lekcije prema planu. |
 | Češki jezik | [5/7](analiza/CES/Ulazi.csv) | [17](predmeti/CES.md) | [112](rokovi-obradeni/Ostali/README.md) | P 0 · D 0 · A 26 | [Nema predmeta u registru](rokovi-obradeni/Skripte/CES.csv) | — | — | — | Usporediti povijesne razine i pisanje. Dodati predmet u registar. |
 | Srpski jezik | [41/47](analiza/SRP/Ulazi.csv) | [19](predmeti/SRP.md) | [2004](rokovi-obradeni/Ostali/README.md) | P 0 · D 0 · A 168 | [Nema predmeta u registru](rokovi-obradeni/Skripte/SRP.csv) | — | — | — | Usporediti povijesne razine i pisanje. Dodati predmet u registar. |
 | Mađarski jezik i književnost | [26/32](analiza/MAG/Ulazi.csv) | [19](predmeti/MAG.md) | [1006](rokovi-obradeni/Ostali/README.md) | P 0 · D 0 · A 137 | [Nema predmeta u registru](rokovi-obradeni/Skripte/MAG.csv) | — | — | — | Usporediti povijesne razine i pisanje. Dodati predmet u registar. |

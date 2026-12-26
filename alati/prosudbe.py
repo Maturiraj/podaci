@@ -16,14 +16,29 @@ def pages(digest):
     with fitz.open(path) as pdf:
         return len(pdf)
 
+def subject_of(plan):
+    return plan.split('-')[0]
+
+def chapter_prefix(plan):
+    """Oznake poglavlja jezika nemaju crticu razine: NJEM-A → NJEMA-01."""
+    return (plan+' ',plan+'-',plan.replace('-','')+'-')
+
 def inventory():
     for group in ('Izborni','Dodatni'):
         prior={r['Čestica']:r for r in rows(dest/group/'Veze.csv')}
         for r in rows(dest/group/'Cestice.csv'):
             k=r['Čestica']
             b=prior[k]
-            essay = r['Predmet'] in ('FIL','LIU') and r['Vrsta']=='esej'
+            essay = r['Predmet'] in ('FIL','LIU','ETI') and r['Vrsta']=='esej'
             yield k,r['Knjižica ID'],r['Predmet'],'Pisanje' if essay else 'Knjižica',r['Paket'],r['SHA256'],r['NCVVO'],b['Ishod'],b['Poglavlje']
+    for group in ('Jezici','Ostali'):
+        prior={r['Čestica']:r for r in rows(dest/group/'Veze.csv')}
+        for r in rows(dest/group/'Cestice.csv'):
+            k=r['Čestica']
+            b=prior[k]
+            part=r.get('Sastavnica') or ('Pisanje' if r['Oblik']=='Pisanje' else 'Knjižica')
+            exam=r.get('Razinski rok') or r['Izdanje']
+            yield k,exam,r['Plan'],part,r['Paket'],r['SHA256'],r['NCVVO'],b['Ishod'],b['Poglavlje']
     books={r['ID roka']:r for r in rows(dest/'MAT/Rokovi.csv')}
     for r in rows(dest/'MAT/Zadatci.csv'):
         e=r['ID roka']
@@ -89,7 +104,7 @@ def generate():
             if r['Provjera']=='Provjerena odluka i knjižica' and r['Opseg odluke'].startswith('Bod svima')}
     transcripts={(r['Ispit'],r['Knjižica SHA256']):r['Prijepis SHA256'] for r in rows(dest/'Prijepisi.csv')}
     result={}
-    for subject in sorted({v[1][:3] for v in data.values()}):
+    for subject in sorted({subject_of(v[1]) for v in data.values()}):
         folder=root/'analiza'/subject/'pregled'
         for file in sorted([*folder.glob('Kontekst-*.csv'),*folder.glob('Slusanje-*.csv')]):
             kind,edition=file.stem.split('-',1)
@@ -98,7 +113,7 @@ def generate():
                 for r in csv.DictReader(f,delimiter=';'):
                     k=r['ID']
                     e,plan,part,pack,sha,url,old,prior=data[k]
-                    assert e==edition and plan[:3]==subject and k not in result,k
+                    assert e==edition and subject_of(plan)==subject and k not in result,k
                     assert (pack,sha) in packets and 1<=int(r['Od stranice'])<=int(r['Do stranice'])<=pages(sha),k
                     assert (part=='Slušanje')==(kind=='Slusanje'),k
                     if part=='Slušanje':
@@ -119,7 +134,7 @@ def generate():
                         assert k in credit and not codes and not chapter and r['Ključ SHA256'],k
                     if status not in ('Bod svima','Otvoreno','Skupina','Izuzeto u knjižici','Povijesna iznimka') or codes:
                         assert set(codes.split('|'))<=catalog[plan],(k,codes)
-                        assert all((x.startswith(plan+' ') or x.startswith(plan+'-') or (plan=='SOC' and x.startswith('S') and x[1:].isdigit())) and x in chapters for x in chapter.split('|')),(k,chapter)
+                        assert all((x.startswith(chapter_prefix(plan)) or (plan=='SOC' and x.startswith('S') and x[1:].isdigit())) and x in chapters for x in chapter.split('|')),(k,chapter)
                     key,page=r['Ključ SHA256'],r['Stranica ključa']
                     if key:
                         # Odluka NCVVO-a može biti zaseban paket (PIG 2023., prvi rok).

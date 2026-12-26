@@ -8,6 +8,11 @@ def rows(name):
     with (root/name).open(encoding="utf-8-sig", newline="") as f:
         yield from csv.DictReader(f)
 
+def plan_of(ident):
+    """NJEM-A-2018-I-R1 → NJEM-A, KEM-2018-I-K1-P1 → KEM."""
+    subject,level=ident.split('-')[:2]
+    return subject+'-'+level if level in ('A','B') else subject
+
 def link(label, path):
     if not (root/path).is_file():
         raise FileNotFoundError(path)
@@ -85,7 +90,7 @@ def report():
     checked=defaultdict(int)
     no_scale={r['ID'] for r in rows('analiza/FIL/Eseji.csv') if r['Dokaz o bodovanju']!='Razrađeni kriteriji teme'}
     for row in rows(prefix+'Prosudbe.csv'):
-        plan=row['ID'][:5] if row['ID'][:3] in ('MAT','ENG') else row['ID'][:3]
+        plan=plan_of(row['ID'])
         assert row['ID'] in counts[plan]
         assert row['ID'] not in reviewed_ids[plan]
         reviewed_ids[plan].add(row['ID'])
