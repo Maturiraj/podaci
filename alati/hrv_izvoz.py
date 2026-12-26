@@ -47,8 +47,14 @@ def build():
                 other=next(t for t in c['texts'] if t.startswith('Na kraju perona'))
                 c['texts'].append(text+'\n\nNa peronu\n\n'+other)
             c['tasks'].append(dict(id='H'+num+'-B'+i,q=q,a=answers[i],text=pos,kind='Čitanje s dokazima'))
+    for i,line in enumerate((HR/'epovi.txt').read_text().splitlines(),1):
+        h,work,scene,q,a=line.split('|')
+        c=chapters[h.lower()]
+        assert work and scene and q and a
+        c['tasks'].append(dict(id=f'{h}-E{i}',q=q,a=a,text=len(c['texts']),kind='Prepoznaj djelo'))
+        c['texts'].append('Prepričan prizor\n\n'+scene)
     tasks=[t for c in chapters.values() for t in c['tasks']]
-    assert len(chapters)==32 and len(tasks)==len(set(t['id'] for t in tasks))==198
+    assert len(chapters)==32 and len(tasks)==len(set(t['id'] for t in tasks))==206
     assert sum(t['kind']=='Kataloška stavka' for t in tasks)==65
     return json.dumps(chapters,ensure_ascii=False,indent=2)+'\n'
 

@@ -55,7 +55,7 @@ async function verify(browser, width, group) {
   try {
     await Promise.all([375,1280].map(async w=>{
       const [a,b] = await Promise.all([0,1].map(g=>verify(browser,w,g)))
-      assert.equal(a[0]+b[0],process.env.SAMO_ISHODI ? 65 : 198)
+      assert.equal(a[0]+b[0],process.env.SAMO_ISHODI ? 65 : 206)
       assert.equal(a[1]+b[1],65)
       console.log('OK',w,a[0]+b[0],a[1]+b[1])
     }))

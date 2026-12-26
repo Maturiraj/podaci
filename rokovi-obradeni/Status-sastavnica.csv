@@ -537,8 +537,8 @@ MAT-A,MAT-A-2022-II,Matematika,62,0,0,0,0,0,0,62
 MAT-A,MAT-A-2023-I,Matematika,62,0,0,0,0,0,0,62
 MAT-A,MAT-A-2023-II,Matematika,62,0,0,0,0,0,0,62
 MAT-A,MAT-A-2024-I,Matematika,62,0,0,0,0,0,0,62
-MAT-A,MAT-A-2024-II,Matematika,62,0,0,0,0,0,0,62
-MAT-A,MAT-A-2025-I,Matematika,55,0,0,0,0,0,0,55
+MAT-A,MAT-A-2024-II,Matematika,62,50,0,1,0,11,0,0
+MAT-A,MAT-A-2025-I,Matematika,55,48,2,0,0,5,0,0
 MAT-A,MAT-A-2025-II,Matematika,55,48,2,0,0,5,0,0
 MAT-A,MAT-A-2026-I,Matematika,55,47,2,1,0,5,0,0
 MAT-A,MAT-A-2026-II,Matematika,55,49,0,1,0,5,0,0
@@ -574,8 +574,8 @@ MAT-B,MAT-B-2022-II,Matematika,50,0,0,0,0,0,0,50
 MAT-B,MAT-B-2023-I,Matematika,50,0,0,0,0,0,0,50
 MAT-B,MAT-B-2023-II,Matematika,50,0,0,0,0,0,0,50
 MAT-B,MAT-B-2024-I,Matematika,50,0,0,0,0,0,0,50
-MAT-B,MAT-B-2024-II,Matematika,50,0,0,0,0,0,0,50
-MAT-B,MAT-B-2025-I,Matematika,45,0,0,0,0,0,0,45
+MAT-B,MAT-B-2024-II,Matematika,50,39,1,0,0,10,0,0
+MAT-B,MAT-B-2025-I,Matematika,45,36,3,0,0,5,1,0
 MAT-B,MAT-B-2025-II,Matematika,45,38,2,0,0,5,0,0
 MAT-B,MAT-B-2026-I,Matematika,45,39,1,0,0,5,0,0
 MAT-B,MAT-B-2026-II,Matematika,45,38,2,0,0,5,0,0
@@ -679,5 +679,5 @@ SOC,SOC-2024-I,Knjižica,38,0,0,0,0,0,0,38
 SOC,SOC-2024-II,Knjižica,38,0,0,0,0,0,0,38
 SOC,SOC-2025-I,Knjižica,38,0,0,0,0,0,0,38
 SOC,SOC-2025-II,Knjižica,38,0,0,0,0,0,0,38
-SOC,SOC-2026-I,Knjižica,38,0,0,0,0,0,0,38
+SOC,SOC-2026-I,Knjižica,38,31,7,0,0,0,0,0
 SOC,SOC-2026-II,Knjižica,38,0,0,0,0,0,0,38
