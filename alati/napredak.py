@@ -62,6 +62,12 @@ def report():
     yield "[Odluke o bodovanju](rokovi-obradeni/Odluke-bodovanje.csv) · [podzadatci povezivanja](rokovi-obradeni/Povezivanje.csv) · [ograničenja i primjeri](rokovi-obradeni/Iznimke.md) · [knjižice polaznih tekstova Hrvatskoga](rokovi-obradeni/HRV/Polazni-tekstovi.csv)\n"
     audio=list(rows(prefix+'Snimke.csv'))
     yield f"[Snimke stranih jezika](rokovi-obradeni/Snimke.csv) · dekodirano {sum(r['Provjera']=='Dekodirano' for r in audio)} od {len(audio)}. Sadržaj snimke treba upariti s pitanjima. [Kandidati za ključeve](rokovi-obradeni/Kandidati-kljuceva.csv) temelje se na nazivu i paketu.\n"
+    schedule=list(rows(prefix+'Raspored-snimki.csv'))
+    assert {r['Snimka SHA256'] for r in schedule}=={r['SHA256'] for r in audio}
+    assert len(schedule)==len(audio)
+    affected={r['Ispit'] for r in schedule if r['Nedostaju dijelovi']}
+    excluded=[r for r in schedule if r['Status'].startswith('Isključiti')]
+    yield f"[Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Broj nepotpunih nizova je {len(affected)}, a broj izdvojenih datoteka drugog predmeta {len(excluded)}.\n"
     checked=defaultdict(int)
     for row in rows(prefix+'Prosudbe.csv'):
         plan=row['ID'][:5] if row['ID'][:3] in ('MAT','ENG') else row['ID'][:3]
@@ -118,6 +124,10 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                          'LAT':'Provjeriti inačicu teksta i prijevod',
                          'GRK':'Provjeriti grčko pismo i prijevod'}
                 default='Povezati slušanje i ključeve' if '/Jezici/' in sources[k] else 'Usporediti povijesne razine i pisanje'
+                if k=='NJEM-B':
+                    default='Potražiti dijelove 1–4 za 2014-II'
+                elif k=='SPA-A':
+                    default='Izostaviti englesku snimku iz 2025-II i provjeriti redoslijed'
                 action='Dodati predmet u registar' if availability.startswith('Nema') else 'Izraditi lekcije prema planu'
                 cells.extend([link(availability,inventory),'—','—','—',tasks.get(k.split('-')[0],default)+'. '+action+'.'])
             else:
