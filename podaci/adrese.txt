@@ -62,3 +62,8 @@ SVI|Državna matura · materijali|https://drzavna-matura.com/
 SVI|Skole.hr · portal|https://www.skole.hr/
 SVI|Maturant · materijali|https://www.maturant.hr/
 SVI|Pripreme za maturu · Algebra|https://www.algebra.hr/pripreme-za-drzavnu-maturu/
+SPA|Centro Virtual Cervantes · materijali za nastavu|https://cvc.cervantes.es/ensenanza/
+SPA|OpenLearn · španjolski kroz svakodnevne situacije|https://www.open.edu/openlearn/languages/spanish
+SPA|StudySpanish · gramatičke lekcije i vježbe|https://studyspanish.com/grammar
+SPA|SpanishDict · gramatičke lekcije|https://www.spanishdict.com/guide
+SPA|RAE · gramatika|https://www.rae.es/gram%C3%A1tica/

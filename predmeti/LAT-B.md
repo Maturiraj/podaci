@@ -2,7 +2,7 @@
 
 [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
-**18 predloženih poglavlja** za maturu 2026./2027. Prvi rok 3. 6. Drugi rok 3. 9.
+**Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 18 · Prvi rok 3. 6. · Drugi rok 3. 9.
 
 ## Službeni okvir
 
@@ -60,7 +60,6 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 Katalog zasebno za A i B, kritičko izdanje teksta i Perseus za usporedbu oblika. Zabilježiti knjigu i redak.
 
 - [Dickinson · Allen and Greenough](https://dcc.dickinson.edu/grammar/latin/alphabet)
-- [University of Chicago · latinski rječnici](https://logeion.uchicago.edu/)
 - [www.perseus.tufts.edu](https://www.perseus.tufts.edu/)
 
 ## Provjera prije pisanja
@@ -68,3 +67,7 @@ Katalog zasebno za A i B, kritičko izdanje teksta i Perseus za usporedbu oblika
 1. Usporediti naziv teme s ishodom za ovaj predmet i razinu. Zabilježiti stranicu, redak i eventualne iznimke.
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
+
+## Povezani rokovi
+
+[Popis izvornih poveznica za ovaj plan](../rokovi/LAT-B.csv) · 29 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.

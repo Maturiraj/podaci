@@ -51,8 +51,8 @@ SVI,Srednja.hr · matura,https://www.srednja.hr/matura/,HTML,https://www.srednja
 SVI,Algebra Bernays · opis priprema na Srednja.hr,https://www.srednja.hr/matura/vijesti/89839/matura-je-sve-blize-ove-pripreme-do-kraja-godine-mozes-upisati-s-popustom/vijest,HTML,https://www.srednja.hr/matura/vijesti/89839/matura-je-sve-blize-ove-pripreme-do-kraja-godine-mozes-upisati-s-popustom/vijest,Matura je sve bliže: Ove pripreme do kraja godine možeš upisati s popustom
 LAT,Dickinson · Allen and Greenough,https://dcc.dickinson.edu/grammar/latin/alphabet,HTML,https://dcc.dickinson.edu/grammar/latin/alphabet,THE ALPHABET | Dickinson College Commentaries
 GRK,Dickinson · Greek Grammar,https://dcc.dickinson.edu/grammar/goodell/alphabet,HTML,https://dcc.dickinson.edu/grammar/goodell/alphabet,Alphabet | Dickinson College Commentaries
-GRK,University of Chicago · grčki rječnici,https://logeion.uchicago.edu/,HTML,https://logeion.uchicago.edu/,Making sure you're not a bot!
-LAT,University of Chicago · latinski rječnici,https://logeion.uchicago.edu/,HTML,https://logeion.uchicago.edu/,Making sure you're not a bot!
+GRK,University of Chicago · grčki rječnici,https://logeion.uchicago.edu/,provjeriti,https://logeion.uchicago.edu/,Making sure you're not a bot!
+LAT,University of Chicago · latinski rječnici,https://logeion.uchicago.edu/,provjeriti,https://logeion.uchicago.edu/,Making sure you're not a bot!
 FRA,France Éducation international · primjeri DELF B2,https://www.france-education-international.fr/diplome/delf-tout-public/niveau-b2/exemples-sujets,HTML,https://www.france-education-international.fr/diplome/delf-tout-public/niveau-b2/exemples-sujets,Exemples de sujets - niveau B2 | France Éducation international
 SPA,Instituto Cervantes · čitanje po razinama,https://cvc.cervantes.es/aula/lecturas/,ReadTimeout,,
 PIG,Ustav RH · pročišćeni tekst iz 2010. provjeriti naknadne izmjene,https://narodne-novine.nn.hr/clanci/sluzbeni/2010_07_85_2422.html,HTML,https://narodne-novine.nn.hr/clanci/sluzbeni/2010_07_85_2422.html,Ustav Republike Hrvatske (pročišćeni tekst)
@@ -91,3 +91,8 @@ CES,Češki katalog i jezični priručnik ÚJČ. Naslove prevesti i potvrditi s 
 SRP,Izvorni srpski katalog i izdanja Narodne biblioteke Srbije. Provjeriti pismo i izdanje svakog ulomka.,https://digitalna.nb.rs/,HTML,https://digitalna.nb.rs/,Дигитална НБС
 MAG,Mađarski katalog i Magyar Elektronikus Könyvtár za provjeru izdanja uz jezičnog recenzenta.,https://mek.oszk.hu/,HTML,https://mek.oszk.hu/hu/,Magyar Elektronikus Könyvtár - Magyar Elektronikus Könyvtár
 ITA,Popisi u § 2.2 i 2.3 kataloga ITA te Treccani za autore. Potrebna je stručna provjera izvornika.,https://www.treccani.it/,HTML,https://www.treccani.it/,"Treccani, il portale del sapere - Treccani"
+SPA,Centro Virtual Cervantes · materijali za nastavu,https://cvc.cervantes.es/ensenanza/,ReadTimeout,,
+SPA,OpenLearn · španjolski kroz svakodnevne situacije,https://www.open.edu/openlearn/languages/spanish,404,,
+SPA,StudySpanish · gramatičke lekcije i vježbe,https://studyspanish.com/grammar,403,,
+SPA,SpanishDict · gramatičke lekcije,https://www.spanishdict.com/guide,HTML,https://www.spanishdict.com/guide,Spanish Grammar Articles and Lessons | SpanishDictionary.com
+SPA,RAE · gramatika,https://www.rae.es/gram%C3%A1tica/,HTML,https://www.rae.es/gram%C3%A1tica/,Nueva gramática de la lengua española | RAE - ASALE

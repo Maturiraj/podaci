@@ -2,7 +2,7 @@
 
 [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
-**17 predloženih poglavlja** za maturu 2026./2027. Prvi rok 1. 6., 2. 6. Drugi rok 18. 8., 19. 8.
+**Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 17 · Prvi rok 1. 6., 2. 6. · Drugi rok 18. 8., 19. 8.
 
 ## Službeni okvir
 
@@ -68,3 +68,7 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
 Naslovi su radni prijevodi. Jezični recenzent treba provjeriti izvorni katalog i popis djela prije izrade skripte.
+
+## Povezani rokovi
+
+[Popis izvornih poveznica za ovaj plan](../rokovi/CES.csv) · 2 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.

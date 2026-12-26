@@ -5,3 +5,9 @@ katalozi/
 __pycache__/
 *.tmp
 dohvat.log
+*.sqlite
+privatni*
+*.gpg
+*.pem
+*.key
+!podaci/javni-kljuc.asc

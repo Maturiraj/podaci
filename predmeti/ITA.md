@@ -2,7 +2,7 @@
 
 [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
-**20 predloženih poglavlja** za maturu 2026./2027. Prvi rok 1. 6., 2. 6. Drugi rok 18. 8., 19. 8.
+**Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 20 · Prvi rok 1. 6., 2. 6. · Drugi rok 18. 8., 19. 8.
 
 ## Službeni okvir
 
@@ -71,3 +71,7 @@ Popisi u § 2.2 i 2.3 kataloga ITA te Treccani za autore. Potrebna je stručna p
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
 
 Naslovi su radni prijevodi. Jezični recenzent treba provjeriti izvorni katalog i popis djela prije izrade skripte.
+
+## Povezani rokovi
+
+[Popis izvornih poveznica za ovaj plan](../rokovi/ITA.csv) · 56 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.

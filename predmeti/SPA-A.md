@@ -2,7 +2,7 @@
 
 [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
-**20 predloženih poglavlja** za maturu 2026./2027. Prvi rok 9. 6. Drugi rok 2. 9.
+**Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 20 · Prvi rok 9. 6. · Drugi rok 2. 9.
 
 ## Službeni okvir
 
@@ -67,9 +67,15 @@ Brojevi poglavlja su urednički prijedlog. Broj uz blok označuje broj tema. Upu
 RAE i ASALE za standard i uporabu, kataloški dodatci za gramatički opseg.
 
 - [RAE i ASALE za standard i uporabu, kataloški dodatci za gramatički opseg.](https://www.rae.es/dpd/)
+- [SpanishDict · gramatičke lekcije](https://www.spanishdict.com/guide)
+- [RAE · gramatika](https://www.rae.es/gram%C3%A1tica/)
 
 ## Provjera prije pisanja
 
 1. Usporediti naziv teme s ishodom za ovaj predmet i razinu. Zabilježiti stranicu, redak i eventualne iznimke.
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
+
+## Povezani rokovi
+
+[Popis izvornih poveznica za ovaj plan](../rokovi/SPA-A.csv) · 44 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.

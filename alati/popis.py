@@ -15,7 +15,7 @@ for rok,t,u,src in rows:
  ext=u.split('.')[-1].lower()
  kind='ZIP' if ext=='zip' else 'PDF' if ext=='pdf' else 'Drive'
  if 'prag' in u.lower():kind='Pragovi'
- elif 'distraktor' in u.lower():kind='Analiza'
+ elif 'distraktor' in u.lower() or '/analiz' in u.lower():kind='Analiza'
  elif not t:kind='Prazna oznaka'
  elif 'probni' in rok.lower():kind='Probni'
  elif re.search('glu|glazb',u+t,re.I):kind='Glazbena umjetnost'

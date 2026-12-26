@@ -2,7 +2,7 @@
 
 [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
-**32 predloženih poglavlja** za maturu 2026./2027. Prvi rok 16. 6., 17. 6. Drugi rok 23. 8., 24. 8.
+**Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 32 · Prvi rok 16. 6., 17. 6. · Drugi rok 23. 8., 24. 8.
 
 ## Službeni okvir
 
@@ -96,3 +96,9 @@ e-Lektire za provjeru izdanja i ulomaka, Hrvatski pravopis IHJJ-a za normu. Zabi
 1. Usporediti naziv teme s ishodom za ovaj predmet i razinu. Zabilježiti stranicu, redak i eventualne iznimke.
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
+
+## Povezani rokovi
+
+[Popis izvornih poveznica za ovaj plan](../rokovi/HRV.csv) · 72 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+
+Starije razine A i B služe za vježbanje pojedinačnih vještina. Format aktualnog ispita određuje katalog za 2027.

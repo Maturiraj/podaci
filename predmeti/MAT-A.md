@@ -2,7 +2,7 @@
 
 [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
-**26 predloženih poglavlja** za maturu 2026./2027. Prvi rok 24. 6. Drugi rok 30. 8.
+**Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 26 · Prvi rok 24. 6. · Drugi rok 30. 8.
 
 ## Službeni okvir
 
@@ -107,3 +107,7 @@ Službene formule MAT-T i preporuke NCVVO-a. Drugi recenzent rješava bez uvida 
 1. Usporediti naziv teme s ishodom za ovaj predmet i razinu. Zabilježiti stranicu, redak i eventualne iznimke.
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
+
+## Povezani rokovi
+
+[Popis izvornih poveznica za ovaj plan](../rokovi/MAT-A.csv) · 98 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.

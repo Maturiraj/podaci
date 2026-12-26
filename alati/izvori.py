@@ -8,7 +8,7 @@ def check(row):
   if 'pdf' in r.headers.get('Content-Type',''):return row+['PDF',r.url,'']
   page=BeautifulSoup(r.content,'html.parser')
   t=' '.join(page.title.stripped_strings) if page.title else ''
-  status='provjeriti' if not t or re.search('captcha|not found|cloudflare|404|access denied|robot|just a moment|forbidden|attention required',t,re.I) else 'HTML'
+  status='provjeriti' if not t or re.search('captcha|not found|cloudflare|404|access denied|robot|just a moment|not a bot|forbidden|attention required',t,re.I) else 'HTML'
   return row+[status,r.url,t[:150]]
  except Exception as e:return row+[str(e.response.status_code) if getattr(e,'response',None)!=None else type(e).__name__,'','']
 data=[x.split('|') for x in p.Path('podaci/adrese.txt').read_text().splitlines() if x]

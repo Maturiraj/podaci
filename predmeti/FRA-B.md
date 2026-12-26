@@ -2,7 +2,7 @@
 
 [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
-**17 predloženih poglavlja** za maturu 2026./2027. Prvi rok 3. 6. Drugi rok 19. 8.
+**Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 17 · Prvi rok 3. 6. · Drugi rok 19. 8.
 
 ## Službeni okvir
 
@@ -71,3 +71,7 @@ Dictionnaire de l’Académie française za oblike i značenje, NCVVO za odredni
 1. Usporediti naziv teme s ishodom za ovaj predmet i razinu. Zabilježiti stranicu, redak i eventualne iznimke.
 2. Pronaći zadatak s roka, upisati godinu, knjižicu i broj te provjeriti je li format još aktualan.
 3. Napisati vlastito objašnjenje i primjer. Provjeriti tvrdnje prema izvoru i evidentirati dopuštenja za tuđe priloge.
+
+## Povezani rokovi
+
+[Popis izvornih poveznica za ovaj plan](../rokovi/FRA-B.csv) · 17 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
