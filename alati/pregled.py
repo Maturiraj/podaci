@@ -53,7 +53,7 @@ if Path('podaci/Tragovi-ispita.csv').exists():
 
 [Radni list sa svih 809 poglavlja](podaci/Recenzija.csv) spaja do tri stranice kataloga i tri različita roka po poglavlju. Svaki pojedini plan ima svoj manji list u [mapi za recenziju](recenzija). Uz ishod upiši točnu stranicu, oznaku zadatka i ime recenzenta tek nakon provjere izvornika.
 
-U [indeksu hrvatskog, matematike i engleskog za 2026.](podaci/Zadaci-2026.csv) zabilježena su 514 orijentira za dva roka. Stranica može označavati početak skupine pitanja. Za druge predmete ne postoji potpuna ručna veza pojedinačnih zadataka s lekcijama.
+U [indeksu hrvatskog, matematike i engleskog za 2026.](podaci/Zadaci-2026.csv) naći ćeš 514 orijentira za dva roka. Stranica može označavati početak skupine pitanja. Za druge predmete ne postoji potpuna ručna veza pojedinačnih zadataka s lekcijama.
 
 '''
  text+=f'Python je pronašao [moguće stranice ispita](podaci/Tragovi-ispita.csv) za {len(set((r[0],r[1]) for r in group))} poglavlja. Riječ iz naslova može se pojaviti u nepovezanom kontekstu ili u prijevodu. Za skenove, slike i snimke nužan je dodatni pregled.\n'

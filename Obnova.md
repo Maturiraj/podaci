@@ -52,3 +52,11 @@ SELECT oznaka, naslov, url FROM tragovi WHERE plan='SOC' AND oznaka='S15';
 
 Pogled `knjizice` uključuje i listove, priloge te ključeve. Stupac `tip` je procjena prema imenu i naslovnici. Za ručnu provjeru otvori puni dokument. Ne objavljivati ključeve u klijentskoj aplikaciji.
 
+
+## Zapis provjere izdanja matura-2027-v1
+
+GitHub Actions ponovno je dohvatio 2.194 lokalno dostupne adrese ispita i priloga te 40 datoteka za 2027. Ulazni kontrolni zbrojevi podudarali su se s lokalnim dohvatom. Rezultati i popis dijelova nalaze se u [zapisniku](podaci/Dohvat-GitHub.csv) i [tablici kontrolnih zbrojeva](podaci/Kopija.csv).
+
+Izdanje ima 36 šifriranih TAR dijelova i 18 šifriranih godišnjih opisa. Provjereni su svi godišnji opisi i dostupnost pripadajućih dijelova. Potpuna probna obnova izvršena je za 2027. i 2026. Usporedba svih 12 priloga za Sociologiju 2026. s izvornicima prošla je bez razlika.
+
+Za novo izdanje odaberi novu oznaku u skripti za kopiju i stvori zaseban nacrt izdanja. Postojeće izdanje zadrži radi ponovljivosti. Ne pohranjuj privatni ključ u Git, Actions ili GitHub Releases.
