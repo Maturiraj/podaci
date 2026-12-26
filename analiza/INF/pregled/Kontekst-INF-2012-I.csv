@@ -1,0 +1,37 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2012-I-P1;4;4;INF-09-002;INF-03;Djelomično. Provjerava način višestrukoga odabira datoteka. NCVVO je zbog dvaju mogućih postupaka priznao bod svim pristupnicima.;f1add660cd9dba3b7f173a1a479ccb70b7a26493dc718a5fb2898212bc7d966e;1;Otvoreno
+INF-2012-I-P2;4;4;INF-09-013;INF-22;Prepoznaje protokol za sigurniji prijenos podataka pri mrežnoj kupnji.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P3;4;4;INF-09-010;INF-20;Djelomično. Računa prosječnu brzinu veze iz količine podataka i vremena prijenosa. U pitanju je upotrijebljena povijesna oznaka MB koja u očekivanom rezultatu ima binarno značenje.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P4;5;5;INF-09-009;INF-18;Tumači rezultat naredaba za umnažanje i zakretanje oblika u prezentaciji.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P5;6;6;INF-09-009;INF-18;Prepoznaje formulu koja uvjetno broji podatke iz prikazanog raspona.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P6;6;6;INF-09-009;INF-18;Tumači zapis formule i računa vrijednost ciljane ćelije.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P7;7;7;INF-09-001;INF-01;Razvrstava ulazne uređaje prema njihovoj funkciji.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P8;7;7;INF-09-001;INF-01;Povezuje način ispisa bojom u prahu s odgovarajućom vrstom pisača.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P9;7;7;INF-09-004;INF-04;Pretvara zadani dekadski broj u heksadekadski zapis.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P10;7;7;INF-09-004;INF-04;Pretvara binarni broj s razlomljenim dijelom u oktalni.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P11;8;8;INF-09-004;INF-05;Određuje vrijednosti koje stanu u registar zadane širine i metode zapisa.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P12;8;8;INF-09-004;INF-05;Tumači prikaz broja ili raspon prema zadanom registru i metodi zapisa.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P13;9;9;INF-09-005;INF-06;Provjerava vrijednost logičkog izraza za ponuđene kombinacije ulaza.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P14;9;9;INF-09-005;INF-06;Povezuje raspored i vrste logičkih vrata s pripadajućim izrazom.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P15;10;10;INF-09-005;INF-06;Prepoznaje logički izraz na temelju zadane tablice istinitosti.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P16;10;10;INF-09-007;INF-09;Prepoznaje matematičku formulu koja odgovara naredbi iz pseudokoda.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P17;10;10;INF-09-007;INF-09;Prati aritmetičke izraze i međusobno ovisna pridruživanja do zadanih vrijednosti.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P18;11;11;INF-09-008;INF-13;Prati uvjetno povećavanje akumulatora unutar brojačke petlje.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P19;11;11;INF-09-008;INF-13;Dopunjuje provjeru djelitelja u petlji. Objavljeni postupak nema provjeru da je prirodni broj veći od jedan.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Otvoreno
+INF-2012-I-P20;12;12;INF-09-007;INF-09;Bira algoritam kojim se pomoću količnika i ostataka dobiva najmanji broj novčanica za zadani iznos.;33d94ba5cb5d52bf2615b14049ee325adfc8d0e3fdf9d1ca8644de6248545f01;1;Potvrđeno
+INF-2012-I-P21;13;13;INF-09-010;INF-20;Djelomično. Prepoznaje uređaj prema funkciji povezivanja različitih mreža. Ključ prihvaća i naziv modem, koji sam po sebi ne označava usmjeravanje između mreža.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Otvoreno
+INF-2012-I-P22;13;13;INF-09-009;INF-18;Iz prikazanih podataka i formule izračunava vrijednost ciljane ćelije.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P23;14;14;INF-09-004;INF-04;Pretvara oktalni broj s razlomljenim dijelom u dekadski.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P24;14;14;INF-09-005;INF-06;Pojednostavnjuje složeni logički izraz uz jednako ponašanje za sve ulaze.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P25;15;15;INF-09-004;INF-04;Pretvara binarni broj s razlomljenim dijelom u heksadekadski.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P26;15;15;INF-09-004;INF-05;Iz količine znakova i bitova po znaku računa potrebnu veličinu tekstualne datoteke.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P27;16;16;INF-09-004;INF-05;Uspoređuje kako različite metode predstavljanja brojeva s predznakom tumače isti binarni zapis.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P28;16;16;INF-09-004;INF-05;Djelomično. Pretvara zadani realni broj u heksadekadski zapis prema standardu IEEE 754.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P29;17;17;INF-09-005;INF-06;Računa vrijednost složenoga logičkog izraza za zadanu kombinaciju ulaznih varijabli.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P30;17;17;INF-09-007;INF-09;Prati aritmetički izraz s cjelobrojnim operacijama i matematičkim funkcijama.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P31;17;17;INF-09-008;INF-10;Prati izbor grane za više usporedbi ulaznih podataka, uključujući jednake vrijednosti.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P32;18;18;INF-09-008;INF-13;Prati izdvajanje znamenaka unutar ugniježđenih petlji i određuje koji brojevi prolaze provjeru.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P33;19;19;INF-09-008;INF-13;Prati petlje nad zadanim nizom unosa i uvjetno ažuriranje rezultata.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P34;20;20;INF-09-005;INF-06;Iz prikazanog logičkog sklopa izvodi tablicu istinitosti.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;1;Potvrđeno
+INF-2012-I-P35;21;21;INF-09-008;INF-10;Modelira cjelobrojnu raspodjelu i dodatni uvjet kada ostatka nema.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;2;Potvrđeno
+INF-2012-I-P36;22;22;INF-09-008;INF-12;Piše program koji povećava zadanu veličinu u diskretnim koracima i broji korake do praga.;82d46b7fe923469cdb0137e0fabb7c5eb6e23551440f271b9b9ea420eb9f5100;6;Potvrđeno

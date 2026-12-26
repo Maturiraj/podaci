@@ -1,0 +1,33 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2010-II-P1;4;4;INF-09-002;INF-03;Razlikuje nastavke datoteka izvornoga koda od nastavaka drugih vrsta datoteka.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P2;4;4;INF-09-010;INF-20;Povezuje osnovni protokol s prijenosom web-sadržaja.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P3;4;4;INF-09-010;INF-20;Djelomično. Prepoznaje mjernu jedinicu brzine digitalnog prijenosa.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P4;4;4;INF-09-009;INF-18;Povezuje smještaj teksta u dokumentu s ponavljanjem na dnu stranice.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P5;5;5;INF-09-007;INF-09;Prepoznaje pseudokod za matematički izraz s izdvajanjem cijeloga dijela.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P6;5;5;INF-09-009;INF-18;Prati promjenu relativnih i fiksnih referenci pri kopiranju formule u drugu ćeliju.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P7;5;5;INF-09-009;INF-18;Tumači prikazanu formulu i podatke te određuje izračunanu vrijednost ćelije.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P8;6;6;INF-09-009;INF-18;Bira vrstu grafikona za prikaz postotnih udjela prehrambenih sastavnica.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P9;6;6;INF-09-001;INF-01;Prepoznaje vrstu hlapljive memorije prema gubitku podataka bez napajanja.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P10;6;6;INF-09-001;INF-01;Povezuje načelo rada s odgovarajućom vrstom izlaznog uređaja.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P11;6;6;INF-09-001;INF-01;Povezuje opis postupka zapisivanja s vrstom optičkog diska.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P12;6;6;INF-09-004;INF-04;Pretvara dekadski broj s razlomljenim dijelom u binarni.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P13;7;7;INF-09-004;INF-04;Pretvara binarni broj s razlomljenim dijelom u heksadekadski.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P14;7;7;INF-09-004;INF-04;Pretvara oktalni broj u binarni.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P15;7;7;INF-09-004;INF-05;Iz širine registra i metode zapisa određuje traženu granicu predznačenih cijelih brojeva.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P16;7;7;INF-09-004;INF-05;Primjenjuje ASCII tablicu kako bi iz brojčanog zapisa pročitao odgovarajuće znakove. Za pretvorbu se koristi ASCII tablica iz pomoćne knjižice.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P17;8;8;INF-09-005;INF-06;Pojednostavnjuje zadanu logičku formulu uz očuvanje vrijednosti za sve ulaze.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P18;8;8;INF-09-005;INF-06;Iz prikazanih logičkih vrata i njihovih veza određuje jednadžbu.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P19;9;9;INF-09-005;INF-06;Prepoznaje pojednostavnjeni izraz koji je ekvivalentan prikazanom sklopu.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P20;9;9;INF-09-007;INF-09;Računa vrijednost izraza s cjelobrojnim količnikom i ostatkom.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P21;10;10;INF-09-007;INF-09;Prati ažuriranje varijabli tijekom nizova pridruživanja.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P22;10;10;INF-09-008;INF-10;Prati izvršenje uvjetnih naredbi kako bi odredio ispis.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P23;11;11;INF-09-007;INF-09;Prati promjene vrijednosti varijable u zadanom kodu.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P24;11;11;INF-09-008;INF-12;Prati petlju i završnu vrijednost akumulatora nakon obrade ulaza.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P25;12;12;INF-09-005;INF-06;Određuje istinitost izraza iz usporedbi i kombinacije logičkih operatora.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P26;12;12;INF-09-008;INF-12;Prati preradu znamenaka i ažuriranje težine mjesta pri pretvorbi binarnoga broja.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P27;13;13;INF-09-008;INF-10;Prati grananje nakon primjene funkcija za zaokruživanje i odsijecanje razlomljenog dijela.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P28;13;13;INF-09-010;INF-20;Tumači ulogu jedinstvene adrese web-dokumenta.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P29;13;13;INF-09-004;INF-05;Iz dimenzija nekomprimirane slike i broja bitova po pikselu računa veličinu datoteke.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P30;13;13;INF-09-005;INF-06;Pojednostavnjuje logički izraz uz zadano ograničenje logičkih operatora.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P31;14;14;INF-09-004;INF-04;Pretvara heksadekadske znamenke u binarni zapis.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
+INF-2010-II-P32;14;14;INF-09-005;INF-06;Popunjava izlazni stupac tablice istinitosti prema prikazanom sklopu.;269c9243e3574bebfe8e0c461d528abad24246e94335c4d1c5144526b5ecce2c;1;Potvrđeno
