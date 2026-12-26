@@ -1,0 +1,56 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2010-II-K1-P1;4;4;LIU-10-001;LIU-05;Djelomično. U prikazu poprsja prepoznaje motiv, bez tražene analize proporcija.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P2;5;5;LIU-10-002;LIU-03;Potezi na slici grada služe prepoznavanju tehnike.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P3;6;6;LIU-11-002;LIU-10;Razlikuje stil sadašnjega pročelja zagrebačke katedrale od datuma početka izgradnje.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P4;7;7;LIU-10-001;LIU-01;Razvrstava kompoziciju prema odnosu motiva i kadra.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P5;7;7;LIU-11-001;LIU-11;Povezuje dominantan kompozicijski smjer s gotičkim graditeljstvom.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P6;8;8;LIU-10-002;LIU-03;Razdvaja dva materijala skulpture i potpore.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P7;9;9;LIU-10-001;LIU-01;Prepoznaje dva načina oblikovanja na plitko istaknutoj površini.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P8;10;10;LIU-11-008;LIU-13;Prema zračnoj slici prepoznaje dvije odrednice gradskoga tkiva.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P9;11;11;LIU-10-001;LIU-05;Iz položaja tijela i oslonca utvrđuje dvije odrednice stava.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P10;11;11;LIU-11-008;LIU-13;Razlikuje planske značajke idealnoga renesansnog grada od rasta spontanoga grada.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P11;12;12;LIU-11-001;LIU-11;U središnjem tlocrtu razlučuje funkcionalne zone.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P12;13;13;LIU-11-001;LIU-11;Na fotografiji interijera prepoznaje konstruktivne dijelove.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P13;14;14;LIU-11-001;LIU-11;Tumači tlocrt longitudinalne crkve.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P14;15;15;LIU-10-001;LIU-01;Povezuje pojedinosti slike s različitim načinima prikazivanja prostora i motiva.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P15;16;17;LIU-11-005;LIU-14;Uspoređuje funkciju stvarnih i prividnih elemenata kapele na susjednoj stranici.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P16.1;18;18;LIU-10-001;LIU-04;Ucrtava dva glavna kompozicijska smjera.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P16.2;18;18;LIU-10-001;LIU-01;Povezuje kip i postolje pomoću dvaju odnosa.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P16.3;18;19;LIU-10-002;LIU-03;Razlikuje materijal tijela skulpture od podloge.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P16.4;18;19;LIU-10-008;LIU-22;Djelomično. Atribucija kiparskoga djela izvan važećega popisa.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P17.1;20;20;LIU-10-001;LIU-04;Označava mjesto umjetnikove intervencije na predmetu.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P17.2;20;20;LIU-10-002;LIU-03;Odvaja dva postupka oblikovanja objekta.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P17.3;20;21;LIU-10-002;LIU-03;Djelomično. Određuje naziv postupka bez tumačenja ideje.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P17.4;20;21;LIU-10-003;LIU-08;Određuje pravac prema specifičnom zahvatu.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P18.1;22;22;LIU-10-001;LIU-04;Mjeri odnos visine Krista i susjednog lika.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P18.2;22;22;LIU-10-001;LIU-01;Razlikuje dva načela rasporeda figura u reljefu.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P18.3;22;23;LIU-10-001;LIU-05;Uspoređuje veličine prema ulozi likova.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P18.4;22;23;LIU-10-003;LIU-08;Prepoznaje prevladavajuću stilizaciju.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;2;Potvrđeno
+LIU-2010-II-K1-P19.1;24;24;LIU-10-001;LIU-04;Pronalazi svjetlosni maksimum na zadanoj polovici.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P19.2;24;24;LIU-10-001;LIU-07;Razlikuje dvije značajke dubine slikanoga prostora.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P19.3;24;25;LIU-10-002;LIU-03;Utvrđuje medij prema modelaciji.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P19.4;24;25;LIU-10-003;LIU-08;Razlikuje stilsko razdoblje prema obradi svjetla.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P20.1;26;26;LIU-10-001;LIU-04;Označava vodoravne i okomite nizove prozora.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P20.2;26;26;LIU-11-001;LIU-11;Dva obilježja raščlambe pročelja.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P20.3;26;27;LIU-11-002;LIU-10;Povijesni uzor provjerava na uvećanom detalju.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P20.4;26;27;LIU-11-007;LIU-23;Djelomično. Stoljeće nastanka palače izvan aktualnog popisa.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P21.1;28;28;LIU-10-001;LIU-04;Ucrtava proporcijsku podjelu pročelja.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P21.2;28;28;LIU-11-005;LIU-14;Pronalazi dva mjesta s reljefnim ukrasom.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P21.3;28;29;LIU-11-001;LIU-11;Raspoznaje red prema detaljima stupa.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P21.4;28;29;LIU-11-002;LIU-10;Vremenski smješta grčki hram.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;3;Potvrđeno
+LIU-2010-II-K1-P22.1;30;30;LIU-10-001;LIU-04;Prevodi fotografiju piramide u tlocrt.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P22.2;30;30;LIU-10-001;LIU-01;Tumači odnose mjera u priloženoj shemi.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P22.3;30;31;LIU-11-002;LIU-10;Povezuje tip građevine s funkcijom.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P22.4;30;31;LIU-11-002;LIU-10;Utvrđuje pripadajući kulturni krug.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P23.1;32;32;LIU-10-001;LIU-04;Pronalazi očište produžavanjem rubova u prostoru.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P23.2;32;32;LIU-10-001;LIU-01;Razdvaja dva postupka oblikovanja figura.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P23.3;32;33;LIU-10-001;LIU-02;Utvrđuje kako se prikazuje volumen tijela.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P23.4;32;33;LIU-10-003;LIU-08;Smješta način oblikovanja u razdoblje.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P24.1;34;34;LIU-10-001;LIU-04;Prepoznaje Kristov lik u višedijelnom prikazu.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P24.2;34;34;LIU-10-001;LIU-02;Razlikuje dvije vidljive boje.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P24.3;34;35;LIU-10-001;LIU-02;Izdvaja komplementarni par među zastupljenim tonovima.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P24.4;34;35;LIU-10-002;LIU-03;Povezuje segmentaciju prikaza i način izrade.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;4;Potvrđeno
+LIU-2010-II-K1-P25.1;36;36;LIU-10-001;LIU-04;Odjeljuje i označava planove u dubinu.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;5;Potvrđeno
+LIU-2010-II-K1-P25.2;36;36;LIU-10-001;LIU-02;Dva postupka modelacije volumena.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;5;Potvrđeno
+LIU-2010-II-K1-P25.3;36;37;LIU-10-001;LIU-07;Određuje postupak konstrukcije prostora.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;5;Potvrđeno
+LIU-2010-II-K1-P25.4;36;37;LIU-10-003;LIU-08;Stilski smješta prikaz prema oblikovanju.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;5;Potvrđeno

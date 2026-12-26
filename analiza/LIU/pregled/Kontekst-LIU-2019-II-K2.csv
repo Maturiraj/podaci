@@ -1,8 +1,8 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
-LIU-2019-II-K2-P1;6;6;LIU-11-003;LIU-12;Položaj orsana prema tlocrtu ladanjskoga sklopa.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;4;Potvrđeno
-LIU-2019-II-K2-P2;7;7;LIU-11-003;LIU-12;Razlikovanje trijema od zatvorenih dijelova prema tlocrtu.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;4;Potvrđeno
-LIU-2019-II-K2-P3;8;8;LIU-11-003;LIU-12;Granice ribnjaka u odnosu na ladanjski sklop.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;3;Potvrđeno
-LIU-2019-II-K2-P4;9;9;LIU-11-003;LIU-12;Položaj i obuhvat lođe na tlocrtu prvoga kata.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;4;Potvrđeno
+LIU-2019-II-K2-P1;6;6;LIU-11-003;LIU-12;Položaj orsana prema tlocrtu ladanjskoga sklopa.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;1;Potvrđeno
+LIU-2019-II-K2-P2;7;7;LIU-11-003;LIU-12;Razlikovanje trijema od zatvorenih dijelova prema tlocrtu.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;1;Potvrđeno
+LIU-2019-II-K2-P3;8;8;LIU-11-003;LIU-12;Granice ribnjaka u odnosu na ladanjski sklop.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;2;Potvrđeno
+LIU-2019-II-K2-P4;9;9;LIU-11-003;LIU-12;Položaj i obuhvat lođe na tlocrtu prvoga kata.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;2;Potvrđeno
 LIU-2019-II-K2-P5;9;9;LIU-11-003;LIU-12;Obuhvat glavne dvorane prema tlocrtnoj raščlambi.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;2;Potvrđeno
 LIU-2019-II-K2-P6;4;10;LIU-11-003;LIU-12;Raspored cjeline i dijelova ladanjskoga kompleksa.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;3;Potvrđeno
 LIU-2019-II-K2-P7;4;10;LIU-11-002;LIU-10;Rastvaranje i stilska raščlamba glavnoga pročelja.;b76d5fc4fe0937868442fd7f9bfa70a78e1a10d92ee1307dbbcbbf50cbc2f490;3;Potvrđeno

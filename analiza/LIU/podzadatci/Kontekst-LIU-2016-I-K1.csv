@@ -1,0 +1,25 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2016-I-K1-P17.1;18;18;LIU-10-003;LIU-08;Uspoređuje oblikovanje dvaju tijela u uspravnoj skupini s ponuđenim stilovima.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P17.2;18;18;LIU-10-003;LIU-08;Prepoznaje stilske osobine dvaju isprepletenih likova prema položaju figura.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P17.3;18;18;LIU-10-003;LIU-08;Razvrstava ležeću figuru na ležaju prema draperiji, držanju i odnosu prema postolju.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P17.4;18;18;LIU-10-003;LIU-08;Određuje razdoblje obilježenoga figuralnog reljefa prema zbijenosti i pokretu.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P18.1;19;19;LIU-11-012;LIU-25;Identificira grad iz prve skice prema mreži ulica, blokovima i aksijalnoj dispoziciji.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P18.2;19;19;LIU-11-012;LIU-25;Povezuje dugu razvedenu urbanu cjelinu iz drugog tlocrta s pripadajućim gradom.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P18.3;19;19;LIU-11-012;LIU-25;Uspoređuje konfiguraciju obuhvata i bedema trećega plana s ponuđenim gradovima.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P18.4;19;19;LIU-11-012;LIU-25;Određuje grad prema odnosu pravokutnih prostora i ulica na četvrtoj skici.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P19.1;20;20;LIU-10-002;LIU-03;Razlikuje postupke oblikovanja plošne kubističke kompozicije prema reprodukciji.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P19.2;20;20;LIU-10-002;LIU-03;Prepoznaje tehniku izvedbe slike prema obrađenosti prikaza zastave.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P19.3;20;20;LIU-10-002;LIU-03;Prepoznaje tehnologiju jednoliko obojene plave površine među ponuđenim medijima.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P19.4;20;20;LIU-10-002;LIU-03;Određuje način sastavljanja slike s interijerom i medijskim izrescima.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P20.1;21;21;LIU-11-002;LIU-10;Povezuje apsidu s njezinim prostornim opisom.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P20.2;21;21;LIU-11-002;LIU-10;Uspoređuje konstruktivnu ulogu arhitrava s opisima drugih elemenata.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P20.3;21;21;LIU-11-002;LIU-10;Povezuje arkadu s rasporedom njezinih nosivih dijelova.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P20.4;21;21;LIU-11-002;LIU-10;Povezuje atrij s opisom položaja i otvorenosti prostora.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P21.1;22;22;LIU-11-007;LIU-25;Razlikuje arhitekta kružnog zdanja unutar dvorišta od autora drugih građevina.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P21.2;22;22;LIU-11-007;LIU-25;Atribuira troetažno pročelje s pravilnim nizovima prozora i horizontalnom raščlambom.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P21.3;22;22;LIU-11-007;LIU-25;Atribuira izduženu palaču prema oblikovanju otvora i pročelnih etaža.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P21.4;22;22;LIU-11-007;LIU-25;Atribuira građevinu s kupolom prema prostornom i pročelnom konceptu.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P22.1;23;23;LIU-10-001;LIU-01;Prepoznaje prostornu organizaciju prizora s gradskom arhitekturom.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P22.2;23;23;LIU-10-001;LIU-01;Određuje perspektivu na slici s figurama koje su raspoređene u visinske zone.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P22.3;23;23;LIU-10-001;LIU-01;Povezuje prostorni dojam portreta s organizacijom boje pozadine i lica.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno
+LIU-2016-I-K1-P22.4;23;23;LIU-10-001;LIU-01;Prepoznaje načelo prikaza dubine u prizoru s arhitektonski oblikovanim interijerom.;9cb5e80eae2be75437bb7bd33935128a57e365286fe2e1363184c3d9b0a0f48e;1;Potvrđeno

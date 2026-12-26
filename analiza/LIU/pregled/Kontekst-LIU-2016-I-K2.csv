@@ -1,8 +1,8 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
-LIU-2016-I-K2-P1;6;6;LIU-10-001;LIU-01;Glavna os baroknoga figuralnog prizora.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;3;Potvrđeno
-LIU-2016-I-K2-P2;6;6;LIU-10-001;LIU-01;Smjer svjetlosnog upada unutar slike.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;3;Potvrđeno
-LIU-2016-I-K2-P3;7;7;LIU-12-002;LIU-16;Položaj Kupida u mitološkom prizoru.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;3;Potvrđeno
-LIU-2016-I-K2-P4;7;7;LIU-10-001;LIU-01;Položaj izdvojenog detalja prema cjelini slike.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;4;Potvrđeno
+LIU-2016-I-K2-P1;6;6;LIU-10-001;LIU-01;Glavna os baroknoga figuralnog prizora.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;1;Potvrđeno
+LIU-2016-I-K2-P2;6;6;LIU-10-001;LIU-01;Smjer svjetlosnog upada unutar slike.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;1;Potvrđeno
+LIU-2016-I-K2-P3;7;7;LIU-12-002;LIU-16;Položaj Kupida u mitološkom prizoru.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;1;Potvrđeno
+LIU-2016-I-K2-P4;7;7;LIU-10-001;LIU-01;Položaj izdvojenog detalja prema cjelini slike.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;2;Potvrđeno
 LIU-2016-I-K2-P5;8;8;LIU-10-001;LIU-01;Zajednički geometrijski okvir ljudskih likova.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;2;Potvrđeno
 LIU-2016-I-K2-P6;4;9;LIU-12-002;LIU-16;Uloge triju likova prema mitološkoj temi slike.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;3;Potvrđeno
 LIU-2016-I-K2-P7;4;9;LIU-10-001;LIU-01;Načini izgradnje likova u središtu prizora.;aa1e60ce8c4e39ec3701fd8a9b447e58020d0956b44f9f1b8418066902f31155;3;Potvrđeno
