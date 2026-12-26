@@ -25,6 +25,7 @@ def main():
     run('hrv_aktivne_veze')
     run('usporedi_poglavlja')
     run('odluke_bodovi')
+    run('prosudbe')
     run('napredak')
     files = ROOT/'rokovi-obradeni'
     def read(rel):

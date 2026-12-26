@@ -60,6 +60,12 @@ def report():
     missing=list(rows(prefix+'Zahtjevi-bez-veze.csv'))
     yield f"[Zahtjevi bez kandidata za vezu](rokovi-obradeni/Zahtjevi-bez-veze.csv) obuhvaćaju {sum(r['Vrsta']=='Kataloška stavka' for r in missing)} kataloških stavki te dodatne popise i priloge. To znači da u izvatku nema povezanoga starog pitanja. Za nova djela i druge zahtjeve bez primjera treba napisati vlastite vježbe. [Razlike u poglavljima](rokovi-obradeni/Razlike-poglavlja.csv) mogu značiti da pitanje pripada posebnoj lekciji dok plan upućuje na širi pregled.\n"
     yield "[Odluke o bodovanju](rokovi-obradeni/Odluke-bodovanje.csv) · [podzadatci povezivanja](rokovi-obradeni/Povezivanje.csv) · [ograničenja i primjeri](rokovi-obradeni/Iznimke.md) · [knjižice polaznih tekstova Hrvatskoga](rokovi-obradeni/HRV/Polazni-tekstovi.csv)\n"
+    checked=defaultdict(int)
+    for row in rows(prefix+'Prosudbe.csv'):
+        plan=row['ID'][:5]
+        assert row['ID'] in counts[plan]
+        checked[plan]+=1
+    yield f"[Engleski i Matematika po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je {sum(checked.values())} zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Slušanje se provjerava zasebno.\n"
     exams=list(rows(prefix+'HRV/Pregled-rokova.csv'))
     pending=sum(int(e['Bez prosudbe']) for e in exams)
     assert len(reviewed)+pending==len(counts['HRV'])
@@ -111,6 +117,9 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
             else:
                 review='pilot/skripte' + ('' if k[:3] in ('MAT','ENG','SOC','KEM') else '-ostali')+'.md'
                 pending={'MAT':'Provjeriti potpitanja i bodovanje','ENG':'Provjeriti slušanje i ključeve'}.get(k[:3],f'Provjeriti {len(counts[k]-mapped[k])} zapisa bez pune veze i ostale prijedloge')
+                if checked[k]:
+                    audit_link=link(str(checked[k])+' pregledano',prefix+'Status-sastavnica.csv')
+                    cells[3]+=' · '+audit_link
                 trial=k[:3] in ('MAT','ENG')
                 edit='[PR 16](https://github.com/Maturiraj/skripte/pull/16)' if trial else '—'
                 audit=link('pilot',review)

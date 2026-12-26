@@ -1,0 +1,85 @@
+"""Jedinstveni provjerljivi sloj za predmetne prosudbe iznad početnih prijedloga."""
+from collections import defaultdict, Counter
+import csv
+from functools import lru_cache
+import hashlib
+import fitz
+from napredak import rows,root
+
+dest=root/'rokovi-obradeni'
+
+@lru_cache(None)
+def pages(digest):
+    assert len(digest)==64
+    path=root.parent/'izvori-skripti'/'objekti'/digest[:2]/digest
+    assert hashlib.sha256(path.read_bytes()).hexdigest()==digest
+    with fitz.open(path) as pdf:
+        return len(pdf)
+
+def inventory():
+    books={r['ID roka']:r for r in rows(dest/'MAT/Rokovi.csv')}
+    for r in rows(dest/'MAT/Zadatci.csv'):
+        e=r['ID roka']
+        b=books[e]
+        yield r['ID'],e,'MAT-'+r['Razina'],'Matematika',b['Paket'],b['SHA-256'],b['NCVVO paket'],r['Ishod'],r['Plan']
+    links={r['Čestica']:r for r in rows(dest/'ENG/Veze.csv')}
+    for r in rows(dest/'ENG/Cestice.csv'):
+        k=r['Čestica']
+        initial=links.get(k,{})
+        yield k,r['Rok'],r['Plan'],r['Sastavnica'],r['Paket'],r['SHA256'],r['NCVVO'],initial.get('Ishod',''),initial.get('Poglavlje','')
+
+def generate():
+    data={}
+    expected=defaultdict(set)
+    for k,e,*meta in inventory():
+        assert k not in data
+        data[k]=(e,*meta)
+        expected[e].add(k)
+    packets={(r['Paket'],r['SHA256']) for r in rows('podaci/PDF.csv')}
+    chapters={r['Oznaka'] for r in rows('podaci/Poglavlja-2027.csv')}
+    catalog={p:{r['ID'] for r in rows(dest/'Skripte'/(p+'.csv'))} for p in {v[1] for v in data.values()}}
+    result={}
+    for subject in ('ENG','MAT'):
+        for file in sorted((root/'analiza'/subject/'pregled').glob('Kontekst-*.csv')):
+            edition=file.stem.removeprefix('Kontekst-')
+            seen=set()
+            with file.open(encoding='utf-8-sig',newline='') as f:
+                for r in csv.DictReader(f,delimiter=';'):
+                    k=r['ID']
+                    e,plan,part,pack,sha,url,old,prior=data[k]
+                    assert e==edition and plan.startswith(subject+'-') and k not in result,k
+                    assert (pack,sha) in packets and 1<=int(r['Od stranice'])<=int(r['Do stranice'])<=pages(sha),k
+                    status=r['Status']
+                    assert status in ('Potvrđeno','Otvoreno','Pisanje','Skupina') and bool(r['Obrazloženje'].strip()),k
+                    assert (part=='Pisanje')==(status=='Pisanje'),k
+                    codes,chapter=r['Ishod'],r['Plan']
+                    if status not in ('Otvoreno','Skupina') or codes:
+                        assert set(codes.split('|'))<=catalog[plan],(k,codes)
+                        assert all(x.startswith(plan+' ') and x in chapters for x in chapter.split('|')),(k,chapter)
+                    key,page=r['Ključ SHA256'],r['Stranica ključa']
+                    if key:
+                        assert key!=sha and (pack,key) in packets and 1<=int(page)<=pages(key),(k,key)
+                    else:
+                        assert not page and status!='Potvrđeno',k
+                    if status=='Potvrđeno' and r['Obrazloženje'].startswith('Djelomično.'):
+                        status='Djelomična veza'
+                    seen.add(k)
+                    result[k]=[k,e,part,status,codes,chapter,r['Obrazloženje'],old,prior,sha,r['Od stranice'],r['Do stranice'],key,page,url]
+            sections={data[x][2] for x in seen}
+            assert seen and seen=={k for k in expected[edition] if data[k][2] in sections},edition
+    with (dest/'Prosudbe.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        w=csv.writer(f)
+        w.writerow(['ID','Ispit','Sastavnica','Status','Ishod','Poglavlje','Obrazloženje','Raniji ishod','Ranije poglavlje','Izvor SHA256','Od stranice','Do stranice','Ključ SHA256','Stranica ključa','NCVVO'])
+        w.writerows(result[k] for k in sorted(result))
+    totals=defaultdict(Counter)
+    for k,(exam,plan,part,*_) in data.items():
+        totals[plan,exam,part][result[k][3] if k in result else 'Preostalo']+=1
+    with (dest/'Status-sastavnica.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        w=csv.writer(f)
+        groups=['Potvrđeno','Djelomična veza','Otvoreno','Pisanje','Skupina','Preostalo']
+        w.writerow(['Plan','Ispit','Sastavnica','Zapisa',*groups])
+        for key,c in sorted(totals.items()):
+            w.writerow([*key,c.total(),*(c[x] for x in groups)])
+    print(len(result),'prosudbi',Counter(r[3] for r in result.values()))
+if __name__=='__main__':
+    generate()

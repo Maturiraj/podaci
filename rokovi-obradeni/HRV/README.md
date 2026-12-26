@@ -2,7 +2,7 @@
 
 [Provjera po ID-u](Provjera-ključeva.csv) · [Sažetak nalaza](Sažetak-ključeva.csv) · [Pregled po ispitu](Po-ispitu.csv)
 
-Obrađena su **5.222 zapisa iz 66 ispitnih knjižica**. Među **2.621 prethodno praznih** zapisa pronađeno je **2.137 mogućih popuna**. Od toga je 65 izdvojeno iz digitalnih ključeva. Preostalih 2.072 očitanja iz skenova i listova s odgovorima čeka uredničku provjeru izvora i oznake. Vrijednosti odgovora obrađene su u memoriji i nisu izvezene. Tablica sadrži samo identifikator čestice, status, metodu, stranicu i provjerljivi izvor.
+Obrađena su **5.222 zapisa iz 66 ispitnih knjižica**. Među **2.621 prethodno praznih** zapisa pronađeno je **2.137 mogućih popuna**. Od toga je 65 izdvojeno iz digitalnih ključeva. Preostalih 2.072 očitanja bila su kandidati za vizualnu provjeru. Aktualne odluke prikazane su u [pregledu rokova](Pregled-rokova.csv). Vrijednosti odgovora obrađene su u memoriji i nisu izvezene. Tablica sadrži samo identifikator čestice, status, metodu, stranicu i provjerljivi izvor.
 
 | Nalaz za prethodno prazne zapise | Broj |
 |---|---:|
@@ -16,6 +16,10 @@ Obrađena su **5.222 zapisa iz 66 ispitnih knjižica**. Među **2.621 prethodno 
 | Ukupno | 2.621 |
 
 Od **2.601 postojećih zapisa**, **2.569** podudara se s izvorom i **32** nose crtice ili oznaku izuzimanja. Dva postupka za digitalne ključeve koriste položaj u PDF-u i, kad položaj nije odrediv, slijed oznake i odgovora u tekstnom sloju. Potonje ponovno čita isti tekst kojim je nastao dio postojećeg indeksa. Broj 2.569 stoga ne znači 2.569 neovisnih ručnih potvrda.
+
+## Pojedinačni pregled
+
+Pregledano je svih 5.206 aktivnih zapisa. Kod 4.825 testnih zadataka postoji puna veza s ishodom. Kod 107 veza je djelomična. U zasebnim skupinama vodi se 11 službeno priznatih bodova i 16 zadataka s crticama u ključu. Od 161 neriješene oznake ključa, 160 se odnosi na zimski rok 2010. Za česticu 2010-IA-45 sken sadrži dvije oznake bez priložene odluke. Od 86 uputa za pisanje njih 44 imaju povezanu povijesnu ljestvicu. Preostalima još nedostaje cjelovita ljestvica.
 
 ## Provjera dvaju nesklada
 
