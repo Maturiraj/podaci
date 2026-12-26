@@ -9,6 +9,9 @@ import collections, csv, hashlib, html, json, os, re, subprocess, sys
 
 
 MAPE = {"SOC": ["sociologija", "soc-dopune"], "HRV": ["hrv-components"], "NJEM": ["nje"], "SPA": ["spn"], "GLU": ["gla"], "LIU": ["lik"]}
+RAZINE = {"A": "visa", "B": "niza"}
+VRSTE = ("gradivo", "primjer", "pitanje")
+PRIMJER = re.compile(r"""(?i)primjer|class=\\?"(ex[ -"]|ex-|mat-ex-|vc-ex)|\brazine(Data)?\s*:""")
 PITANJE = re.compile(r"(?<![\w-])(q|opts|pitanje|exp|fb)\s*:|data-q=|class=\\?\"[^\"]*(mat-ex|quiz|kviz)")
 ODJELJAK = re.compile(r"^  (\w+): [\[{]")
 
@@ -31,7 +34,10 @@ def skripte(predmet, ref, repo, sirovo=False):
     code = predmet.split("-")[0]
     imena = MAPE.get(code, [code.lower(), code.lower() + "-dopune"])
     sve = git("ls-tree", "-r", "--name-only", ref, "app/skripte/data").splitlines()
-    datoteke = [f for f in sve if f.endswith(".js") and f.split("/")[3].removesuffix(".js") in imena and not f.endswith(("index.js", "meta.js", "load.js"))]
+    datoteke = [f for f in sve if f.endswith((".js", ".jsx")) and f.split("/")[3].removesuffix(".js") in imena and not f.endswith(("index.js", "meta.js", "load.js"))]
+    razina = RAZINE.get(predmet.partition("-")[2])
+    if razina and any(f"/{razina}/" in f for f in datoteke):
+        datoteke = [f for f in datoteke if f"/{razina}/" in f]
     redci = []
     for f in datoteke:
         odjeljak = ""
@@ -46,16 +52,24 @@ def skripte(predmet, ref, repo, sirovo=False):
             pitanje = odjeljak in ("kviz", "vjezbe", "dijagnostika") or PITANJE.search(raw)
             tekst = raw if sirovo else html.unescape(re.sub(r"<[^>]*>", " ", raw))
             if len(tekst.strip()) > 3:
-                redci.append((f.removeprefix("app/skripte/data/"), n, "pitanje" if pitanje else "gradivo", tekst if sirovo else tekst[:4000]))
+                vrsta = "pitanje" if pitanje else "primjer" if PRIMJER.search(raw) else "gradivo"
+                redci.append((f.removeprefix("app/skripte/data/"), n, vrsta, tekst if sirovo else tekst[:4000]))
     return redci
 
 
-def najbolje(termini, redci, vrsta):
+def pripremi(redci, vrsta):
+    """Redci jedne vrste s korijenima izračunatima jednom."""
+    po = [r for r in redci if r[2] == vrsta]
+    return po, [korijeni(r[3]) for r in po]
+
+
+def najbolje(termini, pripremljeno):
     """Najveći udio korijena zahtjeva u pet susjednih redaka iste vrste."""
     best = (0.0, "")
-    po = [r for r in redci if r[2] == vrsta]
-    stems_ = [korijeni(r[3]) for r in po]
+    po, stems_ = pripremljeno
     for i, r in enumerate(po):
+        if i and not termini & stems_[i]:
+            continue
         nadeno = set()
         for j in range(i, min(i + 5, len(po))):
             if po[j][0] == r[0]:
@@ -63,30 +77,46 @@ def najbolje(termini, redci, vrsta):
         udio = len(nadeno) / len(termini)
         if udio > best[0]:
             best = (udio, f"{r[0]}:{r[1]}")
+            if udio == 1:
+                break
     return best
 
 
-def pokrivenost(predmet, ref="origin/main", repo=Path("..", "skripte"), prag=1.0):
-    katalog = list(csv.DictReader(open(f"analiza/{predmet}/Katalog.csv", encoding="utf-8-sig")))
+def tragovi(predmet, ref="origin/main", repo=Path("..", "skripte"), katalog=None):
+    """Po stavci kataloga: {vrsta: (udio korijena zahtjeva, mjesto)}; None ako skripte nema."""
+    if katalog is None:
+        katalog = list(csv.DictReader(open(f"analiza/{predmet}/Katalog.csv", encoding="utf-8-sig")))
     redci = skripte(predmet, ref, repo)
     if not redci:
-        sys.exit(f"{predmet}: nema datoteka skripte na {ref}")
-    rows = []
+        return None
+    # Primjer je i dio gradiva: trag gradiva traži se u oba.
+    gradivo = [(f, n, "gradivo", x) for f, n, v, x in redci if v != "pitanje"]
+    po = {v: pripremi(gradivo if v == "gradivo" else redci, v) for v in VRSTE}
+    van = []
     for r in katalog:
         t = korijeni(r["Zahtjev"]) or {r["Zahtjev"].lower()[:6]}
-        g, gm = najbolje(t, redci, "gradivo")
-        q, qm = najbolje(t, redci, "pitanje")
-        nalaz = " i ".join(x for x, v in (("gradiva", g), ("pitanja", q)) if v < prag)
-        rows.append([r["ID"], r["Zahtjev"], r["Plan"], round(g, 2), gm, round(q, 2), qm, "bez " + nalaz if nalaz else "kandidat postoji"])
+        van.append((r, {v: najbolje(t, po[v]) for v in VRSTE}))
+    return van
+
+
+def pokrivenost(predmet, ref="origin/main", repo=Path("..", "skripte"), prag=1.0):
+    nalazi = tragovi(predmet, ref, repo)
+    if nalazi is None:
+        sys.exit(f"{predmet}: nema datoteka skripte na {ref}")
+    rows = []
+    for r, t in nalazi:
+        (g, gm), (p, pm), (q, qm) = (t[v] for v in VRSTE)
+        nalaz = " i ".join(x for x, v in (("gradiva", g), ("primjera", p), ("pitanja", q)) if v < prag)
+        rows.append([r["ID"], r["Zahtjev"], r["Plan"], round(g, 2), gm, round(p, 2), pm, round(q, 2), qm, "bez " + nalaz if nalaz else "kandidat postoji"])
     out = Path("analiza", predmet, "Pokrivenost-kandidati.csv")
     with out.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["ID", "Zahtjev", "Plan", "Udio u gradivu", "Mjesto gradiva", "Udio u pitanjima", "Mjesto pitanja", "Nalaz"])
+        w.writerow(["ID", "Zahtjev", "Plan", "Udio u gradivu", "Mjesto gradiva", "Udio u primjerima", "Mjesto primjera", "Udio u pitanjima", "Mjesto pitanja", "Nalaz"])
         w.writerows(rows)
-    bez = sorted((r for r in rows if r[7] != "kandidat postoji"), key=lambda r: r[3] + r[5])
-    print(f"{predmet} @ {ref}: {len(katalog)} stavki, bez punog traga {len(bez)} (gradivo {sum(r[3] < prag for r in rows)}, pitanje {sum(r[5] < prag for r in rows)}). Sve: {out}")
+    bez = sorted((r for r in rows if r[9] != "kandidat postoji"), key=lambda r: r[3] + r[5] + r[7])
+    print(f"{predmet} @ {ref}: {len(rows)} stavki, bez punog traga {len(bez)} (gradivo {sum(r[3] < prag for r in rows)}, primjer {sum(r[5] < prag for r in rows)}, pitanje {sum(r[7] < prag for r in rows)}). Sve: {out}")
     for r in bez[:27]:
-        print(f"{r[0]} g={r[3]:.2f} p={r[5]:.2f} {r[1][:70]}")
+        print(f"{r[0]} g={r[3]:.2f} e={r[5]:.2f} p={r[7]:.2f} {r[1][:70]}")
     if len(bez) > 27:
         print(f"… još {len(bez) - 27} u datoteci")
 
@@ -149,7 +179,47 @@ def stems(text):
     }
 
 
-if len(sys.argv) > 1:
+def vanjski():
+    from materijali import cache
+
+    corpus = collections.defaultdict(dict)
+    for i, (k, u, t, *_) in enumerate(read("Dohvat"), 1):
+        if i not in (1, 3, 27, 103, 104, 105, 106, 107, 108, 109):
+            continue
+        path = cache / hashlib.sha256(u.encode()).hexdigest()
+        corpus[k][i] = stems(path.with_suffix(".txt").read_text())
+    chapters = {
+        p["id"]: {a["i"]: stems(a["t"] + " " + a["n"]) for a in p["a"]}
+        for p in json.load(open("podaci/plan.json"))
+    }
+    with open("provjera/Usporedba-pojmova.csv", "w", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(
+            [
+                "ID",
+                "Plan",
+                "Predložena oznaka",
+                "Zajednički počeci riječi",
+                "Druge oznake sa zajedničkim početkom",
+                "Usporedba s vanjskim tekstom (broj izvora i podudaranja)",
+            ]
+        )
+        for k, id, _, text, _, ch, *rest in read("Matrica"):
+            terms = stems(text)
+            shared = terms & chapters[k][ch]
+            other = [
+                code for code, words in chapters[k].items() if code != ch and terms & words
+            ]
+            src = [
+                str(i) + " · " + (", ".join(sorted(terms & words)) or "bez podudaranja")
+                for i, words in corpus[k].items()
+            ]
+            w.writerow(
+                [id, k, ch, ", ".join(sorted(shared)), ", ".join(other), " / ".join(src)]
+            )
+
+
+def naredba():
     a = sys.argv[1:]
     opcija = lambda ime, d: a[a.index(ime) + 1] if ime in a else d
     os.chdir(Path(__file__).resolve().parents[1])
@@ -166,40 +236,6 @@ if len(sys.argv) > 1:
     pokrivenost(a[0], opcija("--ref", "origin/main"), Path(opcija("--repo", "../skripte")).resolve())
     sys.exit()
 
-from materijali import cache
 
-corpus = collections.defaultdict(dict)
-for i, (k, u, t, *_) in enumerate(read("Dohvat"), 1):
-    if i not in (1, 3, 27, 103, 104, 105, 106, 107, 108, 109):
-        continue
-    path = cache / hashlib.sha256(u.encode()).hexdigest()
-    corpus[k][i] = stems(path.with_suffix(".txt").read_text())
-chapters = {
-    p["id"]: {a["i"]: stems(a["t"] + " " + a["n"]) for a in p["a"]}
-    for p in json.load(open("podaci/plan.json"))
-}
-with open("provjera/Usporedba-pojmova.csv", "w", encoding="utf-8-sig") as f:
-    w = csv.writer(f)
-    w.writerow(
-        [
-            "ID",
-            "Plan",
-            "Predložena oznaka",
-            "Zajednički počeci riječi",
-            "Druge oznake sa zajedničkim početkom",
-            "Usporedba s vanjskim tekstom (broj izvora i podudaranja)",
-        ]
-    )
-    for k, id, _, text, _, ch, *rest in read("Matrica"):
-        terms = stems(text)
-        shared = terms & chapters[k][ch]
-        other = [
-            code for code, words in chapters[k].items() if code != ch and terms & words
-        ]
-        src = [
-            str(i) + " · " + (", ".join(sorted(terms & words)) or "bez podudaranja")
-            for i, words in corpus[k].items()
-        ]
-        w.writerow(
-            [id, k, ch, ", ".join(sorted(shared)), ", ".join(other), " / ".join(src)]
-        )
+if __name__ == "__main__":
+    naredba() if len(sys.argv) > 1 else vanjski()
