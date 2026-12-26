@@ -5,8 +5,15 @@ Izvor: `skripte` main. Potpuna tablica: [Usporedba-12-poglavlja.csv](Usporedba-1
 ## Nalaz
 - 60 stavki: **22 puno**, **35 djelomično**, **3 nema** (SOC-10-014, SOC-10-023, SOC-11-024).
 - „Puno” znači objašnjenje, primjer i pitanje s obrazloženjem. Ocjenu je dao model; alat samo nalazi kandidate po korijenima riječi i strog je, pa se njegove brojke razlikuju.
-- Najviše viška: siromaštvo, obrazovanje, religija i ideologija, rad i ekonomija, urbanizacija i demografija. Katalog 2027. ih ne traži kao zasebne ishode. Institucije (11-015, 11-019) traži, pa ih ne treba brisati bez traga.
+- Izvan kataloških ishoda: siromaštvo, obrazovanje, religija i ideologija, rad, urbanizacija i demografija. Ispiti od 2022. ([Ispiti-teme.csv](Ispiti-teme.csv)): 79 od 304 pitanja spominje neku od tema, većinom usputno; za 13 sam ocijenio da je znanje potrebno (Weber i protestantska etika, Marx, Wirth, religija po tipu društva, temeljne institucije).
+- **Preporuka:** obrazovanje, religija i rad ostaju obvezni, sažeto u poglavlju o institucijama, a ne kao zasebna poglavlja. Gornja ograda: nijedno pregledano pitanje ne traži teorije obrazovanja ili sekularizaciju.
 - Katalog navodi samo obrazovne ishode, bez popisa autora i pojmova.
+
+## Provjera činjenica ([Cinjenice.csv](Cinjenice.csv))
+518 izdvojenih rečenica: **315 točno, 23 netočno, 37 bez izvora**, 143 nije tvrdnja. Provjerio model; „opće znanje” nije posebno pretraženo, pa netočne treba potvrditi pri ispravku.
+- Najvažnije: razvodi „1 na 2 braka” (DZS: oko 1 na 4); rizik siromaštva 18 % (2023.: 20,7 %); „maturski esej” (ispit ga nema); Pariz 2019. 46 °C (42,6 °C); prva urbanizacija na Kreti (Mezopotamija).
+- „Narod i vlast (2017.), 450.000 potpisa”: bez izvora. Vjerojatno „Narod odlučuje” (2018., 405.342 i 407.469 predanih potpisa).
+- Naslovi „maturalni zadaci 2010.–2025.” nemaju oznake roka i treba ih ukloniti ili potkrijepiti.
 
 ## Prijedlog nove podjele (15 poglavlja i priprema za ispit)
 Svaka stavka je u točno jednom poglavlju. S = spojeno poglavlje na mainu, D = dopunsko (#75, #84).
@@ -34,3 +41,6 @@ Višak se seli u neobvezni dio „Za one koji žele više”, ne briše se. Skri
 
 ## Alat
 `python alati/tragovi_ishoda.py SOC [--repo ../skripte] [--ref origin/main]` radi za svaki predmet koji ima `analiza/<PREDMET>/Katalog.csv`.
+
+## Od 29 cjelina u Plan.csv do 15 i pripreme
+Plan dijeli gradivo tako da više cjelina nosi jednu do tri stavke. Spojene su susjedne cjeline s istim pojmovima: 1←S01 · 2←S02–S04 · 3←S07–S08 · 4←S05–S06 · 5←S09–S10 · 6←S11–S12 · 7←S13–S15 · 8←S16 · 9←S17, S19 · 10←S18 · 11←S20–S21 · 12←S22 · 13←S23 · 14←S24–S25 · 15←S26–S27 · 16←S28–S29. Time nijedna stavka ne otpada, a prijedlog uključuje svih 12 dopunskih poglavlja.

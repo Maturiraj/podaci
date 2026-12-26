@@ -23,7 +23,7 @@ def korijeni(text):
     return out
 
 
-def skripte(predmet, ref, repo):
+def skripte(predmet, ref, repo, sirovo=False):
     """[(datoteka, redak, vrsta, tekst)] iz mapa predmeta na zadanoj reviziji."""
     def git(*a):
         return subprocess.check_output(["git", "-C", str(repo), *a], text=True)
@@ -44,9 +44,9 @@ def skripte(predmet, ref, repo):
             if m := ODJELJAK.match(raw):
                 odjeljak = m[1]
             pitanje = odjeljak in ("kviz", "vjezbe", "dijagnostika") or PITANJE.search(raw)
-            tekst = html.unescape(re.sub(r"<[^>]*>", " ", raw))
+            tekst = raw if sirovo else html.unescape(re.sub(r"<[^>]*>", " ", raw))
             if len(tekst.strip()) > 3:
-                redci.append((f.removeprefix("app/skripte/data/"), n, "pitanje" if pitanje else "gradivo", tekst[:4000]))
+                redci.append((f.removeprefix("app/skripte/data/"), n, "pitanje" if pitanje else "gradivo", tekst if sirovo else tekst[:4000]))
     return redci
 
 
@@ -91,6 +91,51 @@ def pokrivenost(predmet, ref="origin/main", repo=Path("..", "skripte"), prag=1.0
         print(f"… još {len(bez) - 27} u datoteci")
 
 
+CINJENICA = re.compile(r"\b(1[5-9]\d\d|20\d\d)\b|\d+([.,]\d+)?\s*(%|posto|milij|tisuć)|\b\d{1,3}(\.\d{3})+\b|\bzakon|\bUstav|istraživa(nj|č)|\bstudij[aiu]\b|\bprema\s+[A-ZČĆŠŽĐ]|[„“][^”\"]{15,}[”\"]|\b(rekao|piše|tvrdi|navodi|definira|pokazao|pokazala)\b")
+KOD = re.compile(r"[{};]\s*[a-z-]+\s*:|rgba\(|\dpx|function |=>|getElementById|var\(--|viewBox")
+
+
+def cinjenice(predmet, ref="origin/main", repo=Path("..", "skripte")):
+    """Rečenice s brojkom, godinom, zakonom, istraživanjem ili citatom, za ručnu provjeru."""
+    vidjeno, rows = set(), []
+    for f, n, vrsta, tekst in skripte(predmet, ref, repo, sirovo=True):
+        dijelovi = [html.unescape(re.sub(r"<[^>]*>", " ", tekst))]
+        dijelovi += [m[1] or m[2] for m in re.finditer(r"'((?:\\.|[^'\\]){25,})'|\"((?:\\.|[^\"\\]){40,})\"", tekst)]
+        for dio in dijelovi:
+            for s in re.split(r"(?<=[.!?])\s+(?=[A-ZČĆŠŽĐ„])|['{}]\s*,\s*[a-z]+:", dio):
+                s = " ".join(s.split())[:500]
+                if 20 < len(s) and CINJENICA.search(s) and not KOD.search(s) and s.lower() not in vidjeno:
+                    vidjeno.add(s.lower())
+                    rows.append([len(rows) + 1, f, n, vrsta, s])
+    out = Path("analiza", predmet, "Cinjenice.csv")
+    with out.open("w", encoding="utf-8-sig", newline="") as fp:
+        w = csv.writer(fp)
+        w.writerow(["Br", "Datoteka", "Redak", "Vrsta", "Rečenica"])
+        w.writerows(rows)
+    print(f"{predmet}: {len(rows)} rečenica za provjeru u {out}", dict(collections.Counter(r[1] for r in rows)))
+
+
+TEME = {"obrazovanje": r"obrazov|škol|skriven\w+ kurik|učenik|nastav", "religija": r"religij|vjer[ausk]|crkv|sekular|sveto",
+        "rad i kapitalizam": r"\brad[aui]?\b|radni|zaposl|kapital|industrij|otuđ|ekonom", "stanovništvo i gradovi": r"stanovni|demograf|urban|grad(a|ovi|ski)\b|natalitet",
+        "ideologija": r"ideolog|liberaliz|konzervativ|socijaliz(am|ma)\b|nacionaliz", "siromaštvo": r"siroma"}
+
+
+def ispiti(predmet, mapa, od=2022):
+    """Pitanja stvarnih ispita od zadane godine koja spominju teme izvan kataloških ishoda."""
+    rows, ukupno = [], 0
+    for f in sorted(mapa.glob("20*.json")):
+        if int(f.name[:4]) < od:
+            continue
+        for q in json.loads(f.read_text())["qs"]:
+            ukupno += 1
+            tekst = q.get("q", "") + " " + " ".join(map(str, q.get("opts") or []))
+            teme = [k for k, r in TEME.items() if re.search(r, tekst, re.I)]
+            if teme:
+                rows.append([f.stem, q["id"], "; ".join(teme)])
+    print(f"{predmet}: {len(rows)} od {ukupno} pitanja od {od}. spominje neku temu", dict(collections.Counter(t for r in rows for t in r[2].split("; "))))
+    return rows
+
+
 def read(name):
     return list(csv.reader(open("provjera/" + name + ".csv", encoding="utf-8-sig")))[1:]
 
@@ -108,6 +153,16 @@ if len(sys.argv) > 1:
     a = sys.argv[1:]
     opcija = lambda ime, d: a[a.index(ime) + 1] if ime in a else d
     os.chdir(Path(__file__).resolve().parents[1])
+    if "--ispiti" in a:
+        rows = ispiti(a[0], Path(opcija("--ispiti", "")).resolve(), int(opcija("--od", "2022")))
+        with open(f"analiza/{a[0]}/Ispiti-teme.csv", "w", encoding="utf-8-sig", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(["Ispit", "Pitanje", "Spomenute teme"])
+            w.writerows(rows)
+        sys.exit()
+    if "--cinjenice" in a:
+        cinjenice(a[0], opcija("--ref", "origin/main"), Path(opcija("--repo", "../skripte")).resolve())
+        sys.exit()
     pokrivenost(a[0], opcija("--ref", "origin/main"), Path(opcija("--repo", "../skripte")).resolve())
     sys.exit()
 
