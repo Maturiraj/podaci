@@ -27,11 +27,19 @@ def parse(name):
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('--provjeri',action='store_true')
+    parser.add_argument('--sva-djela',action='store_true',help='Uključi svih šest stavki godišnjega izbora')
+    parser.add_argument('--izlaz',type=Path)
     args=parser.parse_args()
-    data={name:parse(name) for name in ['Hamlet','Knjiznica']}
+    target=args.izlaz or TARGET
+    names=['Hamlet','Knjiznica']
+    if args.sva_djela or (args.provjeri and 'Matos' in json.loads(target.read_text())):
+        names+=['Stranac','Zlocin','Stanac','Matos','Simic']
+    data={name:parse(name) for name in names}
     serialized=json.dumps(data,ensure_ascii=False,indent=2)+'\n'
     if args.provjeri:
-        assert TARGET.read_text()==serialized
+        assert target.read_text()==serialized
     else:
-        TARGET.write_text(serialized)
+        if target.exists() and json.loads(target.read_text()).keys()-data.keys():
+            raise SystemExit('Izvoz bi uklonio primjere. Provjeri --sva-djela i --izlaz.')
+        target.write_text(serialized)
     print({name:x['size'] for name,x in data.items()})
