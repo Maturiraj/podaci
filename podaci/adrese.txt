@@ -1,0 +1,64 @@
+HRV|Gradivo · književnost i jezik|https://www.gradivo.hr/hrvatski/online-skripta-hrvatski-za-maturu/
+MAT-A|Gradivo · A|https://www.gradivo.hr/matematika/online-skripta-matematika-a/
+MAT-B|Gradivo · B|https://www.gradivo.hr/matematika/online-skripta-matematika-b/
+MAT|M.I.M. Sraga · video i postupak|https://www.mim-sraga.com/Matematika--video---pripreme-za-MATURU.htm
+MAT|Toni Milun · objašnjenja|https://www.tonimilun.hr/
+ENG-A|Gradivo · A|https://www.gradivo.hr/engleski/online-skripta-engleski/
+ENG-B|Gradivo · B|https://www.gradivo.hr/engleski/online-skripta-engleski-b/
+KEM|Gradivo · priprema|https://www.gradivo.hr/kemija/online-skripta-kemija/
+FIZ|Gradivo · priprema|https://www.gradivo.hr/fizika/online-skripta-fizika/
+FIZ|OpenStax · fizika|https://openstax.org/details/books/college-physics-2e
+KEM|OpenStax · kemija|https://openstax.org/details/books/chemistry-2e
+BIO|Školica · vježbe za srednju školu|https://www.skolica.net/ostalo/biologija-ss/
+BIO|OpenStax · biologija|https://openstax.org/books/biology-2e/pages/1-introduction
+SOC|OpenStax · društvene nejednakosti|https://openstax.org/books/introduction-sociology-3e/pages/9-2-social-stratification-and-mobility-in-the-united-states
+PSI|OpenStax · psihologija|https://openstax.org/details/books/psychology-2e
+PIG|Hrvatski sabor · Ustav|https://www.sabor.hr/hr/o-saboru/vazniji-propisi/ustav-republike-hrvatske
+PIG|HNB · monetarna politika|https://www.hnb.hr/temeljne-funkcije/monetarna-politika
+POV|Hrvatski povijesni portal · izvori|https://povijest.net/
+POV|Hrvatski školski muzej · zbirke|https://www.hsmuzej.hr/
+GEO|DZS · stanovništvo|https://podaci.dzs.hr/
+GEO|Hrvatski geografski portal|https://geografija.hr/
+GLU|LZMK · glazba|https://www.enciklopedija.hr/clanak/glazba
+GLU|Open Music Theory · notacija i oblici|https://viva.pressbooks.pub/openmusictheory/
+LIU|Smarthistory · analiza djela|https://smarthistory.org/
+LIU|Muzej za umjetnost i obrt|https://www.muo.hr/
+INF|Hrvatski savez informatičara · zadatci|https://hsin.hr/honi/
+LOG|Open Logic Project · udžbenici|https://openlogicproject.org/
+LOG|forall x · formalna logika|https://forallx.openlogicproject.org/
+FIL|OpenStax · filozofija|https://openstax.org/details/books/introduction-philosophy
+ETI|Stanford · etika vrlina|https://plato.stanford.edu/entries/ethics-virtue/
+ETI|Stanford · deontologija|https://plato.stanford.edu/entries/ethics-deontological/
+VJE|Katekizam · hrvatski tekst|https://hbk.hr/katekizam-katolicke-crkve/
+VJE|Vatikanski arhiv · Katekizam|https://www.vatican.va/archive/ENG0015/_INDEX.HTM
+HRV|Institut za hrvatski jezik · pravopis|https://pravopis.hr/
+ENG|British Council · čitanje po razinama|https://learnenglish.britishcouncil.org/skills/reading
+NJEM|Goethe · ogledni ispiti|https://www.goethe.de/de/spr/prf/ueb.html
+FRA|TV5MONDE · jezične vježbe|https://apprendre.tv5monde.com/fr
+SPA|Instituto Cervantes · ogledni ispiti|https://examenes.cervantes.es/es/dele/preparar-prueba
+TAL|RAI · talijanski za strance|https://www.raiscuola.rai.it/italianoperstranieri
+GRK|Dickinson · grčka gramatika|https://dcc.dickinson.edu/grammar/goodell
+LAT|Dickinson · latinska gramatika|https://dcc.dickinson.edu/grammar/latin
+CES|Český jazyk · ispitna zbirka CERMAT|https://maturita.cermat.cz/menu/testy-a-zadani-z-predchozich-obdobi
+SRP|Digitalni udžbenici · RTS|https://mojaskola.rtsplaneta.rs/
+MAG|Oktatási Hivatal · ispitni materijali|https://www.oktatas.hu/kozneveles/erettsegi/feladatsorok
+ITA|Biblioteca Italiana · izvorni tekstovi|http://www.bibliotecaitaliana.it/
+SVI|Moja Matura · pretraga|https://mojamatura.eu/
+SVI|Gradivo · arhiva|https://www.gradivo.hr/preuzmi-mature/
+SVI|CARNET · zbirka materijala|https://edutorij.carnet.hr/
+SVI|Srednja.hr · matura|https://www.srednja.hr/matura/
+SVI|Algebra Bernays · opis priprema na Srednja.hr|https://www.srednja.hr/matura/vijesti/89839/matura-je-sve-blize-ove-pripreme-do-kraja-godine-mozes-upisati-s-popustom/vijest
+LAT|Dickinson · Allen and Greenough|https://dcc.dickinson.edu/grammar/latin/alphabet
+GRK|Dickinson · Greek Grammar|https://dcc.dickinson.edu/grammar/goodell/alphabet
+GRK|University of Chicago · grčki rječnici|https://logeion.uchicago.edu/
+LAT|University of Chicago · latinski rječnici|https://logeion.uchicago.edu/
+FRA|France Éducation international · primjeri DELF B2|https://www.france-education-international.fr/diplome/delf-tout-public/niveau-b2/exemples-sujets
+SPA|Instituto Cervantes · čitanje po razinama|https://cvc.cervantes.es/aula/lecturas/
+PIG|Ustav RH · pročišćeni tekst iz 2010. provjeriti naknadne izmjene|https://narodne-novine.nn.hr/clanci/sluzbeni/2010_07_85_2422.html
+VJE|Dokumenti Drugog vatikanskog sabora|https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm
+SVI|Trinom · pripreme|https://trinom.hr/
+SVI|Pomak · pripreme|https://pomak.hr/
+SVI|Državna matura · materijali|https://drzavna-matura.com/
+SVI|Skole.hr · portal|https://www.skole.hr/
+SVI|Maturant · materijali|https://www.maturant.hr/
+SVI|Pripreme za maturu · Algebra|https://www.algebra.hr/pripreme-za-drzavnu-maturu/
