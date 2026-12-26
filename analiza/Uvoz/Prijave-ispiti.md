@@ -20,3 +20,7 @@ U Matematici B oznake u ključu već su odgovarale izvornicima. Problemi su nast
 Izmjene još nisu spojene ni objavljene. Popis se odnosi na dostavljene prijave, a ne na potpunu provjeru svih povijesnih zadataka.
 
 Na GitHubu je prošao PR 5. Na pojedinačnim provjerama PR-ova 13 i 6 palo je točno jedno uspoređivanje izvora s generiranim zapisom za isti zadatak. Drugi par PR-ova [ispiti 14](https://github.com/Maturiraj/ispiti/pull/14) i [sadrzaj 7](https://github.com/Maturiraj/sadrzaj/pull/7) naknadno je zahvatio iste datoteke. Prije spajanja treba usporediti izmjene i izabrati jedinstven izvor za objavu.
+
+## Usporedba preklapanja
+
+Usporedba verzija `sadrzaj` #5 (b6523bf) i #6 (f21894e) te `ispiti` #13 (a2c06f7) s verzijama `sadrzaj` #7 (38ff1a5) i `ispiti` #14 (8f9477e) pokazala je isto bodovanje svih 19 zajedničkih zadataka. U matematičkim zadatcima razlikuju se zapis brojeva i potencija, razmaci, dvije formulacije pitanja i obrazloženja. U Engleskom se razlikuje obrazloženje. Ispravak Sociologije je jednak. Pri integraciji treba odabrati samo jednu verziju svakoga preklopljenog zadatka i ponovno usporediti izvor s izlazom generatora. Dodatnih 11 prijava iz #7 nije obuhvaćeno ovom usporedbom.
