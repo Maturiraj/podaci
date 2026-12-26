@@ -181,3 +181,14 @@ Nakon ispravka [provjera tablice](../../../alati/hrv_tablica.cjs) na obje širin
 [Alat za sastavljanje vježbi](../../../alati/hrv_sastavi_vjezbe.py) uzima put do repozitorija skripti s navedenim commitima i put do izlaznog JSON-a. S opcijom `--provjeri` uspoređuje datoteku bez pisanja. U H29-uvod čuva uputu iz #39 i ispravljeni odgovor iz #41. Zasebno uključuje #40 i #43, odbija neočekivane izmjene i provjerava 206 identifikatora s uputama. Izmjene u H29 još treba uskladiti pri odobrenom spajanju.
 
 U lokalnom sastavu Hrvatskog s tim izmjenama, H18, ispravcima H27 i vježbama #32–34 i #36 prošlo je 147 testova u 12 datoteka modula skripti. Prvi pokušaj sadržavao je staru provjeru za 153 upute. Nakon uključivanja odgovarajuće verzije testa iz #39 provjereno je svih 206. U Chromiumu na širinama 375 i 1280 px ponovljene su provjere skenera, otvaranja tumačenja za tri novele, pripadnih poveznica u H27 i tablice u H31. Na samostalnom #41 otvaranje kartice tijekom učitavanja nije uvijek opstalo. U sastavu s #34 ponovljena provjera prolazi. Rezultati se odnose na lokalne prijedloge.
+
+## Jezične vježbe nakon #44
+
+| Prijedlog | Nalaz | Provjera u lokalnoj aplikaciji |
+|---|---|---|
+| [#45](https://github.com/Maturiraj/skripte/pull/45) 4631ad9 | H24 je tražio narječja, a nudio tri pisma. Nijedan od 25 odgovora nije se mogao priznati. | [Svih 25 primjera](../../../alati/hrv_narjecja.cjs) na 375 i 1280 px, 25/25 i ponovno pokretanje. Test modula zasebno daje jedan pogrešan odgovor i provjerava 24/25 i zaštitu od dvostrukog bodovanja. |
+| [#46](https://github.com/Maturiraj/skripte/pull/46) 098d7a5 | H21 je bodovao zarez ispred zavisne surečenice u redovitom poretku kao obvezan i preporučivao zarez ispred svakoga „koji”. | [Prikaz razlike u značenju](../../../alati/hrv_zarez.cjs) i pristup karticama 3–7 na 375 i 1280 px. Tri testa obuhvaćaju i ključeve kviza, dijagnostiku i primjere. |
+
+U H24 su nepotvrđeni književni navodi zamijenjeni izvornim nastavnim primjerima. Za prepoznavanje se uspoređuje više obilježja. [Štokavsko narječje](https://www.enciklopedija.hr/clanak/stokavsko-narjecje) dijeli zamjeničku riječ što ili šta s dijelom drugih govora. [Čakavsko narječje](https://www.enciklopedija.hr/clanak/cakavsko-narjecje) ima posebne oblike pomoćnoga glagola u kondicionalu, a u [kajkavskome](https://www.enciklopedija.hr/clanak/kajkavsko-narjecje) buduća radnja može se izraziti oblikom bum i glagolskim pridjevom radnim. Navedeni su primjeri za učenje, bez određivanja mjesta podrijetla pojedinoga govornika.
+
+U H21 usporediti redoviti poredak i inverziju te ograničavajuću i dopunsku ulogu atributne surečenice prema [Hrvatskom pravopisu](https://pravopis.hr/pravilo/zarez/60/). Pravopis je naveden u [katalogu, str. 6 PDF-a](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=6).
