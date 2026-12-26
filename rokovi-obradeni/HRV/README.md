@@ -49,6 +49,7 @@ python alati/hrv_ljestvice.py
 python alati/hrv_kontekst.py
 python alati/hrv_obrasci.py
 python alati/hrv_aktivne_veze.py
+python alati/usporedi_poglavlja.py
 python alati/napredak.py
 ~~~
 

@@ -43,7 +43,7 @@ RULES = {
     ),
     "CES": (
         (r"slovni druh|ve ktere osobe|v kterem pade|spravny tvar|podle jakeho vzoru", "09-002", "CES-03", "Vrsta ili oblik riječi"),
-        (r"antonym|synonym|homonym", "09-006", "CES-02", "Leksički odnos"),
+        (r"antonym|synonym|homonym", "09-006", "CES-06", "Leksički odnos"),
         (r"pravidl\w* (ceskeho )?pravopis|pravopisne|interpunkc", "09-014", "CES-05", "Interpunkcija", r"interpunkc"),
         (r"literarn\w* zanr|literarn\w* druh", "10-003", "CES-07", "Književni rod ili vrsta"),
         (r"v prectenem uryvku|podle textu|hlavnim tematem|v ukazce", "10-002", "CES-15", "Razumijevanje teksta"),
@@ -52,7 +52,7 @@ RULES = {
     "SRP": (
         (r"стилск\w* фигур|која се фигура", "15-004", "SRP-07", "Stilska figura"),
         (r"литерарн\w* жанр|књижевн\w* врст|који је жанр", "15-002", "SRP-07", "Književna vrsta"),
-        (r"угао снимања|филмск\w* (кадар|средств|план)", "24-014", "SRP-07", "Filmsko izražajno sredstvo"),
+        (r"угао снимања|филмск\w* (кадар|средств|план)", "24-014", "SRP-16", "Filmsko izražajno sredstvo"),
         (r"функционалн\w* стил|којим стилом", "23-009", "SRP-06", "Funkcionalni stil"),
         (r"дијалект|нареч[јј]", "23-006", "SRP-06", "Dijalekt ili narječje"),
         (r"правопис|велик\w* почетн\w* слов", "21-007", "SRP-01", "Pravopis"),

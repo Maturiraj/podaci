@@ -50,6 +50,8 @@ def main():
             assert keypage in ('1','2','3')
         elif k['Nalaz']=='Arhivski ključ označava izuzimanje ili crtice':
             assert q.startswith(('2020-IA-', '2020-IB-')) and source['Tip']=='Izbor' and k['SHA-256'] in source['Izvor ključa']
+        elif k['Nalaz']=='Izdvojeno iz digitalnoga ključa':
+            assert k['SHA-256'] and keypage and not source['Ključ']
         else:
             assert k['Nalaz']=='Podudara se s postojećim zapisom' and k['SHA-256'] in source['Izvor ključa']
         previous=(m['Prijedlog ishoda'],m['Plan pitanja'])
