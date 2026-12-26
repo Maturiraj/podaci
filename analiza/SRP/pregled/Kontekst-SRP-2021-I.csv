@@ -1,0 +1,63 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2021-I-1;4;4;SRP-15-004;SRP-07;Prepoznaje definiciju anafore.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-2;4;4;SRP-15-002;SRP-07;Prepoznaje definiciju elegije.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-3;4;4;SRP-16-012;SRP-08;Imenuje kratku usmenu formu prema opisu.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-4;4;4;SRP-15-006;SRP-07;Prepoznaje određenje fabule.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-5;5;5;SRP-16-017;SRP-08;Prepoznaje epsku pjesmu prema sadržaju.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-6;5;5;SRP-16-012;SRP-08;Prepoznaje kratku usmenu formu umetnutu u stihove.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-7;5;5;SRP-17-004;SRP-09;Povezuje zapise dijaka sa srednjovjekovnim spomenikom.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-8;6;6;SRP-17-002;SRP-09;Prepoznaje tvrdnju koja ne vrijedi za srednjovjekovnu književnost.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-9;6;6;SRP-17-012;SRP-10;Prepoznaje obilježje baroka.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-10;6;6;SRP-17-012;SRP-10;Smješta prosvjetiteljstvo u vrijeme.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-11;6;6;SRP-18-005;SRP-10;Određuje epohu iz koje Sterija crpi nadahnuće.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-12;7;7;SRP-15-004;SRP-07;Prepoznaje stilsku figuru u stihovima.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-13;7;7;SRP-15-003;SRP-07;Određuje vrstu rime u stihovima.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-14;7;7;SRP-18-003;SRP-10;Prepoznaje romantičarskoga pisca.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-15;8;8;SRP-19-001;SRP-11;Prepoznaje obilježje realizma.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-16;8;8;SRP-19-006;SRP-11;Prepoznaje društveni problem u Glišićevu ulomku.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-17;8;8;SRP-19-004;SRP-11;Prepoznaje tvrdnju koja ne vrijedi za Sremčev roman.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-18;9;9;SRP-19-003;SRP-11;Prisjeća se podnaslova Matavuljeve pripovijetke.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-19;9;9;SRP-19-010;SRP-12;Prepoznaje obilježje poezije moderne.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-20;9;9;SRP-19-015;SRP-12;Prepoznaje točnu tvrdnju o Disovoj pjesmi.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-21;10;10;SRP-19-016;SRP-12;Prepoznaje točnu tvrdnju o Dučićevim stihovima.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-22;10;10;SRP-19-015;SRP-12;Određuje za čime čezne lik Koštane.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-23;11;11;SRP-20-006;SRP-13;Prepoznaje pisca međuratnoga razdoblja.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-24;11;11;SRP-20-008;SRP-13;Prepoznaje točnu tvrdnju o Bojićevoj pjesmi.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-25;11;11;SRP-20-007;SRP-13;Prisjeća se lika iz Sekulićine pripovijetke.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-26;11;11;SRP-20-007;SRP-13;Prepoznaje točnu tvrdnju o Seobama.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-27;11;11;SRP-21-002;SRP-14;Prepoznaje tvrdnju koja ne vrijedi za Desničin roman.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-28;12;12;SRP-16-008;SRP-16;Pronalazi u Kišovu ulomku s čime je knjižnica uspoređena.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-29;12;12;SRP-20-015;SRP-14;Prepoznaje pisca dvadesetoga stoljeća.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-30;12;12;SRP-20-015;SRP-14;Prisjeća se Pavlovićeve zbirke na početku suvremene poezije.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-31;13;13;SRP-21-007;SRP-01;Prepoznaje nepravilno napisan naziv.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-32;13;13;SRP-21-011;SRP-02;Prepoznaje par s jednačenjem po zvučnosti.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-33;13;13;SRP-22-002;SRP-03;Određuje gramatičku kategoriju priloga u rečenici.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-34;13;13;SRP-22-005;SRP-04;Određuje tvorbeni način imenice.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-35;13;13;SRP-22-010;SRP-05;Prepoznaje zavisnosloženu atributnu rečenicu.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;1;Potvrđeno
+SRP-2021-I-36;14;14;SRP-22-015;SRP-04;Prepoznaje historizam među riječima.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-37;14;14;SRP-22-013;SRP-04;Parafrazira značenje frazema.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-38;14;14;SRP-23-006;SRP-06;Prepoznaje dijalekt prema izgovoru jata.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-39;14;14;SRP-23-012;SRP-01;Prepoznaje jezik koji nije južnoslavenski.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-40;14;14;SRP-23-009;SRP-06;Razlikuje tekst koji ne pripada publicističkomu stilu.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-41;15;15;SRP-15-001;SRP-07;Određuje književni rod dramskih vrsta.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-42;15;15;SRP-15-003;SRP-07;Određuje mjesto cezure u stihovima.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-43;15;15;SRP-17-001;SRP-09;Imenuje srednjovjekovnu proznu vrstu prema opisu.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-44;16;16;SRP-17-014;SRP-10;Prisjeća se autora besjeda.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-45;16;16;SRP-18-005;SRP-10;Prisjeća se autora prosvjetiteljskoga pisma.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-46;16;16;SRP-18-005;SRP-10;Smješta Zmaja u književnu epohu.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-47;16;16;SRP-18-005;SRP-10;Prisjeća se autora Gorskoga vijenca.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-48;16;16;SRP-19-003;SRP-11;Prisjeća se tvorca realističkoga društvenog romana.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-49;17;17;;;Traži vrstu Lazarevićeva djela koje nije na današnjem popisu.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Povijesna iznimka
+SRP-2021-I-50;17;17;SRP-19-012;SRP-12;Prisjeća se grada po kojem je nazvan književni krug.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-51;17;17;SRP-19-012;SRP-12;Smješta Pandurovića u književnu epohu.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-52;17;17;SRP-20-004;SRP-13;Imenuje avangardni smjer Crnjanskoga.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-53;17;17;SRP-20-007;SRP-13;Prisjeća se lika iz djela Rastka Petrovića.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-54;18;18;SRP-21-001;SRP-14;Prisjeća se mjesta radnje Andrićeva romana.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-55;18;18;SRP-21-005;SRP-14;Prisjeća se autora zbirke.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-56;18;18;;;Zajednički uvod s rečenicom za pet podzadataka.;;;Skupina
+SRP-2021-I-56.1;18;18;SRP-21-010;SRP-02;Određuje slog na kojem je naglasak.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-56.2;18;18;SRP-22-002;SRP-03;Određuje vrstu zamjenice.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-56.3;18;19;SRP-22-003;SRP-03;Preoblikuje predikat u imperfekt.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-56.4;18;19;SRP-22-007;SRP-05;Određuje riječ u službi subjekta.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-56.5;18;19;SRP-22-007;SRP-05;Određuje sintaktičku službu riječi.;2fff14a2c4fd2f960783fe8144696a4610362cdedb43635d0d3f1e77f49948d5;2;Potvrđeno
+SRP-2021-I-E;4;5;SRP-24-004;SRP-18;Esej o Kišovu ulomku iz djela koje nije na današnjem popisu, a paket ne sadrži kriterije bodovanja.;;;Pisanje

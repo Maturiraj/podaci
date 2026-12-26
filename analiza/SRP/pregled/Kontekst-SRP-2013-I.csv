@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2013-I-1;4;4;SRP-23-011;SRP-09;Vremenski smješta srednjovjekovno evanđelje.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-2;4;4;SRP-24-001;SRP-01;Prisjeća se prevoditelja uz Vukov rječnik.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-3;4;4;SRP-21-011;SRP-02;Prepoznaje riječ s ispadanjem suglasnika.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-4;4;4;SRP-22-007;SRP-05;Određuje značenje genitiva s prijedlogom.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-5;5;5;SRP-22-005;SRP-04;Prepoznaje izvedenu imenicu.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-6;5;5;SRP-22-010;SRP-05;Određuje značenjsku vrstu istaknute rečenice.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-7;5;5;SRP-21-007;SRP-01;Bira pravopisno točan oblik riječi.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-8;5;5;;;Traži pojedinost iz pjesme koja nije na današnjem popisu.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Povijesna iznimka
+SRP-2013-I-9;6;6;;;Traži lik iz pjesme koja nije na današnjem popisu.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Povijesna iznimka
+SRP-2013-I-10;6;6;SRP-16-015;SRP-08;Određuje obiteljski odnos lika popisane epske pjesme.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-11;6;6;SRP-16-016;SRP-08;Određuje vrstu ljubavi prikazane likom popisane pjesme.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-12;6;6;SRP-16-015;SRP-08;Prisjeća se imena djevojke iz popisane lirsko-epske pjesme.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-13;7;7;SRP-17-007;SRP-09;Prema ulomku prepoznaje autoricu srednjovjekovnog teksta.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-14;7;7;SRP-17-002;SRP-09;Prepoznaje djelo vezilačke umjetnosti.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-15;7;7;SRP-15-003;SRP-07;Imenuje pjesnički postupak s početnim slovima.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-16;8;8;SRP-17-007;SRP-09;Prema ulomku prepoznaje autora poslanice o ljubavi.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-17;8;8;SRP-17-004;SRP-09;Prisjeća se manastira koji su podigli Nemanja i Sava.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-18;8;8;SRP-18-005;SRP-10;Smješta popisanog pisca u književno razdoblje.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-19;8;8;SRP-18-005;SRP-10;Određuje oblik obraćanja popisanog pisca šajkašima.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-20;9;9;SRP-18-005;SRP-10;Povezuje popisanu pjesmu s autorom.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-21;9;9;SRP-18-003;SRP-10;Smješta popisanu pjesmu u književno razdoblje.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-22;9;9;SRP-18-013;SRP-10;Određuje manu koju ismijava popisana komedija.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-23;9;9;SRP-18-005;SRP-10;Prisjeća se sastavnica popisanog pjesničkog ciklusa.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-24;10;10;SRP-18-012;SRP-10;Prema stihovima određuje o čijoj smrti govori popisana zbirka.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-25;10;10;SRP-19-005;SRP-11;Određuje značenje dijalektne riječi iz popisane pripovijetke.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-26;10;10;SRP-19-008;SRP-11;Određuje prostor radnje popisane pripovijetke.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-27;10;11;SRP-19-004;SRP-11;Određuje sredstvo uvjeravanja lika u ulomku.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-28;10;11;SRP-19-004;SRP-11;Karakterizira lik popisane pripovijetke.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-29;11;11;SRP-19-008;SRP-11;Prema ulomku prepoznaje autora popisanog romana.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-30;11;11;SRP-19-004;SRP-11;Tumači što jedan lik u ulomku prigovara drugome.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-31;11;12;SRP-23-006;SRP-06;Određuje jezični sloj riječi iz ulomka.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;1;Potvrđeno
+SRP-2013-I-32;12;12;SRP-21-002;SRP-14;Određuje težište popisanog romana.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-33;12;12;SRP-21-004;SRP-14;Određuje odnos kroz koji je izrečena temeljna misao romana.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-34;12;12;SRP-21-005;SRP-14;Smješta zatvor iz popisanog romana.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-35;13;13;SRP-15-006;SRP-07;Određuje pripovjedni postupak u ulomku.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-36;13;13;SRP-21-003;SRP-14;Određuje što muči lik u ulomku.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-37;13;13;SRP-21-004;SRP-14;Određuje čemu je u ulomku dan naglasak.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-38;13;14;SRP-21-005;SRP-14;Određuje obiteljski odnos likova popisanog romana.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-39;15;15;SRP-23-014;SRP-01;Imenuje književni jezik s kraja 18. stoljeća.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-40;15;15;SRP-21-010;SRP-02;Određuje slog s najviše mogućnosti za naglaske.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-41;15;15;SRP-22-002;SRP-03;Imenuje vrstu imenica koje imaju samo množinu.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-42;15;15;SRP-22-003;SRP-03;Određuje padež istaknutih riječi.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-43;16;16;SRP-22-005;SRP-04;Tvori pridjev od višečlanog naziva.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-44;16;16;SRP-22-011;SRP-05;Određuje broj surečenica u složenoj rečenici.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-45;16;16;SRP-23-007;SRP-06;Određuje funkcionalni stil enciklopedija.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-46;16;16;SRP-16-015;SRP-08;Prisjeća se predmeta spora u popisanoj pjesmi.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-47;16;16;SRP-18-005;SRP-10;Imenuje dvije popisane zbirke prema temi.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-48;17;17;SRP-18-005;SRP-10;Prisjeća se o kome je popisano životopisno djelo.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-49;17;17;SRP-20-009;SRP-12;Određuje prevladavajuće raspoloženje u stihovima.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-50;17;17;SRP-15-004;SRP-07;Imenuje prevladavajuću stilsku figuru u stihovima.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-51;17;17;SRP-15-003;SRP-07;Određuje vrstu rime u strofi.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-52;18;18;SRP-19-012;SRP-12;Smješta popisanog pjesnika u razdoblje.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-53;18;18;;;Traži roman koji nije na današnjem popisu.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Povijesna iznimka
+SRP-2013-I-54;18;18;;;Traži povijesni okvir romana koji nije na današnjem popisu.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Povijesna iznimka
+SRP-2013-I-55;18;18;SRP-21-005;SRP-14;Određuje događaj koji mijenja lik popisanog romana.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-56;18;18;SRP-20-015;SRP-14;Prepoznaje popisanog pjesnika prema poetičkom opredjeljenju.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-57;19;19;SRP-22-003;SRP-03;Tvori genitiv množine imenice.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-58;19;19;SRP-22-003;SRP-03;Tvori prijedložni oblik odrične zamjenice.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-59;19;19;SRP-22-002;SRP-03;Upisuje prijedlog koji izriče svrhu.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-60;20;20;SRP-15-004;SRP-07;Imenuje stilsku figuru u istaknutom stihu.;ee97dd65fbccab0076d4432c12bee32447a0767d750356604f4e0ff002d06ce5;2;Potvrđeno
+SRP-2013-I-E;4;6;SRP-24-005|SRP-24-006;SRP-18;Interpretativni esej o ulomku popisane satirične pripovijetke prema smjernicama, a paket ne sadrži kriterije vrednovanja.;;;Pisanje

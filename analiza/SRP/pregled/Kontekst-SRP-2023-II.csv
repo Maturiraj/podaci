@@ -1,0 +1,63 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2023-II-1;4;5;SRP-16-008;SRP-16;Pronalazi u tekstu točnu tvrdnju o stripovskom liku.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-2;4;5;SRP-16-008;SRP-16;Pronalazi po čemu se lik razlikuje od uobičajenoga superjunaka.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-3;4;5;SRP-16-005;SRP-16;Zaključuje koje je obilježje bajke parodirano prema autorici.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-4;6;7;SRP-15-003;SRP-07;Prepoznaje točnu tvrdnju o obliku pjesme.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-5;6;7;SRP-15-004;SRP-07;Prepoznaje stilsku figuru u strofi.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-6;6;7;SRP-15-004;SRP-07;Prepoznaje oksimoron u pjesmi.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-7;8;9;SRP-16-008;SRP-16;Pronalazi mjesto lova u ulomku žitija.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-8;8;9;SRP-16-008;SRP-16;Pronalazi što je vladar zatražio od susjeda.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-9;8;9;SRP-16-003;SRP-16;Tumači preneseno značenje izraza iz ulomka.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-10;10;10;SRP-15-002;SRP-07;Prepoznaje točnu tvrdnju o elegiji.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-11;10;10;SRP-15-004;SRP-07;Prepoznaje stilsku figuru u stihovima.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-12;10;10;SRP-15-002;SRP-07;Prepoznaje vrstu prema definiciji priče.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-13;11;11;SRP-15-001;SRP-07;Prepoznaje obilježja epske književnosti.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-14;11;11;SRP-15-007;SRP-07;Određuje što se događa u peripetiji.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-15;11;11;SRP-16-014;SRP-08;Prepoznaje mitsko biće u epskoj pjesmi.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-16;11;11;SRP-16-014;SRP-08;Prisjeća se uzroka svađe braće u epskoj pjesmi.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-17;12;12;SRP-16-006;SRP-09;Tumači značenje izraza iz Jefimijine pohvale.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-18;12;12;SRP-17-004;SRP-09;Prepoznaje djelo Svetoga Save.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-19;12;12;SRP-18-010;SRP-10;Prepoznaje točnu tvrdnju o liku iz Dositejeva djela.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-20;12;12;SRP-18-005;SRP-10;Prepoznaje autora klasicističkih drama.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-21;13;13;SRP-18-005;SRP-10;Prisjeća se autora kritike romana.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-22;13;13;SRP-16-006;SRP-16;Tumači metaforu u Kostićevim stihovima.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-23;13;13;SRP-15-004;SRP-07;Prepoznaje stilsku figuru u Njegoševim stihovima.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-24;14;14;SRP-19-003;SRP-11;Prepoznaje pisca realizma.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-25;14;14;SRP-19-008;SRP-11;Prepoznaje lik Ignjatovićeva romana prema ulomku.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-26;14;14;SRP-16-008;SRP-16;Pronalazi u ulomku što je liku vratilo radost.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-27;15;15;SRP-19-006;SRP-11;Određuje što prikazuje Glišićeva pripovijetka.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-28;15;15;SRP-19-010;SRP-12;Smješta početak moderne u stoljeće.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-29;15;15;SRP-19-012;SRP-12;Prepoznaje točnu tvrdnju o Dučićevu stvaralaštvu.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-30;15;15;SRP-19-015;SRP-12;Prepoznaje djelo u kojem je glavni lik mizantrop.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-31;16;16;SRP-16-005;SRP-16;Zaključuje koje obilježje zavičaja ističu stihovi.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-32;16;16;SRP-20-004;SRP-13;Prepoznaje obilježje avangardne književnosti.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-33;16;16;SRP-20-006;SRP-13;Prepoznaje djelo Isidore Sekulić među djelima drugih autora.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-34;16;16;SRP-20-008;SRP-13;Uz tvrdnju iz ključa još je jedna ponuđena tvrdnja, o razdoblju nastanka pjesme, povijesno točna.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Otvoreno
+SRP-2023-II-35;17;17;SRP-20-007;SRP-13;Prisjeća se kontrastiranih likova Seoba.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;1;Potvrđeno
+SRP-2023-II-36;17;17;SRP-21-002;SRP-14;Prepoznaje roman prema vremenskom rasponu radnje.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-37;17;17;SRP-21-001;SRP-14;Prisjeća se uzroka sukoba likova u Ćosićevu romanu.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-38;17;17;SRP-20-015;SRP-14;Prepoznaje netočnu tvrdnju o Pavloviću.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-39;17;17;SRP-21-002;SRP-14;Određuje vrstu Pavićeva romana.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-40;18;18;SRP-24-014;SRP-16;Imenuje položaj kamere prema snimanom objektu.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-41;19;19;SRP-21-007;SRP-01;Prepoznaje nepravilno napisan naziv ulice.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-42;19;19;SRP-21-009;SRP-02;Prepoznaje zvučni parnjak suglasnika.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-43;19;19;SRP-22-003;SRP-03;Određuje glagolski oblik u rečenici.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-44;19;19;SRP-22-005;SRP-04;Više ponuđenih složenica sastavljeno je od glagola i imenice, a ne samo ona iz ključa.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Otvoreno
+SRP-2023-II-45;20;20;SRP-22-010;SRP-05;Određuje vrstu zavisnosložene rečenice.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-46;20;20;SRP-23-001;SRP-04;Određuje podrijetlo posuđenice.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-47;20;20;SRP-23-006;SRP-06;Prepoznaje netočnu tvrdnju o istočnohercegovačkom dijalektu.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-48;20;20;SRP-23-009;SRP-06;Određuje funkcionalni stil gramatike.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-49;20;20;SRP-23-014;SRP-01;Smješta ulazak ruskoslavenskoga jezika u stoljeće.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-50;21;21;SRP-24-001;SRP-01;Prisjeća se uzora za Vukovu reformu azbuke.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-51;22;22;SRP-15-003;SRP-07;Imenuje granicu unutar stiha.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-52;22;22;SRP-15-001;SRP-07;Prisjeća se glazbala po kojem je lirika dobila ime.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-53;22;22;SRP-15-002;SRP-07;Imenuje najopsežniju proznu epsku vrstu.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-54;22;22;SRP-17-001;SRP-09;Imenuje vrstu nekanonskoga biblijskog teksta.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-55;22;22;SRP-16-014;SRP-08;Prisjeća se nebeskoga tijela čiji postanak pjesma tematizira.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-56;23;23;;;Zajednički uvod s rečenicom za pet podzadataka.;;;Skupina
+SRP-2023-II-56.1;23;23;SRP-21-011;SRP-02;Imenuje glasovnu promjenu u množinskom obliku.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-56.2;23;23;SRP-22-003;SRP-03;Izdvaja zbirnu imenicu.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-56.3;23;23;SRP-22-003;SRP-03;Tvori svršeni vid glagola.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-56.4;23;23;SRP-22-011;SRP-05;Određuje broj predikata u rečenici.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-56.5;23;23;SRP-22-005;SRP-04;Tvori umanjenicu imenice.;4e01eeb1d31a7b073db21f18cbadedfe67e5c0797cd4910497a5d25632740da8;2;Potvrđeno
+SRP-2023-II-E;4;5;SRP-24-004;SRP-18;Interpretativni esej o Davičovoj pjesmi prema smjernicama, a paket ne sadrži kriterije bodovanja.;;;Pisanje

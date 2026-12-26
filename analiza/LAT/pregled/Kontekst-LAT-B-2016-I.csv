@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2016-I-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na riječ s dvoglasom i slijedom ti.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-2;4;4;LAT-B-33-005;LATB-03;Svodi pridjev iz rečenice na nominativ jednine.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-3;4;4;LAT-B-33-003;LATB-04;Prepoznaje brojeve u stihu i njihove rimske znakove.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-4;4;4;LAT-B-33-005;LATB-04;Preoblikuje pokaznu zamjenicu u akuzativ množine.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-5;5;5;LAT-B-33-005;LATB-06;Preoblikuje konjunktiv pluskvamperfekta u indikativ perfekta.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-7;6;6;LAT-B-33-005;LATB-03;Tvori superlativ priloga.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-8;6;6;LAT-B-33-005;LATB-02;Preoblikuje imenicu pete deklinacije u nominativ množine.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-9;7;7;LAT-B-33-006;LATB-04;Upisuje oblik zamjenice usklađen s imenicom.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-10;7;7;LAT-B-33-006;LATB-10;Upisuje imenicu u padežu koji traži prijedlog.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik nepravilnoga glagola.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-12;8;8;LAT-B-33-008;LATB-01;Navodi značenje imenice.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-13;8;8;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje imenice iz izreke.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-14;8;8;LAT-B-33-008;LATB-01;Navodi antonim pridjeva.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-15;9;9;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskom imenicom.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-16;10;10;LAT-B-35-008;LATB-14;Odabire izreku o dvoličnosti.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-17;10;10;LAT-B-35-001;LATB-16;Imenuje božicu neprijateljicu mitskoga junaka.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-18;10;10;LAT-B-35-008;LATB-14;Tumači značenje ustaljenoga latinskog izraza.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-19;10;10;LAT-B-35-003;LATB-16;Imenuje prostoriju terma prema namjeni.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-20;11;11;LAT-B-35-008;LATB-14;Prepoznaje kraticu za ispravak.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-21;12;14;LAT-B-34-004;LATB-13;Odgovara na latinskom gdje se nalazi grad.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-22;12;14;LAT-B-34-005;LATB-08;Prevodi prijedložni izraz s participom.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-23;12;14;LAT-B-34-002;LATB-08;Određuje na koju se imenicu odnosi particip.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-24;12;15;LAT-B-34-002;LATB-08;Određuje s kojom se riječi slaže particip u infinitivnoj konstrukciji.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-25;12;15;LAT-B-34-004;LATB-13;Odgovara na latinskom tko se smatra povezanim s Rimljanima.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-26;12;15;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-27;12;16;LAT-B-34-005;LATB-11;Prevodi vremensku rečenicu s veznikom cum.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-28;12;16;LAT-B-34-005;LATB-07;Prevodi dio rečenice s pasivom.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-29;12;17;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-30;12;17;LAT-B-34-004;LATB-13;Odgovara na latinskom čiji je kip postojao.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-31;12;17;LAT-B-34-005;LATB-08;Odabire prijevod dijela rečenice s participom.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-32;12;18;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-33;12;18;LAT-B-34-004;LATB-13;Zaključuje iz rečenice što se dogodilo s kipom.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-34;12;19;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što je iznimno.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-35;12;19;LAT-B-34-004;LATB-13;Utvrđuje tko je još štovao kip.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-36;12;19;LAT-B-34-001;LATB-10;Određuje službu prijedložnoga izraza.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-37;12;19;LAT-B-33-005;LATB-07;Preoblikuje pasivni infinitiv u aktivni.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-38;12;20;LAT-B-33-005;LATB-02;Svodi nepravilnu imenicu na nominativ.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;1;Potvrđeno
+LAT-B-2016-I-39;12;20;LAT-B-33-005;LATB-02;Preoblikuje prijedložnu sintagmu u množinu.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-40;12;20;LAT-B-33-005;LATB-03;Preoblikuje superlativ priloga u komparativ.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-41;20;20;LAT-B-33-008;LATB-01;Navodi osnovni glagol složenice.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-42;20;20;LAT-B-33-008;LATB-01;Navodi latinsku imenicu za zadani pojam.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-43;21;21;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-44;21;21;LAT-B-35-001;LATB-15;Imenuje ratove u kojima je otok osvojen.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-45;21;21;LAT-B-35-001;LATB-16;Povezuje rimsku božicu s grčkim imenom.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-46;21;21;LAT-B-35-001;LATB-15;Navodi drugo ime protivničkoga naroda.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-47;21;21;LAT-B-35-001;LATB-16;Imenuje junaka koji je dospio u Kartagu.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-48;22;22;LAT-B-35-001;LATB-15;Imenuje narode koji su kolonizirali otok.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-49;22;22;LAT-B-35-008;LATB-14;Povezuje poznatu izreku s osobom.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno
+LAT-B-2016-I-50;22;22;LAT-B-35-005;LATB-15;Smješta antički grad na otok.;a172a2ebbd5676b07c54d4ad2b1d7ac2810c76c5fa1602b47bfe6fa5becd5428;2;Potvrđeno

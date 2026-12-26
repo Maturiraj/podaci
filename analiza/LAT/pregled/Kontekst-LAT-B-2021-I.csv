@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2021-I-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje klasični izgovor na dvoglase i suglasnik c.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-2;4;4;LAT-B-33-003;LATB-03;Određuje padež pridjeva u prijedložnom izrazu.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-3;4;4;LAT-B-33-004;LATB-05;Gramatički određuje imperativni oblik.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-4;4;4;LAT-B-34-001;LATB-09;Određuje službu imenice u rečenici.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-5;5;5;LAT-B-33-007;LATB-12;Razlikuje dijelove nominativa s infinitivom od ostalih riječi.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-6;5;5;LAT-B-34-005;LATB-13;Prevodi dio rečenice sa superlativom.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-7;5;5;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-8;5;5;LAT-B-34-004;LATB-13;Zaključuje o čemu govori rečenica.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-9;6;6;LAT-B-34-004;LATB-13;Tumači poruku rečenice o dvjema opasnostima.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-10;6;6;LAT-B-34-005;LATB-10;Prevodi ablativne mjesne odredbe.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-11;6;6;LAT-B-33-008;LATB-01;Prepoznaje rječnički oblik imenice za zadani pojam.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-12;6;6;LAT-B-33-008;LATB-01;Prepoznaje rječnički oblik glagola za zadani pojam.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-13;7;7;LAT-B-33-009;LATB-01;Prepoznaje antonim glagola.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-14;7;7;LAT-B-33-010;LATB-14;Razlikuje riječ koja nema latinski korijen.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-15;7;7;LAT-B-33-010;LATB-14;Povezuje suvremeni glagol sa značenjem latinske riječi.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-16;7;7;LAT-B-35-007;LATB-15;Imenuje slavoluk prema položaju.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-17;7;7;LAT-B-35-004;LATB-15;Imenuje rimsku cestu prema trasi.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-18;8;8;LAT-B-35-002;LATB-16;Imenuje rimsko zanimanje liječnika.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-19;8;8;LAT-B-35-001;LATB-16;Povezuje boga s drugim imenom.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-20;8;8;LAT-B-35-008;LATB-14;Prepoznaje kraticu prema značenju.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-21;10;12;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice nakon koliko je godina došlo do pobune.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-22;10;12;LAT-B-34-005;LATB-07;Prevodi pasivnu rečenicu.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-23;10;12;LAT-B-34-005;LATB-13;Prevodi odnosnu rečenicu s prilogom.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-24;10;13;LAT-B-34-002;LATB-03;Određuje na koju se riječ odnosi superlativ.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-25;10;13;LAT-B-34-004;LATB-13;Zaključuje o usporedbi dvaju gradova.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-26;10;13;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice sudbinu vojskovođe.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-27;10;14;LAT-B-34-004;LATB-13;Utvrđuje redni broj miljokaza.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-28;10;14;LAT-B-34-004;LATB-13;Procjenjuje koja tvrdnja ne proizlazi iz rečenice.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-29;10;14;LAT-B-34-005;LATB-13;Odabire prijevod niječne rečenice.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-30;10;15;LAT-B-34-004;LATB-13;Zaključuje razlog povlačenja napadača.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-31;10;15;LAT-B-34-002;LATB-04;Određuje na koga se odnosi odnosna zamjenica.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-32;10;16;LAT-B-34-005;LATB-03;Prevodi superlativ priloga.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-33;10;16;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što je ponovno stečeno.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-34;10;17;LAT-B-34-004;LATB-13;Zaključuje o pobjedničkom ulasku u grad.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-35;10;17;LAT-B-34-002;LATB-03;Određuje s kojom se riječi slaže zamjenica.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-36;10;18;LAT-B-33-005;LATB-06;Preoblikuje indikativ perfekta u konjunktiv.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;1;Potvrđeno
+LAT-B-2021-I-37;10;18;LAT-B-33-005;LATB-04;Preoblikuje zamjenicu u akuzativ jednine.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-38;10;18;LAT-B-33-004;LATB-06;Gramatički određuje konjunktivni oblik.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-39;10;18;LAT-B-33-005;LATB-02;Preoblikuje imenicu u množinu.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-40;10;19;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-41;10;19;LAT-B-33-007;LATB-12;Imenuje konstrukciju u dijelu rečenice.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-42;10;19;LAT-B-33-005;LATB-02;Preoblikuje sintagmu u jedninu.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-43;19;19;LAT-B-33-003;LATB-04;Određuje vrstu broja.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-44;19;19;LAT-B-33-008;LATB-01;Navodi antonim priloga.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-45;20;20;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje glagola.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-46;20;20;LAT-B-33-008;LATB-01;Navodi rječnički oblik glagola prema perfektu.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-47;20;20;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskim glagolom.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-48;10;20;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje zamjenice.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-49;20;20;LAT-B-33-008;LATB-01;Navodi rječnički oblik pridjeva za zadani pojam.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-50;21;21;LAT-B-35-002;LATB-15;Navodi najdulje trajanje izvanredne magistrature.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-51;21;21;LAT-B-35-005;LATB-15;Smješta antičku pokrajinu u današnju državu.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-52;21;21;LAT-B-35-004;LATB-15;Objašnjava namjenu miljokaza.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-53;21;21;LAT-B-35-001;LATB-16;Imenuje božice kapitolijske trijade.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-54;21;21;LAT-B-35-002;LATB-15;Imenuje polje čekanja prije trijumfa.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno
+LAT-B-2021-I-55;22;22;LAT-B-35-001;LATB-15;Navodi godinu osnutka grada prema predaji.;54d19bad4820a460acb96a608c499306a0bd2718f3ccd2b964a9bcfca85aa1f9;2;Potvrđeno

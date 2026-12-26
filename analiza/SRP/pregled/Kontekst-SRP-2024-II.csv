@@ -1,0 +1,63 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2024-II-1;6;7;SRP-16-001;SRP-16;Određuje lajtmotiv pjesme.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-2;6;7;SRP-16-006;SRP-16;Prepoznaje točnu tvrdnju o značenju i obliku pjesme.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-3;6;7;SRP-15-004;SRP-07;Prepoznaje figuru ponavljanja u početnim stihovima.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-4;8;9;SRP-16-001;SRP-16;Određuje temu ulomka.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-5;8;9;SRP-16-003;SRP-16;Tumači značenje izraza u kontekstu ulomka.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-6;8;9;SRP-16-005;SRP-16;Prepoznaje točnu tvrdnju o sadržaju ulomka.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-7;10;11;SRP-16-008;SRP-16;Pronalazi koliko je trajalo pisanje knjige.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-8;10;11;SRP-16-003;SRP-16;Tumači značenje autorova izraza iz predgovora.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-9;10;11;SRP-16-008;SRP-16;Pronalazi gdje je knjiga napisana.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-10;12;12;SRP-16-007;SRP-16;Određuje ton stihova.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-11;12;12;SRP-15-004;SRP-07;Prepoznaje stilski postupak u stihovima.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-12;13;13;SRP-15-006;SRP-07;Prepoznaje definiciju fabule.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-13;13;13;SRP-15-002;SRP-07;Prepoznaje obilježje mita.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-14;13;13;SRP-15-007;SRP-07;Prepoznaje značenje pojma didaskalija.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-15;13;13;SRP-16-014;SRP-08;Prepoznaje točnu tvrdnju o lirskoj pjesmi.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-16;14;14;SRP-16-014;SRP-08;Prepoznaje epsku pjesmu o junakovoj pravednosti.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-17;14;14;SRP-17-004;SRP-09;Prepoznaje točnu tvrdnju o Teodosijevu žitiju.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-18;14;14;SRP-17-006;SRP-09;Prepoznaje srednjovjekovno djelo s akrostihom.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-19;14;14;SRP-16-005;SRP-16;Zaključuje o temi ulomka Venclovićeve besjede.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-20;15;15;SRP-18-005;SRP-10;Prisjeća se autora komedije.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-21;15;15;SRP-18-003;SRP-10;Prepoznaje točnu tvrdnju o romantizmu.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-22;15;15;SRP-18-010;SRP-10;Prepoznaje točnu tvrdnju o Gorskom vijencu.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-23;15;15;SRP-15-004;SRP-07;Prepoznaje vrstu pjesničke slike u stihovima.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-24;16;16;SRP-19-001;SRP-11;Smješta realizam u stoljeće.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-25;16;16;SRP-19-008;SRP-11;Prepoznaje djelo prema ulomku.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-26;16;16;SRP-19-003;SRP-11;Prisjeća se pisca psiholoških pripovijetki.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-27;17;17;SRP-19-004;SRP-11;Prepoznaje lik Sremčeva romana prema opisu.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-28;17;17;SRP-15-001;SRP-07;Prepoznaje dramski tekst među ponuđenim djelima.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-29;17;17;SRP-19-015;SRP-12;Prepoznaje točnu tvrdnju o Šantićevoj pjesmi.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-30;17;17;SRP-19-010;SRP-12;Prepoznaje obilježje poezije moderne.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-31;18;18;SRP-15-004;SRP-07;Imenuje stilsku figuru u Disovu izrazu.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-32;18;18;SRP-20-004;SRP-13;Smješta djelo Rastka Petrovića u književnu epohu.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-33;18;18;SRP-20-005;SRP-13;Povezuje Bojićevu pjesmu s povijesnim događajem.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-34;18;18;SRP-20-006;SRP-13;Prepoznaje autora razdoblja avangarde.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-35;19;19;SRP-20-004;SRP-13;Prepoznaje obilježje poezije Crnjanskoga.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;1;Potvrđeno
+SRP-2024-II-36;19;19;SRP-15-003;SRP-07;Određuje pjesnički oblik Raičkovićeva djela.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-37;19;19;SRP-15-004;SRP-07;Prepoznaje personificirani motiv u stihovima.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-38;20;20;SRP-21-002;SRP-14;Prepoznaje roman građen asocijativno.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-39;20;20;SRP-21-004;SRP-14;Određuje temu Kovačevićeve drame.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-40;20;20;SRP-24-014;SRP-16;Određuje kut snimanja na fotografiji iz filma.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-41;21;21;SRP-21-008;SRP-01;Prepoznaje pravilno napisan naziv.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-42;21;21;SRP-21-009;SRP-02;Prepoznaje riječ s bezvučnim suglasnikom.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-43;21;21;SRP-22-003;SRP-03;Prepoznaje rečenicu s brojnom imenicom.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-44;21;21;SRP-21-011;SRP-02;Prepoznaje jednačenje po zvučnosti na spoju prefiksa i korijena.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-45;22;22;SRP-22-010;SRP-05;Određuje vrstu zavisnosložene rečenice.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-46;22;22;SRP-22-013;SRP-04;Prepoznaje izraz prema značenju.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-47;22;22;SRP-23-004;SRP-06;Prepoznaje tvrdnju koja ne vrijedi za standardni jezik.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-48;22;22;SRP-23-008;SRP-06;Prepoznaje leksik svojstven razgovornomu stilu.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-49;22;22;SRP-23-012;SRP-01;Prepoznaje jezik koji nije južnoslavenski.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-50;23;23;SRP-18-006;SRP-01;Prisjeća se godine prvoga izdanja Vukova rječnika.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-51;24;24;SRP-15-003;SRP-07;Određuje vrstu rime u stihovima.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-52;24;24;SRP-15-003;SRP-07;Imenuje strofu od osam stihova.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-53;24;24;SRP-15-006;SRP-07;Imenuje kazivača priče u prozi.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-54;24;24;SRP-15-002;SRP-07;Imenuje vrstu pjesme prema obilježjima.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-55;25;25;SRP-16-012;SRP-08;Određuje kratku usmenu vrstu prema primjeru.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-56;25;25;;;Zajednički uvod s rečenicom za pet podzadataka.;;;Skupina
+SRP-2024-II-56.1;25;25;SRP-21-011;SRP-02;Imenuje glasovnu promjenu u množinskom obliku.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-56.2;25;25;SRP-22-003;SRP-03;Određuje padež imenice.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-56.3;25;25;SRP-22-003;SRP-03;Tvori imperfekt glagola.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-56.4;25;25;SRP-22-007;SRP-05;Određuje sintaktičku službu zamjenice.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-56.5;25;26;SRP-22-012;SRP-04;Navodi antonim priloga.;82c372492cb08259b088324120cb4f2069f0d604b04bb8bd58d2c254d37fbcc3;2;Potvrđeno
+SRP-2024-II-E;7;9;SRP-24-004;SRP-18;Interpretativni esej o pjesmi Vojislava Ilića prema smjernicama, a paket ne sadrži kriterije bodovanja.;;;Pisanje

@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2022-II-1;4;4;LAT-B-34-001;LATB-09;Određuje službu zamjenice u dativu.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-2;4;4;LAT-B-33-003;LATB-04;Prepoznaje značenje broja u rečenici.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-3;4;4;LAT-B-34-001;LATB-09;Pronalazi direktni objekt u rečenici.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-4;5;5;LAT-B-34-005;LATB-13;Prevodi genitivnu sintagmu.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-5;5;5;LAT-B-34-005;LATB-13;Prevodi predikat s objektom.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-6;5;5;LAT-B-34-005;LATB-13;Prevodi rečenicu s futurom deponentnoga glagola.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-7;5;5;LAT-B-34-005;LATB-07;Prevodi pasivni prezent.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-8;6;6;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-9;6;6;LAT-B-34-005;LATB-13;Odabire prijevod rečenice s imperativom.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-10;6;6;LAT-B-34-005;LATB-13;Odabire prijevod rečenice sa superlativom.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-11;6;6;LAT-B-33-009;LATB-01;Prepoznaje antonim riječi.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-12;7;7;LAT-B-33-009;LATB-01;Prepoznaje značenje glagola.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-13;7;7;LAT-B-33-010;LATB-14;Razlikuje riječ koja nije latinskoga podrijetla.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-14;7;7;LAT-B-33-003;LATB-02;Određuje genitivni nastavak imenice.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-15;7;7;LAT-B-33-009;LATB-01;Prepoznaje latinsku imenicu za zadano značenje.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-16;7;7;LAT-B-35-001;LATB-16;Imenuje tko je pronašao blizance.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-17;8;8;LAT-B-35-008;LATB-14;Razrješava latinsku kraticu.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-18;8;8;LAT-B-35-005;LATB-15;Povezuje antičko ime s hrvatskim mjestom.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-19;8;8;LAT-B-35-005;LATB-15;Imenuje glavnu jadransku luku prema Grčkoj.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-20;8;8;LAT-B-35-001;LATB-16;Imenuje boga rata.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-21;10;12;LAT-B-34-002;LATB-03;Određuje na koju se imenicu odnosi superlativ.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-22;10;12;LAT-B-34-001;LATB-09;Određuje službu imenice u rečenici.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-23;10;12;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice obilježje naroda.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-24;10;13;LAT-B-34-005;LATB-13;Prevodi genitiv dijela uz superlativ.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-25;10;13;LAT-B-34-005;LATB-13;Prevodi brojevnu sintagmu.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-26;10;13;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi odnosna zamjenica.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-27;10;14;LAT-B-34-005;LATB-12;Prevodi nominativ s infinitivom.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-28;10;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice broj vojnika.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-29;10;14;LAT-B-34-005;LATB-12;Prevodi gerund s prijedlogom cilja.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-30;10;15;LAT-B-34-005;LATB-10;Prevodi oblik koji izriče mjesto.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-31;10;15;LAT-B-34-005;LATB-13;Prevodi pokaznu zamjenicu.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-32;10;15;LAT-B-34-004;LATB-13;Procjenjuje koja tvrdnja ne proizlazi iz rečenice.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-33;10;16;LAT-B-34-002;LATB-09;Razlikuje subjekte predikata od genitivnoga atributa.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-34;10;16;LAT-B-34-005;LATB-07;Prevodi niječni pasivni oblik.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-35;10;16;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;1;Potvrđeno
+LAT-B-2022-II-36;10;17;LAT-B-34-004;LATB-13;Zaključuje o seljenju i vlasništvu zemlje.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-37;10;17;LAT-B-34-005;LATB-03;Prevodi komparativ priloga.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-38;10;17;LAT-B-34-005;LATB-13;Prevodi priložni izraz u akuzativu.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-39;10;18;LAT-B-34-004;LATB-13;Utvrđuje čime se narod ne hrani.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-40;10;18;LAT-B-34-004;LATB-13;Zaključuje o učestalosti lova.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-41;10;19;LAT-B-33-005;LATB-02;Preoblikuje sintagmu u jedninu.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-42;10;19;LAT-B-33-005;LATB-04;Preoblikuje pokaznu zamjenicu u dativ jednine.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-43;10;19;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-44;10;19;LAT-B-33-005;LATB-05;Preoblikuje indikativ u konjunktiv.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-45;10;20;LAT-B-33-005;LATB-03;Preoblikuje poimeničeni pridjev u akuzativ množine.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-46;10;20;LAT-B-33-005;LATB-06;Preoblikuje perfekt u futur prvi.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-47;10;20;LAT-B-33-005;LATB-02;Preoblikuje imenicu četvrte deklinacije u dativ.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-48;10;20;LAT-B-33-003;LATB-02;Prepoznaje vrstu riječi.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-49;10;21;LAT-B-33-005;LATB-03;Svodi superlativ na pozitiv.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-50;10;21;LAT-B-33-005;LATB-06;Preoblikuje prezent pomoćnoga glagola u perfekt.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-51;21;21;LAT-B-35-001;LATB-15;Imenuje rimski naziv za strane narode.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-52;21;21;LAT-B-35-005;LATB-15;Imenuje provinciju uz veliku rijeku.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-53;21;21;LAT-B-35-001;LATB-15;Imenuje rijeku čiji je prelazak pokrenuo rat.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-54;22;22;LAT-B-35-003;LATB-15;Djelomično. Katalog ne navodi izričito gospodarstvo, a zadatak traži naziv velikih posjeda.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno
+LAT-B-2022-II-55;22;22;LAT-B-35-008;LATB-14;Navodi izreku o prešućivanju imena.;754a5fe49c58322720de1dcfc2bb02c2d1fb0b925765a1739dfbb9f390fb9905;2;Potvrđeno

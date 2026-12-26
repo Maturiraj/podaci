@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2010-II-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na riječ s udvojenim suglasnikom.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-2;4;4;LAT-B-33-005;LATB-04;Preoblikuje sintagmu sa zamjeničkim pridjevom u genitiv jednine.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-3;4;4;LAT-B-33-003;LATB-04;Prepoznaje vrijednost broja zapisanoga riječima.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-4;4;4;LAT-B-33-006;LATB-04;Dopunjava rečenicu odgovarajućim oblikom posvojne zamjenice.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-5;5;5;LAT-B-33-006;LATB-06;Dopunjava rečenicu glagolskim oblikom usklađenim sa subjektom.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-6;6;6;LAT-B-33-005;LATB-02;Preoblikuje sintagmu s imenicom četvrte deklinacije u nominativ.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-7;6;6;LAT-B-33-005;LATB-06;Preoblikuje prezent deponentnoga glagola u perfekt.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-8;6;6;LAT-B-34-001;LATB-09;Određuje službu imenice u genitivu.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-9;6;6;LAT-B-33-007;LATB-12;Imenuje konstrukciju uz pasivni glagol mišljenja.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-10;7;7;LAT-B-33-004;LATB-07;Gramatički određuje perifrastični pasivni oblik.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-11;7;7;LAT-B-33-008;LATB-01;Navodi antonim zadanoga pridjeva.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-12;7;7;LAT-B-33-010;LATB-14;Povezuje suvremeni glagol s latinskim izvornikom.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-13;7;7;LAT-B-33-008;LATB-01;Navodi sinonim zadanoga pridjeva.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-14;7;7;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje imenice.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-15;8;8;LAT-B-33-008;LATB-01;Navodi imenicu istoga korijena kao zadani pridjev.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-16;9;9;LAT-B-35-005;LATB-15;Smješta italske narode u njihovo područje.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-17;9;9;LAT-B-35-008;LATB-14;Razrješava kraticu rimskoga osobnog imena.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-18;9;9;LAT-B-35-007;LATB-15;Smješta rimsku obrambenu građevinu u današnju zemlju.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-19;9;9;LAT-B-35-001;LATB-16;Određuje srodstvo dvaju rimskih bogova.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-20;10;10;LAT-B-35-008;LATB-14;Povezuje poznatu izreku s autorom.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-21;11;13;LAT-B-34-004;LATB-13;Zaključuje iz datacije koji je događaj polazište brojenja godina.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-22;11;13;LAT-B-34-004;LATB-13;Izdvaja iz teksta broj godina izražen rednim brojem.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-23;11;13;LAT-B-34-004;LATB-13;Tumači smisao dijela rečenice o obnovi jednovlašća.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-24;11;13;LAT-B-34-004;LATB-13;Pronalazi u tekstu majčin rod cara.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-25;11;14;LAT-B-34-004;LATB-13;Utvrđuje iz teksta tko je posinio Oktavijana.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-26;11;14;LAT-B-34-004;LATB-13;Utvrđuje iz teksta razlog dodjele počasnoga imena.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-27;11;14;LAT-B-34-004;LATB-13;Utvrđuje iz teksta na kojoj je ovlasti počivala vlast.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-28;11;14;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-29;11;15;LAT-B-34-004;LATB-13;Utvrđuje iz teksta način čišćenja kanala.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-30;11;15;LAT-B-34-004;LATB-13;Izdvaja iz teksta odakle je dolazilo žito.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-31;11;15;LAT-B-34-002;LATB-04;Određuje na koga se odnosi zamjenica, a ključ priznaje dva odgovora.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-32;11;15;LAT-B-34-005;LATB-13;Odabire prijevod rečenice o pokorenim narodima.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-33;11;16;LAT-B-34-005;LATB-13;Odabire prijevod rečenice s participom perfekta.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-34;11;16;LAT-B-34-005;LATB-12;Odabire prijevod dijela rečenice s gerundivom.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-35;11;16;LAT-B-34-002;LATB-04;Određuje na koga se odnosi zamjenica u dativu.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-36;11;16;LAT-B-33-005;LATB-04;Pretvara redni broj iz teksta u rimske znamenke.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-37;11;17;LAT-B-33-005;LATB-06;Mijenja način perfektnoga glagolskog oblika.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-38;11;17;LAT-B-33-005;LATB-03;Tvori superlativ pridjeva u zadanom obliku.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-39;11;17;LAT-B-34-001;LATB-09;Određuje službu imenice srednjega roda u pasivnoj rečenici.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-40;11;17;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-41;11;17;LAT-B-33-008;LATB-01;Navodi sinonim zadanoga pridjeva.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-42;11;18;LAT-B-33-008;LATB-01;Navodi drugo značenje imenice.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-43;11;18;LAT-B-33-008;LATB-01;Navodi imenicu od koje je izveden pridjev.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-44;18;18;LAT-B-35-001;LATB-15;Imenuje članove drugoga trijumvirata.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-45;18;18;LAT-B-35-001;LATB-15;Imenuje poraženoga u odlučnoj pomorskoj bitci.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-46;18;18;LAT-B-35-001;LATB-17;Imenuje zaštitnika umjetnika iz Augustova doba.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-47;19;19;LAT-B-35-001;LATB-15;Smješta u godinu pomorsku bitku.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-48;19;19;LAT-B-35-001;LATB-15;Imenuje razdoblje Augustove vladavine.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-49;19;19;LAT-B-35-001;LATB-15;Smješta veliki ustanak u rimsku pokrajinu.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno
+LAT-B-2010-II-50;19;19;LAT-B-35-001;LATB-17;Imenuje rimski nacionalni ep.;a70e8a6a19daa907193a022da7a0ccf5ca2d135cdd839f0bc727add7b80a26a0;1;Potvrđeno

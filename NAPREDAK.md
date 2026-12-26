@@ -1,6 +1,6 @@
 # Maturiraj · napredak za maturu 2027.
 
-**Faze 1–4:** pojedinačno je pregledano 41.458 od 62.795 zapisa. Bez preostalih zapisa je 20 od 35 planova.
+**Faze 1–4:** pojedinačno je pregledano 44.877 od 62.795 zapisa. Bez preostalih zapisa je 22 od 35 planova.
 
 Pregled su izradili modeli prema službenoj knjižici, ključu i katalogu. Nije zamjena za potvrdu predmetnoga stručnjaka.
 
@@ -18,7 +18,7 @@ Pregled su izradili modeli prema službenoj knjižici, ključu i katalogu. Nije 
 | [Francuski jezik · A](predmeti/FRA-A.md) | [48/54 paketa](analiza/FRA-A/Ulazi.csv) · [0/1708](rokovi-obradeni/Status-sastavnica.csv) | 0 punih · 0 djelom. | 0 | — | — | — | Pregledati još 1708 zapisa |
 | [Francuski jezik · B](predmeti/FRA-B.md) | [22/28 paketa](analiza/FRA-B/Ulazi.csv) · [0/714](rokovi-obradeni/Status-sastavnica.csv) | 0 punih · 0 djelom. | 0 | — | — | — | Pregledati još 714 zapisa |
 | [Latinski jezik · A](predmeti/LAT-A.md) | [31/37 paketa](analiza/LAT-A/Ulazi.csv) · [1590/1590 ✓](analiza/LAT/pregled/README.md) | 1561 punih · 7 djelom. | [14](rokovi-obradeni/Otvorene-stavke.csv) | — | — | — | Izraditi skriptu prema [planu](predmeti/LAT-A.md) |
-| [Latinski jezik · B](predmeti/LAT-B.md) | [35/41 paketa](analiza/LAT-B/Ulazi.csv) · [0/1415](analiza/LAT/pregled/README.md) | 0 punih · 0 djelom. | 0 | — | — | — | Pregledati još 1415 zapisa |
+| [Latinski jezik · B](predmeti/LAT-B.md) | [35/41 paketa](analiza/LAT-B/Ulazi.csv) · [1415/1415 ✓](analiza/LAT/pregled/README.md) | 1396 punih · 8 djelom. | [11](rokovi-obradeni/Otvorene-stavke.csv) | — | — | — | Izraditi skriptu prema [planu](predmeti/LAT-B.md) |
 | [Likovna umjetnost](predmeti/LIU.md) | [69/74 paketa](analiza/LIU/Ulazi.csv) · [2220/2220 ✓](rokovi-obradeni/Status-sastavnica.csv) | 2061 punih · 148 djelom. | [1](rokovi-obradeni/Otvorene-stavke.csv) | — | — | — | Izraditi skriptu prema [planu](predmeti/LIU.md) |
 | [Njemački jezik · A](predmeti/NJEM-A.md) | [74/80 paketa](analiza/NJEM-A/Ulazi.csv) · [0/2376](rokovi-obradeni/Status-sastavnica.csv) | 0 punih · 0 djelom. | 0 | — | — | — | Pregledati još 2376 zapisa |
 | [Njemački jezik · B](predmeti/NJEM-B.md) | [84/90 paketa](analiza/NJEM-B/Ulazi.csv) · [0/1887](rokovi-obradeni/Status-sastavnica.csv) | 0 punih · 0 djelom. | 0 | — | — | — | Pregledati još 1887 zapisa |
@@ -38,7 +38,7 @@ Pregled su izradili modeli prema službenoj knjižici, ključu i katalogu. Nije 
 | [Vjeronauk](predmeti/VJE.md) | [40/45 paketa](analiza/VJE/Ulazi.csv) · [1248/1248 ✓](rokovi-obradeni/Status-sastavnica.csv) | 1121 punih · 118 djelom. | [7](rokovi-obradeni/Otvorene-stavke.csv) | — | — | — | Izraditi skriptu prema [planu](predmeti/VJE.md) |
 | [Etika](predmeti/ETI.md) | [49/54 paketa](analiza/ETI/Ulazi.csv) · [914/914 ✓](analiza/ETI/pregled/README.md) | 865 punih · 0 djelom. | [15](rokovi-obradeni/Otvorene-stavke.csv) | [#31](https://github.com/Maturiraj/skripte/pull/31) otvoren | — | — | Pregledati otvoreni PR skripte |
 | [Češki jezik](predmeti/CES.md) | [5/7 paketa](analiza/CES/Ulazi.csv) · [0/112](rokovi-obradeni/Status-sastavnica.csv) | 0 punih · 0 djelom. | 0 | — | — | — | Pregledati još 112 zapisa |
-| [Srpski jezik](predmeti/SRP.md) | [41/47 paketa](analiza/SRP/Ulazi.csv) · [0/2004](rokovi-obradeni/Status-sastavnica.csv) | 0 punih · 0 djelom. | 0 | — | — | — | Pregledati još 2004 zapisa |
+| [Srpski jezik](predmeti/SRP.md) | [41/47 paketa](analiza/SRP/Ulazi.csv) · [2004/2004 ✓](analiza/SRP/pregled/README.md) | 1773 punih · 3 djelom. | [110](rokovi-obradeni/Otvorene-stavke.csv) | — | — | — | Izraditi skriptu prema [planu](predmeti/SRP.md) |
 | [Mađarski jezik i književnost](predmeti/MAG.md) | [26/32 paketa](analiza/MAG/Ulazi.csv) · [1006/1006 ✓](analiza/MAG/pregled/README.md) | 972 punih · 0 djelom. | [16](rokovi-obradeni/Otvorene-stavke.csv) | — | — | — | Izraditi skriptu prema [planu](predmeti/MAG.md) |
 | [Talijanski jezik i književnost](predmeti/ITA.md) | [68/80 paketa](analiza/ITA/Ulazi.csv) · [0/2084](rokovi-obradeni/Status-sastavnica.csv) | 0 punih · 0 djelom. | 0 | — | — | — | Pregledati još 2084 zapisa |
 

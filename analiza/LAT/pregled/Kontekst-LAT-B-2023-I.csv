@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2023-I-1;4;4;LAT-B-34-001;LATB-09;Određuje službu pridjeva uz imenicu.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-2;4;4;LAT-B-33-003;LATB-04;Pretvara redni broj zapisan riječima u rimske znamenke.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-3;4;4;LAT-B-34-001;LATB-09;Pronalazi subjekt u rečenici.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-4;5;5;LAT-B-34-005;LATB-13;Prevodi imenicu u genitivu.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-5;5;5;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice kakvo se zastrašivanje spominje.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-6;5;5;LAT-B-34-005;LATB-10;Prevodi vremenski prijedložni izraz.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-7;5;5;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže superlativ.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-8;6;6;LAT-B-34-004;LATB-13;Zaključuje smisao dijela rečenice o protjerivanju.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-9;6;6;LAT-B-34-001;LATB-09;Određuje službu imenice u dativu.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-10;6;6;LAT-B-34-004;LATB-13;Zaključuje iz rečenice o novom gradu.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-11;6;6;LAT-B-33-009;LATB-01;Prepoznaje sinonim pridjeva.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-12;7;7;LAT-B-33-009;LATB-01;Prepoznaje značenje pridjeva.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-13;7;7;LAT-B-33-009;LATB-01;Prepoznaje latinsku riječ za zadano značenje.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-14;7;7;LAT-B-33-010;LATB-14;Razlikuje riječ koja nema latinski korijen.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-15;7;7;LAT-B-33-009;LATB-01;Prepoznaje latinsku imenicu za zadanu životinju.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-16;7;7;LAT-B-35-001;LATB-15;Imenuje Romulova nasljednika.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-17;8;8;LAT-B-35-008;LATB-14;Razrješava latinsku kraticu.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-18;8;8;LAT-B-35-005;LATB-15;Povezuje antički grad s današnjim.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-19;8;8;LAT-B-35-001;LATB-16;Imenuje majku mitskoga junaka.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-20;8;8;LAT-B-35-004;LATB-15;Utvrđuje po čemu je amfiteatar dobio ime.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-21;10;12;LAT-B-34-005;LATB-13;Prevodi genitiv ili ablativ svojstva.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-22;10;12;LAT-B-34-001;LATB-09;Pronalazi imenski atribut u rečenici.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-23;10;12;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što opisana osoba nije bila.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-24;10;13;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-25;10;13;LAT-B-34-004;LATB-13;Zaključuje u kojoj je dobi počelo pisanje.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-26;10;13;LAT-B-34-002;LATB-04;Određuje na što se odnosi pokazna zamjenica.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-27;10;14;LAT-B-34-005;LATB-13;Prevodi imeničku sintagmu s genitivima.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-28;10;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice sadržaj dviju knjiga.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-29;10;14;LAT-B-34-005;LATB-12;Prevodi nominativ s infinitivom.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-30;10;15;LAT-B-34-005;LATB-13;Prevodi zamjeničku sintagmu srednjega roda.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-31;10;15;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-32;10;15;LAT-B-34-001;LATB-10;Određuje službu prijedložnoga izraza.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-33;10;16;LAT-B-34-005;LATB-13;Prevodi imeničku sintagmu s genitivom.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-34;10;16;LAT-B-34-004;LATB-13;Zaključuje što je u djelu izostavljeno.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-35;10;16;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz sa zamjenicom.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;1;Potvrđeno
+LAT-B-2023-I-36;10;16;LAT-B-34-005;LATB-06;Prevodi perfektni glagolski oblik.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-37;10;17;LAT-B-34-001;LATB-09;Određuje službu pridjeva uz imenicu.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-38;10;17;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz o temi.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-39;10;17;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi odnosna zamjenica.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-40;10;18;LAT-B-34-001;LATB-09;Određuje službu priloga u rečenici.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-41;10;19;LAT-B-33-005;LATB-02;Preoblikuje imenicu u jedninu.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-42;10;19;LAT-B-33-005;LATB-03;Preoblikuje superlativ u komparativ.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-43;10;19;LAT-B-33-003;LATB-02;Prepoznaje vrstu riječi.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-44;10;20;LAT-B-33-005;LATB-02;Preoblikuje imenicu u dativ jednine.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-45;10;20;LAT-B-33-005;LATB-04;Zapisuje rimsku brojku latinskom riječju.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-46;10;20;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-47;10;20;LAT-B-33-005;LATB-06;Preoblikuje perfekt u imperfekt.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-48;10;21;LAT-B-33-003;LATB-04;Prepoznaje vrstu riječi.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-49;10;21;LAT-B-33-005;LATB-02;Preoblikuje sintagmu u akuzativ jednine.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-50;10;21;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-51;21;21;LAT-B-35-001;LATB-15;Imenuje grad iz poznate Katonove rečenice.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-52;21;21;LAT-B-35-001;LATB-15;Smješta vojskovođu u određeni rat.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-53;22;22;LAT-B-35-002;LATB-15;Imenuje magistrata nadležnoga za sudstvo.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-54;22;22;LAT-B-35-009;LATB-14;Povezuje znanstvenu disciplinu s narodom i jezikom.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno
+LAT-B-2023-I-55;22;22;LAT-B-35-008;LATB-14;Razrješava kraticu osobnoga imena.;c3661491c7d871a12e27147f05ea40475623d439918b688e2f3897bacd77d509;2;Potvrđeno

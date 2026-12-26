@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2013-II-1;4;4;SRP-23-010;SRP-01;Smješta Moravsku u današnji zemljopisni prostor.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-2;4;4;SRP-21-007;SRP-01;Prepoznaje riječ koja pokazuje fonetsko pravopisno načelo.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-3;4;4;SRP-22-005;SRP-04;Prepoznaje vlastito ime nastalo slaganjem.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-4;4;4;SRP-22-003;SRP-03;Prepoznaje pridjev s nepravilnom komparacijom.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-5;5;5;SRP-22-003;SRP-03;Određuje padež istaknute riječi.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-6;5;5;SRP-21-007;SRP-01;Bira pravopisno točnu kraticu.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-7;5;5;SRP-22-012;SRP-04;Određuje leksički odnos glagola istoga oblika.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-8;5;5;SRP-15-004;SRP-07;Imenuje stilsku figuru u stihovima popisane pjesme.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-9;6;6;SRP-16-015;SRP-08;Određuje motiv popisane epske pjesme.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-10;6;6;SRP-16-017;SRP-08;Prepoznaje popisanu pjesmu prema motivu.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-11;6;6;SRP-16-015;SRP-08;Određuje kome su upućene riječi u popisanoj pjesmi.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-12;6;6;SRP-16-011;SRP-08;Prepoznaje junaka kosovskoga ciklusa prema djelu.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-13;7;7;SRP-16-014;SRP-08;Tumači značenje turcizma iz popisane pjesme.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-14;7;7;SRP-15-004;SRP-07;Stihovi podupiru više od jedne ponuđene stilske figure, a pisanoga ključa nema.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Otvoreno
+SRP-2013-II-15;7;7;SRP-17-003;SRP-09;Određuje središta srednjovjekovne pismenosti.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-16;7;7;SRP-17-003;SRP-09;Prisjeća se vladara u čije je doba država bila najmoćnija.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-17;8;8;SRP-17-007;SRP-09;Prema nizu izraza prepoznaje srednjovjekovno djelo.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-18;8;8;SRP-18-005;SRP-10;Povezuje mjesto rođenja s piscem.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-19;8;8;SRP-18-003;SRP-10;Određuje razdoblje koje se uz barok očituje kod popisanog pisca.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-20;8;8;SRP-18-005;SRP-10;Prisjeća se autora popisane kritike romana.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-21;8;8;SRP-18-005;SRP-10;Prepoznaje romantičara koji se bavio slikarstvom.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-22;9;9;SRP-18-005;SRP-10;Prisjeća se o kome je popisano životopisno djelo.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-23;9;9;SRP-18-011;SRP-10;Određuje vrstu popisane pjesme.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-24;9;9;SRP-18-005;SRP-10;Prisjeća se časopisa povezanog s popisanim pjesnikom.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-25;9;9;SRP-19-001;SRP-11;Određuje razdoblje prema odnosu prema stvarnosti.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-26;9;9;SRP-19-003;SRP-11;Povezuje roman s autorom.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-27;10;10;SRP-19-008;SRP-11;Prema ulomku prepoznaje popisanu pripovijetku.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-28;10;10;SRP-19-004;SRP-11;Tumači značenje izraza u ulomku.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-29;10;10;SRP-19-003;SRP-11;Prepoznaje satiričkoga pripovjedača.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-30;10;10;SRP-19-010;SRP-12;Smješta pisca u književno razdoblje.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-31;11;11;SRP-19-003;SRP-11;Prepoznaje pjesnika realizma.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-32;11;11;SRP-21-005;SRP-14;Određuje kome se obraća lirski glas popisane zbirke.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-33;11;11;SRP-21-004;SRP-14;Označena tvrdnja slabije se oslanja na navedene stihove nego druga ponuđena, a pisanoga ključa nema.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Otvoreno
+SRP-2013-II-34;11;11;SRP-20-015;SRP-14;Prisjeća se kome je posvećena popisana zbirka.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-35;12;12;SRP-21-005;SRP-14;Pisanoga ključa nema, a službeni ključ roka 2014-II istu ulogu branitelja reda i zakona dodjeljuje drugom liku nego označeni list.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Otvoreno
+SRP-2013-II-36;12;12;SRP-21-005;SRP-14;Prisjeća se lika popisanog romana prema događaju.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-37;12;12;SRP-21-004;SRP-14;Određuje lik koji nosi ideju nade u popisanom romanu.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-38;12;12;SRP-21-005;SRP-14;Određuje pripovjednu ulogu lika popisanog romana.;c4c1a11840320387f324294a0cfc905c1751d6547566f71e4c2871db957e6235;1;Potvrđeno
+SRP-2013-II-39;13;13;SRP-22-007;SRP-05;U paketu nema ključa. Zamjena padeža bez promjene značenja u rečenici.;;;Otvoreno
+SRP-2013-II-40;13;13;SRP-22-004;SRP-03;U paketu nema ključa. Imenovanje nepromjenljivog dijela imenice.;;;Otvoreno
+SRP-2013-II-41;13;13;SRP-22-002;SRP-03;U paketu nema ključa. Određivanje vrste riječi brojevnog značenja.;;;Otvoreno
+SRP-2013-II-42;13;13;SRP-22-003;SRP-03;U paketu nema ključa. Tvorba infinitiva prema glagolskom prilogu.;;;Otvoreno
+SRP-2013-II-43;14;14;SRP-22-011;SRP-05;U paketu nema ključa. Određivanje broja zavisnih rečenica.;;;Otvoreno
+SRP-2013-II-44;14;14;SRP-23-001;SRP-04;U paketu nema ključa. Određivanje porijekla posuđenica.;;;Otvoreno
+SRP-2013-II-45;14;14;SRP-22-005;SRP-04;U paketu nema ključa. Tvorba posvojnog pridjeva od imenice.;;;Otvoreno
+SRP-2013-II-46;14;14;SRP-16-013;SRP-08;U paketu nema ključa. Imenovanje vrste narodne priče prema obilježjima.;;;Otvoreno
+SRP-2013-II-47;14;14;SRP-18-005;SRP-10;U paketu nema ključa. Prisjećanje manastira iz popisanog životopisa.;;;Otvoreno
+SRP-2013-II-48;15;15;SRP-18-005;SRP-10;U paketu nema ključa. Povezivanje popisane pjesme s autorom.;;;Otvoreno
+SRP-2013-II-49;15;15;SRP-19-003;SRP-11;U paketu nema ključa. Povezivanje popisanog romana s autorom.;;;Otvoreno
+SRP-2013-II-50;15;15;SRP-19-010;SRP-12;U paketu nema ključa. Smještanje pjesnika u književni pokret.;;;Otvoreno
+SRP-2013-II-51;15;15;SRP-19-012;SRP-12;U paketu nema ključa. Povezivanje programske izreke s teoretičarom.;;;Otvoreno
+SRP-2013-II-52;15;15;SRP-19-012;SRP-12;U paketu nema ključa. Određivanje poetičkog načela iz programskoga stava.;;;Otvoreno
+SRP-2013-II-53;16;16;SRP-21-001;SRP-14;U paketu nema ključa. Tumačenje naslova ciklusa popisane zbirke.;;;Otvoreno
+SRP-2013-II-54;16;16;SRP-21-001;SRP-14;U paketu nema ključa. Prepoznavanje mitološke ptice na koju upućuju stihovi.;;;Otvoreno
+SRP-2013-II-55;16;16;SRP-21-005;SRP-14;U paketu nema ključa. Prisjećanje lika popisanog romana prema podrijetlu.;;;Otvoreno
+SRP-2013-II-56;16;16;SRP-20-015;SRP-14;U paketu nema ključa. Imenovanje popisanog romana prema opisu.;;;Otvoreno
+SRP-2013-II-57;17;17;SRP-22-003;SRP-03;U paketu nema ključa. Tvorba superlativa pridjeva.;;;Otvoreno
+SRP-2013-II-58;17;17;SRP-22-005;SRP-04;U paketu nema ključa. Tvorba imenice od zadanog izraza.;;;Otvoreno
+SRP-2013-II-59;17;17;SRP-22-005;SRP-04;U paketu nema ključa. Tvorba pridjeva od zemljopisnog naziva.;;;Otvoreno
+SRP-2013-II-60;17;17;SRP-15-002;SRP-07;U paketu nema ključa. Imenovanje lirske vrste prema opisu.;;;Otvoreno
+SRP-2013-II-E;4;6;SRP-24-005|SRP-24-007;SRP-18;Interpretativni esej o ulomku popisane proze prema smjernicama, a paket ima samo ocjenjivački obrazac bez opisanih kriterija.;;;Pisanje

@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2012-II-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na riječ s dvoglasom.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-2;4;4;LAT-B-33-005;LATB-03;Preoblikuje pridjev u množinu.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-3;4;4;LAT-B-33-005;LATB-04;Zapisuje broj rimskim znamenkama.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-4;4;4;LAT-B-33-003;LATB-04;Određuje padež i broj zamjenice.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-5;5;5;LAT-B-33-005;LATB-08;Preoblikuje infinitiv prezenta u infinitiv perfekta.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi s enklitikom.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;1;Potvrđeno
+LAT-B-2012-II-7;6;6;LAT-B-33-005;LATB-03;Svodi nepravilni komparativ na pozitiv.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;1;Potvrđeno
+LAT-B-2012-II-8;6;6;LAT-B-33-005;LATB-05;Mijenja broj deponentnoga oblika.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;1;Potvrđeno
+LAT-B-2012-II-9;7;7;LAT-B-33-006;LATB-03;Upisuje pridjev usklađen s imenicom.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;2;Potvrđeno
+LAT-B-2012-II-10;7;7;LAT-B-33-006;LATB-02;Upisuje genitiv osobnoga imena.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;2;Potvrđeno
+LAT-B-2012-II-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik glagola.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;3;Potvrđeno
+LAT-B-2012-II-12;8;8;LAT-B-33-008;LATB-01;Navodi značenje imenice.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;3;Potvrđeno
+LAT-B-2012-II-13;8;8;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje zamjenice.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;3;Potvrđeno
+LAT-B-2012-II-14;8;8;LAT-B-33-008;LATB-01;Navodi antonim pridjeva.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;3;Potvrđeno
+LAT-B-2012-II-15;9;9;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;4;Potvrđeno
+LAT-B-2012-II-16;10;10;LAT-B-35-008;LATB-14;Odabire izreku za zatjecanje na djelu.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-17;10;10;LAT-B-35-008;LATB-14;Povezuje hrvatsku i latinsku kraticu.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-18;10;10;LAT-B-35-003;LATB-16;Razlikuje prostorije terma od prostorije u kući.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-19;10;10;LAT-B-35-001;LATB-16;Imenuje božanske pretke rimskoga naroda.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-20;11;11;LAT-B-35-002;LATB-15;Prepoznaje službu koja je nosila znakove vlasti.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-21;12;14;LAT-B-34-004;LATB-13;Izdvaja iz teksta nakon koliko je godina došlo do pobune.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;5;Potvrđeno
+LAT-B-2012-II-22;12;14;LAT-B-34-004;LATB-13;Utvrđuje redoslijed događaja iz dijela rečenice.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;5;Potvrđeno
+LAT-B-2012-II-23;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice obilježja osvojenoga grada.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;5;Potvrđeno
+LAT-B-2012-II-24;12;15;LAT-B-34-002;LATB-04;Određuje na što se odnosi zamjenica.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;6;Potvrđeno
+LAT-B-2012-II-25;12;15;LAT-B-34-004;LATB-13;Odgovara na latinskom što je potaknuto protiv vojskovođe.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;6;Potvrđeno
+LAT-B-2012-II-26;12;15;LAT-B-34-005;LATB-13;Odabire prijevod poredbenoga dijela rečenice.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;6;Potvrđeno
+LAT-B-2012-II-27;12;16;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice sudbinu vojskovođe.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-28;12;16;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice redni broj miljokaza.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-29;12;17;LAT-B-34-004;LATB-13;Utvrđuje što su napadači učinili.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;7;Potvrđeno
+LAT-B-2012-II-30;12;17;LAT-B-34-004;LATB-13;Izdvaja iz teksta jedini obranjeni dio grada.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;7;Potvrđeno
+LAT-B-2012-II-31;12;17;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi zamjenica.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;7;Potvrđeno
+LAT-B-2012-II-32;12;18;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što je iscrpilo branitelje.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-33;12;18;LAT-B-34-005;LATB-12;Procjenjuje koji prijevod ablativa apsolutnog nije moguć.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-34;12;19;LAT-B-34-005;LATB-03;Prevodi superlativ priloga.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;8;Potvrđeno
+LAT-B-2012-II-35;12;19;LAT-B-34-004;LATB-13;Odgovara na latinskom tko je pobijedio napadače.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;8;Potvrđeno
+LAT-B-2012-II-36;12;19;LAT-B-34-001;LATB-10;Određuje službu prijedložnoga izraza.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;8;Potvrđeno
+LAT-B-2012-II-37;12;19;LAT-B-33-005;LATB-03;Preoblikuje superlativ u komparativ.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;8;Potvrđeno
+LAT-B-2012-II-38;12;20;LAT-B-33-005;LATB-08;Tvori particip prezenta od participa perfekta.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;9;Potvrđeno
+LAT-B-2012-II-39;12;20;LAT-B-33-004;LATB-06;Gramatički određuje konjunktivni glagolski oblik.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;9;Potvrđeno
+LAT-B-2012-II-40;12;20;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;9;Potvrđeno
+LAT-B-2012-II-41;12;20;LAT-B-33-008;LATB-01;Navodi sinonim veznika.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;9;Potvrđeno
+LAT-B-2012-II-42;20;20;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;9;Potvrđeno
+LAT-B-2012-II-43;12;21;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje glagola iz rečenice.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;10;Potvrđeno
+LAT-B-2012-II-44;21;21;LAT-B-35-001;LATB-15;Imenuje državno uređenje nakon kraljevstva.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;10;Potvrđeno
+LAT-B-2012-II-45;21;21;LAT-B-35-001;LATB-16;Imenuje narod iz legende o otmici žena.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;10;Potvrđeno
+LAT-B-2012-II-46;21;21;LAT-B-35-004;LATB-15;Imenuje oznaku udaljenosti uz rimske ceste.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;10;Potvrđeno
+LAT-B-2012-II-47;21;21;LAT-B-35-005;LATB-15;Razlikuje italske narode od neitalskoga.;7d8598aac8d5b6e4f52e936f631070471903c61c56629499377e676549150853;10;Potvrđeno
+LAT-B-2012-II-48;22;22;LAT-B-35-002;LATB-15;Imenuje izvanrednu magistraturu.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-49;22;22;LAT-B-35-001;LATB-15;Smješta osnutak Rima na brežuljak.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno
+LAT-B-2012-II-50;22;22;LAT-B-35-003;LATB-15;Djelomično. Katalog ne navodi izričito trijumf, a zadatak traži polazište trijumfalne povorke.;a7a4bb48694aebf058c935e47d249edf8e2d5838d5fef6e7c22c270b6e08ed65;1;Potvrđeno

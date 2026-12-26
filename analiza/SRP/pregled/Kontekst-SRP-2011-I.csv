@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2011-I-1;4;4;SRP-21-009;SRP-02;Određuje koji sonant može nositi slog.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-2;4;4;SRP-22-004;SRP-03;Imenuje istaknuti morfem u zadanoj riječi.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-3;4;4;SRP-21-011;SRP-02;Imenuje glasovnu promjenu na primjeru.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-4;4;4;SRP-22-002;SRP-03;Određuje značenjsku vrstu pridjeva.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-5;5;5;SRP-22-003;SRP-03;Određuje padež istaknute imenice.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-6;5;5;SRP-22-012;SRP-04;Određuje značenjski odnos dviju riječi.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-7;5;5;SRP-23-008;SRP-06;Određuje funkcionalni stil kratkoga ulomka.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-8;5;5;SRP-16-013;SRP-08;Prisjeća se najbrojnije vrste lirskih narodnih pjesama.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-9;6;6;SRP-16-013;SRP-08;Određuje vrstu lirskih narodnih pjesama prema temi.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-10;6;6;SRP-16-013;SRP-08;Prisjeća se sakupljača narodnih umotvorina.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-11;6;6;SRP-15-004;SRP-07;Imenuje figuru ponavljanja na početku stihova.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-12;6;6;SRP-15-010;SRP-07;Određuje posljedicu usmenoga prenošenja pjesama.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-13;6;6;SRP-17-004;SRP-09;Povezuje pjesničku poslanicu s autorom.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-14;7;7;SRP-17-004;SRP-09;Povezuje žitije s autorom.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-15;7;7;SRP-17-013;SRP-10;Objašnjava prosvjetiteljski pojam o čovjekovoj neoblikovanosti.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-16;7;7;SRP-17-014;SRP-10;Određuje najzastupljeniju vrstu u stvaralaštvu popisanog autora.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-17;7;7;SRP-18-005;SRP-10;Prepoznaje autora prema životopisnim podacima.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-18;7;7;SRP-18-003;SRP-10;Određuje prozni žanr koji razvija Dositejev sljedbenik.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-19;8;8;SRP-18-005;SRP-10;Smješta manastir iz Dositejeva životopisa.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-20;8;8;SRP-18-011;SRP-10;Određuje jezičnu mješavinu kojom govori lik popisane komedije.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-21;8;8;SRP-15-010;SRP-07;Prisjeća se glazbala uz koje su se izvodile narodne pjesme.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-22;8;8;SRP-18-005;SRP-10;Određuje o kome je popisano životopisno djelo.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-23;8;8;SRP-15-002;SRP-07;Imenuje lirsku vrstu prema opisu.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-24;9;9;;;Traži pojedinost iz pjesme koja nije na današnjem popisu.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Povijesna iznimka
+SRP-2011-I-25;9;9;SRP-19-001;SRP-11;Određuje kakav je čovjek u središtu realizma.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-26;9;9;SRP-19-001;SRP-11;Određuje pravac na koji se nadovezuje naturalizam.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-27;9;9;SRP-19-008;SRP-11;Prepoznaje roman prema opisu sadržaja.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-28;9;9;SRP-19-001;SRP-11;Određuje vodeće vrste realizma.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-29;10;10;SRP-19-008;SRP-11;Prema ulomku prepoznaje popisanu pripovijetku.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-30;10;10;SRP-19-010;SRP-12;Smješta pjesnika u književno razdoblje.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-31;10;10;SRP-19-001;SRP-11;Smješta pripovjedača u književno razdoblje.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-32;10;10;SRP-20-011;SRP-13;Prema stihu prepoznaje naslov popisane pjesme.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-33;11;11;SRP-20-006;SRP-13;Povezuje popisanu pjesmu s autorom.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-34;11;11;SRP-20-011;SRP-13;Prisjeća se poglavlja popisanog romana s istim naslovom.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-35;11;11;SRP-21-005;SRP-14;Prepoznaje lik popisanog romana povezan s povijesnom usporedbom.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-36;11;11;SRP-21-005;SRP-14;Pripovijetka obuhvaća i predškolske i školske zgode, pa dvije ponuđene životne dobi nisu jasno razlučive.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Otvoreno
+SRP-2011-I-37;12;12;SRP-20-015;SRP-14;Prisjeća se zanimanja glavnog lika popisanog romana.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-38;12;12;SRP-21-005;SRP-14;Određuje likove najstarijeg naraštaja u popisanom romanu.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;1;Potvrđeno
+SRP-2011-I-39;13;13;SRP-23-010;SRP-01;Imenuje najstariji književni jezik kod Srba.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;1;Potvrđeno
+SRP-2011-I-40;13;13;SRP-23-006;SRP-06;Imenuje dijalektnu osnovicu književnog jezika (ključ je navodi na razini narječja).;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;1;Potvrđeno
+SRP-2011-I-41;13;13;SRP-24-002;SRP-01;Prisjeća se godine književnog dogovora.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;1;Potvrđeno
+SRP-2011-I-42;13;13;SRP-21-010;SRP-02;Određuje slog na kojem stoji silazni naglasak.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;1;Potvrđeno
+SRP-2011-I-43;14;14;SRP-22-002;SRP-03;Tvori brojnu imenicu od zadanog broja.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;2;Potvrđeno
+SRP-2011-I-44;14;14;SRP-22-003;SRP-03;Određuje rod imenice.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;2;Potvrđeno
+SRP-2011-I-45;14;14;SRP-22-003;SRP-03;Tvori superlativ pridjeva.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;2;Potvrđeno
+SRP-2011-I-46;14;14;SRP-18-004;SRP-10;Smješta barok u srpskoj književnosti u stoljeće.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;2;Potvrđeno
+SRP-2011-I-47;14;14;SRP-18-003;SRP-10;Imenuje glavnog pjesnika klasicizma.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;2;Potvrđeno
+SRP-2011-I-48;15;15;SRP-18-014;SRP-10;Prepoznaje popisano djelo prema opisu sadržaja.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;3;Potvrđeno
+SRP-2011-I-49;15;15;SRP-19-010;SRP-12;Upisani odgovor imenuje pravac koji ne odgovara zadanom razdoblju nakon kasnog realizma.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;3;Otvoreno
+SRP-2011-I-50;15;15;SRP-19-012;SRP-12;Povezuje popisanu dramu s autorom.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;3;Potvrđeno
+SRP-2011-I-51;15;15;;;Traži roman koji nije na današnjem popisu.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;3;Povijesna iznimka
+SRP-2011-I-52;15;15;SRP-19-012;SRP-12;Povezuje popisanu satiričnu dramu s autorom.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;3;Potvrđeno
+SRP-2011-I-53;16;16;SRP-20-006;SRP-13;Prisjeća se zbirke kojoj pripada popisana pripovijetka.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;4;Potvrđeno
+SRP-2011-I-54;16;16;SRP-20-008;SRP-13;Određuje vrstu popisanog proznog djela (žanr je u literaturi mješovit).;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;4;Potvrđeno
+SRP-2011-I-55;16;16;SRP-20-015;SRP-14;Imenuje popisani roman prema glavnom liku.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;4;Potvrđeno
+SRP-2011-I-56;16;16;SRP-20-015;SRP-14;Povezuje pjesmu s autorom popisane zbirke.;b2ece8caa9a3721de1b7c44a6c8d2324d25d796f76c348846122dac0ab9eaeba;4;Potvrđeno
+SRP-2011-I-57;17;17;SRP-19-012;SRP-12;Povezuje popisane pjesme moderne s autorima.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;2;Potvrđeno
+SRP-2011-I-58;17;17;SRP-19-012|SRP-19-003;SRP-12;Djelomično. Povezuje likove s djelima, pri čemu jedno djelo nije na današnjem popisu.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;2;Potvrđeno
+SRP-2011-I-59;18;18;;;Povezuje djela s autorima, a većina djela nije na današnjem popisu (ime jednog autora u knjižici ima pogrešku).;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;2;Povijesna iznimka
+SRP-2011-I-60;18;18;SRP-22-007;SRP-05;Razvrstava priložne oznake prema značenju.;5e5c15eecbbfd887f35f1e23e93f4adf9fc8a4ddc0f2dcdc7e69cc6df8d2fbd9;2;Potvrđeno
+SRP-2011-I-E;4;5;SRP-24-005|SRP-24-007;SRP-18;Interpretativni esej o popisanom autoru i njegovoj pjesmi prema smjernicama, a paket ne sadrži kriterije vrednovanja.;;;Pisanje

@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2019-II-1;4;4;LAT-B-33-002;LATB-01;Prepoznaje ispravno naglašenu riječ.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-2;4;4;LAT-B-33-005;LATB-05;Preoblikuje perfekt u futur prvi.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-3;4;4;LAT-B-33-003;LATB-04;Određuje padež upitne zamjenice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-4;4;4;LAT-B-33-003;LATB-04;Izriče rimske znamenke odgovarajućim brojem.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-5;5;5;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-6;5;5;LAT-B-34-005;LATB-13;Odabire prijevod rečenice s perfektom.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-7;5;5;LAT-B-34-005;LATB-13;Prevodi upitni izraz s futurom.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-8;5;5;LAT-B-34-005;LATB-13;Prevodi niječnu zamjenicu.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-9;5;5;LAT-B-34-002;LATB-04;Određuje na što se odnosi odnosna zamjenica.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-10;6;6;LAT-B-34-002;LATB-09;Utvrđuje subjekt iz glagolskoga oblika.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-11;6;6;LAT-B-33-009;LATB-01;Prepoznaje značenje infinitiva.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-12;6;6;LAT-B-33-009;LATB-01;Prepoznaje značenje imenice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-13;6;6;LAT-B-33-009;LATB-01;Prepoznaje antonim pridjeva.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-14;6;6;LAT-B-33-010;LATB-14;Razlikuje riječ koja nije latinskoga podrijetla.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-15;7;7;LAT-B-33-009;LATB-01;Prepoznaje sinonim imenice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-16;7;7;LAT-B-35-002;LATB-15;Uspoređuje rang rimskih magistratura.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-17;7;7;LAT-B-35-003;LATB-16;Razlikuje pojam odjeće od stambenih pojmova.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-18;7;7;LAT-B-35-003;LATB-16;Preračunava rimske kalende u datum.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-19;7;7;LAT-B-35-001;LATB-16;Povezuje grčku božicu s rimskom.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-20;8;8;LAT-B-35-008;LATB-14;Prepoznaje izreku prema značenju.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-21;10;12;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-22;10;12;LAT-B-34-005;LATB-10;Prevodi ablativnu mjesnu odredbu.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-23;10;12;LAT-B-34-005;LATB-06;Prevodi perfektni glagolski oblik.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-24;10;12;LAT-B-34-004;LATB-13;Zaključuje o postupanju pobjednika.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-25;10;13;LAT-B-34-005;LATB-07;Prevodi bezlični pasivni infinitiv uz glagol.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-26;10;13;LAT-B-34-005;LATB-13;Prevodi imeničku sintagmu u genitivu.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-27;10;13;LAT-B-34-002;LATB-04;Određuje na što se odnosi odnosna zamjenica.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-28;10;14;LAT-B-34-005;LATB-12;Procjenjuje koji prijevod ablativa apsolutnog nije moguć.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-29;10;14;LAT-B-34-002;LATB-03;Određuje na koju se riječ odnosi pridjev.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-30;10;14;LAT-B-34-005;LATB-13;Prevodi dio rečenice o isplati.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-31;10;14;LAT-B-34-005;LATB-13;Prevodi usporedbu s komparativom.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-32;10;15;LAT-B-34-004;LATB-13;Procjenjuje koja tvrdnja ne proizlazi iz rečenice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-33;10;15;LAT-B-34-004;LATB-13;Zaključuje o odluci senata.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-34;10;15;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi zamjenica.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-35;10;16;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi odnosna zamjenica.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-36;10;17;LAT-B-33-005;LATB-02;Preoblikuje imenicu u nominativ množine.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-37;10;17;LAT-B-34-001;LATB-09;Određuje službu pridjevske riječi.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-38;10;17;LAT-B-33-005;LATB-06;Preoblikuje perfekt u pluskvamperfekt.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;1;Potvrđeno
+LAT-B-2019-II-39;10;17;LAT-B-33-004;LATB-08;Gramatički određuje infinitiv.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-40;10;18;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-41;10;18;LAT-B-33-005;LATB-10;Preoblikuje prijedložni izraz u množinu.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-42;10;18;LAT-B-33-005;LATB-04;Preoblikuje zamjenicu u genitiv jednine.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-43;10;18;LAT-B-33-005;LATB-04;Pretvara broj iz teksta u rimske znamenke.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-44;10;18;LAT-B-33-008;LATB-01;Navodi antonim imenice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-45;10;19;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje imenice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-46;19;19;LAT-B-33-008;LATB-01;Navodi značenje imenice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-47;10;19;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje pridjeva.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-48;10;19;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje imenice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-49;19;19;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskim glagolom.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-50;20;20;LAT-B-35-001;LATB-15;Imenuje politički savez trojice.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-51;20;20;LAT-B-35-001;LATB-15;Imenuje odlučnu pomorsku bitku.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-52;20;20;LAT-B-35-001;LATB-15;Imenuje državno uređenje koje je uveo August.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-53;20;20;LAT-B-35-001;LATB-15;Imenuje carsku dinastiju.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-54;20;20;LAT-B-35-007;LATB-15;Smješta rimski hram u hrvatski grad.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno
+LAT-B-2019-II-55;21;21;LAT-B-35-008;LATB-14;Razrješava kraticu carske titule.;8b17710e778cf1b360898f402b97fd7beccebc36a9bec9bfccb8b0f01fbf1b58;2;Potvrđeno

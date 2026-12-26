@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2017-II-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na riječ s dvoglasom.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-2;4;4;LAT-B-33-005;LATB-03;Preoblikuje pridjev u genitiv množine.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-3;4;4;LAT-B-33-003;LATB-04;Prepoznaje vrijednost rimskih znamenki.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-4;4;4;LAT-B-33-005;LATB-07;Mijenja broj pasivnoga oblika.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-5;5;5;LAT-B-33-005;LATB-04;Preoblikuje zamjenicu u genitiv jednine.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-7;6;6;LAT-B-33-005;LATB-02;Preoblikuje imenicu u ablativ jednine.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-8;6;6;LAT-B-33-005;LATB-05;Preoblikuje deponentni glagol u treće lice množine.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-9;7;7;LAT-B-33-006;LATB-04;Upisuje oblik zamjeničkoga pridjeva usklađen s imenicom.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-10;7;7;LAT-B-33-006;LATB-04;Upisuje oblik pokazne zamjenice uz prijedlog.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik deponentnoga glagola.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-12;8;8;LAT-B-33-008;LATB-01;Navodi značenje imenice.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-13;8;8;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje zamjenice.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-14;8;8;LAT-B-33-008;LATB-01;Navodi sinonim pridjeva.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-15;9;9;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-16;10;10;LAT-B-35-008;LATB-14;Prepoznaje izraz prema značenju.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-17;10;10;LAT-B-35-001;LATB-16;Navodi članove kapitolijske trijade.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-18;10;10;LAT-B-35-003;LATB-16;Imenuje rimski bazen.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-19;10;10;LAT-B-35-005;LATB-15;Povezuje antičko ime s hrvatskim mjestom.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-20;11;11;LAT-B-35-008;LATB-14;Razrješava latinsku kraticu.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-21;12;14;LAT-B-34-004;LATB-13;Odgovara na latinskom što se isticalo znanostima.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-22;12;14;LAT-B-34-005;LATB-13;Prevodi priložni izraz s glagolom.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-23;12;14;LAT-B-34-005;LATB-13;Prevodi dio rečenice o primjerima.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-24;12;14;LAT-B-34-002;LATB-04;Određuje na koga se odnosi broj.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-25;12;15;LAT-B-34-004;LATB-13;Odgovara na latinskom gdje je pisac upoznao filozofa.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-26;12;15;LAT-B-34-005;LATB-12;Zaključuje smisao infinitivne konstrukcije.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-27;12;15;LAT-B-34-005;LATB-13;Prevodi dio rečenice s ablativom.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-28;12;16;LAT-B-34-005;LATB-10;Prevodi imenicu u dativu uz glagol.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-29;12;16;LAT-B-34-005;LATB-13;Prevodi dio rečenice o divljenju i razumijevanju.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-30;12;16;LAT-B-34-004;LATB-13;Utvrđuje tko ni sada dovoljno ne razumije.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-31;12;17;LAT-B-34-005;LATB-13;Prevodi niječni glagolski izraz.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-32;12;17;LAT-B-34-005;LATB-07;Prevodi pasivni oblik s dativom.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-33;12;18;LAT-B-34-005;LATB-08;Prevodi poimeničeni particip.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-34;12;18;LAT-B-34-004;LATB-13;Zaključuje kakav je filozof raspravljač.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-35;12;18;LAT-B-34-004;LATB-13;Utvrđuje iz teksta čiji se stil njeguje.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-36;12;19;LAT-B-34-001;LATB-09;Određuje službu imenice uz vlastito ime.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-37;12;19;LAT-B-33-007;LATB-12;Imenuje konstrukciju s gerundivom.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-38;12;19;LAT-B-33-005;LATB-07;Preoblikuje aktivni prezent u pasivni.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;1;Potvrđeno
+LAT-B-2017-II-39;12;19;LAT-B-33-005;LATB-04;Preoblikuje pokaznu zamjenicu u ablativ množine.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-40;12;19;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-41;20;20;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik nepravilnoga glagola.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-42;20;20;LAT-B-33-008;LATB-01;Navodi latinsku imenicu za zadani pojam.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-43;20;20;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim pridjevom.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-44;20;20;LAT-B-35-003;LATB-16;Imenuje učitelja govorništva.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-45;20;20;LAT-B-35-004;LATB-15;Objašnjava naziv rimske govornice.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-46;21;21;LAT-B-35-008;LATB-14;Razrješava latinsku kraticu punim riječima.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-47;21;21;LAT-B-35-008;LATB-14;Prepoznaje izreku prema poruci.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-48;21;21;LAT-B-35-001;LATB-17;Povezuje rimskoga pisca s događajem koji je opisao.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-49;21;21;LAT-B-35-008;LATB-14;Prepoznaje izraz za neznalicu.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno
+LAT-B-2017-II-50;21;21;LAT-B-35-009;LATB-14;Određuje iz kojega je jezika preuzet znanstveni naziv.;56dcb4d96903f0fe9b7df72c0d8fda801d1362869d87bf07f36e2e2aa9b4d509;2;Potvrđeno

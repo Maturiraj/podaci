@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2014-I-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na riječ sa slijedom ti.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-2;4;4;LAT-B-33-003;LATB-05;Prepoznaje vrstu riječi.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-3;4;4;LAT-B-34-001;LATB-09;Određuje službu zamjenice u rečenici.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-4;4;4;LAT-B-33-003;LATB-02;Određuje padež i broj imenice.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-5;5;5;LAT-B-33-005;LATB-06;Preoblikuje prezent složenoga glagola u perfekt.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-7;6;6;LAT-B-33-005;LATB-04;Izriče rimsku brojku latinskim riječima.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-8;6;6;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-9;7;7;LAT-B-33-006;LATB-04;Upisuje oblik pokazne zamjenice usklađen s imenicom.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-10;7;7;LAT-B-33-006;LATB-03;Upisuje pridjev usklađen s imenicom.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik glagola.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-12;8;8;LAT-B-33-008;LATB-01;Navodi antonim pridjeva.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-13;8;8;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskom imenicom.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-14;8;8;LAT-B-33-008;LATB-01;Navodi glagol istoznačan s izrazom.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-15;9;9;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje zamjenice.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-16;10;10;LAT-B-35-008;LATB-14;Odabire izraz za dovršen posao.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-17;10;10;LAT-B-35-005;LATB-15;Povezuje antički grad s današnjim hrvatskim gradom.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-18;10;10;LAT-B-35-005;LATB-15;Smješta italsku pokrajinu u odnosu na Lacij.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-19;10;10;LAT-B-35-005;LATB-15;Imenuje ilirsko pleme poznato po brodogradnji.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-20;11;11;LAT-B-35-001;LATB-15;Razlikuje dinastiju rimskih careva.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-21;12;14;LAT-B-34-004;LATB-13;Odgovara na latinskom kamo su prešli.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-22;12;14;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-23;12;14;LAT-B-34-004;LATB-13;Zaključuje iz rečenice tko je protiv koga pripremao rat.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-24;12;15;LAT-B-34-005;LATB-13;Odabire prijevod dijela rečenice s povratnom zamjenicom.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-25;12;15;LAT-B-34-004;LATB-13;Odgovara na latinskom što je vojskovođa zatim učinio.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-26;12;15;LAT-B-34-005;LATB-13;Utvrđuje značenje superlativa uz vojsku.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-27;12;16;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-28;12;16;LAT-B-34-005;LATB-08;Prevodi particip perfekta pasivni.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-29;12;17;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što protivnik nije htio.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-30;12;17;LAT-B-34-004;LATB-13;Izdvaja iz teksta što se ispriječilo.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-31;12;17;LAT-B-34-005;LATB-12;Odabire prijevod akuzativa s infinitivom.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-32;12;18;LAT-B-34-002;LATB-03;Određuje na koju se riječ odnosi pokazna zamjenica.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-33;12;18;LAT-B-34-005;LATB-12;Odabire prijevod ablativa apsolutnog.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-34;12;19;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice obilježje četa.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-35;12;19;LAT-B-34-004;LATB-13;Odgovara na latinskom gdje se nalazilo mjesto bitke.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-36;12;19;LAT-B-33-005;LATB-02;Preoblikuje sintagmu u ablativ jednine.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-37;12;19;LAT-B-33-005;LATB-06;Preoblikuje perfekt složenoga glagola u prezent.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-38;12;20;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-39;12;20;LAT-B-33-005;LATB-03;Preoblikuje superlativ u komparativ.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-40;12;20;LAT-B-33-005;LATB-08;Preoblikuje infinitiv perfekta u infinitiv prezenta.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-41;20;20;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik nepravilnoga glagola.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-42;20;20;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskim glagolom.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-43;21;21;LAT-B-33-008;LATB-01;Navodi antonim glagola.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-44;21;21;LAT-B-35-001;LATB-15;Smješta građanski rat u stoljeće.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-45;21;21;LAT-B-35-001;LATB-15;Imenuje politički savez trojice.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-46;21;21;LAT-B-35-003;LATB-16;Djelomično. Zadatak traži rodovsko ime iz rimske imenske formule, koju katalog ne navodi izričito.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-47;21;21;LAT-B-35-002;LATB-15;Imenuje izvanrednu magistraturu.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-48;22;22;LAT-B-35-005;LATB-15;Smješta antičku pokrajinu u današnji prostor.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-49;22;22;LAT-B-35-008;LATB-14;Povezuje poznatu izreku s prelaskom rijeke.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno
+LAT-B-2014-I-50;22;22;LAT-B-35-003;LATB-16;Preračunava rimski kalendarski naziv u datum.;5cd447e3ab398f6171c7158b9ea0d67474f53a8a6809fac36265982a98243e7e;1;Potvrđeno

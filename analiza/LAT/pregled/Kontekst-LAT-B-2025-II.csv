@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2025-II-1;6;6;LAT-B-34-001;LATB-09;Pronalazi direktni objekt u rečenici.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-2;6;6;LAT-B-33-003;LATB-04;Prepoznaje vrijednost brojevne sintagme.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-3;6;6;LAT-B-34-001;LATB-09;Određuje službu imenice u genitivu.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-4;7;7;LAT-B-34-005;LATB-13;Odabire prijevod rečenice s aktivnim i pasivnim perfektom.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-5;7;7;LAT-B-34-001;LATB-09;Određuje službe dviju riječi u rečenici.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-6;7;7;LAT-B-34-005;LATB-13;Odabire prijevod rečenice s imperativom budućim.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-7;7;7;LAT-B-34-001;LATB-09;Pronalazi priložnu oznaku u rečenici.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-8;8;8;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi odnosna zamjenica.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-9;8;8;LAT-B-34-005;LATB-13;Odabire prijevod niječne rečenice.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-10;8;8;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice kakvi su primjeri.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-11;8;8;LAT-B-33-009;LATB-01;Prepoznaje antonim imenice.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-12;9;9;LAT-B-33-009;LATB-01;Prepoznaje značenje priloga.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-13;9;9;LAT-B-33-003;LATB-02;Određuje genitivni nastavak imenice.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-14;9;9;LAT-B-33-010;LATB-14;Povezuje suvremeni pridjev sa značenjem latinske riječi.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-15;9;9;LAT-B-33-010;LATB-14;Prepoznaje riječ latinskoga korijena.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-16;9;9;LAT-B-35-008;LATB-14;Odabire izreku o teškom putu do uspjeha.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-17;10;10;LAT-B-35-001;LATB-16;Povezuje mit o godišnjim dobima s božicom.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-18;10;10;LAT-B-35-005;LATB-15;Povezuje antičko naselje s današnjim.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-19;10;10;LAT-B-35-004;LATB-15;Povezuje dva naziva rimskoga amfiteatra.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-20;10;10;LAT-B-35-008;LATB-14;Razlikuje kraticu koja ne označava dužnosnika.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-21;12;14;LAT-B-34-005;LATB-07;Prevodi pasivni prezent.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-22;12;14;LAT-B-34-001;LATB-09;Pronalazi indirektni objekt u rečenici.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-23;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice obilježje prometa opskrbe.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-24;12;15;LAT-B-34-005;LATB-13;Prevodi odnosnu rečenicu s imperfektom.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-25;12;15;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što je zaustavilo opskrbu.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-26;12;15;LAT-B-34-005;LATB-06;Prevodi pluskvamperfekt s prijedložnim izrazom.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-27;12;16;LAT-B-34-001;LATB-09;Određuje službu pridjeva uz imenicu.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-28;12;16;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što su konjanici imali.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-29;12;16;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže neodređena zamjenica.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-30;12;17;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice broj ljudi.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-31;12;17;LAT-B-34-005;LATB-13;Prevodi niječni dio rečenice.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-32;12;17;LAT-B-34-001;LATB-09;Pronalazi direktni objekt u rečenici.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-33;12;18;LAT-B-34-005;LATB-13;Prevodi imperfekt s neodređenim subjektom.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-34;12;18;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice kako se putovalo.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;1;Potvrđeno
+LAT-B-2025-II-35;12;18;LAT-B-34-001;LATB-09;Određuje službu pridjeva uz imenicu.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-36;12;19;LAT-B-34-005;LATB-13;Prevodi genitive u rečenici.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-37;12;19;LAT-B-34-001;LATB-09;Broji imenske atribute u rečenici.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-38;12;19;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-39;12;20;LAT-B-34-004;LATB-13;Zaključuje tko nije bio na putovanju.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-40;12;20;LAT-B-34-001;LATB-09;Određuje službu poimeničene zamjenice.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-41;12;21;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-42;12;21;LAT-B-33-003;LATB-04;Prepoznaje vrstu riječi.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-43;12;21;LAT-B-33-005;LATB-03;Preoblikuje pridjev u komparativ.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-44;12;22;LAT-B-33-005;LATB-02;Preoblikuje imenicu u ablativ.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-45;12;22;LAT-B-33-005;LATB-06;Preoblikuje imperfekt pomoćnoga glagola u futur drugi.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-46;12;22;LAT-B-33-005;LATB-02;Preoblikuje sintagmu u dativ jednine.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-47;12;22;LAT-B-33-005;LATB-05;Preoblikuje imperfekt u prezent.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-48;12;23;LAT-B-33-004;LATB-05;Gramatički određuje oblik deponentnoga glagola.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-49;12;23;LAT-B-33-005;LATB-03;Tvori prilog od pridjeva.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-50;12;23;LAT-B-33-005;LATB-04;Preoblikuje zamjenicu u jedninu.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-51;23;23;LAT-B-35-002;LATB-15;Imenuje pratitelje viših magistrata.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-52;23;23;LAT-B-35-008;LATB-14;Navodi poznatu Cezarovu izreku.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-53;24;24;LAT-B-35-001;LATB-15;Imenuje vrstu rata među Rimljanima.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-54;24;24;LAT-B-35-001;LATB-16;Imenuje boga rata.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno
+LAT-B-2025-II-55;24;24;LAT-B-35-002;LATB-15;Imenuje tijelo čiji su članovi nazivani očevima.;938cb2e954739e12233a1a2e52395088d93d662e4ea00faad3bc5dfaafae431f;2;Potvrđeno

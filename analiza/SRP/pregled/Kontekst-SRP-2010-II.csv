@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2010-II-1;4;4;SRP-21-010;SRP-02;U paketu nema ključa (priložen je prazan obrazac). Određivanje naglaska jednosložne riječi.;;;Otvoreno
+SRP-2010-II-2;4;4;SRP-21-011;SRP-02;U paketu nema ključa (priložen je prazan obrazac). Određivanje ijekavske zamjene za dugi ekavski samoglasnik.;;;Otvoreno
+SRP-2010-II-3;4;4;SRP-21-007;SRP-01;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje točno napisane kratice.;;;Otvoreno
+SRP-2010-II-4;4;4;SRP-22-002;SRP-03;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje imenice koja ima samo množinu.;;;Otvoreno
+SRP-2010-II-5;5;5;SRP-22-003;SRP-03;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje traženog prošlog glagolskog oblika.;;;Otvoreno
+SRP-2010-II-6;5;5;SRP-22-010;SRP-05;U paketu nema ključa (priložen je prazan obrazac). Određivanje vrste zavisne rečenice.;;;Otvoreno
+SRP-2010-II-7;5;5;SRP-23-008;SRP-06;U paketu nema ključa (priložen je prazan obrazac). Određivanje funkcionalnog stila ulomka.;;;Otvoreno
+SRP-2010-II-8;5;5;SRP-15-001;SRP-07;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje književnog roda prema opisu pjesme.;;;Otvoreno
+SRP-2010-II-9;6;6;SRP-15-001;SRP-07;U paketu nema ključa (priložen je prazan obrazac). Objašnjavanje izvornog značenja naziva epskog roda.;;;Otvoreno
+SRP-2010-II-10;6;6;SRP-16-013;SRP-08;U paketu nema ključa (priložen je prazan obrazac). Određivanje strukture popisane narodne pjesme.;;;Otvoreno
+SRP-2010-II-11;6;6;SRP-17-004;SRP-09;U paketu nema ključa (priložen je prazan obrazac). Prisjećanje prvog srpskog arhiepiskopa.;;;Otvoreno
+SRP-2010-II-12;6;6;;;U paketu nema ključa (priložen je prazan obrazac). Pojam za knjižničnu građu nije u današnjem katalogu.;;;Otvoreno
+SRP-2010-II-13;6;6;SRP-15-008;SRP-07;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje dramske vrste koja spaja tragično i komično.;;;Otvoreno
+SRP-2010-II-14;7;7;SRP-17-001;SRP-09;U paketu nema ključa (priložen je prazan obrazac). Određivanje tematskog izvora apokrifa.;;;Otvoreno
+SRP-2010-II-15;7;7;SRP-17-001;SRP-09;U paketu nema ključa (priložen je prazan obrazac). Određivanje srednjovjekovne vrste prema opisu sadržaja.;;;Otvoreno
+SRP-2010-II-16;7;7;SRP-17-004;SRP-09;U paketu nema ključa (priložen je prazan obrazac). Prisjećanje manastira povezanog s Jefimijom.;;;Otvoreno
+SRP-2010-II-17;7;7;SRP-17-007;SRP-09;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje djela o slavenskim pismenima prema opisu.;;;Otvoreno
+SRP-2010-II-18;7;7;SRP-17-006;SRP-09;U paketu nema ključa (priložen je prazan obrazac). Imenovanje pjesničkog postupka s početnim slovima stihova.;;;Otvoreno
+SRP-2010-II-19;8;8;SRP-18-014;SRP-10;U paketu nema ključa (priložen je prazan obrazac). Određivanje govornika stihova iz popisanog spjeva.;;;Otvoreno
+SRP-2010-II-20;8;8;SRP-18-011;SRP-10;U paketu nema ključa (priložen je prazan obrazac). Tumačenje funkcije kola u popisanom spjevu.;;;Otvoreno
+SRP-2010-II-21;8;8;SRP-18-014;SRP-10;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje romantičarskog pjesnika prema stihovima.;;;Otvoreno
+SRP-2010-II-22;9;9;SRP-18-011;SRP-10;U paketu nema ključa (priložen je prazan obrazac). Određivanje vrste popisane romantičarske pjesme.;;;Otvoreno
+SRP-2010-II-23;9;9;SRP-18-011;SRP-10;U paketu nema ključa (priložen je prazan obrazac). Određivanje vrste popisane lirske pjesme.;;;Otvoreno
+SRP-2010-II-24;9;9;SRP-18-012;SRP-10;U paketu nema ključa (priložen je prazan obrazac). Određivanje motiva oproštaja u popisanoj pjesmi.;;;Otvoreno
+SRP-2010-II-25;9;9;;;U paketu nema ključa (priložen je prazan obrazac). Traži temu pjesme koja nije na današnjem popisu.;;;Otvoreno
+SRP-2010-II-26;9;9;SRP-19-003;SRP-11;U paketu nema ključa (priložen je prazan obrazac). Prisjećanje autora programa srpskog realizma.;;;Otvoreno
+SRP-2010-II-27;10;10;;;U paketu nema ključa (priložen je prazan obrazac). Traži roman koji nije na današnjem popisu.;;;Otvoreno
+SRP-2010-II-28;10;10;SRP-19-008;SRP-11;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje romana prema opisu sadržaja.;;;Otvoreno
+SRP-2010-II-29;10;10;SRP-19-003;SRP-11;U paketu nema ključa (priložen je prazan obrazac). Povezivanje popisane pjesme s autorom.;;;Otvoreno
+SRP-2010-II-30;11;11;SRP-19-012;SRP-12;U paketu nema ključa (priložen je prazan obrazac). Povezivanje popisane pjesme s autorom.;;;Otvoreno
+SRP-2010-II-31;11;11;SRP-15-003;SRP-07;U paketu nema ključa (priložen je prazan obrazac). Određivanje vrste rime u strofi.;;;Otvoreno
+SRP-2010-II-32;11;11;SRP-21-003;SRP-14;U paketu nema ključa (priložen je prazan obrazac). Određivanje odnosa koji tematizira dana kratka pjesma.;;;Otvoreno
+SRP-2010-II-33;12;12;SRP-21-001;SRP-14;U paketu nema ključa (priložen je prazan obrazac). Tumačenje simbola u ciklusu popisane zbirke.;;;Otvoreno
+SRP-2010-II-34;12;12;SRP-20-015;SRP-14;U paketu nema ključa (priložen je prazan obrazac). Prisjećanje pjesme o zadanoj temi iz opusa popisanog pjesnika.;;;Otvoreno
+SRP-2010-II-35;12;12;SRP-20-015;SRP-14;U paketu nema ključa (priložen je prazan obrazac). Prisjećanje instrumenta glavnog lika popisanog romana.;;;Otvoreno
+SRP-2010-II-36;12;12;;;U paketu nema ključa (priložen je prazan obrazac). Traži autora pripovijetke koja nije na današnjem popisu.;;;Otvoreno
+SRP-2010-II-37;13;13;;;U paketu nema ključa (priložen je prazan obrazac). Traži roman koji nije na današnjem popisu.;;;Otvoreno
+SRP-2010-II-38;13;13;SRP-21-005;SRP-14;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje lika popisanog romana prema ulozi.;;;Otvoreno
+SRP-2010-II-39;14;14;SRP-23-010;SRP-01;U paketu nema ključa (priložen je prazan obrazac). Imenovanje najstarijeg slavenskog književnog jezika.;;;Otvoreno
+SRP-2010-II-40;14;14;SRP-24-001;SRP-01;U paketu nema ključa (priložen je prazan obrazac). Imenovanje autora prve srpske gramatike.;;;Otvoreno
+SRP-2010-II-41;14;14;SRP-21-009;SRP-02;U paketu nema ključa (priložen je prazan obrazac). Određivanje vrste sloga prema završnom glasu.;;;Otvoreno
+SRP-2010-II-42;14;14;SRP-21-011;SRP-02;U paketu nema ključa (priložen je prazan obrazac). Imenovanje glasovne promjene na primjerima.;;;Otvoreno
+SRP-2010-II-43;15;15;SRP-22-003;SRP-03;U paketu nema ključa (priložen je prazan obrazac). Tvorba komparativa pridjeva.;;;Otvoreno
+SRP-2010-II-44;15;15;SRP-22-002;SRP-03;U paketu nema ključa (priložen je prazan obrazac). Određivanje vrste imenica prema primjerima.;;;Otvoreno
+SRP-2010-II-45;15;15;SRP-22-003;SRP-03;U paketu nema ključa (priložen je prazan obrazac). Upotreba odgovarajućeg oblika broja.;;;Otvoreno
+SRP-2010-II-46;15;15;SRP-16-010;SRP-08;U paketu nema ključa (priložen je prazan obrazac). Dopunjavanje prezimena povezanog s likom epskog ciklusa.;;;Otvoreno
+SRP-2010-II-47;15;15;SRP-18-005;SRP-10;U paketu nema ključa (priložen je prazan obrazac). Prisjećanje ministarske službe prosvjetiteljskog pisca.;;;Otvoreno
+SRP-2010-II-48;16;16;;;U paketu nema ključa (priložen je prazan obrazac). Traži sugovornika u pjesmi koja nije na današnjem popisu.;;;Otvoreno
+SRP-2010-II-49;16;16;SRP-19-010;SRP-12;U paketu nema ključa (priložen je prazan obrazac). Imenovanje književnog razdoblja prema vremenskim granicama.;;;Otvoreno
+SRP-2010-II-50;16;16;SRP-20-002;SRP-12;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje popisane drame prema likovima.;;;Otvoreno
+SRP-2010-II-51;16;16;SRP-20-002;SRP-12;U paketu nema ključa (priložen je prazan obrazac). Prisjećanje glavnog lika popisanog romana.;;;Otvoreno
+SRP-2010-II-52;16;16;SRP-20-002;SRP-12;U paketu nema ključa (priložen je prazan obrazac). Prepoznavanje popisane pripovijetke prema liku.;;;Otvoreno
+SRP-2010-II-53;17;17;SRP-21-005;SRP-14;U paketu nema ključa (priložen je prazan obrazac). Dopunjavanje opisa rječice iz popisanog romana.;;;Otvoreno
+SRP-2010-II-54;17;17;SRP-20-015;SRP-14;U paketu nema ključa (priložen je prazan obrazac). Dopunjavanje naslova popisane zbirke.;;;Otvoreno
+SRP-2010-II-55;17;17;SRP-20-015;SRP-14;U paketu nema ključa (priložen je prazan obrazac). Povezivanje popisane pjesme s autorom.;;;Otvoreno
+SRP-2010-II-56;17;17;SRP-21-005;SRP-14;U paketu nema ključa (priložen je prazan obrazac). Prisjećanje lika koji prenosi priču u popisanom romanu.;;;Otvoreno
+SRP-2010-II-57;18;18;SRP-22-002;SRP-03;U paketu nema ključa (priložen je prazan obrazac). Razvrstavanje riječi u vrste.;;;Otvoreno
+SRP-2010-II-58;18;18;SRP-19-003;SRP-11;U paketu nema ključa (priložen je prazan obrazac). Povezivanje popisanih djela realizma s autorima.;;;Otvoreno
+SRP-2010-II-59;19;19;SRP-19-012;SRP-12;U paketu nema ključa (priložen je prazan obrazac). Povezivanje popisanih pjesama moderne s autorima.;;;Otvoreno
+SRP-2010-II-60;19;19;SRP-20-015;SRP-14;U paketu nema ključa (priložen je prazan obrazac). Povezivanje likova s romanima, pri čemu jedan roman nije na današnjem popisu.;;;Otvoreno
+SRP-2010-II-E;4;5;SRP-24-005|SRP-24-007;SRP-18;Interpretativni esej o ulomku iz Proklete avlije prema smjernicama, a paket ne sadrži kriterije vrednovanja.;;;Pisanje

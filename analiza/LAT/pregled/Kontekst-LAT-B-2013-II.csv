@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2013-II-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na riječ sa slovima c i s.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-2;4;4;LAT-B-33-003;LATB-02;Prepoznaje vrstu riječi.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-3;4;4;LAT-B-33-003;LATB-02;Određuje padež i broj sintagme.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-4;4;4;LAT-B-33-005;LATB-03;Preoblikuje superlativ u komparativ.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-5;5;5;LAT-B-33-005;LATB-07;Preoblikuje perfekt pasivni u prezent.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-7;6;6;LAT-B-33-005;LATB-04;Pretvara broj iz teksta u rimsku znamenku.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-8;6;6;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-9;7;7;LAT-B-33-006;LATB-02;Upisuje imenicu u obliku objekta množine.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-10;7;7;LAT-B-33-006;LATB-04;Upisuje posvojnu zamjenicu usklađenu s imenicom.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik glagola.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-12;8;8;LAT-B-33-008;LATB-01;Navodi antonim imenice.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-13;8;8;LAT-B-33-008;LATB-01;Navodi imenicu od koje potječe suvremeni pojam.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-14;8;8;LAT-B-33-008;LATB-01;Navodi sinonim latinskoga izraza.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-15;9;9;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje zamjenice.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-16;10;10;LAT-B-35-008;LATB-14;Odabire izreku o kritičkom odmaku.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-17;10;10;LAT-B-35-005;LATB-15;Povezuje antički grad s današnjim hrvatskim gradom.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-18;10;10;LAT-B-35-005;LATB-15;Razlikuje narode Apeninskoga poluotoka od ostalih.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-19;10;10;LAT-B-35-001;LATB-15;Imenuje bitku poraza Antonija i Kleopatre.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-20;11;11;LAT-B-35-008;LATB-14;Razrješava kraticu rimskoga imena.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-21;12;14;LAT-B-34-004;LATB-13;Odgovara na latinskom što je vladar često postavljao.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-22;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice kako se provodila stega.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-23;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice sadržaj zapovijedi o odijevanju.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-24;12;15;LAT-B-34-002;LATB-04;Određuje na koga se odnosi zamjenica.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-25;12;15;LAT-B-34-004;LATB-13;Odgovara na latinskom kako je car nastupao.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-26;12;15;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice kako su dočekani senatori.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-27;12;16;LAT-B-34-002;LATB-04;Određuje na koga se sadržajno odnosi podcrtana imenica.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-28;12;16;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što je zabranjeno.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-29;12;17;LAT-B-34-005;LATB-06;Prevodi niječni perfektni oblik.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-30;12;17;LAT-B-34-004;LATB-13;Izdvaja iz teksta iznimku od zabrane kupanja.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-31;12;17;LAT-B-34-002;LATB-03;Određuje na koga se odnosi redni pridjev.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-32;12;18;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice koga je car mrzio.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-33;12;18;LAT-B-34-005;LATB-03;Prevodi superlativ priloga.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-34;12;19;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice koju je službu car obnašao.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-35;12;19;LAT-B-34-004;LATB-13;Odgovara na latinskom o broju postavljenih sudaca.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-36;12;19;LAT-B-33-005;LATB-02;Mijenja broj imeničke sintagme.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-37;12;19;LAT-B-33-004;LATB-08;Gramatički određuje oblik participa.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-38;12;20;LAT-B-33-005;LATB-04;Pretvara redni broj u rimsku znamenku.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-39;12;20;LAT-B-33-007;LATB-12;Imenuje konstrukciju uz glagol dopuštanja.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-40;12;20;LAT-B-34-001;LATB-09;Izdvaja sve predikate iz složene rečenice.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-41;20;20;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskim glagolom.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-42;20;20;LAT-B-33-008;LATB-01;Navodi latinsku imenicu za zadani pojam.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-43;21;21;LAT-B-33-008;LATB-01;Navodi antonim priloga.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-44;21;21;LAT-B-35-007;LATB-15;Smješta ostatke rimskoga zida u pokrajinu.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-45;21;21;LAT-B-35-004;LATB-15;Imenuje rimski hram prema namjeni.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-46;21;21;LAT-B-35-007;LATB-15;Navodi današnje ime carskoga mauzoleja.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-47;21;21;LAT-B-35-001;LATB-15;Imenuje prethodnika cara.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-48;22;22;LAT-B-35-003;LATB-16;Imenuje vrstu toge koja se povezuje sa senatorima.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-49;22;22;LAT-B-35-009;LATB-14;Prepoznaje tko danas nosi naslov vrhovnoga svećenika.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
+LAT-B-2013-II-50;22;22;LAT-B-35-001;LATB-15;Imenuje državno uređenje koje je uveo August.;11937f2403f0ef15cc9363f65ad5122669e0c91ea0d5ba7ea356afb0fab845a3;2;Potvrđeno
