@@ -65,3 +65,5 @@ U [34 ponovno razmotrene čestice](../../../rokovi-obradeni/HRV/Procjena-teksta.
 | HRV-21-008 | Kako se dramska ironija povezuje s učinkom prizora u Noveli od Stanca |
 
 Lokalno je na zasebnoj grani prošlo 350 testova skripti i sigurnosti. Privremeni zajednički sastav s #32 imao je stablo 52286bc652fa0ce5a65727e775ab7b14b649e435 i prošao 351 test. Na oba sastava [Chromium](../../../alati/hrv_primjena.cjs) na širinama 375 i 1280 px prošao je po 18 izbora na svakoj širini te provjerio obnovu odabira, nacrta i samoprocjene nakon osvježavanja. Za zajednički sastav postaviti `S_POVEZNICAMA=1` da prijelazi unutar poglavlja idu izravno na novi fragment adrese. Ova provjera ne potvrđuje objavu.
+
+[GitHub provjere za PR 33](https://github.com/Maturiraj/skripte/actions/runs/51919666707) prošle su na 7409a3e.
