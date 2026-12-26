@@ -33,3 +33,18 @@ U susjednim repozitorijima app i skripte moraju biti dostupni navedeni Git objek
 Prije zakrpe prijelaz s HRV-15-001 na HRV-15-002 na istoj stranici H32 ostavljao je prvi zadatak. Osvježavanje je prikazivalo drugi. Nakon zakrpe lokalni Chromium na 375 i 1280 px otvorio je svih 206 poveznica po širini. Provjereni su pitanje, unos, prikaz oglednog odgovora i skrivanje odgovora pri prijelazu. U poglavljima s više zadataka provjeren je povratak na prethodni nacrt i ponovni prijelaz na posljednji. Prošlo je 345 testova skripti i sigurnosti. Provjera ne uključuje stvarni plaćeni račun.
 
 Za ponovno pokretanje u lokalnom sastavu sa skripte 417ad69 i Playwrightom pokrenuti `PORT=3340 node alati/hrv_poveznice.cjs ../skripte/app/skripte/data/hrv-components/vjezbe2027.json` uz putanju do istog modula koji koristi poslužitelj.
+
+## Šest zahtjeva bez izravne povijesne veze u uputi ili testu
+
+Na dan ove provjere, među 65 kataloških stavki šest nema punu vezu preko testnog pitanja ili upute za pisanje s potvrđenom ljestvicom. Za tri od njih postoji zaseban dokaz u [kriterijima pisanja](../../../rokovi-obradeni/HRV/Kriteriji-pisanja.csv). Usporedba kataloga 2023.–2027. daje 24 veze s 16 povijesnih zadataka i tri referentna retka za 2027. Provjerena je prisutnost kriterija u ljestvici primjenjivoj na pojedinu vrstu rada. To ne znači da je svaka uputa izrijekom zahtijevala taj postupak. Redci 2027. nemaju povijesni zadatak.
+
+| Stavka | Učenikov rad i način provjere | Ograničenje |
+|---|---|---|
+| HRV-20-006 | H28 traži izbor između zamjene zastora i priprema za natjecanje. Objašnjenje povezuje pripreme s mogućim porastom posjeta. | [Tablica 10](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=24) vrednuje izbor pojedinosti u cijelom sažetku. |
+| HRV-21-007 | H27 zamjenjuje razgovorne izraze o Hamletu dvama preciznim glagolima. | Formulacija na str. 21 završava riječima „i rasponu”. [Opisivač na str. 27](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=27) razjašnjava raspon i stil. Širinu rječnika treba procijeniti u cjelovitom eseju. |
+| HRV-21-008 | H27 povezuje monolog i predstavu u predstavi s tragedijom osvete. Ogledni odgovor objašnjava funkciju postupaka. | Ista ljestvica traži dosljednu i točnu uporabu pojmova kroz rad. |
+| HRV-17-018 | H31 traži zamjenu retoričkog pitanja rečenicom za zapisnik i procjenu promjene učinka na publiku. | Za punu povijesnu vezu treba pronaći procjenu učinka, a ne samo prepoznavanje postupka. |
+| HRV-17-019 | H31 ispituje posljedice uklanjanja alternativnog objašnjenja rasta posjeta na uvjerljivost prijedloga. | Ostaje otvorena povijesna veza s procjenom odnosa strukture i namjene. |
+| HRV-17-020 | H31 traži procjenu tvrdnje o svim učenicima, uz veličinu i sastav uzorka, grafičko isticanje postotka i interes oglašivača. | Povijesno pitanje o čitanju postotka samo po sebi ne dokazuje procjenu vjerodostojnosti. |
+
+Ponovljiva provjera kataloga i otisaka koristi `python alati/hrv_kriteriji.py` s lokalnim izvornicima. [Obje provjere PR-a 32](https://github.com/Maturiraj/skripte/actions/runs/51918797857) prošle su na 417ad69.
