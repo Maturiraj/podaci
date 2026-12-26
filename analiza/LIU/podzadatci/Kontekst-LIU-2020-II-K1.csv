@@ -1,0 +1,25 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2020-II-K1-P17.1;20;20;LIU-11-001;LIU-11;Na snimci unutrašnjosti locira udubljeno polje zakrivljenog stropa.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P17.2;20;20;LIU-11-001;LIU-11;Iznad tijela kupole nalazi mali nadgradni element koji propušta svjetlost.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P17.3;20;20;LIU-11-001;LIU-11;Prijelaz s oslonaca prema kružnoj bazi kupole locira u zakrivljenom kutnom polju.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P17.4;20;20;LIU-11-001;LIU-11;U raščlambi zida utvrđuje položaj kontinuirane vodoravne profilacije.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P18.1;21;21;LIU-11-008;LIU-13;U mreži planskih ulica prepoznaje glavnu os okomitu na poprečnu komunikaciju.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P18.2;21;21;LIU-11-008;LIU-13;Na planu dalje od prilazne osi razlikuje samostalnu grobnu građevinu.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P18.3;21;21;LIU-11-008;LIU-13;Na planu locira otvoreni prostor obrubljen stupovima.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P18.4;21;21;LIU-11-008;LIU-13;U sklopu prepoznaje prolazni ulazni prostor između vanjske komunikacije i unutrašnjosti.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P19.1;22;22;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Bijelu okomicu prepoznaje kao crtu koja dijeli kadar u dvije jednake širine.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P19.2;22;22;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Crvene linije prati prema rubovima koji prenose prostorno skraćenje reljefa.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P19.3;22;22;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Desnu označenu okomicu razlikuje od središnje osi kao zasebnu proporcionalnu razdiobu.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P19.4;22;22;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Žutu kosu crtu vezuje uz suprotne kutove prikaznog polja.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P20.1;23;23;LIU-12-002;LIU-16;U frontalnom Kristu s knjigom i gestom prepoznaje prikaz vrhovnoga vladara.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P20.2;23;23;LIU-12-002;LIU-16;Životinjski simbol razlikuje od prikazanih ljudskih i anđeoskih likova.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P20.3;23;23;LIU-12-002;LIU-16;U liku Bogorodice s Djetetom izdvaja označeni položaj na prijestolju.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P20.4;23;23;LIU-12-002;LIU-16;Odnos anđela i Marije čita kao konkretan događaj biblijske pripovijesti.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P21.1;24;24;LIU-11-001;LIU-11;Na presjeku prepoznaje uzdignuti prostor iznad donjega bočnog dijela.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P21.2;24;24;LIU-11-001;LIU-11;Iz visine i položaja na presjeku određuje glavni uzdužni crkveni prostor.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P21.3;24;24;LIU-11-001;LIU-11;Označeni prolaz čita prema smještaju iza svetišta, oko središnjeg prostora.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P21.4;24;24;LIU-11-001;LIU-11;Na suprotnoj strani od svetišta raspoznaje monumentalni zapadni sklop.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P22.1;25;25;LIU-10-003;LIU-08;Sliku smješta prema izduženoj figuri, ornamentalnoj liniji i starijoj prostornoj konvenciji.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P22.2;25;25;LIU-10-003;LIU-08;Napetu kompoziciju i namjerne deformacije figure povezuje s manirističkim postupkom.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P22.3;25;25;LIU-10-003;LIU-08;Snažan svjetlosni ili figuralni pokret prepoznaje kao obilježje barokne slike.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno
+LIU-2020-II-K1-P22.4;25;25;LIU-10-003;LIU-08;Razmjerno tijelo i uređenu prostornu kompoziciju povezuje s renesansnim oblikovanjem.;3ca0429ff555174e687a53ee45b26478df90effb9795c8f5f21e55cd307dd922;1;Potvrđeno

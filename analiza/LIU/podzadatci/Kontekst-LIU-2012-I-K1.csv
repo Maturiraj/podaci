@@ -1,0 +1,21 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2012-I-K1-P11.1;12;12;LIU-11-002;LIU-10;Prepoznaje označeni dio gornjeg vodoravnog sklopa ispod zabata.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P11.2;12;12;LIU-11-002;LIU-10;Prepoznaje označeni profil u vodoravnom sklopu nad stupom.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P11.3;12;12;LIU-11-002;LIU-10;Prepoznaje element na prijelazu između stupa i grede.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P11.4;12;12;LIU-11-002;LIU-10;Prepoznaje označeno podnožje građevine prema donjem dijelu crteža.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P12.1;13;13;LIU-10-002;LIU-03;Razlikuje materijal skupine s patiniranom površinom prema prikazanom djelu.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P12.2;13;13;LIU-10-002;LIU-03;Razlikuje materijal pravokutnog reljefnog sanduka prema podlozi i obradi.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P12.3;13;13;LIU-10-002;LIU-03;Razlikuje materijal svijetle uspravne figuralne skulpture.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P12.4;13;13;LIU-10-002;LIU-03;Razlikuje materijal polikromne sjedeće figure prema površini.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P13.1;14;14;LIU-11-002;LIU-10;Prepoznaje označenu građevinu u vanjštini sakralnoga sklopa prema položaju.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P13.2;14;14;LIU-11-002;LIU-10;Prepoznaje označeni visoki dio središnje građevine prema njegovu odnosu prema crkvi.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P13.3;14;14;LIU-11-002;LIU-10;Prepoznaje zaokruženi desni element prema njegovu položaju na obuhvatu.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P13.4;14;14;LIU-11-002;LIU-10;Prepoznaje četvrti element prema niskom zidu koji omeđuje sakralni sklop.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P14.1;15;15;LIU-12-002;LIU-16;Određuje temu slike prema prevlasti krajobraza i smještaju figure unutar njega.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P14.2;15;15;LIU-12-002;LIU-16;Određuje temu kompozicije s izdvojenim rasporedom manjih motiva.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P14.3;15;15;LIU-12-002;LIU-16;Određuje temu slike s likom u zatvorenome osvijetljenom prostoru.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P14.4;15;15;LIU-12-002;LIU-16;Određuje temu portretnoga prikaza prema odnosu prikazane osobe i slikara.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P15.1;16;16;LIU-10-001;LIU-05;Prepoznaje dominantan odnos mase i prostora u ležećoj skulpturi.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P15.2;16;16;LIU-10-001;LIU-05;Prepoznaje dominantan način oblikovanja mase izrazito uske hodajuće figure.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P15.3;16;16;LIU-10-001;LIU-05;Prepoznaje dominantnu vrstu mase iz odnosa apstraktnog oblika i postolja.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P15.4;16;16;LIU-10-001;LIU-05;Prepoznaje dominantan odnos udubljenja i izbočenja apstraktne skulpture.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno

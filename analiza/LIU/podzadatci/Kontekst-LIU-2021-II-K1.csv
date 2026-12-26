@@ -1,0 +1,25 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2021-II-K1-P17.1;20;20;LIU-10-002;LIU-03;Površinu sastavljenu od sitnih raznobojnih komada razlikuje od slikane neprekinute plohe.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P17.2;20;20;LIU-10-002;LIU-03;Slikani prikaz izravno veže uz pripremljenu površinu zida.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P17.3;20;20;LIU-10-002;LIU-03;Plohu slike povezuje s postupkom u kojem vezivnu ulogu ima vosak.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P17.4;20;20;LIU-10-002;LIU-03;Obojenu mrežu raščlanjenih polja povezuje s oblikovanjem stakla i prenošenjem svjetla.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P18.1;21;21;LIU-11-008;LIU-13;Na aksonometriji izdvaja javni otvoreni prostor omeđen reprezentativnim građevinama.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P18.2;21;21;LIU-11-008;LIU-13;Polukružno gledalište i odnos prema pozornici razlikuje od drugih tipova građevina.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P18.3;21;21;LIU-11-008;LIU-13;Sakralnu javnu građevinu prepoznaje po njezinu samostalnom položaju i tlocrtnom obrisu.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P18.4;21;21;LIU-11-008;LIU-13;U pravilnoj mreži ulica razlikuje glavnu poprečnu gradsku os.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P19.1;22;22;LIU-14-004;LIU-25;Figuralni prikaz povezuje s Kraljevićevim opusom prema prepoznatljivom potezu i modeliranju.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P19.2;22;22;LIU-14-004;LIU-25;Slika se povezuje s Bukovcem prema poznatom djelu i slikarskoj obradi.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P19.3;22;22;LIU-14-004;LIU-25;Naglašenu figuralnu napetost i oblikovanje prizora povezuje s Gecanovim opusom.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P19.4;22;22;LIU-14-004;LIU-25;Raspored i sažet tretman prikazanih oblika povezuje s Tartaglijom.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P20.1;23;23;LIU-11-001;LIU-11;Utvrđuje točku na kojoj se uzdužni i poprečni crkveni prostor susreću.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P20.2;23;23;LIU-11-001;LIU-11;Raspoznaje poprečno krilo kojim se prekida glavna os građevine.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P20.3;23;23;LIU-11-001;LIU-11;Na prikazu izdvaja središnji uzdužni dio između bočnih prostora.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P20.4;23;23;LIU-11-001;LIU-11;Prepoznaje završnu zonu svetišta prema položaju na kraju broda.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P21.1;24;24;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Pojednostavnjeni geometrijski volumen prepoznaje kao nositelja značenja.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P21.2;24;24;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Na instalaciji tumači prenošenje prepoznatljivih predmeta iz svakodnevice u umjetnički kontekst.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P21.3;24;24;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;U složenom objektu prepoznaje mehaničko spajanje samostalnih elemenata.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P21.4;24;24;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Ovješene sastavnice povezuje s ravnotežom i promjenjivim kretanjem mobilne skulpture.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P22.1;25;25;LIU-11-007;LIU-25;U oblikovanju građevine prepoznaje posezanje za oblicima i ukrasom istočnih graditeljskih tradicija.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P22.2;25;25;LIU-11-007;LIU-25;Vertikalne elemente i zašiljene otvore tumači u kontekstu povijesne obnove gotičkih formi.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P22.3;25;25;LIU-11-007;LIU-25;Bogato raščlanjenu kompoziciju povezuje s kasnijom obnovom baroknih obilježja.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno
+LIU-2021-II-K1-P22.4;25;25;LIU-11-007;LIU-25;Simetričnost i uporabu klasičnog reda prepoznaje u novovjekovnoj klasicističkoj građevini.;65a713dba9a30d825d2097e3bdb53f0bb3fc4b88eb3042b84a3739495691024b;1;Potvrđeno

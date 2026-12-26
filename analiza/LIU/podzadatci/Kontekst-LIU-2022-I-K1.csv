@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2022-I-K1-P17.1;20;20;LIU-11-001;LIU-11;Na sklopu stupova lokalizira spiralno profiliranu sastavnicu.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P17.2;20;20;LIU-11-001;LIU-11;Prepoznaje završni trokutasti arhitektonski dio iznad glavnih nosača.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P17.3;20;20;LIU-11-001;LIU-11;Vodoravni pojas gređa razlikuje prema njegovu položaju ispod završetka pročelja.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P17.4;20;20;LIU-11-001;LIU-11;Označeni vertikalni nosač čita u odnosu prema kapitelu i dijelovima gređa.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P18.1;21;21;LIU-10-002;LIU-03;Na prvom crtežu razlikuje tekući grafički medij po jasnom i tamnom tragu.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P18.2;21;21;LIU-10-002;LIU-03;Na drugom crtežu prati nježan trag kojim se postepeno prenosi pritisak crtaćeg sredstva.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P18.3;21;21;LIU-10-002;LIU-03;Treći crtež povezuje sa suhim tamnim medijem prema dubokim tonovima i mogućnošću razmazivanja.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P18.4;21;21;LIU-10-002;LIU-03;Četvrti crtež razlikuje prema zrnatom tragu mineralnoga sredstva.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P19.1;22;22;LIU-12-009;LIU-03;Ostakljenu spojnicu dvaju pročelja prepoznaje kao izvedbenu promjenu u odnosu na masivan nosivi ugao.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P19.2;22;22;LIU-12-009;LIU-03;U pogledu građevine razabire donju razinu povučenu iza ravnine gornjeg volumena.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P19.3;22;22;LIU-12-009;LIU-03;Kontinuiranu zakrivljenu nosivu površinu povezuje s oblikovnim mogućnostima betona.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P19.4;22;22;LIU-12-009;LIU-03;Mrežu trokuta prepoznaje kao element raspodjele sila u prostornom nosivom sustavu kupole.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P20.1;23;23;LIU-13-006;LIU-20;Na konjaničkom prikazu čita inscenaciju vojne pobjede kao sredstvo veličanja vladara.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P20.2;23;23;LIU-13-001;LIU-19;Predmete na portretu tumači kao pokazatelje zanimanja, statusa ili položaja prikazane osobe.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P20.3;23;23;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Položajem prikazanog lika u odnosu na rub slikovnog polja analizira učinak prijelaza između prikaza i prostora gledatelja.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P20.4;23;23;LIU-10-004;LIU-06;Položaj figure i raspored detalja povezuje s dojmom nenamještenog portretnog trenutka.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P21.1;24;24;LIU-13-002;LIU-16;Motiv u montaži povezuje s javnim autoritetom i simbolima političkog djelovanja.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P21.2;24;24;LIU-13-004;LIU-20;U popartističkoj montaži prepoznaje motiv koji upućuje na institucionaliziranu umjetničku kulturu.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P21.3;24;24;LIU-12-010;LIU-17;Slikovni znak tehničkih istraživanja tumači prema prikazu svemirskih aktivnosti.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P21.4;24;24;LIU-12-010;LIU-17;Zasebni tehnički motiv prepoznaje prema funkcionalno oblikovanom predmetu.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P22.1;25;25;LIU-11-005;LIU-14;Skulpturalni ili reljefni ukras povezuje s gornjom zakrivljenom plohom prostora.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P22.2;25;25;LIU-11-005;LIU-14;U prikazu pronalazi položaj skulpturalne sastavnice na završnom prostoru crkvene građevine.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P22.3;25;25;LIU-11-005;LIU-14;Skulpturalni prizor povezuje s polukružnim portalnim poljem iznad otvora.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P22.4;25;25;LIU-11-005;LIU-14;Figuralni ukras smješta na najvišu zonu antičkog hramskog pročelja.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P23.1;26;26;LIU-10-003;LIU-08;Draperiju, obrise i držanje figura veže uz kasnosrednjovjekovnu stilsku konvenciju.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P23.2;26;26;LIU-10-003;LIU-08;Plošne figure i shematizirani prostorni raspored povezuje s ranijom srednjovjekovnom konvencijom.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P23.3;26;26;LIU-10-003;LIU-08;Naglašenu dramatiku prostora i djelovanje svjetla povezuje s baroknim oblikovanjem.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P23.4;26;26;LIU-10-003;LIU-08;Sklad proporcija i uravnoteženu organizaciju prizora smješta u zrelu fazu renesansne slike.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P24.1;27;27;LIU-12-002;LIU-16;Nekoliko vremenski odvojenih etapa prepoznaje u jednom slikovnom prostoru.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P24.2;27;27;LIU-12-002;LIU-16;U sažetom prikazu izdvaja mali broj motiva dovoljan za prepoznavanje šire priče.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P24.3;27;27;LIU-12-002;LIU-16;Značenje pripisuje zajedničkom djelovanju simboličnih likova ili predmeta u jednoj sceni.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P24.4;27;27;LIU-12-002;LIU-16;Vizualni opis prizora povezuje s neposrednim prenošenjem pisanog predloška.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P25.1;28;28;LIU-11-008;LIU-13;Iz mreže urbanoga tlocrta razabire pravilne pravokutne blokove.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P25.2;28;28;LIU-11-008;LIU-13;Iz smjerova ulica izvodi središte u kojemu se sastaje više zrakasto položenih komunikacija.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P25.3;28;28;LIU-11-008;LIU-13;U mreži prepoznaje nejednako usmjerene ulice i neujednačene gradske blokove.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P25.4;28;28;LIU-11-008;LIU-13;Na prikazu prepoznaje ulice čija trasa slijedi vijugavu prostornu liniju.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P26.1;29;29;LIU-10-006;LIU-05;Rad čita kao dokumentiranje misaonog procesa u okolnostima koje izgledaju poput dokolice.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P26.2;29;29;LIU-13-009;LIU-26;U radu povezuje tekst i sliku s pitanjem položaja umjetnika u društvu.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P26.3;29;29;LIU-13-007;LIU-20;U kratkom tekstualnom radu prepoznaje reakciju na javni pritisak ili napad.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno
+LIU-2022-I-K1-P26.4;29;29;LIU-13-009;LIU-26;Značenje rada tumači prema citiranju povijesne avangarde i političkih motiva.;ca6835bfb96657eeb1205b8ca56b4e3da60897d6b7e79dd8592b78d43621174c;1;Potvrđeno

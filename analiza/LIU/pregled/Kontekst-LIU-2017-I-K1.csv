@@ -2,7 +2,7 @@ ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica klju�
 LIU-2017-I-K1-P1;4;4;LIU-10-001;LIU-01;Oblikovanje likova u lučno omeđenom prikazu.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P2;5;5;LIU-10-001;LIU-05;Razlikovanje ploha koje pripadaju izduženoj skulpturi.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P3;6;6;LIU-11-002;LIU-10;Konstrukcijsko načelo opere u Sydneyju.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
-LIU-2017-I-K1-P4;6;6;LIU-10-008;LIU-25;Identifikacija slike s ležećim aktom.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
+LIU-2017-I-K1-P4;6;6;LIU-10-008;LIU-25;Djelomično. Identifikacija slike s ležećim aktom. Čestica provjerava povijesni identifikacijski podatak, pa njezina primjenjivost ovisi o katalogom imenovanim primjerima.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P5;7;7;LIU-10-001;LIU-05;Oblikovno obilježje skulpture u kamenu.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P6;8;8;LIU-11-008;LIU-13;Prepoznavanje organizacije blokova u urbanističkom prikazu.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P7;9;9;LIU-10-003;LIU-08;Stilski utjecaj na portret.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
@@ -11,9 +11,9 @@ LIU-2017-I-K1-P9;11;11;LIU-11-002;LIU-10;Oblikovanje stubišta u prikazanom inte
 LIU-2017-I-K1-P10;12;12;LIU-10-006;LIU-05;Prepoznavanje umjetničkog oblika zasnovanog na materijalu i svjetlu.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P11;13;13;LIU-10-001;LIU-05;Kompozicijsko obilježje para sjedećih figura.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P12;14;14;LIU-11-002;LIU-10;Prepoznavanje arhitektonskog elementa na vanjštini crkve.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
-LIU-2017-I-K1-P13;15;15;LIU-10-008;LIU-25;Atribucija slike s brojnim figurama.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
+LIU-2017-I-K1-P13;15;15;LIU-10-008;LIU-25;Djelomično. Atribucija slike s brojnim figurama. Čestica provjerava povijesni identifikacijski podatak, pa njezina primjenjivost ovisi o katalogom imenovanim primjerima.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P14;16;16;LIU-10-001;LIU-01;Djelomično. Krupnoća prikaza figure u filmskom kadru. Filmska klasifikacija služi kao povijesna dopuna katalogu iz likovne umjetnosti.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
-LIU-2017-I-K1-P15;17;17;LIU-11-012;LIU-25;Identifikacija države prema otočnom gradu.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
+LIU-2017-I-K1-P15;17;17;LIU-11-012;LIU-25;Djelomično. Identifikacija države prema otočnom gradu. Čestica provjerava povijesni identifikacijski podatak, pa njezina primjenjivost ovisi o katalogom imenovanim primjerima.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P16;18;18;LIU-10-001;LIU-01;Prepoznavanje likovnog pojma na oslikanom svodu.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P17;20;20;LIU-11-002;LIU-10;Čitanje četiriju sastavnica tlocrta antičkoga kazališta.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
 LIU-2017-I-K1-P18;21;21;LIU-11-008;LIU-13;Stilsko razvrstavanje urbanih cjelina prema njihovoj strukturi.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;1;Potvrđeno
@@ -28,13 +28,13 @@ LIU-2017-I-K1-P23.4;26;27;LIU-10-001;LIU-01;Vizualno stvaranje volumena figuraln
 LIU-2017-I-K1-P24.1;28;28;LIU-10-006;LIU-05;Izdvajanje projekcije unutar prostornog umjetničkog rada.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
 LIU-2017-I-K1-P24.2;28;29;LIU-10-006;LIU-05;Smještanje rada s projekcijom u povijest pravaca.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
 LIU-2017-I-K1-P24.3;28;29;LIU-10-006;LIU-05;Prepoznavanje postupka u radu s projekcijom.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
-LIU-2017-I-K1-P24.4;28;29;LIU-10-008;LIU-25;Atribucija rada s prostornom projekcijom.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
+LIU-2017-I-K1-P24.4;28;29;LIU-10-008;LIU-25;Djelomično. Atribucija rada s prostornom projekcijom. Čestica provjerava povijesni identifikacijski podatak, pa njezina primjenjivost ovisi o katalogom imenovanim primjerima.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
 LIU-2017-I-K1-P25.1;30;30;LIU-11-008;LIU-13;Lociranje malog Nikeina hrama na planu sklopa.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
-LIU-2017-I-K1-P25.2;30;31;LIU-11-012;LIU-25;Lokacija prikazanoga antičkog sklopa.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
+LIU-2017-I-K1-P25.2;30;31;LIU-11-012;LIU-25;Djelomično. Lokacija prikazanoga antičkog sklopa. Čestica provjerava povijesni identifikacijski podatak, pa njezina primjenjivost ovisi o katalogom imenovanim primjerima.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
 LIU-2017-I-K1-P25.3;30;31;LIU-11-002;LIU-10;Tip hrama utvrđen prema tlocrtu najveće građevine.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
-LIU-2017-I-K1-P25.4;30;31;LIU-11-012;LIU-25;Vremensko određenje glavnine antičkoga sklopa.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
+LIU-2017-I-K1-P25.4;30;31;LIU-11-012;LIU-25;Djelomično. Vremensko određenje glavnine antičkoga sklopa. Čestica provjerava povijesni identifikacijski podatak, pa njezina primjenjivost ovisi o katalogom imenovanim primjerima.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;2;Potvrđeno
 LIU-2017-I-K1-P26.1;32;32;LIU-10-001;LIU-01;Razlikovanje prvoga prostornog pojasa na plakatu.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
-LIU-2017-I-K1-P26.2;32;33;LIU-10-008;LIU-25;Vremensko određenje plakata.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
+LIU-2017-I-K1-P26.2;32;33;LIU-10-008;LIU-25;Djelomično. Vremensko određenje plakata. Čestica provjerava povijesni identifikacijski podatak, pa njezina primjenjivost ovisi o katalogom imenovanim primjerima.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
 LIU-2017-I-K1-P26.3;32;33;LIU-10-001;LIU-01;Formalna značajka plakata s plesnim prizorom.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
 LIU-2017-I-K1-P26.4;32;33;LIU-10-002;LIU-03;Grafička tehnika izrade plakata.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
 LIU-2017-I-K1-P27.1;34;34;LIU-10-001;LIU-05;Kompozicijska os skulpture s detalja oltara.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
@@ -44,9 +44,9 @@ LIU-2017-I-K1-P27.4;34;35;LIU-10-002;LIU-03;Materijal prikazanoga oltarnog kipa.
 LIU-2017-I-K1-P28.1;36;36;LIU-11-002;LIU-10;Nalaženje etaže s jonskim polustupovima.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
 LIU-2017-I-K1-P28.2;36;37;LIU-11-002;LIU-10;Tlocrt prema prikazu antičke višekatne građevine.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
 LIU-2017-I-K1-P28.3;36;37;LIU-10-001;LIU-05;Ritam elemenata po etažama vanjštine.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
-LIU-2017-I-K1-P28.4;36;37;LIU-11-002;LIU-10;Namjena prikazane antičke građevine.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
+LIU-2017-I-K1-P28.4;36;37;LIU-11-002|LIU-D14-004;LIU-10;Namjena prikazane antičke građevine.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;3;Potvrđeno
 LIU-2017-I-K1-P29.1;38;38;LIU-10-001;LIU-01;Vertikalna simetrala fotografskog formata.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;4;Potvrđeno
-LIU-2017-I-K1-P29.2;38;39;LIU-10-008;LIU-25;Atribucija ulične fotografije.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;4;Potvrđeno
+LIU-2017-I-K1-P29.2;38;39;LIU-10-008;LIU-25;Djelomično. Atribucija ulične fotografije. Čestica provjerava povijesni identifikacijski podatak, pa njezina primjenjivost ovisi o katalogom imenovanim primjerima.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;4;Potvrđeno
 LIU-2017-I-K1-P29.3;38;39;LIU-10-001;LIU-04;Vrsta prizora na fotografiji.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;4;Potvrđeno
 LIU-2017-I-K1-P29.4;38;39;LIU-10-001;LIU-01;Vrednovanje tvrdnje o formalnom oblikovanju fotografije.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;4;Potvrđeno
 LIU-2017-I-K1-P30.1;40;40;LIU-11-002;LIU-10;Ucrtavanje obrisa lunete na cijelom portalu.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;4;Potvrđeno
@@ -60,4 +60,4 @@ LIU-2017-I-K1-P31.4;42;43;LIU-11-002;LIU-10;Razlikovanje obilježja unutrašnjos
 LIU-2017-I-K1-P32.1;44;44;LIU-10-001;LIU-01;Smjer pogleda promatrača prema pločniku.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;5;Potvrđeno
 LIU-2017-I-K1-P32.2;44;45;LIU-10-003;LIU-08;Likovni pravac prepoznatljiv u gradskoj slici.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;5;Potvrđeno
 LIU-2017-I-K1-P32.3;44;45;LIU-10-001;LIU-01;Način oblikovanja prostora u gradskom prizoru.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;5;Potvrđeno
-LIU-2017-I-K1-P32.4;44;45;LIU-10-008;LIU-25;Naslov slike s gradskim prizorom.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;5;Potvrđeno
+LIU-2017-I-K1-P32.4;44;45;LIU-10-008;LIU-25;Djelomično. Naslov slike s gradskim prizorom. Čestica provjerava povijesni identifikacijski podatak, pa njezina primjenjivost ovisi o katalogom imenovanim primjerima.;91dab6f5daa655b6a999a9490bf153702ce0fe7eeede1dea8ab5321449b38eab;5;Potvrđeno
