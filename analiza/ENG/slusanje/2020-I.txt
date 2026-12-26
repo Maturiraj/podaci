@@ -1,0 +1,45 @@
+A 2 2 183 12 Prati što govornik cijeni u obliku knjige i razlikuj to od vrste priče koju takva knjiga može prepričati.
+A 2 33 213 12 Poveži opis omiljenih knjiga s vrstom fikcije. Duljina i vrijeme čitanja dodatne su okolnosti.
+A 2 74 254 12 Razlikuj popis svega što govornica čita od oblika koji na kraju izdvaja kao najdraži.
+A 2 111 291 14 Poveži govornikov interes za stvarne povijesne okolnosti s vrstom romana koji navodi kao primjer.
+A 2 147 327 12 Razlikuj stručnu lektiru koju govornik čita na poslu od čitanja kojim se opušta kod kuće.
+A 4 3 34 13 Odvoji primjedbu o snalaženju na izložbi od komentara o broju izložaka i posjećenosti.
+A 4 60 95 13 Razlikuj stvarni razlog odlaska s posla od pretpostavke sugovornika i planova za budućnost.
+A 4 125 164 14 Razlikuj stanje nakon povratka i brige tijekom uspona od doživljaja kada je stigao na vrh.
+A 4 200 239 13 Razlikuj što sugovornici nagađaju o trošenju dobitka od prijedloga koji muškarac iznosi za sebe.
+A 4 273 308 13 Odvoji glavnu namjeru putovanja od dogovora o smještaju i mogućega susreta s prijateljima.
+A 4 337 376 13 Usporedi uvjet koji svi kandidati ispunjavaju, različite dojmove s razgovora i kriterij koji na kraju prevagne.
+A 4 411 446 14 Prati oko kojih se osobina sugovornici razilaze i nađi opis kolege koji oboje prihvaćaju.
+A 4 476 510 14 Procijeni važnost studentskog posla iz onoga što Tom očekuje nakon studija i usporedi to s drugim koristima.
+A 6 1 164 13 Razlikuj potpunu zabranu uporabe uređaja od pravila koja je dopuštaju u određeno doba dana.
+A 6 41 204 13 Poveži jutarnje sate nastave s dodatnim poslijepodnevnim terminom i provjeri je li obvezan.
+A 6 70 233 13 Usporedi koje obroke kampovi uključuju i razlikuj ponudu obroka od mogućnosti kupnje hrane.
+A 6 91 254 13 Razlikuj kamp koji se nalazi neposredno na plaži od kampa udaljenog nekoliko minuta hoda.
+A 6 116 279 13 Prati ispravke pretpostavki o mjestu škole plivanja do kraja te razmjene.
+A 6 140 303 14 Usporedi vrste i trajanje večernjih sadržaja te pripazi na završnu reakciju sugovornika.
+A 8 8 177 13 Odvoji što je Dina htjela postići prvim porukama od naknadnog širenja njihove publike.
+A 8 35 204 12 Poveži primjer pisanja o običnoj temi s osobinom koju Dina pripisuje uspješnim blogerima.
+A 8 61 230 13 Razlikuj osobinu koju Dina izdvaja od osobina koje pripisuje putnicima općenito.
+A 8 89 258 13 Odvoji sadašnji izvor sredstava od očekivane zarade i pregovora o budućem poslu.
+A 8 108 277 14 Zaključi što Dini nedostaje iz završne želje. Prije toga opisuje kako se prilagodila drugim promjenama na putu.
+A 8 138 307 13 Razlikuj savjet o načinu pisanja od savjeta o izboru mjesta i skupljanju iskustva.
+B 2 3 76 5 Iz opisa trajanja i završetka sastanka izdvoji glavnu obavijest.
+B 2 15 88 5 Prati kakva je odluka donesena o potrebi za sastankom i kako ona utječe na petak.
+B 2 28 101 5 Poveži navedeni datum, sat i mjesto s namjerom poruke u cjelini.
+B 2 42 115 5 Razluči obavijest o novom terminu od podatka o tome što je promjenu izazvalo.
+B 2 56 129 5 Usporedi što je u dogovoru za sljedeći sastanak promijenjeno i što ostaje kao prije.
+B 4 2 38 7 Razlikuj koliko dugo Amy nisu vidjeli od dviju procjena kada se održao koncert.
+B 4 70 105 7 ?Izravno provjeri slovkanje prezimena. Radni prijepis različito zapisuje izgovoreno ime i slijed slova.
+B 4 134 173 8 Poveži tko pokriva troškove i kako je organiziran dnevni raspored. Odvoji to od osobnih planova tijekom putovanja.
+B 4 208 247 8 Razlikuj što je Lucy prethodnog dana radila i kako se osjećala ujutro od razloga koji naglašava na kraju razgovora.
+B 4 283 316 7 Razlikuj sat polaska vlaka, potreban dolazak na kolodvor i očev prijedlog vremena za prijevoz.
+B 6 10 120 8 Poveži Loganove sadašnje obveze prema sponzorima s njegovim opisom surfanja kao dječje aktivnosti.
+B 6 30 140 7 Razdvoji školovanje i korisnu praktičnu vještinu od iskustva kojem pripisuje najvažnije životne pouke.
+B 6 49 159 7 Usporedi kako opisuje tri postignuća i prepoznaj koje danas smatra najvećim.
+B 6 69 179 7 Razlikuj prijašnjeg uzora i bliske ljude od osobe koju sada najviše cijeni.
+B 6 87 197 7 Razlikuj plan koji očekuje ostvariti od obiteljskih želja i napomene o financijama.
+B 8 1 111 7 ?Datume odlaska i povratka odvoji od dana nastave. Provjeri razliku u nazivu odredišta jer snimka posjet parku smješta na posljednji dan.
+B 8 15 125 7 Razdvoji katove s javnim prostorima, sobama nastavnika i sobama učenika.
+B 8 33 143 7 Razlikuj pogled iz učeničkih soba od panorame hotela i pogleda iz zajedničkih prostorija.
+B 8 56 166 7 Poredaj što će učiniti u autobusu, odmah nakon dolaska i malo poslije.
+B 8 79 189 7 Razlikuj troškove uključene u paket od onoga što učenici trebaju zasebno unajmiti.

@@ -17,14 +17,42 @@ def source(h):
 @cache
 def pages(h):
     with fitz.open(source(h)) as doc:
-        return [' '.join(p.get_text().split()) for p in doc]
+        return [' '.join(p.get_text().replace(chr(7), ' ').split()) for p in doc]
 
 @cache
 def duration(h):
     return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',source(h)]))
 
-# Ručno provjerene skenirane stranice prvog roka. OCR pogrešno čita dio oznaka.
+# Ručno provjerene skenirane stranice ključeva. OCR pogrešno čita dio oznaka.
 SCANS = {
+    'ENG-A-2014-I': ('D-S019', '6b5a690d3536e8a98af9a8ea3cd8a360ae7756d79c153cf454a9456eb35a6105', 25),
+    'ENG-B-2014-I': ('D-S019', '1ca63eb158f1327b305853f52e1dc9e0acda8f5aa835c8dd73a3aa6324e0e24b', 20),
+    'ENG-A-2014-II': ('D-S020', '45d421cca7dba72d8c3c39eedea49263694c377d4a134551513e296e2b395606', 25),
+    'ENG-B-2014-II': ('D-S020', '36471d240484280bda6804e88ee865cddd3740007cdbdfec549b41f2e627878c', 20),
+    'ENG-A-2015-I': ('D-S030', '035a07597ae0bce22b6e57753b7b4fec2bddd22d0247dba19859aafaabd76efc', 25),
+    'ENG-B-2015-I': ('D-S027', '11d3ec7e71a55f2550cb9f0dc365f9863bad4a5b32b1206146dca70043f579f9', 20),
+    'ENG-A-2015-II': ('D-S027', '44ca9e9a7b8cfa41660933abb32d361ed1f28f3b11a0c43ed57fc5431b88210a', 25),
+    'ENG-B-2015-II': ('D-S029', '1af962cbefe3f5b15e1494f8baca094478818b27aee866e20b5bb83fbae810a3', 20),
+    'ENG-A-2016-I': ('D-S033', '7eb0d0b8e6748a67e02ce0b5cd133eb7af9f277c1a4820c5cc2757438e4a2338', 25),
+    'ENG-B-2016-I': ('D-S032', '900c9e603d532b6501e8f8897981b0dc8e0c3675145ba22b7428daca9710faed', 20),
+    'ENG-A-2016-II': ('D-S032', '6da0b8483b9f0b2342ca0cb8eee098e0a2abb2cfcb7c43365fb8facef2c41662', 25),
+    'ENG-B-2016-II': ('D-S031', '8c7cc0952459c19701543534291fe0c304d45b112ce2cae99fe18bbaefb89c51', 20),
+    'ENG-A-2017-I': ('D-S037', 'ec8fb30c9a465fa5acd921eae3634db0d902863dbf8b6b1673a1fe1f32a00a29', 25),
+    'ENG-B-2017-I': ('D-S038', 'a50012b6eae8244abc79a75cba8fc0f12f68dbbe37bc9e961c177564a5b01e03', 20),
+    'ENG-A-2017-II': ('D-S036', '749ffad37ebf5cbc299763eb46862086df3bcd87bc1224c012af91ad73026500', 25),
+    'ENG-B-2017-II': ('D-S036', '4cc266fbc2fc0785d9a58536b2321452690ba072d6d9597a8d4f6f0106da0716', 20),
+    'ENG-A-2018-I': ('D-S040', '9c4f21205cafa4bcdb16773910725926d09252553b5a9a9127e522c8aef47275', 25),
+    'ENG-B-2018-I': ('D-S041', 'acbb5433313c47224a1cd6459699f4552be6cdf385a52aedd1efea6c05b7eb5e', 20),
+    'ENG-A-2018-II': ('D-S041', '13bb1284e4b8356eca8a7b384f73643148467db28f37aabcd956dea86878ffbe', 25),
+    'ENG-B-2018-II': ('D-S039', '958818c0f3ebd07a31ef5b9005b7856c6e773574d5699c9a935ea362c948cdf4', 20),
+    'ENG-A-2019-I': ('D-S045', '099e274903baf007cadff6c6f2f2ca2cb206e05eec9385e2e6f3fe4fc4618cc4', 25),
+    'ENG-B-2019-I': ('D-S044', '89851f1a3e562abfdb3a88a9ec2aded9da1fad0d3504966ec39b9e198897f738', 20),
+    'ENG-A-2019-II': ('D-S044', '908c42bbf193c0cabcb456d6d606662aead5842606afd53a6ff70244f3ff856c', 25),
+    'ENG-B-2019-II': ('D-S043', '9d87803e6af832e339fc47c783c4735bd3a3888f5853524e8133bda81cbba77c', 20),
+    'ENG-A-2020-I': ('D-S047', '2086d3998b8c44fdf87c66258454c9c913945b2a02d27fe1791bc5c8e7c4db06', 25),
+    'ENG-B-2020-I': ('D-S045', '03ac22a6966e74a67297876d9f10b634662bb5cdf862a708ba803dfb03a778df', 20),
+    'ENG-A-2020-II': ('D-S048', 'a32e658c40dedf7df27a0e6fe78781ac2480f5e8cda6aac812714a6a034b46a0', 25),
+    'ENG-B-2020-II': ('D-S049', 'f5013f0aa4ee93d137368ab8ef1bc6f6bcac9195c1ff793b3c6a8dc093d3663e', 20),
     'ENG-A-2021-I': ('D-S039', 'c8887f9dde90b2eeb7204d144dba3260c2cf6198946b9667802b4988efd71a48', 25),
     'ENG-B-2021-I': ('D-S050', 'd946f65e429232f2ff64eada3fe00130edd4962bdf217f8fde3f2c699f1cab35', 20),
 }
@@ -38,7 +66,8 @@ def key_location(exam, book, key, n):
     if exam in SCANS:
         variant, expected, last = SCANS[exam]
         assert len(sheets) == 1 and key == expected and 1 <= n <= last, exam
-        assert f'ENG {exam[4]} IK-2 {variant}' in cover, exam
+        booklet = 3 if year in (2014, 2015, 2016) and exam[4] == "A" else 2
+        assert f"ENG {exam[4]} IK-{booklet} {variant}" in cover, exam
         return 1
     assert school in sheets[0], exam
     if year == 2021:

@@ -1,0 +1,45 @@
+A 2 2 152 12 Izdvojiti što govornik nije mogao pratiti u životu dobrostojećih vršnjaka i kako je to utjecalo na druženje.
+A 2 29 180 13 Odvojiti prepreke u pristupu prostorima i kretanju od naknadnog učenja kako se postaviti prema vršnjacima.
+A 2 56 206 14 Iz usporedbe vlastitog izgleda s oglasima zaključiti što je uzrokovalo osjećaj neprikladnosti.
+A 2 85 236 12 Razlikovati obiteljsku pozadinu i običaje od teškoće uklapanja u konkretno školsko okruženje.
+A 2 119 270 14 Iz posljedica čestih selidbi izdvojiti koji mu je oblik povezanosti s vršnjacima nedostajao.
+A 4 2 32 13 Odvojiti ponovljeni razlog prigovora od dojma koji ponašanje ostavlja na prijatelje i od tuđe pretpostavke o nepristojnosti.
+A 4 60 96 14 Razlikovati iznenadnu obvezu od složenosti posla i vremena potrebnog da se izvještaj dovrši.
+A 4 128 163 14 Povezati osjećaj osobne koristi s opisom korisnog rada, uz razlikovanje plaće i teškoća u odnosu s nadređenom.
+A 4 191 221 12 Iz razgovora o starenju, troškovima i životu u javnosti izdvojiti temu koja povezuje sve primjere.
+A 4 249 279 14 Iz opisa budućega natječaja izvesti zašto je prihvatio sadašnji posao, neovisno o plaći i putovanjima.
+A 4 307 341 13 Razlučiti što se govori o hotelu, što o izgledu restorana, a što o temperaturi mora.
+A 4 373 407 13 Odvojiti obilježje priče od smijeha tijekom večernjeg izlaska i usporedbe s titlovima stranih filmova.
+A 4 437 467 14 Odvojiti podudarnost ispitnih pitanja i pročitanih djela od nastavničine procjene pripreme i govornikove šale o talentu.
+A 6 6 164 14 Zaključiti o podrijetlu gosta prema usporedbi njegove kuhinje i kuhinje domaćina.
+A 6 34 192 13 Razlikovati prehrambeno ograničenje i njegove posljedice za jelovnik od običnih sklonosti drugim jelima.
+A 6 70 228 14 Pratiti vremensku razliku između starih fotografija i gosta čiji boravak tek završava.
+A 6 93 251 14 Povezati skori početak nastave s mogućnošću da gost uporabi fotografije u radu s učenicima.
+A 6 106 264 13 Odvojiti sadašnje bavljenje sportom od ranijeg igranja prije ozljede i od gledanja utakmice.
+A 6 129 286 14 Iz razgovora o tome čiju bi partnericu pozvali zaključiti komu domaćini još žele pronaći partnericu.
+A 8 5 168 13 Razlikovati opis životnih prilika u susjedstvu od obiteljskih okolnosti drugih mladih iz iste četvrti.
+A 8 31 195 13 Izdvojiti tko je oblikovao njegovu predodžbu o glazbeniku prije početka sviranja i kasnije popularnosti benda.
+A 8 52 216 14 Odvojiti mogućnost napuštanja škole od loših ocjena i namjere traženja posla koju je govornik iznio drugima.
+A 8 76 240 14 Iz želje da pomogne drugima, osjećaja bespomoćnosti i reakcije na nepravdu izvesti njegovo tadašnje raspoloženje.
+A 8 106 270 13 Pratiti tko je prvi pokrenuo javni nastup i razlikovati ga od osobe koja je poslije ponudila ugovor.
+A 8 126 290 14 Usporediti zahvalnost s nelagodom koju govornik osjeća zbog razlike između života koji vodi i teme svojih pjesama.
+B 2 2 69 5 Prepoznati što govornik očekuje od prijatelja nakon njegova preseljenja.
+B 2 13 79 5 Razlikovati prethodni razgovor od sadašnje zabrane.
+B 2 26 91 5 Prepoznati svrhu poticaja na djelovanje umjesto daljnjeg prigovaranja.
+B 2 37 103 5 Iz poslovnih teškoća i nade u poboljšanje zaključiti koju odluku govornik pokušava spriječiti.
+B 2 52 118 5 Povezati prethodnu izjavu trećoj osobi s molbom upućenom primatelju poruke.
+B 4 2 44 8 Izračunati preostalu udaljenost i zadržati odgovarajuću jedinicu. Razlikovati je od pretvorbe u kilometre i procjene vremena vožnje.
+B 4 79 121 7 ?Prvi i drugi ASR izdvajaju isti niz. Izravno provjeriti redoslijed izgovorenih slova i broja.
+B 4 159 193 7 Razlikovati početak predavanja od trenutačnog vremena i dogovora koji je vrijedio prethodnoga dana.
+B 4 223 259 7 Razlikovati razmotrene načine putovanja od onoga oko kojega se sugovornici na kraju dogovore.
+B 4 290 321 7 Razlikovati prvotni dogovor, novo mjesto susreta i mogućnost kratkog odlaska na piće.
+B 6 0 107 7 Izdvojiti vrstu knjiga koju je jedva čekala čitati, uz razlikovanje knjiga koje navodi kao opću i obiteljsku preporuku.
+B 6 29 136 7 Razlikovati zadržavanje prvih priča za sebe od kasnijeg pisanja za školske novine.
+B 6 48 154 7 Odvojiti temu novoga djela od tema ranijih knjiga i sadržaja koji bi mogla obraditi.
+B 6 69 176 7 Razlikovati pozitivan savjet o vlastitom pisanju od postupaka koje savjetuje izbjegavati.
+B 6 87 193 7 Složiti planirane obveze vremenskim redom, uz razlikovanje sljedećeg nastupa i kasnije turneje.
+B 8 1 112 7 Razlikovati vrijeme dolaska u grad od polaska autobusa i zakazanoga ulaska.
+B 8 18 130 7 Razlikovati popust na vodič od drugoga popusta i besplatnog materijala.
+B 8 41 153 7 Odvojiti prvu postaju nakon akvarija od kasnijega obilaska znamenitosti i odlaska na plažu.
+B 8 58 170 7 Odvojiti stvarnu preporuku učenicima od prijedloga koje govornik navodi za turiste.
+B 8 86 198 7 Razlikovati obvezu koja određuje polazak od koristi koju raniji odlazak može donijeti nastavniku i skupini.

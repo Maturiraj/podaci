@@ -1,0 +1,45 @@
+A 2 0 143 13 Razlučiti neposredan povod nabave psa od davne želje za društvom.
+A 2 28 171 13 Razlikovati izvornu namjeru vlasnika od naknadno otkrivene koristi druženja.
+A 2 54 197 14 Prepoznati što je roditelj želio postići i tko na kraju preuzima obveze.
+A 2 85 228 12 Povezati izbor pasa i njihove potrebe s razlogom udomljavanja.
+A 2 111 254 13 Razlikovati početni poslovni plan od kasnijih dobrobiti za djecu.
+A 4 2 37 14 Razlikovati opis raspoloženja mladića od procjene njegova odnosa prema drugima.
+A 4 75 102 14 Iz konteksta razgovora zaključiti što je govornik htio pokazati društvu prije izleta.
+A 4 127 155 13 Razlučiti opis nastavnikova truda od pripreme učenika i interesa za gradivo.
+A 4 181 216 11 Povezati razgovor o odjeći i hrani sa širim razlogom nezadovoljstva.
+A 4 249 277 13 Razlikovati izrečenu kritiku romana od njezine posljedice za čitanje.
+A 4 307 339 14 ?Provjeriti raspored glasova i ironiju u muškarčevu osvrtu na životopis kandidata.
+A 4 370 401 12 Razlučiti dojam o odmoru od pretpostavki o trošku i naporu putovanja.
+A 4 429 457 13 Odvojiti stvarni postupak dovršavanja zadaće od onoga što bi bilo potrebno bez njega.
+A 6 16 175 14 Povezati očekivanu profesionalnu razinu polaznika sa zahtjevnošću tečaja.
+A 6 99 258 13 Razlikovati osobu koja predaje od poznatog imena povezanog sa školom.
+A 6 91 250 13 Razlikovati pribor koji se donosi od opreme koja se kupuje na odredištu.
+A 6 74 233 13 Razlučiti organizirani obilazak od planova za slobodno poslijepodne.
+A 6 112 271 14 Razlikovati opis ozračja tečaja od doslovne informacije o smještaju.
+A 6 32 191 14 Usporediti raspoloživo slobodno vrijeme u programima i zaključiti koji je najintenzivniji.
+A 8 12 170 13 Razlikovati pokušaj podučavanja od prvog usvojenog instrumenta i kasnije formalne poduke.
+A 8 31 189 13 Razlučiti mjesto prve izvedbe pred publikom od nastupa za koji se skupina pripremala.
+A 8 55 213 14 Razlikovati sadašnje osjećaje na pozornici od nesigurnosti u ranijem razdoblju.
+A 8 86 244 12 Utvrditi sadašnji pristup žanrovima prema usporedbi s ranijim glazbenim stavovima.
+A 8 109 267 12 Razlučiti glavni razlog muziciranja od dodatne koristi koju donosi uspjeh.
+A 8 133 291 13 Razlikovati završenu turneju, sljedeći nastup i povratak u studio prema vremenskim oznakama.
+B 2 0 61 6 Iz najave dolaska po stvari zaključiti što govornik namjerava učiniti.
+B 2 11 72 6 Prepoznati što se očekuje od primatelja poruke prije povratka kući.
+B 2 20 81 8 Iz liječnikove zabrane i čekanja izvesti neizrečenu molbu.
+B 2 30 91 6 Razlikovati vrijeme odlaska od vremena polijetanja pri tumačenju savjeta.
+B 2 42 103 6 Prepoznati kakvu reakciju sugovornika govornik želi izbjeći nakon odabira boja.
+B 4 1 29 7 ?Izravno provjeriti slovkanje prezimena u razgovoru s osobom na recepciji.
+B 4 57 98 7 Razlikovati cijenu odabrane suknje nakon popusta od polaznog iznosa i cijena drugih modela.
+B 4 134 167 7 Pratiti promjenu dogovora o susretu i odvojiti je od termina filma.
+B 4 198 236 8 Zaključiti o osobini prema načinu na koji prijateljica opisuje odnos prema drugima.
+B 4 271 308 7 Odvojiti konačan razlog odustajanja od ranijih prigovora pri izboru obuće.
+B 6 0 105 7 Razlikovati trajanje profesionalnog rada od dobi pri prvim iskustvima.
+B 6 23 128 7 Utvrditi na koji je način govornik stekao vještinu i što nije mogao financirati.
+B 6 40 145 7 Razlikovati osobu koja je pomogla na početku karijere od naknadne podrške.
+B 6 59 164 7 Prepoznati izraz koji među prednostima posla izdvaja omiljenu aktivnost.
+B 6 78 183 7 Razlikovati uloge triju umjetnika u životopisu sugovornika.
+B 8 1 101 7 Povezati godinu s početkom boravka u kući i odvojiti je od godine gradnje.
+B 8 21 121 7 Razlikovati što učenici moraju ponijeti od materijala koji će dobiti.
+B 8 39 139 7 Pratiti raspored obilazaka nakon zamjene skupina učenika.
+B 8 60 160 7 Odvojiti okupljanje pred školom od ulaska u prijevoz i početka obilaska.
+B 8 75 175 7 Razlikovati način dolaska do obližnje znamenitosti od prijevoza na drugim dionicama.

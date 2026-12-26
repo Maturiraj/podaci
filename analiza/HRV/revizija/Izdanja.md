@@ -141,3 +141,18 @@ Brojevi se odnose na čestice prema konačnom poglavlju pitanja. [Katalog 2026./
 [Pregled 48 iznimaka](Iznimke-H12-H16.csv) izdvaja 34 zadatka u kojima se veza s autorom ili područjem može održati, ali pitanje traži dodatno djelo ili biografski podatak. Razvrstani su prema potrebnom predznanju i predloženoj uporabi. Primjerice, poznavanje drugih drama glembajevskog ciklusa ne treba učiniti preduvjetom za čitanje Gospode Glembajevih. Za 13 otvorenih čestica vrijedi [provjera zimskog roka](../pregled/Provjera-2010.md). Posebno je označen slučaj 2012-IA-39 s više opravdanih čitanja. [Alat za obnovu](../../../alati/hrv_lektire_iznimke.py) provjerava da sve oznake odgovaraju aktivnim vezama. Ne mijenja izvorne odluke ni zbroj potvrđenih veza.
 
 [Obje GitHub provjere za H12–H15 na c67185d](https://github.com/Maturiraj/skripte/actions/runs/51933748675) prošle su nakon ispravka broja stranice.
+
+## Zajednička lokalna provjera do #39 i ispravak H31
+
+Osnova je app 8872ca3 sa zasebno sastavljenim modulima ispiti #8 d3d7c6f i skripte na f4535a4. U lokalni indeks skripti ušli su #27 1e45c91, #32 417ad69, #33 7409a3e, #34 6ed22a2, #35 2daa9a2, #36 a935140, #37 dab3138, #38 c67185d i #39 63ae43f. [Provjera sastava](../../../alati/provjeri_sastav_39.py) uspoređuje stablo i svih 69 izmijenjenih datoteka. Za Vjezbe.jsx i njegov test uspoređuje i zbroj dodanih i uklonjenih redaka kroz više PR-ova. Argument je put do radne kopije s tim indeksom. Riječ je o lokalnom pokusu bez promjene zaključanih modula u aplikaciji.
+
+Prošlo je 2865 testova iz 173 datoteke uz šest odgođenih testova. Prošla je provjera izolacije i odsutnosti ključeva u javnim paketima ispita. U Chromiumu na 375 i 1280 px prošle su sljedeće provjere.
+
+- [206 poveznica](../../../alati/hrv_poveznice.cjs) otvara odgovarajuće pitanje i ogledni odgovor. Povratak kroz povijest vraća nacrt pojedinog zadatka.
+- [53 upute](../../../alati/hrv_upute.cjs) uz provjeru osvježavanja u H12 i H32, [šest primjena](../../../alati/hrv_primjena.cjs) i [deset vježbi obrazlaganja](../../../alati/hrv_dokaz.cjs).
+- [H12–H15](../../../alati/hrv_lektire.cjs) i [H16](../../../alati/hrv_glembajevi.cjs), uključujući analizator i citatnik.
+- [Razine Matematike](../../../alati/mat_razine.cjs) i [12 poglavlja Sociologije](../../../alati/soc_preglednik.cjs), uključujući provjeru obaju fontova, kartica, napretka i povratka na pojmovnik.
+
+Pregledom konzole pronađena je pogreška u HRV-D13-019 koju sam odabir zadatka ne otkriva. Polazište članka već je sadržavalo podatke tablice pa su uz zasebnu tablicu ponovljena oba mjeseca i zaglavlje. [PR #40](https://github.com/Maturiraj/skripte/pull/40) a411602 uklanja drugu kopiju bez promjene ID-a i teksta zadatka. [Izvoz](../../../alati/hrv_tablica.py) može se provjeriti zastavicom `--provjeri` uz put do JSON-a iz #40 ili dodatno `--upute` za sastav s #39. Povijesni izvozi ostaju ponovljivi.
+
+Nakon ispravka [provjera tablice](../../../alati/hrv_tablica.cjs) na obje širine potvrđuje sva tri retka, svaku ćeliju i izostanak upozorenja o jednakim ključevima. U kombiniranom testu vježbi prošlo je svih 13 provjera. Ukupni rezultat od 2865 odnosi se na sastav prije tog ispravka.

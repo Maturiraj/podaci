@@ -1,0 +1,45 @@
+A 2 1 164 14 Razlikovati što govornik cijeni u prvom poslu od potreba koje su ga potaknule na prelazak u oglašavanje.
+A 2 36 199 13 Razlučiti želju za istraživanjem korisnim drugima od obiteljske tradicije, ugleda i plaće.
+A 2 63 226 13 Odvojiti osobni razlog od opće predodžbe o tome kako fotografi žive i rade.
+A 2 100 263 13 Izdvojiti što je govornik želio ostvariti sportskim talentom i razlikovati to od kasnije stečenih koristi.
+A 2 131 294 14 Iz načina na koji je planirao samostalno organizirati posao i uporabu broda izvesti njegov početni motiv.
+A 4 1 33 14 Odvojiti obvezu nošenja kravate i izgled od toga zbog čijeg je odabira kupljen upravo taj primjerak.
+A 4 64 96 14 Razlikovati dojam koji odjećom namjerno stvara od onoga što priznaje o svom ponašanju pri prvom susretu.
+A 4 127 159 14 Odvojiti reakciju promatrača od straha naslikanih likova i prepoznatljivosti motiva na slici.
+A 4 190 223 12 Iz slijeda od prihoda preko stanovanja do uličnog prosvjeda izdvojiti pitanje na koje se razgovor na kraju vraća.
+A 4 255 287 13 Razlikovati obrazac ponašanja zbog kojega je veza prekinuta od vijesti o drugoj vezi nakon prekida.
+A 4 318 348 14 Razlikovati reakciju na stvarni poziv od zamišljene reakcije na poziv druge osobe i oklijevanja u odluci.
+A 4 378 415 14 Odvojiti osjećaj zbog vlastitog uspjeha od razočaranja okolnošću koja mu priječi upis.
+A 4 452 490 14 Zaključiti o iskustvu prema tome kako ga govornica naknadno opisuje, uz razlikovanje ponašanja i namjere druge osobe.
+A 6 50 201 14 Razlikovati izrazitu osjetljivost na kritiku i brzo ljutito reagiranje od dominantnosti i povremenog izljeva bijesa drugih sustanara.
+A 6 60 211 13 Povezati vještinu s konkretnim primjerima kućnih popravaka, uz razlikovanje pohađanja tehničkog tečaja.
+A 6 24 175 13 Razlučiti tko završava studij, tko je na stručnom osposobljavanju i tko radi sa studentima.
+A 6 80 231 14 ?Usporediti zborsko pjevanje jednog sustanara i sviranje drugog u sastavu. Ključ pod glazbenikom očekuje jedno uže tumačenje.
+A 6 126 277 13 Razlikovati čije kuhanje sugovornik hvali od toga tko mnogo jede ili priprema samo jednostavna jela.
+A 6 37 188 13 Izdvojiti ustaljeni način ustajanja i razlikovati ga od povremenog kašnjenja te kasnih povrataka kući.
+A 8 4 171 13 Razlikovati zašto je napustio grad od posla koji je naknadno preuzeo i djelatnosti za koju se poslije specijalizirao.
+A 8 27 194 13 Odvojiti osobu koja mu je pokazala postupak izrade od osobe koja vodi radionicu i savjetnika za poslovanje.
+A 8 53 220 13 Povezati prijelomni poslovni događaj s nastankom ugovora, uz razlikovanje mjesta kušanja i ranijih promidžbenih pokušaja.
+A 8 82 249 13 Razlikovati sadašnje kupce od nekadašnjega isključivog ugovora i ranije izravne prodaje.
+A 8 107 274 13 Usporediti osobni doživljaj uspjeha s financijskim stanjem i teškoćama koje pripadaju ranijem razdoblju.
+A 8 135 302 13 Razlikovati ponovljiv postupak proizvodnje od metafore o umjetnosti i napomene o sklonosti takvom životu.
+B 2 1 64 5 Prepoznati namjeru prijedloga zajedničkog odlaska u kino.
+B 2 10 73 5 Razlikovati govornikovu spriječenost od poruke da primatelj ipak uživa u planiranom izlasku.
+B 2 23 86 5 Utvrditi što govornik želi postići napomenom o mogućim neprilikama u klubu.
+B 2 34 97 5 Odvojiti opis prošloga druženja od poziva na novo druženje i prepoznati namjeru zahvale.
+B 2 47 110 5 Prepoznati izraz nevjerice prema prijateljičinoj odluci i razlikovati ga od neutralne obavijesti.
+B 4 1 38 7 ?Izravno provjeriti izgovorena slova prezimena. Zvučno slični ponuđeni zapisi razlikuju se tek u nekoliko slova.
+B 4 74 107 7 Razlikovati dio izvedbe koji pohvaljuje od očekivanja o glazbi i dojma o publici.
+B 4 139 165 7 Pratiti dogovor do kraja i odvojiti vrijeme leta i prvotnu procjenu od konačnog vremena susreta.
+B 4 191 224 7 Razlikovati osobnu sklonost od bratova omiljenog jela i od jela koje je voljela ranije.
+B 4 256 284 7 Pratiti slijed problema prije polaska. Odvojiti neuspješnu potragu za predmetom od poteškoće koja je već bila riješena i od kasnog poziva prijevozu.
+B 6 9 107 7 Razlikovati što ju je potaknulo na upis od opće koristi vježbanja i ranije preporuke.
+B 6 22 120 7 Među dopuštenim mogućnostima obuće prepoznati koju primjenjuje sama govornica.
+B 6 36 134 8 Iz ranijeg rasporeda i naknadno dodanog termina izračunati sadašnju učestalost.
+B 6 57 155 8 Iz promjene nakon početka glazbe zaključiti kako se osjećala na prvom satu. Razlikovati to od kasnijega uživanja.
+B 6 77 176 7 Razlikovati stvarnu lokaciju dvorane od mjesta na kojem bi je željela.
+B 8 1 87 7 Razlikovati trajanje vožnje s vodičem od ukupnog boravka i vremena za samostalno razgledavanje.
+B 8 17 103 7 ?Razlikovati posjet prije vođene ture i prvu postaju na samoj turi. Pitanje riječima ne ograničuje redoslijed izričito na vožnju.
+B 8 30 116 7 Odvojiti zadatak tijekom posjeta od mogućih dodatnih bilježaka i školske obveze nakon izleta.
+B 8 43 129 7 Razlikovati sigurnosni zahtjev od savjeta o obući i upute o tempu kretanja.
+B 8 59 145 7 Odvojiti izričitu zabranu od pravila s iznimkom i očekivanja o dolasku na vrijeme.

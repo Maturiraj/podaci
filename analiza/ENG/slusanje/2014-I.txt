@@ -1,0 +1,45 @@
+A 2 2 150 14 Usporedi učenje u školi s učenjem na poslu. Zaključi što je govorniku omogućilo napredak.
+A 2 29 177 12 Poveži opis ljudi koje djeca biraju za uzore s načinom na koji govornik kaže da je učio od oca.
+A 2 59 207 12 Razlikuj pristup informacijama od onoga što govornik izdvaja kao nužno za ovladavanje vještinom.
+A 2 89 237 12 Usporedi školski odnos prema pogreškama s postupkom kojim govornik dolazi do uspješnog rezultata.
+A 2 118 266 12 Odvoji čega se govornik rado sjeća iz škole od prednosti koju prema njemu imaju današnja djeca.
+A 4 1 38 13 Prati s kojeg se putovanja Lydia upravo vratila. Razlikuj ga od ranijeg odlaska u drugu zemlju i budućega putovanja.
+A 4 75 104 14 Odvoji gdje je Jamie prvi put primijetio djevojku, gdje mu se pridružila i kamo su poslije otišli.
+A 4 131 166 14 Razlikuj prvo Scarlettino objašnjenje od toga kako poslije opisuje Dextera i vlastitu želju za izlaskom.
+A 4 197 227 11 Prepoznaj temu koja pokreće usporedbu na početku razgovora. Prati kako se na nju nadovezuju fakultet i težina ispita.
+A 4 260 289 14 Odvoji ranije želje za odlaskom i roditeljske komentare od konkretne prilike koja vodi do odluke.
+A 4 317 348 13 Razlikuj podrijetlo izvornika od izvora prijevoda koji Louise upravo čita i buduće kupnje vlastitoga primjerka.
+A 4 380 408 14 Odvoji tko u sadašnjosti radi kolač od osobe koje se govornik prisjeća. Odnos s Pam izvedi iz njegove želje za budućnost.
+A 4 434 459 13 Razdvoji neizvjesnost prije otvaranja testa od osjećaja koji se pojavio nakon što je Gayle vidjela pitanja.
+A 6 1 153 13 Usporedi primjedbe o glasnoći glazbe, posjetiteljima i načinu govora. Prati na koga se odnosi pritužba o kasnim satima.
+A 6 44 196 14 Zaključi tko najviše misli na druge prema navikama u zajedničkim prostorijama i odnosu prema gostima.
+A 6 130 282 13 Odvoji osobu koja često boravi izvan zgrade od susjeda kojega rijetko viđaju premda je u svojoj sobi.
+A 6 120 272 13 Pronađi kako jedna osoba reagira na primjedbu o neredu u kuhinji, uza sav dobar dojam o njezinu ponašanju.
+A 6 115 267 14 Iz izjava obaju govornika zaključi s kime se lako slažu. Razlikuj opći odnos od pojedinačne zamjerke.
+A 6 91 243 13 Razlikuj izravnu usporedbu trajanja boravka od dojma da se drugi susjed ponaša kao da je tek stigao.
+A 8 1 152 13 Odvoji što je dovelo do igranja u klubu od snova koje je Nobby čuo od prijatelja s igrališta.
+A 8 21 172 13 Razlikuj osobno sjećanje koje mu je još neugodno od primjera koji se mogu dogoditi svakom igraču.
+A 8 52 203 13 Razlikuj sukob koji je potaknuo odlazak od prilika i pogodnosti što su nastale poslije prelaska.
+A 8 73 224 14 Zaključi iz završne izjave koji ga ishod najviše brine i zašto. Usporedi ga s ozljedama i gubitkom forme.
+A 8 98 249 13 Razlikuj novu ulogu koju želi preuzeti od mogućnosti povlačenja i želje da još neko vrijeme igra.
+A 8 117 268 12 Izdvoji završni savjet o donošenju odluke. Poveži ga s opisom toga koliko dugo karijera traje i koliko je zahtjevna.
+B 2 2 66 5 Prepoznaj glavnu namjeru poruke i odvoji je od prijedloga za sljedeći susret.
+B 2 15 79 5 Razluči govornikov sud o tuđem postupku od mogućega stava drugih ljudi.
+B 2 27 91 5 Odvoji pozdrav i reakciju na primljene novosti od razloga zbog kojega se govornik ne može odmah javiti.
+B 2 40 104 5 Razlikuj objašnjenje zašto je osoba nazvala od konkretnog prijedloga koji iznosi na kraju.
+B 2 52 116 5 Poveži reakciju na zahvalu s onim što govornik želi poručiti osobi kojoj je pomogao.
+B 4 1 28 7 Odvoji Jimov vlastiti razlog za vježbanje od razloga koje mu pripisuje prijatelj.
+B 4 54 83 7 ?Izravno provjeri slovkanje prezimena. Prati redoslijed izgovorenih slova i provjeri koji je samoglasnik recepcionarka zatražila da potvrdi.
+B 4 112 141 7 Razlikuj početnu ideju o zabavi, mjesto koje je dogovoreno i napomenu o tome odakle će donijeti hranu.
+B 4 170 197 7 Odvoji što se stvarno dogodilo od razloga koje sugovornik pretpostavlja i kašnjenja koje je Serena pokušala izbjeći.
+B 4 225 258 8 Zaključi kakav je razgovor na spoju ostavio dojam na Ericu. Razlikuj njezinu procjenu od objašnjenja prijateljice.
+B 6 1 102 8 Razlikuj jednake uvjete rada od načina na koji Sunita opisuje koliko su joj pojedini zadaci zahtjevni.
+B 6 18 119 7 Odvoji što je Sunita željela kao dijete od bratove želje i vlastitog kasnijeg interesa za letenje.
+B 6 32 133 7 Razlikuj prvi posao od posla koji je priželjkivala tijekom školovanja i uloge koju je preuzela poslije.
+B 6 54 155 7 Razlikuj ukupan broj dana, najdulju završenu misiju i planiranu dulju misiju. Prati glagolsko vrijeme u pitanju.
+B 6 75 176 7 Usporedi poteškoće koje navodi i uoči koju izričito smatra najgorom.
+B 8 4 97 7 Odvoji tretman koji skupina dobiva u sklopu programa od onih koje se mogu dodatno platiti.
+B 8 27 120 7 Usporedi ukupno radno vrijeme bazena s terminom koji je rezerviran za drugu skupinu.
+B 8 42 135 7 Razlikuj preporuku za ogrtače i ručnike od ponuđenih mogućnosti najma i kupnje.
+B 8 55 148 7 Odvoji ono što će skupina dobiti u sklopu programa od jela koja se nude kao zamjena.
+B 8 74 167 7 Utvrdi koji je polazak prema centru i od njega odvoji vrijeme dolaska do autobusa te podatke o povratku.

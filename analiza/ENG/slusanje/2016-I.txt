@@ -1,0 +1,45 @@
+A 2 2 156 14 Odvoji česta putovanja zbog posla i uobičajen obiteljski odmor od onoga što bi govornik osobno najradije radio.
+A 2 36 190 12 Razlikuj primjere aktivnosti i mjesta od onoga što je govorniku važno bez obzira na odredište.
+A 2 69 223 14 Poveži izbor putovanja za samce s onime čemu se govornik najviše nada na odmoru.
+A 2 100 254 12 Usporedi što će govornik dugo pamtiti s onime u čemu uživa samo prvih dan ili dva.
+A 2 128 282 12 Utvrdi što govornik želi ponijeti s odmora u prenesenom smislu. Navodi više primjera iz prethodnih godina.
+A 4 2 29 14 Razlikuj prijateljičino inzistiranje, slobodan termin i Daisyin osjećaj odgovornosti prema prijateljici.
+A 4 57 87 13 Odvoji kako je James počeo svirati instrument od konkretnog razloga zbog kojeg se prebacio na gitaru.
+A 4 114 143 14 Razlikuj kako se Isabella sada osjeća od načina na koji se planira ponašati ako izbije svađa.
+A 4 173 205 14 Poveži razdoblje radnje i ulogu stvarnih zbivanja s vrstom pripovijesti. Pripazi na spomen autorovih iskustava.
+A 4 235 261 14 Odvoji što je Lucy isprobavala u trgovinama od onoga o čemu je razmišljala i što je ponijela od kuće.
+A 4 287 316 11 Utvrdi koja tema obuhvaća i putovanje i ostanak kod kuće, dok se stres spominje kao okolnost svakodnevice.
+A 4 344 373 14 Odvoji reakciju roditelja na primitak na fakultet od njihove reakcije na odgodu studija i Charlotteina komentara.
+A 4 399 427 14 Razlikuj Samuelovu natjecateljsku narav od dojma koji njegova šutnja ostavlja na Georgea.
+A 6 12 178 13 Usporedi cijene sva tri hotela. Odvoji iznos od omjera cijene i kvalitete.
+A 6 32 198 13 Razlikuj sadržaje u samom hotelu od planinarenja i drugih aktivnosti dostupnih u okolici.
+A 6 55 221 13 Usporedi opise osoblja i veličine hotela s konkretnim opisom ugođaja koji gosti ondje mogu očekivati.
+A 6 78 244 13 Razlikuj tehničku opremljenost pojedinih hotela od podatka o tome kada su izgrađeni.
+A 6 106 272 13 Odvoji vidik iz hotela od lijepog okoliša i pogleda koji se otvara nakon vožnje žičarom.
+A 6 127 293 13 Razlikuj raznolikost jelovnika i domaću kuhinju od razloga zbog kojega gosti dolaze baš zbog hrane.
+A 8 5 183 13 Utvrdi čime se Joe bavi u početnom prizoru. Razlikuj njegov posao od klijenta i od prirode slučaja.
+A 8 23 201 14 Razlikuj što Joe želi postići u poslu od procjene je li već ostvario te ciljeve.
+A 8 55 233 13 Prati za koga Amanda istražuje slučaj i razlikuj njezino zanimanje od uloge drugih u istrazi.
+A 8 81 259 14 Zaključi što Joe osjeća prema Amandi iz odluke koju donosi kada se opasnost približi.
+A 8 114 292 14 Razlikuj karakterizaciju dvoje likova od karakterizacije događaja u koje su uvučeni.
+A 8 135 313 14 Odvoji zašto je glumac izabran od kritičareve ocjene njegove izvedbe.
+B 2 2 60 5 Poveži otkazivanje večernjeg izlaska i objašnjenje kako će pošiljatelj provesti večer.
+B 2 12 70 5 Razlikuj mogućnost kasnog završetka od ponude koju pošiljatelj daje za slučaj da se to dogodi.
+B 2 23 81 5 Utvrdi glavnu poruku iz odgovora na molbu u vezi s pisanjem eseja.
+B 2 36 94 5 Razlikuj tko će obaviti kupnju od razloga za takvu raspodjelu zadataka.
+B 2 44 102 5 Razluči upozorenje o mogućem kašnjenju od najave ponovnoga poziva.
+B 4 3 35 7 Odvoji glavni razlog putovanja u Italiju od planova za razgledavanje i komentara o poslu sugovornika.
+B 4 66 95 8 Zaključi mjesto razgovora iz vrste zahtjeva i upute kamo se podnosi prigovor. Ostala su mjesta dio ženine priče.
+B 4 125 154 7 Razlikuj opći opis četvrti od posljednje upute o položaju banke prema objektima s druge strane ulice.
+B 4 181 213 8 Poveži želju za novom aktivnošću s uvjetom da nema dodatnog troška i s dogovorom o tome što će ponijeti.
+B 4 244 272 7 ?Izravno provjeri slovkanje prezimena. Obrati pozornost na početno slovo i na slovo koje recepcionarka posebno provjerava.
+B 6 12 119 7 Usporedi uobičajeno dobro vrijeme za posjet i termin školskih praznika sa stvarnim mjesecom putovanja.
+B 6 27 134 8 ?Odvoji skupine posjetitelja i njihove cijene. Provjeri dobnu granicu u snimci jer je prijepis može protumačiti kao iznos.
+B 6 40 147 7 Prati koje je životinje Sheila željela vidjeti, koje su ugledali putem, a koje tek poslije.
+B 6 60 167 7 Razlikuj problem koji je prekinuo snimanje od vremenskih uvjeta i smetnji koje su isticali drugi sudionici.
+B 6 83 190 7 Usporedi što je dojmilo druge putnike s vrhunskom ocjenom koju Sheila izriče na kraju.
+B 8 10 96 7 Odvoji duljinu planiranoga hodanja od ukupnog vremena provedenog u parku.
+B 8 21 107 7 Razlikuj što učenici dobivaju na mjestu dolaska od predmeta koji trebaju ponijeti za nošenje tih stvari.
+B 8 32 118 7 Razlikuj dostupnu aktivnost nakon hodanja od one koja je zabranjena i one za koju nema vremena.
+B 8 48 134 7 Razluči troškove koje pokriva škola od pojedinačnog troška koji učenici sami podmiruju.
+B 8 63 149 7 Razlikuj vrijeme zatvaranja parka i polaska autobusa od vremena kada učenici trebaju doći do autobusa.

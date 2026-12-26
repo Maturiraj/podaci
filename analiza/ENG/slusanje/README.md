@@ -1,6 +1,6 @@
 # Engleski · orijentacijska vremena slušanja
 
-[Vremena](Vremena.csv) za oba roka od 2021. do 2026. obuhvaćaju 300 čestica na višoj i 240 na osnovnoj razini. Sve su prijedlozi za preslušavanje. **Nijedna nije pribrojena potvrđenim vezama.** Za te knjižice nisu pronađeni službeni prijepisi. [Službeni prijepisi](../pregled/Slusanje.md) vode se zasebno.
+[Vremena](Vremena.csv) za oba roka od 2014. do 2026. obuhvaćaju 650 čestica na višoj i 520 na osnovnoj razini. Sve su prijedlozi za preslušavanje. **Nijedna nije pribrojena potvrđenim vezama.** Za te knjižice nisu pronađeni službeni prijepisi. [Službeni prijepisi](../pregled/Slusanje.md) vode se zasebno.
 
 Sekunde se mjere unutar pojedine numerirane datoteke. Prvi prolaz i ponavljanje približni su početci konteksta za slušanje, a ne granice za rezanje audiozapisa. Na drugom zadatku svaka se situacija odmah ponavlja. U ostalima se vraća cijeli niz ili razgovor. Prijepis može netočno prepoznati negaciju, ime, brojku ili granicu govornika. Prijedlog ishoda temelji se na radnom prijepisu, knjižici i usporedbi s ključem. Neovisno treba provjeriti zvuk, redoslijed i jasnoću.
 
@@ -40,7 +40,7 @@ Za oba roka 2021. oznaka inačice povezuje naslovnicu knjižice s pripadajućim 
 
 ## Obnova
 
-Iz korijena podaci pokrenuti `python alati/eng_vremena.py`. Skripta provjerava otiske 96 snimki, 24 knjižice i 24 ključa, trajanje, oznake u PDF-u, sastavnice i valjanost oznaka ishoda. Svaki ulaz, uključujući [2024-I.txt](2024-I.txt) i [2024-II.txt](2024-II.txt), sadrži razinu, broj datoteke, dva vremena, završni broj ishoda i razlog za provjeru. Upitnik označuje dvojbu. Vrijedi za ovdje pregledani format knjižica i ključeva.
+Iz korijena podaci pokrenuti `python alati/eng_vremena.py`. Skripta provjerava otiske 208 snimki, 52 knjižice i 52 ključa, trajanje, oznake u PDF-u, sastavnice i valjanost oznaka ishoda. Svaki ulaz, uključujući [2024-I.txt](2024-I.txt) i [2024-II.txt](2024-II.txt), sadrži razinu, broj datoteke, dva vremena, završni broj ishoda i razlog za provjeru. Upitnik označuje dvojbu. Vrijedi za ovdje pregledani format knjižica i ključeva.
 
 Za lokalnu pripremu radnog prijepisa upotrijebljeni su FFmpeg, faster-whisper 1.2.1, CTranslate2 4.9.5 i Systran/faster-whisper-base.en s provjerom otiska težina. Primjer naredbe je `python alati/eng_lokalni_govor.py /put/do/modela ENG-A-2024-I ENG-B-2024-I --dijelovi 2 4 6 8`. Predmemorija je u lokalnoj arhivi izvornika. Ne učitavati snimke, ključeve ili prijepise u javni repozitorij.
 
@@ -51,4 +51,28 @@ Nakon stvaranja tablice vremena pokrenuti `OPENBLAS_NUM_THREADS=1 python alati/e
 Za 2023. prošlo je 89 od 90 parova. Ostaje viša razina prvog roka, čestica 22. Za 2024. prošlo je 87 od 90 parova. Za višu razinu prvog roka (9 i 13) te osnovnu razinu drugog roka (13) ostaviti ručnu provjeru zbog slabije korelacije. Iznimke u zvuku i sadržajne dvojbe iz tablice vremena vode se odvojeno.
 
 
-Za 2025. prošlo je 89 od 90 parova, za 2026. svih 90. Na prvom roku 2025. za A16 korelacija je 0,588 u standardnom prozoru od 12 sekundi. Kraći prozor daje bolji rezultat, ali za usporedivost zadržana je prva mjera. Ukupno je 535 od 540 podudaranja zvuka i 35 posebno označenih sadržajnih dvojbi. Sve čestice ostaju za preslušavanje.
+Za 2025. prošlo je 89 od 90 parova, za 2026. svih 90. Na prvom roku 2025. za A16 korelacija je 0,588 u standardnom prozoru od 12 sekundi. Kraći prozor daje bolji rezultat, ali za usporedivost zadržana je prva mjera. Za 2014.–2020. prošlo je 629 od 630 parova. A7 na drugom roku 2015. ima korelaciju 0,632 i zahtijeva izravnu provjeru. Ukupno je 1164 od 1170 podudaranja zvuka i 60 posebno označenih sadržajnih dvojbi. Sve čestice ostaju za preslušavanje.
+
+## Stariji ključevi i preslušavanje
+
+Za 2014.–2020. identitet ključa provjerava se otiskom iz istoga paketa i serijom na knjižici. Za 2014. ključevi navode inačicu 1 ili 2, a 2015. oznake serija imaju različite oblike. Za 2014.–2016. viša razina ima oznaku IK-3, osnovna IK-2. Za 2017.–2020. obje imaju IK-2. Jednostranični ključevi uključuju skenirane tablice i tekst s neujednačenim razmacima. Program provjerava identitet dokumenta i položaj čestice. Nije pouzdano određivati odgovore samo prema ugrađenom OCR-u.
+
+| Godina | Prvi rok s dvojbama | Drugi rok s dvojbama |
+|---|---|---|
+| 2014. | [B7](2014-I.txt) | [A17, B6, B17](2014-II.txt) |
+| 2015. | [B6](2015-I.txt) | [A11, B6](2015-II.txt) |
+| 2016. | [B10, B12](2016-I.txt) | [B10, B16](2016-II.txt) |
+| 2017. | [B6](2017-I.txt) | [B6, B7, B10](2017-II.txt) |
+| 2018. | [B8, B15](2018-I.txt) | [A17, A19, B6, B9](2018-II.txt) |
+| 2019. | [Bez posebne oznake](2019-I.txt) | [B6](2019-II.txt) |
+| 2020. | [B7, B16](2020-I.txt) | [B7](2020-II.txt) |
+
+Za B16 prvog roka 2020. treba razlikovati trajanje cijeloga izleta od vremena provedenog u samom parku. Za B10 drugog roka 2017. provjeriti uključuje li krajnji rok i granični trenutak. Vremena uz povezivanje u trećem zadatku mogu biti izvan redoslijeda jer se na isti dio razgovora odnosi više tvrdnji.
+
+## Preostali rokovi 2010.–2013.
+
+Od 495 čestica [službeni prijepisi](../pregled/Slusanje.md) pokrivaju 90. Od njih je 87 potvrđeno, a tri su otvorene. Ostalih 405 još nema prosudbu. [Raspored](../../../rokovi-obradeni/Raspored-snimki.csv) za prvi rok 2012. dopušta obradu numeriranih dijelova na obje razine. Za slušanje upotrijebiti drugi list za odgovore. Preostalih 20 knjižica iz razdoblja 2010.–2013. ima cjelovite snimke pa treba uvesti vremena od početka datoteke.
+
+- Za prvi rok 2011. uz slušanje upotrijebiti svibanjske listove. U travanjskom paketu su čitanje i pisanje.
+- Za drugi i zimski rok 2012. provjeriti drugu stranicu popunjenog lista. Za drugi rok 2013. provjeriti prvu stranicu na višoj i drugu na osnovnoj razini. Položaj lista nije potvrda odgovora.
+- Za ENG-A-2013-I-L25 primijeniti [odluku NCVVO-a o priznavanju boda svima](../../../rokovi-obradeni/Odluke-bodovanje.csv) zbog tiskarske pogreške.

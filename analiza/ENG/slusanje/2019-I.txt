@@ -1,0 +1,45 @@
+A 2 0 159 12 Razlučiti promjenu koju govornica smatra glavnom koristi od prethodnog načina putovanja i usputnog komentara o okolišu.
+A 2 31 190 12 Usporediti što govornik smatra prednošću zajedničke vožnje s onim što mu u njoj smeta.
+A 2 67 226 12 Prepoznati što govornica priželjkuje iza pritužbi na presjedanja i trajanje putovanja.
+A 2 93 252 12 Razlikovati što govornika najviše brine na putu od općih pritužbi na promet.
+A 2 127 286 12 Iz primjera koje govornik navodi prepoznati kako koristi svoje vrijeme na putu.
+A 4 0 31 13 Odvojiti glavni razlog za nesklonost letenju od drugih neugodnosti koje govornik spominje.
+A 4 58 84 13 Razlikovati što govornica želi doznati o obitelji od posjeta rodbini i razgledavanja.
+A 4 106 134 13 Prepoznati što sudionici nisu odmah razumjeli o prikupljanju sredstava i razlikovati to od uvjeta ulaska.
+A 4 159 186 12 Razlikovati svrhu poruke od ranijeg upozorenja i popratnog zahtjeva za potvrdom primitka.
+A 4 209 248 12 Prepoznati središnju temu iz objašnjenja o druženju, učenju i starenju.
+A 4 283 311 13 Razlikovati uvjet kojim govornica opisuje traženu nekretninu od poželjnih pojedinosti i onoga što se može promijeniti.
+A 4 335 369 14 Usporediti očekivanje prije selidbe i doživljaj prve večeri pa odrediti kako govornica ocjenjuje selidbu.
+A 4 399 440 13 Razdvojiti preporučeni početni korak u skrbi o zdravlju od lakšega načina ublažavanja simptoma.
+A 6 0 181 13 Usporediti vrstu odredišta do kojih brodovi dolaze i razlikovati udaljena mjesta od poznatih gradova.
+A 6 33 214 13 Razlikovati podatak o pogledu iz kabina od komentara o njihovoj veličini.
+A 6 50 231 13 Razlikovati stalnu dostupnost usluge u kabini od drugih načina posluživanja hrane.
+A 6 83 264 13 Usporediti kada se pića poslužuju besplatno i kada su ograničena na obrok ili se dodatno plaćaju.
+A 6 106 287 13 Razlikovati mogućnost kockanja od drugih zabavnih sadržaja i od izričite zabrane na drugome brodu.
+A 6 143 324 13 Usporediti mogućnost samostalnog obilaska s ponudom lokalnih vodiča i grupnih izleta.
+A 8 0 150 14 Iz okolnosti prvog odlaska u dvoranu zaključiti koji je utjecaj imao prijatelj i razlikovati to od kasnije karijere.
+A 8 19 169 13 Razlikovati prvi savjet za početnike od kupnje opreme i promatranja iskusnijih penjača.
+A 8 46 196 13 Odvojiti postupak kojim se strah postupno smanjuje od opisa sigurnosne opreme i spomena simulacija.
+A 8 84 234 13 Razlikovati govornikov postupak pri strahu od pristupa koji pripisuje drugim penjačima.
+A 8 104 254 13 Razlikovati početnu tjelesnu teškoću od općeg zahtjeva za kondicijom i kasnijeg osjećaja pri penjanju.
+A 8 118 268 13 Razlučiti plan za iduću godinu od ideja koje je govornik odgodio.
+B 2 0 66 5 Prepoznati govornikov stav prema pomaganju iz opisa tuđeg posla i vlastite spremnosti.
+B 2 12 78 5 Odrediti što govornik poručuje iza izraza razumijevanja i spominjanja vlastitih obveza.
+B 2 29 95 5 Razlikovati što govornik predlaže sugovorniku od ocrta ozbiljnosti situacije.
+B 2 38 104 5 Iz iskustva koje govornik pripisuje sugovorniku odrediti kakvu mu poruku upućuje o pomoći.
+B 2 50 116 5 Razlikovati ranije ponude pomoći od govornikova stava o tome što mu je potrebno ovaj put.
+B 4 0 27 7 Usporediti izgovor imena hotela sa slovkanjem i provjeriti na kojim se mjestima ponuđene inačice razlikuju.
+B 4 50 85 7 Razlučiti smještaj o kojem su se prijatelji naposljetku dogovorili od prethodnih prijedloga.
+B 4 114 142 7 Odvojiti svrhu dogovorenog susreta od predstojećeg putovanja i obveza prije susreta.
+B 4 166 190 7 Razlikovati trenutačnu obvezu od moguće posljedice izlaska i usputnog prijedloga prijatelja.
+B 4 210 250 7 Odvojiti preporuku utemeljenu na istraživanju od uvjerenja koja govornik predstavlja kao zablude.
+B 6 0 112 7 Razlikovati okolnosti u kojima je govornica uočila poslovnu priliku od razloga za pokretanje novog posla.
+B 6 35 147 7 Razlikovati što govornica najviše cijeni u poslu od promjene radnog okruženja na koju se morala priviknuti.
+B 6 51 163 7 Razlučiti teškoću koju govornica opisuje od vremenskih uvjeta koje navodi kao podnošljive.
+B 6 67 179 7 Razlikovati savjet prije angažiranja šetača od postupaka oko kojih govornica izražava oprez.
+B 6 90 202 7 Odvojiti razlog povjerenja klijenata od broja godina radnog iskustva i spomena postojećih poslovnih odnosa.
+B 8 0 104 7 Razlikovati trajanje priredbe od mjeseca održavanja i broja izloženih vrtova.
+B 8 16 120 7 Razlučiti promjenu u ponudi od vremena i mjesta održavanja koji se ponavljaju svake godine.
+B 8 30 134 7 Razlikovati što posjetitelji mogu sami učiniti od demonstracija koje prate i aktivnosti u drugoj zoni.
+B 8 51 155 7 Odvojiti temu radionica od drugih vrsta uzgoja koje se spominju radi usporedbe.
+B 8 76 180 7 Razlikovati što se dobiva uz ulaznicu od sadržaja s posebnom prijavom i onoga što je inače besplatno.

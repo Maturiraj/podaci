@@ -12,7 +12,7 @@ U 35 planova izdvojeno je 62.764 zapisa. Uključeni su podzadatci i oznake skupi
 
 [Snimke stranih jezika](rokovi-obradeni/Snimke.csv) · dekodirano 1986 od 1986. Sadržaj snimke treba upariti s pitanjima. [Kandidati za ključeve](rokovi-obradeni/Kandidati-kljuceva.csv) temelje se na nazivu i paketu.
 
-[Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [540 čestica za preslušavanje ENG (2021., 2022., 2023., 2024., 2025., 2026.)](analiza/ENG/slusanje/README.md) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Prema [usporedbi zvuka](analiza/ENG/slusanje/Ponavljanja.csv) podudara se 535 od 540 parova. Sadržajnih dvojbi ima 35. Podudaranje samo po sebi ne potvrđuje ishod. Broj nepotpunih nizova je 1, a broj izdvojenih datoteka drugog predmeta 1.
+[Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [1170 čestica za preslušavanje ENG (2014., 2015., 2016., 2017., 2018., 2019., 2020., 2021., 2022., 2023., 2024., 2025., 2026.)](analiza/ENG/slusanje/README.md) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Prema [usporedbi zvuka](analiza/ENG/slusanje/Ponavljanja.csv) podudara se 1164 od 1170 parova. Sadržajnih dvojbi ima 60. Podudaranje samo po sebi ne potvrđuje ishod. Broj nepotpunih nizova je 1, a broj izdvojenih datoteka drugog predmeta 1.
 
 [Ograničenja prema podzadatcima](rokovi-obradeni/Ogranicenja-skupina.csv) čuvaju polaznu i zbirnu procjenu. Kad je pojedini odgovor otvoren, i cijeli zadatak ostaje otvoren. Djelomične i povijesne veze ne ulaze u pune potvrde.
 
