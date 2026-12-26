@@ -69,3 +69,5 @@ Skript provjerava SHA-256 upotrijebljenog dokumenta i čuva jednu statusnu odluk
 [Dokazi po ishodu](Ishodi-aplikacija.csv) odvajaju testne zadatke od uputa za pisanje. Jedan esej može imati više zahtjeva pa se brojke iz različitih redaka ne zbrajaju. Primjer ID vodi do obrazloženja i stranica u [pojedinačnim prosudbama](Provjerene-veze.csv). Broj nula ne dokazuje da zahtjev nema vježbu u skripti.
 
 Za skenirane ključeve pojedinačne datoteke u [pregledu](../../analiza/HRV/pregled/) imaju prednost pred rezultatima OCR-a. Pri obnovi se provjeravaju identifikator, otisak izvorne datoteke i raspon stranica. To su tehničke kontrole, a prosudba čitljivosti ostaje urednička.
+
+[Odluke NCVVO-a o priznavanju bodova](../../analiza/HRV/pregled/Bodovi.csv) imaju prednost pred oznakama na listu. Za 11 zadataka od 2012. do 2015. dodijeljen je bod svima. U 2014-IIB-72 oznaka na listu čitljiva je, ali je zbog tiskarske pogreške bod priznat svima. U 2015-IA-35 označene su sve kućice jer nije bio ponuđen točan odgovor. Pri uporabi zadataka za današnju vježbu ne određuj jedini točan odgovor iz takva lista.

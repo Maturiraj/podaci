@@ -2,7 +2,7 @@
 import csv
 import json
 from collections import Counter, defaultdict
-from hrv_kontekst import index,root,rows,visual_checks
+from hrv_kontekst import index,root,rows,visual_checks,awards
 
 def route(chapter, code):
     slug=chapter.lower()
@@ -14,6 +14,7 @@ def generate():
     matrix=index(hr+'Radna-matrica.csv')
     keys=index(out+'Provjera-ključeva.csv')
     scans=visual_checks(keys)
+    credit=awards()
     decisions=index(out+'Provjerene-veze.csv')
     lessons=index(hr+'skripta/Matrica.csv')
     app=json.loads((root.parent/'skripte/app/skripte/data/hrv-components/vjezbe2027.json').read_text())
@@ -40,6 +41,8 @@ def generate():
             status='Vizualna provjera skena'
         elif item in scans and edition not in blank:
             status='Vizualna provjera nije potvrdila odgovor'
+        if item in credit:
+            status='Bod svima · '+credit[item]['Razlog']
         if q['Status']=='Izuzeto':
             assert not old and not new
             review='Izuzeto u knjižici'
@@ -64,6 +67,8 @@ def generate():
                     group='writing' if new['Ljestvica pisanja'] else 'missing_scale'
                 elif review in ('Potvrđeno','Ispravak'):
                     group='linked'
+                elif item in credit:
+                    group='credited'
                 elif review.startswith('Otvoreno'):
                     group='open'
                 elif review.startswith('Samo vježba'):
@@ -85,10 +90,10 @@ def generate():
             w.writerows(data)
     write('Aktivne-veze.csv',['ID','Ispit','Tip','Stranica','Pregled','Ključ ili kriterij','Ishod','Poglavlje pitanja','Srodna vježba u PR-u 15'],items)
     write('Stanje-po-ispitu.csv',['Ispit','Pregled','Broj'],[(*k,v) for k,v in sorted(by_exam.items())])
-    groups=['linked','partial','dash','open','writing','missing_scale','pending']
+    groups=['linked','partial','credited','dash','open','writing','missing_scale','pending']
     assert len(totals)==66
     assert all(c['active']==sum(c[g] for g in groups) for c in totals.values())
-    write('Pregled-rokova.csv',['Ispit','Aktivno','Puna veza','Djelomična veza','Crtice','Otvoren ključ','Pisanje s ljestvicom','Pisanje bez ljestvice','Bez prosudbe'],
+    write('Pregled-rokova.csv',['Ispit','Aktivno','Puna veza','Djelomična veza','Bod svima','Crtice','Otvoren ključ','Pisanje s ljestvicom','Pisanje bez ljestvice','Bez prosudbe'],
           [[exam,c['active'],*(c[g] for g in groups)] for exam,c in sorted(totals.items())])
     write('Ishodi-aplikacija.csv',['ID','Zahtjev','Poglavlje vježbe','Ruta PR 15','Puna veza s testnim zadatkom','Primjer ID','Djelomične veze s testom','Upute pisanja s ljestvicom','Primjer pisanja ID','Upute bez ljestvice','NCVVO'],
           [[k,r['Zahtjev'],r['Dopuna'],routes[k],len(evidence[k,'linked']),max(evidence[k,'linked'],default=''),

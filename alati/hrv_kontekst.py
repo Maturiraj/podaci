@@ -9,18 +9,31 @@ def index(path):
     assert len(keyed)==len(data)
     return keyed
 
+def awards():
+    from hashlib import sha256
+    result=index('analiza/HRV/pregled/Bodovi.csv')
+    questions=index('analiza/HRV/Pitanja.csv')
+    for item,row in result.items():
+        sha=row['SHA256']
+        assert row['Paket']==questions[item]['Paket'] and row['NCVVO']==questions[item]['URL paketa'],item
+        assert row['Bod svima']=='1' and row['Stranica']=='1'
+        path=root.parent/'izvori-skripti'/'objekti'/sha[:2]/sha
+        assert sha256(path.read_bytes()).hexdigest()==sha
+    return result
+
 def visual_checks(keys):
     from hashlib import sha256
     import fitz
     pages={}
     scans={}
+    credit=awards()
     blank={r['Ispit'] for r in rows('rokovi-obradeni/HRV/Prazni-obrasci.csv')}
     for file in sorted((root/'analiza/HRV/pregled').glob('Kljucevi-*.csv')):
         prefix=file.stem.removeprefix('Kljucevi-')+'-'
         for q, record in index(file).items():
             k=keys[q]
             assert q.startswith(prefix) and q not in scans and k['Tip'] not in ('Esej','Sažetak'),q
-            assert record['Status'] in ('Potvrđeno','Otvoreno'),q
+            assert record['Status'] in ('Potvrđeno','Otvoreno') or (record['Status']=='Priznato svima' and q in credit),q
             if k['Ispit'] in blank:
                 assert record['Status']=='Otvoreno',q
             sha=k['SHA-256']
@@ -53,6 +66,7 @@ def main():
     result=[]
     scales={(r['Matura'],r['Poglavlje'],r['Razina']):r for r in rows(out+'Ljestvice.csv')}
     scans=visual_checks(keys)
+    credit=awards()
     for record in decisions(root/hr/'pregled'):
         q=record['ID']
         assert q not in seen and record['Obrazloženje']
@@ -89,6 +103,8 @@ def main():
             change='Samo vježba · crtice u ključu'
         if q in scans and scans[q]['Status']=='Otvoreno':
             change='Otvoreno · nepotvrđen ključ'
+        if q in credit:
+            change='Odluka NCVVO-a · bod svima'
         result.append([q,*previous,code,chapter,change,record['Obrazloženje'],'|'.join(lessons[c]['Mjesto'] for c in codes),
                        source['SHA256'],record['Od stranice'],record['Do stranice'],k['SHA-256'],keypage,source['URL paketa'],scale['NCVVO'] if scale else ''])
     for edition in {questions[q]['Ispit'] for q in seen}:

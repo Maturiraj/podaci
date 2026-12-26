@@ -62,7 +62,7 @@ def report():
     exams=list(rows(prefix+'HRV/Pregled-rokova.csv'))
     pending=sum(int(e['Bez prosudbe']) for e in exams)
     assert len(reviewed)+pending==len(counts['HRV'])
-    yield f"Hrvatski · [pregled svih {len(exams)} ispitnih inačica](rokovi-obradeni/HRV/Pregled-rokova.csv) · [dokazi prema zahtjevu](rokovi-obradeni/HRV/Ishodi-aplikacija.csv). Preostalo je {pending} aktivnih zapisa bez pojedinačne prosudbe. Broj uputa za pisanje odnosi se na povezanost s ishodom, bez ocjene učeničkoga teksta.\n"
+    yield f"Hrvatski · [pregled svih {len(exams)} ispitnih inačica](rokovi-obradeni/HRV/Pregled-rokova.csv) · [provjera vježbi u PR-u 15](analiza/HRV/revizija/PR15.md) · [dokazi prema zahtjevu](rokovi-obradeni/HRV/Ishodi-aplikacija.csv). Preostalo je {pending} aktivnih zapisa bez pojedinačne prosudbe. Broj uputa za pisanje odnosi se na povezanost s ishodom, bez ocjene učeničkoga teksta.\n"
     yield f"Hrvatski · [aktivne veze](rokovi-obradeni/HRV/Aktivne-veze.csv) · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za {len(reviewed)} zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija."
     yield '''
 
