@@ -1,0 +1,65 @@
+15-001|D|08:6751|Pitanja o lokalnom podatku vežu se uz obrađena djela. Dodati zadatak s podatkom iz nepoznatoga ulomka.
+15-002|D|28:569;28:13472|Tema, namjena i stav pojavljuju se u pripremi sažetka. Dodati isti trostruki upit na književnom tekstu.
+15-003|D|28:572|Uzrok i posljedica predloženi su kao veze pri sažimanju. Dodati izravno označavanje uzroka i posljedice u književnom ulomku.
+15-004|D|28:569;12:554|Tema se određuje u sažetku i analizi poznatoga djela. Tražiti samostalno određivanje teme novoga ulomka.
+15-005|D|28:551;28:739|U H28 izdvajaju se glavne misli i središnji stav. Dodati izbor između teme i tvrdnje na književnom ulomku.
+15-006|D|08:2590;08:6546|Postoji tumačenje motiva u obrađenim djelima. Dodati samostalni odgovor koji pojedinost povezuje s cjelinom.
+15-007|D|08:1290;22:675|Primjeri značenja riječi obuhvaćaju Kafkin izraz i leksikološki kontekst. Dodati upit koji zaključak veže uz točnu rečenicu.
+15-008|D|17:315;17:624;22:666|Figure i preneseno značenje imaju objašnjenja i primjere. Dodati pitanje o smislu iskaza bez potrebe da se imenuje figura.
+15-009|D|17:624;28:591|Parafraza i preneseno značenje obrađuju se odvojeno. U istom zadatku tražiti tumačenje i parafrazu stiha ili replike.
+15-010|D|20:4662|Pokazne zamjenice objašnjene su kao jezična kategorija. Dodati konkretan antecedent i logičku poveznicu u duljem ulomku.
+15-011|D|12:418;18:2000|Analiza stiha, rime i strofe prikazuje obrasce, uz primjere njihova učinka. Dodati strukturne obrasce u prozi.
+16-001|D|08:1290;08:1418;27:534|Primjeri obrađuju leksički izbor, slobodni neupravni govor i funkciju ulomka. Dodati čitanje novoga ulomka s dokazom.
+16-002|D|11:338;16:858|Pregledi razdoblja postoje. Zasebno uvježbati obrazlaganje razdoblja prema osobinama nepoznatoga ulomka.
+16-003|D|12:1804;18:2000|Modeli vežu metričku formu uz učinak. Zatražiti procjenu kako bi promjena strukture mijenjala značenje.
+17-001|D|28:944;28:572|H28 daje polazne tekstove za sažimanje. Dodati odgovor s točnim podatkom i dokazom u retku.
+17-002|N||U pregledanim mjestima nije potvrđen poseban upit koji iz informacije izvodi postupak ili odluku.
+17-003|D|28:572|Navodi se odnos uzroka i posljedice. Dodati izdvajanje obiju izričitih informacija iz neknjiževnog odlomka.
+17-004|N||Usporedba kao stilska figura je obrađena, ali nije potvrđeno ciljano izdvajanje izravno navedene usporedbe u neknjiževnom tekstu.
+17-005|D|28:13472;28:944|Namjena je sastavnica pisanja sažetka. Dodati izbor namjene i obrazloženje signalom u tekstu.
+17-006|D|28:569|Sažetak nudi određivanje teme. Dodati zasebno pitanje s razlikovanjem teme, teze i namjene.
+17-007|D|28:572|Uzročna veza se spominje pri pripremi sažetka. Dodati primjer u kojem učenik uzrok mora izvesti iz više rečenica.
+17-008|D|28:551;28:739;28:13472|H28 daje strategiju za osnovnu misao, stav i namjenu. Dodati pitanje koje izričito povezuje ideju s namjenom.
+17-009|P|28:589;28:839;28:841|H28 objašnjava i pokazuje parafraziranje kraćeg iskaza. Prenosivo na čitanje neknjiževnog teksta.
+17-010|D|22:675;28:747|Dostupni su kontekstno značenje i signali autorova stava. Dodati prepoznavanje karakteristična izraza u dvama funkcionalnim stilovima.
+17-011|D|20:4662|Teorija pokaznih zamjenica. Dodati antecedent, leksičko ponavljanje ili logički konektor u neknjiževnome tekstu.
+17-012|N||Tablice u skriptama služe prikazu gradiva. Nije potvrđen zadatak s tumačenjem podatka u tablici, grafu ili obrascu.
+17-013|D|28:739;28:747|Navedeni su markeri stava i središnja teza. Dodati primjer s implicitnim stavom i pitanjem o dokazu.
+17-014|N||U pregledanim mjestima nije potvrđen kontrast provjerljive činjenice i vrednosnog suda u istom izvornom tekstu.
+17-015|D|28:739;28:944|Sažimanje traži odabir ideja. Dodati povezivanje stava s konkretnim dokazom, primjerom ili podatkom.
+17-016|D|17:315;28:747|Dostupni su imenovanje stilskih postupaka i signali stava. Dodati pitanje o tome kako postupak ostvaruje namjenu.
+17-017|D|28:944;28:13473|Obrađuje se organizacija vlastitog sažetka. Dodati zaključivanje o učinku redoslijeda izvornika.
+17-018|N||Nije potvrđena vježba procjene je li postupak primjeren ili uvjerljiv s obzirom na publiku i svrhu.
+17-019|N||Nije potvrđena procjena doprinosa strukture namjeni uz usporedbu s mogućim drugim rasporedom.
+17-020|N||Nije potvrđena vježba provjere vjerodostojnosti prema jeziku, izvoru, uzorku ili grafičkom prikazu.
+18-001|P|02:3909;12:652;16:4072|Dostupni su tekstovi, kontekst i izravna pitanja o djelima i autorima. Podudarnost svakog naslova kataloškoga korpusa nije zasebno utvrđena.
+18-002|P|17:315;18:1630|Leksikoni, objašnjenja i primjeri književnoteorijskih pojmova. H18 je samostalna versifikacija.
+18-003|P|11:338;16:858|Obilježja se uspoređuju prema razdobljima i povezuju s djelima.
+18-004|P|11:602;12:418;17:3157|Analiza stiha, rime, anafore i figura izvodi se na navedenim književnim primjerima.
+18-005|P|01:3728;12:631;17:3157|Pitanja razvrstavaju primjere s obzirom na pojam ili poznato djelo. Dokaz nije iscrpna provjera popisa obvezatnog čitanja.
+19-001|P|19:740;20:866|Zastupljena su pravila i primjene na konkretnim primjerima fonologije i morfologije.
+19-002|P|20:4408;19:3628|Kvizovi razvrstavaju jezične primjere, uključujući vrstu riječi i fonemske razlike.
+19-003|P|20:1354;21:708|Razvrstavanje prati oblike uz brojeve i analizu rečeničnih članova. Povezati s aktualnim H21, sadržajno Sintaksa.
+19-004|P|19:740;20:865|Suprotstavljeni jezični primjeri i minimalni parovi omogućuju zaključivanje o jezičnom pravilu.
+19-005|P|25:473;26:794|Dostupna su pravopisna i interpunkcijska pravila s vježbama odstupanja.
+19-006|D|22:526;22:675|Kontekstualni sinonimi i konotacija objašnjeni su primjerima. Dodati proizvodnju ili izbor prikladne riječi u novoj situaciji.
+19-007|P|22:666;22:1001|Objašnjavaju se značenja riječi u primjerima i značenje frazema.
+19-008|P|02:827;23:505;23:2404|Pisma, izvori i razdoblja povezani su od srednjega vijeka do standardizacije.
+20-001|P|28:569;28:13472|Tema je dio načina izdvajanja sadržaja i kriterija radnog prostora.
+20-002|D|28:13472;28:944|Namjena je izričita u uputi za AI. U uputama uz svaki polazni tekst vidljivo dodati pitanje o namjeni.
+20-003|P|28:739;28:747|H28 daje prepoznavanje stava i signalnih izraza.
+20-004|P|28:551;28:569|H28 odvojeno vodi čitanje i identifikaciju osnovnih misli.
+20-005|D|28:572;28:13472|Važne pojedinosti navedene su u kriteriju. U vježbi tražiti odabir primjera koji podupire jednu osnovnu misao.
+20-006|P|28:562;28:569|Razlikuju se podatci za uključivanje i suvišni primjeri i ponavljanja.
+20-007|P|28:589;28:839;28:841|Postoje tehnike i usporedni autorski primjer doslovnoga teksta i parafraze.
+20-008|P|28:615;28:13474;25:473|Završna revizija i kriterij jezične točnosti upućuju na pravopis, gramatiku i leksik.
+20-009|P|28:572;28:13473|Lekcija spominje veze ideja i jasan slijed, a kriterij traži uvod, razradu i zaključak.
+21-001|P|27:450;27:11903;27:11905|Lekcija i autorsko polazno pitanje traže tezu i argumente.
+21-002|P|27:534;27:1161;27:1533|Modeli povezuju tvrdnje, analizu, usporedbu i oprimjerivanje. Za službeni oblik dodati više cjelovitih ogleda s polaznim tekstom.
+21-003|P|27:534;27:11904|Traži se povezivanje ulomka s djelom, uz navedeni prizor. Za vježbu treba pronaći primarni tekst.
+21-004|P|27:729;27:738;27:11906|Esejski modeli povezuju poetiku, izražajna obilježja i književnopovijesni kontekst. Razlikovati temeljnog od dodatnog korpusa.
+21-005|P|27:1666;27:1681|Model trodijelnog teksta i izrazi za povezivanje. Broj riječi po dijelu može biti savjet, a ne kriterij.
+21-006|P|27:1666;27:1533|Razrada je objašnjena kroz organiziranje argumenata i navođenje primjera.
+21-007|P|27:1338;27:1476|Obrađeni su kriterij primjerenog rječnika i primjeri izraza.
+21-008|P|27:1338;27:1347|Uputa traži književnoteorijske i književnopovijesne pojmove i tumačenje figura u ulomku.
+21-009|P|27:332;27:12985;25:473|Istaknuta je jezična točnost i ponuđene su povezane pravopisne provjere. Automatski savjeti ne mogu zamijeniti procjenu cijeloga teksta.

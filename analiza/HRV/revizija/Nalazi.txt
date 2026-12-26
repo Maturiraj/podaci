@@ -1,0 +1,21 @@
+Usklađeno u kodu|27:17;27:6647|Jedinstveno pravilo zadovoljava cilj ≥440, toleranciju 396–439 i nema gornje zabrane; provjereni rubovi.
+Usklađeno u kodu|27:312|U upozorenju se odvajaju cilj i dopušteno odstupanje.
+Usklađeno u kodu|27:418;27:450|Lekcija navodi donju granicu, toleranciju i aktualni postupak za polazno pitanje.
+Usklađeno u kodu|27:6877|Kviz kao točan odgovor traži najmanje 440 riječi i objašnjava toleranciju.
+Usklađeno u kodu|27:7042|Pojmovnik razlikuje zadanu duljinu od dopuštenog odstupanja.
+Usklađeno u kodu|27:12729|Pokazivač iz istog pravila izvodi oznaku ispod praga, toleranciju ili ispunjen cilj.
+Usklađeno u kodu|27:12985;27:13079|Kontrolna stavka označava cilj od najmanje 440 riječi; ne predstavlja službeno bodovanje.
+Usklađeno u kodu|27:13472;27:13549;27:13565|Prompt koristi aktualnu duljinu i pet sastavnica, prikaz množi zbroj s dva i izvan tolerancije skriva zbroj. Poziv vanjskom servisu nije izvršen.
+Usklađeno u kodu|27:6645;27:12330;27:12919|Zadano je 160 min. Obnova zadržava ponuđene kraće vježbe, a trajanje koje više nije ponuđeno vraća na 160 min.
+Usklađeno u kodu|27:287;27:288;27:13565|Navodi se 30 od 110 bodova, pet sastavnica, ponder dva i uvjeti prolaza po dvama dijelovima.
+Djelomično|27:185;27:534;27:837;27:11902;27:12436|Raspravljački je izvan aktualnog formata. Vježbe upućuju na precizne prizore, s polaznim pitanjem i smjernicama. Ulomke učenik traži u djelima ili otvara ogledni zadatak NCVVO-a.
+Djelomično|hrvKatalog.js:6;hrvKatalog.js:24;hrvKatalog.js:26;hrvKatalog.js:44;chapters.js:30;chapters.js:58;16:1404;esejDjela2027.js:34;esejDjela2027.js:59|Središnja navigacija ima svih šest propisanih stavki. Vidljivi metapodatci još zovu Calderóna i Goetheovo djelo ispitnima 2027. i Kafku obvezatnim, bez razdvajanja od godišnjeg eseja. H16 uz Matoša navodi i Moći ću. Tri propisane novele i Šimićeva poezija imaju autorska pitanja u zajedničkom sadržaju, ali H12/H13 nisu njihova poglavlja.
+Usklađeno u kodu|hrvKatalog.js:3;27:1814;28:414|Središnji URL i namjenske poveznice upućuju na katalog 2026./2027. U aktivnim datotekama pregledanog modula nije nađena izravna poveznica HRV-2026.pdf.
+Djelomično|28:183;28:285;28:12227;28:12929|Cilj 200–250, 80 min i dopuštena duljina 180–275 jasno su odvojeni. Pohranjeni mjerač obnavlja staro trajanje ako ga ima, uključujući 3600 s iz prethodne verzije.
+Djelomično|28:285;28:438;28:839;28:599|Uklonjena je izmišljena automatska kazna. Postoje stvarni uvjeti nevrednovanja i usporedni autorski primjer. Popraviti tipfeler podudaranjaa i zamijeniti večernju dostupnost jer polazna rečenica govori o učenju poslije nastave.
+Usklađeno u kodu|28:283;28:362;28:13472|Tri sastavnice po 0–3, ponder dva, najviše 18. Pravopis je dio jezične točnosti.
+Ranija pretpostavka opovrgnuta|18:174;18:372;18:430;18:2000;chapters.js:126;index.js:152|Samostalna Versifikacija postoji na ruti h18, s primjerima, tablicama i združenom analizom stih–strofa–rima. Popraviti naziv u indeksu, a u lekciji odvojiti pjesničku vrstu sonet od strofe.
+Ranija pretpostavka opovrgnuta|23:180;23:505;23:2404;chapters.js:161;index.js:192|Samostalna Povijest hrvatskoga jezika postoji, s vremenskom crtom, pismima, gramatikama i rječnicima. Popraviti naziv u indeksu.
+Ranija pretpostavka opovrgnuta|24:180;24:2078;chapters.js:168;index.js:200|Samostalna Hrvatska narječja postoje i nude prepoznavanje na kratkom tekstu. Popraviti naziv u indeksu.
+Otvoreno|28:944;28:13472|Povezani materijali postoje u Sažetku. Nema registrirane rute h31 ni potvrđene sustavne vježbe o prikazima, procjeni izvora i dokazivanju odgovora u neknjiževnom tekstu.
+Otvoreno|17:315;18:2000;27:534|Povezani materijali postoje u Figurama, Versifikaciji i Eseju. Nema registrirane rute h32 ni potvrđene sustavne obrade nepoznatog književnog ulomka s označenim dokazom i objašnjenjem mogućnosti.

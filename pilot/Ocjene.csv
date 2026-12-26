@@ -1,0 +1,55 @@
+﻿Čestica,Ishod,Poglavlje,Aplikacija · putanja u app/skripte/data/,Tražena radnja,Status
+MAT-A-2026-I-P4,MAT-A-11-009,MAT-A P04,,Modelirati razrjeđivanje očuvanjem količine sastavnice.,Ručni pilot-prijedlog
+MAT-A-2026-I-P10,MAT-A-12-011,MAT-A P06,mat/visa/p06.js,Prepoznati rast funkcije na cijeloj prirodnoj domeni.,Ručni pilot-prijedlog
+MAT-A-2026-I-P30,MAT-A-13-003,MAT-A P13,mat/visa/p13.js,Povezati površinu trokuta i polumjer upisane kružnice.,Ručni pilot-prijedlog
+MAT-A-2026-I-P44,MAT-A-13-010,MAT-A P11,mat/visa/p11.js,Sastaviti geometrijski model upisanog tijela i izračunati tražene veličine.,Ručni pilot-prijedlog
+MAT-B-2026-I-P1,MAT-B-09-001,MAT-B P01,mat/niza/p01.js,Odrediti pripadnost skupu realnih brojeva.,Ručni pilot-prijedlog
+MAT-B-2026-I-P4,MAT-B-09-003,MAT-B P03,mat/niza/p03.js,Preoblikovati izraz s korijenom cijelog reda.,Ručni pilot-prijedlog
+MAT-B-2026-I-P20,MAT-B-10-016,MAT-B N3,mat/niza/p15.js,Modelirati vjerojatnost izvlačenja prema uvjetu iz zadatka.,Ručni pilot-prijedlog
+MAT-B-2026-I-P31.1,MAT-B-10-003,MAT-B P09,mat/niza/p09.js,Rekonstruirati pravilo kvadratne funkcije iz grafa.,Ručni pilot-prijedlog
+ENG-A-2026-I-R19,ENG-A-10-005,ENG-A 17,eng/visa/poglavlje17.js,Umetnuti ponuđenu rečenicu na temelju logičkih i značenjskih veza. Oznaka vrijedi za zahtjev skupine.,Ručni pilot-prijedlog
+ENG-A-2026-I-R25,ENG-A-10-006,ENG-A 12,eng/visa/poglavlje12.js,Odabrati dopunu među opcijama prema gramatičkom i leksičkom kontekstu skupine.,Ručni pilot-prijedlog
+ENG-A-2026-I-R33,ENG-A-10-006,ENG-A 10,eng/visa/poglavlje10.js,Povezati prazninu s ponuđenom riječju iz zajedničkog popisa kao zahtjev skupine.,Ručni pilot-prijedlog
+ENG-A-2026-I-L14,ENG-A-10-013,ENG-A 17,eng/visa/poglavlje17.js,Povezati tvrdnju s govornikom u razgovoru. Predloženo prema uputi skupine; snimka nije poslušana.,Potvrditi slušanjem
+ENG-A-2026-I-W1,ENG-A-11-007,ENG-A 13,eng/visa/poglavlje13.js,"Raspraviti zadana stajališta, obrazložiti argumente i izraziti vlastito mišljenje.",Ručni pilot-prijedlog
+ENG-A-2026-I-W1,ENG-A-11-008,ENG-A 14,eng/visa/poglavlje14.js,U zadatku pisanja vrednuje se organizacija odlomaka i povezanost iskaza.,Ručni pilot-prijedlog
+ENG-B-2026-I-R16,ENG-B-45-005,ENG-B 09,eng/niza/poglavlje09.js,Dopuniti ulomak ponuđenim dijelom rečenice prema značenjskoj vezi. Razina skupine.,Ručni pilot-prijedlog
+ENG-B-2026-I-R21,ENG-B-45-006,ENG-B 09,eng/niza/poglavlje09.js,U dopuni teksta odabrati jednu od triju opcija. Razina skupine.,Ručni pilot-prijedlog
+ENG-B-2026-I-R26,ENG-B-45-006,ENG-B 09,eng/niza/poglavlje09.js,Iz zajedničkog popisa riječi odabrati dopunu prema jezičnom kontekstu. Razina skupine.,Ručni pilot-prijedlog
+ENG-B-2026-I-L11,ENG-B-46-007,ENG-B 11,eng/niza/poglavlje11.js,Odabrati informaciju iz razgovora među trima opcijama. Predloženo prema uputi skupine; snimka nije poslušana.,Potvrditi slušanjem
+ENG-B-2026-I-W1,ENG-B-45-013,ENG-B 10,eng/niza/poglavlje10.js,Napisati neformalan odgovor koji jasno pokriva tri sadržajne odrednice.,Ručni pilot-prijedlog
+SOC-2026-I-P3,SOC-09-012,S07,sociologija/poglavlje01.js:891,Povezati sociološkog autora s njegovom teorijskom perspektivom.,Ručni pilot-prijedlog
+SOC-2026-I-P7,SOC-10-009,S13,,Razlikovati obilježja klasnoga sustava od obilježja drugih sustava stratifikacije.,Ručni pilot-prijedlog
+SOC-2026-I-P10,SOC-10-016,S17,,Klasificirati obitelj prema obrascu stanovanja nakon sklapanja braka.,Ručni pilot-prijedlog
+SOC-2026-I-P24,SOC-11-016,S24,,Prepoznati sastavnicu društvene strukture prema opisu hijerarhije.,Ručni pilot-prijedlog
+KEM-2026-I-P1,KEM-10-001,KEM-09,,Razlikovati heterogenu smjesu od ostalih vrsta tvari.,Ručni pilot-prijedlog
+KEM-2026-I-P3,KEM-11-001,KEM-05,kem/modules/01-temelji-kemije.js:676,Procijeniti prirodu veze prema razlici elektronegativnosti.,Ručni pilot-prijedlog
+KEM-2026-I-P8,KEM-11-011,KEM-09,,Primijeniti podatak o topljivosti na zadanu masu otapala.,Ručni pilot-prijedlog
+KEM-2026-I-P13,KEM-12-006,KEM-09,,Usporediti osmotski tlak otopina prema broju otopljenih čestica.,Ručni pilot-prijedlog
+KEM-2026-I-P36.1,KEM-13-012,KEM-16,,Iz prikaza spoja izvesti njegovo kemijsko ime.,Ručni pilot-prijedlog
+FIZ-2026-I-P12,FIZ-D24-013,FIZ-18,,Primijeniti ovisnost otpora vodiča o geometriji poprečnog presjeka i duljini.,Ručni pilot-prijedlog
+FIZ-2026-I-P16,FIZ-09-020,FIZ-23,,Iz prikaza transverzalnog vala zaključiti o gibanju čestice sredstva.,Ručni pilot-prijedlog
+FIZ-2026-I-P20,FIZ-10-004,FIZ-28,,Povezati prikaz Rutherfordova pokusa s modelom atoma.,Ručni pilot-prijedlog
+FIZ-2026-I-P25,FIZ-09-001,FIZ-04,,Primijeniti model jednoliko ubrzanog pravocrtnog gibanja.,Ručni pilot-prijedlog
+FIZ-2026-I-P32,FIZ-09-004,FIZ-07,,Analizirati promjenu količine gibanja u sudaru.,Ručni pilot-prijedlog
+BIO-2026-I-P1,BIO-11-002,BIO-02,,Povezati vrstu monomera s vezom koja nastaje pri izgradnji polimera.,Ručni pilot-prijedlog
+BIO-2026-I-P3,BIO-10-002,BIO-03,,Usporediti obilježja stanica u Vennovu dijagramu na temelju tablice.,Ručni pilot-prijedlog
+BIO-2026-I-P12,BIO-20-003,BIO-14,,Odrediti funkcionalni dio refleksnog luka u prijenosu impulsa prema mišiću.,Ručni pilot-prijedlog
+BIO-2026-I-P19,BIO-24-006,BIO-18,,Povezati procese mejoze s nastankom genetičke varijabilnosti gameta.,Ručni pilot-prijedlog
+INF-2026-I-P1,INF-09-004,INF-04,,Iz znamenaka procijeniti dopuštenu bazu brojevnog sustava.,Ručni pilot-prijedlog
+INF-2026-I-P2,INF-09-001,INF-01,,Prepoznati računalnu komponentu po opisu funkcije.,Ručni pilot-prijedlog
+INF-2026-I-P15,INF-09-008,INF-17,,Usporediti ponašanje ponuđenih programa prema ulazu i očekivanom izlazu.,Ručni pilot-prijedlog
+INF-2026-I-P19,INF-09-005,INF-06,,Primijeniti redoslijed logičkih operacija pri vrednovanju izraza.,Ručni pilot-prijedlog
+INF-2026-I-P26.1,INF-09-004,INF-04,,Pretvoriti zapis iz binarnog u heksadekadski brojevni sustav.,Ručni pilot-prijedlog
+POV-2026-I-P1,POV-13-005,POV-08,,Povezati podatke iz izvora i karte s religijskim procesom u starome vijeku.,Ručni pilot-prijedlog
+POV-2026-I-P5,POV-12-003,POV-05,,Prepoznati uzrok antičke grčke kolonizacije.,Ručni pilot-prijedlog
+POV-2026-I-P8,POV-16-003,POV-14,,Kontekstualizirati izvor povezan s kontaktima pri pomorskim otkrićima.,Ručni pilot-prijedlog
+GEO-2026-I-P1,GEO-10-001,GEO-20,,Prepoznati poduzeće relevantno za međunarodnu internetsku trgovinu.,Ručni pilot-prijedlog
+GEO-2026-I-P4,GEO-13-005,GEO-05,,Protumačiti geološki proces prema prostornom prikazu litosfernih ploča.,Ručni pilot-prijedlog
+GEO-2026-I-P25,GEO-13-009,GEO-07,,Očitati ili povezati raspodjelu oborina s geografskom kartom.,Ručni pilot-prijedlog
+GEO-2026-I-P29,GEO-15-009,GEO-09,,Protumačiti dijagram raspodjele vode prema pojavnim oblicima.,Ručni pilot-prijedlog
+PSI-2026-I-P1,PSI-09-009,PSI-07,,Razlikovati primjer percepcije od opisa drugih psihičkih procesa.,Ručni pilot-prijedlog
+PSI-2026-I-P3,PSI-09-005,PSI-03,,Razlikovati provjerljivu hipotezu od ostalih sastavnica istraživanja.,Ručni pilot-prijedlog
+PSI-2026-I-P7,PSI-09-010,PSI-11,,Razlikovati svojstva kratkoročnog pamćenja od drugih vrsta pamćenja.,Ručni pilot-prijedlog
+PSI-2026-I-P16,PSI-11-003,PSI-16,,Prepoznati obilježje humanističkog pristupa ličnosti.,Ručni pilot-prijedlog
+PSI-2026-I-P40,PSI-09-003,PSI-01,,Povezati grane psihologije s primjerenim istraživačkim problemima.,Ručni pilot-prijedlog

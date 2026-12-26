@@ -9,6 +9,17 @@ os.chdir(Path(__file__).resolve().parents[1])
 root = Path("analiza")
 
 
+def faza(folder):
+    if (folder / "Radna-matrica.csv").exists():
+        return "Radna matrica i dopune"
+    if (folder / "Pitanja.csv").exists():
+        return "Analiza postoji"
+    pilot = Path("pilot/Cestice.csv")
+    if pilot.exists() and folder.name in {r[1] for r in read(pilot)}:
+        return "Pilot 2026. I. rok"
+    return "Pripremljeni ulazi"
+
+
 def read(p):
     with open(p, encoding="utf-8-sig") as f:
         return list(csv.reader(f))[1:]
@@ -96,11 +107,7 @@ def prepare():
                 len(docs),
                 len(targets),
                 len(p["a"]),
-                (
-                    "Analiza postoji"
-                    if (folder / "Pitanja.csv").exists()
-                    else "Pripremljeni ulazi"
-                ),
+                faza(folder),
             ]
         )
     write(

@@ -1,5 +1,7 @@
 # Hrvatski jezik 2026./27. — analiza za doradu skripti
 
+**Aktualno** · [Nova matrica, revizija i dopune](Faze.md). Ostatak ove stranice opisuje raniju snimku. Posebno su se promijenile veze H18, H23 i H24 te statusi pregleda.
+
 [Ispravci s retcima koda](Ispravci.csv) · [Pitanja](Pitanja.csv) · [Ishodi](Ishodi.csv) · [Poglavlja](Poglavlja.csv) · [Red za pregled](Za-pregled.csv) · [Postupak](../README.md)
 
 ## Što prvo promijeniti
