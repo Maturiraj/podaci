@@ -1,27 +1,33 @@
 """Neovisna provjera ključeva, stranicâ i referenci spremljenog izvatka."""
 
+import argparse
 from collections import Counter
 import re
 
-from izborni_rokovi import OUT, ROOT, SUBJECTS, rows
+from izborni_rokovi import OUT, ROOT, GROUPS, rows
 
 
 def main():
-    units = rows(OUT / "Cestice.csv")
-    books = rows(OUT / "Knjizice.csv")
-    edges = rows(OUT / "Veze.csv")
-    sessions = rows(OUT / "Rokovi.csv")
-    reverse = rows(OUT / "Ishodi.csv")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--skupina", choices=GROUPS, default="Izborni")
+    args = parser.parse_args()
+    directory = OUT.parent / args.skupina
+    subjects = GROUPS[args.skupina]
+    units = rows(directory / "Cestice.csv")
+    books = rows(directory / "Knjizice.csv")
+    edges = rows(directory / "Veze.csv")
+    sessions = rows(directory / "Rokovi.csv")
+    reverse = rows(directory / "Ishodi.csv")
     pdfs = rows(ROOT / "podaci/PDF.csv")
     catalog = {
         subject: {row["ID"] for row in rows(ROOT / "analiza" / subject / "Katalog.csv")}
-        for subject in SUBJECTS
+        for subject in subjects
     }
     plans = {
         subject: {
             row["Poglavlje"] for row in rows(ROOT / "analiza" / subject / "Plan.csv")
         }
-        for subject in SUBJECTS
+        for subject in subjects
     }
 
     indexed_pdfs = {
@@ -30,7 +36,7 @@ def main():
     }
     indexed_sessions = {
         (subject, src["Godina"], src["Rok"], src["ID paketa"]): src["URL"]
-        for subject in SUBJECTS
+        for subject in subjects
         for src in rows(ROOT / "rokovi" / f"{subject}.csv")
     }
     by_book = {row["Knjižica ID"]: row for row in books}
@@ -70,7 +76,11 @@ def main():
             == row["NCVVO"]
         )
         assert re.fullmatch(r"[1-9]\d?(?:\.[1-9]\d?)?", row["Broj"])
-        assert row["Čestica"] == row["Knjižica ID"] + "-P" + row["Broj"]
+        assert row["Čestica"] in {
+            row["Knjižica ID"] + "-" + marker + row["Broj"] for marker in "PEA"
+        }
+        if row["Vrsta"] == "esej":
+            assert row["Čestica"] == row["Knjižica ID"] + "-E" + row["Broj"]
         assert not row["Nadređena oznaka"] or row["Broj"].startswith(
             row["Nadređena oznaka"] + "."
         )
@@ -104,7 +114,7 @@ def main():
     pilot = {
         r["Čestica"]: r
         for r in rows(ROOT / "pilot/Cestice.csv")
-        if r["Plan"] in SUBJECTS
+        if r["Plan"] in subjects
     }
     differing = [
         identifier

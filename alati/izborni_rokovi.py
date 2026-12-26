@@ -19,15 +19,29 @@ SUBJECTS = dict(
         "sociologija kemija fizika biologija informatika povijest geografija psihologija".split(),
     )
 )
+DODATNI = {
+    "LOG": "logika",
+    "FIL": "filozofija",
+    "PIG": "politika i gospodarstvo",
+    "VJE": "vjeronauk",
+    "ETI": "etika",
+    "LIU": "likovna umjetnost",
+    "GLU": "glazbena umjetnost",
+}
+GROUPS = {"Izborni": SUBJECTS, "Dodatni": DODATNI}
+WRITING_PLAN = {"FIL": "FIL-24", "ETI": "ETI-19", "LIU": "LIU-26"}
+
+ALL_SUBJECTS = SUBJECTS | DODATNI
+
 FOREIGN = re.compile(
     r"(?<![a-z])(?:ita|ital|tal|mag|mad|hun|srb|srp|sr|ces|cze|slo)(?![a-z])"
 )
 SUPPLEMENT = re.compile(
     r"ispunjen|s[a]?\s*(?:tocn\w*\s*)?odgovor|rjesenj|kljuc|tablic|pomoc|periodn|prilog|formul|\bpse\b|\bkoncept\b|\buput[aeiou]|\blo\b|distraktor|prag|(?:^|/)\._|\bt d(?:\b|[-_])"
 )
-BOOK_MARK = re.compile(r"ispit\w*.*knjiz|\bik\s*[- ]?\s*[12]\b|\bd-s\d+")
+BOOK_MARK = re.compile(r"isp[i]?t\w*.*knjiz|\bik\s*[- ]?\s*[12]\b|\bd-s\d+")
 NUMBER = re.compile(r"^\s*(\d{1,2})\.(?:(\d{1,2})\.?)?(?=\s+|$)")
-NUMBER_WITHOUT_DOT = re.compile(r"^\s*(\d{1,2})(\t+)\s*(?=[^\W\d_])")
+NUMBER_WITHOUT_DOT = re.compile(r"^\s*(\d{1,2})(?:\t+\.\s*|\s+)(?=[A-ZČĆŽŠĐ])")
 OPTIONS = re.compile(r"(?m)(?:^|\n)\s*A[.)](?=\s)")
 EXPECTED = re.compile(
     r"(?:ova\s+)?(?:ispitna\s+)?knjizica\s+sadrzi\s+(?:ukupno\s+)?(\d{1,2})\s+zadat"
@@ -49,8 +63,8 @@ def rows(path):
         return list(csv.DictReader(stream))
 
 
-def write(name, fields, records):
-    with (OUT / name).open("w", encoding="utf-8-sig", newline="") as stream:
+def write(directory, name, fields, records):
+    with (directory / name).open("w", encoding="utf-8-sig", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
         writer.writerows(records)
@@ -81,7 +95,7 @@ def candidate_name(subject, source, index):
         BOOK_MARK.search(tail)
         or (
             index["Procjena vrste"] == "Moguća knjižica"
-            and (subject.lower() in tail or SUBJECTS[subject] in tail)
+            and (subject.lower() in tail or ALL_SUBJECTS[subject] in tail)
         )
     )
 
@@ -112,6 +126,7 @@ class Anchor:
     prompt: bool
     virtual: bool = False
     ocr: bool = False
+    component: str = ""
 
 
 def lines_from_pdf(objects, digest):
@@ -252,6 +267,7 @@ def fill_visible_gaps(lines, anchors, chain):
                     match
                     and int(match[1]) == missing
                     and abs(line.x - former.x) <= 0.045
+                    and (line.bold or "\t" in line.text)
                 ):
                     no_dot.append(
                         Anchor(missing, 0, position, line.page, line.x, line.bold, True)
@@ -305,6 +321,52 @@ def design_id(name, cover):
     return code[0].upper() if code else ""
 
 
+def writing_item(lines):
+    headings = [(i, line) for i, line in enumerate(lines) if plain(line.text) == "esej"]
+    topics = [
+        (i, line)
+        for i, line in enumerate(lines)
+        if re.match(r"^(?:tema eseja|esejska tema)\b", plain(line.text))
+    ]
+    if not (headings or topics):
+        return None
+    if not re.search(
+        r"pisan\w*.{0,15}eseja|napis\w*.{0,16}esej|tekst eseja|pisite esej",
+        plain(" ".join(line.text for line in lines)),
+    ):
+        return None
+    # Tekst može sadržavati više uzastopnih naputaka o istome radu.
+    # U izvatku se upisuje jedna sastavnica, bez brojanja smjernica.
+    i, line = (topics or headings)[0]
+    return Anchor(1, 0, i, line.page, line.x, line.bold, True, component="E")
+
+
+def content_sections(subject, part, lines):
+    secondary = []
+    essay = None
+    is_essay_book = part == 2 and subject in {"FIL", "ETI", "LIU"}
+    if is_essay_book or (part == 0 and subject in {"FIL", "ETI"}):
+        essay = writing_item(lines)
+        if essay and is_essay_book:
+            return [], [], essay
+        if essay:
+            lines = [line for line in lines if line.page < essay.page]
+    if subject == "LIU" and part == 0:
+        opening = next(
+            (
+                line.page
+                for line in lines
+                if line.page > 20
+                and re.match(r"^analiza likovn(?:oga|og) primjera", plain(line.text))
+            ),
+            None,
+        )
+        if opening:
+            secondary = [line for line in lines if line.page >= opening]
+            lines = [line for line in lines if line.page < opening]
+    return lines, secondary, essay
+
+
 def extract_book(subject, objects, source, index):
     name = index["Datoteka"]
     digest = index["SHA256"]
@@ -319,7 +381,7 @@ def extract_book(subject, objects, source, index):
         cover,
     ):
         raise ValueError("Naslovnica pokazuje da je knjižica prijevod")
-    if not (SUBJECTS[subject] in cover or subject.lower() in plain(name)):
+    if not (ALL_SUBJECTS[subject] in cover or subject.lower() in plain(name)):
         raise ValueError("Predmet nije potvrđen na naslovnici ili u nazivu")
     early_pages = defaultdict(list)
     for line in lines:
@@ -335,6 +397,21 @@ def extract_book(subject, objects, source, index):
     ]
     first_relevant = max(intro_pages, default=3)
     lines = [line for line in lines if line.page >= first_relevant]
+    lines, secondary, essay = content_sections(subject, part, lines)
+    if essay and not lines:
+        return dict(
+            name=name,
+            digest=digest,
+            source=source,
+            part=part,
+            design=design_id(name, cover),
+            parents=1,
+            first="esej",
+            last="esej",
+            signal="",
+            items=[(essay, "")],
+            pages=pages,
+        )
     markers = anchors_from_lines(lines)
     chain = best_chain([a for a in markers if a.sub == 0], allow_noninitial=part == 2)
     if len(chain) < (5 if part == 2 else 13):
@@ -361,18 +438,58 @@ def extract_book(subject, objects, source, index):
         if missing
         else ""
     )
-    if expected and len(printed) != int(expected[1]):
+    second_count = 0
+    if secondary:
+        secondary_markers = anchors_from_lines(secondary)
+        second_chain = best_chain([a for a in secondary_markers if a.sub == 0])
+        if len(second_chain) < 6:
+            signal = " | ".join(
+                filter(
+                    None,
+                    (
+                        signal,
+                        "U knjizi postoji drugi dio, ali slijed oznaka nije potvrđen",
+                    ),
+                )
+            )
+        else:
+            second_chain = fill_visible_gaps(secondary, secondary_markers, second_chain)
+            second_count = len(second_chain)
+            items.extend(
+                (replace(anchor, component="A"), body)
+                for anchor, body in question_items(
+                    secondary, secondary_markers, second_chain
+                )
+            )
+            second_missing = sorted(
+                set(range(1, second_chain[-1].number + 1))
+                - {a.number for a in second_chain}
+            )
+            if second_missing:
+                signal = " | ".join(
+                    filter(
+                        None,
+                        (
+                            signal,
+                            "Praznine u analizi likovnoga primjera: "
+                            + ", ".join(map(str, second_missing)),
+                        ),
+                    )
+                )
+    if essay:
+        items.append((essay, ""))
+    count = len(printed) + second_count + bool(essay)
+    if expected and count != int(expected[1]) and subject not in {"FIL", "ETI", "LIU"}:
         signal = (
-            (signal + " | " if signal else "")
-            + f"Uputa knjižice navodi {expected[1]} zadataka, izdvojeno {len(printed)}"
-        )
+            signal + " | " if signal else ""
+        ) + f"Uputa knjižice navodi {expected[1]} zadataka, izdvojeno {count}"
     return dict(
         name=name,
         digest=digest,
         source=source,
         part=part,
         design=design_id(name, cover),
-        parents=len(printed),
+        parents=count,
         first=chain[0].number,
         last=chain[-1].number,
         signal=signal,
@@ -383,15 +500,21 @@ def extract_book(subject, objects, source, index):
 
 def candidate_quality(book):
     # Jednako nazvane povijesne kopije preferiraju neprekinuti slijed i potpunu datoteku.
-    return (not book["signal"], book["parents"], len(book["items"]), book["pages"])
+    return (
+        any(anchor.component == "E" for anchor, _ in book["items"]),
+        not book["signal"],
+        book["parents"],
+        len(book["items"]),
+        book["pages"],
+    )
 
 
-def books_by_exam(archive):
+def books_by_exam(archive, subjects=SUBJECTS):
     indexed = defaultdict(list)
     for index in rows(ROOT / "podaci" / "PDF.csv"):
         indexed[index["Paket"]].append(index)
     archive_objects = archive / "objekti"
-    for subject in SUBJECTS:
+    for subject in subjects:
         sessions = defaultdict(list)
         for source in rows(ROOT / "rokovi" / f"{subject}.csv"):
             sessions[source["Godina"], source["Rok"]].append(source)
@@ -457,29 +580,31 @@ def books_by_exam(archive):
             yield subject, year, session, books, sources, rejected, len(checked)
 
 
-def run(archive):
+def run(archive, group="Izborni"):
+    subjects = GROUPS[group]
+    output = OUT.parent / group
     from izborni_rokovi_veze import Matcher
 
     if not (archive / "objekti").is_dir():
         raise ValueError(f"Nedostaju objekti lokalne arhive: {archive}")
     catalog = {
         subject: rows(ROOT / "analiza" / subject / "Katalog.csv")
-        for subject in SUBJECTS
+        for subject in subjects
     }
     plans = {
-        subject: rows(ROOT / "analiza" / subject / "Plan.csv") for subject in SUBJECTS
+        subject: rows(ROOT / "analiza" / subject / "Plan.csv") for subject in subjects
     }
     outcomes = {r["ID"]: r for subject in catalog.values() for r in subject}
     plan_codes = {
         subject: {r["Poglavlje"] for r in plan} for subject, plan in plans.items()
     }
     mapping = {
-        subject: Matcher(catalog[subject], plans[subject]) for subject in SUBJECTS
+        subject: Matcher(catalog[subject], plans[subject]) for subject in subjects
     }
     pilot_items = {
         r["Čestica"]: r
         for r in rows(ROOT / "pilot" / "Cestice.csv")
-        if r["Plan"] in SUBJECTS
+        if r["Plan"] in subjects
     }
     pilot_links = defaultdict(list)
     for r in rows(ROOT / "pilot" / "Veze.csv"):
@@ -497,7 +622,7 @@ def run(archive):
     links_by_outcome = defaultdict(list)
 
     for subject, year, session, books, packages, rejected, candidates in books_by_exam(
-        archive
+        archive, subjects
     ):
         exam = f"{subject}-{year}-{session}"
         count = 0
@@ -539,12 +664,25 @@ def run(archive):
                 )
             for anchor, body in book["items"]:
                 number = str(anchor.number) + (f".{anchor.sub}" if anchor.sub else "")
-                identifier = f"{book_id}-P{number}"
+                marker = anchor.component or "P"
+                identifier = f"{book_id}-{marker}{number}"
                 if identifier in unit_ids or not 1 <= anchor.page <= book["pages"]:
                     raise ValueError(f"Neispravan ID ili stranica: {identifier}")
                 unit_ids.add(identifier)
                 count += 1
                 item_type = "izbor" if OPTIONS.search(body) else "format prema knjižici"
+                audio = subject == "GLU" and (
+                    part == 2
+                    or re.search(
+                        r"slusaj|slusn|glazbenog[ a] *primjera", plain(body[:350])
+                    )
+                )
+                if anchor.component == "E":
+                    item_type = "esej"
+                elif anchor.component == "A" or (subject == "LIU" and part == 2):
+                    item_type = "analiza likovnoga primjera"
+                elif audio:
+                    item_type = "slušanje · pisana knjižica"
                 source_check = pilot_items.get(identifier)
                 pilot_same = bool(
                     source_check
@@ -567,9 +705,13 @@ def run(archive):
                         "Nadređena oznaka": anchor.number if anchor.sub else "",
                         "PDF stranica": anchor.page,
                         "Metoda izdvajanja": (
-                            "OCR potvrđene oznake"
-                            if anchor.ocr
-                            else "Tekstni sloj PDF-a"
+                            "Zasebna nenumerirana sastavnica"
+                            if anchor.component == "E"
+                            else (
+                                "OCR potvrđene oznake"
+                                if anchor.ocr
+                                else "Tekstni sloj PDF-a"
+                            )
                         ),
                         "Datoteka": book["name"],
                         "SHA256": book["digest"],
@@ -593,6 +735,24 @@ def run(archive):
                             r["Tražena radnja"],
                         )
                         for r in pilot_links[identifier]
+                    ]
+                if not assignments and anchor.component == "E":
+                    assignments = [
+                        (
+                            "",
+                            WRITING_PLAN[subject],
+                            "Okvir pisanja",
+                            "Zasebna sastavnica pisanja potvrđena u knjižici; pojedinačni kriteriji aktualne rubrike nisu mapirani",
+                        )
+                    ]
+                if not assignments and audio:
+                    assignments = [
+                        (
+                            "",
+                            "",
+                            "Samo pisani trag slušanja",
+                            "Oznaka je u pisanoj knjižici. Za sadržajnu vezu potrebna je provjera slušnoga primjera.",
+                        )
                     ]
                 if not assignments:
                     assignments = (
@@ -641,12 +801,17 @@ def run(archive):
                 or "Nema indeksiranoga kandidata za hrvatsku knjižicu"
             )
         elif any(book["signal"] for book in books) or (
-            subject in {"BIO", "FIZ", "GEO", "KEM"}
+            subject in {"BIO", "FIZ", "GEO", "KEM", "FIL", "ETI", "LIU", "GLU"}
             and bool(formats & {1, 2})
             and len(books) != 2
         ):
             state = "Djelomično obrađeno"
             reason = "Provjeriti signal izdvajanja i dostupnost svih sastavnica"
+        elif subject in {"FIL", "ETI"} and not any(
+            anchor.component == "E" for book in books for anchor, _ in book["items"]
+        ):
+            state = "Djelomično obrađeno"
+            reason = "Sastavnica pisanja nema potvrđeno mjesto u lokalnoj knjižici"
         source_url = books[0]["source"]["URL"] if books else packages[0]["URL"]
         if state != "Obrađeno":
             index_gaps.append(
@@ -705,7 +870,7 @@ def run(archive):
             }
         )
 
-    OUT.mkdir(parents=True, exist_ok=True)
+    output.mkdir(parents=True, exist_ok=True)
     for name, result in (
         ("Cestice.csv", units),
         ("Veze.csv", links),
@@ -719,7 +884,7 @@ def run(archive):
             if result
             else ["Rok ID", "Knjižica ID", "Vrsta", "Dokaz", "NCVVO"]
         )
-        write(name, fields, result)
+        write(output, name, fields, result)
     print("Rokovi", len(sessions), Counter(r["Status"] for r in sessions))
     print(
         "Knjižice",
@@ -731,14 +896,15 @@ def run(archive):
     print("Veze", Counter(r["Status"] for r in links))
     print("Ishodi", Counter(r["Status"] for r in reverse))
     matched = sum(r["Čestica"] in pilot_items for r in units) - len(pilot_diff)
-    print(
-        "Podudaranje s pilotom po ID-u, SHA256 i stranici",
-        matched,
-        "/",
-        len(pilot_items),
-    )
-    print("Pilot razlike", " | ".join(pilot_diff[:15]))
-    print("Kontrola sadržajnoga pravila na ručnom pilotu", dict(pilot_holdout))
+    if pilot_items:
+        print(
+            "Podudaranje s pilotom po ID-u, SHA256 i stranici",
+            matched,
+            "/",
+            len(pilot_items),
+        )
+        print("Pilot razlike", " | ".join(pilot_diff[:15]))
+        print("Kontrola sadržajnoga pravila na ručnom pilotu", dict(pilot_holdout))
 
 
 def main():
@@ -750,8 +916,9 @@ def main():
         default=ROOT.parent / "izvori-skripti",
         help="Lokalna arhiva koja sadrži objekti/",
     )
+    parser.add_argument("--skupina", choices=GROUPS, default="Izborni")
     args = parser.parse_args()
-    run(args.arhiva)
+    run(args.arhiva, args.skupina)
 
 
 if __name__ == "__main__":

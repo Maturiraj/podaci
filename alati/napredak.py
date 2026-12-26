@@ -21,7 +21,12 @@ def report():
     counts = defaultdict(set)
     mapped = defaultdict(set)
     sources = {}
-    for folder,filename,field in [('ENG','Cestice','Plan'),('MAT','Zadatci','Razina'),('Izborni','Cestice','Predmet')]:
+    groups = [('ENG','Cestice','Plan'),('MAT','Zadatci','Razina'),('Izborni','Cestice','Predmet'),
+              ('Dodatni','Cestice','Predmet'),('Jezici','Cestice','Plan'),('Ostali','Cestice','Plan')]
+    pilots={r['Plan'] for r in rows('pilot/Cestice.csv')}
+    for folder,filename,field in groups:
+        if not (root/prefix/folder/'README.md').exists():
+            continue
         for row in rows(prefix+folder+'/'+filename+'.csv'):
             plan = ('MAT-' if folder=='MAT' else '')+row[field]
             sources[plan]=prefix+folder+'/README.md'
@@ -33,11 +38,11 @@ def report():
         if folder!='MAT':
             for row in rows(prefix+folder+'/Veze.csv'):
                 key = row['Čestica']
-                plan = row.get('Predmet') or key[:5]
+                plan = row.get('Predmet') or row.get('Plan') or key[:5]
                 assert key in counts[plan]
                 if row['Ishod'] and row['Poglavlje']:
                     mapped[plan].add(key)
-    assert len(sources)==12
+    assert pilots <= sources.keys() and sources.keys() <= archive.keys()
     sources['HRV']='analiza/HRV/Faze.md'
     for row in rows('analiza/HRV/Radna-matrica.csv'):
         counts['HRV'].add(row['ID'])
@@ -46,7 +51,9 @@ def report():
     reviewed = list(rows(prefix+'HRV/Provjerene-veze.csv'))
     assert len({r['ID'] for r in reviewed})==len(reviewed)
     assert all(r['ID'] in counts['HRV'] for r in reviewed)
+    assert len(sources)==35
     yield '# Maturiraj · matura 2026./2027.\n'
+    yield f"U {len(sources)} planova izdvojeno je {sum(map(len,counts.values())):,} zapisa. Uključeni su podzadatci i oznake skupina. Broj nije zbroj samostalnih ispitnih pitanja.\n".replace(',', '.')
     yield f"Hrvatski · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za {len(reviewed)} zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija."
     yield '''
 
@@ -73,7 +80,19 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
         if k in sources:
             cells.extend([link(len(counts[k]),sources[k]),str(len(mapped[k]))])
             if k=='HRV':
-                cells.extend([link('28 pogl.','analiza/HRV/revizija/README.md'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15)','—','CI i lokalno','Provjeriti ljestvice pisanja i idući rok te 2019. II. A'])
+                cells.extend([link('28 pogl.','analiza/HRV/revizija/README.md'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15)','—','CI i lokalno','Usporediti sljedeći rok s izvornikom i kriterijima'])
+            elif k not in pilots:
+                tasks = {'GLU':'Provjeriti knjižice za 2023. i 2024. te prava na zvuk',
+                         'LIU':'Usporediti ponovljene oznake sa slikovnim prilozima',
+                         'FIL':'Provjeriti izdvajanje eseja i smjernica',
+                         'ETI':'Odvojiti esej i kriterije procjene',
+                         'LOG':'Provjeriti formule i tablice',
+                         'PIG':'Označiti promjene propisa i izbornih sustava',
+                         'VJE':'Provjeriti izvore citata i ponuđene odgovore',
+                         'LAT':'Provjeriti inačicu teksta i prijevod',
+                         'GRK':'Provjeriti grčko pismo i prijevod'}
+                default='Povezati slušanje i ključeve' if '/Jezici/' in sources[k] else 'Usporediti povijesne razine i pisanje'
+                cells.extend(['—']*4+[tasks.get(k.split('-')[0],default)+'. Pregledati skriptu.'])
             else:
                 review='pilot/skripte' + ('' if k[:3] in ('MAT','ENG','SOC','KEM') else '-ostali')+'.md'
                 pending={'MAT':'Provjeriti potpitanja i bodovanje','ENG':'Provjeriti slušanje i ključeve'}.get(k[:3],f'Provjeriti {len(counts[k]-mapped[k])} zapisa bez pune veze i ostale prijedloge')

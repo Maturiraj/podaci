@@ -14,7 +14,7 @@ Pregled obuhvaća prvi i drugi rok od 2010. do 2026. za sociologiju, kemiju, fiz
 | PSI | 34 | 1.592 | 5 | 264 | 44 | 1.279 |
 | **Ukupno** | **386** | **16.447** | **35** | **3.968** | **593** | **11.851** |
 
-Svih 401 čestica iz pilota za ovih osam predmeta podudara se po identifikatoru, fizičkoj stranici i SHA-256 knjižice. Obrnuti indeks ima 991 katalošku ili dodatnu stavku. Za 34 postoji ručni uzorak, za 410 samo strojni prijedlozi, a za 547 ovaj izvadak još nema poveznicu.
+Svih 401 čestica iz pilota za ovih osam predmeta podudara se po identifikatoru, fizičkoj stranici i SHA-256 knjižice. Sadržajno pravilo na 35 ručno povezanih pilot-čestica predložilo je pojedinačan ishod u 11 slučajeva. U pet se podudaralo s ručnim pilotom. Zato strojni prijedlozi služe kao kandidati za predmetni pregled. Obrnuti indeks ima 991 katalošku ili dodatnu stavku. Za 34 postoji ručni uzorak, za 410 samo strojni prijedlozi, a za 547 ovaj izvadak još nema poveznicu.
 
 ## Datoteke
 

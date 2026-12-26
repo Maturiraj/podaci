@@ -1,0 +1,35 @@
+# Povijesni rokovi sedam dodatnih izbornih predmeta
+
+Pregled je zaseban od [prvog povijesnog izvatka](../Izborni/README.md). Uključuje Logiku, Filozofiju, Politiku i gospodarstvo, Vjeronauk, Etiku, Likovnu umjetnost i Glazbenu umjetnost. Razdoblje obuhvaća prvi i drugi rok od 2010. do 2026. Lokalni indeks sadrži 236 predmetnih rokova. Za Glazbenu umjetnost nedostaju dva zapisa o rokovima, 2013. II. i 2015. II. U još dva evidentirana roka, 2023. I. i 2024. I., u lokalnoj arhivi nema potvrđenih hrvatskih PDF knjižica. [Rokovi](Rokovi.csv) · [Praznine](Praznine.csv)
+
+## Rezultat
+
+| Predmet | Knjižice | Čestice | Strojni ishod | Samo poglavlje | Okvir eseja | Pisani trag slušanja | Bez prijedloga |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| LOG | 34 | 1.784 | 778 | 37 | 0 | 0 | 969 |
+| FIL | 64 | 906 | 0 | 27 | 34 | 0 | 845 |
+| PIG | 34 | 1.940 | 322 | 58 | 0 | 0 | 1.560 |
+| VJE | 34 | 1.248 | 408 | 35 | 0 | 0 | 805 |
+| ETI | 64 | 914 | 27 | 9 | 34 | 0 | 844 |
+| LIU | 64 | 2.220 | 349 | 18 | 10 | 0 | 1.843 |
+| GLU | 60 | 1.518 | 38 | 23 | 0 | 900 | 557 |
+| **Ukupno** | 354 | 10.530 | 1.922 | 207 | 78 | 900 | 7.423 |
+
+Obrađena su 234 roka s dostupnim knjižicama. Od 494 kataloške ili dodatne stavke za 191 postoje strojni kandidati, a za 303 ovaj izvadak još nema poveznicu. Dodatna skupina nije bila u ručnom pilotu.
+
+## Kako čitati rezultate
+
+- [Čestice](Cestice.csv) navode predmet, godinu, rok, broj, fizičku stranicu PDF-a, naziv knjižice, SHA-256 i službeni paket. Oznaka K1 ili K2 označava zasebnu knjižicu. Decimalna oznaka upućuje na otisnuti podzadatak. Kod novijih objedinjenih knjižica Likovne umjetnosti oznaka A čuva ponovno pokrenutu numeraciju analize likovnoga primjera.
+- Oznaka E1 označava zasebnu sastavnicu eseja. To je interna oznaka, jer esej u pregledanim knjižicama nema broj pojedinačne testne čestice. Obrazloženja i numerirane smjernice u sastavnici ne ulaze kao zasebni zadatci. Zbroj zadataka u knjizi može uključivati jednu takvu sastavnicu. Stariji eseji i noviji oblici pisane analize označeni su odvojeno.
+- [Veze](Veze.csv) razlikuju strojne prijedloge ishoda, strojne prijedloge samo poglavlja, okvire eseja, pisane tragove slušanja i čestice bez prijedloga. Okvir pisanja veže se s poglavljem za pripremu eseja. Njime se ne potvrđuju pojedinačni kriteriji aktualne rubrike u povijesnom roku. Strojni prijedlozi koriste sadržajne riječi i radnje iz pitanja te zahtijevaju predmetnu potvrdu. [Knjižice](Knjizice.csv) · [Ishodi](Ishodi.csv)
+- Za Glazbenu umjetnost korištene su isključivo dostupne lokalne PDF knjižice. Oznaka „Samo pisani trag slušanja” čuva lokaciju pitanja, a ishod i poglavlje ostavlja praznima. Zvučni primjeri nisu dohvaćeni ni obrađeni. Za Likovnu umjetnost strojni signal proizlazi iz teksta pitanja. Povezivanje s konkretnim djelom ili vizualnom analizom traži provjeru reprodukcije.
+- Oznaka „Bez veze u izvatku” opisuje dostupne veze u ovoj obradi. Ne utvrđuje je li se ishod pojavio u ispitima. Tablice čuvaju metapodatke i analitička obrazloženja bez formulacija pitanja, priloga i ključeva.
+
+## Obnova
+
+Iz korijena repozitorija pokreni obradu s lokalnom arhivom i instaliranim PyMuPDF-om. Druga naredba provjerava identifikatore, stranice, PDF otiske i veze prema planu i katalogu. Zasebna skupina čuva postojeći izvadak *Izborni*.
+
+```sh
+python alati/izborni_rokovi.py ../izvori-skripti --skupina Dodatni
+python alati/izborni_rokovi_provjera.py --skupina Dodatni
+```

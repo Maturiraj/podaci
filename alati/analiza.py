@@ -1,12 +1,27 @@
 """Zajednički tijek obrade ispita, ishoda i skripti."""
 
 from pathlib import Path
+from functools import lru_cache
 import importlib.util
 import csv, json, os, hashlib, re, argparse, importlib
 from collections import Counter, defaultdict
 
 os.chdir(Path(__file__).resolve().parents[1])
 root = Path("analiza")
+
+
+
+@lru_cache(maxsize=1)
+def historical():
+    result = set()
+    for doc in Path("rokovi-obradeni").glob("*/README.md"):
+        data = doc.with_name("Zadatci.csv" if doc.parent.name=="MAT" else "Cestice.csv")
+        if not data.exists():
+            continue
+        with data.open(encoding="utf-8-sig",newline="") as f:
+            for r in csv.DictReader(f):
+                result.add("MAT-"+r["Razina"] if doc.parent.name=="MAT" else r.get("Predmet") or r["Plan"])
+    return result
 
 
 def faza(folder):
@@ -16,7 +31,9 @@ def faza(folder):
         return "Analiza postoji"
     pilot = Path("pilot/Cestice.csv")
     if pilot.exists() and folder.name in {r[1] for r in read(pilot)}:
-        return "Pilot i povijesni rokovi" if Path("rokovi-obradeni", folder.name.split("-")[0] if "-" in folder.name else "Izborni", "README.md").exists() else "Pilot 2026. I. rok"
+        return "Pilot i povijesni rokovi" if folder.name in historical() else "Pilot 2026. I. rok"
+    if folder.name in historical():
+        return "Povijesni rokovi · izdvojeni zapisi"
     return "Pripremljeni ulazi"
 
 
