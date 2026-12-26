@@ -1,0 +1,38 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2010-II-1;4;4;MAT-B-09-001|MAT-B-09-006;MAT-B P01;Ponuđene se vrijednosti provjeravaju prema dvjema strogim granicama intervala.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-2;4;4;MAT-B-09-001;MAT-B P01;Trajanje meča dobiva se razlikom završne i početne satnice istog dana.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-3;5;5;MAT-B-09-001|MAT-B-09-002;MAT-B P01|MAT-B P03;Brojnik složenog razlomka računa se redoslijedom operacija, a nazivnik uključuje kvadrat negativnog razlomka.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-4;5;5;MAT-B-10-012|MAT-B-09-003;MAT-B P12|MAT-B P03;Djelomično. Visina je kateta pravokutnog trokuta određena ljestvama i razmakom od zida.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-5;5;5;MAT-B-09-005|MAT-B-09-002;MAT-B P04|MAT-B P03;Kvadrat binoma razvija se uz račun potencije prvoga člana.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-6;5;5;MAT-B-09-007;MAT-B P02;Zadani postotni porast primjenjuje se na broj rođenih prethodne godine.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-7;6;6;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Uvrštavanjem tabličnih argumenata razlikuje se tablica odgovarajuće linearne funkcije.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-8;6;6;MAT-B-09-001;MAT-B P01;Ponuđene se vrijednosti zaokružuju vodeći računa o trećoj decimali.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-9;7;7;MAT-B-10-014;MAT-B P14;Obujam i oplošje kocke i kvadra uspoređuju se iz zadanih bridova.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-10;7;7;MAT-B-09-005;MAT-B P04;Nakon množenja izraza nestaju kvadratni članovi i ostaje jednostavniji polinom.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-11;8;8;MAT-B-10-003;MAT-B P09;Najveća visina paraboličnog luka izvodi se iz ordinate tjemena.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-12;8;8;MAT-B-09-005|MAT-B-09-007;MAT-B P04|MAT-B P02;Član s traženim koeficijentom izdvaja se i dijeli nenultom vrijednošću argumenta.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-13;9;9;MAT-B-09-007;MAT-B P02;Brojevi kovanica različitih apoena izražavaju se preko istog broja i zbroje u ukupnu vrijednost.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-14;9;9;MAT-B-09-005;MAT-B P04;Razlomci se zbrajaju uz isti nazivnik i dijele umnoškom s recipročnim razlomkom.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-15;9;9;MAT-B-09-007;MAT-B P02;Površina poda preračunava se u broj pločica te u potreban cijeli broj paketa.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-16;10;10;MAT-B-09-009|MAT-B-09-007;MAT-B P06|MAT-B P02;Dvije cijene i razlika broja ulaznica za isti iznos daju racionalni uvjet koji se svodi na kvadratnu jednadžbu.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-17;11;11;MAT-B-09-007;MAT-B P02;Postotni dio dijeli se njegovim faktorom radi određivanja osnovice.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-18;11;11;MAT-B-09-007;MAT-B P02;Jedna se nepoznanica iz sustava eliminira uvrštavanjem ili zbrajanjem.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-19;11;11;MAT-B-09-007;MAT-B P02;Poznata masa šećera i omjer sastojaka određuju masu brašna.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-20;11;11;MAT-B-09-001;MAT-B P01;U brojčani se izraz uvrštavaju recipročni oblici zadanih razlomaka i sređuje se nazivnik.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-21;12;12;MAT-B-10-003;MAT-B P09;Parabola se crta iz tjemena i vrijednosti na simetričnim argumentima. Ključ je grafički.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-22;12;12;MAT-B-09-009|MAT-B-09-003;MAT-B P06|MAT-B P03;Formula za korijene primjenjuje se u točnom obliku bez zaokruživanja korijena.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-23;13;13;MAT-B-09-007;MAT-B P02;Tablica se popunjava iz poznatog tečaja u eurima i kunama u oba smjera.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-24;13;13;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Pravac se crta iz nagiba i odsječka, a usporedni pravac zadržava isti nagib. Ključ uključuje graf.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-25;14;14;MAT-B-09-007|MAT-B-09-008;MAT-B P02|MAT-B P05;Rješavaju se linearni uvjeti s razlomačkim koeficijentima.;;;Skupina
+MAT-B-2010-II-25.1;14;14;MAT-B-09-007;MAT-B P02;Nakon uklanjanja nazivnika otvara se zagrada i izdvaja nepoznanica.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-25.2;14;14;MAT-B-09-008;MAT-B P05;Linearna nejednadžba sređuje se uklanjanjem nazivnika i izdvajanjem nepoznanice.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-26;14;14;MAT-B-09-007;MAT-B P02;Faktor pretvorbe koristi se između milja i kilometara u oba smjera.;;;Skupina
+MAT-B-2010-II-26.1;14;14;MAT-B-09-007;MAT-B P02;Broj milja preračunava se u kilometre upotrebom zadanoga omjera.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-26.2;14;14;MAT-B-09-007;MAT-B P02;Broj kilometara preračunava se u milje upotrebom recipročnog omjera.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;1;Potvrđeno
+MAT-B-2010-II-27;15;15;MAT-B-10-001|MAT-B-10-010|MAT-B-09-003|MAT-B-09-007;MAT-B P08|MAT-B P11|MAT-B P03|MAT-B P02;Na karti se ucrtava položaj te računaju izravna udaljenost i razlika dviju putanja.;;;Skupina
+MAT-B-2010-II-27.1;15;15;MAT-B-10-001;MAT-B P08;Zadani koordinatni par označava se na mreži s propisanim mjerilom. Ključ je grafički.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;2;Potvrđeno
+MAT-B-2010-II-27.2;15;15;MAT-B-10-010|MAT-B-09-003;MAT-B P11|MAT-B P03;Djelomično. Iz dviju koordinatnih razlika računa se duljina spojnice i zaokružuje.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;2;Potvrđeno
+MAT-B-2010-II-27.3;15;15;MAT-B-10-010|MAT-B-09-007;MAT-B P11|MAT-B P02;Djelomično. Zbroj dviju duljina s karte uspoređuje se s duljinom izravnog puta.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;2;Potvrđeno
+MAT-B-2010-II-28;16;16;MAT-B-10-015;MAT-B P16;Tablica pragova povezuje ocjenu s ostvarenim bodovima i traženim brojem do praga.;;;Skupina
+MAT-B-2010-II-28.1;16;16;MAT-B-10-015;MAT-B P16;Broj bodova povezuje se s intervalom za odgovarajuću ocjenu.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;2;Potvrđeno
+MAT-B-2010-II-28.2;16;16;MAT-B-10-015;MAT-B P16;Donja granica odlične ocjene određuje broj bodova jedan ispod praga.;5dcc62b7dabadb832e48a526f37eb0bef6c80fa9330f3d95a17e2ff0b1ea8e3f;2;Potvrđeno

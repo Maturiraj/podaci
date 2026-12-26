@@ -1,0 +1,38 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2010-zimski-1;4;4;MAT-B-09-001;MAT-B P01;Ponuđeni se brojevi uspoređuju s negativnim razlomkom.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-2;4;4;MAT-B-09-001;MAT-B P01;Proteklo se vrijeme određuje razlikom datuma i satnica.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-3;5;5;MAT-B-09-001;MAT-B P01;Za svako traženo zaokruživanje provjerava se znamenka neposredno iza zadržanog mjesta.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-4;5;5;MAT-B-10-012|MAT-B-09-003;MAT-B P12|MAT-B P03;Djelomično. Okomite duljine uz zid i pod usklađuju se u istoj jedinici pa se računa hipotenuza.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-5;5;5;MAT-B-09-005;MAT-B P04;Izraz se rastavlja kao razlika dvaju kvadrata.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-6;5;5;MAT-B-09-007;MAT-B P02;Račun za plin skalira se iz poznate potrošnje na nov obujam.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-7;6;6;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Padajući pravac i pozitivan odsječak razlikuju se među nacrtanim grafovima.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-8;6;6;MAT-B-09-001;MAT-B P01;Zadane vrijednosti s predznacima uvrštavaju se u razliku dvaju umnožaka.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-9;7;7;MAT-B-09-007;MAT-B P02;Nakon odbijanja poznatog kuta, ostatak se dijeli prema omjeru dvaju kutova.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-10;7;7;MAT-B-09-005;MAT-B P04;Izlučivanjem zajedničkoga faktora pojednostavnjuje se zadani razlomak.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-11;7;7;MAT-B-10-003;MAT-B P09;Minimalna vrijednost čita se kao ordinata tjemena parabole.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-12;8;8;MAT-B-09-001|MAT-B-09-007;MAT-B P01|MAT-B P02;Jednaki broj olovaka po učeniku i ostatak u manjem razredu određuju broj učenika.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-13;8;8;;;Zasjenjeni dio kvadrata računa se rastavljanjem prema polovištima njegovih stranica. Takav račun površine nema zaseban ishod.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Povijesna iznimka
+MAT-B-2010-zimski-14;9;9;MAT-B-09-007;MAT-B P02;Zadane vrijednosti u omjeru uvrštavaju se u formulu koja se svodi na linearnu jednadžbu.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-15;9;9;MAT-B-09-007;MAT-B P02;Cijena na dan utakmice određuje broj ulaznica, iz kojeg slijede broj i cijena u pretprodaji.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-16;9;9;MAT-B-09-005;MAT-B P04;Tri se linearna faktora množe, a članovi istog stupnja reduciraju.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-17;10;10;MAT-B-09-007;MAT-B P02;Poznati dio dijeli se cjelinom i omjer se zapisuje kao postotak.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-18;10;10;MAT-B-09-007;MAT-B P02;Eliminacijom u linearnom sustavu određuje se vrijednost druge nepoznanice.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-19;10;10;MAT-B-09-007;MAT-B P02;Mase dvaju sastojaka množe se faktorom za zadani broj smjesa.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-20;10;10;MAT-B-09-005|MAT-B-09-007;MAT-B P04|MAT-B P02;Preuređenjem formule za površinu izdvaja se prva od dviju veličina u zagradi.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-21;11;11;MAT-B-10-003;MAT-B P09;Skica pomaknute parabole temelji se na tjemenu i simetričnim točkama. Ključ je grafički.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-22;11;11;MAT-B-09-009|MAT-B-09-003;MAT-B P06|MAT-B P03;Korijeni kvadratne jednadžbe zapisuju se u točnom obliku.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-23;12;12;MAT-B-09-007;MAT-B P02;Tečajevi se primjenjuju na različite valute radi dopune tablice.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-24;12;12;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Iz pravila se crta prvi pravac, a njegov nagib spaja se s odsječkom usporednoga pravca. Ključ uključuje graf.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-25;13;13;MAT-B-09-007|MAT-B-09-008;MAT-B P02|MAT-B P05;Zasebno se rješavaju razlomačka jednadžba i linearna nejednadžba.;;;Skupina
+MAT-B-2010-zimski-25.1;13;13;MAT-B-09-007;MAT-B P02;Linearna jednadžba rješava se uklanjanjem nazivnika i izdvajanjem nepoznanice.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-25.2;13;13;MAT-B-09-008;MAT-B P05;Otvaraju se zagrade pa se izdvajaju članovi s nepoznanicom u nejednadžbi.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-26;13;13;MAT-B-09-007;MAT-B P02;Galoni i litre pretvaraju se u oba smjera.;;;Skupina
+MAT-B-2010-zimski-26.1;13;13;MAT-B-09-007;MAT-B P02;Poznati faktor pretvorbe prevodi galone u litre.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-26.2;13;13;MAT-B-09-007;MAT-B P02;Recipročni faktor pretvorbe prevodi litre u galone.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-27;14;14;MAT-B-10-004|MAT-B-10-015;MAT-B P08|MAT-B P09|MAT-B P10|MAT-B P16;Prikaz brzine daje trenutačnu vrijednost, ukupno trajanje i trajanje stalne brzine.;;;Skupina
+MAT-B-2010-zimski-27.1;14;14;MAT-B-10-004|MAT-B-10-015;MAT-B P08|MAT-B P09|MAT-B P10|MAT-B P16;Iz grafa brzine očitava se ordinata koja odgovara zadanom vremenu.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-27.2;14;14;MAT-B-10-004|MAT-B-10-015;MAT-B P08|MAT-B P09|MAT-B P10|MAT-B P16;Krajnja apscisa grafa određuje ukupno trajanje gibanja, koje se preračunava u minute.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-27.3;14;14;MAT-B-10-004|MAT-B-10-015;MAT-B P08|MAT-B P09|MAT-B P10|MAT-B P16;Vodoravni dio prikaza određuje trajanje gibanja konstantnom brzinom.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-28;15;15;MAT-B-09-007|MAT-B-09-008;MAT-B P02|MAT-B P05;Glasovi se uspoređuju s cijelim vijećem i s prisutnim članovima.;;;Skupina
+MAT-B-2010-zimski-28.1;15;15;MAT-B-09-007;MAT-B P02;Udio pozitivnih glasova računa se u odnosu na cijelo vijeće.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno
+MAT-B-2010-zimski-28.2;15;15;MAT-B-09-007|MAT-B-09-008;MAT-B P02|MAT-B P05;Strogi postotni prag od broja nazočnih prevodi se u najmanji cijeli broj glasova.;f93aa0a1f4391ff7be9f8e98a4eb8d4e75f544b957166e92f86b6403a914a7e1;1;Potvrđeno

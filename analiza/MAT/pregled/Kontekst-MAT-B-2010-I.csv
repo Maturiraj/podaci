@@ -1,0 +1,38 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2010-I-1;4;4;MAT-B-09-001;MAT-B P01;Ponuđene se vrijednosti uspoređuju s negativnim razlomkom.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-2;4;4;MAT-B-09-001;MAT-B P01;Satnica početka dobiva se oduzimanjem trajanja od vremena završetka.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-3;5;5;MAT-B-09-001;MAT-B P01;Množenje razlomaka izvodi se prije njihova oduzimanja.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-4;5;5;MAT-B-09-007;MAT-B P02;Iz poznatog broja jednakih olovaka i mase određuje se masa manjeg broja olovaka.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-5;5;5;MAT-B-09-005;MAT-B P04;Kvadrat binoma razvija se i sređuje uz nazivnik razlomka.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-6;6;6;MAT-B-10-012|MAT-B-09-007;MAT-B P12|MAT-B P02;Djelomično. Brzine i vremena daju dvije okomite dionice, a Pitagorin poučak udaljenost od luke.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-7;6;6;MAT-B-10-003|MAT-B-10-004;MAT-B P09|MAT-B P08|MAT-B P10;Vrednovanjem kvadratnoga pravila provjeravaju se parovi argumenata i vrijednosti u tablicama.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-8;6;6;MAT-B-09-003|MAT-B-09-001;MAT-B P03|MAT-B P01;Zadani brojčani izraz vrednuje se i zaokružuje na tri decimale.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-9;7;7;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Presjeci linearnog grafa računaju se poništavanjem apscise ili ordinate.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-10;7;7;MAT-B-09-007|MAT-B-09-002;MAT-B P02|MAT-B P03;Dnevni broj otkucaja množi se brojem dana u zadanom broju godina.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-11;8;8;MAT-B-10-003|MAT-B-09-010;MAT-B P09|MAT-B P06;Smjer otvaranja određuje predznak vodećeg koeficijenta, a broj nultočaka znak diskriminante.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-12;8;8;MAT-B-09-005|MAT-B-09-007;MAT-B P04|MAT-B P02;Tražena se varijabla izdvaja iz zadane formule.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-13;9;9;MAT-B-10-002|MAT-B-09-007;MAT-B P08|MAT-B P02;Dvije vrijednosti linearnoga modela najma daju tjednu cijenu i sigurnosni depozit.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-14;9;9;MAT-B-09-005;MAT-B P04;Nazivnik se faktorizira, razlika svodi na zajednički nazivnik i krati.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-15;9;9;MAT-B-09-007;MAT-B P02;Ukupan broj i masa dviju veličina pakiranja daju linearni sustav.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-16;10;10;MAT-B-09-007;MAT-B P02;Tri se razlomačka smanjenja odnose na različite ostatke novca i koriste se obrnutim redom.;e1fe55e505f02bd26ef21ae6476b519c3e40d1111ea7d02e60d9e1e939292ed9;1;Potvrđeno
+MAT-B-2010-I-17;11;11;MAT-B-09-007;MAT-B P02;Poznati dio dijeli se njegovim postotnim faktorom kako bi se dobila osnovica.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-18;11;11;MAT-B-09-007;MAT-B P02;Uvrštavanjem druge jednadžbe u prvu izračunava se zatražena komponenta sustava.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-19;11;11;MAT-B-09-007;MAT-B P02;Količina šećera određuje se iz poznate količine maslaca i omjera sastojaka.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-20;11;11;MAT-B-09-001|MAT-B-09-002;MAT-B P01|MAT-B P03;Zadane se vrijednosti uvrštavaju u izraz pa se računa kvadrat i umnožak.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-21;12;12;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Dvije karakteristične točke računaju se iz opće jednadžbe za crtež. Ključ je grafički.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-22;12;12;MAT-B-09-009|MAT-B-09-003;MAT-B P06|MAT-B P03;Kvadratna se jednadžba rješava u točnom obliku zadržavajući korijen u zapisu.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-23;13;13;MAT-B-09-007;MAT-B P02;Faktor pretvorbe stopa i metara koristi se za popunjavanje tablice u oba smjera.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-24;13;13;MAT-B-09-007;MAT-B P02;Površina pravokutnog trokuta i zadani razmjer daju stranicu paralelograma i omogućuju račun površine.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-25;14;14;MAT-B-09-007|MAT-B-09-008;MAT-B P02|MAT-B P05;Linearna jednadžba i linearna nejednadžba sređuju se zasebno.;;;Skupina
+MAT-B-2010-I-25.1;14;14;MAT-B-09-007;MAT-B P02;Zagrade se otvaraju i članovi s nepoznanicom prebacuju na istu stranu.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-25.2;14;14;MAT-B-09-008;MAT-B P05;Uklanjanjem nazivnika dobiva se ekvivalentna linearna nejednadžba.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-26;14;14;MAT-B-09-007;MAT-B P02;Postotno poskupljenje povezuje broj čokolada prije promjene i poslije nje.;;;Skupina
+MAT-B-2010-I-26.1;14;14;MAT-B-09-007;MAT-B P02;Poznata razlika broja kupljenih čokolada i postotak poskupljenja pri istom iznosu određuju početni broj.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-26.2;14;14;MAT-B-09-007;MAT-B P02;Isti raspoloživi iznos dijeli se brojem čokolada koje se mogu kupiti nakon poskupljenja.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-27;15;15;MAT-B-10-001|MAT-B-09-007|MAT-B-10-010|MAT-B-09-003;MAT-B P08|MAT-B P02|MAT-B P11|MAT-B P03;Sa skice se čitaju koordinate i računaju duljine dviju putanja do škole.;;;Skupina
+MAT-B-2010-I-27.1;15;15;MAT-B-10-001;MAT-B P08;Koordinate označene točke očitavaju se s nacrtane mreže.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-27.2;15;15;MAT-B-09-007;MAT-B P02;Sa skice se čitaju duljine ravnih dionica po koordinatnoj mreži i zbrajaju u ukupan put.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-27.3;15;15;MAT-B-10-010|MAT-B-09-003;MAT-B P11|MAT-B P03;Djelomično. Na različitom dijelu putanja duljina izravne spojnice računa se Pitagorinim poučkom pa uspoređuje sa zbrojem dionica.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-28;16;16;MAT-B-10-014|MAT-B-09-007;MAT-B P14|MAT-B P02;Iz obujma leda i njegove promjene pri smrzavanju računa se potrebna voda i broj oblika.;;;Skupina
+MAT-B-2010-I-28.1;16;16;MAT-B-10-014|MAT-B-09-007;MAT-B P14|MAT-B P02;Obujam ledenoga kvadra korigira se zadanim faktorom povećanja obujma pri smrzavanju.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
+MAT-B-2010-I-28.2;16;16;MAT-B-10-014|MAT-B-09-007;MAT-B P14|MAT-B P02;Raspoloživa litra vode preračunava se u istu jedinicu i dijeli obujmom jednoga oblika.;52187de8e742777561dd0bdff8dc51a9de0d27e1ce4d9e432cd517c5d70439fe;1;Potvrđeno
