@@ -1,0 +1,71 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+GRK-2025-I-1;6;8;GRK-09-004;GRK-15;Prepoznaje od čega je bio napravljen most preko rijeke.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-2;6;8;GRK-09-004;GRK-15;Prepoznaje dodatno obilježje grada iz ulomka.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-3;6;8;GRK-09-004;GRK-15;Utvrđuje koliko se vojskovođa zadržao u gradu.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-4;6;8;GRK-09-004;GRK-15;Utvrđuje kako je vladar vježbao prema tekstu.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-5;9;9;GRK-09-001;GRK-10;Određuje rečeničnu službu prijedložnoga izraza.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-6;9;9;GRK-09-001;GRK-10;Određuje rečeničnu službu imenice uz particip.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-7;9;9;GRK-09-001;GRK-10;Određuje rečeničnu službu imenice s članom.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-8;10;10;GRK-09-006;GRK-13;Bira prijevod participa u kontekstu vojnoga pohoda (idiomatski bi se mogao prevesti i drukčije, pa za novu česticu treba suziti ponudu).;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-9;10;10;GRK-09-006;GRK-13;Bira prijevod glavnoga broja.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-10;10;10;GRK-09-006;GRK-13;Bira prijevod glagola dolaska.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-11;11;11;GRK-09-006;GRK-13;Bira prijevod čestoga pridjeva.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-12;11;11;GRK-11-001;GRK-20;Određuje književnu vrstu Ksenofontova djela.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-13;11;11;GRK-09-011;GRK-20;Prepoznaje sadržajno obilježje Ksenofontova povijesnoga djela.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-14;11;11;GRK-09-011;GRK-20;Objašnjava Ksenofontov nadimak obilježjem njegova stila.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-15;12;12;GRK-10-011;GRK-04;Mijenja broj pokazne zamjenice u genitivu.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-16;12;12;GRK-10-011;GRK-02;Mijenja broj imenice treće deklinacije u akuzativu.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-17;12;12;GRK-10-011;GRK-02;Mijenja broj imenice prve deklinacije u akuzativu.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-18;6;12;GRK-10-009;GRK-05;Pronalazi u tekstu aorist prema gramatičkom opisu.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-19;6;12;GRK-10-009;GRK-08;Pronalazi u tekstu particip aorista prema gramatičkom opisu.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-20;13;13;GRK-10-008;GRK-01;Stavlja naglasak na nominativ množine imenice druge deklinacije.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-21;13;13;GRK-10-008;GRK-01;Stavlja naglasak na dativ imenice prve deklinacije.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-22;13;13;GRK-10-008;GRK-01;Stavlja naglasak na dativ množine imenice srednjega roda.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-23;17;17;GRK-09-004;GRK-15;Utvrđuje gdje se prema stihu nalazi otok.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-24;17;17;GRK-09-004;GRK-15;Utvrđuje na što se odnosi navedeni broj u opisu otoka.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-25;17;17;GRK-09-005;GRK-15;Iz konteksta i komentara utvrđuje s kim je kretski kralj bio povezan.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-26;17;17;GRK-09-004;GRK-15;Utvrđuje broj sinova spomenutoga oca.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-27;18;18;GRK-09-002;GRK-11;Određuje značenjsku vrstu veznika.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-28;18;18;GRK-09-001;GRK-09;Određuje vrstu genitiva uz imenicu srodstva.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-29;18;18;GRK-09-001;GRK-12;Određuje sintaktičku vrstu participa.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-30;19;19;GRK-09-007;GRK-13;Prevodi imenicu u nominativu množine.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-31;19;19;GRK-09-007;GRK-13;Prevodi imenicu uz ime grada.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-32;19;19;GRK-09-007;GRK-13;Prevodi glagol u aoristu medija.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-33;19;19;GRK-09-007;GRK-13;Prevodi imenicu u genitivu epskoga oblika.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-34;20;20;GRK-09-009;GRK-18;Imenuje zazivanje muza na početku epa.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;1;Potvrđeno
+GRK-2025-I-35;20;20;GRK-09-009;GRK-18;Prepoznaje jezičnu pojavu u homerskom obliku imena (povijesno gledano duljina se može tumačiti i kao izvorna, što treba uzeti u obzir pri novoj čestici).;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-36;20;20;GRK-09-008;GRK-18;Imenuje epsku figuru uz vlastito ime.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-37;21;21;GRK-10-009;GRK-05;Određuje oblik prezenta glagola biti.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-38;21;21;GRK-10-009;GRK-05;Određuje oblik imperfekta.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-39;21;21;GRK-10-009;GRK-05;Određuje oblik imperfekta u medio-pasivu.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-40;22;22;GRK-10-009;GRK-05;Određuje oblik aorista atematskoga glagola.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-41;22;22;GRK-10-009;GRK-05;Određuje oblik tematskoga aorista.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-42;22;22;GRK-10-006;GRK-18;Bira ispravnu shemu daktilskoga heksametra.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-43;22;22;GRK-10-005;GRK-18;Imenuje razdvojeni izgovor dvoglasa.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-44;23;23;GRK-10-012;GRK-13;Pronalazi imenicu zadanoga značenja i navodi rječnički oblik.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-45;23;23;GRK-10-012;GRK-13;Pronalazi posvojnu zamjenicu i navodi rječnički oblik.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-46;23;23;GRK-10-012;GRK-13;Pronalazi imenicu za ime i navodi rječnički oblik.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-47;24;24;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za odbojnost prema ukrašavanju.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-48;24;24;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za prazan nadgrobni spomenik.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-49;24;24;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za spremište vina.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-50;25;25;GRK-11-012;GRK-17;Povezuje proročište s bogom kojemu je posvećeno.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-51;25;25;GRK-11-006;GRK-16;Imenuje cilj pohoda Argonauta.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-52;25;25;GRK-12-006;GRK-17;Imenuje otok s najstarijom grčkom naseobinom na Jadranu.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-53;25;25;GRK-11-013;GRK-17;Imenuje dešifrirano rano grčko pismo.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-54;25;25;GRK-10-002;GRK-20;Djelomično. Imenuje filozofa prema pojmu za prapočelo, a katalog pokriva samo obilježja predstavnika filozofije.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-55;25;25;GRK-11-004;GRK-19;Imenuje Euripidovu tragediju prema sadržaju.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-56;26;26;GRK-11-006;GRK-16;Prepoznaje junaka koji je ukinuo danak kretskom kralju.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-57;26;26;GRK-11-002;GRK-18;Prepoznaje autora epa o postanku bogova.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-58;26;26;GRK-11-007;GRK-16;Prepoznaje božicu prema priči o rođenju.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-59;26;26;GRK-11-006;GRK-16;Prepoznaje božicu kojoj je namijenjena žrtva iz trojanskoga ciklusa.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-60;27;27;GRK-09-011;GRK-20;Prepoznaje povjesničara prema etnografskim sadržajima.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-61;27;27;GRK-11-013;GRK-17;Izdvaja grad koji nije bio helenističko kulturno središte.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-62;27;27;GRK-11-002;GRK-20;Prepoznaje autora usporednih životopisa.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-63;27;27;GRK-11-013;GRK-17;Povezuje arheološko nalazište s antičkim gradom.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-64;27;27;GRK-11-006;GRK-16;Prepoznaje mitsko biće iz priče o Edipu.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-65;28;28;GRK-11-014;GRK-17;Prepoznaje uobičajeni antički materijal za pisanje knjiga.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-66;28;28;GRK-11-010;GRK-17;Prepoznaje naziv za roba koji prati odgoj dječaka.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-67;28;28;GRK-11-006;GRK-16;Prepoznaje proročicu kojoj se ne vjeruje.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-68;28;28;GRK-11-004;GRK-18;Prepoznaje liričara prema slici države kao broda.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-69;28;28;GRK-12-002;GRK-17;Prepoznaje sukobljene strane velikoga grčkog rata.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno
+GRK-2025-I-70;29;29;GRK-11-008;GRK-16;Prepoznaje sina epskoga junaka.;5cdaec63c8991a8b7a54352f05ee5053e5453fad44ad10662a1a05d7b2eaf6b1;2;Potvrđeno

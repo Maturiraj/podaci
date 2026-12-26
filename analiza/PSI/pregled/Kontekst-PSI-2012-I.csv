@@ -1,7 +1,7 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 PSI-2012-I-P1;4;4;PSI-11-002;PSI-16;Djelomično. Opis reaktivnosti veže se uz povijesnu tipologiju, bez usporedbe moderne strukture ličnosti.;fe35cbf888664754782d2ba3596c28f53ce23fb000b9c090673cca99fd69e848;1;Potvrđeno
 PSI-2012-I-P2;4;4;;;Traži se žlijezda koja luči pojedini hormon, izvan važećih kataloških ishoda.;fe35cbf888664754782d2ba3596c28f53ce23fb000b9c090673cca99fd69e848;1;Povijesna iznimka
-PSI-2012-I-P3;4;4;PSI-09-009;PSI-07;Djelomično. Povećanje osjetljivosti u mraku ključ naziva rekuperacijom, ali ponuđena osjetna adaptacija također je prihvaćen naziv za prilagodbu na tamu.;fe35cbf888664754782d2ba3596c28f53ce23fb000b9c090673cca99fd69e848;1;Otvoreno
+PSI-2012-I-P3;4;4;PSI-09-009;PSI-07;Djelomično. Razlikovati povećanje od smanjenja osjetljivosti prema nazivlju školskoga gradiva.;fe35cbf888664754782d2ba3596c28f53ce23fb000b9c090673cca99fd69e848;1;Potvrđeno
 PSI-2012-I-P4;4;4;PSI-11-003;PSI-16;Povratak ranijem obliku reagiranja tumači se mehanizmom obrane u opisanom sukobu.;fe35cbf888664754782d2ba3596c28f53ce23fb000b9c090673cca99fd69e848;1;Potvrđeno
 PSI-2012-I-P5;5;5;PSI-09-010;PSI-11;Izvedba naučenog pokreta razlikuje se od poznavanja činjenica i osobnih epizoda.;fe35cbf888664754782d2ba3596c28f53ce23fb000b9c090673cca99fd69e848;1;Potvrđeno
 PSI-2012-I-P6;5;5;PSI-10-010;PSI-12;Djelomično. Svojstvo testa omogućuje razlikovanje ispitanika bez objašnjenja raspodjele inteligencije.;fe35cbf888664754782d2ba3596c28f53ce23fb000b9c090673cca99fd69e848;1;Potvrđeno
@@ -29,7 +29,7 @@ PSI-2012-I-P27;14;16;PSI-10-002;PSI-09;Naučeni strah širi se s mora na druge s
 PSI-2012-I-P28;14;16;PSI-11-010;PSI-17;U tekstu se pronalazi primjer pripisivanja ljudskih namjera moru.;5d01aeb41e520d2047c3e224d9a590c19d3b17c1dd3754705e58d4f6523e5d0c;8;Potvrđeno
 PSI-2012-I-P29;14;17;PSI-10-002;PSI-09;Razlikuju se podražaji, reakcije i redoslijed stjecanja straha u situaciji s morskim ježem.;5d01aeb41e520d2047c3e224d9a590c19d3b17c1dd3754705e58d4f6523e5d0c;9;Potvrđeno
 PSI-2012-I-P30;18;18;PSI-09-009;PSI-07;Djelomično. Određuje se prag detekcije podražaja, bez objašnjenja kako nastaje perceptivna cjelina.;5d01aeb41e520d2047c3e224d9a590c19d3b17c1dd3754705e58d4f6523e5d0c;10;Potvrđeno
-PSI-2012-I-P31;18;18;PSI-09-009;PSI-07;Primjer iz ključa ne razdvaja fiziološko smanjenje osjetljivosti od navikavanja i prestanka usmjeravanja pažnje na zvuk.;5d01aeb41e520d2047c3e224d9a590c19d3b17c1dd3754705e58d4f6523e5d0c;10;Otvoreno
+PSI-2012-I-P31;18;18;PSI-09-009;PSI-07;Imenovati pojavu prestanka zamjećivanja stalnog zujanja prema školskom gradivu.;5d01aeb41e520d2047c3e224d9a590c19d3b17c1dd3754705e58d4f6523e5d0c;10;Potvrđeno
 PSI-2012-I-P32;18;18;;;Prepoznaje se tip mišljenja usmjeren na jedno rješenje testovnog zadatka, izvan izravnih zahtjeva važećega kataloga.;5d01aeb41e520d2047c3e224d9a590c19d3b17c1dd3754705e58d4f6523e5d0c;10;Povijesna iznimka
 PSI-2012-I-P33;18;18;PSI-09-010;PSI-11;Metoda provjere pamćenja prepoznaje se iz usporedbe početnog i ponovljenog učenja sadržaja.;5d01aeb41e520d2047c3e224d9a590c19d3b17c1dd3754705e58d4f6523e5d0c;10;Potvrđeno
 PSI-2012-I-P34;19;19;PSI-09-011;PSI-11;Procjenjuje se tijek gubitka zapamćenog sadržaja kad se on više ne ponavlja.;5d01aeb41e520d2047c3e224d9a590c19d3b17c1dd3754705e58d4f6523e5d0c;11;Potvrđeno

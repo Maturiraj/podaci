@@ -1,7 +1,7 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 FIZ-2020-I-K1-P1;4;4;FIZ-D22-010;FIZ-04;Put u četvrtoj sekundi razlika je ukupnih putova do kraja četvrte i treće sekunde.;dcb6290e97ba45b060da21e276c92a69fd98151f7f2d563b42272711c0db1787;1;Potvrđeno
 FIZ-2020-I-K1-P2;4;4;FIZ-D22-011|FIZ-D22-012;FIZ-06;Dijagram sila na loptu u jednolikom gibanju po podlozi bez trenja mora imati nultu rezultantu.;dcb6290e97ba45b060da21e276c92a69fd98151f7f2d563b42272711c0db1787;1;Potvrđeno
-FIZ-2020-I-K1-P3;5;5;FIZ-D23-008|FIZ-D23-005;FIZ-09|FIZ-08;Ključ rabi model u kojem je sila podloge okomita na brzinu. Iz stalnog iznosa brzine slijedi okomitost rezultante, ali pri oranju pojedinačna sila podloge može imati i tangencijalni doprinos koji uravnotežuje drugo djelovanje.;dcb6290e97ba45b060da21e276c92a69fd98151f7f2d563b42272711c0db1787;1;Otvoreno
+FIZ-2020-I-K1-P3;5;5;FIZ-D23-008|FIZ-D23-005;FIZ-09|FIZ-08;Precizirati na koju se sastavnicu sile podloge misli.;dcb6290e97ba45b060da21e276c92a69fd98151f7f2d563b42272711c0db1787;1;Potvrđeno
 FIZ-2020-I-K1-P4;5;5;FIZ-D22-014|FIZ-D23-004;FIZ-05|FIZ-08;Vodoravni hitac tumači se preko nepromijenjene vodoravne brzine i okomite brzine stečene pri spuštanju do točke T.;dcb6290e97ba45b060da21e276c92a69fd98151f7f2d563b42272711c0db1787;1;Potvrđeno
 FIZ-2020-I-K1-P5;6;6;FIZ-D23-009;FIZ-10;Omjeri masa i polumjera Marsa i Zemlje određuju omjer površinskih ubrzanja.;dcb6290e97ba45b060da21e276c92a69fd98151f7f2d563b42272711c0db1787;1;Potvrđeno
 FIZ-2020-I-K1-P6;6;6;FIZ-D24-001;FIZ-13|FIZ-14;Pri stalnom volumenu tlakovi se uspoređuju preko apsolutnih temperatura, nakon pretvorbe iz Celzijeve ljestvice.;dcb6290e97ba45b060da21e276c92a69fd98151f7f2d563b42272711c0db1787;1;Potvrđeno

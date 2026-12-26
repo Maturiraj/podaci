@@ -137,6 +137,18 @@ def prepare(plan):
         print('\nPOGLAVLJA',file=f)
         for r in rows(f'analiza/{plan}/Plan.csv'):
             print(r['Poglavlje'],r['Naslov'],sep=' | ',file=f)
+        repeated=Counter(r['Zahtjev'] for r in rows(f'analiza/{plan}/Katalog.csv'))
+        if max(repeated.values())>1:
+            print('\nPAŽNJA: isti tekst zahtjeva ponavlja se u različitim potpodručjima. Potpodručje odredi prema stranicama kataloga u nastavku.',file=f)
+            pages=defaultdict(set)
+            for r in rows(f'analiza/{plan}/Katalog.csv'):
+                if repeated[r['Zahtjev']]>1 and '#page=' in r['Referenca']:
+                    url,page=r['Referenca'].split('#page=')
+                    pages[url.split('/')[-1]].add(int(page))
+            for name,numbers in pages.items():
+                with fitz.open(root.parent/'izvori-skripti/katalozi'/name) as pdf:
+                    for n in sorted(numbers):
+                        print(f'-- katalog str. {n}','\n'.join(x.strip() for x in pdf[n-1].get_text().splitlines() if x.strip() not in ('','•')),sep='\n',file=f)
     for exam,questions in exams.items():
         with (folder/(exam+'.txt')).open('w',encoding='utf-8') as f:
             print('ISPIT',exam,'· zapisa',len(questions),file=f)
@@ -172,7 +184,7 @@ def save(plan,write=True):
         expected[v[0]][k]=v
     destination=root/'analiza'/subject/'pregled'
     if write:
-        destination.mkdir(exist_ok=True)
+        destination.mkdir(parents=True,exist_ok=True)
     total=Counter()
     faults=0
     for file in sorted((work/plan/'out').glob('*.csv')):

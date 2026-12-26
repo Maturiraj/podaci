@@ -41,6 +41,6 @@ INF-2025-I-P32.2;22;22;INF-09-008;INF-15;Prati drugo uvjetno ažuriranje uz zada
 INF-2025-I-P33.1;23;23;INF-09-008;INF-17;Locira pogrešku praćenjem ažuriranja najmanje dosad učitane vrijednosti.;86e4a9380ddd6eafe1f2e888ed9ef64f5f1386a9fbc4f1af61d5639c3f97f2f2;2;Potvrđeno
 INF-2025-I-P33.2;23;23;INF-09-008;INF-16;Ispravlja naredbu kojom se pri pronalasku manjeg elementa ažurira trenutačni minimum.;86e4a9380ddd6eafe1f2e888ed9ef64f5f1386a9fbc4f1af61d5639c3f97f2f2;2;Potvrđeno
 INF-2025-I-P34.1;24;24;INF-09-008;INF-14;Djelomično. Iz geometrije zadanoga crteža određuje zakret potreban za planiranje naredbi modula za crtanje.;86e4a9380ddd6eafe1f2e888ed9ef64f5f1386a9fbc4f1af61d5639c3f97f2f2;2;Potvrđeno
-INF-2025-I-P34.2;24;25;INF-09-008;INF-14;Sastavlja program za crtanje kućice pozivima zadanih funkcija. Ključ ostavlja Pythonovu naredbu za učitavanje s nezatvorenom zagradom.;86e4a9380ddd6eafe1f2e888ed9ef64f5f1386a9fbc4f1af61d5639c3f97f2f2;2;Otvoreno
+INF-2025-I-P34.2;24;25;INF-09-008;INF-14;U Python primjeru ključa zatvoriti zagradu.;86e4a9380ddd6eafe1f2e888ed9ef64f5f1386a9fbc4f1af61d5639c3f97f2f2;2;Potvrđeno
 INF-2025-I-P35;26;26;INF-09-008;INF-15;Sastavlja program koji prati potrošnju sladoleda i preostalu zalihu tijekom niza unosa.;86e4a9380ddd6eafe1f2e888ed9ef64f5f1386a9fbc4f1af61d5639c3f97f2f2;2;Potvrđeno
 INF-2025-I-P36;27;27;INF-09-008;INF-12;Sastavlja program s petljom koja obrađuje rezultate šutiranja dok se ne skupe dva dana s traženim uspjehom.;86e4a9380ddd6eafe1f2e888ed9ef64f5f1386a9fbc4f1af61d5639c3f97f2f2;3;Potvrđeno

@@ -1,6 +1,6 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 VJE-2014-I-P1;4;4;VJE-09-007;VJE-07;Broj knjiga odnosi se na katolički kanon. Druge kršćanske tradicije mogu imati drukčiji opseg kanona.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
-VJE-2014-I-P2;4;4;VJE-09-008;VJE-07;Ključ slijedi tradicionalno pripisivanje Otkrivenja evanđelistu Ivanu. Otkrivenje imenuje autora Ivanom, ali ga sam tekst ne identificira kao autora evanđelja.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Otvoreno
+VJE-2014-I-P2;4;4;VJE-09-008;VJE-07;Među evanđelistima odabrati onoga kojem predaja pripisuje Otkrivenje.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
 VJE-2014-I-P3;4;4;VJE-11-015;VJE-02;Učenje koje niječe punu jednakost Sina i Oca povezuje s povijesnim sporom oko Kristova božanstva.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
 VJE-2014-I-P4;4;4;VJE-14-001;VJE-18;Prvu zajednicu Isusovih učenika smješta u grad povezan s pouskrsnim događajima.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
 VJE-2014-I-P5;5;5;VJE-10-006;VJE-02;Ideološko isključivanje Boga iz društva razlikuje od procesa sekularizacije.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
@@ -17,7 +17,7 @@ VJE-2014-I-P15;10;10;VJE-10-007|VJE-12-008;VJE-02|VJE-13;Djelomično. Agnosticiz
 VJE-2014-I-P16;11;11;VJE-10-015;VJE-06;Ulogu mjerodavnog tumačenja povijesne Objave razlikuje od izvora iz kojih se prenosi.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
 VJE-2014-I-P17;11;11;VJE-09-001|VJE-12-006;VJE-03|VJE-14;Djelomično. Apsolutizaciju vlastitoga vjerovanja prepoznaje prema njezinu utjecaju na odnos prema drugima.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
 VJE-2014-I-P18;11;11;VJE-15-001;VJE-19;Djelomično. Imenovanje sazivatelja koncila povezuje s nastojanjem približavanja Crkve suvremenom svijetu.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
-VJE-2014-I-P19;11;11;VJE-09-004;VJE-03;Ključ polazi od usporedbe triju abrahamskih religija. Tvrdnja o najmlađoj monoteističkoj religiji bez ograničenja obuhvata ne uzima u obzir kasnije nastale religije.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Otvoreno
+VJE-2014-I-P19;11;11;VJE-09-004;VJE-03;Imenovati religiju koja se u školskom gradivu navodi kao najmlađa monoteistička.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
 VJE-2014-I-P20;12;12;VJE-10-019;VJE-09;Isusovo raspeće smješta u rimski politički okvir njegove povijesne epohe.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
 VJE-2014-I-P21;12;12;VJE-09-008;VJE-07;Psalme povezuje s izvornim jezikom starozavjetnoga bogoštovlja.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno
 VJE-2014-I-P22;12;12;VJE-14-010;VJE-20;Prepoznaje srednjovjekovnu vjersku skupinu povezanu s okolnostima križarskih ratova i razvoja inkvizicije.;fef412360540095585459df1189e76da85cdb4240db8e17a38740add231e4f92;1;Potvrđeno

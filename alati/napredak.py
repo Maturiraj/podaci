@@ -296,10 +296,18 @@ def short():
 
 [Sve pojedinosti po fazama](Napredak-pojedinosti.md) · [Otvorene stavke](rokovi-obradeni/Otvorene-stavke.csv) · [Prosudbe](rokovi-obradeni/Prosudbe.csv) · [PR-ovi](rokovi-obradeni/PR-ovi.csv) · [Raspodjela veza](rokovi-obradeni/Dokazi-veza.csv) · [Katalozi i vremenici](rokovi-obradeni/Katalozi/README.md) · [Obnova](Obnova.md)'''
 
+def kind_of(r):
+    text=r['Obrazloženje'].lower()
+    if not r['Ključ SHA256'] or 'nema ključa' in text or 'crtic' in text:
+        return 'Ključ nije objavljen'
+    if any(x in text for x in ('dvije','dva ','oba ','više točnih','jednoznač','druga ponuđena','i druga','istoznačn')):
+        return 'Zadatak nejednoznačan'
+    return 'Ključ sporan'
+
 def exceptions():
     """Popis svih otvorenih stavki s vrstom iznimke; vrste su u analiza/Vrste-iznimki.csv."""
     kinds={r['ID']:r['Vrsta'] for r in rows('analiza/Vrste-iznimki.csv')}
-    result=[[plan_of(r['ID']),r['ID'],kinds.get(r['ID'],'Nerazvrstano'),r['Obrazloženje'],r['Od stranice'],r['Stranica ključa'],r['NCVVO']] for r in rows('rokovi-obradeni/Prosudbe.csv') if r['Status']=='Otvoreno']
+    result=[[plan_of(r['ID']),r['ID'],kinds.get(r['ID']) or kind_of(r),r['Obrazloženje'],r['Od stranice'],r['Stranica ključa'],r['NCVVO']] for r in rows('rokovi-obradeni/Prosudbe.csv') if r['Status']=='Otvoreno']
     for r in rows('rokovi-obradeni/HRV/Provjerene-veze.csv'):
         if r['Odluka'].startswith('Otvoreno') or 'crtice' in r['Odluka']:
             result.append(['HRV',r['ID'],'Ključ nije objavljen',r['Odluka'],r.get('PDF stranica',''),'',r.get('NCVVO','')])

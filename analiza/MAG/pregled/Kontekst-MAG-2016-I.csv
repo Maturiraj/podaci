@@ -1,0 +1,45 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2016-I-1;5;5;MAG-19-003;MAG-06;Određuje tip lika karakterističan za ruski realizam.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-2;5;5;MAG-14-008;MAG-03;Objašnjava naziv društvenog sloja iz djela.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-3;5;5;MAG-14-004;MAG-03;Tumači tvrdnju o tipu junaka autorovih djela.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-4;5;5;MAG-18-006;MAG-01;Određuje žanr djela.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-5;6;6;MAG-14-001;MAG-08;Imenuje glavnog lika djela.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-6;6;6;MAG-14-008;MAG-03;Karakterizira glavnog lika.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-7;6;6;MAG-14-001;MAG-08;Prisjeća se zanimanja glavnog lika.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-8;6;6;MAG-14-008;MAG-03;Određuje događaj koji mijenja ritam junakova života.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-9;6;6;MAG-14-001;MAG-08;Prisjeća se mjesta ključnog događaja radnje.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-10;7;7;MAG-19-006;MAG-03;Objašnjava fantastični element završetka djela.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-11;7;7;MAG-14-006;MAG-08;Prepoznaje prevladavajuću vrstu komike.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-12;7;7;MAG-17-001;MAG-13;Određuje vrstu podredne složene rečenice.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-13;7;7;MAG-15-013;MAG-12;Određuje glagolsko stanje istaknutog glagola.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-14;9;9;MAG-20-003;MAG-05;Navodi naziv kojim se autor uobičajeno spominje.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-15;9;9;MAG-19-002;MAG-05;Smješta autora u razdoblje prosvjetiteljstva.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-16;9;9;MAG-20-003;MAG-05;Navodi način na koji je autor organizirao književni život.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-17;9;9;MAG-19-002;MAG-05;Izdvaja cilj koji nije dio autorova književnog programa.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-18;10;10;MAG-20-004;MAG-05;Povezuje djelo s autorovom djelatnošću.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-19;8;10;MAG-18-006;MAG-01;Određuje žanrovsku vrstu zbirke.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-20;8;10;MAG-14-006;MAG-05;Karakterizira stil pjesama zbirke.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-21;8;10;MAG-20-003;MAG-05;Otkriva autora skrivenog iza pseudonima.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-22;8;10;MAG-14-008;MAG-05;Tumači sadržaj kratke pjesme.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-23;8;11;MAG-14-004;MAG-05;Tumači poruku epigrama o jeziku.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-24;11;11;MAG-19-004;MAG-02;Izdvaja netočnu tvrdnju o distihu.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-25;11;11;MAG-19-002;MAG-05;Određuje tko su bili protivnici jezične obnove.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-26;11;11;MAG-20-004;MAG-05;Navodi kako je završila autorova borba za obnovu jezika.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-27;11;11;MAG-19-002;MAG-05;Izdvaja pojavu koju autorov jezični program nije osuđivao.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-28;13;13;MAG-20-003;MAG-07;Navodi pjesnikovo izvorno prezime.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-29;13;13;MAG-20-003;MAG-07;Navodi razlog pjesnikova odvođenja u radni logor.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-30;13;13;MAG-20-004;MAG-07;Navodi odakle je krenuo prisilni marš.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-31;12;13;MAG-14-008;MAG-07;Određuje temu pjesme.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-32;12;14;MAG-14-004;MAG-02;Tumači što dočarava grafički istaknuta cezura.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-33;14;14;MAG-20-004;MAG-07;Navodi gdje je pronađena pjesnikova bilježnica.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-34;12;14;MAG-14-005;MAG-07;Određuje rečenicu pjesme u kojoj se javljaju slike razaranja.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-35;12;14;MAG-19-003;MAG-07;Određuje stilski pravac slika kojima se izražava nada.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-36;12;14;MAG-15-013;MAG-12;Određuje vrste riječi koje obilježavaju misaoni obrat.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-37;12;15;MAG-17-001;MAG-14;Bira istoznačnicu riječi iz pjesme.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-38;15;15;MAG-15-012;MAG-10;Prepoznaje suglasnički zakon u glagolskom obliku.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-39;12;15;MAG-17-001;MAG-13;Određuje vrstu podređenosti među surečenicama.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-40;12;15;MAG-15-013;MAG-12;Određuje vrstu riječi u predikatu.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-41;16;16;MAG-15-013;MAG-13;Povezuje riječi u rečenici s njihovom službom.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-42;17;17;MAG-18-006;MAG-01;Povezuje žanrovske nazive stranog podrijetla s mađarskim nazivima.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-43;18;18;MAG-16-002|MAG-17-001;MAG-14;Bira pravilan oblik među sličnim riječima u rečenicama.;2c0fad0eb8bd9ec9b3dd97f8094f83000e014d86b35c6a83c16836bdcbe8ef9c;1;Potvrđeno
+MAG-2016-I-E;1;8;MAG-19-008|MAG-18-004;MAG-19;Piše interpretativni i problemski esej uz polazne tekstove, a paket ne sadrži kriterije bodovanja.;;;Pisanje

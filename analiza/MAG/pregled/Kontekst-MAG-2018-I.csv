@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2018-I-1;4;5;MAG-14-008;MAG-08;Određuje temu soneta, pri čemu su ponuđene formulacije neprecizne.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-2;4;5;MAG-18-006;MAG-01;Određuje pjesnički oblik prema strukturi.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-3;4;5;MAG-17-001;MAG-14;Ključ riječi pripisuje značenje koje ne odgovara kontekstu soneta, a jasno odgovara druga ponuđena mogućnost.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Otvoreno
+MAG-2018-I-4;4;5;MAG-14-004;MAG-14;Tumači značenje slikovitog izraza.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-5;4;5;MAG-19-002|MAG-14-005;MAG-05;Treća strofa slabo podupire obilježje iz ključa, a barem jedna druga mogućnost jednako se može braniti.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Otvoreno
+MAG-2018-I-6;6;6;MAG-20-003;MAG-08;Imenuje nadahnuće pjesnika.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-7;4;6;MAG-17-001;MAG-14;Određuje pojam podređen značenju višeznačne riječi.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-8;4;6;MAG-15-013;MAG-13;Određuje padežni oblik koji odgovara riječi u stihu.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-9;6;6;MAG-15-011;MAG-10;Određuje vrstu suglasnika prema načinu tvorbe.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-10;7;8;MAG-17-001;MAG-14;Objašnjava značenje arhaičnog glagolskog oblika.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-11;7;8;MAG-17-004;MAG-14;Određuje vrstu teksta prema načinu izražavanja.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-12;7;8;MAG-18-007;MAG-02;Prepoznaje stilsku figuru u stihu.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-13;7;8;MAG-14-006;MAG-04;Određuje životni osjećaj monologa.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-14;7;8;MAG-14-005;MAG-04;Izdvaja sadržaj koji se iz ulomka ne može iščitati.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-15;9;9;MAG-14-008;MAG-08;Imenuje lik koji utjelovljuje zlo.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-16;9;9;MAG-14-001;MAG-08;Prisjeća se mjesta susreta u djelu.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-17;9;9;MAG-18-006;MAG-04;Određuje žanr djela.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-18;7;9;MAG-15-013;MAG-13;Određuje sintaktičku službu skupine riječi.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-19;9;9;MAG-15-012;MAG-10;Prepoznaje suglasnički zakon u zadanim riječima.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-20;10;10;MAG-16-002;MAG-14;Određuje pravopisno načelo u istaknutim riječima.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-21;11;12;MAG-14-001;MAG-06;Pronalazi trajanje izrečene kazne.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-22;11;12;MAG-14-001;MAG-06;Pronalazi srodstvo među likovima.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-23;11;12;MAG-17-001;MAG-14;Objašnjava značenje višeznačne riječi u kontekstu.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-24;11;12;MAG-14-008;MAG-06;Karakterizira suca na temelju ulomka.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-25;11;12;MAG-14-001;MAG-06;Pronalazi kako sudac obrazlaže preokret.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-26;13;13;MAG-14-001;MAG-06;Nijedna ponuđena mogućnost ne odgovara prijestupu zbog kojeg je lik u djelu osuđen.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Otvoreno
+MAG-2018-I-27;11;13;MAG-14-008;MAG-06;Zaključuje po čemu se vidi naivnost obitelji.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-28;11;13;MAG-14-008;MAG-06;Određuje društveni sloj likova.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-29;13;13;MAG-20-004;MAG-06;Određuje žanr autorovih najvećih uspjeha.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-30;11;13;MAG-14-004;MAG-06;Izvodi pouku djela.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-31;14;14;MAG-20-004;MAG-06;Imenuje zbirku u kojoj je djelo objavljeno.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-32;14;14;MAG-17-001;MAG-13;Određuje vrstu zavisne surečenice.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-33;14;14;MAG-15-013;MAG-12;Određuje vrstu riječi poimeničenog oblika.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-34;15;16;MAG-17-001;MAG-14;Objašnjava značenje arhaičnog naziva vojnika.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-35;15;16;MAG-18-009;MAG-02;Određuje sustav i oblik stiha epa.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-36;16;16;MAG-14-008;MAG-05;Određuje glavnu temu epa.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-37;16;16;MAG-14-001;MAG-05;Prisjeća se tko vodi anđele u završetku epa.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-38;16;16;MAG-18-006|MAG-20-004;MAG-01;Određuje žanr djela kao prvog takvog na mađarskom jeziku.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-39;15;17;MAG-15-013;MAG-12;Izdvaja spoj koji nije imenska riječ s poslijelogom.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-40;15;17;MAG-17-001;MAG-12;Određuje suvremeni oblik arhaičnog glagolskog oblika.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-41;18;18;MAG-18-006;MAG-01;Imenuje djelo u kojem autor iznosi umjetnički program.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-42;18;18;MAG-18-009;MAG-02;Određuje pjesnički oblik bez pravilnog ritma i rime.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-43;18;18;MAG-18-006;MAG-01;Prepoznaje oblik prema značenju njegova naziva.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-44;19;19;MAG-20-004;MAG-05;Navodi vrijeme nastanka srednjovjekovne legende.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-45;19;19;MAG-14-001;MAG-08;Prisjeća se mjesta školovanja dramskog junaka.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-46;19;19;MAG-20-004;MAG-05;Imenuje žanr koji je autor uveo u mađarsku književnost.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-47;19;19;MAG-20-004;MAG-05;Navodi godinu nastanka zbirke propovijedi.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-48;19;19;MAG-20-003;MAG-05;Navodi koja je djela autor smatrao najvažnijima.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-49;20;20;MAG-20-002;MAG-08;Imenuje uspješno djelo francuskog autora.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-50;20;20;MAG-14-008;MAG-08;Navodi s kim je publika poistovjetila junaka djela.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-51;20;20;MAG-20-003;MAG-06;Imenuje sudionike prve rasprave o plagijatu.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-52;20;20;MAG-19-003;MAG-06;Izdvaja obilježje koje nije realističko.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-53;20;20;MAG-20-003;MAG-07;Imenuje urednika književnog časopisa.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-54;21;21;MAG-14-001;MAG-08;Prisjeća se događaja kojim počinje roman.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-55;21;21;MAG-20-004;MAG-07;Imenuje posljednju zbirku objavljenu za pjesnikova života.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-56;22;22;MAG-15-013;MAG-11;Određuje dvije morfološke službe jednog samoglasnika.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-57;22;22;MAG-17-001;MAG-11;Određuje vrstu atributnog odnosa u složenici.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-58;22;22;MAG-15-013;MAG-12;Određuje vrstu riječi u rečenici.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-59;23;23;MAG-16-004;MAG-14;Tumači značenje ustaljenog izraza.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-60;23;23;MAG-17-001;MAG-14;Određuje podrijetlo posuđenice.;be0da621fb7cec9d766dee35e1d79a67395d8ab9249e7b15c2a7bdda058e3778;1;Potvrđeno
+MAG-2018-I-E;4;7;MAG-19-008|MAG-18-004;MAG-19;Piše jedan od dva interpretativna eseja, a paket ne sadrži kriterije bodovanja.;;;Pisanje

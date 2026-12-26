@@ -24,7 +24,7 @@ INF-2016-II-P22;10;10;INF-09-009;INF-18;Određuje ispis u ćeliji nakon sortiran
 INF-2016-II-P23;11;11;INF-09-004;INF-04;Pretvara dekadski broj s razlomljenim dijelom u binarni zapis.;ecf061e900783e6a1dacc850fb117286cefd95c1746ed43426043919ee773088;1;Potvrđeno
 INF-2016-II-P24;11;11;INF-09-004;INF-04;Pretvara heksadekadski broj u binarni zapis i broji pojave traženog uzorka.;ecf061e900783e6a1dacc850fb117286cefd95c1746ed43426043919ee773088;1;Potvrđeno
 INF-2016-II-P25;11;11;INF-09-005;INF-06;Pojednostavnjuje složenu kombinaciju logičkih operacija.;ecf061e900783e6a1dacc850fb117286cefd95c1746ed43426043919ee773088;1;Potvrđeno
-INF-2016-II-P26;11;11;INF-09-004;INF-05;Računa veličinu kodiranog teksta. Ključ označuje binarnu veličinu s MB umjesto MiB.;ecf061e900783e6a1dacc850fb117286cefd95c1746ed43426043919ee773088;1;Otvoreno
+INF-2016-II-P26;11;11;INF-09-004;INF-05;Zamijeniti oznaku jedinice binarnom (MiB).;ecf061e900783e6a1dacc850fb117286cefd95c1746ed43426043919ee773088;1;Potvrđeno
 INF-2016-II-P27;12;12;INF-09-004;INF-05;Iz širine registra određuje najveći pozitivan cijeli broj u dvojnom komplementu.;ecf061e900783e6a1dacc850fb117286cefd95c1746ed43426043919ee773088;1;Potvrđeno
 INF-2016-II-P28;12;12;INF-09-004;INF-05;Djelomično. Prepoznaje normirani pomak za zapis eksponenta realnog broja u standardu IEEE 754.;ecf061e900783e6a1dacc850fb117286cefd95c1746ed43426043919ee773088;1;Potvrđeno
 INF-2016-II-P29;12;12;INF-09-007;INF-09;Računa aritmetičke dijelove izraza, uspoređuje vrijednosti i vrednuje logički spoj.;ecf061e900783e6a1dacc850fb117286cefd95c1746ed43426043919ee773088;1;Potvrđeno

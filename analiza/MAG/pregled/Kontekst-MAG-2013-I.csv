@@ -1,0 +1,45 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2013-I-1;5;5;MAG-20-004;MAG-06;Navodi žanr kojim je autor stekao priznanje.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-2;5;5;MAG-20-004;MAG-06;Imenuje zbirku u kojoj je novela objavljena.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-3;5;5;MAG-20-004;MAG-06;Navodi broj djela u zbirci.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-4;4;5;MAG-20-003;MAG-06;Određuje društveni sloj prema kojem autor pokazuje naklonost.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-5;4;6;MAG-14-001;MAG-06;Iz opisa u tekstu zaključuje o godišnjem dobu radnje.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-6;4;6;MAG-14-001;MAG-06;Pronalazi razlog osude sporednog lika.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-7;4;6;MAG-14-001;MAG-06;Pronalazi trajanje kazne izrečene u tekstu.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-8;4;6;MAG-14-001;MAG-06;Pronalazi što se s osuđenom djevojkom dogodilo prije rasprave.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-9;4;6;MAG-14-001;MAG-06;Pronalazi tko preuzima nadoknadu štete.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-10;4;7;MAG-14-005;MAG-06;Izdvaja osobinu koja ne pripada glavnom liku.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-11;4;7;MAG-14-008;MAG-06;Karakterizira lik suca na temelju postupaka.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-12;4;7;MAG-14-001;MAG-06;Pronalazi kako sudac obrazlaže preokret.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-13;4;7;MAG-15-013;MAG-13;Prepoznaje sintagmu koja nije atributna.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-14;4;7;MAG-15-013;MAG-13;Određuje strukturni tip citirane rečenice.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-15;10;10;MAG-20-004;MAG-07;Navodi broj pjesnikovih ekloga.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-16;10;10;MAG-20-005;MAG-07;Imenuje antičkog pjesnika od kojeg je preuzet žanr.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-17;10;10;MAG-18-006;MAG-01;Imenuje antičku pastirsku poeziju.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-18;8;10;MAG-18-006|MAG-18-009;MAG-01|MAG-02;Određuje oblik i versifikaciju od kojih je pjesma građena.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-19;8;11;MAG-14-005;MAG-07;Izdvaja sliku koja ne pripada idili.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-20;8;11;MAG-14-004;MAG-07;Tumači smisao spominjanja dvojice pjesnika.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-21;8;11;MAG-14-008;MAG-07;Tumači sudbinu poezije u ratnim okolnostima.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-22;8;11;MAG-14-004;MAG-07;Tumači značenje usporedbe s drvetom.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-23;8;11;MAG-14-005;MAG-07;Izdvaja osjećaj koji pjesma ne izražava.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-24;8;12;MAG-14-006;MAG-07;Određuje ugođaj slika prirode u okviru pjesme.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-25;11;12;MAG-17-001;MAG-14;Određuje vrstu podredne složenice.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-26;12;12;MAG-15-013;MAG-12;Određuje vrstu riječi glagolskog oblika u sintagmi.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-27;12;12;MAG-15-012;MAG-10;Prepoznaje suglasnički zakon u zadanoj riječi.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-28;14;14;MAG-20-003;MAG-06;Navodi pjesnikovo rodno mjesto.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-29;13;14;MAG-18-006;MAG-01;Svrstava pjesmu u tematsku vrstu lirike.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-30;13;14;MAG-14-001;MAG-06;Pronalazi rijeke koje omeđuju opisani kraj.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-31;13;14;MAG-14-004;MAG-06;Tumači simboličko značenje krajolika.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-32;13;15;MAG-14-005;MAG-06;Određuje o čemu pjesma govori osim o ljepoti kraja.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-33;13;15;MAG-14-004|MAG-18-007;MAG-02;Tumači značenje metafore ptice.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-34;13;15;MAG-18-007;MAG-02;Pronalazi strofu s najviše onomatopeje.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-35;13;15;MAG-14-001;MAG-06;Izdvaja najvažniji događaj u životu salaša prema pjesmi.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-36;13;15;MAG-18-007;MAG-02;Određuje čime pjesnik izražava odnos prema krajoliku, iako formulacija dopušta i šire tumačenje.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-37;13;16;MAG-18-007;MAG-02;Određuje koja izražajna sredstva oživljavaju krajolik.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-38;13;16;MAG-19-011|MAG-20-005;MAG-08;Povezuje motive završne strofe s drugom pjesmom.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-39;16;16;MAG-15-013;MAG-12;Izdvaja glagol među ponuđenim oblicima.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-40;16;16;MAG-17-001;MAG-13;Određuje odnos surečenica u citiranoj rečenici.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-41;17;17;MAG-20-005|MAG-14-001;MAG-08;Povezuje književne parove s autorima.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-42;18;18;MAG-15-013;MAG-12;Povezuje vrste pomoćnih riječi s primjerima.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-43;19;19;MAG-16-002|MAG-17-001;MAG-14;Bira pravilne pravopisne i gramatičke oblike u nizu rečenica.;282dd053910c697b14b3d8d748c972d0bceba477739717786c1ad01552f7fe09;1;Potvrđeno
+MAG-2013-I-E;1;9;MAG-19-008|MAG-18-004;MAG-19;Piše interpretativni i problemski esej uz polazne tekstove, a paket ne sadrži kriterije bodovanja.;;;Pisanje

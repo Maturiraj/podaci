@@ -16,7 +16,7 @@ INF-2017-II-P14;7;7;INF-09-005;INF-06;Povezuje logička vrata iz slike s logičk
 INF-2017-II-P15;7;7;INF-09-005;INF-06;Povezuje složeni uvjet koji uključuje djeljivost i cjelobrojno dijeljenje s opisom brojeva koji ga zadovoljavaju.;74e4357462926beec6d5309464e99205a341a18c6d0e276eca39b2f2395d5434;1;Potvrđeno
 INF-2017-II-P16;8;8;INF-09-008;INF-10;Prati aritmetičke naredbe i uvjet koji određuje granu ispisa.;74e4357462926beec6d5309464e99205a341a18c6d0e276eca39b2f2395d5434;1;Potvrđeno
 INF-2017-II-P17;8;8;INF-09-008;INF-12;Prepoznaje algoritam za pronalazak odgovarajućega manjeg višekratnika.;74e4357462926beec6d5309464e99205a341a18c6d0e276eca39b2f2395d5434;1;Potvrđeno
-INF-2017-II-P18;9;9;INF-09-008;INF-15;Dopunjuje računanje prosjeka ocjena u petlji sa završnim unosom. Ključ ne obrađuje početni unos nule, pri kojemu bi prosjek zahtijevao dijeljenje nulom.;74e4357462926beec6d5309464e99205a341a18c6d0e276eca39b2f2395d5434;1;Otvoreno
+INF-2017-II-P18;9;9;INF-09-008;INF-15;Navesti da se unosi barem jedna ocjena.;74e4357462926beec6d5309464e99205a341a18c6d0e276eca39b2f2395d5434;1;Potvrđeno
 INF-2017-II-P19;10;10;INF-09-013;INF-22;Povezuje sigurnosnu oznaku u protokolu HTTPS sa zaštitom komunikacije.;74e4357462926beec6d5309464e99205a341a18c6d0e276eca39b2f2395d5434;1;Potvrđeno
 INF-2017-II-P20;10;10;INF-09-010;INF-20;Djelomično. Iz količine podataka oba uređaja i zajedničkog kapaciteta mreže računa najmanje vrijeme slanja.;74e4357462926beec6d5309464e99205a341a18c6d0e276eca39b2f2395d5434;1;Potvrđeno
 INF-2017-II-P21;10;10;INF-09-005;INF-06;Pojednostavnjuje zadani logički izraz uz ograničenje broja operacija i operanada.;74e4357462926beec6d5309464e99205a341a18c6d0e276eca39b2f2395d5434;1;Potvrđeno

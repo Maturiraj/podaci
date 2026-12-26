@@ -1,0 +1,61 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2010-II-1;4;4;LAT-A-10-001;LATA-01;Primjenjuje pravila tradicionalnoga izgovora na rečenicu.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-2;4;4;LAT-A-10-005;LATA-02;Tvori nominativ jednine pridjeva iz oblika u rečenici.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-3;4;4;LAT-A-10-006;LATA-02;Bira oblik osobne zamjenice koji zahtijeva rečenica.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-4;5;5;LAT-A-10-005;LATA-02;Broj zapisuje rimskim znamenkama.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-5;5;5;LAT-A-10-005;LATA-03;Tvori komparativ zadanoga priloga.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-6;6;6;LAT-A-10-006;LATA-01;Upisuje vokativ množine imenice.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-7;6;6;LAT-A-10-006;LATA-02;Upisuje oblik upitnoga pridjeva uz imenicu.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-8;7;7;LAT-A-10-002;LATA-01;Određuje mjesto naglaska u pridjevu.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-9;7;7;LAT-A-10-005;LATA-05;Preoblikuje aktivni glagolski oblik u pasivni.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-10;7;7;LAT-A-10-009;LATA-14;Određuje vrstu zavisne rečenice s veznikom si.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-11;8;8;LAT-A-10-013;LATA-17;Odabire antonim zadanoga glagola.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-12;8;8;LAT-A-12-006;LATA-17;Prepoznaje riječ latinskoga podrijetla.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-13;8;8;LAT-A-11-007;LATA-22;Navodi podjelu zlatnoga doba rimske književnosti.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-14;8;8;LAT-A-12-004;LATA-20;Pretvara rimski datum u suvremeni.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-15;9;9;LAT-A-12-008;LATA-17;Tumači značenje latinske izreke.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-16;10;10;LAT-A-10-012;LATA-17;Navodi rječnički oblik glagola iz kojega je izvedena suvremena riječ.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-17;10;10;LAT-A-10-012;LATA-17;Navodi rječnički oblik i značenje glagola.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-18;10;10;LAT-A-12-005;LATA-20;Imenuje rimsku stambenu zgradu.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-19;10;10;LAT-A-12-007;LATA-17;Imenuje pojam vezan uz rukopisnu baštinu.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-20;11;11;LAT-A-12-005;LATA-19;Imenuje slavoluk uz poznatu rimsku građevinu.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-21;12;14;LAT-A-11-004;LATA-18;Utvrđuje na koju se osobu iz teksta odnosi opća imenica.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-22;14;14;LAT-A-11-004;LATA-18;Izdvaja temelje zaključka lika iz rečenice.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-23;14;14;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje otkuda su dovedeni ljudi.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-24;15;15;LAT-A-11-002;LATA-18;Određuje logički subjekt odnosne rečenice.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-25;12;15;LAT-A-11-004;LATA-18;Iz teksta izdvaja kakva je bila stvar.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-26;15;15;LAT-A-11-004;LATA-18;Tumači smisao dviju suprotstavljenih infinitivnih tvrdnji.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-27;15;15;LAT-A-11-005;LATA-15;Odabire točan prijevod rečenice.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-28;16;16;LAT-A-11-002;LATA-10;Određuje na koga se odnosi particip u rečenici.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-29;12;16;LAT-A-11-004;LATA-18;Iz teksta izdvaja rok u danima.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-30;12;16;LAT-A-11-004;LATA-18;Iz teksta utvrđuje kome su prenesene riječi.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-31;17;17;LAT-A-10-005;LATA-01;Mijenja broj sintagme s imenicom srednjega roda.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-32;17;17;LAT-A-10-004;LATA-04;Potpuno određuje glagolski oblik.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-33;17;17;LAT-A-11-001;LATA-08;Određuje rečeničnu službu imenice uz drugu imenicu.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-34;12;17;LAT-A-10-007;LATA-10;Pronalazi ablativ apsolutni bez participa.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-35;17;17;LAT-A-11-010;LATA-22;Povezuje sadržaj s autorovim govorom.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-36;18;18;LAT-A-11-024;LATA-22;Poznaje autorov govornički stil.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-37;18;18;LAT-A-11-008;LATA-22;Svrstava govore u vrstu govorništva.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-38;18;18;LAT-A-11-010;LATA-22;Svrstava djelo u skupinu autorova opusa.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-39;18;18;LAT-A-11-006;LATA-19;Povezuje antičko područje iz teksta s današnjom pokrajinom.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-40;18;18;LAT-A-12-005;LATA-20;Imenuje govornicu na Forumu.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-41;20;20;LAT-A-11-002;LATA-15;Određuje imenicu uz koju stoji pokazna zamjenica.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-42;20;20;LAT-A-11-002;LATA-08;Određuje imenicu uz koju stoji atribut.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-43;20;20;LAT-A-11-005;LATA-10;Odabire prijevod participa u stihovima.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-44;21;21;LAT-A-11-004;LATA-18;Tumači čija je i prema komu usmjerena ljubav u stihu.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-45;19;21;LAT-A-11-004;LATA-18;Iz stihova utvrđuje tko je pristao na brak.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-46;21;21;LAT-A-11-005;LATA-18;Odabire prijevod dijela stihova.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-47;21;21;LAT-A-11-005;LATA-08;Prevodi genitiv množine u kraćem obliku.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-48;22;22;LAT-A-11-004;LATA-18;Iz stihova utvrđuje komu se pripisuje blagodat.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-49;19;22;LAT-A-11-004;LATA-18;Iz stihova utvrđuje na koga se odnosi superlativ.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-50;19;22;LAT-A-11-004|LAT-A-12-001;LATA-21;Zaključuje o rodbinskoj vezi mitoloških likova.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-51;22;22;LAT-A-10-005;LATA-01;Sintagmu iz množine prebacuje u jedninu.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-52;23;23;LAT-A-10-005;LATA-05;Preoblikuje aktivni perfekt u pasivni.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-53;23;23;LAT-A-10-007;LATA-09;Prepoznaje infinitivnu konstrukciju uz pasivni glagol.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-54;23;23;LAT-A-11-001;LATA-08;Određuje rečeničnu službu akuzativa.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-55;23;23;LAT-A-10-011;LATA-16;Djelomično. Primjenjuje elizije pri metričkome čitanju stiha.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-56;23;23;LAT-A-11-010;LATA-22;Prepoznaje podatak iz pjesnikova života.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-57;24;24;LAT-A-11-026;LATA-17;Razlikuje navode prema autoru.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-58;24;24;LAT-A-11-009;LATA-22;Uspoređuje vrijeme djelovanja autora.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-59;24;24;LAT-A-12-001;LATA-21;Imenuje božanstvo mora.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno
+LAT-A-2010-II-60;24;24;LAT-A-12-001;LATA-21;Imenuje suprugu vrhovnoga boga.;43742a018dee5f9757eb7e85b59f8d66a60a9ccc18be2f61fe368ae88eb8853c;1;Potvrđeno

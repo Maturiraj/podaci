@@ -17,7 +17,7 @@ INF-2012-II-P15;10;10;INF-09-005;INF-06;Prepoznaje logički izraz na temelju zad
 INF-2012-II-P16;10;10;INF-09-007;INF-09;Prepoznaje naredbu koja zadržava strukturu zadanoga matematičkog izraza.;0568903ff5ca75c8d6dcee2021e02708d267106b37e7b4a02a2bfd5c72659da0;1;Potvrđeno
 INF-2012-II-P17;10;10;INF-09-007;INF-09;Prati aritmetičke izraze i međusobno ovisna pridruživanja do zadanih vrijednosti.;0568903ff5ca75c8d6dcee2021e02708d267106b37e7b4a02a2bfd5c72659da0;1;Potvrđeno
 INF-2012-II-P18;11;11;INF-09-008;INF-12;Prati smanjenje upravljačke varijable i zaključuje može li uvjet petlje prestati vrijediti.;0568903ff5ca75c8d6dcee2021e02708d267106b37e7b4a02a2bfd5c72659da0;1;Potvrđeno
-INF-2012-II-P19;11;11;INF-09-008;INF-13;Dopunjuje kriterij za prepoznavanje prostoga broja. Objavljeni postupak nema provjeru da je prirodni broj veći od jedan.;0568903ff5ca75c8d6dcee2021e02708d267106b37e7b4a02a2bfd5c72659da0;1;Otvoreno
+INF-2012-II-P19;11;11;INF-09-008;INF-13;U zadatku ograničiti n na brojeve veće od jedan.;0568903ff5ca75c8d6dcee2021e02708d267106b37e7b4a02a2bfd5c72659da0;1;Potvrđeno
 INF-2012-II-P20;12;12;INF-09-007;INF-09;Bira algoritam za pretvorbu trajanja iz sekunda u sate, minute i sekunde.;0568903ff5ca75c8d6dcee2021e02708d267106b37e7b4a02a2bfd5c72659da0;1;Potvrđeno
 INF-2012-II-P21;13;13;INF-09-010;INF-20;Djelomično. Iz brzine veze i trajanja prijenosa računa količinu prenesenih podataka.;2d5b96a0ca849724e0186db08e987a6537cb89a8429437158b472c56e5624223;1;Potvrđeno
 INF-2012-II-P22;13;13;INF-09-009;INF-18;Iz prikazanih podataka i formule izračunava vrijednost ciljane ćelije.;2d5b96a0ca849724e0186db08e987a6537cb89a8429437158b472c56e5624223;1;Potvrđeno
@@ -34,4 +34,4 @@ INF-2012-II-P32;18;18;INF-09-008;INF-13;Prati izdvajanje znamenaka unutar ugnije
 INF-2012-II-P33;19;19;INF-09-008;INF-13;Prati petlje nad zadanim nizom unosa i uvjetno ažuriranje rezultata.;2d5b96a0ca849724e0186db08e987a6537cb89a8429437158b472c56e5624223;7;Potvrđeno
 INF-2012-II-P34;20;20;INF-09-005;INF-06;Iz prikazanog logičkog sklopa izvodi tablicu istinitosti.;2d5b96a0ca849724e0186db08e987a6537cb89a8429437158b472c56e5624223;8;Potvrđeno
 INF-2012-II-P35;21;21;INF-09-008;INF-10;Piše program koji iz ukupnog broja klupa računa potreban broj klupa svake boje.;2d5b96a0ca849724e0186db08e987a6537cb89a8429437158b472c56e5624223;9;Potvrđeno
-INF-2012-II-P36;22;22;INF-09-008;INF-12;Piše program koji računa mjesece do praga pri složenom ukamaćivanju. Ključ ne navodi ograničenje kamatne stope koje jamči završetak za zadani cilj.;2d5b96a0ca849724e0186db08e987a6537cb89a8429437158b472c56e5624223;10;Otvoreno
+INF-2012-II-P36;22;22;INF-09-008;INF-12;Navesti da je kamatna stopa pozitivna.;2d5b96a0ca849724e0186db08e987a6537cb89a8429437158b472c56e5624223;10;Potvrđeno

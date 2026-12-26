@@ -9,7 +9,7 @@ INF-2024-II-P7;7;7;INF-09-004;INF-05;Zapisuje pozitivan broj u dvojnom komplemen
 INF-2024-II-P8;7;7;INF-09-005;INF-06;Određuje koji izraz ostaje istinit pri svim zadanim kombinacijama logičkih vrijednosti.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;1;Potvrđeno
 INF-2024-II-P9;8;8;INF-09-005;INF-06;Pretvara ograničenja cijene i uvjete kupnje u logički izraz.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;1;Potvrđeno
 INF-2024-II-P10;8;8;INF-09-007;INF-09;Prepoznaje programski izraz u kojemu zagrade čuvaju matematičku strukturu formule.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;1;Potvrđeno
-INF-2024-II-P11;9;9;INF-09-008;INF-12;Prepoznaje da promjena varijable ne dovodi do izlaska iz Pythonove petlje. Za označenu C inačicu ključ zanemaruje prekoračenje raspona predznačenog cijelog broja.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;1;Otvoreno
+INF-2024-II-P11;9;9;INF-09-008;INF-12;Uz C inačicu napomenuti prekoračenje raspona cijelog broja.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;1;Potvrđeno
 INF-2024-II-P12;9;9;INF-09-008;INF-11;Dopunjuje zaglavlje brojačke petlje tako da proizvodi niz s traženim granicama i korakom.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;1;Potvrđeno
 INF-2024-II-P13;10;10;INF-09-008;INF-12;Određuje ulaz kod kojega prva promjena varijable odmah prekida ponavljanje.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;1;Potvrđeno
 INF-2024-II-P14;10;11;INF-09-008;INF-10;Pokazuje kako usporedbe znamenaka i uvjeti djeljivosti određuju izvršavanje zadanih grana.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;1;Potvrđeno
@@ -41,6 +41,6 @@ INF-2024-II-P32.2;24;24;INF-09-008;INF-11;Određuje koju vrijednost trenutačna 
 INF-2024-II-P33.1;25;25;INF-09-008;INF-15;Prati prvi brojač koji se povećava kada vrijednost zadovolji zadani kriterij djeljivosti.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;2;Potvrđeno
 INF-2024-II-P33.2;25;25;INF-09-008;INF-15;Prati drugi brojač i razlikuje njegov kriterij od prvog.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;2;Potvrđeno
 INF-2024-II-P34.1;26;27;INF-09-008;INF-14;Djelomično. Iz odnosa među kružnicama izvodi potreban pomak olovke za planiranje poziva modula.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;2;Potvrđeno
-INF-2024-II-P34.2;26;27;INF-09-008;INF-14;Piše program za četverostruki crtež pozivima zadanih funkcija. Ključ ostavlja Pythonovu naredbu za učitavanje s nezatvorenom zagradom.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;2;Otvoreno
+INF-2024-II-P34.2;26;27;INF-09-008;INF-14;U Python primjeru ključa zatvoriti zagradu.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;2;Potvrđeno
 INF-2024-II-P35;28;28;INF-09-008;INF-15;Broji unesene stavke i računa srednju količinu brašna iz ukupnoga zbroja.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;3;Potvrđeno
 INF-2024-II-P36;29;29;INF-09-008;INF-12;Piše program koji zbraja bodove i završava obradu kada dosegne traženi rezultat ili potroši sve strijele.;20f5773271e32be0a2f211e2faa4fa6dab34f865ebd1fdb23969f843b970158d;3;Potvrđeno

@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2022-I-1;4;6;MAG-19-003;MAG-07;Prepoznaje stilski pravac prema rečeničnoj strukturi.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-2;4;6;MAG-14-008;MAG-07;Određuje što potiče pitanje koje pjesma postavlja.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-3;4;6;MAG-18-007;MAG-02;Pronalazi metaforu kojom pjesma imenuje večer.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-4;4;6;MAG-14-009;MAG-07;Određuje broj kompozicijskih cjelina pjesme.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-5;4;6;MAG-14-009;MAG-07;Prepoznaje načelo gradnje druge cjeline pjesme.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-6;4;7;MAG-20-005;MAG-07;Povezuje mitološki motiv s pjesmom.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-7;4;7;MAG-14-005;MAG-07;Izdvaja obilježje koje ne opisuje način obraćanja lirskog subjekta.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-8;4;7;MAG-18-007;MAG-02;Određuje stilsku figuru na kraju pjesme.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-9;4;7;MAG-15-011;MAG-10;Određuje prevladavajuću vrstu suglasnika u stihu.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-10;4;7;MAG-17-004;MAG-14;Povezuje način govora pjesme s vrstom teksta.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-11;10;10;MAG-19-011;MAG-08;Imenuje filozofa čije stajalište djelo dovodi u pitanje.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-12;8;10;MAG-18-006;MAG-01;Imenuje pojam kojim se opisuje mjesto radnje.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-13;8;10;MAG-14-008;MAG-08;Bira citat koji upućuje na prosvjetiteljski pogled.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-14;8;10;MAG-14-001;MAG-08;Pronalazi od koga likovi doznaju povijest zemlje.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-15;8;10;MAG-14-001;MAG-08;Pronalazi najraskošniju građevinu u opisanoj zemlji.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-16;8;11;MAG-14-001;MAG-08;Pronalazi kako tekst opisuje vladara.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-17;8;11;MAG-14-008;MAG-08;Zaključuje što stanovnicima umanjuje savršenstvo zemlje.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-18;8;11;MAG-14-001;MAG-08;Pronalazi tko donosi važne odluke.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-19;8;11;MAG-14-008;MAG-08;Zaključuje zašto stranci žele tamošnje tvari.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-20;8;11;MAG-17-001;MAG-12;Određuje vrstu veznika u rečenici.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-21;15;15;MAG-19-011;MAG-08;Povezuje okvirne prizore s biblijskom knjigom.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-22;15;15;MAG-14-009;MAG-08;Određuje broj okvirnih prizora.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-23;12;15;MAG-19-011;MAG-08;Prepoznaje intertekstualnu vezu izraza s drugim tekstom.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-24;12;15;MAG-14-008;MAG-08;Zaključuje zašto lik oklijeva.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-25;12;15;MAG-14-001;MAG-08;Pronalazi sintagmu kojom se opisuje lik.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-26;13;16;MAG-14-008;MAG-08;Tumači ulogu nesklada za kojim lik teži.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-27;14;16;MAG-14-007;MAG-08;Određuje argument kojim lik opravdava postupak.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-28;12;16;MAG-15-013;MAG-11;Pronalazi riječ bez znaka među nastavcima.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-29;14;16;MAG-17-001;MAG-13;Određuje vrstu zavisne surečenice.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-30;12;16;MAG-15-013;MAG-12;Određuje gramatičku kategoriju arhaičnog glagolskog oblika.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-31;17;19;MAG-14-005;MAG-07;Izdvaja pridjev koji ne opisuje prikazani pastirski život.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-32;19;19;MAG-14-001;MAG-07;Prisjeća se motiva ubojstva u noveli.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-33;17;19;MAG-14-008;MAG-07;Zaključuje što lik misli na temelju dobivenih podataka.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-34;17;19;MAG-14-008;MAG-07;Određuje čemu proturječi istaknuta rečenica.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-35;17;20;MAG-14-004;MAG-07;Tumači simboličko značenje stabla za lik.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-36;17;20;MAG-14-001;MAG-07;Pronalazi događaj koji donosi obrat.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-37;17;20;MAG-19-005|MAG-18-006;MAG-03;Prepoznaje žanr čija obilježja ima pripovijedanje.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-38;17;20;MAG-15-013;MAG-13;Pronalazi rečenični dio koji je prisutan u rečenici.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-39;17;20;MAG-18-001;MAG-09;Određuje stilski sloj zadane riječi.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-40;17;21;MAG-17-001;MAG-14;Objašnjava značenje riječi za stranu svijeta.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-41;22;22;MAG-18-007;MAG-02;Prepoznaje glasovnu figuru u sintagmi.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-42;22;22;MAG-18-006;MAG-01;Svrstava roman u žanrovsku kategoriju.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-43;22;22;MAG-20-006;MAG-08;Izdvaja izreku koja ne potječe iz zadanog djela.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-44;23;23;MAG-19-002;MAG-08;Prepoznaje svjetonazor iz citata.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-45;23;23;MAG-14-008|MAG-20-005;MAG-07;Određuje društveni sloj prikazan u dvjema pripovijetkama.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-46;23;23;MAG-14-001;MAG-07;Imenuje komu se pjesma obraća.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-47;23;23;MAG-18-006;MAG-01;Ključ djelu pripisuje žanrovsku oznaku koja mu ne odgovara, dok je druga ponuđena oznaka primjerena.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Otvoreno
+MAG-2022-I-48;23;23;MAG-20-005;MAG-07;Imenuje prethodnika po izboru likova.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-49;24;24;MAG-20-004;MAG-08;Navodi izvorni jezik Staroga zavjeta.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-50;24;24;MAG-14-001;MAG-08;Izdvaja lik koji junaka ne savjetuje u podzemlju.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-51;24;24;MAG-20-004;MAG-05;Određuje značenje spomenika za pisanu tradiciju.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-52;24;24;MAG-20-004;MAG-08;Imenuje autora zaslužnog za nastanak novele.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-53;25;25;MAG-18-007;MAG-02;Prepoznaje vrstu slike u istaknutoj sintagmi.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-54;25;25;MAG-20-006;MAG-08;Prepoznaje djelo iz kojeg su citirani stihovi.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-55;25;25;MAG-20-004;MAG-06;Imenuje skladatelja himne.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-56;26;26;MAG-17-001;MAG-13;Određuje vrstu rečenica koje veže veznik.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-57;26;26;MAG-17-001;MAG-11;Prepoznaje riječ nastalu reduplikacijom s promjenom glasa.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-58;26;26;MAG-16-002;MAG-14;Pronalazi pogrešno napisanu riječ.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-59;27;27;MAG-15-013;MAG-12;Izdvaja riječ koja pripada samo jednoj vrsti riječi.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-60;27;27;MAG-15-013;MAG-11;Prepoznaje nepostojeći oblik među padežnim oblicima zamjenica.;e661b4eafefb76b357c41c8498f85edd291e25771fac8f30feaa7ffec57c2ea5;1;Potvrđeno
+MAG-2022-I-E;4;7;MAG-19-008|MAG-18-004;MAG-19;Piše jedan od dva interpretativna eseja, a paket ne sadrži kriterije bodovanja.;;;Pisanje

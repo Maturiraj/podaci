@@ -1,0 +1,66 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2020-I-1;4;4;LAT-A-10-002;LATA-01;Određuje mjesto naglaska u riječima.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-2;4;4;LAT-A-11-001;LATA-15;Određuje sintaktičku službu glagola u izreci.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-3;4;4;LAT-A-10-004;LATA-07;Određuje vrstu participskoga oblika.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-4;4;4;LAT-A-10-005;LATA-02;Preoblikuje zamjenički pridjev u jedninu.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-5;5;5;LAT-A-11-005;LATA-02;Prevodi brojevni izraz.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-6;5;5;LAT-A-11-004;LATA-21;Razumije sadržaj rečenice o kućnome božanstvu.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-7;5;5;LAT-A-11-002;LATA-18;Određuje riječ s kojom se slaže atribut.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-8;5;5;LAT-A-11-005;LATA-06;Prevodi poticajni konjunktiv iz stiha.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-9;6;6;LAT-A-11-005;LATA-02;Prevodi rečenicu s pokaznim zamjenicama.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-10;6;6;LAT-A-11-005;LATA-08;Prevodi rečenicu s genitivom i ablativnim prijedlogom uzroka.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-11;6;6;LAT-A-10-013;LATA-01;Bira ispravan nastavak rječničkoga oblika imenice.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-12;6;6;LAT-A-10-013;LATA-17;Bira značenje pridjeva.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-13;6;6;LAT-A-12-006;LATA-17;Prepoznaje riječ latinskoga podrijetla.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-14;7;7;LAT-A-12-006;LATA-17;Povezuje složenicu s latinskom osnovom.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-15;7;7;LAT-A-10-013;LATA-17;Bira antonim pridjeva.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-16;7;7;LAT-A-12-002;LATA-19;Povezuje magistrata s njegovom nadležnošću.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-17;7;7;LAT-A-12-005;LATA-20;Prepoznaje pojam koji ne pripada termama.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-18;7;7;LAT-A-12-004;LATA-20;Razlikuje nazive odjeće i obuće.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-19;8;8;LAT-A-12-001;LATA-23;Povezuje današnji grad s antičkim imenom.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-20;8;8;LAT-A-12-008;LATA-17;Povezuje kraticu sa značenjem.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-21;8;8;LAT-A-11-021;LATA-22;Smješta satiričara u književno razdoblje.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-22;8;8;LAT-A-11-016;LATA-22;Prepoznaje pjesnika prema književnomu krugu.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-23;8;8;LAT-A-11-010;LATA-22;Pripisuje djelo komediografu.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-24;9;9;LAT-A-11-026;LATA-17;Povezuje sentencije s njihovim autorom.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-25;9;9;LAT-A-11-025;LATA-16;Prepoznaje stilsku figuru prema opisu.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-26;12;12;LAT-A-11-005;LATA-15;Prevodi upitnu rečenicu iz govora.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-27;12;12;LAT-A-11-005;LATA-05;Prevodi oblik deponentnoga glagola.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-28;13;13;LAT-A-11-005;LATA-09;Prevodi konstrukciju s infinitivom u nominativu.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-29;13;13;LAT-A-11-002;LATA-15;Određuje riječ s kojom se slaže odrična zamjenica.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-30;13;13;LAT-A-11-004;LATA-15;Razumije vremensku pojedinost iz rečenice.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-31;14;14;LAT-A-11-004;LATA-15;Razumije smisao govornikova pitanja.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-32;14;14;LAT-A-11-005;LATA-15;Prevodi perfekt s dativom.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-33;14;14;LAT-A-11-004;LATA-15;Razumije što je zadesilo adresata.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-34;15;15;LAT-A-11-002;LATA-15;Određuje imenicu uz koju stoji posvojna zamjenica.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-35;15;15;LAT-A-11-005;LATA-15;Prevodi vremensku rečenicu.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-36;16;16;LAT-A-10-004;LATA-05;Određuje gramatički oblik pasivnoga glagola.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-37;16;16;LAT-A-10-009;LATA-14;Određuje vrstu zavisne rečenice.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-38;16;16;LAT-A-10-005;LATA-02;Preoblikuje sintagmu u množinu.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;1;Potvrđeno
+LAT-A-2020-I-39;16;16;LAT-A-10-012;LATA-17;Navodi rječnički oblik i značenje glagola.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-40;17;17;LAT-A-10-012;LATA-17;Navodi antonim imenice s rječničkim oblikom.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-41;17;17;LAT-A-11-009;LATA-22;Smješta govornika u književno razdoblje.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-42;17;17;LAT-A-11-011;LATA-22;Navodi poznati usklik iz govora.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-43;17;17;LAT-A-11-025;LATA-16;Imenuje stilsku figuru u rečenici.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-44;17;17;LAT-A-11-010;LATA-19;Navodi službu koju je autor tada obnašao.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-45;18;18;LAT-A-12-001;LATA-19;Datira povijesni događaj.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-46;22;22;LAT-A-11-005;LATA-18;Prevodi odnosni dio stiha.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-47;22;22;LAT-A-11-005;LATA-18;Prevodi dio stiha s ablativom mjesta.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-48;22;22;LAT-A-11-004;LATA-18;Zaključuje što proizlazi iz stiha o brodu.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-49;22;22;LAT-A-11-004;LATA-18;Zaključuje tko je koga izdao prema stihu.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-50;23;23;LAT-A-11-002;LATA-16;Određuje riječ s kojom se slaže posvojna zamjenica.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-51;23;23;LAT-A-11-005;LATA-18;Prevodi izraz s glagolom biti u prošlosti.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-52;23;23;LAT-A-11-002;LATA-16;Određuje imenicu na koju se odnosi zamjenica.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-53;24;24;LAT-A-11-005;LATA-18;Prevodi dio stiha s deponentnim glagolom.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-54;24;24;LAT-A-11-005;LATA-07;Prevodi participsku sintagmu s participom futura.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-55;24;24;LAT-A-11-004;LATA-18;Sažima sadržaj stihova.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-56;25;25;LAT-A-10-004;LATA-04;Određuje gramatički oblik glagola.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-57;25;25;LAT-A-10-004;LATA-01;Određuje padež i broj imenice.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-58;25;25;LAT-A-10-005;LATA-06;Preoblikuje glagol u konjunktiv istoga vremena.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-59;25;25;LAT-A-10-012;LATA-17;Navodi rječnički oblik glagola.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-60;26;26;LAT-A-10-012;LATA-17;Navodi sinonim imenice.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-61;26;26;LAT-A-11-016;LATA-22;Navodi vladara pod kojim je pjesnik stvarao.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-62;26;26;LAT-A-11-017;LATA-22;Imenuje djelo prema njegovu sadržaju.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-63;26;26;LAT-A-11-017;LATA-22;Imenuje djelo koje sadrži zadani mit.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-64;26;26;LAT-A-10-010;LATA-16;Navodi metar djela.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno
+LAT-A-2020-I-65;27;27;LAT-A-12-001;LATA-21;Navodi otok iz mita.;efecb8597322b287093885a7567a6e86793034bcae574992f513ed79704c5315;2;Potvrđeno

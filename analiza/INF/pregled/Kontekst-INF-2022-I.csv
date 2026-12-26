@@ -13,7 +13,7 @@ INF-2022-I-P11;8;8;INF-09-007;INF-09;Prati aritmetičke izraze i cjelobrojne ope
 INF-2022-I-P12;8;9;INF-09-008;INF-11;Uspoređuje petlje za zbrajanje pravih djelitelja prema broju potrebnih iteracija.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
 INF-2022-I-P13;10;11;INF-09-008;INF-13;Bira algoritam koji izdvaja znamenke i zbraja samo neparne.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
 INF-2022-I-P14;11;11;INF-09-008;INF-12;Dopunjuje petlju koja uzastopnim dijeljenjem gradi binarni zapis.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
-INF-2022-I-P15;12;12;INF-09-008;INF-12;Utvrđuje da zadani ulaz ne dovodi do izlaska iz Pythonove petlje. U C inačici ključ ne uzima u obzir prekoračenje raspona predznačenog cijelog broja.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Otvoreno
+INF-2022-I-P15;12;12;INF-09-008;INF-12;Uz C inačicu napomenuti prekoračenje raspona cijelog broja.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
 INF-2022-I-P16;12;13;INF-09-009;INF-18;Povezuje tablične vrijednosti gustoće s grafičkim prikazom.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
 INF-2022-I-P17;13;13;INF-09-009;INF-18;Određuje opseg primjene naredbe za promjenu proreda u odlomku.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
 INF-2022-I-P18;14;14;INF-09-012;INF-21;Djelomično. Povezuje dopuštenja za korištenje objavljenoga videa s oznakama licence.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;1;Potvrđeno
@@ -34,4 +34,4 @@ INF-2022-I-P32;23;23;INF-09-008;INF-10;Određuje učinak višestrukih usporedbi 
 INF-2022-I-P33;24;24;INF-09-008;INF-15;Prati dva rezultata koja se uvjetno ažuriraju pri obradi uzastopnih ulaza.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;2;Potvrđeno
 INF-2022-I-P34;25;26;INF-09-008;INF-14;Određuje zakret potreban za planiranje crtanja i programom crta peterokut pozivima zadanih funkcija.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;2;Potvrđeno
 INF-2022-I-P35;27;27;INF-09-008;INF-10;Piše program koji grananjem uspoređuje zbrojeve i razrješava izjednačenje prema dodatnom kriteriju.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;3;Potvrđeno
-INF-2022-I-P36;28;28;INF-09-008;INF-11;Programom gradi niz umnožaka prethodnih članova. Ključ bezuvjetno ispisuje dva člana i za dopušteni ulaz N jednak jedan. C primjer upotrebljava i nedeklariranu varijablu.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;3;Otvoreno
+INF-2022-I-P36;28;28;INF-09-008;INF-11;Model rješenja za najmanji dopušteni N ispisuje više članova od traženog, a C inačica koristi nedeklariranu varijablu.;1d52fdf3c27f7143dff6937b519a870d351c537c8fa7cd49bb84c6303fa5a538;3;Otvoreno

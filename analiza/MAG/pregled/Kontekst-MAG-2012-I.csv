@@ -1,0 +1,54 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2012-I-1;4;4;MAG-19-002;MAG-05;Vremenski smješta početke pismenosti na mađarskom jeziku.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-2;4;4;MAG-18-006;MAG-01|MAG-05;Objašnjava značenje naziva srednjovjekovnog žanra.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-3;4;4;MAG-18-006;MAG-05;Određuje svrhu pisanja legendi.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-4;4;4;MAG-14-008;MAG-05;Tumači što je prema legendi nagrada za zemaljsku patnju.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-5;5;5;MAG-20-003;MAG-05;Određuje obiteljsko podrijetlo junakinje legende.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-6;5;5;MAG-20-004;MAG-05;Navodi dataciju kodeksa koji čuva legendu.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-7;5;5;MAG-20-004;MAG-05;Imenuje osobu koja je prepisala kodeks.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-8;5;5;MAG-14-005;MAG-05;Izdvaja obilježje koje ne pripada životu junakinje legende.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-9;5;5;MAG-14-004;MAG-05;Objašnjava značenje pojma vezanog uz svetački život.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-10;6;6;MAG-14-008;MAG-05;Tumači razlog samokažnjavanja junakinje.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-11;6;6;MAG-17-001;MAG-11;Određuje način tvorbe zadanog glagola.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-12;6;6;MAG-15-013;MAG-13;Određuje broj surečenica u složenoj rečenici.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-13;6;6;MAG-16-002|MAG-17-001;MAG-14;Bira pravilan zapis vlastitog zemljopisnog imena.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-14;7;7;MAG-20-003;MAG-05;Imenuje redovnički red junakinje.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-15;7;7;MAG-17-001;MAG-14;Prepoznaje istoznačnicu zadanog pojma.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-16;8;8;MAG-20-003;MAG-05;Navodi pjesnikov rodni grad.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-17;8;8;MAG-20-003;MAG-05;Među ponuđenima su dva autora koji su živjeli istodobno s pjesnikom, pa zadatak nema jednoznačan odgovor.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Otvoreno
+MAG-2012-I-18;8;8;MAG-20-003;MAG-05;Imenuje pjesnikovu muzu.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-19;8;8;MAG-20-003;MAG-05;Objašnjava zašto se pjesniku pridaje određeni epitet.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-20;9;9;MAG-18-006;MAG-01;Određuje žanr djela.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-21;9;9;MAG-19-006|MAG-18-006;MAG-01;Izdvaja element koji ne pripada konvencijama žanra.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-22;9;9;MAG-14-001;MAG-05;Pronalazi u tekstu što se slavi za poklada.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-23;9;9;MAG-14-001;MAG-05;Određuje mjesto radnje djela.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-24;9;9;MAG-14-001;MAG-05;Određuje trajanje zabave u djelu.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-25;10;10;MAG-14-001;MAG-05;Imenuje božansko biće koje izaziva razdor.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-26;10;10;MAG-14-001;MAG-05;Prisjeća se pojedinosti radnje o skrivanju izazivača razdora.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-27;10;10;MAG-14-005;MAG-05;Izdvaja zahtjev koji likovi u djelu ne postavljaju.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-28;10;10;MAG-15-013;MAG-13;Određuje vrstu rečenice prema namjeri i obliku.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-29;11;11;MAG-20-003;MAG-07;Navodi pjesnikov životni vijek.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-30;11;11;MAG-20-003;MAG-07;Navodi mjesto pjesnikove smrti.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-31;11;11;MAG-20-003;MAG-07;Navodi posljedicu objave pjesme za autorov život.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-32;11;11;MAG-20-003;MAG-07;Imenuje osobu s kojom je autor došao u sukob zbog pjesme.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-33;12;12;MAG-14-008;MAG-07;Određuje ulogu u kojoj se javlja lirski subjekt.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-34;12;12;MAG-14-009;MAG-07;Prepoznaje opreku koju pjesnik gradi u pjesmi.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-35;12;12;MAG-14-004;MAG-07;Tumači ulogu ponavljanja niječnih riječi.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-36;12;12;MAG-14-008;MAG-07;Tumači na što upućuje jedna izjava u pjesmi.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-37;12;12;MAG-14-005;MAG-07;Pronalazi stihove u kojima je izražen određeni osjećaj.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-38;13;13;MAG-15-013;MAG-12;Određuje vrstu riječi zadanog oblika.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-39;13;13;MAG-18-007;MAG-02;Prepoznaje glasovnu figuru.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-40;13;13;MAG-18-009;MAG-02;Određuje sustav versifikacije pjesme.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-41;14;14;MAG-20-005|MAG-14-001;MAG-08;Povezuje književne likove s autorima djela.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-42;15;15;MAG-15-013;MAG-11;Povezuje riječi s njihovim morfemskim sastavom.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-43;16;16;MAG-16-002;MAG-12;Bira glagolski način koji odgovara upitnoj rečenici.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-44;16;16;MAG-16-002;MAG-12;Bira glagolski način koji odgovara upitnoj rečenici.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-45;16;16;MAG-16-002;MAG-12;Bira glagolski način koji odgovara upitnoj rečenici.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-46;16;16;MAG-16-002;MAG-12;Bira glagolski oblik primjeren poticajnoj rečenici.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-47;16;16;MAG-16-002;MAG-12;Bira glagolski način koji odgovara upitnoj rečenici.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-48;16;16;MAG-16-002;MAG-12;Bira glagolski oblik prema vrsti rečenice.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-49;16;16;MAG-16-002;MAG-12;Bira glagolski oblik primjeren poticajnoj rečenici.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-50;16;16;MAG-16-002;MAG-12;Bira glagolski oblik u niječnoj izjavnoj rečenici.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-51;16;16;MAG-16-002;MAG-12;Bira glagolski način koji odgovara upitnoj rečenici.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-52;16;16;MAG-16-002;MAG-12;Bira glagolski oblik prema vrsti rečenice.;d686e186263f952d7bff3ab9908f7bc5f04443e0ec74a8a8472e5117c7dbec3e;1;Potvrđeno
+MAG-2012-I-E;4;12;MAG-19-008|MAG-18-004;MAG-19;Piše interpretativni i problemski esej uz polazne tekstove, a paket ne sadrži kriterije bodovanja.;;;Pisanje

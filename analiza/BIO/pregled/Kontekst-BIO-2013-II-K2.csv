@@ -24,14 +24,14 @@ BIO-2013-II-K2-P50.2;9;9;BIO-18-005;BIO-13;Iz prikaza prepoznaje krvnu stanicu s
 BIO-2013-II-K2-P50.3;9;9;BIO-13-003;BIO-01;Razlikuje krvna tjelešca od cjelovitih stanica.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;3;Potvrđeno
 BIO-2013-II-K2-P50.4;9;9;BIO-18-005;BIO-13;Povezuje promjenu brojnosti krvnih sastavnica s nalazom infekcije.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;3;Potvrđeno
 BIO-2013-II-K2-P51.1;10;10;BIO-12-004;BIO-11;Prepoznaje smještaj glasnica u dišnom sustavu.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
-BIO-2013-II-K2-P51.2;10;10;BIO-12-004;BIO-11;Povezuje hrskavicu s prohodnošću dišnih putova. U pitanju su hrskavični prstenovi pogrešno pripisani i bronhiolama.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Otvoreno
+BIO-2013-II-K2-P51.2;10;10;BIO-12-004;BIO-11;Objasniti ulogu hrskavičnih potpornja u dišnim putovima, uz napomenu da ih bronhioli nemaju.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
 BIO-2013-II-K2-P51.3;10;10;BIO-12-004;BIO-11;Povezuje položaj ošita s udisajem.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
 BIO-2013-II-K2-P51.4;10;10;BIO-12-004;BIO-11;Povezuje pleuralnu tekućinu s pokretima pluća.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
 BIO-2013-II-K2-P52.1;11;11;BIO-29-005;BIO-20;Iz opisa nasljeđivanja izvodi genotipove roditelja za dva svojstva.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
 BIO-2013-II-K2-P52.2;11;11;BIO-29-005;BIO-20;Iz roditeljskih genotipova izvodi moguće gamete.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
 BIO-2013-II-K2-P52.3;11;11;BIO-29-005;BIO-20;Prikazuje kombinacije alela i genotipove potomaka.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
 BIO-2013-II-K2-P52.4;11;11;BIO-29-006;BIO-20;Računa vjerojatnost dvaju obilježja u sina uz spolno vezano nasljeđivanje.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
-BIO-2013-II-K2-P53.1;12;12;BIO-32-003;BIO-22;Čestica razvrstava čaglja kao evolucijski dokaz. Ključ mu pripisuje ograničenu rasprostranjenost, iako je vrsta široko rasprostranjena.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Otvoreno
+BIO-2013-II-K2-P53.1;12;12;BIO-32-003;BIO-22;Ključ životinji sa širokim područjem rasprostranjenosti pripisuje kategoriju dokaza koja pretpostavlja ograničeno područje.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Otvoreno
 BIO-2013-II-K2-P53.2;12;12;BIO-32-003;BIO-22;Objašnjava zašto se za određene živuće vrste rabi naziv živi fosil.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Potvrđeno
 BIO-2013-II-K2-P53.3;12;12;BIO-32-003;BIO-22;Navodi primjer homologije prednjih udova sisavaca.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Potvrđeno
 BIO-2013-II-K2-P53.4;12;12;BIO-32-003;BIO-22;Prepoznaje tip evolucijskog dokaza iz rijetke pojave obilježja predaka.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Potvrđeno

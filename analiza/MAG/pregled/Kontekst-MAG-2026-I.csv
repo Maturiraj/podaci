@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2026-I-1;6;9;MAG-14-001;MAG-08;Određuje mjesto razgovora dvaju likova.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-2;6;9;MAG-14-008;MAG-08;Zaključuje što bi junaku donijelo spokoj.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-3;6;9;MAG-14-008;MAG-08;Tumači kako junak shvaća vlastiti san.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-4;6;9;MAG-14-001;MAG-08;Određuje odnos sporednog lika prema junaku.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-5;6;9;MAG-14-005;MAG-08;Pronalazi kome se junak u ulomku ne obraća.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-6;6;10;MAG-14-008;MAG-04;Određuje stav junaka prema kobnoj zamisli.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-7;6;10;MAG-14-005;MAG-04;Izdvaja iskaz koji ne najavljuje tragičan ishod.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-8;10;10;MAG-18-007;MAG-02;Prepoznaje pjesnička sredstva kojima je izražena ljubav.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-9;7;10;MAG-16-004;MAG-14;Tumači značenje ustaljenog izraza u rečenici.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-10;8;11;MAG-17-001;MAG-13;Određuje logički odnos surečenica.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-11;12;13;MAG-14-003;MAG-05;Određuje situaciju u kojoj se lirski subjekt javlja.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-12;12;13;MAG-17-001;MAG-14;Objašnjava značenje riječi prema kontekstu.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-13;12;13;MAG-14-001;MAG-05;Pronalazi spomenuti dio tijela drage.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-14;12;13;MAG-14-005;MAG-05;Izdvaja stihove u kojima govornik sam djeluje.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-15;12;13;MAG-14-001;MAG-05;Pronalazi predmet koji pripada prikazanom ambijentu.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-16;12;14;MAG-18-009;MAG-02;Određuje formalno obilježje pjesme.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-17;12;14;MAG-19-003;MAG-05;Izdvaja obilježje koje zadatak ne pripisuje rokokou.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-18;12;14;MAG-14-005;MAG-05;Pronalazi izraz koji upućuje na zvuk.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-19;12;14;MAG-14-004;MAG-05;Tumači pravo značenje retoričkog pitanja.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-20;12;14;MAG-16-002;MAG-14;Određuje riječ napisanu po suvremenom pravopisu.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-21;15;16;MAG-18-007;MAG-03;Određuje tip pripovjedača.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-22;15;16;MAG-14-006;MAG-03;Određuje obilježje prikazivanja u ulomku.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-23;15;16;MAG-14-008;MAG-07;Zaključuje zašto jedan lik odbija drugoga.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;1;Potvrđeno
+MAG-2026-I-24;15;16;MAG-14-005;MAG-07;Izdvaja osobinu koja ne opisuje glavnog lika.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-25;15;16;MAG-14-006;MAG-07;Izdvaja citat koji ugođajem odstupa od ostalih.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-26;15;17;MAG-14-004;MAG-07;Tumači na što upućuje simbolična prostorija.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-27;15;17;MAG-18-007;MAG-03;Razgovor se u ulomku prenosi i izravnim govorom, pa uz ključ barem još jedna ponuđena mogućnost vrijedi jednako.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Otvoreno
+MAG-2026-I-28;15;17;MAG-17-001;MAG-14;Bira istoznačnicu zadane riječi.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-29;15;17;MAG-17-003;MAG-16;Određuje sredstvo veze među dvjema rečenicama.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-30;18;18;MAG-15-013;MAG-13;Određuje vrstu priložne oznake, pri čemu je granica među ponuđenim vrstama osjetljiva.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-31;19;21;MAG-14-001;MAG-15;Smješta mjesto spomenuto u članku u regiju.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-32;19;21;MAG-14-008;MAG-15;Zaključuje što odaje skromna sredstva manifestacije.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-33;19;21;MAG-14-008;MAG-15;Zaključuje o podrijetlu naziva manifestacije.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-34;19;21;MAG-14-008;MAG-15;Zaključuje koji put autor posjećuje manifestaciju.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-35;19;21;MAG-14-001;MAG-15;Pronalazi autorov prvi dojam o publici.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-36;19;22;MAG-14-005;MAG-15;Izdvaja podatak o autoru koji tekst ne sadrži.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-37;19;22;MAG-14-008;MAG-15;Zaključuje zašto ista pjesma drukčije zvuči na tom mjestu.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-38;19;22;MAG-14-008;MAG-15;Zaključuje o razlogu autorova osjećaja nedostatka.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-39;19;22;MAG-18-001;MAG-09;Izdvaja riječ koja se stilski razlikuje od ostalih.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-40;19;22;MAG-18-001|MAG-17-004;MAG-09;Određuje komunikacijsko područje kojemu tekst pripada.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-41;23;23;MAG-14-001|MAG-D11-016;MAG-08;Prepoznaje tvrdnju o junaku antičkog epa.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-42;23;23;MAG-18-006;MAG-01;Prepoznaje književni žanr među pojmovima.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-43;23;23;MAG-19-002;MAG-08;Povezuje opis povijesnih prilika s autorom.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-44;24;24;MAG-18-007;MAG-02;Izdvaja figuru koje u citatu nema.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-45;24;24;MAG-19-011|MAG-19-005;MAG-07;Određuje s kojim tekstom pjesma uspostavlja intertekstualnu vezu.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-46;24;24;MAG-19-004;MAG-02;Određuje prevladavajuće stope u stihovima.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-47;25;25;MAG-19-003;MAG-06;Imenuje pravac prema zahtjevu za izvornošću.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-48;25;25;MAG-14-008;MAG-08;Određuje vrijednost koju zastupa jedan lik drame.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-49;25;25;MAG-14-003;MAG-06;Određuje komu se obraćaju okvirne strofe.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-50;25;25;MAG-19-003;MAG-07;Izdvaja obilježje koje nije impresionističko.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;2;Potvrđeno
+MAG-2026-I-51;26;26;MAG-17-001;MAG-14;Objašnjava latinski izraz.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;3;Potvrđeno
+MAG-2026-I-52;26;26;MAG-14-004;MAG-08;Izdvaja ime koje ne upućuje na osobinu nositelja.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;3;Potvrđeno
+MAG-2026-I-53;26;26;MAG-20-006;MAG-08;Prepoznaje djelo iz kojega potječe izreka.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;3;Potvrđeno
+MAG-2026-I-54;26;26;MAG-19-006;MAG-07;Određuje odstupanje pjesme od žanrovske konvencije.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;3;Potvrđeno
+MAG-2026-I-55;27;27;MAG-18-008;MAG-02;Određuje vrstu rime.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;3;Potvrđeno
+MAG-2026-I-56;28;28;MAG-16-002;MAG-14;Određuje pravilno rastavljanje riječi na slogove.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;3;Potvrđeno
+MAG-2026-I-57;28;28;MAG-15-013;MAG-11;Prepoznaje oblik s jednim posjednikom i više posjedovanog.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;3;Potvrđeno
+MAG-2026-I-58;28;28;MAG-15-013;MAG-12;Prepoznaje oblik koji nije prvo lice jednine.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;3;Potvrđeno
+MAG-2026-I-59;29;29;MAG-15-012;MAG-10;Pronalazi stih s jednim tipom samoglasničkog sklada.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;3;Potvrđeno
+MAG-2026-I-60;29;29;MAG-17-002;MAG-09;Prepoznaje metajezičnu funkciju iskaza.;665c5680b4091e4e68d4f3fc0d56110b2146f9ec15f260cee30320c1485bbb78;3;Potvrđeno
+MAG-2026-I-E;7;11;MAG-19-008|MAG-18-004;MAG-19;Piše jedan od dva interpretativna eseja, a paket ne sadrži kriterije bodovanja.;;;Pisanje

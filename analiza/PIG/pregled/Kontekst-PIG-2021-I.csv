@@ -56,6 +56,6 @@ PIG-2021-I-P54;17;17;PIG-10-014;PIG-15;Povezuje rast proizvodnje, zaposlenosti i
 PIG-2021-I-P55;18;18;PIG-11-001;PIG-13;Povezuje oročenu štednju i kamatu s funkcijom novca i banke.;91d7ad87745a2dc02a4f9bb3f37cae97237505da2801930338ec9c96fa3027f2;2;Potvrđeno
 PIG-2021-I-P56;18;18;PIG-10-014;PIG-15;Tumači jačanje jedne valute u odnosu na drugu.;91d7ad87745a2dc02a4f9bb3f37cae97237505da2801930338ec9c96fa3027f2;2;Potvrđeno
 PIG-2021-I-P57;18;18;PIG-11-001;PIG-13;Djelomično. Razlikuje trgovanje za vlastiti račun od posredovanja. Ishod šire obuhvaća financijske institucije.;91d7ad87745a2dc02a4f9bb3f37cae97237505da2801930338ec9c96fa3027f2;2;Potvrđeno
-PIG-2021-I-P58;18;18;PIG-10-003;PIG-10;Djelomično. Povezuje tržište kredita s padom aktivnosti u jednoj grani. Taj podatak sam ne dokazuje recesiju cijeloga gospodarstva, kako navodi ključ.;91d7ad87745a2dc02a4f9bb3f37cae97237505da2801930338ec9c96fa3027f2;2;Otvoreno
+PIG-2021-I-P58;18;18;PIG-10-003;PIG-10;Djelomično. Prepoznati fazu ciklusa iz pada potražnje i aktivnosti prema školskom pojednostavnjenju.;91d7ad87745a2dc02a4f9bb3f37cae97237505da2801930338ec9c96fa3027f2;2;Potvrđeno
 PIG-2021-I-P59;18;18;PIG-10-008;PIG-11;Prepoznaje internetsku prodaju kao kanal plasmana.;91d7ad87745a2dc02a4f9bb3f37cae97237505da2801930338ec9c96fa3027f2;2;Potvrđeno
 PIG-2021-I-P60;19;19;PIG-10-014;PIG-15;Djelomično. Prepoznaje pokazatelj domaće proizvodnje iz godišnje vrijednosti. Čestica izostavlja usluge i način obračuna.;91d7ad87745a2dc02a4f9bb3f37cae97237505da2801930338ec9c96fa3027f2;2;Potvrđeno

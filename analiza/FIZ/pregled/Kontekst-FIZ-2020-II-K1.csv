@@ -1,7 +1,7 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 FIZ-2020-II-K1-P1;4;4;FIZ-D22-006|FIZ-D22-009|FIZ-D22-010;FIZ-02|FIZ-04;Vrste gibanja određuju se iz predznaka i promjena nagiba u označenim dijelovima x,t grafa.;6dec7e4209cb0f53a4450a90e1a77e2760e8017cde04aa493cd108a30456ab51;1;Potvrđeno
 FIZ-2020-II-K1-P2;5;5;FIZ-D23-008|FIZ-D22-013;FIZ-09|FIZ-06;Napetost niti za kruženje kuglice povezuje se s obodnom brzinom pri promjeni brzine.;6dec7e4209cb0f53a4450a90e1a77e2760e8017cde04aa493cd108a30456ab51;1;Potvrđeno
-FIZ-2020-II-K1-P3;6;6;FIZ-D23-005|FIZ-D23-007;FIZ-08;Ključ računa oba rada iz jednakog porasta gravitacijske potencijalne energije. Time pretpostavlja jednak prirast kinetičke energije u oba načina utovara.;6dec7e4209cb0f53a4450a90e1a77e2760e8017cde04aa493cd108a30456ab51;1;Otvoreno
+FIZ-2020-II-K1-P3;6;6;FIZ-D23-005|FIZ-D23-007;FIZ-08;Navesti da se teret podiže stalnom brzinom.;6dec7e4209cb0f53a4450a90e1a77e2760e8017cde04aa493cd108a30456ab51;1;Potvrđeno
 FIZ-2020-II-K1-P4;7;7;FIZ-D23-010;FIZ-10;Za satelite različitih masa na jednakim kružnim orbitama provjerava se što ovisi o masi satelita.;6dec7e4209cb0f53a4450a90e1a77e2760e8017cde04aa493cd108a30456ab51;1;Potvrđeno
 FIZ-2020-II-K1-P5;7;7;FIZ-D23-011;FIZ-11;Tlakovi na dnu posuda različitih oblika uspoređuju se prema visini stupca iste tekućine.;6dec7e4209cb0f53a4450a90e1a77e2760e8017cde04aa493cd108a30456ab51;1;Potvrđeno
 FIZ-2020-II-K1-P6;7;7;FIZ-D24-001;FIZ-13|FIZ-14;Pri stalnoj količini plina i volumenu novi je tlak proporcionalan novoj apsolutnoj temperaturi.;6dec7e4209cb0f53a4450a90e1a77e2760e8017cde04aa493cd108a30456ab51;1;Potvrđeno

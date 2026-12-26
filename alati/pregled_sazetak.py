@@ -7,6 +7,8 @@ root=pathlib.Path(__file__).resolve().parents[1]
 def readme(subject,title,extra=''):
     R=lambda f:list(csv.DictReader(open(root/f,encoding='utf-8-sig',newline='')))
     r=[x for x in R('rokovi-obradeni/Prosudbe.csv') if x['ID'].startswith(subject+'-')]
+    if not r:
+        return
     c=collections.Counter(x['Status'] for x in r)
     L=[f'# {title} · sadržajna provjera knjižica','',f'Pregledano je {len(r)} zapisa iz {len({x["Ispit"] for x in r})} knjižica ili razinskih rokova uz knjižicu, ključ i katalog za 2027. Pregled su izradili modeli prema službenim izvorima i nije zamjena za potvrdu predmetnoga stručnjaka.','','| Odluka | Zapisa |','|---|---:|']
     L+=[f'| {k} | {v} |' for k,v in c.most_common()]

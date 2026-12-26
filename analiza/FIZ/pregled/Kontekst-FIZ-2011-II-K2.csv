@@ -1,7 +1,7 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 FIZ-2011-II-K2-P25;4;4;FIZ-D23-003;FIZ-06|FIZ-07;Odbijanje prve kugle uz suprotan predznak završne brzine određuje brzinu druge iz bilance količine gibanja.;722eed5284ef5aba47da6d7098271993238ccc5c8855817936c0a671e160dc48;2;Potvrđeno
 FIZ-2011-II-K2-P26;4;4;FIZ-D23-004|FIZ-D23-007;FIZ-08;Promatra se idealizirana pretvorba pohranjene elastične energije u kinetičku energiju kuglice.;722eed5284ef5aba47da6d7098271993238ccc5c8855817936c0a671e160dc48;2;Potvrđeno
-FIZ-2011-II-K2-P27;5;5;FIZ-D24-002;FIZ-13|FIZ-14;Ključ rabi translacijsku unutarnju energiju jednoatomnog plina. Sam broj čestica i temperatura proizvoljnog idealnog plina ne određuju sve doprinose unutarnjoj energiji.;722eed5284ef5aba47da6d7098271993238ccc5c8855817936c0a671e160dc48;2;Otvoreno
+FIZ-2011-II-K2-P27;5;5;FIZ-D24-002;FIZ-13|FIZ-14;U zadatku navesti da je plin jednoatoman.;722eed5284ef5aba47da6d7098271993238ccc5c8855817936c0a671e160dc48;2;Potvrđeno
 FIZ-2011-II-K2-P28;5;5;FIZ-D24-012|FIZ-D22-006;FIZ-18|FIZ-19|FIZ-02;Ukupni naboj tijekom šest sekunda dobiva se iz površine ispod grafa struje u vremenu.;722eed5284ef5aba47da6d7098271993238ccc5c8855817936c0a671e160dc48;2;Potvrđeno
 FIZ-2011-II-K2-P29;6;6;FIZ-D25-009;FIZ-22;Iz jednadžbe brzine i poznate mase određuje se maksimalna energija harmonijskog oscilatora.;722eed5284ef5aba47da6d7098271993238ccc5c8855817936c0a671e160dc48;2;Potvrđeno
 FIZ-2011-II-K2-P30;6;6;FIZ-D26-013;FIZ-26;Omjer mjerene i svojstvene duljine štapa određuje njegovu relativističku brzinu.;722eed5284ef5aba47da6d7098271993238ccc5c8855817936c0a671e160dc48;2;Potvrđeno

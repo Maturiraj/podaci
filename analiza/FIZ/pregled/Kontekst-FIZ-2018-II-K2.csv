@@ -1,11 +1,11 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 FIZ-2018-II-K2-P26;4;4;FIZ-D23-008;FIZ-09;Period i polumjer vrtuljka određuju centripetalno ubrzanje djevojčice.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;1;Potvrđeno
-FIZ-2018-II-K2-P27;5;5;FIZ-D24-005;FIZ-15;Ključ računa Carnotovu graničnu korisnost. Omjer temperatura sam ne određuje korisnost proizvoljnoga toplinskog stroja.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;1;Otvoreno
+FIZ-2018-II-K2-P27;5;5;FIZ-D24-005;FIZ-15;Dodati da je riječ o idealnom (Carnotovu) stroju.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;1;Potvrđeno
 FIZ-2018-II-K2-P28;6;6;FIZ-D25-008;FIZ-21;Omski i kapacitivni otpor daju impedanciju serijskog RC kruga vektorskim zbrajanjem.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;1;Potvrđeno
 FIZ-2018-II-K2-P29;7;7;FIZ-D25-009;FIZ-22;Početni prolaz ravnotežom u pozitivnom smjeru određuje fazu za račun elongacije u zadanom trenutku.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;1;Potvrđeno
 FIZ-2018-II-K2-P30;8;8;FIZ-D26-009;FIZ-29;Jednadžba alfa-raspada određuje maseni i protonski broj jezgre potomka, a time i broj neutrona.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;1;Potvrđeno
 FIZ-2018-II-K2-P31;9;9;FIZ-D23-014;FIZ-12;Statički tlakovi u dijelovima cijevi daju drugu brzinu primjenom Bernoullijeve jednadžbe, a kontinuitet daje polumjer.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;1;Potvrđeno
-FIZ-2018-II-K2-P32;10;10;FIZ-D24-002|FIZ-D24-003;FIZ-13|FIZ-14|FIZ-15;Ključ primjenjuje unutarnju energiju jednoatomnog idealnog plina. Opis kao idealnog plina bez vrste ili toplinskog kapaciteta nije dovoljan za taj brojčani račun.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;2;Otvoreno
+FIZ-2018-II-K2-P32;10;10;FIZ-D24-002|FIZ-D24-003;FIZ-13|FIZ-14|FIZ-15;U zadatku navesti da je plin jednoatoman.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;2;Potvrđeno
 FIZ-2018-II-K2-P33;11;11;FIZ-D24-010;FIZ-16;Uspoređuje se isti kondenzator u vakuumu i ulju nakon promjene razmaka radi određivanja permitivnosti.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;2;Potvrđeno
 FIZ-2018-II-K2-P34;12;12;FIZ-D23-005|FIZ-D23-006;FIZ-08;Korisni rad iz porasta gravitacijske energije i korisnost koloture daju uloženi rad.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;2;Potvrđeno
 FIZ-2018-II-K2-P35;13;13;FIZ-D25-003|FIZ-D25-004;FIZ-20;Kinetička energija elektrona daje brzinu, a Lorentzova sila određuje polumjer putanje u polju.;9bb8cbcc4cf93e14badfa6c1a5b3334d1a48297b02a63b86c2d13eec26d02770;2;Potvrđeno

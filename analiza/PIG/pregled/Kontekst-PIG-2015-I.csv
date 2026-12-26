@@ -28,10 +28,10 @@ PIG-2015-I-P26;11;11;PIG-11-012;PIG-19;Djelomično. Jezične postupke u politič
 PIG-2015-I-P27;11;11;PIG-09-011;PIG-06;Vjerovanje većine u opravdanost vlasti povezuje s njezinim legitimitetom.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
 PIG-2015-I-P28;11;11;PIG-09-003;PIG-04;Prepoznaje političke organizacije prema agregiranju interesa i cilju dolaska na vlast.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
 PIG-2015-I-P29;11;11;PIG-09-012;PIG-07;Izostanak samostalne većine nakon razmjernih izbora povezuje s potrebom za suradnjom stranaka.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
-PIG-2015-I-P30;12;12;PIG-09-012;PIG-07;Ključ pretpostavlja razmjerni sustav. Sam broj mandata bez rezultata glasovanja i pravila raspodjele ne određuje jednoznačno izborni sustav.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Otvoreno
+PIG-2015-I-P30;12;12;PIG-09-012;PIG-07;Iz raspodjele mandata među više stranaka u jednoj jedinici prepoznati vrstu izbornog sustava.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
 PIG-2015-I-P31;12;12;PIG-09-013;PIG-02;Ustavno biračko pravo primjenjuje na izbore za predstavničko tijelo Europske unije.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
 PIG-2015-I-P32;12;12;PIG-12-003;PIG-07;Popunjava ustavni popis nositelja prava predlaganja zakona.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
-PIG-2015-I-P33;12;12;PIG-12-003;PIG-07;Ključ dopušta i općenitu vojnu pomoć. Ustavna odredba o prelasku granice uz međunarodne vježbe i obuku izrijekom navodi humanitarnu pomoć, uz uvjete za odluku o prelasku.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Otvoreno
+PIG-2015-I-P33;12;12;PIG-12-003;PIG-07;Dopuniti ustavni razlog prelaska granice oružanih snaga, prema tekstu Ustava.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
 PIG-2015-I-P34;12;12;PIG-10-001;PIG-09;Dobra i usluge nastale iz ograničenih izvora razlikuje od slobodnih dobara.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
 PIG-2015-I-P35;13;13;PIG-10-007;PIG-10;Metaforu nevidljive ruke veže uz tržišno natjecanje u školskom modelu.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
 PIG-2015-I-P36;13;13;PIG-11-001;PIG-13;Iznos na koji glasi dionica razlikuje od promjenjive tržišne vrijednosti.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
@@ -51,7 +51,7 @@ PIG-2015-I-P49;16;16;PIG-12-003;PIG-07;Raspisivanje izbora za Sabor veže uz ust
 PIG-2015-I-P50;17;17;PIG-12-003;PIG-07;Za ustavnu promjenu razlikuje dvotrećinsku većinu svih zastupnika od redovne većine.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
 PIG-2015-I-P51;17;17;PIG-12-003;PIG-07;Zastupanje interesa države i zaštitu njezine imovine povezuje s nadležnim pravosudnim tijelom.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;1;Potvrđeno
 PIG-2015-I-P52;17;17;PIG-12-003;PIG-07;Izbor pučkog pravobranitelja povezuje s ustavnom nadležnošću Sabora.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;2;Potvrđeno
-PIG-2015-I-P53;17;17;PIG-12-003;PIG-07;Ustav traži ostavku na stranačko članstvo nakon izbora. Ključ prihvaća i samu suspenziju članstva, koja ne znači istupanje iz stranke.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;2;Otvoreno
+PIG-2015-I-P53;17;17;PIG-12-003;PIG-07;Navesti što izabrani Predsjednik čini sa stranačkim članstvom prema Ustavu, bez oslanjanja na blažu inačicu iz ključa.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;2;Potvrđeno
 PIG-2015-I-P54;17;17;PIG-11-006;PIG-16;Davanje osobnih podataka drugima bez pristanka u okolnostima primjera prepoznaje kao povredu prava.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;2;Potvrđeno
 PIG-2015-I-P55;18;18;PIG-10-002;PIG-09;Odabir dodatne izobrazbe tumači preko koristi izgubljene alternative.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;2;Potvrđeno
 PIG-2015-I-P56;18;18;PIG-10-007;PIG-10;Preusmjeravanje proizvodnje prema potražnji povezuje s ulogom tržišta.;9f7fdd65143203d6ba07fd530e9ac410a8d5f111012058bd6731314d2fbae369;2;Potvrđeno

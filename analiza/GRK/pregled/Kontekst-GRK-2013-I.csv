@@ -1,0 +1,89 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+GRK-2013-I-1;4;6;GRK-09-004;GRK-15;Iz tragičkoga ulomka utvrđuje što je junak doživio kao mladić.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-2;4;6;GRK-09-004;GRK-15;Izdvaja protivnike koje junak nabraja u tekstu.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-3;4;6;GRK-09-004;GRK-15;Utvrđuje kamo je junak stigao nakon jednoga pothvata.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-4;4;7;GRK-09-004;GRK-15;Izdvaja koga je junak morao dovesti po zapovijedi.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-5;4;7;GRK-09-004;GRK-15;Utvrđuje razlog junakova odlaska iz grada.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-6;8;8;GRK-09-001;GRK-09;Određuje vrstu genitiva.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-7;8;8;GRK-09-002;GRK-11;Određuje vrstu veznika koji uvodi zavisnu rečenicu.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-8;8;8;GRK-09-002;GRK-11;Određuje vrstu rečenice koju uvodi zamjenica.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-9;9;9;GRK-09-002;GRK-11;Određuje vrstu veznika uz optativ.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-10;10;10;GRK-10-010;GRK-05;Morfološki opisuje medijalni aorist.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-11;10;10;GRK-10-010;GRK-08;Morfološki opisuje infinitiv.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-12;10;10;GRK-10-010;GRK-08;Morfološki opisuje aorisni particip.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-13;11;11;GRK-10-010;GRK-07;Morfološki opisuje optativ.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-14;12;14;GRK-09-001;GRK-10;Određuje rečeničnu službu dativne skupine.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-15;12;14;GRK-09-001;GRK-10;Određuje rečeničnu službu imenske skupine.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-16;12;14;GRK-09-001;GRK-10;Određuje rečeničnu službu glagola.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-17;12;15;GRK-09-001;GRK-10;Određuje rečeničnu službu prijedložnoga izraza.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-18;12;16;GRK-09-006;GRK-15;Bira točan prijevod pitanja s genitivom apsolutnim i infinitivom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-19;12;16;GRK-09-006;GRK-15;Bira točan prijevod rečenice s obzirom na vrijeme pomoćnoga glagola.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-20;12;16;GRK-09-006;GRK-15;Bira točan prijevod rečenice s pogodbom i imperativom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-21;17;17;GRK-10-003;GRK-19;Imenuje prozodijsku pojavu kojom se uklanja hijat.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-22;17;17;GRK-10-004;GRK-19;Bira metričku shemu jampskoga trimetra.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-23;18;18;GRK-10-011;GRK-05;Upisuje traženi aorisni oblik glagola sa supletivnom osnovom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-24;18;18;GRK-10-011;GRK-05;Upisuje traženi oblik imperfekta.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-25;18;18;GRK-10-011;GRK-08;Upisuje traženi infinitiv pomoćnoga glagola.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-26;19;19;GRK-10-011;GRK-07;Upisuje traženi oblik imperativa.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-27;20;20;GRK-09-006;GRK-12;Bira točan prijevod pogodbene rečenice s infinitivom futura.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-28;20;20;GRK-09-006;GRK-12;Bira točan prijevod rečenice s poimeničenim participom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-29;20;20;GRK-09-006;GRK-12;Bira točan prijevod epskih stihova s odnosnom rečenicom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-30;21;21;GRK-09-006;GRK-12;Bira točan prijevod stihova s participom i vremenskom rečenicom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-31;22;22;GRK-10-011;GRK-05;Mijenja broj mediopasivnoga glagolskog oblika.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-32;22;22;GRK-10-011;GRK-05;Mijenja broj futurskoga glagolskog oblika.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-33;22;22;GRK-10-011;GRK-05;Mijenja broj glagola u trećem licu.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;1;Potvrđeno
+GRK-2013-I-34;23;23;GRK-10-011;GRK-02;Mijenja broj imenice s članom u genitivu.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-35;23;23;GRK-10-011;GRK-02;Mijenja broj imenice s članom u akuzativu.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-36;23;23;GRK-10-011;GRK-02;Mijenja broj imenice s članom u dativu.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-37;24;24;GRK-09-001;GRK-10;Spaja imenicu s pridjevom koji se s njom slaže.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-38;24;24;GRK-09-001;GRK-10;Spaja imenicu u akuzativu s pridjevom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-39;24;24;GRK-09-001;GRK-10;Spaja imenicu ženskoga roda s pridjevom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-40;24;24;GRK-09-001;GRK-10;Spaja imenicu u dativu množine s pridjevom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-41;24;24;GRK-09-001;GRK-10;Spaja imenicu u genitivu množine s pridjevom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-42;25;25;GRK-10-011;GRK-08;Dopunjuje rečenicu participom koji se slaže sa subjektom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-43;25;25;GRK-10-011;GRK-05;Bira finitni oblik glagola uz subjekt u jednini.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-44;25;25;GRK-10-011;GRK-05;Bira glagolski oblik iz epske formule.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-45;26;26;GRK-10-011;GRK-05;Bira glagolski oblik koji odgovara subjektu i vremenu rečenice.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-46;26;26;GRK-10-011;GRK-05;Bira finitni oblik koji se slaže sa subjektom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-47;27;27;GRK-10-011;GRK-03;Bira oblik pridjeva uz imenicu u dativu množine.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-48;27;27;GRK-10-011;GRK-03;Bira oblik pridjeva treće deklinacije uz imenicu u akuzativu.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-49;27;27;GRK-10-011;GRK-04;Bira oblik pokazne zamjenice uz imenicu u genitivu.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-50;28;28;GRK-10-011;GRK-03;Bira oblik pridjeva uz imenicu u akuzativu jednine.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-51;28;28;GRK-10-011;GRK-03;Bira oblik pridjeva uz imenicu ženskoga roda u množini.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-52;29;29;GRK-10-009;GRK-08;Prepoznaje zadani oblik aorisnoga participa.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-53;29;29;GRK-10-009;GRK-07;Prepoznaje zadani oblik optativa.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-54;29;29;GRK-10-009;GRK-07;Prepoznaje zadani oblik imperativa.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-55;30;30;GRK-10-009;GRK-05;Prepoznaje zadani oblik perfekta.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-56;30;30;GRK-10-009;GRK-08;Prepoznaje zadani infinitiv futura.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-57;31;31;GRK-10-013;GRK-13;Povezuje riječ s njezinom istoznačnicom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-58;31;31;GRK-10-013;GRK-13;Povezuje riječ s njezinom istoznačnicom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-59;31;31;GRK-10-013;GRK-13;Povezuje riječ s njezinom istoznačnicom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-60;31;31;GRK-10-013;GRK-13;Povezuje riječ s njezinom istoznačnicom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-61;32;32;GRK-10-012;GRK-13;Navodi rječnički oblik zamjenice iz rečenice.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-62;32;32;GRK-10-012;GRK-13;Navodi rječnički oblik pridjevske riječi iz rečenice.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-63;32;32;GRK-10-012;GRK-13;Navodi rječnički oblik imenice iz rečenice.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-64;33;33;GRK-10-012;GRK-13;Navodi rječnički oblik glagola iz futurskoga oblika.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-65;34;34;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za granu hidrologije.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-66;34;34;GRK-10-014;GRK-14;Bira naziv znanosti prema grčkim sastavnicama.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-67;34;34;GRK-10-014;GRK-14;Bira riječ grčkoga podrijetla prema opisu značenja.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-68;35;35;GRK-11-002;GRK-18;Povezuje elegiju s njezinim predstavnikom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-69;35;35;GRK-11-002;GRK-19;Povezuje tragediju s njezinim predstavnikom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-70;35;35;GRK-11-002;GRK-19;Povezuje komediju s njezinim predstavnikom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-71;35;35;GRK-11-002;GRK-20;Povezuje filozofiju s njezinim predstavnikom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-72;35;35;GRK-11-002;GRK-18;Povezuje epiku s njezinim predstavnikom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;2;Potvrđeno
+GRK-2013-I-73;36;36;GRK-11-008;GRK-16;Određuje očinski patronim vrhovnoga boga.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-74;36;36;GRK-11-007;GRK-16;Prepoznaje obilježje personifikacije povoljnoga trenutka.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-75;36;36;GRK-11-002;GRK-19;Imenuje autora navedene tragedije.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-76;37;37;GRK-11-006;GRK-16;Određuje razlog kazne mitskoga lika.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-77;37;37;GRK-11-006;GRK-16;Imenuje božicu iz priče o Parisovu sudu.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-78;38;38;GRK-11-006;GRK-16;Imenuje lik iz mita o preobrazbi vrhovnoga boga.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-79;38;38;GRK-11-001;GRK-18;Imenuje korsku vrstu koju predaja pripisuje mitskomu pjevaču.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-80;38;38;GRK-11-004;GRK-20;Imenuje filozofski dijalog prema njegovoj temi.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-81;39;39;GRK-11-004;GRK-19;Imenuje sačuvanu tragediju prema njezinoj temi.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-82;39;39;GRK-11-003;GRK-19;Imenuje tragičara prema nadimku.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-83;39;39;GRK-11-003;GRK-20;Imenuje filozofa povezanoga s mjestom poučavanja.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-84;40;40;GRK-11-002;GRK-20;Izdvaja mislioca koji nije sofist.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-85;40;40;GRK-11-002;GRK-20;Izdvaja autora koji nije povjesničar.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-86;40;40;GRK-09-011;GRK-20;Izdvaja pojam koji se ne povezuje s historiografovim stilom i djelom.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-87;41;41;GRK-11-004;GRK-19;Izdvaja tragediju koja nije djelo navedenoga tragičara.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno
+GRK-2013-I-88;41;41;GRK-11-004;GRK-18;Izdvaja ženski lik koji ne pripada Homerovu epu.;7b0f0e1082a08463f765347fba5761a51454cb091d66983feed0625d75c327c3;3;Potvrđeno

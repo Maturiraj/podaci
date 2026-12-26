@@ -21,7 +21,7 @@ INF-2023-I-P19;15;15;INF-09-004;INF-05;Iz raspoloživoga kapaciteta i širine ko
 INF-2023-I-P20;15;15;INF-09-005;INF-06;Računa izlaz složenoga logičkog izraza za sve trojke u tablici istinitosti.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;1;Potvrđeno
 INF-2023-I-P21;16;16;INF-09-002;INF-03;Prepoznaje naredbu za prikaz detalja o mapama i datotekama u Eksploreru.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;1;Potvrđeno
 INF-2023-I-P22;16;16;INF-09-007;INF-09;Utvrđuje završne vrijednosti triju varijabli praćenjem uzastopnih naredbi za pridruživanje.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;1;Potvrđeno
-INF-2023-I-P23;17;17;INF-09-008;INF-10;Dopunjuje uvjet parnosti. Oblik iz ključa u C-u propušta negativne neparne ulaze jer ostatak za njih može biti negativan.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;2;Otvoreno
+INF-2023-I-P23;17;17;INF-09-008;INF-10;Jedan od priznatih uvjeta u C-u daje pogrešan rezultat za negativne brojeve, a uputa ulaz ne ograničava.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;2;Otvoreno
 INF-2023-I-P24;18;18;INF-09-009;INF-18;Iz proznoga izvora izdvaja sorte i udjele ulja te ih organizira u tablicu za grafički prikaz.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;2;Potvrđeno
 INF-2023-I-P25;18;18;INF-09-010;INF-20;Djelomično. Iz ukupne veličine datoteka i mrežne brzine računa trajanje prijenosa.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;2;Potvrđeno
 INF-2023-I-P26.1;19;19;INF-09-004;INF-04;Pretvara zadani binarni broj u dekadski zapis.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;2;Potvrđeno
@@ -41,6 +41,6 @@ INF-2023-I-P32.2;23;23;INF-09-008;INF-15;Prati brojač svih obrađenih znamenaka
 INF-2023-I-P33.1;24;24;INF-09-008;INF-17;Locira pogrešku pri odabiru nazivnika prosjeka filtriranih unosa.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;2;Potvrđeno
 INF-2023-I-P33.2;24;24;INF-09-008;INF-17;Ispravlja računanje prosjeka tako da se upotrijebi broj odabranih vrijednosti.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;2;Potvrđeno
 INF-2023-I-P34.1;25;26;INF-09-008;INF-14;Djelomično. Iz položaja trokuta određuje početni kut za planiranje crtanja zadanom funkcijom.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;2;Potvrđeno
-INF-2023-I-P34.2;25;26;INF-09-008;INF-14;Sastavlja program za crtanje jednakostraničnoga trokuta. U C primjeru iz ključa nedostaje završni znak naredbe za početni zakret. C primjer prelazi na treću stranicu ključa.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;2;Otvoreno
+INF-2023-I-P34.2;25;26;INF-09-008;INF-14;U C primjeru ključa dodati znak za kraj naredbe.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;2;Potvrđeno
 INF-2023-I-P35;27;27;INF-09-008;INF-10;Programom uspoređuje izračunati doseg s dvije udaljenosti i odabire odgovarajući ispis.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;3;Potvrđeno
 INF-2023-I-P36;28;28;INF-09-008;INF-13;Piše program koji izdvaja znamenke, akumulira vrijednosti i grana poslije završetka petlje.;b30198c6d1e9ff094b40c31535ede562a6a8420293cc9845c8e63c40068db695;3;Potvrđeno

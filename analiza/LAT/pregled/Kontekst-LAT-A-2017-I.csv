@@ -1,0 +1,61 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2017-I-1;4;4;LAT-A-10-001;LATA-01;Primjenjuje pravila klasičnoga izgovora na zadanu riječ.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-2;4;4;LAT-A-10-005;LATA-01;Tvori množinu imenice u istome padežu.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-3;4;4;LAT-A-10-003;LATA-02;Prepoznaje latinski broj zapisan rimskim znamenkama.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-4;4;4;LAT-A-10-004;LATA-01;Određuje padež i broj imenice četvrte deklinacije.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-5;5;5;LAT-A-10-009;LATA-13;Određuje vrstu zavisne rečenice.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-6;6;6;LAT-A-10-006;LATA-02;Upisuje oblik pridjeva koji se slaže s imenicom.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-7;6;6;LAT-A-10-006;LATA-01;Upisuje padežni oblik imenice treće deklinacije.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-8;7;7;LAT-A-11-001;LATA-08;Pronalazi riječ u službi imenskoga atributa.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-9;7;7;LAT-A-10-005;LATA-06;Preoblikuje indikativ u konjunktiv imperfekta.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-10;7;7;LAT-A-10-005;LATA-03;Iz superlativa tvori pozitiv.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-11;8;8;LAT-A-10-013;LATA-17;Odabire sinonim zadanoga glagola.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-12;8;8;LAT-A-12-006;LATA-17;Prepoznaje riječ koja nije latinskoga podrijetla.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-13;8;8;LAT-A-10-013;LATA-17;Odabire latinsku riječ prema značenju.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-14;8;8;LAT-A-12-008;LATA-17;Prepoznaje latinsku kraticu prema značenju.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-15;9;9;LAT-A-12-007|LAT-A-12-008;LATA-17;Povezuje latinski izraz s crkvenom uporabom.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-16;10;10;LAT-A-12-008;LATA-17;Razrješava kraticu rimskoga imena.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-17;10;10;LAT-A-10-012;LATA-17;Navodi značenje poludeponentnoga glagola.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-18;10;10;LAT-A-12-005|LAT-A-11-018;LATA-23;Povezuje antičko naselje s hrvatskim gradom.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-19;10;10;LAT-A-12-008;LATA-17;Navodi latinsku poslovicu prema hrvatskoj istovrijednici.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-20;11;11;LAT-A-12-008;LATA-17;Navodi latinsko pravno načelo.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-21;12;14;LAT-A-11-004;LATA-18;Iz teksta utvrđuje pripadnost osobe narodu.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-22;14;14;LAT-A-11-005;LATA-10;Odabire prijevod ablativa apsolutnoga za datiranje.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-23;14;14;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje pobudu lika.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-24;15;15;LAT-A-11-005;LATA-15;Odabire prijevod zahtjevne rečenice.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-25;12;15;LAT-A-11-004;LATA-18;Iz teksta utvrđuje po čemu se narod isticao.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-26;15;15;LAT-A-11-005;LATA-08;Prevodi ablativ mjere uz komparativ.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-27;16;16;LAT-A-11-002;LATA-18;Određuje na koga se odnosi pokazna zamjenica.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-28;16;16;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje prirodne granice zemlje.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-29;12;16;LAT-A-11-004;LATA-18;Iz teksta izdvaja riječ kojom se opisuje planina.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-30;12;17;LAT-A-11-004;LATA-18;Iz teksta utvrđuje koja rijeka čini granicu.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-31;17;17;LAT-A-11-001;LATA-08;Određuje rečeničnu službu zamjenice.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-32;17;17;LAT-A-10-004;LATA-06;Gramatički određuje glagolski oblik.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-33;17;17;LAT-A-10-005;LATA-03;Iz superlativa tvori pozitiv u istome obliku.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-34;17;17;LAT-A-10-009;LATA-14;Određuje vrstu zavisne rečenice s odnosnom zamjenicom.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-35;18;18;LAT-A-11-010;LATA-22;Prepoznaje djelo o ratovima istoga vojskovođe.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-36;18;18;LAT-A-11-009;LATA-22;Svrstava pisca u književno razdoblje.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-37;18;18;LAT-A-11-009;LATA-22;Razlikuje autore prema vremenu djelovanja.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-38;18;18;LAT-A-11-024;LATA-22;Prepoznaje glavno obilježje autorova stila.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-39;12;18;LAT-A-11-011;LATA-22;Poznaje sadržaj početka autorova djela.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-40;19;19;LAT-A-11-006;LATA-19;Povezuje antičko područje s današnjom državom.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-41;20;22;LAT-A-11-004;LATA-18;Iz stihova utvrđuje ime djevojke.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-42;22;22;LAT-A-11-002;LATA-18;Određuje tko je govornik u stihovima.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-43;22;22;LAT-A-11-005;LATA-14;Odabire prijevod pogodbene rečenice.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;1;Potvrđeno
+LAT-A-2017-I-44;23;23;LAT-A-11-002;LATA-16;Određuje imenicu uz koju stoji udaljeni pridjev.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-45;20;23;LAT-A-11-004;LATA-18;Iz teksta utvrđuje vršitelja radnje.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-46;23;23;LAT-A-11-005;LATA-10;Odabire prijevod participske dopune.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-47;24;24;LAT-A-11-002;LATA-08;Određuje imenicu uz koju se slaže pridjev.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-48;24;24;LAT-A-11-005;LATA-18;Odabire prijevod poticajnoga konjunktiva.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-49;24;24;LAT-A-11-002|LAT-A-11-004;LATA-18;Utvrđuje na koga upućuje izraz za gospodara.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-50;25;25;LAT-A-11-004;LATA-18;Iz rečenice izdvaja subjekt uz zadani glagol.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-51;25;25;LAT-A-10-005;LATA-02;Tvori jedninu sintagme s posvojnom zamjenicom.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-52;25;25;LAT-A-10-005;LATA-05;Aktivni infinitiv preoblikuje u pasivni.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-53;25;25;LAT-A-10-005;LATA-02;Tvori genitiv zamjeničkoga pridjeva.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-54;25;25;LAT-A-10-005;LATA-03;Tvori komparativ priloga.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-55;26;26;LAT-A-10-011;LATA-16;Djelomično. Primjenjuje elizije pri metričkome čitanju stiha.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-56;26;26;LAT-A-11-026;LATA-17;Povezuje poznati navod s pjesnikom.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-57;26;26;LAT-A-11-010;LATA-22;Poznaje suvremenu ocjenu pjesničkoga kruga.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-58;26;26;LAT-A-11-009;LATA-22;Razlikuje autore prema vremenu djelovanja.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-59;20;26;LAT-A-11-006;LATA-19;Smješta zemlju iz teksta u rimsku provinciju.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno
+LAT-A-2017-I-60;27;27;LAT-A-12-001;LATA-21;Imenuje majku boga ljubavi.;2cd606ceeeea854a1e3ac358a26a4e50ae7cbbd6335b5ca6552c82c1c3561e30;2;Potvrđeno

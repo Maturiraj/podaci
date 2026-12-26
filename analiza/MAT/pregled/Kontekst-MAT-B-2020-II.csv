@@ -40,7 +40,7 @@ MAT-B-2020-II-25.1;16;16;MAT-B-09-010|MAT-B-10-003;MAT-B P06|MAT-B P09;Za dva sj
 MAT-B-2020-II-25.2;16;16;MAT-B-10-003|MAT-B-09-009;MAT-B P09|MAT-B P06;U kvadratni model zaustavnoga puta uvrštava se put i bira fizički dopuštena brzina.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
 MAT-B-2020-II-26;17;17;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Zasebno se rabi linearni sustav i traži broj prema uvjetu na ostatak.;;;Skupina
 MAT-B-2020-II-26.1;17;17;MAT-B-09-007;MAT-B P02;Broj zadataka i ukupni bodovi daju sustav za broj zadataka obiju vrsta.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
-MAT-B-2020-II-26.2;17;17;MAT-B-09-001;MAT-B P01;Uvjet na ostatak svodi se na zajednički višekratnik djelitelja. Ključ razmatra samo pozitivne količnike, dok zadatak dopušta i količnik nula.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Otvoreno
+MAT-B-2020-II-26.2;17;17;MAT-B-09-001;MAT-B P01;Službeni broj nije najmanji prirodni broj koji zadovoljava uvjet, jer zadatak ne isključuje količnik nula.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Otvoreno
 MAT-B-2020-II-27;18;19;MAT-B-10-012|MAT-B-10-014;MAT-B P12|MAT-B P14;Skice se koriste za opseg i visinu, a zadani podatci za volumen prizme.;;;Skupina
 MAT-B-2020-II-27.1;18;18;;;Opseg mrežnog lika računa se prebrojavanjem vodoravnih i okomitih rubnih odsječaka. Izravan ishod nije u katalogu.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Povijesna iznimka
 MAT-B-2020-II-27.2;19;19;MAT-B-10-012;MAT-B P12;Visina krova izvodi se iz nacrtanog trokuta pa se dodaje visini pročelja.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno

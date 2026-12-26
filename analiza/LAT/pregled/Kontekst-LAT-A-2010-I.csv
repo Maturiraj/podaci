@@ -1,0 +1,61 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2010-I-1;4;4;LAT-A-10-001;LATA-01;Primjenjuje pravila tradicionalnoga izgovora na zadanu riječ.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-2;4;4;LAT-A-10-002;LATA-01;Određuje mjesto naglaska u ponuđenim riječima.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-3;4;4;LAT-A-10-004;LATA-01;Određuje padež i broj imenice u rečenici.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-4;4;4;LAT-A-10-004;LATA-02;Određuje puni oblik stegnute osobne zamjenice.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-5;5;5;LAT-A-10-006;LATA-03;Bira stupanj priloga koji dopunjava rečenicu.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-6;6;6;LAT-A-10-006;LATA-01;Upisuje traženi padežni oblik imenice treće deklinacije.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;1;Potvrđeno
+LAT-A-2010-I-7;6;6;LAT-A-10-006;LATA-02;Upisuje oblik upitne zamjenice koji se slaže s imenicom.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;1;Potvrđeno
+LAT-A-2010-I-8;7;7;LAT-A-10-005;LATA-02;Rimski broj zapisuje latinskom riječju.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;2;Potvrđeno
+LAT-A-2010-I-9;7;7;LAT-A-10-007;LATA-09;Prepoznaje infinitivnu konstrukciju u rečenici.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;2;Potvrđeno
+LAT-A-2010-I-10;7;7;LAT-A-10-009;LATA-14;Određuje vrstu zavisne rečenice s veznikom cum.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;2;Potvrđeno
+LAT-A-2010-I-11;8;8;LAT-A-10-013;LATA-17;Odabire sinonim zadane imenice.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-12;8;8;LAT-A-12-006;LATA-17;Prepoznaje riječ koja nije latinskoga podrijetla.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-13;8;8;;;Pitanje o rimskoj komediji i njezinu autoru nema ishod ni u jednome od triju književnih potpodručja današnjega kataloga.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Povijesna iznimka
+LAT-A-2010-I-14;8;8;LAT-A-12-001;LATA-21;Imenuje božanstvo prema mitološkoj ulozi.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-15;9;9;LAT-A-12-008;LATA-17;Povezuje latinski izraz s njegovim suvremenim značenjem.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-16;10;10;LAT-A-10-012;LATA-17;Navodi rječnički oblik latinske imenice.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;3;Potvrđeno
+LAT-A-2010-I-17;10;10;LAT-A-10-012;LATA-17;Navodi rječnički oblik i značenje glagola iz kojega je izvedena suvremena riječ.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;3;Potvrđeno
+LAT-A-2010-I-18;10;10;;;Pitanje o obliku latinskoga iz kojega potječu romanski jezici nema odgovarajući ishod u današnjem katalogu.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;3;Povijesna iznimka
+LAT-A-2010-I-19;10;10;LAT-A-12-002;LATA-20;Imenuje službenike koji su nosili znakove vlasti.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;3;Potvrđeno
+LAT-A-2010-I-20;11;11;LAT-A-12-004;LATA-20;Imenuje dan u rimskome kalendaru.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;4;Potvrđeno
+LAT-A-2010-I-21;12;14;LAT-A-11-004;LATA-18;Iz teksta izdvaja vremensku odrednicu o liku.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;5;Potvrđeno
+LAT-A-2010-I-22;12;14;LAT-A-11-004;LATA-18;Prepoznaje pobude lika navedene u tekstu.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-23;12;14;LAT-A-11-004|LAT-A-12-004;LATA-18;Razumije namjeru urotnika uz rimsko datiranje.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-24;12;14;LAT-A-11-004;LATA-18;Prepoznaje na koga se u tekstu odnosi preuzimanje vlasti.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-25;12;14;LAT-A-11-004;LATA-18;Iz teksta utvrđuje što je odgođeno.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;5;Potvrđeno
+LAT-A-2010-I-26;15;15;LAT-A-11-004;LATA-18;Utvrđuje kome je prema rečenici prijetila opasnost.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-27;15;15;LAT-A-11-004;LATA-18;Tumači smisao pogodbene rečenice o postupku urotničkoga vođe.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-28;16;16;LAT-A-11-005;LATA-15;Odabire prijevod pasivnoga glagolskog oblika u pogodbenoj rečenici.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-29;12;16;LAT-A-11-004;LATA-18;Iz teksta zaključuje o broju okupljenih.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;6;Potvrđeno
+LAT-A-2010-I-30;12;16;LAT-A-11-004;LATA-18;Ispisuje iz teksta subjekt koji označuje uzrok neuspjeha.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;6;Potvrđeno
+LAT-A-2010-I-31;17;17;LAT-A-11-001;LATA-08;Određuje rečeničnu službu prijedložnoga izraza.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;7;Potvrđeno
+LAT-A-2010-I-32;17;17;LAT-A-10-007;LATA-10;Prepoznaje participsku konstrukciju u rečenici.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;7;Potvrđeno
+LAT-A-2010-I-33;17;17;LAT-A-10-005;LATA-05;Preoblikuje pluskvamperfekt nepravilnoga glagola u prezent.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;7;Potvrđeno
+LAT-A-2010-I-34;17;17;LAT-A-10-005;LATA-03;Tvori komparativ od zadanoga superlativa.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;7;Potvrđeno
+LAT-A-2010-I-35;17;17;LAT-A-11-024;LATA-22;Prepoznaje obilježje autorova jezika.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-36;18;18;LAT-A-11-010;LATA-22;Prepoznaje drugi naziv povijesne monografije.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-37;18;18;LAT-A-11-010;LATA-22;Prepoznaje autorovu političku naklonost.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-38;18;18;LAT-A-11-009;LATA-22;Razlikuje historiografe od pisca druge književne vrste.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-39;18;18;LAT-A-12-001;LATA-19;Imenuje državnika koji je suzbio urotu.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;8;Potvrđeno
+LAT-A-2010-I-40;18;18;LAT-A-12-008;LATA-17;Razrješava kraticu rimskoga osobnog imena.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;8;Potvrđeno
+LAT-A-2010-I-41;19;20;LAT-A-11-004;LATA-18;Iz stihova utvrđuje o kojem je zlu riječ.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;9;Potvrđeno
+LAT-A-2010-I-42;20;20;LAT-A-11-005;LATA-07;Odabire prijevod gerunda u ablativu.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-43;20;20;LAT-A-11-004;LATA-18;Razumije opis personificiranoga lika u stihovima.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-44;21;21;LAT-A-11-004;LATA-18;Iz stihova utvrđuje rodbinsku vezu mitološkoga lika.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-45;19;21;LAT-A-11-002;LATA-14;Određuje imenicu na koju se odnosi odnosna zamjenica.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;10;Potvrđeno
+LAT-A-2010-I-46;21;21;LAT-A-11-004;LATA-18;Prepoznaje pojedinost koja ne odgovara opisu čudovišta.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-47;22;22;LAT-A-11-005;LATA-18;Odabire točan prijevod stiha.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-48;22;22;LAT-A-11-004;LATA-18;Tumači značenje stiha o vjerodostojnosti lika.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-49;19;22;LAT-A-11-004;LATA-18;Iz teksta izdvaja vrijeme radnje.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;11;Potvrđeno
+LAT-A-2010-I-50;19;22;LAT-A-11-004;LATA-18;Iz teksta izdvaja atribut uz gradove.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;11;Potvrđeno
+LAT-A-2010-I-51;23;23;LAT-A-10-005;LATA-01;Mijenja broj imeničke sintagme.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;12;Potvrđeno
+LAT-A-2010-I-52;23;23;LAT-A-10-005;LATA-03;Tvori superlativ pridjeva u istome padežu.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;12;Potvrđeno
+LAT-A-2010-I-53;23;23;LAT-A-10-005;LATA-06;Mijenja način glagolskoga oblika, a moguć je i više od jednoga konjunktiva.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;12;Potvrđeno
+LAT-A-2010-I-54;23;23;LAT-A-11-001;LATA-08;Određuje rečeničnu službu imenice u ablativu.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;12;Potvrđeno
+LAT-A-2010-I-55;23;23;LAT-A-11-016;LATA-22;Prepoznaje vrstu pjesničke zbirke autora.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-56;24;24;LAT-A-11-016;LATA-22;Imenuje osobu povezanu s nastankom nacionalnoga epa.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-57;24;24;LAT-A-11-017;LATA-22;Poznaje vanjsku strukturu epa.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-58;24;24;LAT-A-10-011;LATA-16;Djelomično. Primjenjuje elizije pri metričkome čitanju heksametra.;a7bdd9f6938544e2208a9268aa98149eca54ee36954852cdcaea1c763b5c6b92;1;Potvrđeno
+LAT-A-2010-I-59;24;24;LAT-A-12-001;LATA-21;Imenuje božansku majku junaka epa.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;13;Potvrđeno
+LAT-A-2010-I-60;24;24;LAT-A-12-001;LATA-19;Imenuje rod kojemu je pripadao August.;3d7a8897e118568578e9a0b6787dafbf93c2fd37e535817e90ae85fba3f71f91;13;Potvrđeno

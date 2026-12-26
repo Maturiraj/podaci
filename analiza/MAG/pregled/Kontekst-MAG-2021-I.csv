@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2021-I-1;4;6;MAG-14-008;MAG-08;Određuje što se događa tijekom dijaloga.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-2;4;6;MAG-14-006;MAG-04;Tumači izvor komike u ulomku.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-3;4;6;MAG-14-001;MAG-08;Pronalazi gdje se skriva jedan lik za vrijeme razgovora.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-4;6;6;MAG-14-008;MAG-04;Prepoznaje lik razboritog tumača u drami.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-5;6;6;MAG-19-001|MAG-19-006;MAG-04;Izdvaja tvrdnju koja ne pripada pravilu triju jedinstava.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-6;7;7;MAG-20-004;MAG-08;Navodi mjesto praizvedbe drame.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-7;7;7;MAG-20-005|MAG-19-011;MAG-08;Izdvaja uzor na koji se autor nije oslanjao.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-8;4;7;MAG-15-012;MAG-10;Određuje vrstu jednačenja suglasnika.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-9;4;7;MAG-15-013;MAG-11;Raščlanjuje riječ na morfeme.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-10;4;7;MAG-17-001;MAG-13;Prepoznaje zavisnu objektnu rečenicu.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-11;8;10;MAG-18-006;MAG-01;Određuje oblik u kojem je pjesma sročena.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-12;8;10;MAG-18-007;MAG-02;Prepoznaje stilsku figuru u stihu.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-13;8;10;MAG-14-005;MAG-06;Bira citat u kojem je izražena određena ideja.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-14;8;10;MAG-14-004;MAG-06;Tumači simboliku motiva u pjesmi.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-15;8;10;MAG-18-006;MAG-01;Svrstava pjesmu u vrstu lirike.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-16;8;11;MAG-14-006;MAG-06;Određuje vrstu pjesničkog govora.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-17;11;11;MAG-20-003;MAG-06;Navodi pjesnikovo rodno mjesto.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-18;8;11;MAG-17-001;MAG-14;Pronalazi antonim riječi u pjesmi.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-19;8;11;MAG-17-001;MAG-11;Određuje vrstu atributne složenice.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-20;8;11;MAG-17-001;MAG-14;Određuje oblik istoga značenja kao poslijeložni izraz.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-21;12;14;MAG-17-001;MAG-14;Objašnjava značenje zastarjele riječi.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-22;12;14;MAG-14-001;MAG-06;Pronalazi tko je neočekivani gost.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-23;12;14;MAG-14-003;MAG-06;Objašnjava način obraćanja prema društvenom odnosu likova.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-24;12;14;MAG-14-001;MAG-06;Pronalazi kako otac govori o kćeri.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-25;12;14;MAG-14-008;MAG-06;Zaključuje o razlogu isprike.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-26;15;15;MAG-14-001;MAG-06;Prisjeća se namjera jednog lika prema djevojci.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-27;15;15;MAG-20-004;MAG-06;Navodi broj pripovijetki u zbirci.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-28;15;15;MAG-20-003;MAG-06;Navodi državu u kojoj se nalazi autorovo rodno mjesto.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-29;12;15;MAG-16-004;MAG-14;Tumači značenje ustaljenog izraza.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-30;12;15;MAG-17-001;MAG-12;Određuje suvremeni oblik arhaičnog glagolskog oblika.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-31;16;17;MAG-14-008;MAG-07;Zaključuje kakav je život prikazane skupine.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-32;16;17;MAG-16-004;MAG-14;Tumači značenje usporedbe u kontekstu.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-33;16;17;MAG-19-002;MAG-07;Određuje društveno uređenje prikazano u djelu.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-34;17;17;MAG-14-008;MAG-07;Određuje prikazani društveni sloj.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-35;17;17;MAG-14-001;MAG-07;Navodi broj razdoblja koja djelo prikazuje.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-36;18;18;MAG-18-006;MAG-01;Izdvaja obilježje koje ne pripada književnoj sociografiji.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-37;18;18;MAG-20-004;MAG-07;Imenuje autobiografsko djelo o susretu s nadrealistima.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-38;18;18;MAG-20-003;MAG-07;Navodi godinu autorova rođenja.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-39;16;18;MAG-15-013;MAG-12;Određuje vrstu riječi upitne čestice.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-40;16;18;MAG-17-001;MAG-14;Određuje podrijetlo posuđenice.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-41;19;19;MAG-20-003;MAG-08;Imenuje rimskog pjesnika prema njegovoj muzi.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-42;19;19;MAG-20-003;MAG-08;Smješta autorov rodni grad na kontinent.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-43;19;19;MAG-19-002;MAG-08;Imenuje djelo nazvano enciklopedijom razdoblja.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-44;20;20;MAG-19-004;MAG-05;Određuje broj na kojem počiva kompozicija pjesme.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-45;20;20;MAG-20-004;MAG-05;Imenuje autora programskog spisa.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-46;20;20;MAG-14-008|MAG-19-006;MAG-08;Određuje prizore koji prikazuju distopije.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-47;20;20;MAG-20-006;MAG-08;Prepoznaje autora poznatih stihova.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-48;21;21;MAG-20-004;MAG-07;Imenuje pjesmu čitanu na književnoj priredbi.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-49;21;21;MAG-20-004;MAG-07;Navodi godinu objave zbirke.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-50;21;21;MAG-14-001;MAG-08;Imenuje glavnog junaka romana.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-51;21;21;MAG-20-003;MAG-07;Navodi pjesmu zbog koje je autor udaljen s nastavničkog puta.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-52;21;21;MAG-20-004;MAG-08;Navodi jezik autorovih djela.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-53;22;22;MAG-20-003;MAG-07;Izdvaja pisca koji nije uređivao časopis.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-54;22;22;MAG-18-006;MAG-01;Prepoznaje žanr prema obilježjima.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-55;22;22;MAG-19-003;MAG-06;Određuje stilski pravac trojice pjesnika.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-56;23;23;MAG-16-002;MAG-14;Prepoznaje ispravno napisanu riječ prema velikom slovu.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-57;23;23;MAG-15-012;MAG-10;Prepoznaje par riječi sa stapanjem suglasnika.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-58;23;23;MAG-15-013;MAG-13;Određuje vrstu priložne oznake.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-59;24;24;MAG-17-001;MAG-13;Određuje vrstu nezavisne rečenice prema vezniku.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-60;24;24;MAG-17-001;MAG-14;Određuje srodni jezik mađarskome.;a3b0f27c4f0cb73ef0c6f1fc4bc2864d35260d1bb8fe0ba86e54f7ba5b864b6e;1;Potvrđeno
+MAG-2021-I-E;4;7;MAG-19-008|MAG-18-004;MAG-19;Piše jedan od dva interpretativna eseja, a paket ne sadrži kriterije bodovanja.;;;Pisanje

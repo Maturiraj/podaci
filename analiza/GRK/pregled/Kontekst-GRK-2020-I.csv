@@ -1,0 +1,74 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+GRK-2020-I-1;4;6;GRK-09-004;GRK-15;Prepoznaje od čega su se junak i drugovi spasili prema Homerovim stihovima.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-2;4;6;GRK-09-004;GRK-15;Prepoznaje kako tekst određuje stanovnicu otoka.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-3;4;6;GRK-09-004;GRK-15;Iz stihova utvrđuje roditeljstvo lika iz epa.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-4;4;6;GRK-09-004;GRK-15;Prepoznaje tko prema tekstu vodi brod prema luci.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-5;4;7;GRK-09-005;GRK-15;Iz konteksta zaključuje čija djela junak želi izvidjeti.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-6;8;8;GRK-09-002;GRK-11;Određuje vrstu veznika na početku pripovjedne rečenice (novu česticu treba sročiti bez dvojbe između sastavnoga i suprotnoga značenja).;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-7;8;8;GRK-09-001;GRK-12;Određuje sintaktičku vrstu participa.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-8;8;8;GRK-09-002;GRK-11;Određuje značenjsku vrstu veznika zavisne rečenice.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-9;9;9;GRK-10-010;GRK-05;Potpuno opisuje oblik aorista deponentnoga glagola.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-10;9;9;GRK-10-010;GRK-05;Potpuno opisuje oblik imperfekta.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-11;9;9;GRK-10-010;GRK-05;Potpuno opisuje imperfekt glagola vođenja.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-12;9;9;GRK-10-010;GRK-08;Potpuno opisuje particip aorista.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-13;10;10;GRK-09-007;GRK-13;Prevodi glagolski oblik u stihu.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-14;10;10;GRK-09-007;GRK-13;Prevodi posvojnu zamjenicu u stihu.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-15;10;10;GRK-09-007;GRK-13;Prevodi imenicu u prijedložnom izrazu.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-16;14;14;GRK-09-001;GRK-10;Određuje rečeničnu službu glagolskoga oblika u odnosnoj rečenici.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-17;14;14;GRK-09-001;GRK-10;Određuje rečeničnu službu imenske skupine u dativu.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-18;14;14;GRK-09-001;GRK-10;Određuje rečeničnu službu zamjenice uz prijelazni glagol.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-19;14;14;GRK-09-001;GRK-10;Određuje rečeničnu službu prijedložnoga izraza.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-20;15;15;GRK-09-006;GRK-15;Bira točan prijevod rečenice s brojevima iz Ksenofontova teksta.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-21;15;15;GRK-09-006;GRK-15;Bira točan prijevod rečenice s participom i neupravnim govorom.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-22;15;15;GRK-09-006;GRK-15;Bira točan prijevod glagola zapovijedanja s infinitivima.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-23;16;16;GRK-10-011;GRK-05;Mijenja broj glagolskoga oblika u futuru.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-24;16;16;GRK-10-011;GRK-02;Mijenja broj imenice prve deklinacije s članom.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-25;16;16;GRK-10-011;GRK-02;Mijenja broj imenice treće deklinacije s članom.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-26;16;16;GRK-10-011;GRK-05;Mijenja broj glagolskoga oblika u aoristu.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-27;17;17;GRK-10-005;GRK-18;Navodi najveći mogući broj daktila u heksametru.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-28;17;17;GRK-10-006;GRK-18;Bira ispravnu shemu daktilskoga heksametra za zadani stih.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-29;18;18;GRK-10-008;GRK-01;Stavlja naglasak na množinu imenice srednjega roda.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-30;18;18;GRK-10-008;GRK-01;Stavlja naglasak na genitiv jednine imenice treće deklinacije.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-31;18;18;GRK-10-008;GRK-01;Stavlja naglasak na nominativ množine nepravilne imenice.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-32;19;19;GRK-10-011;GRK-07;Tvori imperativ prezenta u rečenici s vokativom.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-33;19;19;GRK-10-011;GRK-05;Tvori indikativ aorista supletivnoga glagola.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-34;19;19;GRK-10-011;GRK-05;Tvori prezent glagola biti u rečenici.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;1;Potvrđeno
+GRK-2020-I-35;20;20;GRK-10-011;GRK-05;Bira glagolski oblik koji se slaže sa subjektom pogodbene cjeline.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-36;20;20;GRK-10-011;GRK-05;Bira glagolski oblik koji se slaže sa subjektom u jednini.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-37;20;20;GRK-10-011;GRK-05;Bira lični glagolski oblik koji upotpunjuje rečenicu o filozofovu djelu.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-38;20;20;GRK-10-011;GRK-08;Bira oblik participa koji se slaže sa subjektom u množini.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-39;21;21;GRK-10-011;GRK-03;Povezuje dativ pridjeva s odgovarajućom imenicom.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-40;21;21;GRK-10-011;GRK-03;Povezuje genitiv pridjeva s odgovarajućom imenicom.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-41;21;21;GRK-10-011;GRK-03;Povezuje akuzativ pridjeva s odgovarajućom imenicom.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-42;21;21;GRK-10-011;GRK-03;Povezuje pridjev s dva završetka s imenicom ženskoga roda.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-43;22;22;GRK-10-011;GRK-04;Bira oblik pokazne zamjenice uz imenicu u nominativu jednine.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-44;22;22;GRK-10-011;GRK-04;Bira oblik pokazne zamjenice uz imenicu u množini.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-45;22;22;GRK-10-011;GRK-04;Bira oblik pokazne zamjenice uz imenicu ženskoga roda u genitivu.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-46;22;22;GRK-10-011;GRK-04;Bira oblik osobne zamjenice koji se slaže s imenicom u akuzativu.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-47;23;23;GRK-10-009;GRK-05;Prema gramatičkom opisu bira oblik futura stegnutoga glagola.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-48;23;23;GRK-10-009;GRK-05;Prema gramatičkom opisu bira oblik imperfekta.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-49;23;23;GRK-10-009;GRK-08;Prema gramatičkom opisu bira oblik aoristnoga participa.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-50;23;23;GRK-10-009;GRK-07;Prema gramatičkom opisu bira oblik optativa aorista.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-51;24;24;GRK-10-012;GRK-13;Navodi rječnički oblik glagola iz imperfekta.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-52;24;24;GRK-10-012;GRK-13;Navodi rječnički oblik nepravilnoga pridjeva.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-53;24;24;GRK-10-012;GRK-13;Navodi rječnički oblik imenice druge deklinacije.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-54;24;24;GRK-10-012;GRK-13;Navodi rječnički oblik atematskoga glagola iz aorista.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-55;25;25;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za vrstu pisanja.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-56;25;25;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za biološki pojam (među ponuđenima je odgovor najbliži, iako stručni jezik za to ima i druge nazive).;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-57;25;25;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za patološki strah.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-58;26;26;GRK-11-005;GRK-16;Imenuje atičkoga heroja po kojemu je nazvana filozofska škola.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-59;26;26;GRK-11-005;GRK-16;Imenuje vođu Argonauta.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-60;26;26;GRK-11-016;GRK-19;U ključu je za ovaj broj upisana crta bez rješenja pa se odgovor ne može potvrditi.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Otvoreno
+GRK-2020-I-61;26;26;GRK-11-008;GRK-16;Navodi junakovo ime prema ocu.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-62;27;27;GRK-12-002;GRK-17;Imenuje bitku koja je tema povijesne tragedije.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-63;27;27;GRK-11-002;GRK-20;Imenuje autora odgojnoga romana o perzijskom vladaru.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-64;28;28;GRK-11-004;GRK-16;Prepoznaje lik koji u Odiseji preobražava Odisejeve drugove.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-65;28;28;GRK-11-006;GRK-16;Prepoznaje životinjski lik boga u mitu o otmici.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-66;28;28;GRK-11-005;GRK-16;Imenuje božice osvete iz mita o Orestu.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-67;28;28;GRK-11-001;GRK-19;Prepoznaje legendarnoga začetnika ditiramba.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-68;29;29;GRK-09-010;GRK-20;Prepoznaje način podjele Herodotova djela.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-69;29;29;GRK-11-002;GRK-18;U ključu je za ovaj broj upisana crta bez rješenja pa se odgovor ne može potvrditi.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Otvoreno
+GRK-2020-I-70;29;29;GRK-09-009;GRK-18;Povezuje homerske nazive za Grke s autorom epova.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-71;29;29;GRK-11-016;GRK-19;U ključu je za ovaj broj upisana crta bez rješenja pa se odgovor ne može potvrditi.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Otvoreno
+GRK-2020-I-72;29;29;GRK-11-006;GRK-16;Prepoznaje otmičara u mitu o Perzefoni.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno
+GRK-2020-I-73;30;30;GRK-11-012;GRK-17;Povezuje atičko svetište s božanstvom.;979bb3e478934a6eff0d1ab7fdcab6004464011c87b5139a3898b0c31770b397;2;Potvrđeno

@@ -1,0 +1,61 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2014-II-1;4;4;LAT-A-10-001;LATA-01;Primjenjuje pravila klasičnoga izgovora na zadanu riječ.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-2;4;4;LAT-A-10-002;LATA-01;Određuje mjesto naglaska u ponuđenim riječima.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-3;4;4;LAT-A-10-004;LATA-06;Određuje vrijeme i način glagolskog oblika.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-4;4;4;LAT-A-11-001;LATA-08;Određuje rečeničnu službu zamjenice.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-5;5;5;LAT-A-10-005;LATA-03;Tvori komparativ pridjeva u nominativu množine.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-6;6;6;LAT-A-10-006;LATA-02;Upisuje oblik pridjeva koji se slaže s imenicom.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-7;6;6;LAT-A-10-006;LATA-02;Upisuje oblik posvojne zamjenice uz imenicu.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-8;7;7;LAT-A-10-005;LATA-02;Broj zadan riječima zapisuje rimskim znamenkama.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-9;7;7;LAT-A-10-008;LATA-10;Izdvaja dijelove ablativa apsolutnoga.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-10;7;7;LAT-A-10-009;LATA-13;Određuje vrstu zavisne rečenice s uzročnim veznikom.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-11;8;8;LAT-A-10-013;LATA-17;Odabire latinsku riječ za političku skupinu.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-12;8;8;LAT-A-12-006;LATA-17;Povezuje suvremenu riječ s latinskim glagolom.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-13;8;8;LAT-A-12-001;LATA-21;Imenuje božicu ljubavi.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-14;8;8;LAT-A-12-008;LATA-17;Povezuje latinski izraz sa značenjem.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-15;9;9;LAT-A-12-002;LATA-20;Uspoređuje rimske službe prema rangu.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-16;10;10;LAT-A-10-012;LATA-17;Navodi rječnički oblik i značenje imenice.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-17;10;10;LAT-A-12-004;LATA-20;Pretvara rimsko datiranje u suvremeni datum.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-18;10;10;LAT-A-12-008;LATA-17;Razrješava latinsku kraticu.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-19;10;10;LAT-A-12-008;LATA-17;Navodi latinski izraz prema značenju.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-20;11;11;LAT-A-12-008|LAT-A-11-018;LATA-23;Povezuje latinsko geslo s hrvatskim gradom.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-21;12;14;LAT-A-11-002;LATA-18;Pronalazi u tekstu riječ kojom se upućuje na protivnika.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-22;14;14;LAT-A-11-004;LATA-18;Prepoznaje tvrdnju koja ne proizlazi iz rečenice.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-23;14;14;LAT-A-11-005;LATA-09;Odabire prijevod rečenice s nominativom s infinitivom.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-24;15;15;LAT-A-11-005;LATA-15;Odabire prijevod dijela rečenice s infinitivom pasivnim.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-25;12;15;LAT-A-11-004;LATA-18;Iz teksta utvrđuje tko je ubio pučkoga tribuna.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-26;15;15;LAT-A-11-002;LATA-10;Određuje na koga se odnosi particip.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-27;16;16;LAT-A-11-002;LATA-08;Određuje imenicu uz koju se slaže zamjenica.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-28;16;16;LAT-A-11-004;LATA-18;Tumači usporedbu u posljedičnoj rečenici.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-29;12;16;LAT-A-11-004;LATA-18;Iz teksta utvrđuje tko je donio odluku.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-30;12;17;LAT-A-11-004;LATA-18;Iz teksta izdvaja svojstva odluke.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-31;17;17;LAT-A-10-005;LATA-01;Tvori jedninu imenice srednjega roda.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-32;17;17;LAT-A-11-001;LATA-08;Izdvaja izravni objekt iz rečenice.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-33;17;17;LAT-A-10-005;LATA-04;Preoblikuje glagol u imperfekt.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-34;17;17;LAT-A-10-009;LATA-14;Određuje vrstu zavisne rečenice s veznikom si.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-35;18;18;LAT-A-11-010;LATA-22;Razlikuje autorova djela od tuđega.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-36;18;18;LAT-A-11-009;LATA-22;Svrstava pisce u književno razdoblje.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-37;18;18;LAT-A-11-010;LATA-22;Imenuje govore protiv političkoga protivnika.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-38;18;18;LAT-A-11-010|LAT-A-12-002;LATA-19;Poznaje službu koju je autor tada obnašao.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-39;18;18;LAT-A-12-001;LATA-19;Imenuje brata rimskoga reformatora.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-40;19;19;LAT-A-12-001;LATA-19;Poznaje reformu povezanu sa smrću tribuna.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-41;20;22;LAT-A-11-004;LATA-18;Iz teksta utvrđuje što je zahvaćeno vatrom.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-42;22;22;LAT-A-11-002;LATA-08;Određuje imenicu uz koju se slaže pridjev.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-43;22;22;LAT-A-11-005;LATA-09;Odabire prijevod akuzativa s infinitivom u stihu.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-44;23;23;LAT-A-11-004;LATA-18;Iz stihova utvrđuje što obavija lik.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-45;20;23;LAT-A-11-005;LATA-18;Pronalazi dio stiha prema hrvatskome prijevodu.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-46;23;23;LAT-A-11-004;LATA-18;Tumači smisao dijela stiha.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;1;Potvrđeno
+LAT-A-2014-II-47;24;24;LAT-A-11-004;LATA-18;Iz stihova utvrđuje objašnjenje predaje o boji kože.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-48;24;24;LAT-A-11-004;LATA-18;Prepoznaje tvrdnju koja ne proizlazi iz stihova.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-49;20;24;LAT-A-11-004;LATA-18;Iz stiha utvrđuje subjekt potrage.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-50;20;25;LAT-A-11-004;LATA-18;Iz stiha utvrđuje objekt potrage.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-51;25;25;LAT-A-10-005;LATA-01;Mijenja broj imenice u akuzativu.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-52;25;25;LAT-A-10-005;LATA-03;Tvori komparativ pridjeva u zadanome padežu.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-53;25;25;LAT-A-10-004;LATA-04;Gramatički određuje infinitiv.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-54;25;25;LAT-A-11-001;LATA-08;Određuje rečeničnu službu vlastite imenice.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-55;26;26;LAT-A-11-016;LATA-22;Razlikuje autorova djela od tuđega.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-56;26;26;LAT-A-10-011;LATA-16;Raščlanjuje stih na stope heksametra.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-57;26;26;LAT-A-11-017;LATA-22;U prvoj knjizi toga epa nalaze se sadržaji iz dviju ponuđenih mogućnosti, pa odgovor nije jednoznačan.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Otvoreno
+LAT-A-2014-II-58;26;26;LAT-A-11-016;LATA-22;Imenuje nedovršeno djelo o kalendaru.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-59;26;26;LAT-A-12-001;LATA-21;Navodi latinsko ime božanstva Sunca.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno
+LAT-A-2014-II-60;27;27;LAT-A-12-001;LATA-21;Imenuje mitskoga letača.;05e52f0af588615256a5554ad3de7c453b6bef7a0126a0cef1550443cd050600;2;Potvrđeno

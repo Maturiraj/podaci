@@ -1,0 +1,45 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2015-I-1;6;6;MAG-20-003;MAG-05;Navodi koliko je godina pjesnik živio.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-2;6;6;MAG-20-003;MAG-05;Navodi grad pjesnikova rođenja i školovanja.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-3;6;6;MAG-20-003;MAG-05;Objašnjava latinski naziv vezan uz pjesnika.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-4;4;6;MAG-18-006;MAG-01;Određuje žanr pjesme.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-5;7;7;MAG-14-008;MAG-05;Prisjeća se prirode mitološkog bića iz naslova.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-6;4;7;MAG-14-001;MAG-05;Objašnjava pojam kojemu se pjesma obraća.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-7;4;7;MAG-18-009;MAG-02;Određuje raspored broja slogova u strofi.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-8;4;7;MAG-18-008;MAG-02;Određuje rimovnu shemu strofe.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-9;4;7;MAG-14-008;MAG-05;Sažima sadržaj početnih strofa.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-10;4;8;MAG-14-005;MAG-05;Određuje komu se lirski subjekt obraća u drugom dijelu pjesme.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-11;4;8;MAG-14-001;MAG-05;Pronalazi kako se ljudi odnose prema lirskom subjektu.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-12;4;8;MAG-14-004;MAG-05;Dvije ponuđene mogućnosti praktički su istoznačne i obje opisuju značenje geste, pa odgovor nije jednoznačan.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Otvoreno
+MAG-2015-I-13;4;8;MAG-17-001;MAG-14;Objašnjava značenje arhaične riječi u sintagmi.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-14;8;8;MAG-19-003;MAG-05;Prepoznaje stilski pravac prema sredstvima u citiranim stihovima.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-15;9;9;MAG-15-013;MAG-12;Određuje vrstu riječi priložnog izraza.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-16;10;11;MAG-14-004;MAG-06;Tumači na što upućuje naslov djela.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-17;10;11;MAG-14-001;MAG-06;Određuje godišnje doba radnje.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-18;11;11;MAG-14-001;MAG-06;Prisjeća se mjesta od kojega radnja počinje.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-19;10;11;MAG-14-001;MAG-06;Određuje glavnog lika djela.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-20;12;12;MAG-14-001;MAG-06;Imenuje junakova najvjernijeg pratitelja.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-21;12;12;MAG-14-001;MAG-06;Određuje junakova protivnika u dvoboju.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-22;10;12;MAG-14-008;MAG-06;Tumači junakov stav u sporu s kraljem.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-23;10;12;MAG-14-008;MAG-06;Zaključuje komu junak ne vjeruje.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-24;10;12;MAG-14-008;MAG-06;Tumači kraljev cilj.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-25;10;13;MAG-14-001;MAG-06;Pronalazi koje je oruđe po kralju djelotvornije od snage.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-26;10;13;MAG-14-008;MAG-06;Karakterizira glavnog lika.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-27;10;13;MAG-14-008;MAG-06;Određuje što glavni lik smatra vrijednošću.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-28;13;13;MAG-14-005;MAG-06;Izdvaja osobinu koja ne pripada sporednom liku.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-29;13;13;MAG-15-013;MAG-13;Određuje koji rečenični dio nedostaje u citiranoj rečenici.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-30;14;14;MAG-17-001;MAG-13;Određuje odnos surečenica na temelju veznika.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-31;10;14;MAG-17-001;MAG-14;Bira istoznačnicu zadanog glagola.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-32;16;16;MAG-20-003;MAG-05;Imenuje nadahnuće pjesničkog ciklusa.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-33;16;16;MAG-20-005|MAG-19-011;MAG-05;Određuje čiji se utjecaj osjeća u ciklusu.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-34;15;16;MAG-14-005;MAG-05;Pronalazi stih koji upućuje na konkretnu situaciju pjesme.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-35;15;16;MAG-14-004;MAG-05;Tumači značenje riječi u povijesnom pozdravu.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-36;15;17;MAG-18-007;MAG-02;Svi ponuđeni izrazi mogu se tumačiti kao metafore, pa ključ nije jednoznačno obranjiv.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Otvoreno
+MAG-2015-I-37;15;17;MAG-14-004|MAG-18-007;MAG-02;Tumači koje duševno stanje izražavaju nabrajanje i stupnjevanje.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-38;15;17;MAG-20-005;MAG-05;Povezuje udvorni prizor s književnom tradicijom.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-39;15;17;MAG-18-009;MAG-02;Određuje vrstu stiha prema taktovima i slogovima.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-40;15;17;MAG-15-013;MAG-12;Prepoznaje spoj imenske riječi s poslijelogom.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-41;18;18;MAG-20-005|MAG-14-001;MAG-08;Povezuje stihove s djelima i autorima.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-42;19;19;MAG-15-013;MAG-12;Povezuje vrste neličnih glagolskih oblika s primjerima.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Potvrđeno
+MAG-2015-I-43;20;20;MAG-16-002|MAG-17-001;MAG-14;U osmom podzadatku ključ bira pisanje naslova koje prema pravilima o naslovima knjiga nije ispravno.;3b17de55dc918b3e141da5bc49627adaf28bd6a8f16550fd6ec87c6ba0108e5a;1;Otvoreno
+MAG-2015-I-E;1;8;MAG-19-008|MAG-18-004;MAG-19;Piše interpretativni i problemski esej uz polazne tekstove, a paket ne sadrži kriterije bodovanja.;;;Pisanje

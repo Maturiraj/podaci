@@ -1,6 +1,6 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 BIO-2016-I-K2-P51.1;4;4;BIO-40-004;BIO-15;Tablica pokazuje unos kisika po kilogramu tjelesne mase. Veza s gubitkom topline odnosi se na usporedbu po jedinici mase.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
-BIO-2016-I-K2-P51.2;4;4;BIO-40-004;BIO-15;Službeni ključ za ljetni rok kao kriterij koristi proizvodnju topline pri dostupnoj hrani. Gotovo isti zadatak u jesenskom ključu primjenjuje gubitak topline u odnosu na obujam i daje suprotan odabir. Tablica ne daje granicu podnošenja hladnoće.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Otvoreno
+BIO-2016-I-K2-P51.2;4;4;BIO-40-004;BIO-15;Iz podataka o potrošnji kisika zaključiti koja životinja lakše podnosi vruću klimu, što nije u proturječju s jesenskim zadatkom jer on pita za hladnu.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
 BIO-2016-I-K2-P52.1;5;5;BIO-12-002;BIO-18;Uspoređuje broj kromosoma između označenih embrionalnih stadija.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
 BIO-2016-I-K2-P52.2;5;5;BIO-28-002;BIO-18|BIO-19;Rane embrionalne stanice povezuje s razvojnim potencijalom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
 BIO-2016-I-K2-P53.1;6;6;BIO-34-001;BIO-22;Položaj velikog zatiljnog otvora povezuje s kretanjem i uspravnim držanjem.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno

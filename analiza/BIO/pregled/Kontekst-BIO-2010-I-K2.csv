@@ -1,5 +1,5 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
-BIO-2010-I-K2-P41.1;4;4;BIO-11-003;BIO-04;Povezuje kloroplast s fotosintetskim eukariotskim stanicama. Rukopisni ključ izostavlja fotosintetske alge.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;4;Otvoreno
+BIO-2010-I-K2-P41.1;4;4;BIO-11-003;BIO-04;Imenovati vrstu eukariotskih stanica s kloroplastima i pri vrednovanju prihvatiti i druge fotosintetske organizme.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;4;Potvrđeno
 BIO-2010-I-K2-P41.2;4;4;BIO-39-005;BIO-08;Prepoznaje proces u kloroplastima.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;4;Potvrđeno
 BIO-2010-I-K2-P41.3;4;4;BIO-11-001;BIO-02;Prepoznaje označeni dio kloroplasta.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;4;Potvrđeno
 BIO-2010-I-K2-P41.4;4;4;BIO-31-003;BIO-22;Povezuje podrijetlo kloroplasta s endosimbiozom.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;4;Potvrđeno
@@ -41,7 +41,7 @@ BIO-2010-I-K2-P50.3;13;13;BIO-25-005;BIO-19;Prepoznaje strukturu jajnika u kojoj
 BIO-2010-I-K2-P50.4;13;13;BIO-25-005;BIO-19;Povezuje propadanje žutoga tijela s menstrualnim krvarenjem.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;13;Potvrđeno
 BIO-2010-I-K2-P51.1;14;14;BIO-23-007;BIO-19;Prepoznaje jajovod na slici i povezuje ga s njegovim ulogama.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;14;Potvrđeno
 BIO-2010-I-K2-P51.2;14;14;BIO-25-005;BIO-19;Povezuje razvoj endometrija s fazom menstrualnoga ciklusa.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;14;Potvrđeno
-BIO-2010-I-K2-P51.3;14;14;BIO-19-001;BIO-13;Povezuje karcinom s mjestom razvoja i ranim otkrivanjem. Pitanje općenito imenuje karcinom maternice, a ključ se odnosi samo na karcinom vrata maternice.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;14;Otvoreno
+BIO-2010-I-K2-P51.3;14;14;BIO-19-001;BIO-13;Pitanje govori o karcinomu maternice općenito, a ključ daje sijelo koje vrijedi samo za jednu njegovu vrstu i nije sijelo na kojem taj karcinom općenito najčešće nastaje.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;14;Otvoreno
 BIO-2010-I-K2-P51.4;14;14;BIO-25-006;BIO-19;Prepoznaje mjere prevencije spolno prenosivih bolesti.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;14;Potvrđeno
 BIO-2010-I-K2-P52.1;15;15;BIO-27-002;BIO-17;Prema tablici koda prevodi prikazane kodone u slijed aminokiselina.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;15;Potvrđeno
 BIO-2010-I-K2-P52.2;15;15;BIO-27-002;BIO-17;Prepoznaje proces kojim na ribosomu nastaje peptid.;eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec;15;Potvrđeno

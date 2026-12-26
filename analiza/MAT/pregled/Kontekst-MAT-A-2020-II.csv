@@ -47,7 +47,7 @@ MAT-A-2020-II-25.2;14;14;MAT-A-13-007;MAT-A P10;Iz zadane se jednadžbe dobiva z
 MAT-A-2020-II-25.3;14;14;MAT-A-12-015|MAT-A-13-006;MAT-A P17|MAT-A P10;Na zadanoj grani parabole određuje se točka, derivacijom nagib i zatim jednadžba tangente.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
 MAT-A-2020-II-26;15;15;MAT-A-11-009|MAT-A-11-001|MAT-A-12-007|MAT-A-11-013;MAT-A P04|MAT-A P01|MAT-A P08;Zasebno se primjenjuju linearni sustav, djeljivost i eksponencijalni model.;;;Skupina
 MAT-A-2020-II-26.1;15;15;MAT-A-11-009;MAT-A P04;Broj zadataka i ukupni bodovi daju sustav za broj zadataka obiju vrsta.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
-MAT-A-2020-II-26.2;15;15;MAT-A-11-001;MAT-A P01;Uvjet na ostatak svodi se na zajednički višekratnik djelitelja. Ključ razmatra samo pozitivne količnike, dok zadatak dopušta i količnik nula.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Otvoreno
+MAT-A-2020-II-26.2;15;15;MAT-A-11-001;MAT-A P01;Službeni broj nije najmanji prirodni broj koji zadovoljava uvjet, jer zadatak ne isključuje količnik nula.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Otvoreno
 MAT-A-2020-II-26.3;15;15;MAT-A-12-007|MAT-A-11-013;MAT-A P08;Uzastopne godišnje promjene cijene modeliraju se eksponencijalnim rastom i primjenjuju na zadanu vrijednost.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
 MAT-A-2020-II-27;16;16;MAT-A-11-001|MAT-A-11-010|MAT-A-11-012|MAT-A-12-003;MAT-A P01|MAT-A P04|MAT-A P07;Prva podčestica je izuzeta, a preostale ispituju apsolutnu vrijednost i nultočke.;;;Skupina
 MAT-A-2020-II-27.1;16;16;;;Knjižica označuje česticu kao izuzetu i ne donosi tekst zadatka.;;;Izuzeto u knjižici

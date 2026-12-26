@@ -223,10 +223,14 @@ FIL,FIL-15-001,FIL-21,FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,
 FIL,FIL-15-002,FIL-22,FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,2,FIL-2021-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-15-003,FIL-23,FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,1,FIL-2023-II-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 FIL,FIL-15-004,FIL-23,FIL-24,Probni esej prema sastavnicama vrednovanja,Pisanje,2,FIL-2021-I-K2-E1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-GRK,GRK-09-006,"GRK-13, GRK-15",GRK-12,Konstrukcije i prijevod,Tematski prijedlog,1,GRK-2026-I-35,U 12 usporediti ponuđene prijevode i objasniti razliku u padežu ili glagolskome obliku.
-GRK,GRK-09-007,"GRK-13, GRK-15",GRK-12,Konstrukcije i prijevod,Tematski prijedlog,4,GRK-2018-I-12,Uz čitanje i vokabular uvježbati samostalan prijevod konstrukcije u 12.
-GRK,GRK-09-007,"GRK-13, GRK-15",GRK-12,Konstrukcije i prijevod,Uputa skupine,26,GRK-2020-I-13,Uz čitanje i vokabular uvježbati samostalan prijevod konstrukcije u 12.
-GRK,GRK-11-016,GRK-17,GRK-19,Tragedija i komedija,Tematski prijedlog,3,GRK-2016-II-86,Uz polis u 17 prikazati kazališne pojmove u kontekstu tragedije i komedije u 19.
+GRK,GRK-09-006,"GRK-13, GRK-15",GRK-07,Načini i njihova uporaba,Potvrđeno,5,GRK-2010-I-30,U 12 usporediti ponuđene prijevode i objasniti razliku u padežu ili glagolskome obliku.
+GRK,GRK-09-006,"GRK-13, GRK-15",GRK-11,Zavisne rečenice,Potvrđeno,4,GRK-2010-I-28,U 12 usporediti ponuđene prijevode i objasniti razliku u padežu ili glagolskome obliku.
+GRK,GRK-09-006,"GRK-13, GRK-15",GRK-12,Konstrukcije i prijevod,Potvrđeno,33,GRK-2010-I-27,U 12 usporediti ponuđene prijevode i objasniti razliku u padežu ili glagolskome obliku.
+GRK,GRK-09-007,"GRK-13, GRK-15",GRK-12,Konstrukcije i prijevod,Potvrđeno,2,GRK-2018-I-15,Uz čitanje i vokabular uvježbati samostalan prijevod konstrukcije u 12.
+GRK,GRK-10-003,GRK-18,GRK-19,Tragedija i komedija,Potvrđeno,5,GRK-2013-I-21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+GRK,GRK-10-004,GRK-18,GRK-19,Tragedija i komedija,Potvrđeno,6,GRK-2011-I-22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+GRK,GRK-11-004,"GRK-18, GRK-19, GRK-20, GRK-21",GRK-16,Mitologija i religija,Potvrđeno,5,GRK-2016-I-68,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+GRK,GRK-11-016,GRK-17,GRK-19,Tragedija i komedija,Potvrđeno,8,GRK-2010-II-85,Uz polis u 17 prikazati kazališne pojmove u kontekstu tragedije i komedije u 19.
 HRV,HRV-15-001,H32,H16,Krleža · Glembajevi,Ispravak,2,2011-IIA-56,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 HRV,HRV-15-003,H32,H16,Krleža · Glembajevi,Ispravak,1,2011-IIB-53,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 HRV,HRV-15-004,H32,H29,"Matoš • Camao, Cvijet sa raskršća i Kip domovine leta 188*",Ispravak,1,2010-IB-58,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
@@ -471,9 +475,48 @@ KEM,KEM-20-005,KEM-26,KEM-24,Elektrokemijski niz napona,Djelomična veza,1,KEM-2
 KEM,KEM-20-005,KEM-26,KEM-24,Elektrokemijski niz napona,Potvrđeno,19,KEM-2011-I-K2-P9.1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 KEM,KEM-20-005,KEM-26,KEM-25,Galvanski članak,Potvrđeno,2,KEM-2012-II-K1-P38,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 KEM,KEM-20-006,KEM-26,KEM-24,Elektrokemijski niz napona,Potvrđeno,4,KEM-2015-I-K2-P13.3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-LAT-A,LAT-A-10-007,"LATA-01, LATA-02, LATA-03, LATA-04, LATA-05, LATA-06, LATA-07",LATA-09,Akuzativ i nominativ s infinitivom,Tematski prijedlog,1,LAT-A-2025-I-42,"Infinitivne konstrukcije obraditi u 9, a ablativ apsolutni u 10. Usporediti oblik u izvornoj rečenici prije izbora."
-LAT-A,LAT-A-10-009,"LATA-15, LATA-16",LATA-14,"Vremenske, pogodbene i odnosne rečenice",Tematski prijedlog,17,LAT-A-2010-I-10,Uz analizu proze i stiha u 15 i 16 posebno uvježbati vrste zavisnih rečenica u 13 i 14. Odabir ovisi o vrsti rečenice.
-LAT-A,LAT-A-10-009,"LATA-15, LATA-16",LATA-14,"Vremenske, pogodbene i odnosne rečenice",Uputa skupine,132,LAT-A-2012-I-35,Uz analizu proze i stiha u 15 i 16 posebno uvježbati vrste zavisnih rečenica u 13 i 14. Odabir ovisi o vrsti rečenice.
+LAT-A,LAT-A-10-004,"LATA-01, LATA-02, LATA-03, LATA-04, LATA-05, LATA-06, LATA-07",LATA-11,Perifrastične konjugacije,Potvrđeno,1,LAT-A-2014-I-9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-10-006,"LATA-01, LATA-02, LATA-03, LATA-04, LATA-05, LATA-06, LATA-07",LATA-08,Padežne funkcije,Potvrđeno,1,LAT-A-2019-I-9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-10-007,"LATA-01, LATA-02, LATA-03, LATA-04, LATA-05, LATA-06, LATA-07",LATA-09,Akuzativ i nominativ s infinitivom,Potvrđeno,15,LAT-A-2010-I-9,"Infinitivne konstrukcije obraditi u 9, a ablativ apsolutni u 10. Usporediti oblik u izvornoj rečenici prije izbora."
+LAT-A,LAT-A-10-007,"LATA-01, LATA-02, LATA-03, LATA-04, LATA-05, LATA-06, LATA-07",LATA-10,Ablativ apsolutni i vezani particip,Potvrđeno,12,LAT-A-2010-I-32,"Infinitivne konstrukcije obraditi u 9, a ablativ apsolutni u 10. Usporediti oblik u izvornoj rečenici prije izbora."
+LAT-A,LAT-A-10-007,"LATA-01, LATA-02, LATA-03, LATA-04, LATA-05, LATA-06, LATA-07",LATA-11,Perifrastične konjugacije,Potvrđeno,1,LAT-A-2025-I-42,"Infinitivne konstrukcije obraditi u 9, a ablativ apsolutni u 10. Usporediti oblik u izvornoj rečenici prije izbora."
+LAT-A,LAT-A-10-008,"LATA-01, LATA-02, LATA-03, LATA-04, LATA-05, LATA-06, LATA-07",LATA-09,Akuzativ i nominativ s infinitivom,Potvrđeno,1,LAT-A-2017-II-9,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-10-008,"LATA-01, LATA-02, LATA-03, LATA-04, LATA-05, LATA-06, LATA-07",LATA-10,Ablativ apsolutni i vezani particip,Potvrđeno,3,LAT-A-2011-I-34,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-10-009,"LATA-15, LATA-16",LATA-13,"Namjerne, posljedične i uzročne rečenice",Potvrđeno,5,LAT-A-2013-II-31,Uz analizu proze i stiha u 15 i 16 posebno uvježbati vrste zavisnih rečenica u 13 i 14. Odabir ovisi o vrsti rečenice.
+LAT-A,LAT-A-10-009,"LATA-15, LATA-16",LATA-14,"Vremenske, pogodbene i odnosne rečenice",Potvrđeno,18,LAT-A-2010-I-10,Uz analizu proze i stiha u 15 i 16 posebno uvježbati vrste zavisnih rečenica u 13 i 14. Odabir ovisi o vrsti rečenice.
+LAT-A,LAT-A-10-013,LATA-17,LATA-01,Deklinacije i iznimke,Potvrđeno,6,LAT-A-2020-I-11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-001,"LATA-08, LATA-09, LATA-10, LATA-11, LATA-12, LATA-13, LATA-14, LATA-15",LATA-16,Red riječi i stilske figure u stihu,Potvrđeno,7,LAT-A-2022-I-58,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-002,"LATA-08, LATA-09, LATA-10, LATA-11, LATA-12, LATA-13, LATA-14, LATA-15",LATA-16,Red riječi i stilske figure u stihu,Potvrđeno,33,LAT-A-2011-II-47,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-002,"LATA-08, LATA-09, LATA-10, LATA-11, LATA-12, LATA-13, LATA-14, LATA-15",LATA-18,Interpretacija u kontekstu,Potvrđeno,20,LAT-A-2010-II-24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-004,"LATA-15, LATA-18",LATA-05,"Pasiv, deponentni i nepravilni glagoli",Potvrđeno,1,LAT-A-2024-I-2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-004,"LATA-15, LATA-18",LATA-11,Perifrastične konjugacije,Potvrđeno,1,LAT-A-2026-I-3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-004,"LATA-15, LATA-18",LATA-21,Religija i mitologija,Potvrđeno,2,LAT-A-2010-II-50,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-02,"Zamjenice, brojevi i pridjevi",Potvrđeno,10,LAT-A-2020-I-5,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-03,Komparacija i prilozi,Potvrđeno,4,LAT-A-2017-II-42,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-05,"Pasiv, deponentni i nepravilni glagoli",Potvrđeno,6,LAT-A-2020-I-27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-06,Konjunktiv i uporaba načina,Potvrđeno,4,LAT-A-2011-I-44,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-07,"Participi, gerund i gerundiv",Potvrđeno,7,LAT-A-2010-I-42,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-08,Padežne funkcije,Potvrđeno,31,LAT-A-2010-II-47,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-09,Akuzativ i nominativ s infinitivom,Potvrđeno,12,LAT-A-2014-II-23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-10,Ablativ apsolutni i vezani particip,Potvrđeno,14,LAT-A-2010-II-43,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-11,Perifrastične konjugacije,Potvrđeno,1,LAT-A-2022-I-2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-12,Slaganje vremena,Potvrđeno,2,LAT-A-2025-I-27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-13,"Namjerne, posljedične i uzročne rečenice",Potvrđeno,1,LAT-A-2021-I-35,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-005,"LATA-15, LATA-18",LATA-14,"Vremenske, pogodbene i odnosne rečenice",Potvrđeno,11,LAT-A-2012-I-28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-012,"LATA-19, LATA-22, LATA-23",LATA-21,Religija i mitologija,Potvrđeno,1,LAT-A-2014-I-60,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-014,"LATA-19, LATA-22, LATA-23",LATA-16,Red riječi i stilske figure u stihu,Potvrđeno,1,LAT-A-2011-I-56,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-014,"LATA-19, LATA-22, LATA-23",LATA-21,Religija i mitologija,Potvrđeno,1,LAT-A-2015-I-59,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-016,"LATA-19, LATA-22, LATA-23",LATA-16,Red riječi i stilske figure u stihu,Potvrđeno,1,LAT-A-2018-I-25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-024,LATA-16,LATA-22,Književna razdoblja i autori,Potvrđeno,7,LAT-A-2010-I-35,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-11-026,"LATA-17, LATA-19, LATA-20, LATA-21",LATA-22,Književna razdoblja i autori,Potvrđeno,1,LAT-A-2015-I-35,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-12-001,"LATA-17, LATA-19, LATA-20, LATA-21",LATA-22,Književna razdoblja i autori,Potvrđeno,2,LAT-A-2013-II-56,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-12-001,"LATA-17, LATA-19, LATA-20, LATA-21",LATA-23,Hrvatska latinska baština,Potvrđeno,5,LAT-A-2019-I-19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-12-004,"LATA-17, LATA-19, LATA-20, LATA-21",LATA-18,Interpretacija u kontekstu,Potvrđeno,1,LAT-A-2010-I-23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-12-005,"LATA-17, LATA-19, LATA-20, LATA-21",LATA-23,Hrvatska latinska baština,Potvrđeno,5,LAT-A-2011-II-20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-12-007,LATA-17,LATA-19,Republika i Carstvo,Potvrđeno,1,LAT-A-2011-II-39,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-12-007,LATA-17,LATA-23,Hrvatska latinska baština,Djelomična veza,1,LAT-A-2022-I-21,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-12-007,LATA-17,LATA-23,Hrvatska latinska baština,Potvrđeno,1,LAT-A-2024-I-7,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+LAT-A,LAT-A-12-008,LATA-17,LATA-23,Hrvatska latinska baština,Potvrđeno,2,LAT-A-2014-II-20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 LAT-B,LAT-B-33-007,"LATB-02, LATB-03, LATB-04, LATB-05, LATB-06, LATB-07, LATB-08",LATB-12,Prepoznavanje konstrukcija,Tematski prijedlog,1,LAT-B-2025-I-45,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 LIU,LIU-10-001,"LIU-01, LIU-05, LIU-02, LIU-04",LIU-07,Perspektive i prikaz prostora,Potvrđeno,26,LIU-2010-I-K1-P25.4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 LIU,LIU-10-001,"LIU-01, LIU-05, LIU-02, LIU-04",LIU-18,"Fotografija, film i promatrač",Djelomična veza,3,LIU-2024-II-K1-P28.2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
@@ -484,7 +527,83 @@ LIU,LIU-11-007,LIU-25,LIU-23,"Renesansa, barok i 19. stoljeće",Djelomična veza
 LIU,LIU-D14-001,"LIU-22, LIU-23, LIU-24, LIU-25, LIU-26",LIU-10,"Tlocrt, presjek i pročelje",Potvrđeno,2,LIU-2013-I-K1-P20.3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 LIU,LIU-D14-004,"LIU-22, LIU-23, LIU-24, LIU-25, LIU-26",LIU-10,"Tlocrt, presjek i pročelje",Potvrđeno,1,LIU-2017-I-K1-P28.4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 LIU,LIU-D14-005,"LIU-22, LIU-23, LIU-24, LIU-25, LIU-26",LIU-03,Tehnike i materijali,Potvrđeno,1,LIU-2017-II-K1-P1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
-MAG,MAG-15-006,MAG-18,MAG-17,Plan interpretacije,Veza na sastavnicu,13,MAG-2010-I-E,"U 17 isplanirati više gledišta, zatim u 18 obrazložiti i povezati zaključke."
+MAG,MAG-14-001,MAG-15,MAG-03,Pripovjedne tehnike,Potvrđeno,1,MAG-2011-I-37,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-001,MAG-15,MAG-04,Drama i izvedba,Potvrđeno,4,MAG-2010-I-3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-001,MAG-15,MAG-05,Starija mađarska književnost,Potvrđeno,13,MAG-2012-I-22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-001,MAG-15,MAG-06,19. stoljeće,Potvrđeno,27,MAG-2011-I-34,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-001,MAG-15,MAG-07,Moderna i suvremena književnost,Potvrđeno,20,MAG-2015-II-18,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-001,MAG-15,MAG-08,Tumačenje djela s popisa,Potvrđeno,56,MAG-2011-I-2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-003,MAG-15,MAG-05,Starija mađarska književnost,Potvrđeno,2,MAG-2019-II-32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-003,MAG-15,MAG-06,19. stoljeće,Potvrđeno,2,MAG-2021-I-23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-003,MAG-15,MAG-08,Tumačenje djela s popisa,Potvrđeno,2,MAG-2019-I-4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-004,MAG-15,MAG-02,Stih i pjesničke slike,Potvrđeno,3,MAG-2013-I-33,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-004,MAG-15,MAG-03,Pripovjedne tehnike,Potvrđeno,1,MAG-2016-I-3,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-004,MAG-15,MAG-04,Drama i izvedba,Potvrđeno,1,MAG-2025-I-50,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-004,MAG-15,MAG-05,Starija mađarska književnost,Potvrđeno,9,MAG-2010-I-15,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-004,MAG-15,MAG-06,19. stoljeće,Potvrđeno,13,MAG-2011-I-25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-004,MAG-15,MAG-07,Moderna i suvremena književnost,Potvrđeno,11,MAG-2010-I-23,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-004,MAG-15,MAG-08,Tumačenje djela s popisa,Potvrđeno,6,MAG-2017-I-53,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-004,MAG-15,MAG-14,Stil i pravopis,Potvrđeno,3,MAG-2018-I-4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-005,MAG-15,MAG-03,Pripovjedne tehnike,Potvrđeno,1,MAG-2023-I-22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-005,MAG-15,MAG-04,Drama i izvedba,Potvrđeno,3,MAG-2018-I-14,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-005,MAG-15,MAG-05,Starija mađarska književnost,Potvrđeno,10,MAG-2010-I-18,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-005,MAG-15,MAG-06,19. stoljeće,Potvrđeno,6,MAG-2011-I-28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-005,MAG-15,MAG-07,Moderna i suvremena književnost,Potvrđeno,9,MAG-2012-I-37,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-005,MAG-15,MAG-08,Tumačenje djela s popisa,Potvrđeno,3,MAG-2019-II-50,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-005,MAG-15,MAG-12,Vrste riječi,Potvrđeno,1,MAG-2011-I-26,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-006,MAG-16,MAG-03,Pripovjedne tehnike,Potvrđeno,1,MAG-2026-I-22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-006,MAG-16,MAG-04,Drama i izvedba,Potvrđeno,3,MAG-2018-I-13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-006,MAG-16,MAG-05,Starija mađarska književnost,Potvrđeno,2,MAG-2016-I-20,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-006,MAG-16,MAG-06,19. stoljeće,Potvrđeno,1,MAG-2021-I-16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-006,MAG-16,MAG-07,Moderna i suvremena književnost,Potvrđeno,5,MAG-2010-I-32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-006,MAG-16,MAG-08,Tumačenje djela s popisa,Potvrđeno,1,MAG-2016-I-11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-007,MAG-16,MAG-06,19. stoljeće,Potvrđeno,1,MAG-2024-I-22,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-007,MAG-16,MAG-08,Tumačenje djela s popisa,Potvrđeno,1,MAG-2022-I-27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-008,MAG-16,MAG-03,Pripovjedne tehnike,Potvrđeno,6,MAG-2011-I-35,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-008,MAG-16,MAG-04,Drama i izvedba,Potvrđeno,11,MAG-2010-I-2,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-008,MAG-16,MAG-05,Starija mađarska književnost,Potvrđeno,11,MAG-2010-I-17,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-008,MAG-16,MAG-06,19. stoljeće,Potvrđeno,25,MAG-2011-I-27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-008,MAG-16,MAG-07,Moderna i suvremena književnost,Potvrđeno,28,MAG-2010-I-24,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-008,MAG-16,MAG-08,Tumačenje djela s popisa,Potvrđeno,39,MAG-2017-I-1,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-008,MAG-16,MAG-15,Informacije u tekstu,Potvrđeno,5,MAG-2026-I-32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-009,MAG-16,MAG-05,Starija mađarska književnost,Potvrđeno,3,MAG-2010-I-14,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-009,MAG-16,MAG-06,19. stoljeće,Potvrđeno,3,MAG-2015-II-11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-009,MAG-16,MAG-07,Moderna i suvremena književnost,Potvrđeno,3,MAG-2012-I-34,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-14-009,MAG-16,MAG-08,Tumačenje djela s popisa,Potvrđeno,3,MAG-2017-I-26,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-15-012,MAG-11,MAG-10,Glasovni sustav,Potvrđeno,10,MAG-2013-I-27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-15-013,MAG-12,MAG-11,Tvorba i nastavci,Potvrđeno,12,MAG-2010-I-42,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-15-013,MAG-12,MAG-13,Rečenica,Potvrđeno,25,MAG-2012-I-12,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-16-002,"MAG-10, MAG-11, MAG-12, MAG-13",MAG-14,Stil i pravopis,Potvrđeno,38,MAG-2010-I-43,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-16-004,"MAG-10, MAG-11, MAG-12, MAG-13",MAG-14,Stil i pravopis,Potvrđeno,14,MAG-2017-I-56,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-17-001,MAG-14,MAG-11,Tvorba i nastavci,Potvrđeno,13,MAG-2012-I-11,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-17-001,MAG-14,MAG-12,Vrste riječi,Potvrđeno,6,MAG-2018-I-40,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-17-001,MAG-14,MAG-13,Rečenica,Potvrđeno,20,MAG-2013-I-40,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-17-004,MAG-14,MAG-09,Komunikacija i jezične varijante,Potvrđeno,1,MAG-2026-I-40,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-18-004,MAG-09,MAG-19,Probni esej prema rubrici,Pisanje,18,MAG-2010-I-E,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-18-006,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-05,Starija mađarska književnost,Potvrđeno,5,MAG-2010-I-19,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-001,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-06,19. stoljeće,Potvrđeno,1,MAG-2024-I-25,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-002,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-05,Starija mađarska književnost,Potvrđeno,10,MAG-2011-I-12,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-002,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-06,19. stoljeće,Potvrđeno,1,MAG-2015-II-28,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-002,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-07,Moderna i suvremena književnost,Potvrđeno,1,MAG-2021-I-33,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-002,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-08,Tumačenje djela s popisa,Potvrđeno,6,MAG-2021-I-43,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-003,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-05,Starija mađarska književnost,Potvrđeno,7,MAG-2010-I-16,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-003,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-06,19. stoljeće,Potvrđeno,8,MAG-2011-I-32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-003,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-07,Moderna i suvremena književnost,Potvrđeno,6,MAG-2010-I-36,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-003,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-08,Tumačenje djela s popisa,Potvrđeno,3,MAG-2019-I-52,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-004,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-05,Starija mađarska književnost,Potvrđeno,2,MAG-2021-I-44,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-005,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-07,Moderna i suvremena književnost,Potvrđeno,1,MAG-2026-I-45,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-005,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-08,Tumačenje djela s popisa,Potvrđeno,1,MAG-2024-I-52,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-006,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-07,Moderna i suvremena književnost,Potvrđeno,1,MAG-2026-I-54,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-006,"MAG-01, MAG-02, MAG-03, MAG-04",MAG-08,Tumačenje djela s popisa,Potvrđeno,1,MAG-2021-I-46,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-007,MAG-08,MAG-01,Rodovi i vrste,Potvrđeno,1,MAG-2023-I-43,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-008,MAG-08,MAG-19,Probni esej prema rubrici,Pisanje,18,MAG-2010-I-E,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-010,MAG-08,MAG-06,19. stoljeće,Potvrđeno,2,MAG-2015-II-4,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-010,MAG-08,MAG-07,Moderna i suvremena književnost,Potvrđeno,2,MAG-2020-I-27,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-011,MAG-08,MAG-05,Starija mađarska književnost,Potvrđeno,2,MAG-2015-I-33,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-19-011,MAG-08,MAG-07,Moderna i suvremena književnost,Potvrđeno,5,MAG-2010-I-26,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-20-004,"MAG-05, MAG-06, MAG-07, MAG-08",MAG-01,Rodovi i vrste,Potvrđeno,1,MAG-2018-I-38,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-20-004,"MAG-05, MAG-06, MAG-07, MAG-08",MAG-04,Drama i izvedba,Potvrđeno,1,MAG-2010-I-10,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
+MAG,MAG-D11-016,MAG-08,MAG-05,Starija mađarska književnost,Potvrđeno,1,MAG-2023-I-18,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-002,PIG-01,PIG-02,"Država, suverenitet i ustav",Djelomična veza,1,PIG-2012-I-P13,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-002,PIG-01,PIG-02,"Država, suverenitet i ustav",Potvrđeno,7,PIG-2010-I-P55,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.
 PIG,PIG-09-002,PIG-01,PIG-03,Demokratski i nedemokratski sustavi,Potvrđeno,1,PIG-2018-I-P32,Usporediti kontekst pitanja i mjesto vježbe prije izmjene plana.

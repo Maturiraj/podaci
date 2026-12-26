@@ -34,4 +34,4 @@ INF-2022-II-P32;23;23;INF-09-008;INF-10;Određuje učinak višestrukih usporedbi
 INF-2022-II-P33;24;24;INF-09-008;INF-15;Prati dva rezultata koja se uvjetno ažuriraju pri obradi uzastopnih ulaza.;eddd94a37e18a9e2278c6e66aabb84e24a79006c4261bd2480b868ce5551d7e9;2;Potvrđeno
 INF-2022-II-P34;25;26;INF-09-008;INF-14;Određuje zakret potreban za planiranje crtanja i programom crta trokut pozivima zadanih funkcija.;eddd94a37e18a9e2278c6e66aabb84e24a79006c4261bd2480b868ce5551d7e9;2;Potvrđeno
 INF-2022-II-P35;27;27;INF-09-008;INF-15;Piše program koji akumulira šest unosa i uspoređuje zbroj s treningom zadanim pragom.;eddd94a37e18a9e2278c6e66aabb84e24a79006c4261bd2480b868ce5551d7e9;2;Potvrđeno
-INF-2022-II-P36;28;28;INF-09-008;INF-11;Programom gradi niz u kojem svaki novi član ovisi o posljednjoj znamenki prethodnoga. U C inačici ključa nedostaje završni znak naredbe za ažuriranje.;eddd94a37e18a9e2278c6e66aabb84e24a79006c4261bd2480b868ce5551d7e9;2;Otvoreno
+INF-2022-II-P36;28;28;INF-09-008;INF-11;U C primjeru ključa dodati znak za kraj naredbe.;eddd94a37e18a9e2278c6e66aabb84e24a79006c4261bd2480b868ce5551d7e9;2;Potvrđeno

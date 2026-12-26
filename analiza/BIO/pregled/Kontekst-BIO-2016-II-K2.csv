@@ -1,6 +1,6 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 BIO-2016-II-K2-P51.1;4;4;BIO-40-004;BIO-15;Tablica uspoređuje unos kisika po kilogramu tjelesne mase triju sisavaca.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
-BIO-2016-II-K2-P51.2;4;4;BIO-40-004;BIO-15;Službeni ključ za jesenski rok kao kriterij koristi gubitak topline prema omjeru površine i obujma. Gotovo isti zadatak u ljetnom roku koristi drugi kriterij i daje suprotan odabir. Tablica ne daje granicu podnošenja hladnoće.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Otvoreno
+BIO-2016-II-K2-P51.2;4;4;BIO-40-004;BIO-15;Iz podataka o potrošnji kisika zaključiti koja životinja lakše podnosi hladnu klimu, što nije u proturječju s ljetnim zadatkom jer on pita za vruću.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
 BIO-2016-II-K2-P52.1;5;5;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Pokrov gujavice povezuje s vlažnim uvjetima njezina staništa.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
 BIO-2016-II-K2-P52.2;5;5;BIO-50-002;BIO-28;Djelovanje gujavica na tlo povezuje s koristi u vrtlarstvu.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno
 BIO-2016-II-K2-P53.1;5;5;BIO-29-005;BIO-20;Iz jedinstvenog međufenotipa prve generacije izvodi njezin genotip.;68b28348db64e4efb6cc437ababb1ddd859bcbb4f54d427d5e7d6e47d5d50d7a;1;Potvrđeno

@@ -9,7 +9,7 @@ INF-2024-I-P7;7;7;INF-09-004;INF-05;Zapisuje negativan broj u dvojnom komplement
 INF-2024-I-P8;7;7;INF-09-005;INF-06;Određuje koji je izraz lažan pri svim vrijednostima logičkih varijabli.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
 INF-2024-I-P9;8;8;INF-09-005;INF-06;Preoblikuje uvjete i alternative za putovanje na utakmicu u izraz s logičkim operatorima.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
 INF-2024-I-P10;8;8;INF-09-007;INF-09;Prepoznaje zagrade potrebne za točan programski zapis razlomaka u formuli.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
-INF-2024-I-P11;9;9;INF-09-008;INF-12;Prati uvjet izlaska iz petlje koji se ne ostvaruje u Pythonu. U prikazanoj C inačici neograničenu izvedbu prekida problem prekoračenja raspona predznačenog cijelog broja.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Otvoreno
+INF-2024-I-P11;9;9;INF-09-008;INF-12;Uz C inačicu napomenuti prekoračenje raspona cijelog broja.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
 INF-2024-I-P12;9;9;INF-09-008;INF-11;Dopunjuje brojačku petlju odgovarajućim rasponom i korakom prema zadanom nizu.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
 INF-2024-I-P13;10;10;INF-09-008;INF-12;Bira ulaz za koji uvjet vrijedi samo prije prve iteracije.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno
 INF-2024-I-P14;10;11;INF-09-008;INF-10;Prati grananje prema zadanoj parnosti i usporedbama znamenaka te primjenjuje odgovarajuće pravilo za svaku granu.;eb06dceb7ec3eb4ee62e9b92f2da98452a71def41a3e6309960a3ac00b8025bf;1;Potvrđeno

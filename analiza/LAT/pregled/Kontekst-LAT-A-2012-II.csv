@@ -1,0 +1,61 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2012-II-1;4;4;LAT-A-10-001;LATA-01;Primjenjuje pravila tradicionalnoga izgovora na zadanu riječ.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-2;4;4;LAT-A-10-002;LATA-01;Određuje mjesto naglaska u ponuđenim riječima.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-3;4;4;LAT-A-10-004;LATA-04;Određuje neodređeni glagolski oblik.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-4;4;4;LAT-A-11-001;LATA-08;Određuje rečeničnu službu imenice.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-5;5;5;LAT-A-10-006;LATA-02;Bira oblik superlativa koji se slaže s imenicom.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-6;6;6;LAT-A-10-006;LATA-02;Upisuje oblik pridjeva kao dio predikata.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;1;Potvrđeno
+LAT-A-2012-II-7;6;6;LAT-A-10-006;LATA-02;Upisuje oblik pokazne zamjenice uz imenicu.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;1;Potvrđeno
+LAT-A-2012-II-8;7;7;LAT-A-10-005;LATA-02;Rimski broj zapisuje arapskim znamenkama.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;2;Potvrđeno
+LAT-A-2012-II-9;7;7;LAT-A-10-007;LATA-10;Prepoznaje participsku konstrukciju u rečenici.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;2;Potvrđeno
+LAT-A-2012-II-10;7;7;LAT-A-10-009;LATA-14;Određuje vrstu zavisne rečenice s odnosnom zamjenicom.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;2;Potvrđeno
+LAT-A-2012-II-11;8;8;LAT-A-10-013;LATA-17;Odabire riječ prema značenju.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-12;8;8;LAT-A-12-006;LATA-17;Prepoznaje riječ koja ne potječe iz skupine glagola istoga značenja.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-13;8;8;LAT-A-12-001;LATA-21;Imenuje božanstvo prema području zaštite.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-14;8;8;LAT-A-12-008;LATA-17;Povezuje latinski izraz sa značenjem.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-15;9;9;LAT-A-12-005;LATA-20;Imenuje dio rimske kuće prema opisu.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-16;10;10;LAT-A-10-012;LATA-17;Navodi rječnički oblik i značenje imenice.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;3;Potvrđeno
+LAT-A-2012-II-17;10;10;LAT-A-12-004;LATA-20;Razrješava datum zapisan rimskom kraticom.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;3;Potvrđeno
+LAT-A-2012-II-18;10;10;LAT-A-12-005;LATA-20;Povezuje naziv rimske građevine s podrijetlom imena.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;3;Potvrđeno
+LAT-A-2012-II-19;10;10;LAT-A-12-008;LATA-17;Navodi latinsku izreku prema značenju.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;3;Potvrđeno
+LAT-A-2012-II-20;11;11;LAT-A-12-005|LAT-A-11-018;LATA-23;Imenuje antičko naselje na tlu Hrvatske.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;4;Potvrđeno
+LAT-A-2012-II-21;12;14;LAT-A-11-004;LATA-18;Iz teksta utvrđuje kakvi su brakovi opisanoga naroda.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;5;Potvrđeno
+LAT-A-2012-II-22;14;14;LAT-A-11-005;LATA-15;Odabire prijevod dijela rečenice s potencijalnim konjunktivom.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-23;14;14;LAT-A-11-002;LATA-18;Određuje na koga se odnosi pridjev u rečenici.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-24;15;15;LAT-A-11-004;LATA-18;Tumači razlog naveden u rečenici.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-25;12;15;LAT-A-11-004;LATA-18;Iz teksta utvrđuje tko daje miraz.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;6;Potvrđeno
+LAT-A-2012-II-26;15;15;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje tko ocjenjuje darove.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-27;16;16;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje vrstu darova.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-28;16;16;LAT-A-11-005;LATA-15;Odabire prijevod dijela rečenice o uzvratnome daru.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-29;12;16;LAT-A-11-004;LATA-18;Iz teksta utvrđuje kakva je obveza.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;7;Potvrđeno
+LAT-A-2012-II-30;12;17;LAT-A-11-005;LATA-18;Pronalazi dio teksta koji odgovara zadanome prijevodu.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;8;Potvrđeno
+LAT-A-2012-II-31;17;17;LAT-A-10-008;LATA-10;Izdvaja ablativ apsolutni iz rečenice.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;8;Potvrđeno
+LAT-A-2012-II-32;17;17;LAT-A-11-002;LATA-08;Pronalazi atribut zadane imenice.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;8;Potvrđeno
+LAT-A-2012-II-33;17;17;LAT-A-10-004;LATA-05;Gramatički određuje oblik nepravilnoga glagola.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;8;Potvrđeno
+LAT-A-2012-II-34;17;17;LAT-A-10-005;LATA-01;Mijenja broj imenice u akuzativu.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;8;Potvrđeno
+LAT-A-2012-II-35;18;18;LAT-A-11-018;LATA-22;Prepoznaje autora povezanoga s povijesnim događajem iz pisama.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-36;18;18;LAT-A-11-009;LATA-22;Razlikuje historiografe od pjesnika.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-37;18;18;LAT-A-11-022;LATA-22;Prepoznaje autorovo djelo pod izvornim naslovom.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-38;18;18;LAT-A-11-019|LAT-A-11-020;LATA-22;Povezuje književnu vrstu s razdobljem njezina vrhunca.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-39;18;18;LAT-A-11-018;LATA-19;Određuje susjednu provinciju područja iz teksta.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;9;Potvrđeno
+LAT-A-2012-II-40;19;19;LAT-A-11-009;LATA-22;Imenuje ranijega pisca o istome narodu.;db4eba2a180717d05fd3c5573adad089de714e0c50bb9e07c48dcfbfc636c315;10;Potvrđeno
+LAT-A-2012-II-41;20;22;LAT-A-11-004;LATA-18;U paketu nema ključa za ovaj kratki odgovor.;;;Otvoreno
+LAT-A-2012-II-42;22;22;LAT-A-11-005;LATA-18;Odabire prijevod namjerne rečenice u stihu.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-43;22;22;LAT-A-11-005;LATA-18;Odabire značenje priložno upotrijebljenoga oblika.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-44;23;23;LAT-A-11-005;LATA-10;Odabire prijevod participske dopune uz glagol.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-45;23;23;LAT-A-11-004;LATA-18;U paketu nema ključa za ovaj kratki odgovor.;;;Otvoreno
+LAT-A-2012-II-46;23;23;LAT-A-11-002;LATA-18;Određuje na koga se odnosi odnosna zamjenica.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-47;24;24;LAT-A-11-004;LATA-18;Iz stihova utvrđuje vrstu povjerenoga blaga.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-48;24;24;LAT-A-11-002;LATA-18;Određuje na što se odnosi zamjenica.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Potvrđeno
+LAT-A-2012-II-49;20;24;LAT-A-11-004;LATA-18;U paketu nema ključa za ovaj kratki odgovor.;;;Otvoreno
+LAT-A-2012-II-50;25;25;LAT-A-11-002;LATA-18;U paketu nema ključa za određivanje osobe na koju se riječ odnosi.;;;Otvoreno
+LAT-A-2012-II-51;25;25;LAT-A-11-001;LATA-08;U paketu nema ključa za određivanje rečenične službe.;;;Otvoreno
+LAT-A-2012-II-52;25;25;LAT-A-10-005;LATA-07;U paketu nema ključa za promjenu broja participa.;;;Otvoreno
+LAT-A-2012-II-53;25;25;LAT-A-10-005;LATA-04;U paketu nema ključa za tvorbu perfekta.;;;Otvoreno
+LAT-A-2012-II-54;25;25;LAT-A-10-009;LATA-13;U paketu nema ključa za određivanje vrste zavisne rečenice.;;;Otvoreno
+LAT-A-2012-II-55;26;26;;;Pitanje o rimskoj komediji i njezinu autoru nema ishod ni u jednome od triju književnih potpodručja današnjega kataloga.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Povijesna iznimka
+LAT-A-2012-II-56;26;26;;;Pitanje o rimskoj komediji i njezinu autoru nema ishod ni u jednome od triju književnih potpodručja današnjega kataloga.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Povijesna iznimka
+LAT-A-2012-II-57;26;26;;;Pitanje o rimskoj komediji i njezinu autoru nema ishod ni u jednome od triju književnih potpodručja današnjega kataloga.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Povijesna iznimka
+LAT-A-2012-II-58;26;26;;;Pitanje o rimskoj komediji i njezinu autoru nema ishod ni u jednome od triju književnih potpodručja današnjega kataloga.;23e382e330c0cb702e90589c3243877679c7fb736e266b5694f443def6c0a399;1;Povijesna iznimka
+LAT-A-2012-II-59;26;26;LAT-A-12-001;LATA-21;U paketu nema ključa za opis kućnih božanstava.;;;Otvoreno
+LAT-A-2012-II-60;27;27;;;U paketu nema ključa za ime lika iz komedije, a komedije nema u današnjem katalogu.;;;Otvoreno

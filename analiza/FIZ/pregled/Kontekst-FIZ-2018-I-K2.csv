@@ -1,6 +1,6 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 FIZ-2018-I-K2-P26;4;4;FIZ-D23-008|FIZ-D23-010;FIZ-09|FIZ-10;Broj orbitalnih okreta Mjeseca u zadanom vremenu pretvara se u kutnu brzinu.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;1;Potvrđeno
-FIZ-2018-I-K2-P27;5;5;FIZ-D24-005;FIZ-15;Ključ koristi Carnotovu korisnost za određivanje temperature toplijeg spremnika. Za opći toplinski stroj zadana korisnost i temperatura hladnijeg spremnika ne daju točan rezultat.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;1;Otvoreno
+FIZ-2018-I-K2-P27;5;5;FIZ-D24-005;FIZ-15;Dodati da je riječ o idealnom (Carnotovu) stroju.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;1;Potvrđeno
 FIZ-2018-I-K2-P28;6;6;FIZ-D25-008;FIZ-21;U serijskom RLC spoju se najprije određuje razlika kapacitivnog i induktivnog otpora pa ukupna impedancija.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;1;Potvrđeno
 FIZ-2018-I-K2-P29;7;7;FIZ-D25-010;FIZ-22;Iz perioda matematičkog njihala određuje se duljina niti prema modelu malih otklona.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;1;Potvrđeno
 FIZ-2018-I-K2-P30;8;8;FIZ-D26-009;FIZ-29;Jednadžba beta minus raspada određuje protonski broj i broj neutrona jezgre potomka.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;2;Potvrđeno

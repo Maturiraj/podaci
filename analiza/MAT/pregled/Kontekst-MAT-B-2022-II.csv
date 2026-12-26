@@ -17,7 +17,7 @@ MAT-B-2022-II-15;11;11;MAT-B-09-008;MAT-B P05;Odnosi godišnjih uroda daju linea
 MAT-B-2022-II-16;11;11;MAT-B-10-005;MAT-B P17;Iz razlike niza i zadanoga zbroja izračunava se broj članova aritmetičkog niza.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
 MAT-B-2022-II-17;11;11;MAT-B-10-003;MAT-B P09;Gornja granica slike daje ordinatu tjemena i nepoznati slobodni koeficijent.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
 MAT-B-2022-II-18;12;12;MAT-B-09-011;MAT-B P10;Djelomično. Rješenje se smješta u interval prema monotonosti eksponencijalne funkcije, bez modeliranja.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
-MAT-B-2022-II-19;12;12;MAT-B-10-016;MAT-B N3;Usporedba kalendarskih događaja zahtijeva model raspodjele rođenja. Ponuđeni ključ pretpostavlja približno uniforman kalendarski model, koji zadatak ne daje.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Otvoreno
+MAT-B-2022-II-19;12;12;MAT-B-10-016;MAT-B N3;Navesti pretpostavku o jednolikoj raspodjeli datuma rođenja.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
 MAT-B-2022-II-20;12;12;MAT-B-09-002|MAT-B-09-001;MAT-B P03|MAT-B P01;Potencije se rastavljaju na faktore radi određivanja broja znamenaka nula.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
 MAT-B-2022-II-21;13;13;MAT-B-09-001;MAT-B P01;Odvojeno se poredaju negativni brojevi i izračunava brojevni izraz.;;;Skupina
 MAT-B-2022-II-21.1;13;13;MAT-B-09-001;MAT-B P01;Negativni brojevi u mješovitim zapisima uspoređuju se u istom formatu.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno

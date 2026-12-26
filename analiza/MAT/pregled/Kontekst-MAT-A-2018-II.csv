@@ -12,7 +12,7 @@ MAT-A-2018-II-10;6;6;MAT-A-11-007;MAT-A P03;Provjerava se zatvorenost polinomski
 MAT-A-2018-II-11;7;7;MAT-A-12-012|MAT-A-12-013;MAT-A P14;Prepoznaje se kvocijent konvergentnog geometrijskog reda radi računa njegove sume.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
 MAT-A-2018-II-12;7;7;MAT-A-11-013|MAT-A-12-006;MAT-A P08;Svođenje potencija na istu bazu i monotonost određuju ekvivalentnu nejednadžbu.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
 MAT-A-2018-II-13;7;7;MAT-A-11-009|MAT-A-12-001;MAT-A P04|MAT-A P06;Iz zadane jednakosti izdvaja se argument linearne funkcije.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
-MAT-A-2018-II-14;8;8;MAT-A-12-017;MAT-A P17;Ključ navodi predznake derivacije na otvorenim intervalima. Neprekidnost i broj stacionarnih točaka ne jamče derivabilnost izvan njih.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Otvoreno
+MAT-A-2018-II-14;8;8;MAT-A-12-017;MAT-A P17;Navesti da je funkcija derivabilna na cijeloj domeni.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
 MAT-A-2018-II-15;8;8;MAT-A-11-001|MAT-A-11-009;MAT-A P01|MAT-A P04;Jednadžba s apsolutnom vrijednošću analizira se prema zadanom pozitivnom parametru radi broja rješenja.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
 MAT-A-2018-II-16;9;9;MAT-A-11-009;MAT-A P04;Zasebno se provodi postotni račun i određuju kutovi trapeza.;;;Skupina
 MAT-A-2018-II-16.1;9;9;MAT-A-11-009;MAT-A P04;Zadani postotak primjenjuje se kao udio u osnovici.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno

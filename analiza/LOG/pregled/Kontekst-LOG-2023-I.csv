@@ -1,6 +1,6 @@
 ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
 LOG-2023-I-P1.1;4;4;LOG-09-004;LOG-06;Provjerava ostaje li isti smjer relacije dragovoljnog odlaska prema danom ključu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
-LOG-2023-I-P1.2;4;4;LOG-09-004;LOG-06;Djelomično. Provjerava konjunkciju dviju tvrdnji o Menelaju. Ključ prihvaća formulu u kojoj je zadani dvomjesni predikat rata upotrijebljen s jednim argumentom.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Otvoreno
+LOG-2023-I-P1.2;4;4;LOG-09-004;LOG-06;Djelomično. Izmjena ključa nije potrebna jer je predikat rata u knjižici zadan kao jednomjesni, pa primjedbu o broju argumenata treba povući.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
 LOG-2023-I-P1.3;4;4;LOG-09-004;LOG-06;Provjerava doseg pogodbe i oblik relacijskog suda o ratu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
 LOG-2023-I-P2.1;5;5;LOG-09-004;LOG-06;Razlikuje mjesto osobe koja otima od mjesta osobe prema kojoj je radnja usmjerena.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
 LOG-2023-I-P2.2;5;5;LOG-09-004;LOG-06;Provjerava smjer obiju relacija unutar univerzalno vezane pogodbe.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
@@ -27,7 +27,7 @@ LOG-2023-I-P8.2;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Provjerava daje li nep
 LOG-2023-I-P8.3;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Procjenjuje slučaj u kojem nema laganja, ali nema ni vjerovanja.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
 LOG-2023-I-P8.4;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Prepoznaje presjek uzajamnoga laganja i vjerovanja kao slučaj koji provjerava opći sud.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
 LOG-2023-I-P9.1;14;15;LOG-10-011;LOG-08;Povezuje konkretnu vrlinu sa širim pojmom vrline prema definicijskom tekstu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
-LOG-2023-I-P9.2;14;15;LOG-10-011;LOG-08;Djelomično. Iz opisa vrline i mane može se utvrditi njihova razdvojenost. Ključ prihvaća i protuslovlje, iako izvor ne kaže da ti pojmovi iscrpljuju sve mogućnosti.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Otvoreno
+LOG-2023-I-P9.2;14;15;LOG-10-011;LOG-08;Ključ među odnosima navodi i protuslovlje, iako tekst ne kaže da dva pojma iscrpljuju sve mogućnosti.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Otvoreno
 LOG-2023-I-P9.3;14;15;LOG-10-011;LOG-08;Procjenjuje odnos dviju vrsta vrline iz iste okvirne diobe.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
 LOG-2023-I-P9.4;14;15;LOG-10-011;LOG-08;Procjenjuje odgovara li naziv posebne vrline opisu iz teksta.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
 LOG-2023-I-P10;16;16;LOG-12-005|LOG-12-006;LOG-19;Rekonstruira lanac zaključivanja o odnosu opažanja i teorije.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
