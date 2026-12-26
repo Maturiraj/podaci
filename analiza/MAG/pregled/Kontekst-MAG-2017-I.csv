@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2017-I-1;5;5;MAG-14-008;MAG-08;Određuje prijestup tragičke junakinje.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-2;5;5;MAG-14-008;MAG-08;Određuje čijim se zakonom junakinja vodi.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-3;5;5;MAG-14-001;MAG-08;Prisjeća se načina junakinjine smrti.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-4;5;5;MAG-D11-016;MAG-08;Povezuje tragediju s mitološkim ciklusom.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-5;5;5;MAG-D11-016;MAG-08;Povezuje mitološko biće s ciklusom.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-6;6;6;MAG-18-006;MAG-04;Izdvaja netočnu ulogu zbora u tragediji.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-7;6;6;MAG-19-001;MAG-04;Izdvaja tvrdnju koja se ne odnosi na podrijetlo tragedije.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-8;6;6;MAG-19-002;MAG-04;Prepoznaje autora koji ne pripada grčkim dramatičarima.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-9;6;6;MAG-19-001|MAG-19-002;MAG-04;Određuje povijesne okolnosti povoljne za razvoj drame.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-10;6;6;MAG-19-002;MAG-04;Imenuje muzu tragedije.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-11;7;7;MAG-18-006;MAG-04;Određuje mađarski naziv za dio tragedije.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-12;8;9;MAG-18-006;MAG-01;Određuje žanr pjesme.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-13;8;9;MAG-14-006;MAG-05;Određuje raspoloženje u prvoj strofi.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-14;8;9;MAG-14-009;MAG-05;Određuje kompozicijsku podjelu pjesme.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-15;8;10;MAG-14-008;MAG-05;Određuje poticaj za opis krajolika.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-16;8;10;MAG-14-009;MAG-05;Pronalazi strofe s usporedbom zimskih i ljetnih slika.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-17;8;10;MAG-14-004;MAG-05;Tumači značenje pripjeva.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-18;8;10;MAG-14-008;MAG-05;Određuje od čega se pjesnik najteže rastaje.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-19;10;10;MAG-20-004;MAG-05;Navodi povijesni povod nastanka pjesme.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-20;11;11;MAG-20-003;MAG-05;Navodi jezik autorova stvaralaštva.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-21;11;11;MAG-20-003;MAG-05;Izdvaja mjesto koje nije usko vezano uz autorov život.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-22;11;11;MAG-15-013;MAG-12;Određuje vrstu riječi poticajnog uzvika.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-23;13;13;MAG-14-001;MAG-08;Prisjeća se kamo vodi junaka jedan prizor djela.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-24;12;13;MAG-14-008;MAG-06;Pronalazi u tekstu što junak smatra smislom života.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-25;13;13;MAG-18-006;MAG-04;Određuje žanr djela.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-26;13;13;MAG-14-009;MAG-08;Određuje broj okvirnih prizora.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-27;13;13;MAG-14-001;MAG-08;Određuje što protivnik želi uništiti.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-28;14;14;MAG-14-001;MAG-08;Imenuje lik koji pokazuje budućnost.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-29;14;14;MAG-14-008;MAG-08;Određuje najjačeg protivnika jednog lika.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-30;14;14;MAG-14-001;MAG-08;Prisjeća se prizora u kojem se javlja ideja slobode.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-31;12;14;MAG-17-001;MAG-13;Određuje vrstu zavisne surečenice u citatu.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-32;14;14;MAG-15-013;MAG-11;Određuje vrstu tvorbenog nastavka.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-33;15;15;MAG-19-011|MAG-20-005;MAG-08;Povezuje jezični spomenik s biblijskom pričom.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-34;15;15;MAG-18-007;MAG-02;Prepoznaje stilsku figuru u izrazu.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-35;15;15;MAG-20-004;MAG-05;Navodi vrijeme nastanka jezičnog spomenika.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-36;15;16;MAG-18-006;MAG-05;Određuje žanr teksta.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-37;15;16;MAG-20-004;MAG-05;Određuje vrstu izvora u kojem je spomenik sačuvan.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-38;15;16;MAG-17-001;MAG-14;Objašnjava značenje arhaične riječi.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-39;15;16;MAG-17-001;MAG-14;Određuje podrijetlo posuđenice.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-40;15;16;MAG-15-013;MAG-13;Određuje koji rečenični dio nedostaje u citiranoj rečenici.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-41;17;17;MAG-19-003;MAG-05;Imenuje dominantni stil stoljeća.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-42;17;17;MAG-18-006;MAG-01;Definira književni pojam.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-43;17;17;MAG-18-007;MAG-02;Definira stilsku figuru.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-44;18;18;MAG-19-003;MAG-05;Određuje obilježje renesansnog stila.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-45;18;18;MAG-18-007;MAG-03;Navodi latinski naziv kompozicijskog postupka.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-46;18;18;MAG-19-004|MAG-18-007;MAG-02;Definira pripjev.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-47;18;18;MAG-D11-016;MAG-08;Imenuje mitološko biće prema opisu.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-48;19;19;MAG-20-006;MAG-08;Prepoznaje autora poznatih stihova.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-49;19;19;MAG-20-003;MAG-06;Povezuje književni nadimak s piscem.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-50;19;19;MAG-20-003;MAG-07;Određuje ulogu osobe u pjesnikovu životu.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-51;19;19;MAG-20-003;MAG-05;Imenuje pjesnikovu muzu.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-52;20;20;MAG-20-003;MAG-07;Određuje koji je od autora najstariji.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-53;20;20;MAG-D11-016|MAG-14-004;MAG-08;Određuje komu su muze zaštitnice.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-54;20;20;MAG-19-002;MAG-05;Izdvaja osobinu koja ne pripada renesansnom čovjeku.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-55;20;20;MAG-20-004;MAG-06;Izdvaja pjesmu koja ne pripada ljubavnom ciklusu.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-56;21;21;MAG-16-004;MAG-14;Tumači značenje frazema.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-57;21;21;MAG-16-004;MAG-14;Tumači preneseno značenje izraza.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-58;21;21;MAG-17-001;MAG-11;Određuje vrstu podredne složenice.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-59;22;22;MAG-15-013;MAG-11;Raščlanjuje glagolski oblik na morfeme.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-60;22;22;MAG-17-001;MAG-13;Određuje vrstu složene rečenice.;4de6df43713198d2cb65062e8e165bbbf2c75bb32b093ab9ddd35552b970e948;1;Potvrđeno
+MAG-2017-I-E;1;8;MAG-19-008|MAG-18-004;MAG-19;Piše jedan od dva interpretativna eseja, a paket ne sadrži kriterije bodovanja.;;;Pisanje

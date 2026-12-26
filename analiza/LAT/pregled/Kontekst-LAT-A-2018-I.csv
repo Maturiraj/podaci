@@ -1,0 +1,66 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2018-I-1;4;4;LAT-A-10-001;LATA-01;Primjenjuje pravila klasičnoga izgovora na zadanu riječ.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-2;4;4;LAT-A-10-004;LATA-01;Određuje padež i broj imenice u rečenici.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-3;4;4;LAT-A-10-006;LATA-02;Bira oblik pridjeva koji se slaže s imenicom.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-4;5;5;LAT-A-10-004;LATA-04;Određuje vrijeme i način glagolskog oblika.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-5;5;5;LAT-A-11-001;LATA-08;Određuje rečeničnu službu zamjenice.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-6;5;5;LAT-A-11-002;LATA-08;Određuje imenicu uz koju se slaže pridjev.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-7;5;5;LAT-A-11-002;LATA-14;Određuje imenicu na koju se odnosi odnosna zamjenica.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-8;6;6;LAT-A-11-004;LATA-18;Iz rečenice zaključuje tko je koga poslao.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-9;6;6;LAT-A-11-004;LATA-18;Iz rečenice prepoznaje vrstu događaja.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-10;6;6;LAT-A-11-005;LATA-08;Odabire prijevod imenice s prijedložnim izrazom.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-11;6;6;LAT-A-10-012;LATA-17;Odabire genitivni nastavak i rod imenice.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-12;7;7;LAT-A-10-013;LATA-17;Odabire značenje imenice u rečeničnome kontekstu.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-13;7;7;LAT-A-10-013;LATA-17;Odabire značenje latinske riječi iz koje je izvedena suvremena.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-14;7;7;LAT-A-10-013;LATA-17;Odabire značenje glagola iz kojega je izvedena suvremena riječ.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-15;7;7;LAT-A-10-013;LATA-17;Odabire sinonim zadanoga glagola.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-16;8;8;LAT-A-12-001;LATA-19;Poznaje predaju o napadu na grad.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-17;8;8;LAT-A-12-004;LATA-20;Tumači pojam vlasti u rimskoj obitelji.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-18;8;8;LAT-A-12-001;LATA-19;Imenuje legendarnoga junaka ranoga Rima.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-19;8;8;;;Pitanje o tome koji jezici pripadaju romanskima nema odgovarajući ishod u današnjem katalogu.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Povijesna iznimka
+LAT-A-2018-I-20;8;8;LAT-A-12-007;LATA-17;Prepoznaje pravni pojam latinskoga podrijetla.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-21;9;9;LAT-A-11-013;LATA-22;Određuje književno razdoblje prema vremenu.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-22;9;9;LAT-A-11-021;LATA-22;Imenuje povjesničara srebrnoga razdoblja.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-23;9;9;LAT-A-11-016;LATA-22;Pripisuje djelo autoru.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-24;9;9;LAT-A-11-026;LATA-17;Prepoznaje izreku koja potječe iz epa.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-25;9;9;LAT-A-10-010|LAT-A-11-016;LATA-16;Prepoznaje djelo spjevano u heksametru.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-26;12;12;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje o kojoj je osobi riječ.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-27;12;12;LAT-A-11-005;LATA-14;Odabire prijevod odnosne sintagme.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-28;12;12;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje broj ulovljenih životinja.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-29;12;12;LAT-A-11-004;LATA-18;Tumači ponašanje autora u lovu.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-30;13;13;LAT-A-11-004;LATA-18;Prepoznaje predmet koji prema rečenici nije bio pri ruci.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-31;13;13;LAT-A-11-005;LATA-07;Odabire prijevod sintagme s gerundom.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-32;13;13;LAT-A-11-004;LATA-18;Tumači tvrdnju o poticaju duha.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-33;14;14;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje poticaje na razmišljanje.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-34;14;14;LAT-A-11-005;LATA-14;Odabire prijevod vremenske rečenice s futurom.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-35;14;14;LAT-A-11-005;LATA-09;Odabire prijevod akuzativa s infinitivom.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-36;15;15;LAT-A-11-001;LATA-08;Određuje rečeničnu službu imenice.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-37;15;15;LAT-A-10-005;LATA-01;Mijenja broj sintagme u akuzativu.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;1;Potvrđeno
+LAT-A-2018-I-38;15;15;LAT-A-10-004;LATA-04;Gramatički određuje glagolski oblik.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-39;15;15;LAT-A-10-012;LATA-17;Navodi rječnički oblik i značenje pridjeva.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-40;16;16;LAT-A-10-012;LATA-17;Navodi rječnički oblik i značenje nepravilnoga glagola.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-41;16;16;LAT-A-11-020;LATA-22;Imenuje pisce književnih pisama.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-42;16;16;LAT-A-11-022;LATA-22;Imenuje cara kojemu je autor posvetio govor.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-43;16;16;LAT-A-11-022;LATA-22;Poznaje događaj o kojemu autor svjedoči u pismima.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-44;16;16;LAT-A-12-004;LATA-20;Imenuje pisaći materijal staroga vijeka.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-45;17;17;LAT-A-12-001;LATA-21;Imenuje brata božice lova.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-46;20;20;LAT-A-11-004;LATA-18;Tumači smisao uvodnoga stiha.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-47;20;20;LAT-A-11-002;LATA-16;Određuje imenicu uz koju se slaže udaljeni pridjev.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-48;20;20;LAT-A-11-005;LATA-18;Odabire prijevod vokativa s glagolom.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-49;21;21;LAT-A-11-002;LATA-16;Određuje imenicu uz koju se slaže udaljeni pridjev.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-50;18;21;LAT-A-11-004;LATA-18;Iz teksta utvrđuje tko je sudjelovao u događajima.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-51;21;21;LAT-A-11-005;LATA-07;Odabire prijevod gerunda u ablativu.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-52;21;21;LAT-A-11-002;LATA-16;Određuje imenicu uz koju se slaže pridjev.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-53;22;22;LAT-A-11-002;LATA-16;Određuje imenicu uz koju stoji zamjenica.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-54;22;22;LAT-A-11-004;LATA-18;Zaključuje o stanju vojske iz stihova.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-55;23;23;LAT-A-11-005;LATA-10;Odabire prijevod ablativa apsolutnoga.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-56;24;24;LAT-A-10-004;LATA-04;Gramatički određuje glagolski oblik.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-57;24;24;LAT-A-10-004;LATA-01;Određuje padež imenice.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-58;24;24;LAT-A-10-005;LATA-03;Iz superlativa tvori pozitiv.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-59;24;24;LAT-A-10-012;LATA-17;Navodi rječnički oblik i značenje imenice.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-60;25;25;LAT-A-10-012;LATA-17;Navodi antonim glagola.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-61;25;25;LAT-A-11-016|LAT-A-11-015;LATA-22;Imenuje književni krug pjesnika.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-62;25;25;LAT-A-11-016;LATA-22;Imenuje latinskim nazivom autorovo djelo o ratarstvu.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-63;25;25;LAT-A-10-010;LATA-16;Imenuje metar epa.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-64;25;25;LAT-A-11-017;LATA-22;Imenuje lik kojemu junak pripovijeda.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno
+LAT-A-2018-I-65;26;26;LAT-A-11-017|LAT-A-12-001;LATA-22;Poznaje epizodu silaska u podzemlje.;f6783abaaa4e8f10dbd83f5c25f39bca5dac4b832e6ddb7027f1a9a24b3bdec0;2;Potvrđeno

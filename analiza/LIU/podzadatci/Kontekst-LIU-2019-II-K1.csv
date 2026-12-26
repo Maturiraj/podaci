@@ -1,0 +1,25 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2019-II-K1-P17.1;20;20;LIU-11-002;LIU-10;Imenuje prvi označeni element prema njegovu položaju u prstenu oko crkve.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P17.2;20;20;LIU-11-002;LIU-10;Imenuje drugi označeni element prema pristupu izvan zatvorenog sklopa.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P17.3;20;20;LIU-11-002;LIU-10;Imenuje treći označeni dio u središnjoj crkvenoj zgradi.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P17.4;20;20;LIU-11-002;LIU-10;Imenuje četvrti označeni dio prema položaju na kraju crkvene građevine.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P18.1;21;21;LIU-11-008;LIU-13;Imenuje prvi označeni element urbane cjeline prema njegovu položaju uz rub mreže.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P18.2;21;21;LIU-11-008;LIU-13;Imenuje drugi element prema položaju uz niz uličnih blokova.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P18.3;21;21;LIU-11-008;LIU-13;Imenuje treći element prema smještaju u prijelazu između planskih predjela.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P18.4;21;21;LIU-11-008;LIU-13;Imenuje četvrti element prema vezi s oblikom oboda i susjednim izgrađenim prostorom.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P19.1;22;22;LIU-10-006;LIU-05;Tumači obilježje rada prema sažetom geometrijskom obliku i načinu predstavljanja.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P19.2;22;22;LIU-10-006;LIU-05;Tumači odnos izdvojene obojene figure prema otvorenom krajoliku.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P19.3;22;22;LIU-10-006;LIU-05;Tumači postupak sastavljanja velikoga broja obojenih predmeta u mehaničku cjelinu.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P19.4;22;22;LIU-10-006;LIU-05;Tumači prostorni učinak viseće strukture s različito usmjerenim obojenim dijelovima.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P20.1;23;23;LIU-10-008;LIU-25;Atribuira sakralni prizor prema odnosu centralnih likova i perspektivno izvedene arhitekture.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P20.2;23;23;LIU-10-008;LIU-25;Atribuira zidnu sliku s likovima iza dugog stola prema karakteristikama prostora i figura.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P20.3;23;23;LIU-10-008;LIU-25;Atribuira sliku s prostorno razdvojenim skupinama u istome arhitektonskom prikazu.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P20.4;23;23;LIU-10-008;LIU-25;Atribuira mitološki prizor prema načinu oblikovanja figura, kretanja i prirode.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P21.1;24;24;LIU-11-002;LIU-10;Identificira prvi dio unutrašnjosti prema njegovu središnjem položaju na vrhu svoda.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P21.2;24;24;LIU-11-002;LIU-10;Identificira drugi element prema pravilnom rasteru u unutarnjoj površini kupole.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P21.3;24;24;LIU-11-002;LIU-10;Identificira treći element prema nizu plitkih pravokutnih otvora u višoj zoni zida.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P21.4;24;24;LIU-11-002;LIU-10;Identificira četvrti dio prema vodoravnoj raščlambi između dviju zidnih zona.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P22.1;25;25;LIU-10-003;LIU-08;Razvrstava prvu figuralnu kiparsku skupinu prema uvijenim figurama i prostornom razvoju.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P22.2;25;25;LIU-10-003;LIU-08;Razvrstava gusto oblikovan reljef s mnoštvom pokrenutih likova prema stilskom razdoblju.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P22.3;25;25;LIU-10-003;LIU-08;Razvrstava ležeću skulpturu s draperijom i izduženim postoljem prema stilskom razdoblju.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno
+LIU-2019-II-K1-P22.4;25;25;LIU-10-003;LIU-08;Razvrstava vitku uspravnu figuru prema pokretu tijela i stilskoj obradi.;10c5a1a12eef9925f12fce829aead5f9ac490dd0195453ddcf33e1215b73e90f;1;Potvrđeno

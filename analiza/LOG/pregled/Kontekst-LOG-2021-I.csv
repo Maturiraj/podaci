@@ -1,0 +1,52 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2021-I-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikuje egzistencijalnu protutvrdnju od potpune negacije egzistencijalnog suda.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava obuhvaća li opći oblik sud o svim relevantnim slučajevima.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikuje negaciju od obrata uvjeta o šetnji i zdravim navikama.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P2.1;5;5;LOG-09-004;LOG-06;Provjerava povezivanje svojstva Pandore i opisanoga čina.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P2.2;5;5;LOG-09-004;LOG-06;Provjerava doseg negacije i redoslijed argumenata relacije položaja.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P2.3;5;5;LOG-09-004;LOG-06;Provjerava smjer relacije izlaska i negaciju druge radnje.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P3.1;6;6;LOG-09-004;LOG-06;Tumači opća pravila o odnosu biranjem kvantifikatora i pravilnim dosegom negacije.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P3.2;6;6;LOG-09-004;LOG-06;Razlikuje postojanje iznimke od nijekanja postojanja primjera.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P3.3;6;6;LOG-09-004;LOG-06;Provjerava univerzalni uvjet s predikatom znatiželje i odgovarajućom konstantom.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P4.1;7;7;LOG-12-004;LOG-18;Provjerava može li se jedna izabrana tvrdnja izvesti iz dviju označenih rečenica.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P4.2;7;7;LOG-12-004;LOG-18;Razlikuje numerirani zaključak od tri premise koje bi ga trebale poduprijeti.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P4.3;7;7;LOG-12-004;LOG-18;Provjerava slijedi li nijek mogućnosti posjedovanja ljubavi iz ukupnog odlomka.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P5.1;8;8;LOG-11-005;LOG-17;Razlikuje pojedinačnu uspješnost računala od univerzalne tvrdnje o cijeloj seriji.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P5.2;8;8;LOG-11-005;LOG-17;Provjerava dvije kontrapozicije u zaključku o svojstvima stabala.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P5.3;8;8;LOG-11-005;LOG-17;Vrednuje zamjenu šire premise užom tvrdnjom u uvjetnom zaključku.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P5.4;8;8;LOG-11-005;LOG-17;Provjerava može li lanac relacijskih tvrdnji obrnuti odnos između osoba.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P6.1;9;9;LOG-12-004;LOG-18;Iz odlomka i dodatne premise provjerava pojedinačni zaključak o Sokratu.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P6.2;9;9;LOG-12-004;LOG-18;Provjerava spajanje kontrapozicije s dodatnim opisom glasovanja.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P6.3;9;9;LOG-12-003;LOG-18;Procjenjuje uskladivost tvrdnje o Epikuru s tvrdnjama o mudrim ljudima.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P7.1;10;10;LOG-12-004;LOG-18;Razlikuje poistovjećivanje dvaju pojmova od tvrdnje da jedan služi mjerenju drugoga.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P7.2;10;10;LOG-12-004;LOG-18;Razlikuje prvenstvo postupka u vremenu od ocjene da je najbolji.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P7.3;10;10;LOG-12-004;LOG-18;Provjerava izriče li tekst omjer mentalne i kronološke dobi.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P7.4;10;10;LOG-12-004;LOG-18;Iz primjera testiranja izvodi mogućnost razlike između dviju dobi.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P8.1;11;11;LOG-10-010;LOG-09;Provjerava predstavlja li nabrajanje vektora logičku diobu.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P8.2;11;11;LOG-10-010;LOG-09;Razlikuje navedeni pojam od definienduma.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P9.1;12;12;LOG-10-011;LOG-08;Uspoređuje opsege relativnih izraza prema zadanom uzajamnom odnosu.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;1;Potvrđeno
+LOG-2021-I-P9.2;12;12;LOG-10-011;LOG-08;Procjenjuje odnos između opsega dvaju usporednih predikata prema istom pojedincu.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P10;13;13;LOG-09-006|LOG-09-007;LOG-08;Rekonstruira prikaz podređenosti jezičnih pojmova iz odlomka.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P11.1;14;14;LOG-11-002;LOG-15;Određuje odnos opće afirmacije i postojanja slučaja bez svojstva.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P11.2;14;14;LOG-11-002;LOG-15;Određuje odnos opće i posebne afirmacije uz pretpostavljeno postojanje nositelja.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P11.3;14;14;LOG-11-002;LOG-15;Određuje odnos posebnog i općeg nijekanja uz pretpostavljeni neprazni opseg.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P12.1;15;15;LOG-10-004;LOG-13;Ispituje može li konjunkcija dviju obrnutih pogodbi biti neistinita.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P12.2;15;15;LOG-10-004;LOG-13;Razvrstava disjunkciju dviju uzajamnih pogodbi prema valjanosti.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P12.3;15;15;LOG-10-004;LOG-13;Procjenjuje uvjete istinitosti dvopogodbe između dviju obrnutih pogodbi.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P12.4;15;15;LOG-10-004;LOG-13;Klasificira dvopogodbu nakon zamjene redoslijeda njezinih unutarnjih članova.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P13.1;16;16;LOG-11-003;LOG-15;Dopunjuje opravdanje koraka u prvom ogranku dedukcije.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P13.2;16;16;LOG-11-003;LOG-15;Dopunjuje opravdanje koraka u drugom ogranku dedukcije.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P13.3;16;16;LOG-11-003;LOG-15;Određuje uporabu obaju poddokaza u uklanjanju disjunkcije.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P14.1;17;17;LOG-10-004;LOG-13;Provjerava može li istodobno vrijediti valjanost i izostati zadovoljivost.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P14.2;17;17;LOG-11-002;LOG-15;Procjenjuje tvrdnju o logičkom slijedu iz nezadovoljiva iskaza.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P14.3;17;17;LOG-11-005;LOG-17;Razlikuje valjanost zaključka od istinitosti njegovih premisa.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;2;Potvrđeno
+LOG-2021-I-P15.1;18;18;LOG-09-006|LOG-09-007;LOG-08;Ucrtava odnos opsega koji zadaje opći afirmativni sud.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;3;Potvrđeno
+LOG-2021-I-P15.2;18;18;LOG-09-006|LOG-09-007;LOG-08;Ucrtava neprazan presjek komplementa opsega B s opsegom C.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;3;Potvrđeno
+LOG-2021-I-P15.3;18;18;LOG-09-006|LOG-09-007;LOG-08;Iz dovršenoga dijagrama iščitava odnos pojmova A i C.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;3;Potvrđeno
+LOG-2021-I-P16;19;19;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Negira opći sud s unutarnjom disjunkcijom, bez početnoga niječnog veznika.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;3;Potvrđeno
+LOG-2021-I-P17.1;20;20;LOG-10-010;LOG-09;Izdvaja članove diobe jezika prema njegovoj ulozi.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;3;Potvrđeno
+LOG-2021-I-P17.2;20;20;LOG-10-010;LOG-09;Prepoznaje diobenu cjelinu kojoj pripadaju dvije jezične uloge.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;3;Potvrđeno
+LOG-2021-I-P18.1;21;21;LOG-10-010;LOG-09;U definiciji populacijskog pojma izdvaja rodni dio.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;3;Potvrđeno
+LOG-2021-I-P18.2;21;21;LOG-10-010;LOG-09;Razlikuje puni definiens od užeg rodnog izraza.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;3;Potvrđeno
+LOG-2021-I-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Vrednuje dvije ugniježđene dvopogodbe za šest danih tumačenja četiriju iskaza.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;3;Potvrđeno
+LOG-2021-I-P20;22;23;LOG-09-003;LOG-05;Formalizira Berkeleyjev argument razdvajanjem premisa i konkluzije prema ključu na sljedećoj stranici.;b4a8746a501a39d6094819b9c932dee51db75ea6e9169fa6bc6b419baa055588;3;Potvrđeno

@@ -1,0 +1,61 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2011-I-1;4;4;LAT-A-10-001;LATA-01;Primjenjuje pravila tradicionalnoga izgovora na zadanu riječ.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-2;4;4;LAT-A-10-002;LATA-01;Određuje mjesto naglaska u ponuđenim riječima.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-3;4;4;LAT-A-10-004;LATA-01;Određuje padež i broj imenice u izreci.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-4;4;4;LAT-A-11-001;LATA-08;Određuje rečeničnu službu zamjenice.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-5;5;5;LAT-A-10-006;LATA-01;Bira padežni oblik imenice koji zahtijeva rečenica.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;1;Potvrđeno
+LAT-A-2011-I-6;5;5;LAT-A-10-006;LATA-01;Upisuje akuzativ imenice treće deklinacije.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;1;Potvrđeno
+LAT-A-2011-I-7;5;5;LAT-A-10-006;LATA-02;Upisuje oblik zamjenice uz imenicu.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;1;Potvrđeno
+LAT-A-2011-I-8;6;6;LAT-A-10-005;LATA-02;Broj zapisuje rimskim znamenkama.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;2;Potvrđeno
+LAT-A-2011-I-9;6;6;LAT-A-10-007;LATA-10;Prepoznaje participsku konstrukciju u rečenici.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;2;Potvrđeno
+LAT-A-2011-I-10;6;6;LAT-A-10-009;LATA-14;Određuje vrstu zavisne rečenice s veznikom si.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;2;Potvrđeno
+LAT-A-2011-I-11;7;7;LAT-A-10-013;LATA-17;Odabire antonim zadanoga pridjeva.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-12;7;7;LAT-A-12-006;LATA-17;Prepoznaje riječ koja nije latinskoga podrijetla.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-13;7;7;LAT-A-12-003;LATA-20;Razlikuje vojne pojmove od ostalih.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-14;7;7;LAT-A-12-001;LATA-21;Imenuje božanstvo rata.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-15;8;8;LAT-A-12-008;LATA-17;Povezuje latinsku izreku s njezinim značenjem.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-16;9;9;LAT-A-10-012;LATA-17;Navodi rječnički oblik imenice.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;3;Potvrđeno
+LAT-A-2011-I-17;9;9;LAT-A-10-012;LATA-17;Navodi rječnički oblik glagola.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;3;Potvrđeno
+LAT-A-2011-I-18;9;9;LAT-A-12-001;LATA-19;Imenuje prvoga rimskog vladara.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;3;Potvrđeno
+LAT-A-2011-I-19;9;9;LAT-A-12-004;LATA-20;Imenuje stalni dan rimskoga kalendara.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;3;Potvrđeno
+LAT-A-2011-I-20;10;10;LAT-A-12-001;LATA-21;Imenuje božicu prema području zaštite.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;4;Potvrđeno
+LAT-A-2011-I-21;11;13;LAT-A-11-004;LATA-18;Iz teksta utvrđuje tko je dodijelio vlast.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;5;Potvrđeno
+LAT-A-2011-I-22;13;13;LAT-A-11-004;LATA-18;Utvrđuje što je vladar učinio s dodijeljenom vlašću.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-23;13;13;LAT-A-11-004;LATA-18;Tumači sadržaj rečenice o preuzimanju vlasti.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-24;14;14;LAT-A-11-002;LATA-18;Određuje na koga se odnosi pokazna zamjenica.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-25;11;14;LAT-A-11-004;LATA-18;Iz teksta utvrđuje tko je vladao narodom.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;6;Potvrđeno
+LAT-A-2011-I-26;14;14;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje što je prekinulo ustanak.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-27;15;15;LAT-A-11-004;LATA-18;Utvrđuje kome je povjerena provincija.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-28;15;15;LAT-A-11-004;LATA-18;Iz rečenice zaključuje o načinu upravljanja.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-29;11;15;LAT-A-11-004;LATA-18;Iz teksta utvrđuje rodbinsko podrijetlo lika.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;7;Potvrđeno
+LAT-A-2011-I-30;11;16;LAT-A-11-004;LATA-18;Iz teksta zaključuje o rodbinskoj vezi dvojice likova.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;8;Potvrđeno
+LAT-A-2011-I-31;16;16;LAT-A-11-001;LATA-08;Pronalazi riječ u službi neizravnoga objekta.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;8;Potvrđeno
+LAT-A-2011-I-32;16;16;LAT-A-10-005;LATA-01;Mijenja broj sintagme srednjega roda.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;8;Potvrđeno
+LAT-A-2011-I-33;16;16;LAT-A-10-004;LATA-04;Potpuno određuje glagolski oblik.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;8;Potvrđeno
+LAT-A-2011-I-34;16;16;LAT-A-10-008;LATA-10;Izdvaja participsku konstrukciju iz rečenice.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;8;Potvrđeno
+LAT-A-2011-I-35;17;17;LAT-A-11-022;LATA-22;Povezuje naslov monografije s autorom.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-36;17;17;LAT-A-11-023;LATA-22;Poznaje sadržaj autorova životopisnog djela.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-37;17;17;LAT-A-11-021;LATA-22;Razlikuje autore prema vremenu djelovanja.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-38;17;17;LAT-A-11-022;LATA-22;Svrstava autora u književnu vrstu.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-39;17;17;LAT-A-12-001;LATA-19;Imenuje prethodnika rimskoga cara.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;9;Potvrđeno
+LAT-A-2011-I-40;11;18;LAT-A-12-001;LATA-19;Imenuje dinastiju careva iz teksta.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;10;Potvrđeno
+LAT-A-2011-I-41;19;20;LAT-A-11-004;LATA-18;Iz stihova utvrđuje tko je šetao.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;11;Potvrđeno
+LAT-A-2011-I-42;20;20;LAT-A-11-002;LATA-08;Određuje na koju se riječ odnosi prijedložna sintagma.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-43;20;20;LAT-A-11-004;LATA-18;Iz stiha utvrđuje što govornik zna o pridošlici.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-44;20;20;LAT-A-11-005;LATA-06;Odabire prijevod konjunktivnoga izraza.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-45;19;21;LAT-A-11-004;LATA-18;Iz teksta izdvaja subjekt uz zadani glagol.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;12;Potvrđeno
+LAT-A-2011-I-46;21;21;LAT-A-11-004;LATA-18;Utvrđuje što čini sugovornik u navedenim stihovima.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-47;21;21;LAT-A-11-005;LATA-18;Odabire prijevod dijela rečenice.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-48;22;22;LAT-A-11-002;LATA-08;Određuje s kojom se riječi slaže particip.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-49;19;22;LAT-A-11-004;LATA-18;Iz teksta izdvaja mjesto radnje.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;13;Potvrđeno
+LAT-A-2011-I-50;19;22;LAT-A-11-004;LATA-18;Iz teksta utvrđuje čiji su vrtovi.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;13;Potvrđeno
+LAT-A-2011-I-51;22;22;LAT-A-10-004;LATA-01;Određuje padež i broj sintagme.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;13;Potvrđeno
+LAT-A-2011-I-52;23;23;LAT-A-10-007;LATA-10;Prepoznaje participsku konstrukciju u stihu.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;14;Potvrđeno
+LAT-A-2011-I-53;23;23;LAT-A-11-003;LATA-14;Pronalazi veznik koji uvodi zavisnu rečenicu.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;14;Potvrđeno
+LAT-A-2011-I-54;23;23;LAT-A-10-003;LATA-04;Pronalazi infinitiv prezenta aktivnoga.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;14;Potvrđeno
+LAT-A-2011-I-55;23;23;LAT-A-11-016;LATA-22;Poznaje drugi naziv pjesnikove zbirke.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-56;23;23;LAT-A-11-014|LAT-A-10-010;LATA-16;Navodi metar pjesnikovih satira.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-57;24;24;LAT-A-11-015;LATA-22;Imenuje pjesnika istoga književnog kruga.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-58;24;24;LAT-A-11-026;LATA-17;Povezuje izreku s autorom.;27c4f56ecd0e263a322943865fd5b8d1d2c94c3852b8c39e15193b4c9024fbc4;1;Potvrđeno
+LAT-A-2011-I-59;24;24;LAT-A-12-005;LATA-20;Imenuje glavni rimski trg.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;15;Potvrđeno
+LAT-A-2011-I-60;24;24;LAT-A-11-016;LATA-22;Imenuje pjesnikova pokrovitelja.;302ac8ce945b9ed97442a53f49af27f622fd920d7e8c73882a5785aa614c96dd;15;Potvrđeno

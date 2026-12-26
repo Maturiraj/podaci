@@ -1,0 +1,61 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2014-II-P1;4;4;;;Traži se naziv znanosti o stanovništvu bez čitanja podataka ili sociološkog tumačenja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Povijesna iznimka
+SOC-2014-II-P2;4;4;SOC-09-003;S03;Metoda se prepoznaje prema radu s prethodno prikupljenim pokazateljima.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P3;4;4;SOC-09-013;S08;Autor se utvrđuje prema klasičnoj podjeli sociološkoga istraživanja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P4;4;4;SOC-09-012;S08;Mead se povezuje s perspektivom kojoj pripada.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P5;5;5;SOC-11-014;S06;Teorija se prepoznaje prema uzajamnom odnosu djelovanja i strukture.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P6;5;5;SOC-09-011;S08;Perspektiva se razlikuje prema tumačenju nenamjeravanih posljedica djelovanja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P7;5;5;SOC-09-013;S08;Prepoznaje se jedna sastavnica Weberova idealnog tipa birokracije.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P8;5;5;SOC-11-012;S24;Djelomično. Organizacija se prema Etzioniju određuje po dobrovoljnom prihvaćanju njezinih ciljeva.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P9;5;5;SOC-11-004;S21;Uspoređuju se primarne i sekundarne grupe radi uočavanja zajedničkog obilježja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P10;6;6;SOC-11-007;S22;Oblik kolektivnoga djelovanja identificira se prema ulozi u civilnom društvu.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P11;6;6;SOC-10-009;S14;Sustav stratifikacije prepoznaje se prema otvorenosti za promjenu položaja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P12;6;6;SOC-10-005;S12;Djelomično. Provjerava se autorstvo tumačenja devijantnosti koje naglašava njezinu društvenu funkciju.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P13;6;6;SOC-10-020;S19;Tip se društva povezuje s proizvodnom funkcijom proširene obitelji.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P14;6;6;SOC-11-002;S09;Djelomično. Formalna norma prepoznaje se prema načinu uređivanja birokratskog rada.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P15;7;7;SOC-11-008;S23;Socijalizacija se razmatra prema funkciji prijenosa norma i održavanja društva.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P16;7;7;SOC-10-003;S10;Skupina se prepoznaje po različitim normama i vrijednostima unutar šire kulture.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P17;7;7;SOC-11-009;S23;Vrsta socijalizacije utvrđuje se prema učenju novih obrazaca pod utjecajem totalne institucije.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P18;7;7;SOC-10-001;S09;Vrsta kulture razvrstava se prema kriteriju navedenom u frankfurtskoj kritici.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P19;7;7;SOC-10-012;S16;Teorijsko se tumačenje identiteta povezuje s mogućnošću njegova svjesnog oblikovanja u modernosti.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P20;8;8;SOC-10-016;S17;Razlikuju se obilježja proširene obitelji od obilježja drugih obiteljskih tipova.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P21;8;8;SOC-09-008;S05;Djelomično. Utvrđuje se značajka posebnoga modela industrijske proizvodnje.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P22;8;8;SOC-10-023;S19;Bračno se pravilo određuje prema isključivanju bliskih srodnika.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P23;8;8;;;Traži se politički stav konzervativnoga nacionalizma bez analize sociološke perspektive ili društvenih odnosa.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Povijesna iznimka
+SOC-2014-II-P24;8;8;SOC-11-022;S26;Djelomično. Globalna uloga financijskih institucija povezuje se s posebnim oblikom gospodarskog uređenja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P25;9;9;SOC-11-015;S25;Djelomično. Pita se nositelj političkog suvereniteta unutar demokratskoga uređenja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P26;9;9;SOC-11-015;S25;Djelomično. Prepoznaje se institucionalno uporište političkog pluralizma.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P27;9;9;SOC-11-020;S25;Objašnjenje promjene religioznosti temelji se na prelasku iz institucionalne u osobnu sferu.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P28;9;9;SOC-09-011;S08;Perspektiva se određuje prema usmjerenosti na interakciju i prilagodbu u školi.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P29;9;9;SOC-11-007;S22;Pokret se prepoznaje prema predmetu zalaganja protiv gospodarske dominacije korporacija.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P30;10;10;;;Traži se poseban urbanistički naziv prema prostornom rasporedu naselja, bez sociološkoga tumačenja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Povijesna iznimka
+SOC-2014-II-P31;11;11;SOC-11-017;S24;Razlikuju se mjesto u društvenoj strukturi i očekivanja vezana uz to mjesto.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P32;11;11;SOC-09-003;S03;Prepoznaje se zajednički pristup metodama promatranja i intervjua te navodi još jedan primjer.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P33;11;11;SOC-09-007|SOC-11-012;S06|S24;Razlikuje se makroelement strukture i odgovarajuća razina teorije razmjene.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P34;11;11;SOC-09-013;S08;Durkheimov se pojam prepoznaje prema postojanju kolektivnih obrazaca izvan pojedinca.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P35;12;12;SOC-11-017;S24;Položaji se razlikuju prema tome jesu li zadani ili stečeni.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P36;12;12;SOC-11-013|SOC-10-007;S24|S13;Razlikuju se dramaturško tumačenje uloga i pojam kojim se opisuje nejednakost položaja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P37;12;12;SOC-11-007|SOC-11-003;S22|S20;Prepoznaje se suvremeni tip pokreta i obilježje načina njegova organiziranja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P38;12;12;SOC-10-010|SOC-11-015;S15|S25;Uspoređuju se granice kretanja u kastinskom sustavu i institucionalni čimbenik mobilnosti.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P39;12;12;SOC-10-005|SOC-11-004;S12|S21;Povezuju se teorija učenja devijantnosti, bliske skupine i primjena na primjer.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P40;13;13;SOC-11-002|SOC-10-002;S09|S10;Razlikuju se opća mjerila poželjnosti i vrsta rituala prema funkciji.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;1;Potvrđeno
+SOC-2014-II-P41;13;13;SOC-11-010;S23;Uspoređuju se čimbenici usvajanja obrazaca i integracije pojedinca u različitim društvima.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P42;13;13;SOC-11-023;S26;Razlikuju se mehanizmi preuzimanja novih obrazaca i napuštanja ranijih kulturnih obilježja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P43;13;13;SOC-10-011;S16;Navode se dva primjera ranoga identiteta koji ne proizlaze iz kasnijega izbora.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P44;13;13;;;Traže se nazivi političkih ideologija prema stavu o obiteljskim ulogama, bez objašnjenja raspodjele moći ili društvene promjene.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Povijesna iznimka
+SOC-2014-II-P45;14;14;SOC-10-008|SOC-11-015;S14|S25;Uspoređuje se doprinos obrazovanja društvu s konfliktnim tumačenjem njegove skrivene funkcije.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P46;14;14;;;Navode se dva gospodarska poretka kao povijesni nazivi, bez usporedbe tipova društva prema katalogu.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Povijesna iznimka
+SOC-2014-II-P47;14;14;SOC-09-013;S08;Dvije legitimne vlasti razlikuju se prema pripadajućem Weberovu kriteriju.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P48;14;14;SOC-09-008|SOC-11-024;S05|S27;Djelomično. Dva Castellsova pojma tumače sadašnje društvo i komunikacijski razvoj, ali čestica traži samo imenovanje.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P49;14;14;;;Traže se naziv religijskog pokreta i tip religijske organizacije bez usporedbe institucija ili objašnjenja društvenog pokreta.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Povijesna iznimka
+SOC-2014-II-P50;15;15;;;Traže se dva stručna naziva suvremenih gradova bez objašnjenja procesa urbanizacije.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Povijesna iznimka
+SOC-2014-II-P51;16;16;SOC-09-013;S08;Navode se autori istraživanja anomije i objašnjava funkcija Weberova idealnog tipa.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P52;16;16;SOC-11-021;S26;Uspoređuju se suvremeni društveno proizvedeni rizici s izvorom tradicionalnih rizika.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P53;17;17;SOC-09-013|SOC-11-022;S07|S26;Povezuje se Marxovo otuđenje s promjenama radne snage u globalno povezanom gospodarstvu.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P54;17;17;SOC-10-008;S14;Uspoređuje se funkcionalističko opravdanje stratifikacije i klasični kriteriji raspodjele položaja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P55;18;18;SOC-10-011|SOC-11-007;S16|S22;Povezuju se pripadnost skupini i primjeri organiziranoga kolektivnog djelovanja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P56;18;18;SOC-10-001|SOC-11-024;S09|S27;Opisuju se obilježja kulture, razlikuju materijalni predmeti i tumači utjecaj tehnologije.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;2;Potvrđeno
+SOC-2014-II-P57;19;19;SOC-11-015;S25;Djelomično. Prenosiva je usporedba obima državne kontrole, s dodatnim posebnim zahtjevom o ideologiji.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;3;Potvrđeno
+SOC-2014-II-P58;19;19;SOC-10-007|SOC-10-008;S13|S14;Obrazovno postignuće tumači se s obzirom na društveni položaj i teorijske razlike.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;3;Potvrđeno
+SOC-2014-II-P59;20;20;SOC-09-013|SOC-11-015;S08|S25;Povezuju se Durkheimove kategorije religije i uloga religije u regulaciji društvenog ponašanja.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;3;Potvrđeno
+SOC-2014-II-P60;20;20;SOC-11-021;S26;Djelomično. Može se prenijeti objašnjenje urbanizacije, dok povijesno ime škole urbane sociologije izlazi iz kataloške razrade.;3e2ca2d5742517820ed967251e1e48be7eb692db12f3784785a1f4ddf6f1fb38;3;Potvrđeno

@@ -1,0 +1,61 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2016-I-P1;4;4;SOC-09-001;S01;Djelomično. Razvrstava se srodna znanost bez prepoznavanja sociološkog tumačenja.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P2;4;4;SOC-09-013;S08;Autor se prepoznaje prema povezivanju samoubojstva s društvenim utjecajima.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P3;4;4;SOC-11-002;S09;Institucionalizirana vjerovanja identificiraju se prema ulozi u uređivanju društvenih odnosa.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P4;4;4;;;Traži se naziv revolucije iz povijesti discipline, bez društvene analize njezinih posljedica.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Povijesna iznimka
+SOC-2016-I-P5;5;5;SOC-09-012;S08;Autor se povezuje s funkcionalističkom perspektivom.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P6;5;5;SOC-11-024;S27;Djelomično. Provjerava se autorstvo tumačenja informacijskih tehnologija, bez opisa njihova učinka.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P7;5;5;SOC-09-013;S08;Klasični autor prepoznaje se po doprinosu razumijevanju subjektivnih značenja u istraživanju.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P8;5;5;SOC-11-013;S24;Uloga se razlikuje od položaja kao njegov sklop očekivanih ponašanja.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P9;5;5;SOC-11-012;S24;Djelomično. Primjer se razvrstava prema Etzionijevoj podjeli formalnih organizacija.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P10;6;6;SOC-11-007;S22;Na temelju interesa i vrijednosti razlikuju se novi i stari društveni pokreti.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P11;6;6;SOC-11-006;S22;Razlikuju se raspršeni od konvergirajućih oblika kolektivnog ponašanja.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P12;6;6;SOC-10-009;S14;Povijesni oblik stratifikacije prepoznaje se prema religijskim temeljima i zatvorenosti položaja.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P13;6;6;SOC-10-010;S15;Određuje se način kretanja kroz društvenu ljestvicu u otvorenom sustavu.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P14;6;6;SOC-10-001;S09;Kulturna sastavnica prepoznaje se po pohranjivanju i prenošenju društvenog iskustva.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P15;7;7;SOC-10-001;S09;Primjer kulture povezuje se s povijesnim tipom društva kojemu pripada.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P16;7;7;SOC-11-009;S23;Primarna se socijalizacija smješta prema početku razvoja pojedinca.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P17;7;7;SOC-11-009|SOC-11-010;S23|S23;Promjena prethodno usvojenih obrazaca povezuje se s Goffmanovim primjerom socijalizacijskog okruženja.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P18;7;7;SOC-11-010;S23;Vrsta čimbenika određuje se prema njegovu utjecaju na mlade nakon najranije socijalizacije.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P19;7;7;SOC-10-002;S10;Djelomično. Provjerava se vrsta rituala prema ulozi u održavanju kolektivne povezanosti.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P20;8;8;SOC-10-019;S19;Feministička kritika povezuje se s nejednakom raspodjelom moći u obitelji.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P21;8;8;SOC-11-015;S25;Formalno prenošenje znanja povezuje se s obrazovanjem kao društvenom institucijom.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P22;8;8;SOC-09-008;S05;Djelomično. Određuje se poseban model organizacije rada kao obilježje promjena krajem stoljeća.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P23;8;8;SOC-09-008;S05;Djelomično. Traži se drugi naziv uže faze kapitalizma, bez opisa društva koje obilježava.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P24;8;8;SOC-11-015;S25;Djelomično. Prepoznaje se javno djelovanje koje omogućavaju organizacije civilnog društva.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P25;9;9;SOC-11-007;S22;Povijesni tip pokreta povezuje se s drugim dijelom 20. stoljeća.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P26;9;9;SOC-09-013;S08;U Durkheimovu tumačenju religije razlučuju se dvije suprotne kategorije.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P27;9;9;SOC-11-020;S25;Proces se prepoznaje po smanjenju utjecaja religije na društveni život.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P28;9;9;SOC-11-020;S25;Religijske promjene povezuju se s prijelazom iz javne u osobnu sferu.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P29;9;9;SOC-11-021;S26;Održivost se razlučuje prema odnosu društvenog razvoja i prirodnih resursa.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P30;10;10;SOC-11-021;S26;Proces se prepoznaje prema obrascu preseljenja stanovništva iz grada u predgrađe.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P31;11;11;SOC-09-011;S08;Djelomično. Imenuju se dva klasična stajališta o postojanju društva iza pojedinačnih odnosa.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P32;11;11;SOC-09-011;S08;Perspektive se razvrstavaju prema mikro- ili makrorazini.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P33;11;11;SOC-09-013;S08;Uspoređuju se procesi kojima dva klasična autora opisuju moderno društvo.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P34;11;11;SOC-11-010|SOC-10-013;S23|S16;Primarni identitet i položaj povezuju se s ključnim obilježjima tradicionalnog obiteljskog okruženja.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P35;12;12;SOC-11-004;S21;Imenuju se dvije Cooleyeve kategorije društvenih grupa.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;1;Potvrđeno
+SOC-2016-I-P36;12;12;SOC-11-012;S24;Djelomično. Dvije se pojave prepoznaju kao posljedice ustroja birokracije, bez šire analize strukture društva.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P37;12;12;SOC-10-007;S13;Razlikuju se horizontalno različiti položaji od hijerarhijskog rangiranja.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P38;12;12;SOC-10-009;S14;Navode se dva povijesna oblika europske stratifikacije.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P39;12;12;SOC-11-002;S09;Djelomično. Traže se vrste društvene reakcije na normirano ponašanje, bez izravnog objašnjenja vrijednosti.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P40;13;13;SOC-10-001;S09;Razlikuju se dva temeljna aspekta kulture.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P41;13;13;SOC-09-010;S09;Djelomično. Imenuju se suprotna stajališta prema tuđim kulturnim mjerilima.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P42;13;13;SOC-11-009;S23;Razlikuju se dvije vrste učenja društvenih uloga tijekom života.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P43;13;13;SOC-10-011;S16;Osobni se identitet oprimjeruje položajima u različitim skupinama.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P44;13;13;SOC-10-016;S17;Obiteljski se oblici razlikuju prema sastavu.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P45;14;14;SOC-11-011;S23;Djelomično. Navode se dva Bernsteinova jezična koda relevantna za školsku socijalizaciju, bez objašnjenja učinka.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P46;14;14;;;Traže se dvije konzervativne ideologije u starijoj političkoj tipologiji, bez sociološkog objašnjenja.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Povijesna iznimka
+SOC-2016-I-P47;14;14;SOC-09-013;S08;Razlikuju se Weberovo značenje moći i opseg njegove tipologije vlasti.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P48;14;14;;;Traže se posebne funkcije civilne religije kao užeg koncepta, bez usporedbe institucija ili razdoblja.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Povijesna iznimka
+SOC-2016-I-P49;14;14;;;Traže se dva tipa religijskih organizacija prema veličini i odnosu prema normama, bez analize temeljnih institucija.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Povijesna iznimka
+SOC-2016-I-P50;15;15;SOC-11-021;S26;Djelomično. Provjerava se autorstvo pojma suvremenih društvenih rizika.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P51;16;16;SOC-09-011|SOC-09-012;S08|S08;Prepoznaje se Durkheimova perspektiva, objašnjava se konstrukcija društva prema interakcionizmu i navodi autor važan za nastanak te perspektive.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P52;16;16;SOC-09-003;S03;Opisuje se instrument anketiranja te povezuje njegova uporaba u dvjema disciplinama.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;2;Potvrđeno
+SOC-2016-I-P53;17;17;SOC-10-008|SOC-11-017;S14|S24;Struktura nejednakosti povezuje se sa zajedničkim kriterijem dvaju autora i načinima stjecanja položaja.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;3;Potvrđeno
+SOC-2016-I-P54;17;17;SOC-11-009|SOC-09-013;S23|S08;Objašnjavaju se učenje u totalnim institucijama, autor koji ih proučava i Durkheimov pojam iz druge razrade.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;3;Potvrđeno
+SOC-2016-I-P55;18;18;SOC-11-023;S26;Razlikuju se nastanak, prijenos i krajnji ishod kulturne promjene.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;3;Potvrđeno
+SOC-2016-I-P56;18;18;SOC-10-013|SOC-10-011;S16|S16;Uspoređuje se položaj ranih identiteta u tradicionalnoj i modernoj obitelji.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;3;Potvrđeno
+SOC-2016-I-P57;19;19;SOC-10-008|SOC-11-015;S14|S25;Uspoređuju se društvene funkcije obrazovanja i funkcionalističko opravdanje odabira prema zasluzi.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;3;Potvrđeno
+SOC-2016-I-P58;19;19;SOC-09-008;S05;Povijesna promjena zanimanja povezuje se s tipom društva i izvorom njegove produktivnosti.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;3;Potvrđeno
+SOC-2016-I-P59;20;20;SOC-09-013;S08;Djelomično. Prenosiva je veza Durkheimova istraživanja integracije i rituala, dok je poseban koncept civilne religije izvan razrade.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;4;Potvrđeno
+SOC-2016-I-P60;20;20;SOC-11-021|SOC-11-007;S26|S22;Povezuju se održivost i vrste kolektivnog djelovanja u zaštiti okoliša.;849ed78d36178913e10ba442496b72da0d2203313062f9fb8e6f384415c423d6;4;Potvrđeno

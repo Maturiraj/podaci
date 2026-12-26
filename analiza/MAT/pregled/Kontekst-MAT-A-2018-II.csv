@@ -1,0 +1,63 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-A-2018-II-1;4;4;MAT-A-11-001;MAT-A P01;Ponuđene se vrijednosti prevode u usporedivi oblik i poredaju.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-2;4;4;MAT-A-11-009;MAT-A P04;Kubni metri prevode se u litre pa se ukupna količina dijeli stalnom dnevnom potrošnjom.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-3;4;4;MAT-A-13-011;MAT-A N3;Aritmetička sredina pet visina povezuje se s ponuđenim tvrdnjama.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-4;5;5;MAT-A-11-005|MAT-A-11-006;MAT-A P02;Korijeni se zapisuju kao racionalne potencije i množe kod iste baze.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-5;5;5;MAT-A-13-002;MAT-A N1;Omjer opsega zadanoga i sličnoga trokuta prenosi se na najdulju stranicu.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-6;5;5;MAT-A-13-009|MAT-A-13-005;MAT-A P09|MAT-A P12;Polovice dijagonala paralelograma i njihov kut određuju duljinu kraće stranice.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-7;5;5;MAT-A-13-004;MAT-A N2;Iz prednjeg, bočnog i gornjeg obrisa prepoznaje se pripadno prostorno tijelo.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-8;6;6;MAT-A-13-007;MAT-A P10;Dovršavanjem kvadrata u jednadžbi kružnice očitavaju se središte i polumjer.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-9;6;6;MAT-A-12-006;MAT-A P08;Pozitivnost argumenta logaritma određuje prirodnu domenu.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-10;6;6;MAT-A-11-007;MAT-A P03;Provjerava se zatvorenost polinomskih zapisa prema ponuđenim operacijama.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-11;7;7;MAT-A-12-012|MAT-A-12-013;MAT-A P14;Prepoznaje se kvocijent konvergentnog geometrijskog reda radi računa njegove sume.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-12;7;7;MAT-A-11-013|MAT-A-12-006;MAT-A P08;Svođenje potencija na istu bazu i monotonost određuju ekvivalentnu nejednadžbu.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-13;7;7;MAT-A-11-009|MAT-A-12-001;MAT-A P04|MAT-A P06;Iz zadane jednakosti izdvaja se argument linearne funkcije.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-14;8;8;MAT-A-12-017;MAT-A P17;Navesti da je funkcija derivabilna na cijeloj domeni.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-15;8;8;MAT-A-11-001|MAT-A-11-009;MAT-A P01|MAT-A P04;Jednadžba s apsolutnom vrijednošću analizira se prema zadanom pozitivnom parametru radi broja rješenja.;f8158d41f8d9888767818f57ea8661a6e3ee4bed68f1d5aaf1fd5fd85d50d9c4;1;Potvrđeno
+MAT-A-2018-II-16;9;9;MAT-A-11-009;MAT-A P04;Zasebno se provodi postotni račun i određuju kutovi trapeza.;;;Skupina
+MAT-A-2018-II-16.1;9;9;MAT-A-11-009;MAT-A P04;Zadani postotak primjenjuje se kao udio u osnovici.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-16.2;9;9;;;Preostali kutovi trapeza izvode se iz svojstava kutova uz paralelne osnovice. Izravan ishod nije u katalogu.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Povijesna iznimka
+MAT-A-2018-II-17;9;9;MAT-A-12-003|MAT-A-12-004|MAT-A-11-011;MAT-A P07|MAT-A P06|MAT-A P04;Isti model putanje lopte daje visinu i vrijeme od maksimuma do obruča.;;;Skupina
+MAT-A-2018-II-17.1;9;9;MAT-A-12-003|MAT-A-12-004;MAT-A P07|MAT-A P06;Model putanje lopte vrednuje se za zadano proteklo vrijeme.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-17.2;9;9;MAT-A-12-003|MAT-A-11-011;MAT-A P07|MAT-A P04;Tjeme parabole i kasnije sjecište s visinom obruča određuju razliku vremena.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-18;10;10;MAT-A-11-009|MAT-A-13-011;MAT-A P04|MAT-A N3;Različiti konteksti ispituju cijene izleta i kumulativne postotke rezultata.;;;Skupina
+MAT-A-2018-II-18.1;10;10;MAT-A-11-009;MAT-A P04;Ukupna cijena izleta i dvije pojedinačne cijene daju linearnu jednadžbu za broj platitelja.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-18.2;10;10;MAT-A-13-011|MAT-A-11-009;MAT-A N3|MAT-A P04;Iz kumulativnih postotaka izračunava se pripadajući udio i broj pristupnika.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-19;10;10;MAT-A-13-009|MAT-A-13-010;MAT-A P09|MAT-A P11;Zasebno se rješava kut trokuta i računa oplošje kugle.;;;Skupina
+MAT-A-2018-II-19.1;10;10;MAT-A-13-009;MAT-A P09;Poučkom o sinusima povezuju se kut i omjer označenih stranica.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-19.2;10;10;MAT-A-13-010;MAT-A P11;Prostorna dijagonala daje brid kocke i promjer upisane kugle za njezino oplošje.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-20;11;11;MAT-A-12-008|MAT-A-12-009;MAT-A P09;Brojevna kružnica i pomaknuti sinusni graf zasebne su podčestice.;;;Skupina
+MAT-A-2018-II-20.1;11;11;MAT-A-12-008;MAT-A P09;Negativan kut svodi se na odgovarajući položaj točke na brojevnoj kružnici. Ključ je grafički.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-20.2;11;11;MAT-A-12-009;MAT-A P09;Prikazuje se horizontalno pomaknuta sinusna krivulja na zadanom intervalu. Ključ je grafički.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-21;12;12;MAT-A-11-007|MAT-A-12-004|MAT-A-11-004;MAT-A P03|MAT-A P06|MAT-A P02;Zasebno se sređuje algebarski razlomak i vrednuje kompozicija funkcija.;;;Skupina
+MAT-A-2018-II-21.1;12;12;MAT-A-11-007;MAT-A P03;Operacije s algebarskim razlomcima svode se na jedan skraćeni razlomak.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-21.2;12;12;MAT-A-12-004|MAT-A-11-004;MAT-A P06|MAT-A P02;Vanjska eksponencijalna funkcija vrednuje se u vrijednosti unutarnje linearne.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-22;13;13;MAT-A-11-012|MAT-A-12-003|MAT-A-12-001|MAT-A-12-005;MAT-A P04|MAT-A P07|MAT-A P06;Odvojeno se određuju diskriminanta i poredak vrijednosti linearnih funkcija.;;;Skupina
+MAT-A-2018-II-22.1;13;13;MAT-A-11-012|MAT-A-12-003;MAT-A P04|MAT-A P07;Iz tjemenog oblika izvode se koeficijenti kvadratnog izraza za račun diskriminante.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-22.2;13;13;MAT-A-12-001|MAT-A-12-005;MAT-A P06;Očitavanja s dvaju grafova i linearnost omogućuju poredak funkcijskih vrijednosti.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-23;14;14;MAT-A-12-004|MAT-A-12-005;MAT-A P06;Zasebno se izvodi jednadžba parabole iz žarišta i uvjet domene racionalne funkcije.;;;Skupina
+MAT-A-2018-II-23.1;14;14;;;Jednadžba parabole izvodi se iz položaja žarišta i tjemena. Žarište parabole nije predmet kataloga.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Povijesna iznimka
+MAT-A-2018-II-23.2;14;14;MAT-A-12-004|MAT-A-12-005;MAT-A P06;Presjek s ordinatnom osi uklanja se uvjetom da argument nula ne pripada domeni.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-24;14;14;MAT-A-11-013|MAT-A-12-006;MAT-A P08;Zasebno se rješava logaritamska jednadžba i spajaju logaritmi.;;;Skupina
+MAT-A-2018-II-24.1;14;14;MAT-A-11-013|MAT-A-12-006;MAT-A P08;Logaritamska se jednadžba prevodi u ekvivalentnu eksponencijalnu jednakost.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-24.2;14;14;MAT-A-12-006;MAT-A P08;Pravila za razliku i koeficijent logaritma daju jedan logaritamski izraz.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-25;15;15;MAT-A-11-009|MAT-A-11-008|MAT-A-11-011|MAT-A-11-005;MAT-A P04|MAT-A P01|MAT-A P07|MAT-A P02;Zasebno se rješavaju linearna jednadžba, kvadratna nejednadžba i korijenska jednadžba.;;;Skupina
+MAT-A-2018-II-25.1;15;15;MAT-A-11-009;MAT-A P04;Linearna se jednadžba s razlomcima svodi na zajednički nazivnik i rješava.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-25.2;15;15;MAT-A-11-008|MAT-A-11-011;MAT-A P01|MAT-A P04|MAT-A P07;Nultočke faktora razdvajaju intervale na kojima se provjerava predznak umnoška.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-25.3;15;15;MAT-A-11-005|MAT-A-11-011;MAT-A P02|MAT-A P04|MAT-A P07;Jednadžba s dvama korijenima rješava se izdvajanjem i kvadriranjem uz provjeru kandidata.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-26;16;17;MAT-A-13-005;MAT-A P12;Isti koordinatni trokut omogućuje račun površine te prikaz i zbroj vektora.;;;Skupina
+MAT-A-2018-II-26.1;16;16;;;Površina koordinatno zadanog trokuta računa se iz njegovih vrhova. Izravan ishod nije u katalogu.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Povijesna iznimka
+MAT-A-2018-II-26.2;16;16;MAT-A-13-005;MAT-A P12;Koordinatne razlike spojnice množe se zadanim skalarom.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-26.3;17;17;MAT-A-13-005;MAT-A P12;Vektori iz iste početne točke zbrajaju se grafički. Ključ je grafički.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-27;17;17;MAT-A-12-008|MAT-A-12-015|MAT-A-11-014;MAT-A P09|MAT-A P17;Zasebno se sređuje trigonometrijski izraz, derivira kosinus i rješava jednadžba.;;;Skupina
+MAT-A-2018-II-27.1;17;17;MAT-A-12-008;MAT-A P09;Trigonometrijski identiteti i dopuštenost nazivnika vode do pojednostavnjenog izraza.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-27.2;17;17;MAT-A-12-015;MAT-A P17;Djelomično. Derivira se šesta potencija kosinusa kao predvještina veze derivacije s tangentom ili brzinom.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-27.3;17;17;MAT-A-11-014|MAT-A-12-008;MAT-A P09;Formula dvostrukog kuta pretvara umnožak u sinusnu jednadžbu.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-28;18;18;MAT-A-12-003|MAT-A-12-005;MAT-A P07|MAT-A P06;Početna se parabola pomiče okomito i crta preko karakterističnih točaka. Ključ je grafički.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;1;Potvrđeno
+MAT-A-2018-II-29;19;23;MAT-A-12-012|MAT-A-11-002|MAT-A-11-003|MAT-A-13-003|MAT-A-11-009|MAT-A-13-004|MAT-A-13-008|MAT-A-13-013|MAT-A-11-001;MAT-A P14|MAT-A P05|MAT-A P01|MAT-A P13|MAT-A P04|MAT-A N2|MAT-A P09|MAT-A P15;Skupina obuhvaća aritmetički niz, kompleksni umnožak, kružni isječak, kut ravnina i binomni koeficijent.;;;Skupina
+MAT-A-2018-II-29.1;19;19;MAT-A-12-012;MAT-A P14;Dva poznata člana daju razliku i prvi član, pa opći član aritmetičkog niza.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;2;Potvrđeno
+MAT-A-2018-II-29.2;20;20;MAT-A-11-002|MAT-A-11-003;MAT-A P05|MAT-A P01;Kompleksni brojevi u trigonometrijskom obliku množe se preko modula i zbroja argumenata.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;2;Potvrđeno
+MAT-A-2018-II-29.3;21;21;MAT-A-13-003|MAT-A-11-009;MAT-A P13|MAT-A P04;Zakret brisača daje kružni isječak čija se površina uspoređuje s površinom stakla.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;2;Potvrđeno
+MAT-A-2018-II-29.4;22;22;MAT-A-13-004|MAT-A-13-008;MAT-A N2|MAT-A P09;Iz visine i brida izvodi se osni presjek u kojemu se računa kut pobočke s bazom.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;2;Potvrđeno
+MAT-A-2018-II-29.5;23;23;MAT-A-13-013|MAT-A-11-001;MAT-A P15|MAT-A P01;Kraćenjem faktorijela određuje se indeks, zatim binomni koeficijent uz zadanu potenciju.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;2;Potvrđeno
+MAT-A-2018-II-30;24;25;MAT-A-12-016|MAT-A-12-015|MAT-A-13-006;MAT-A P17|MAT-A P10;Najmanja udaljenost dobiva se traženjem točke grafa s tangentom paralelnom pravcu, zatim ortogonalnom projekcijom.;44a9ead17ba9d984a1554e00cc689deb6cb1d2e670fdf210aa1edb6533e567a4;2;Potvrđeno

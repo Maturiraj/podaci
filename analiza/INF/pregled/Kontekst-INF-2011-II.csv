@@ -1,0 +1,33 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2011-II-P1;4;4;INF-09-002;INF-03;Povezuje nastavak datoteke s formatom obogaćenoga teksta.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P2;4;4;INF-09-010;INF-20;Djelomično. Povezuje mrežnu adresu s identificiranjem računala unutar mreže.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P3;4;4;INF-09-010;INF-20;Tumači ulogu sustava za povezivanje mrežnih naziva s IP adresama.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P4;5;5;INF-09-009;INF-18;Iz zadanog proreda, uvlake i poravnanja određuje odgovarajuću postavku odlomka.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P5;6;6;INF-09-009;INF-18;Prati kako se formule i reference mijenjaju pri kopiranju između dviju ćelija.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P6;6;6;INF-09-009;INF-18;Tumači prikazanu tablicu i određuje rezultat upisane formule.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P7;7;7;INF-09-010;INF-20;Djelomično. Iz poznate brzine i vremena prijenosa izvodi trajanje prijenosa iste datoteke preko klasičnoga modema.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P8;8;8;INF-09-009;INF-18;Uspoređuje tablične vrijednosti i grafikone te prepoznaje graf koji ih prikazuje.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P9;9;9;INF-09-001;INF-01;Razlikuje sustavsku programsku podršku od primjenskoga softvera.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P10;9;9;INF-09-001;INF-01;Razvrstava računalne uređaje prema ulaznoj, izlaznoj ili drugoj ulozi.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P11;9;9;INF-09-004;INF-05;Uspoređuje kapacitete zadanih vrsta optičkih medija.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P12;9;9;INF-09-004;INF-05;Tumači sadržaj registra zadane širine prema navedenom načinu prikaza.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P13;9;9;INF-09-004;INF-04;Pretvara oktalni broj u heksadekadski zapis.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P14;10;10;INF-09-004;INF-04;Pretvara binarni broj u oktalni zapis prema skupinama bitova.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P15;10;10;INF-09-004;INF-04;Određuje prethodnika broja u heksadekadskom sustavu.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P16;10;10;INF-09-004;INF-05;Primjenjuje tablicu kodiranja znakova pri pretvorbi između teksta i brojčanog prikaza. Za pretvorbu se koristi ASCII tablica iz pomoćne knjižice.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P17;10;10;INF-09-005;INF-06;Pojednostavnjuje zadanu logičku formulu uz očuvanje istoga izlaza.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P18;11;11;INF-09-005;INF-06;Iz vrsta i veza logičkih vrata izvodi pripadajući izraz.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P19;11;11;INF-09-005;INF-06;Prepoznaje pojednostavnjeni logički izraz koji opisuje sklop.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P20;12;12;INF-09-007;INF-09;Prepoznaje matematički izraz koji odgovara dijeljenju i pozivima funkcija u pseudokodu.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P21;12;12;INF-09-007;INF-09;Računa ciljanu vrijednost nakon izvršenja zadane naredbe.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P22;13;13;INF-09-007;INF-09;Prati vrijednost varijable kroz zadani slijed izraza i pridruživanja.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P23;13;13;INF-09-007;INF-09;Računa rezultat zadanih naredbi uz redoslijed izračuna u pseudokodu.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P24;14;14;INF-09-008;INF-10;Određuje koji će se ispis odabrati nakon izvršenja zadanih uvjeta.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P25;15;15;INF-09-005;INF-06;Vrednuje složeni logički izraz iz usporedbi i negacija za početne vrijednosti.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P26;15;15;INF-09-008;INF-13;Prati uvjetna ažuriranja ispisa pri prolasku kroz znamenke u petlji.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P27;16;16;INF-09-008;INF-10;Prati uvjetne zamjene vrijednosti prema usporedbi znamenaka.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P28;16;16;INF-09-004;INF-05;Uspoređuje različito izražene kapacitete nakon pretvorbe u usporedive jedinice. Očekivani redoslijed rabi povijesna binarna značenja oznaka KB i MB.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P29;16;16;INF-09-004;INF-05;Iz veličine kvadratne slike i broja boja izvodi broj piksela na svakoj stranici slike.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P30;17;17;INF-09-005;INF-06;Pojednostavnjuje logički izraz tako da zadrži iste istinitosne vrijednosti.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P31;17;17;INF-09-004;INF-04;Pretvara heksadekadski broj u oktalni i prebrojava tražene znamenke.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno
+INF-2011-II-P32;18;18;INF-09-005;INF-06;Popunjava tablicu istinitosti na temelju logičkih vrata i veza prikazanoga sklopa.;0fb693dd81fc8b708488cd2aa68d3fa5d3b8bf33b510a6fa5b263795bbd228a1;1;Potvrđeno

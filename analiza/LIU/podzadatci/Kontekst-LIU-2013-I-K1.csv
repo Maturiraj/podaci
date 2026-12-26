@@ -1,0 +1,21 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2013-I-K1-P11.1;13;13;LIU-11-002;LIU-10;Prepoznaje namjenu centralne građevine prema njezinu zatvorenom volumenu i smještaju.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P11.2;13;13;LIU-11-002;LIU-10;Prepoznaje namjenu masivne građevine prema obliku i obrambenoj poziciji.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P11.3;13;13;LIU-11-002;LIU-10;Prepoznaje namjenu sklopa sakralne građevine s pripadajućim prostorima na uzvisini.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P11.4;13;13;LIU-11-002;LIU-10;Prepoznaje funkciju izduženog ograđenog prostora prema tlocrtnoj organizaciji.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P12.1;14;14;LIU-11-002;LIU-10;Locira kolonadu prema nizanju točkastih oznaka na planu hrama.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P12.2;14;14;LIU-11-002;LIU-10;Locira naos prema položaju glavne unutarnje prostorije.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P12.3;14;14;LIU-11-002;LIU-10;Locira pronaos prema pristupu glavnoj prostoriji.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P12.4;14;14;LIU-11-002;LIU-10;Locira stereobat prema označenom stepenastom obuhvatu tlocrta.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P13.1;15;15;LIU-10-008;LIU-25;Identificira skulpturu prema oblikovanju glave, trupa i materijala.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P13.2;15;15;LIU-10-008;LIU-25;Identificira figuralnu skulpturu prema prikazu životinje nošene na ramenima.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P13.3;15;15;LIU-10-008;LIU-25;Identificira skulpturu prema nagnutom položaju glave i karakteru radnje.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P13.4;15;15;LIU-10-008;LIU-25;Identificira figuralnu skulpturu prema pokretu draperije i krilu.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P14.1;16;16;LIU-10-001;LIU-01;Locira oplošenje stupa prema arhitektonski oblikovanom okviru prizora.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P14.2;16;16;LIU-10-001;LIU-01;Locira oplošenje zida prema odnosu s otvorima u slikanom interijeru.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P14.3;16;16;LIU-10-001;LIU-01;Locira ornament prema dekorativnom pojasu iznad figuralnog prizora.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P14.4;16;16;LIU-10-001;LIU-01;Locira vijenac prema gornjoj vodoravnoj raščlambi arhitektonskoga prikaza.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P15.1;17;17;LIU-10-002;LIU-03;Prepoznaje postupak izrade prema fragmentima složenim na slikanoj površini.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P15.2;17;17;LIU-10-002;LIU-03;Prepoznaje postupak prema okupljanju predmeta u prostorni umjetnički sklop.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P15.3;17;17;LIU-10-002;LIU-03;Prepoznaje postupak kojim je postojeći predmet fizički preoblikovan.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno
+LIU-2013-I-K1-P15.4;17;17;LIU-10-002;LIU-03;Prepoznaje postupak preuzimanja jednostavnoga predmeta za izlaganje.;e347fbf984d4aa04538f19d059717ece2111d2b60e0a6caf8c0c33256358492c;1;Potvrđeno

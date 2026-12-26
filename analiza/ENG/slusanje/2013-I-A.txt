@@ -1,0 +1,25 @@
+A 0 93 241 13 Razlikuj razumijevanje predavanja od onoga što govornicu brine pri samostalnom pisanju. Odvoji to od planova za upoznavanje ljudi.
+A 0 118 266 12 Poveži opis obećavajućeg smještaja sa strahom što bi ih ondje moglo zateći. Razlikuj ga od opće mjere opreza.
+A 0 148 297 12 ?Razlikuj strah od nedostatka gotovine od snalaženja s jezikom. U ponavljanju je dio iskaza umetnut dvaput, a početnih osam sekundi odgovara prvom prolazu.
+A 0 176 333 13 Razlikuj pripremu protiv bolesti od konkretne brige povezane s presjedanjem tijekom putovanja.
+A 0 208 365 14 Razlikuj praktične teškoće na odredištu od brige kako će se govornica uklopiti u zajednicu.
+A 0 474 502 13 Odvoji uvjet predaje na vrijeme od dvojbe hoće li rezultat odgovarati očekivanjima ocjenjivača.
+A 0 526 556 13 Razlikuj opis lake čitljivosti od završnog obrata i predviđanja da će knjiga postati popularna.
+A 0 584 621 12 Razluči ulogu dugotrajne rutine od talenta i sreće u sportaševu objašnjenju vlastitog uspjeha.
+A 0 658 689 11 Utvrdi o kojoj vrsti hrane govornici raspravljaju polazeći od njezinih prednosti i zamjerki. Ostale obroke navode radi usporedbe.
+A 0 717 749 13 Odvoji razlog zbog kojega je student počeo raditi od naknadne plaće i pripreme za život poslije studija.
+A 0 778 813 14 Zaključi gdje su u tom trenutku iz onoga što jedan govornik želi isprobati. Razdvoji raniju kupnju i planirani odlazak u drugi odjel.
+A 0 847 877 14 Razlikuj procjenu vlastitog uspjeha od roditeljske brige i onoga što student najviše želi dok čeka rezultate.
+A 0 905 937 13 Razlikuj moguću ozljedu, reakciju društva i osjećaj koji Lydia opisuje nakon izlaska iz vode.
+A 0 1023 1177 13 Usporedi tehničku opremljenost triju hotela. Odvoji najbolje uvjete od onih koji su organizatorima dovoljni.
+A 0 1044 1198 13 Poveži napomenu o vremenu putovanja i trošku goriva s usporedbom udaljenosti hotela.
+A 0 1079 1233 14 Iz usporedbe hotela s drugima istog imena zaključi koji ima ujednačenu ponudu na više mjesta.
+A 0 1099 1253 13 Razlikuj sezonsko zatvaranje od jednokratnog zatvaranja zbog preuređenja.
+A 0 1113 1267 13 Odvoji namirnice koje uzgaja sam hotel od specijaliteta u obližnjem restoranu i opsega jelovnika.
+A 0 1147 1301 13 Razlikuj hotel koji je tek uz plažu od onoga čija je plaža namijenjena samo njegovim gostima.
+A 0 1394 1552 12 Razlikuj prikaz učeničkog rada i očekivani ponos od načina na koji ravnatelj želi predstaviti školu javnosti.
+A 0 1418 1576 13 Razluči kako se časopis financira sada od plana uvođenja oglasa i načina distribucije primjeraka.
+A 0 1443 1601 12 Odvoji važnost odnosa sa zajednicom od popisa školskih aktivnosti i mogućih budućih prihoda.
+A 0 1467 1625 14 ?Ključ upućuje na utjecaj interneta. Snimka spominje tradiciju, savjete novinara i očekivanja učenika, a ne imenuje konkretan internetski uzorak.
+A 0 1494 1652 13 Odvoji glavnu organizacijsku ulogu nastavnika od povremenih savjeta i njihova vlastitog pisanja priloga.
+A 0 1520 1678 13 ?NCVVO je zbog tiskarske pogreške priznao bod svima. U knjižici je u pitanju ime John, a u snimci razgovara Frank. Vremena služe samo za preslušavanje.

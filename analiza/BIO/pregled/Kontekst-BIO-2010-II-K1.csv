@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2010-II-K1-P1;4;4;BIO-11-002;BIO-02;Prepoznaje tvar čiji se sastav razlikuje prema reakciji s Lugolovom otopinom.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P2;4;4;BIO-38-002;BIO-07;Povezuje kemijski prijenos energije s vezama u ATP-u.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P3;4;4;BIO-12-002;BIO-18;Računa broj molekula DNA prema broju kromosoma i fazi ciklusa.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P4;4;4;BIO-39-005;BIO-08;Povezuje klorofil sa svjetlosnim reakcijama fotosinteze.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P5;5;5;BIO-11-003;BIO-04;Razlikuje biljnu od životinjske stanice prema pripadnoj tvorbi.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P6;5;5;BIO-28-002;BIO-18;Povezuje zametni listić s razvojem kostiju i mišića.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P7;5;5;BIO-24-002;BIO-19;Reda stadije razvoja nove jedinke nakon oplodnje.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P8;5;5;BIO-11-001;BIO-02;Reda stanične strukture razvijene biljne stanice prema veličini.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P9;5;5;BIO-14-002;BIO-05;Određuje sistematsku kategoriju višu od reda.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P10;6;6;BIO-43-005;BIO-24;Povezuje prirodne simbionte roda Rhizobium s pripadnom strukturom biljke.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P11;6;6;BIO-14-004;BIO-05;Razlikuje predstavnike povijesnog carstva Monera od drugih organizama.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P12;6;6;BIO-24-002;BIO-19;Povezuje zrelu klicu s građom sjemenke.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P13;6;6;BIO-14-001;BIO-01;Određuje organizacijsku razinu na primjeru stabla hrasta.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P14;6;6;BIO-40-006;BIO-07;Smješta energetski najizdašniji dio staničnoga disanja.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P15;7;7;BIO-40-006;BIO-07;Prepoznaje metabolički događaj Krebsova ciklusa.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P16;7;7;BIO-13-001;BIO-01;Povezuje usložnjavanje građe mekušaca s novim funkcijama.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P17;7;7;BIO-12-004;BIO-11;Prepoznaje beskralježnjaka sa zatvorenim krvotokom.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P18;7;7;BIO-24-002;BIO-19;Razlikuje skupine sisavaca prema razvoju posteljice.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P19;7;7;BIO-15-001;BIO-05;Prepoznaje predstavnika žarnjaka.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P20;8;8;BIO-12-005;BIO-16;Povezuje građu i životne uvjete životinje s preživljavanjem suše.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P21;8;8;BIO-12-004;BIO-11;Reda životinje prema složenosti dišnog sustava.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P22;8;8;BIO-40-008;BIO-15;Povezuje bolest s promjenom sastava krvne plazme.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P23;8;8;BIO-18-005;BIO-13;Djelomično. Povezuje Rh nekompatibilnost s hemolitičkom bolesti novorođenčeta.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P24;8;8;BIO-20-009;BIO-14;Povezuje hiperventilaciju s promjenama plinova u krvi.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P25;9;9;BIO-20-004;BIO-14;Reda sastavnice refleksnoga luka.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P26;9;9;BIO-27-002;BIO-17;Iz broja nukleotida određuje broj kodiranih aminokiselina.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P27;9;9;BIO-29-005;BIO-20;Prepoznaje kombinaciju homozigotnog i heterozigotnog lokusa.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P28;9;9;BIO-12-002;BIO-18;Određuje kromosomski sastav ljudske zigote.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P29;9;9;BIO-34-001;BIO-22;Reda pojavu članova roda Homo prema starosti.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P30;10;10;BIO-43-003;BIO-24;Određuje trofičku ulogu hobotnice u lancu.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P31;10;10;BIO-36-006;BIO-25;Prepoznaje ekološku sukcesiju kao promjenu zajednice.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P32;10;10;BIO-34-002;BIO-23;Reda biome prema geografskom položaju i okolišnim uvjetima.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P33;11;11;BIO-11-001;BIO-02;Povezuje stanične strukture s njihovim funkcijama.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P34;11;11;BIO-15-001;BIO-05;Povezuje protiste s pripadajućim svojstvima.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P35;12;12;BIO-15-001;BIO-05;Povezuje biljne vrste s pripadajućim sistematskim skupinama.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P36;12;12;BIO-15-001;BIO-05;Povezuje životinjske skupine s njihovim obilježjima.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P37;13;13;BIO-16-005;BIO-10;Povezuje nedostatak vitamina s poremećajem.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P38;13;13;BIO-32-002;BIO-22;Povezuje geološke epohe s pripadajućim događajima.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P39;14;14;BIO-14-001;BIO-01;Razlikuje ekološke pojmove prema njihovu obuhvatu.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno
+BIO-2010-II-K1-P40;14;14;BIO-34-002;BIO-23;Povezuje biotičke čimbenike s pripadajućim organizmima.;4c1a4ac288d68d18b78f428cc1fafa6290e8d1f73a3261d369098da984946de6;1;Potvrđeno

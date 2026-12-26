@@ -1,0 +1,45 @@
+A 2 0 161 12 Usporediti što govornika privlači pod vodom s naknadnim komentarom o mogućoj zaradi.
+A 2 35 196 12 Razlikovati što govornik smatra mogućnošću za sebe od razloga koje pripisuje drugim roniocima.
+A 2 65 226 12 Prepoznati prednost koju govornik povezuje s ronjenjem tijekom cijele godine, bez obzira na mjesto.
+A 2 95 256 12 Povezati opis promjene doživljaja pod vodom s učinkom koji govornica smatra privlačnim.
+A 2 126 287 12 Razlučiti što govornik cijeni gdje god roni od privlačnosti poznatih odredišta.
+A 4 0 32 13 Odvojiti odluku za razdoblje neposredno nakon srednje škole od plana koji govornica ostavlja za poslije.
+A 4 59 94 13 Razlikovati ono što djevojka zamjera Tomu od sugovornikovih pretpostavki i komentara njihovih prijatelja.
+A 4 128 162 12 Odrediti što je središnji predmet dogovora, a što se spominje kao način financiranja ili kasnije promocije.
+A 4 193 230 13 Razlikovati glavni prigovor restoranu od procjena jelovnika, hrane i posluge.
+A 4 264 294 13 Razlučiti kojim prijevoznim sredstvom govornik namjerava putovati unatoč problemima i popratnoj ponudi pomoći.
+A 4 321 361 13 Razlikovati što govornika privlači kao izazov od spomena međunarodnih studenata i slobodnog vremena.
+A 4 399 435 13 Razlikovati uzrok ranijeg polaska od vremenske prognoze i ukupne duljine puta.
+A 4 467 505 14 Iz usporedbe očekivane dobrodošlice i stvarnog susreta zaključiti kako govornica doživljava susjede.
+A 6 0 170 13 Razlikovati opis suradnje u skupini od samostalne učinkovitosti i osobne organiziranosti.
+A 6 41 211 13 Povezati sposobnost uočavanja pojedinosti s kandidatom i razlikovati je od sređivanja tuđih nalaza.
+A 6 53 223 13 Usporediti koliko dugo svaki kandidat radi u ustanovi i razlučiti čiji se početak rada podudara s njezinim osnutkom.
+A 6 69 239 13 Razlikovati poteškoće sa spavanjem od navike da se radi noću i spava malo.
+A 6 102 272 13 Usporediti dokaze o informatičkoj osposobljenosti s pretpostavkama o tome što kandidati rade za računalom.
+A 6 131 301 14 Iz procjene upravljanja vremenom, sagledavanja projekta i suradnje zaključiti tko bi vodio cijeli tim.
+A 8 0 171 13 Razlikovati osobni razlog putovanja od svrhe znanstvene ekspedicije koja je bila na istom brodu.
+A 8 42 213 13 Povezati tegobe tijekom plovidbe s njihovim uzrokom te razlikovati opis simptoma od govornikove naknadne odluke.
+A 8 63 234 14 Odvojiti ono što govornik priželjkuje da je doživio od njegova komentara o teškoj plovidbi i usporedbe sa svemirom.
+A 8 88 259 14 Iz opisa otoka i okolnosti u kojima su ljudi ondje preživljavali zaključiti kakav je dojam ostavio na govornika.
+A 8 105 276 13 Razlučiti osobinu koju govornik posebno cijeni od istraživačevih postignuća koja potom nabraja.
+A 8 141 312 13 Razlikovati govornikov neposredni plan od uvjetne zamisli o budućem posjetu i komentara o knjizi.
+B 2 0 71 5 Odrediti svrhu poruke prema tome što govornik navodi kao problem i zašto traži povratni poziv.
+B 2 16 87 5 Iz govornikova osvrta na prethodnu večer i pitanja sugovorniku razlučiti svrhu poruke.
+B 2 29 100 5 Razlikovati razlog uznemirenosti od onoga što govornik očekuje da sugovornik učini s informacijom.
+B 2 41 112 5 Odvojiti poruku o tome treba li sugovornik čekati od objašnjenja rasporeda i povratka kući.
+B 2 53 124 5 Odrediti kakav dolazak govornik traži i razlikovati molbu od objašnjenja kako se osjeća.
+B 4 0 38 7 ?Pratiti redoslijed izgovorenih slova pri rezervaciji. Lokalni ASR ne bilježi jednak slijed pri oba slušanja.
+B 4 73 117 7 Usporediti broj gostiju, prošlu narudžbu i količinu hrane koju sugovornici dogovore ovaj put.
+B 4 157 189 7 Razlikovati uzrok izostanka s jučerašnje zabave od današnjih tegoba i objašnjenja zašto nije nazvala.
+B 4 218 254 7 Razlikovati izričitu molbu za kupnju od sastojaka večere i hrane koja je preostala kod kuće.
+B 4 287 327 8 Iz radnog vremena, tečaja i reakcije gosta zaključiti gdje će on u danim okolnostima promijeniti novac.
+B 6 0 105 7 Razlikovati koliko je dugo učenik pohađao tečaj od razdoblja prije početka učenja i trajanja novog tečaja.
+B 6 18 123 7 Odvojiti teškoću koja se javila nakon useljenja od traženja smještaja i pitanja tko ga plaća.
+B 6 45 150 7 Razlikovati osobu od koje je potekla zamisao od onih koji ga sada podupiru ili su željeli drugi smjer.
+B 6 65 170 7 Razlikovati svrhu putovanja od dogovora s poslodavcem o slobodnim danima i naknadnom radu.
+B 6 79 184 7 Razlučiti odabrani prijevoz od prijevoza kojim je prije putovao i onoga koji smatra najudobnijim.
+B 8 0 108 7 Povezati svaki broj s odgovarajućim podatkom o muzejskoj zbirci i provjeriti što se u pitanju broji.
+B 8 19 127 7 Razlikovati nov sadržaj za djecu od onoga koji je već uobičajen ili posebno omiljen.
+B 8 38 146 7 Razlikovati ugostiteljsku ponudu od trgovine i prepoznati kada se opis odnosi na drugi restoran.
+B 8 63 171 7 Odvojiti parkiranje namijenjeno zaposlenicima od mogućnosti parkiranja za posjetitelje.
+B 8 81 189 7 Razlikovati što je uključeno u cijenu ulaznice od sadržaja za koje se plaća doplata.

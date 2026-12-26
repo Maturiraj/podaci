@@ -1,0 +1,46 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2026-I-1;6;6;MAT-B-09-001;MAT-B P01;Prepoznaje se koji zapis nije realan zbog uvjeta realnoga drugog korijena.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-2;6;6;MAT-B-09-001;MAT-B P01;Provjerava se decimalno zaokruživanje na različit broj decimalnih mjesta.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-3;6;6;MAT-B-09-005;MAT-B P04;Otvaraju se zagrade, poštuje slijed računskih operacija i reduciraju slični članovi.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-4;7;7;MAT-B-09-004;MAT-B P03;Korijen se pretvara u potenciju, a faktori iste baze u jednu potenciju.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-5;7;7;MAT-B-09-005;MAT-B P04;U brojniku i nazivniku prepoznaje se zajednički faktor dopušten za kraćenje.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-6;7;7;MAT-B-09-007;MAT-B P02;Broj predmeta i ukupna cijena daju linearni sustav za količine obiju vrsta pribora.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-7;7;7;MAT-B-09-007;MAT-B P02;Volumen voćnog sastojka ostaje isti pri promjeni ukupnog volumena i postotnog udjela.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-8;8;8;MAT-B-09-010;MAT-B P06;Par zadanih korijena povezuje se s koeficijentima odgovarajuće kvadratne jednadžbe.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-9;8;8;MAT-B-09-010;MAT-B P06;Parametar se određuje iz uvjeta da diskriminanta bude nula.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-10;8;8;MAT-B-09-011;MAT-B P10;Djelomično. Logaritamska jednakost prevodi se u eksponencijalnu i izdvaja se baza, bez modeliranja.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-11;8;8;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Za ponuđene linearne grafove provjerava se mogu li ući u treći kvadrant.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-12;9;9;MAT-B-10-005;MAT-B P17;Iz položaja poznatih članova u aritmetičkom nizu određuje se vrijednost srednjega člana.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-13;9;9;MAT-B-10-007;MAT-B N1;Uspoređuje se kako mjerilo sličnosti utječe na stranice i površine.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-14;9;9;MAT-B-10-008;MAT-B P13;Kut nad promjerom daje pravokutni jednakokračni trokut iz kojega se određuje površina.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-15;9;9;MAT-B-10-010;MAT-B P11;Od koordinata završne točke oduzimaju se komponente vektora radi pronalaženja početka.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-16;10;10;MAT-B-10-011;MAT-B P08;Poznata apscisa točke uvrštava se u jednadžbu pravca da bi se odredila ordinata.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-17;10;10;MAT-B-10-012;MAT-B P12;Visina paralelograma računa se iz kraće stranice i sinusa zadanoga kuta.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-18;10;10;MAT-B-10-014;MAT-B P14;Kvadratni osni presjek određuje promjer i visinu, potrebne za oplošje uspravnoga valjka.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-19;10;10;MAT-B-10-015;MAT-B P16;Provjerava se koja dopisana vrijednost daje traženi medijan uređenoga niza.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-20;11;11;MAT-B-10-016;MAT-B N3;Vjerojatnost se određuje iz omjera broja kuglica tražene boje i ukupnoga broja kuglica.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-21;12;12;MAT-B-09-001;MAT-B P01;Najmanji zajednički višekratnik određuje se prema najvećim eksponentima zajedničkih i preostalih prostih faktora.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-22;12;12;MAT-B-09-002;MAT-B P03;Kvocijent dviju potencija pretvara se u potencije iste baze i pojednostavnjuje.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-23;12;12;MAT-B-09-002|MAT-B-09-005;MAT-B P03|MAT-B P04;Potenciranje faktora unutar zagrade daje identitet u kojem se uspoređuje traženi koeficijent.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-24;12;12;MAT-B-09-007;MAT-B P02;Omjer sastojaka uz poznatu masu jednog sastojka daje masu drugoga proporcionalnošću.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-25;13;13;MAT-B-09-007;MAT-B P02;Linearna jednadžba s razlomcima rješava se uklanjanjem nazivnika i izdvajanjem nepoznanice.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-26;13;13;MAT-B-09-009;MAT-B P06;Zadana razlika i umnožak dvaju prirodnih brojeva daju kvadratnu jednadžbu uz provjeru prirodnosti.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-27;13;13;MAT-B-10-007;MAT-B N1;Slični pravokutni trokuti uz visinu na hipotenuzu daju geometrijsku sredinu odrezaka.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-28;13;13;MAT-B-10-008;MAT-B P13;Iz površine kružnog isječka i polumjera određuje se duljina pripadajućega luka.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-29;14;14;MAT-B-10-012;MAT-B P12;Prepolovljavanjem osnovice dobiva se pravokutni trokut, a njegov se krak određuje kosinusom kuta uz osnovicu.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-30;14;14;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Jednadžba se prevodi u točke za crtanje pravca kroz ishodište. Ključ je grafički.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;1;Potvrđeno
+MAT-B-2026-I-31;15;15;MAT-B-10-003|MAT-B-10-004;MAT-B P09|MAT-B P08|MAT-B P10;Na zajedničkome grafu parabole temelji se određivanje pravila pridruživanja i slike funkcije.;;;Skupina
+MAT-B-2026-I-31.1;15;15;MAT-B-10-003;MAT-B P09;S grafa se očitava tjeme i još jedan podatak koji određuje koeficijent kvadratne funkcije.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;2;Potvrđeno
+MAT-B-2026-I-31.2;15;15;MAT-B-10-003|MAT-B-10-004;MAT-B P09|MAT-B P08|MAT-B P10;Smjer otvaranja parabole i ordinata tjemena određuju skup vrijednosti funkcije.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;2;Potvrđeno
+MAT-B-2026-I-32;16;16;MAT-B-10-002;MAT-B P08;Zajednički tarifni model uporabljen je za račun iznosa prema potrošnji i obrnuto.;;;Skupina
+MAT-B-2026-I-32.1;16;16;MAT-B-10-002;MAT-B P08;Zadana se potrošnja razdvaja na uključeni dio i naplatni višak u linearnom modelu računa.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;2;Potvrđeno
+MAT-B-2026-I-32.2;16;16;MAT-B-10-002;MAT-B P08;Iz ukupnog računa izdvaja se cijena dodatne potrošnje i primjenjuje pravilo naplate započetih jedinica.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;2;Potvrđeno
+MAT-B-2026-I-33;16;16;MAT-B-10-012|MAT-B-10-014;MAT-B P12|MAT-B P14;Zajednički trokut služi za određivanje kuta i volumena piramide kojoj je baza.;;;Skupina
+MAT-B-2026-I-33.1;16;16;MAT-B-10-012;MAT-B P12;Formula površine iz dviju stranica daje sinus, a iz uvjeta šiljastoga kuta slijedi izbor kuta.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;2;Potvrđeno
+MAT-B-2026-I-33.2;16;16;MAT-B-10-014;MAT-B P14;Zadana površina trokutaste baze i visina služe za računanje volumena piramide.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;2;Potvrđeno
+MAT-B-2026-I-34;17;17;MAT-B-09-002|MAT-B-10-005;MAT-B P03|MAT-B P17;Zajednički znanstveno zapisani brojevi služe za račun razlike i trećega člana geometrijskog niza.;;;Skupina
+MAT-B-2026-I-34.1;17;17;MAT-B-09-002;MAT-B P03;Brojevi u znanstvenom zapisu svode se na istu potenciju desetice radi oduzimanja.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;2;Potvrđeno
+MAT-B-2026-I-34.2;17;17;MAT-B-10-005|MAT-B-09-002;MAT-B P17|MAT-B P03;Iz omjera dvaju danih članova određuje se kvocijent i primjenjuje na treći znanstveno zapisan član.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;2;Potvrđeno
+MAT-B-2026-I-35;18;18;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Zajednički dijagram služi za usporedbu udjela te računanje apsolutnog broja iz udjela.;;;Skupina
+MAT-B-2026-I-35.1;18;18;MAT-B-10-015;MAT-B P16;Na složenom stupčastom dijagramu uspoređuju se udjeli iste skupine među regijama.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;2;Potvrđeno
+MAT-B-2026-I-35.2;18;18;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Iz dijagrama se očitava potreban udio i pretvara u apsolutan broj osoba.;35fbe93a09224ab10b5ccb888e8d8f871aa87b97fc7227ef1669482bbc30bba3;2;Potvrđeno

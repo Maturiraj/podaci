@@ -1,0 +1,44 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2013-I-1;4;4;MAT-B-09-001|MAT-B-09-006;MAT-B P01;Cijeli brojevi broje se između zadane donje i gornje granice intervala.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-2;4;4;MAT-B-09-002;MAT-B P03;Potencije s različitim položajem minusa uspoređuju se nakon vrednovanja.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-3;4;4;MAT-B-10-011;MAT-B P08;Točka na apscisnoj osi ima ordinatu nula, što se provjerava u ponuđenim parovima.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-4;5;5;MAT-B-10-012|MAT-B-09-003;MAT-B P12|MAT-B P03;Djelomično. U pravokutnom trokutu iz hipotenuze i katete Pitagorinim se poučkom računa duljina druge katete.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-5;5;5;MAT-B-09-001;MAT-B P01;Trajanja odlaska i povratka izračunavaju se iz satnice, uz prijelaz preko ponoći na odlasku.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-6;5;5;MAT-B-09-002|MAT-B-09-007;MAT-B P03|MAT-B P02;Omjer masa računa se dijeljenjem mantisa i oduzimanjem eksponenata.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-7;5;5;MAT-B-09-007;MAT-B P02;Dvije linearne jednadžbe povezuju se radi određivanja tražene komponente rješenja.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-8;6;6;;;Površina strjelice na mreži rastavlja se na pravokutnik i trokut. Račun površine takvog lika nije zaseban ishod.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Povijesna iznimka
+MAT-B-2013-I-9;6;6;MAT-B-09-005|MAT-B-09-007;MAT-B P04|MAT-B P02;Formula se preuređuje tako da nepoznanica iz zagrade ostane izdvojena.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-10;7;7;MAT-B-10-001;MAT-B P08;Negativan nagib i odsječak razlikuju traženi pravac od ponuđenih grafova.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-11;8;8;MAT-B-09-007;MAT-B P02;Zadano rješenje uvrštava se u linearnu jednadžbu radi određivanja parametra.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-12;8;8;MAT-B-09-007;MAT-B P02;Omjer dvaju šiljastih kutova i njihov zbroj daju linearnu jednadžbu.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-13;8;8;MAT-B-09-007;MAT-B P02;Cijena se snižava dvama uzastopnim faktorima, pa se računa ukupna razlika.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-14;8;8;MAT-B-10-014;MAT-B P14;Obujam vode izračunava se kao obujam valjka polovine visine i preračunava u decilitre.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-15;9;9;MAT-B-10-008|MAT-B-09-007;MAT-B P13|MAT-B P02;Promjena radijusa kružne putanje jednoga kotača određuje promjenu prijeđenoga opsega.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-16;9;9;MAT-B-10-003;MAT-B P09;Iz smjera otvaranja i tjemena parabole određuje se vrsta i vrijednost ekstrema.;f8f67c86c32d7ed925d4da1c4b46c75ce4fb0082ae965139a5f683070ff28f49;1;Potvrđeno
+MAT-B-2013-I-17;10;10;MAT-B-09-002|MAT-B-09-001;MAT-B P03|MAT-B P01;Negativni eksponent pretvara se u recipročnu vrijednost prije ostalih računskih operacija.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-18;10;10;MAT-B-09-005;MAT-B P04;Kvadrat se razvija po formuli za binom i reduciraju se odgovarajući članovi.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-19;10;10;MAT-B-09-005;MAT-B P04;Brojnik i nazivnik algebarskog razlomka faktoriziraju se radi uklanjanja zajedničkog faktora.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-20;11;11;MAT-B-10-003;MAT-B P09;Tjeme i simetrija daju karakteristične točke parabole za skicu. Ključ je grafički.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-21;11;11;MAT-B-09-007;MAT-B P02;Udio vode u masi tijela i omjer bjelančevina prema vodi povezuju se u računu mase.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-22;12;12;MAT-B-09-007;MAT-B P02;Zadani odnos mjernih jedinica primjenjuje se za popunjavanje tablice.;;;Skupina
+MAT-B-2013-I-22.1;12;12;MAT-B-09-007;MAT-B P02;Vrijednosti u prvom retku tablice koriste se za pretvorbu između inča i milimetara.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-22.2;12;12;MAT-B-09-007;MAT-B P02;Vrijednosti iz drugog retka popunjavaju se obrnutom pretvorbom istih jedinica.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-23;12;12;MAT-B-10-010|MAT-B-10-011;MAT-B P11|MAT-B P08;Iz istih se točaka određuju duljina spojnice i jednadžba pravca.;;;Skupina
+MAT-B-2013-I-23.1;12;12;MAT-B-10-010;MAT-B P11;Djelomično. Udaljenost se određuje kao duljina koordinatne spojnice dviju točaka.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-23.2;12;12;MAT-B-10-011;MAT-B P08;Nagib i odsječak računaju se iz koordinata točaka kroz koje prolazi pravac.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-24;13;13;MAT-B-09-007;MAT-B P02;Udio vilica s greškom primjenjuje se izravno i obrnutim računom ciljane količine.;;;Skupina
+MAT-B-2013-I-24.1;13;13;MAT-B-09-007;MAT-B P02;Zadani udio neispravnih vilica skalira se na veći broj proizvedenih komada.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-24.2;13;13;MAT-B-09-007;MAT-B P02;Zadani broj ispravnih vilica dijeli se modeliranim udjelom ispravnih i uzima najmanja cijela količina.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-25;13;13;MAT-B-09-007|MAT-B-09-009;MAT-B P02|MAT-B P06;Linearna i kvadratna jednadžba rješavaju se neovisno.;;;Skupina
+MAT-B-2013-I-25.1;13;13;MAT-B-09-007;MAT-B P02;Linearna se jednadžba sređuje uklanjanjem nazivnika i izdvajanjem nepoznanice.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-25.2;13;13;MAT-B-09-009;MAT-B P06;Koeficijenti kvadratne jednadžbe određuju njezina dva rješenja.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-26;14;14;MAT-B-09-008|MAT-B-09-011|MAT-B-09-002;MAT-B P05|MAT-B P10|MAT-B P03;Zasebno se rješava linearna nejednadžba i uspoređuju eksponenti potencija.;;;Skupina
+MAT-B-2013-I-26.1;14;14;MAT-B-09-008;MAT-B P05;Nakon otvaranja zagrada dobiva se ekvivalentna linearna nejednadžba.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-26.2;14;14;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Sve se potencije zapisuju s bazom deset i izjednačavaju se eksponenti, bez modeliranja.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-27;15;15;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Raspodjela rezultata daje broj pristupnika, granicu prolaza i granicu odlične ocjene.;;;Skupina
+MAT-B-2013-I-27.1;15;15;MAT-B-10-015;MAT-B P16;Frekvencije različitih bodovnih rezultata zbrajaju se u broj pristupnika.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-27.2;15;15;MAT-B-10-015;MAT-B P16;Prag prolaza određuje se kumulativnim zbrajanjem učenika od najnižih rezultata.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-27.3;15;15;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Postotak daje broj odlično ocijenjenih, a poredani rezultati određuju najniži broj bodova među njima.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-28;16;16;MAT-B-09-007;MAT-B P02;Odnosi među kolekcijama i kapacitet stranica određuju broj maraka i broj stranica albuma.;;;Skupina
+MAT-B-2013-I-28.1;16;16;MAT-B-09-007;MAT-B P02;Zajednički broj maraka i višekratnici triju pojedinačnih zbirki daju linearnu jednadžbu.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno
+MAT-B-2013-I-28.2;16;16;MAT-B-09-007;MAT-B P02;Parovi stranica s različitim kapacitetom obuhvaćaju sve marke i zadani broj slobodnih mjesta.;52cf2dc96189a0dfe81d3cdc5083c398fa1fd7f96e3b011cfb18af7c34c3ea21;1;Potvrđeno

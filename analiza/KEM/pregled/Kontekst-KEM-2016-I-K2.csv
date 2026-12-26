@@ -1,0 +1,45 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2016-I-K2-P1.1;4;4;KEM-13-015;KEM-31;Imenuje ester prema nomenklaturi.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;2;Potvrđeno
+KEM-2016-I-K2-P1.2;4;4;KEM-13-012;KEM-16;Piše formulu soli iz naziva.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;2;Potvrđeno
+KEM-2016-I-K2-P2.1;5;5;KEM-11-004;KEM-06;Određuje molekulsku formulu arena iz produkata izgaranja, pri čemu zadana masa uzorka ne odgovara masama produkata.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;2;Potvrđeno
+KEM-2016-I-K2-P2.2;5;5;KEM-11-003;KEM-06;Računa maseni udio kisika u spoju.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;2;Potvrđeno
+KEM-2016-I-K2-P3.1;6;6;KEM-16-008;KEM-15;Piše jednadžbu otapanja metalnoga oksida u kiselini.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;2;Potvrđeno
+KEM-2016-I-K2-P3.2;6;6;KEM-16-009;KEM-07;Djelomično. Određuje vrstu reakcije spajanja dvaju elemenata.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;2;Potvrđeno
+KEM-2016-I-K2-P3.3;6;6;KEM-16-002;KEM-07;Računa volumen nastaloga plina pri normalnim uvjetima.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;2;Potvrđeno
+KEM-2016-I-K2-P3.4;6;6;KEM-11-005;KEM-06;Određuje metal iz molarne mase njegove soli.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;2;Potvrđeno
+KEM-2016-I-K2-P4.1;7;7;KEM-13-014;KEM-29;Crta geometrijski izomer alkena prema nazivu.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;3;Potvrđeno
+KEM-2016-I-K2-P4.2;7;7;KEM-17-002;KEM-28;Određuje produkt dvostruke adicije na alkin.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;3;Potvrđeno
+KEM-2016-I-K2-P5.1;8;8;KEM-16-008;KEM-15;Piše jednadžbu reakcije karbonata s octenom kiselinom.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;3;Potvrđeno
+KEM-2016-I-K2-P5.2;8;8;KEM-16-002;KEM-07;Računa masu oksida iz mase čistoga karbonata.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;3;Potvrđeno
+KEM-2016-I-K2-P5.3;8;8;KEM-16-003;KEM-10;Iz čestičnoga crteža određuje mjerodavni reaktant.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;3;Potvrđeno
+KEM-2016-I-K2-P6.1;9;9;KEM-16-008;KEM-12;Piše jednadžbu razgradnje vodikova peroksida.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;3;Potvrđeno
+KEM-2016-I-K2-P6.2;9;9;KEM-19-004;KEM-43;Računa reakcijsku entalpiju Hessovim zakonom.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;3;Potvrđeno
+KEM-2016-I-K2-P7.1;10;10;KEM-16-002;KEM-07;Računa masu kisika za izgaranje zadanoga broja molekula.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;4;Potvrđeno
+KEM-2016-I-K2-P7.2;10;10;KEM-17-010;KEM-42;Procjenjuje utjecaj parcijalnoga tlaka reaktanta na brzinu.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;4;Potvrđeno
+KEM-2016-I-K2-P8.1;11;11;KEM-16-008;KEM-13;Iz slike aparature piše jednadžbu dobivanja vodika.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;4;Potvrđeno
+KEM-2016-I-K2-P8.2;11;11;KEM-16-002|KEM-11-006;KEM-08;Računa volumen vodika iz mase metala pomoću plinske jednadžbe.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;4;Potvrđeno
+KEM-2016-I-K2-P8.3;11;11;KEM-16-008;KEM-15;Piše jednadžbu djelovanja kiseline na vapnenac.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;4;Potvrđeno
+KEM-2016-I-K2-P9.1;12;12;KEM-17-003;KEM-28;Piše jednadžbu bromiranja benzena uz katalizator.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;4;Potvrđeno
+KEM-2016-I-K2-P9.2;12;12;KEM-17-003;KEM-27;Navodi produkte potpunoga izgaranja arena.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;4;Potvrđeno
+KEM-2016-I-K2-P10.1;12;12;KEM-17-003;KEM-31;Piše jednadžbu neutralizacije karboksilne kiseline.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;5;Potvrđeno
+KEM-2016-I-K2-P10.2;12;12;KEM-13-003;KEM-21;Piše ravnotežnu reakciju u puferskoj otopini.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;5;Potvrđeno
+KEM-2016-I-K2-P11.1;13;13;KEM-17-003;KEM-34;Piše jednadžbu reakcije sapuna s jakom kiselinom.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;5;Potvrđeno
+KEM-2016-I-K2-P11.2;13;13;KEM-11-005;KEM-06;Računa množinu masne kiseline iz mase.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;5;Potvrđeno
+KEM-2016-I-K2-P11.3;13;13;KEM-12-010;KEM-19;Računa pH iz koncentracije oksonijevih iona.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;5;Potvrđeno
+KEM-2016-I-K2-P12.1;14;14;KEM-13-011;KEM-42;Očitava koncentraciju reaktanta s dijagrama.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;5;Potvrđeno
+KEM-2016-I-K2-P12.2;14;14;KEM-17-008;KEM-42;Piše izraz za prosječnu brzinu reakcije.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;5;Potvrđeno
+KEM-2016-I-K2-P12.3;14;14;KEM-17-011;KEM-42;Procjenjuje utjecaj katalizatora na konačne koncentracije.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;5;Potvrđeno
+KEM-2016-I-K2-P13.1;15;15;KEM-19-004;KEM-43;Računa toplinu otapanja soli, ali istaknuti rezultat u ključu ne slaže se s njegovim vlastitim izračunom ni s rješenjem u drugom ključu.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;6;Otvoreno
+KEM-2016-I-K2-P13.2;15;15;KEM-19-006;KEM-44;Crta entalpijski dijagram otapanja soli.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;6;Potvrđeno
+KEM-2016-I-K2-P14.1;16;16;KEM-20-001;KEM-25;Shematski prikazuje galvanski članak.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;6;Potvrđeno
+KEM-2016-I-K2-P14.2;16;16;KEM-20-003;KEM-25;Računa razliku standardnih potencijala polučlanaka.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;6;Potvrđeno
+KEM-2016-I-K2-P15.1;17;17;KEM-20-007;KEM-26;Računa naboj iz volumena plina nastaloga elektrolizom.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;6;Potvrđeno
+KEM-2016-I-K2-P15.2;17;17;KEM-13-001;KEM-19;Iz boje indikatora određuje područje pH.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;6;Potvrđeno
+KEM-2016-I-K2-P16.1;18;18;KEM-11-007;KEM-09;Računa množinsku koncentraciju iz masenoga udjela i gustoće.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;7;Potvrđeno
+KEM-2016-I-K2-P16.2;18;18;KEM-11-008;KEM-07;Računa koncentraciju nakon razrjeđivanja.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;7;Potvrđeno
+KEM-2016-I-K2-P17.1;19;19;KEM-11-009;KEM-09;Računa najveću masu soli topljivu u zadanoj masi vode.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;7;Potvrđeno
+KEM-2016-I-K2-P17.2;19;19;KEM-11-011;KEM-09;Određuje zasićenost otopine prema sastavu.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;7;Potvrđeno
+KEM-2016-I-K2-P18.1;20;20;KEM-16-008;KEM-20;Piše jednadžbu reakcije pri titraciji.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;7;Potvrđeno
+KEM-2016-I-K2-P18.2;20;20;KEM-13-001;KEM-19;Navodi promjenu boje indikatora pri titraciji.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;7;Potvrđeno
+KEM-2016-I-K2-P18.3;21;21;KEM-18-006;KEM-20;Djelomično. Računa koncentraciju titrirane slabe kiseline iz triju mjerenja.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;7;Potvrđeno
+KEM-2016-I-K2-P18.4;21;21;KEM-12-010;KEM-19;Računa pH lužine iz koncentracije.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;7;Potvrđeno

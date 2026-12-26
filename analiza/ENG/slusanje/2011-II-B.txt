@@ -1,0 +1,20 @@
+B 0 92 147 5 Prepoznati što govornik poručuje o zabavi iz opisa vlastitog iskustva i vremena kada je otišao.
+B 0 102 157 5 Razlikovati početnu zahvalu za ponudu od toga što govornik kaže da sugovornik treba učiniti.
+B 0 111 166 5 Povezati opis jutarnjega vremena sa savjetom koji govornik daje prije izlaska.
+B 0 121 176 8 Iz kombinacije simptoma i odluke da ostane kod kuće zaključiti što govornik poručuje.
+B 0 134 189 5 Prepoznati glavnu svrhu poruke po načinu na koji govornik reagira na pomoć prije provjere znanja.
+B 0 262 291 7 Provjeriti redoslijed izgovorenih slova prezimena jer su ponuđeni zapisi zvučno slični.
+B 0 317 347 8 Povezati trajanje kupnje s dogovorenim načinom ostvarivanja popusta i odvojiti konačni trošak od početnog izračuna.
+B 0 376 404 8 Razlikovati mjesto kamo sugovornica stvarno odlazi od prvotnog odredišta i dogovora za budući izlazak.
+B 0 429 458 7 Pratiti tko komu daje svaki predmet. Razlikovati što Diane posuđuje od onoga što joj Archie dopušta zadržati.
+B 0 486 515 8 Iz sutrašnje prognoze zaključiti što valja ponijeti te razlikovati pripremu za moguću promjenu od savjeta o odjeći.
+B 0 605 704 7 Odvojiti što je potaknulo odluku o skoku od ranijeg dojma o sportu i razgovora s dečkom.
+B 0 623 722 7 Usporediti što Megan kaže o vlastitu osjećaju s ponašanjem koje je pokušala pokazati i reakcijama drugih sudionika.
+B 0 640 739 7 Provjeriti u kojoj je mjernoj jedinici pitanje i razlikovati dva iznosa za opis iste visine.
+B 0 657 756 8 Odvojiti koliko aktivnost izgleda opasno od zaključka koji Megan temelji na učestalosti nezgoda i zaštitnoj opremi.
+B 0 679 778 8 Razlikovati koliko je skokova dosad završila od broja skoka koji opisuje kao sljedeći.
+B 0 862 958 8 Iz preporuke da se računalo rezervira unaprijed i razloga za to zaključiti kakva je potražnja.
+B 0 880 976 7 Razlikovati uvjet za pristup studiju od preporuke o nalazima i uvjeta za besplatnu uslugu.
+B 0 898 994 7 Odvojiti što je uključeno u pojedine razine članstva od mogućnosti pojedinačnog plaćanja.
+B 0 917 1013 7 Pratiti koji uvjet vrijedi za polaznike i razlikovati ga od iskustva i opisa plesova.
+B 0 938 1034 8 Iz onoga što posjetitelji mogu vidjeti kroz staklo zaključiti čemu je kafić neposredno blizu.

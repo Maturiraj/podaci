@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2012-I-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na riječ sa suglasnikom c.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-2;4;4;LAT-B-33-005;LATB-04;Preoblikuje zamjenicu u množinu.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-3;4;4;LAT-B-33-003;LATB-04;Pretvara rimsku znamenku u arapski broj.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-4;4;4;LAT-B-33-005;LATB-02;Preoblikuje imenicu četvrte deklinacije u genitiv.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-5;5;5;LAT-B-33-005;LATB-07;Preoblikuje aktivni perfekt u pasivni.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;1;Potvrđeno
+LAT-B-2012-I-7;6;6;LAT-B-33-005;LATB-03;Tvori prilog od pridjeva.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;1;Potvrđeno
+LAT-B-2012-I-8;6;6;LAT-B-33-005;LATB-05;Mijenja broj glagolskoga oblika.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;1;Potvrđeno
+LAT-B-2012-I-9;7;7;LAT-B-33-006;LATB-10;Upisuje imenicu u padežu koji traži prijedlog.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;2;Potvrđeno
+LAT-B-2012-I-10;7;7;LAT-B-33-006;LATB-04;Upisuje oblik pokazne zamjenice usklađen s imenicom.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;2;Potvrđeno
+LAT-B-2012-I-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik glagola.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;3;Potvrđeno
+LAT-B-2012-I-12;8;8;LAT-B-33-008;LATB-01;Navodi značenje pridjeva.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;3;Potvrđeno
+LAT-B-2012-I-13;8;8;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje imenice iz rečenice.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;3;Potvrđeno
+LAT-B-2012-I-14;8;8;LAT-B-33-008;LATB-01;Navodi antonim zadane riječi.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;3;Potvrđeno
+LAT-B-2012-I-15;9;9;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;4;Potvrđeno
+LAT-B-2012-I-16;10;10;LAT-B-35-008;LATB-14;Prepoznaje izreku koja opisuje rimsku politiku.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-17;10;10;LAT-B-35-008;LATB-14;Razrješava kraticu osobnoga imena.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-18;10;10;LAT-B-35-005;LATB-15;Navodi antičko ime hrvatskoga grada.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-19;10;10;LAT-B-35-005;LATB-15;Razlikuje ilirska plemena od neilirskoga naroda.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-20;11;11;LAT-B-35-001;LATB-16;Prepoznaje božanstvo s istim imenom u grčkoj mitologiji.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-21;12;14;LAT-B-34-004;LATB-13;Odgovara na latinskom što je osnivač utemeljio.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;5;Potvrđeno
+LAT-B-2012-I-22;12;14;LAT-B-34-002;LATB-04;Određuje na koga se odnosi pokazna zamjenica.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;5;Potvrđeno
+LAT-B-2012-I-23;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice čemu je junak bio privržen.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;5;Potvrđeno
+LAT-B-2012-I-24;12;15;LAT-B-34-004;LATB-13;Utvrđuje iz dijela rečenice kakav se grad zamišljao.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;6;Potvrđeno
+LAT-B-2012-I-25;12;15;LAT-B-34-004;LATB-13;Odgovara na latinskom kako su se zvali blizanci.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;6;Potvrđeno
+LAT-B-2012-I-26;12;15;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice tko je odlučivao o vladaru.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;6;Potvrđeno
+LAT-B-2012-I-27;12;16;LAT-B-34-002;LATB-04;Određuje na koga se odnosi pokazna zamjenica.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-28;12;16;LAT-B-34-005;LATB-06;Prevodi perfektni glagolski oblik.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-29;12;17;LAT-B-34-002;LATB-03;Određuje na koju se imenicu odnosi pridjev.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;7;Potvrđeno
+LAT-B-2012-I-30;12;17;LAT-B-34-004;LATB-13;Odgovara na latinskom tko je bio pun nade.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;7;Potvrđeno
+LAT-B-2012-I-31;12;17;LAT-B-34-004;LATB-13;Zaključuje iz rečenice kakve su bile ptice.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;7;Potvrđeno
+LAT-B-2012-I-32;12;18;LAT-B-34-005;LATB-13;Odabire prijevod dijela rečenice o obrani grada.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-33;12;18;LAT-B-34-005;LATB-07;Prevodi pasivni perfektni oblik.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-34;12;19;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže redni pridjev.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;8;Potvrđeno
+LAT-B-2012-I-35;12;19;LAT-B-34-004;LATB-13;Odgovara na latinskom što je posvećeno krvlju.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;8;Potvrđeno
+LAT-B-2012-I-36;12;19;LAT-B-33-005;LATB-02;Mijenja broj sintagme s pridjevom i imenicom.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;8;Potvrđeno
+LAT-B-2012-I-37;12;19;LAT-B-33-005;LATB-04;Preoblikuje pokaznu zamjenicu u genitiv.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;8;Potvrđeno
+LAT-B-2012-I-38;12;20;LAT-B-33-005;LATB-04;Pretvara broj iz teksta u rimske znamenke.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;9;Potvrđeno
+LAT-B-2012-I-39;12;20;LAT-B-33-005;LATB-06;Preoblikuje imperfekt pomoćnoga glagola u pluskvamperfekt.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;9;Potvrđeno
+LAT-B-2012-I-40;12;20;LAT-B-33-005;LATB-07;Preoblikuje aktivni glagolski oblik u pasivni.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;9;Potvrđeno
+LAT-B-2012-I-41;20;20;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik glagola.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;9;Potvrđeno
+LAT-B-2012-I-42;12;20;LAT-B-33-008;LATB-01;Navodi sinonim imenice iz rečenice.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;9;Potvrđeno
+LAT-B-2012-I-43;21;21;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;10;Potvrđeno
+LAT-B-2012-I-44;21;21;LAT-B-35-001;LATB-16;Imenuje rijeku iz legende o blizancima.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;10;Potvrđeno
+LAT-B-2012-I-45;21;21;LAT-B-35-004;LATB-15;Djelomično. Katalog ne traži izričito topografiju Rima, a zadatak smješta trg među brežuljke.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;10;Potvrđeno
+LAT-B-2012-I-46;21;21;LAT-B-35-001;LATB-16;Povezuje majku blizanaca s božicom kojoj je služila.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;10;Potvrđeno
+LAT-B-2012-I-47;21;21;LAT-B-35-001;LATB-16;Imenuje oca boga rata.;8df4703db4b7386f191e94e769a5d9dab5d32b95d2668a00fa3018094e48f0af;10;Potvrđeno
+LAT-B-2012-I-48;22;22;LAT-B-35-001;LATB-15;Imenuje posljednjega kralja prema predaji.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-49;22;22;LAT-B-35-003;LATB-16;Opisuje način rimskoga gatanja.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno
+LAT-B-2012-I-50;22;22;LAT-B-35-001;LATB-16;Prepoznaje životinju iz legende o blizancima.;eb9d1f3efa39c8f3136d49b90a9b18e0c15079feb0adf8b69a3e408d6cad09eb;1;Potvrđeno

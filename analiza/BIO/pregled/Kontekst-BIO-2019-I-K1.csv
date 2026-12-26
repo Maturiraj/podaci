@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2019-I-K1-P1;4;4;BIO-11-003;BIO-04;Razvrstava organizam prema obilježjima prokariotske stanice.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P2;4;4;BIO-11-006;BIO-04;Razlikuje viruse od živih organizama po ovisnosti o stanici domaćina.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P3;4;4;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Povezuje vosak na mediteranskom listu s ograničenjem gubitka vode.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P4;4;4;BIO-11-002;BIO-02|BIO-03;Prepoznaje kemijsku skupinu sastavnica mišićnih vlakana.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P5;5;5;BIO-20-001;BIO-14;Povezuje koheziju i adheziju vode s prijenosom kroz biljku.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P6;5;5;BIO-20-007;BIO-22|BIO-23;Uspoređuje duljinu dijela nefrona u odnosu na očuvanje vode u pustinjskom staništu.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P7;6;6;BIO-29-005;BIO-20;Određuje raznolikost gameta iz heterozigotnih lokusa koji se razdvajaju neovisno.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P8;6;6;BIO-24-005;BIO-19;Između mahovina i sjemenjača prepoznaje zajedničku organizaciju životnog ciklusa.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P9;6;6;BIO-24-006;BIO-18;Prepoznaje produkt mejoze u životnom ciklusu bora.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P10;7;7;BIO-12-002;BIO-18;U označenoj fazi prikaza mejoze čimpanze razlikuje broj kromosoma i molekula DNA.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P11;8;8;BIO-15-001;BIO-05;Razvrstava prikazane biljke prema obilježjima prikazanih predstavnika.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P12;8;8;BIO-32-005;BIO-22;Razlike među kljunovima zeba objašnjava selekcijom u različitim uvjetima prehrane.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P13;8;8;BIO-32-003;BIO-22;Razmnožavanje kljunaša tumači kao obilježje evolucijske povijesti sisavaca.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P14;9;9;BIO-32-004;BIO-22;Uspoređuje varijabilnost prije i poslije katastrofe u prikazu populacije.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P15;9;9;BIO-40-007;BIO-10;Uspoređuje molekule kao spremnike energije iskoristive u metabolizmu.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P16;10;10;BIO-38-004;BIO-03;Difuziju i osmozu uspoređuje prema gradijentu i izostanku utroška stanične energije.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P17;10;10;BIO-40-005;BIO-10;Povezuje anaerobnu razgradnju glukoze u kvascu s proizvodima vrenja.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P18;10;10;BIO-35-002;BIO-23;Jednadžbu metanogene reakcije povezuje s anaerobnim uvjetima staništa.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;1;Potvrđeno
+BIO-2019-I-K1-P19;10;10;BIO-16-004;BIO-23;Reakciju organizma na vrućinu uspoređuje s gubitkom vode bez nadoknade.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P20;11;11;BIO-41-004;BIO-10;Ulogu simbiotske gljive povezuje s prehranom sjemenke orhideje bez zaliha.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P21;11;11;BIO-15-004;BIO-12|BIO-15;Pufer u krvnoj plazmi povezuje s održavanjem stalne pH-vrijednosti.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P22;11;11;BIO-20-001;BIO-14;Učinak soka gušterače na pH probavila povezuje s djelovanjem probavnih enzima.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P23;12;12;BIO-20-001;BIO-14;Očitava razliku parcijalnih tlakova kisika koja omogućuje izmjenu kroz površinu alveola.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P24;12;12;BIO-20-004;BIO-14;Smanjenje tiroksina tumači kroz negativnu povratnu spregu.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P25;12;12;BIO-20-004;BIO-14;Prepoznaje par hormona koji djeluju suprotno na isti regulirani parametar.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P26;13;13;BIO-40-008;BIO-15;Hormonsko djelovanje povezuje s mobilizacijom energije iz organskih molekula.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P27;13;13;BIO-18-005;BIO-13;Iz odnosa krvnih grupa davatelja i primatelja prepoznaje transfuzijsku reakciju.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P28;13;13;BIO-18-001;BIO-13;Učinak pušenja na prijenos kisika povezuje s opskrbom stanica.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P29;14;14;BIO-17-008;BIO-13;Iz vremenskih promjena dviju populacija zaključuje o njihovu međudjelovanju.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P30;15;15;BIO-43-003;BIO-24;Iz strelica hranidbene mreže čita odnose i razine njezinih članova.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P31;16;16;BIO-22-002;BIO-25;Promjenu riječnog staništa nakon izgradnje brane povezuje s promjenom bioraznolikosti.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P32;16;16;BIO-43-003;BIO-24;Uspoređuje očekivanu biomasu populacija u arktičkom hranidbenom lancu.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P33;16;16;BIO-34-003;BIO-23;Povezuje ograničen areal spiljskih endema s rasponom podnošljivih temperatura.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P34;17;17;BIO-34-003;BIO-23;Iz krivulja brojnosti dviju riba uspoređuje temperaturni optimum i toleranciju.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P35;18;18;BIO-20-007;BIO-22|BIO-23;Veličinu uške lisice povezuje s izmjenom topline u dvama staništima.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P36;18;18;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Morfološke značajke planktona povezuje s gibanjem i zadržavanjem u vodi.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P37;18;18;BIO-40-004;BIO-15;Hibernaciju povezuje s usporavanjem metabolizma pri padu tjelesne temperature.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P38;19;19;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Građu listova na presjecima povezuje s različitom osunčanošću staništa.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P39;19;19;BIO-34-003;BIO-23;Zakiseljavanje tla tresetom povezuje s ekološkom valencijom prema pH.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K1-P40;19;19;BIO-28-005;BIO-18;Uzgoj bora iz somatskih stanica povezuje s regeneracijom biljnog tkiva.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno

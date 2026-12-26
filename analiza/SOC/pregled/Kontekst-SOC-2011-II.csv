@@ -1,0 +1,42 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2011-II-P1;4;4;SOC-10-008;S14;Perspektiva se prepoznaje prema tumačenju obrazovanja kao sredstva održavanja nejednakosti.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P2;4;4;SOC-11-012;S24;Razvrstavaju se sastavnice institucionalne strukture društva.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P3;4;4;SOC-09-013;S08;Uzrok anomičnoga samoubojstva prepoznaje se prema slabljenju regulacije ponašanja.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P4;4;4;SOC-11-012;S24;Djelomično. Prepoznaje se primjer izvan tipičnoga formalnog birokratskog ustroja.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P5;5;5;SOC-10-001;S09;Opis standardizirane proizvodnje kulturnih sadržaja povezuje se s vrstom kulture prema frankfurtskoj školi.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P6;5;5;SOC-11-013;S24;Uloga se određuje prema očekivanim ponašanjima koja prate društveni položaj.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P7;5;5;SOC-11-003;S20;Djelomično. Stil vođenja razvrstava se prema tome koliko članovi sudjeluju u odlučivanju.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P8;5;5;SOC-10-001;S09;Simboli se razlikuju od drugih kulturnih sastavnica prema načinu nastanka značenja.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P9;5;5;SOC-11-008;S23;Prepoznaje se proces kojim norme postaju dijelom pojedinčeva načina djelovanja.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P10;6;6;SOC-09-013;S07;Djelomično. Izdvaja se posebna definicija kapitala u Marxovu opusu.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P11;6;6;SOC-09-013;S08;Weberov se pojam legitimnosti povezuje s odgovarajućim oblikom društvene moći.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P12;6;6;SOC-11-015;S25;Politička se institucija prepoznaje prema legitimnoj vlasti na određenom teritoriju.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P13;6;6;SOC-09-008;S05;Djelomično. Traži se naziv podjele rada prema gospodarskim granama, bez usporedbe povijesnih tipova.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P14;6;6;;;Traži se naziv političke ideologije prema odnosu prema naciji, bez analize identiteta kao društvenog odnosa.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Povijesna iznimka
+SOC-2011-II-P15;7;7;SOC-09-013;S08;Dva se pojma pripisuju odgovarajućem klasičnom autoru.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P16;7;7;SOC-09-012;S08;Dva se autora razvrstavaju u funkcionalističku perspektivu.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;1;Potvrđeno
+SOC-2011-II-P17;7;7;SOC-09-003;S03;Prepoznaju se metode prikladne za kvantitativno istraživanje.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P18;7;7;SOC-11-023;S26;Mehanizmi kulturne promjene razlučuju se od pojmova koji opisuju druge kulturne odnose.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P19;8;8;SOC-10-005;S12;Prepoznaju se dva funkcionalistička objašnjenja uloge devijantnosti u društvu.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P20;8;8;SOC-10-008;S14;Iz primjera se izdvajaju dvije implicitne prakse koje prema konfliktnoj perspektivi obnavljaju hijerarhiju.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P21;8;8;SOC-10-017;S17;Razlikuju se primarne i ostale funkcije obitelji u funkcionalističkoj perspektivi.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P22;8;8;SOC-10-008;S14;Weberovi kriteriji društvenoga položaja razlikuju se prema vrsti resursa i prestiža.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P23;8;8;SOC-11-015;S25;Djelomično. Određuju se institucionalne značajke demokracije, bez usporedbe temeljnih institucija.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P24;9;9;SOC-11-015;S25;Djelomično. Iz primjera se izdvajaju organizacije koje djeluju u području civilnoga društva.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P25;10;10;SOC-09-013|SOC-09-006;S08|S05;Autori se povezuju s tumačenjima prijelaza u moderno društvo.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P26;10;10;SOC-09-008;S05;Povijesni se tipovi društva povezuju s njihovim karakterističnim načinom života.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P27;11;11;SOC-11-010;S23;Čimbenicima socijalizacije pridružuju se njihove uloge u životu pojedinca.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P28;11;11;SOC-10-009;S14;Sustavi stratifikacije razlikuju se prema dodjeli položaja i mogućnostima napredovanja.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P29;12;12;;;Traži se povezivanje političkih ideologija i njihovih posebnih programa bez primjene sociološke perspektive.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Povijesna iznimka
+SOC-2011-II-P30;13;14;SOC-10-003;S10;Skupina se klasificira prema suprotstavljanju kulturnim pravilima šire zajednice.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P31;13;14;SOC-10-007;S13;U tekstu se identificira pojam koji označava nemogućnost pristupa društvenim resursima.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P32;13;14;SOC-11-015;S25;Djelomično. Oblik političkoga poretka određuje se prema opsegu državnog nadzora.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P33;13;14;SOC-10-001;S09;Djelomično. Izdvaja se poseban pojam frankfurtske škole prema organiziranoj proizvodnji kulturnih dobara.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P34;13;15;SOC-10-004;S11;Ponašanje navijača razvrstava se prema odstupanju od prihvaćenih društvenih pravila.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;2;Potvrđeno
+SOC-2011-II-P35;13;16;SOC-11-007;S22;Pokret se prepoznaje prema području javnoga zalaganja.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;3;Potvrđeno
+SOC-2011-II-P36;13;16;SOC-11-004;S21;Vrsta grupe prepoznaje se prema svrsi povezivanja članova i ulozi kluba kao mogućeg izvora uzora.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;3;Potvrđeno
+SOC-2011-II-P37;13;16;SOC-11-022;S26;Organizacije se prepoznaju prema gospodarskom djelovanju u više država.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;3;Potvrđeno
+SOC-2011-II-P38;13;16;SOC-09-010;S09;Djelomično. Imenuje se prosuđivanje tuđe kulture prema vlastitim standardima, bez usporedbe konkretnih norma.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;3;Potvrđeno
+SOC-2011-II-P39;13;17;SOC-10-007;S13;Treba definirati isključenost prema pristupu resursima i iz teksta izdvojiti kriterije isključivanja.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;3;Potvrđeno
+SOC-2011-II-P40;13;17;SOC-10-003|SOC-11-007;S09|S22;Objašnjava se nastanak skupine, odnos prema dominantnoj kulturi i sličnost s drugim skupinama iz teksta.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;3;Potvrđeno
+SOC-2011-II-P41;13;18;SOC-11-023|SOC-11-024;S26|S27;Analizira se utjecaj televizije na financiranje i javnu vidljivost sportova te na ponašanje klubova.;d7c439fc54027e6490621f4f625a11b7d2118039324fbcc14354539bcc597c0f;3;Potvrđeno

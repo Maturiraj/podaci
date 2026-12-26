@@ -1,0 +1,16 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2023-II-K2-P1;6;6;LIU-11-002;LIU-10;Kut izvan crkve određuje prema odnosu zakrivljene bijele plohe i ruba krova na detalju.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;1;Potvrđeno
+LIU-2023-II-K2-P2;7;7;LIU-11-002;LIU-10;Vanjsko motrište određuje prema položaju otvorenog prolaza, nosača i susjednih zidova.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;1;Potvrđeno
+LIU-2023-II-K2-P3;8;8;LIU-11-002;LIU-10;Pogled na interijer povezuje s rasporedom bočne kapele i pripadajućeg oltarnog prostora.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;2;Potvrđeno
+LIU-2023-II-K2-P4;9;9;LIU-11-001;LIU-11;Ulaz locira na tlocrtu prema prekidu obodnog zida i pristupu u unutrašnjost.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;2;Potvrđeno
+LIU-2023-II-K2-P5;10;10;LIU-11-001;LIU-11;Na pročelju prati susret svijetle stijene i tamnog istaknutog krovnog volumena.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;2;Potvrđeno
+LIU-2023-II-K2-P6;4;11;LIU-11-002;LIU-10;Nepravilne zakrivljene zidove, tornjeve i izbočeni krov povezuje s cjelinom volumena.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;3;Potvrđeno
+LIU-2023-II-K2-P7;4;12;LIU-12-009;LIU-03;Uspoređuje zidanu jezgru i armiranobetonske dijelove prema njihovoj ulozi u nosivoj strukturi.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;3;Potvrđeno
+LIU-2023-II-K2-P8;4;13;LIU-11-002;LIU-10;Razlikuje vanjski pogled na duboke otvore od njihova rasporeda i učinka u unutrašnjosti.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;3;Potvrđeno
+LIU-2023-II-K2-P9;4;14;LIU-11-002|LIU-12-001;LIU-10|LIU-15;Uspoređuje bočnu, posrednu i obojenu svjetlost prema prostornom i sakralnom učinku.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;4;Potvrđeno
+LIU-2023-II-K2-P10;4;15;LIU-11-006|LIU-12-006;LIU-26;Nastanak kapele povezuje s poslijeratnom obnovom svetišta i promijenjenim jezikom sakralnog oblikovanja.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;4;Potvrđeno
+LIU-2023-II-K2-P11;4;16;LIU-11-007;LIU-25;Prepoznaje arhitekta prema oblikovanju kapele u nizu njegovih suvremenih građevina.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;4;Potvrđeno
+LIU-2023-II-K2-P12;4;16;LIU-11-007;LIU-25;Razlikuje ime kapele od toponima mjesta u kojemu je izgrađena.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;4;Potvrđeno
+LIU-2023-II-K2-P13;4;16;LIU-11-007;LIU-25;Djelo prostorno smješta prema nazivu francuskog mjesta.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;4;Potvrđeno
+LIU-2023-II-K2-P14;4;16;LIU-11-002;LIU-10;Namjenu prepoznaje prema oltarnim prostorima i hodočasničkoj organizaciji unutrašnjosti i vanjštine.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;4;Potvrđeno
+LIU-2023-II-K2-P15;4;16;LIU-11-007;LIU-25;Povijesno datiranje povezuje s godinom dovršenja kapele.;f18bfd13aa9053e04c73707ff9223f42f0d5dfd9b6b35f00b1456eec46507f8e;4;Potvrđeno

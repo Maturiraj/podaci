@@ -1,0 +1,71 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2026-II-P1;6;6;BIO-40-007;BIO-10;Prepoznaje organske tvari koje služe kao izvor kemijske energije.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P2;6;6;BIO-12-004;BIO-09;Djelomično. Povezuje kapilarno gibanje vode u biljci sa svojstvima tekućine.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P3;7;7;BIO-11-003;BIO-04;Raspoređuje stanična obilježja u Vennovu dijagramu različitih tipova stanica.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P4;8;8;BIO-13-003;BIO-01;Iz morfologije naznačenih epitelnih stanica određuje organ.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P5;8;8;BIO-14-002;BIO-05;Iz binarnih naziva utvrđuje kategoriju koju obje vrste dijele.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P6;9;9;BIO-15-001;BIO-05;Povezuje skupinu beskralježnjaka s opisom njezine građe.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P7;9;9;BIO-11-001;BIO-02;Povezuje nastanak lizosoma i uklanjanje oštećenih organela s funkcijom staničnoga dijela.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P8;10;10;BIO-20-007;BIO-23;Povezuje prilagodbu biljke na slano stanište s koncentracijom soli u stanicama korijena.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P9;10;10;BIO-40-006;BIO-07;Iz sheme zaključuje o pretvorbama i regeneraciji nositelja elektrona u vrenju.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P10;11;11;BIO-18-005;BIO-13;Djelomično. Prepoznaje ABO i Rh obilježja prema reakcijama aglutinacije.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P11;11;11;BIO-18-005;BIO-13;Iz sheme imunosne reakcije prepoznaje vrstu stanice i njezinu ulogu.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P12;12;12;BIO-20-004;BIO-14;Prepoznaje početni osjetni dio refleksnog luka.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P13;12;12;BIO-40-007;BIO-10;Povezuje sastav šećera i umjetnih zaslađivača s različitim metaboličkim učinkom.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P14;12;12;BIO-16-002;BIO-09;Povezuje okolišni uvjet s prikazanim otvaranjem ili zatvaranjem puči.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P15;13;13;BIO-12-005;BIO-16;Povezuje tjelesna obilježja sa zadržavanjem topline u hladnoj klimi.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P16;13;13;BIO-23-005;BIO-25;Prepoznaje ljudsku aktivnost koja ugrožava raznolikost vrsta.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P17;13;13;BIO-45-001;BIO-21;Djelomično. Prepoznaje primjer komercijalnog uzgoja genetički modificirane biljke u Aziji.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P18;14;14;BIO-24-001;BIO-19;Razvrstava prikazane životinjske vrste prema unutrašnjoj oplodnji.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P19;14;14;BIO-24-002;BIO-19;Procjenjuje preživljavanje potomstva prema reprodukcijskoj strategiji vrste.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P20;15;15;BIO-24-006;BIO-18;Povezuje mejotičke proizvode biljaka s varijabilnošću potomstva.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P21;15;15;BIO-27-001;BIO-17;Djelomično. Primjenjuje komplementarnost baza i antiparalelnost lanaca DNA.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P22;15;15;BIO-30-003;BIO-21;Povezuje nerazdvajanje spolnih kromosoma s kromosomskim sastavom gameta.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P23;16;16;BIO-30-003;BIO-21;Uspoređuje raspored kromosomskih regija između populacija.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P24;17;17;BIO-12-002;BIO-18;Razlikuje kromatide i DNA prema fazi mejoze.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P25;17;17;BIO-19-003;BIO-18;Povezuje promjene u pojedinačnoj somatskoj stanici s razvojem tumora.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P26;17;17;BIO-29-005;BIO-20;Primjenjuje kodominantni odnos alela u križanju za boju dlake.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P27;18;18;BIO-39-005;BIO-08;Povezuje položaj kloroplasta u mahovini s intenzitetom osvjetljenja.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P28;19;19;BIO-34-001;BIO-22;Tumači fosilna obilježja prikazanih predaka čovjeka.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P29;20;20;BIO-32-003;BIO-22;Prepoznaje obilježja prijelaznog oblika iz usporedbe prikazanih kralježnjaka.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P30;20;20;BIO-34-002;BIO-23;Iz primjera interakcija prepoznaje komenzalizam.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P31;21;21;BIO-34-003;BIO-23;Očitava širinu temperaturne tolerancije i posljedice kolebanja temperature.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P32;21;21;BIO-36-001;BIO-25;Prepoznaje invazivnu vrstu biljke u Hrvatskoj.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P33;22;22;BIO-39-005;BIO-08;Prepoznaje metaboličke procese u crvenim algama.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P34;22;22;BIO-39-005;BIO-08;Smješta reakcije Calvinova ciklusa u dio kloroplasta.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P35;22;22;BIO-39-005;BIO-08;Povezuje označene dijelove prikazanog organela s pripadajućim reakcijama.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;1;Potvrđeno
+BIO-2026-II-P36.1;23;23;BIO-34-002;BIO-23;Uspoređuje dva biotička odnosa među kukcima iz slikovnoga prikaza.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;2;Potvrđeno
+BIO-2026-II-P36.2;23;23;BIO-34-002;BIO-23;Određuje uloge organizama u prikazanom biotičkom odnosu.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;2;Potvrđeno
+BIO-2026-II-P37.1;24;24;BIO-32-004;BIO-22;Povezuje malu gensku raznolikost obnovljene populacije s evolucijskim čimbenikom.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;2;Potvrđeno
+BIO-2026-II-P37.2;24;24;BIO-43-003;BIO-24;Povezuje prijenos onečišćivala hranidbenom mrežom s ugroženošću kondora.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;2;Potvrđeno
+BIO-2026-II-P38.1;25;25;BIO-38-002;BIO-07;Djelomično. Prepoznaje puni naziv energetski važne molekule ATP-a.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;2;Potvrđeno
+BIO-2026-II-P38.2;25;25;BIO-40-006;BIO-07;Povezuje smanjen prijenos kisika zbog ugljikova monoksida s proizvodnjom ATP-a.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;2;Potvrđeno
+BIO-2026-II-P39.1;26;26;BIO-48-002;BIO-27;Iz tablice računa postotni udio jedinki klobučarki.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;2;Potvrđeno
+BIO-2026-II-P39.2;26;26;BIO-46-003;BIO-26;Formulira provjerljivu hipotezu istraživanja klobučarki.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;2;Potvrđeno
+BIO-2026-II-P40.1;27;27;BIO-11-002;BIO-02;Uspoređuje strukture dviju prikazanih nukleinskih kiselina.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;2;Potvrđeno
+BIO-2026-II-P40.2;27;27;BIO-11-002;BIO-02;Prepoznaje gradivnu jedinicu označene biomolekule.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;2;Potvrđeno
+BIO-2026-II-P40.3;27;27;BIO-11-002;BIO-02;Prepoznaje prikazane nukleinske kiseline prema prisutnosti uracila.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P41.1;28;28;BIO-12-004;BIO-11;Prepoznaje i razlikuje skupinu krvnih žila na shemi srca.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P41.2;28;28;BIO-12-004;BIO-11;Prati protok krvi u velikom krvotoku kroz označene žile.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P41.3;28;28;BIO-12-004;BIO-11;Povezuje slabiju mišićnu građu strane srca s tlakom plućnog krvotoka.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P42.1;29;29;BIO-16-005;BIO-10;Povezuje mineralni sastojak s hormonima štitnjače.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P42.2;29;29;BIO-16-005;BIO-10;Objašnjava kako mineralni kofaktor utječe na normalnu funkciju štitnjače.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P42.3;29;29;BIO-16-005;BIO-10;Povezuje dodatak prehrani s prevencijom manjka minerala i gušavosti.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P43.1;30;30;BIO-20-008;BIO-23;Uspoređuje ritmove aktivnosti žabe i pustinjskoga organizma.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P43.2;30;30;BIO-12-005;BIO-11;Povezuje dišni organ dvodihalice s preživljavanjem u sušnom razdoblju.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P43.3;30;30;BIO-12-005;BIO-16;Objašnjava zaštitnu ulogu upozoravajuće obojenosti daždevnjaka.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P44.1;31;31;BIO-24-008;BIO-18;Prepoznaje mejotičke faze u shemi izmjene generacija.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P44.2;31;31;BIO-12-002;BIO-18;Uspoređuje broj kromosoma i kromatida u dvama prikazanim stadijima.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;3;Potvrđeno
+BIO-2026-II-P44.3;31;31;BIO-24-005;BIO-19;Uspoređuje dominantne generacije sjemenjača i paprati.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P45.1;32;32;BIO-28-005;BIO-18;Povezuje nasljednu promjenu s podrijetlom induciranih pluripotentnih stanica.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P45.2;32;32;BIO-47-002;BIO-26;Povezuje logični slijed koraka s ispitivanjem lijeka na prikazanom modelu.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P45.3;32;33;BIO-46-004;BIO-26;Objašnjava ulogu kontrolnog koraka pri ispitivanju lijeka.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P46.1;33;33;BIO-32-005;BIO-22;Tumači utjecaj selektivnog krivolova na zastupljenost nasljednog obilježja slonova.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P46.2;33;33;BIO-43-002;BIO-24;Povezuje ostavljanje trupla s kruženjem tvari i hranidbenim odnosima.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P46.3;33;33;BIO-20-008;BIO-23;Navodi ponašajnu prilagodbu slonova na vrućinu.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P47.1;34;34;BIO-29-006;BIO-20;Određuje spolno vezane alele u gametama mužjaka mačke.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P47.2;34;34;BIO-29-006;BIO-20;Predviđa genotipove potomaka iz spolno vezanoga križanja.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P47.3;34;34;BIO-29-006;BIO-20;Povezuje mozaik boje krzna s dvama X kromosomima i ekspresijom alela.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P48.1;35;35;BIO-36-005;BIO-21;Razmatra ekološku posljedicu križanja modificirane biljke s autohtonim travama.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P48.2;35;35;BIO-45-001;BIO-21;Povezuje prilagodbu suši s prednošću uzgoja u nepovoljnom okolišu.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;4;Potvrđeno
+BIO-2026-II-P48.3;35;35;BIO-46-003;BIO-26;Razlikuje varijablu prisutnosti gena od mjerenog ishoda istraživanja.;679fe550c71f063739934698423d7f67e18b82e1c489ed7300c66fd7d30abf75;5;Potvrđeno

@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2019-I-K1-P1;4;4;KEM-10-003;KEM-09;Smjesa soli i pijeska može se razdvojiti i selektivnim otapanjem (ekstrakcijom), pa uz ključ postoji i drugi obranjiv odgovor.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Otvoreno
+KEM-2019-I-K1-P2;4;4;KEM-11-003;KEM-06;Računa maseni udio vodika iz strukturne formule.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P3;4;4;KEM-14-005;KEM-02;Prepoznaje niz izoelektronskih vrsta.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P4;5;5;KEM-13-011;KEM-03;Djelomično. Povezuje boju svjetlosti s valnom duljinom zračenja.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P5;5;5;KEM-10-005;KEM-04;Određuje periodičko svojstvo koje opada niz skupinu.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P6;5;5;KEM-14-014;KEM-05;Predviđa prostornu građu molekula i prepoznaje iznimku.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P7;5;5;KEM-14-001;KEM-35;Imenuje funkcijske skupine u prikazanoj molekuli.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P8;6;6;KEM-13-004;KEM-33;Djelomično. Prepoznaje skladišni polisaharid životinjskoga organizma.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P9;6;6;KEM-11-012;KEM-41;Iz krivulje isparavanja određuje agregacijsko stanje.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P10;7;7;KEM-12-002;KEM-41;Uspoređuje tališta fenola prema mogućnostima vodikova povezivanja.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P11;8;8;KEM-12-007;KEM-09;Uspoređuje osmotske tlakove otopina različitih koncentracija.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P12;8;8;KEM-16-002;KEM-07;Računa množinu kiseline potrebnu za neutralizaciju lužine.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P13;8;8;KEM-10-004;KEM-04;Uspoređuje bazičnost oksida elemenata iste periode.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P14;9;9;KEM-16-008;KEM-13;Odabire jednadžbu reakcije metala s razrijeđenom kiselinom.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P15;9;9;KEM-13-011;KEM-07;Iz grafa koncentracije reaktanta i stehiometrije određuje vrijeme za zadanu koncentraciju produkta.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P16;10;10;KEM-16-008;KEM-15;Odabire jednadžbu taložne reakcije za dokazivanje sulfatnih iona.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P17;10;10;KEM-16-009;KEM-22;Određuje oksidacijski broj fosfora u spojevima.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P18;10;10;KEM-17-001;KEM-23;Odabire polureakciju oksidacije aldehida.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P19;10;10;KEM-17-006;KEM-33;Određuje funkcijsku skupinu koja daje pozitivnu Fehlingovu reakciju.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P20;11;11;KEM-19-002;KEM-43;Razvrstava gorenje prema izmjeni topline.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P21;11;11;KEM-15-005;KEM-41;Prepoznaje derivat kiseline čije se molekule povezuju vodikovim vezama.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P22;12;12;KEM-19-004;KEM-43;Iz toplinskoga kapaciteta i porasta temperature računa reakcijsku entalpiju.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P23;12;12;KEM-19-006;KEM-44;Tumači entalpijski dijagram otapanja soli.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P24;13;13;KEM-20-004;KEM-25;Određuje polureakciju na negativnome polu akumulatora.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P25;13;13;KEM-20-005;KEM-26;Predviđa reakciju otopine bakrovih iona s pocinčanom posudom.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P26;14;14;KEM-17-009;KEM-42;Iz brzine trošenja reaktanta računa brzinu reakcije.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P27;14;14;KEM-17-009;KEM-42;Računa prosječnu brzinu trošenja reaktanta.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P28;15;15;KEM-17-011;KEM-42;Uspoređuje energiju aktivacije i brzinu uz katalizator i bez njega.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P29;15;15;KEM-18-004;KEM-18;Procjenjuje čimbenik koji povećava udio produkata.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P30;16;16;KEM-12-009;KEM-35;Djelomično. Određuje oblik aminokiseline u lužnatoj otopini.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P31;16;16;KEM-12-009;KEM-13;Određuje Brønsted-Lowryjevu bazu pri otapanju smjese soli.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P32;16;16;KEM-18-005;KEM-20;Djelomično. Preračunava ionski produkt vode u drugu jedinicu.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P33;16;16;KEM-16-007;KEM-13;Predviđa plin koji nastaje reakcijom kiseline s kamencem.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P34;17;17;KEM-11-006;KEM-08;Djelomično. Prepoznaje plinsku konstantu u jednadžbi stanja.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno
+KEM-2019-I-K1-P35;17;17;KEM-13-010;KEM-45;Odabire posuđe za točno odmjeravanje tekućine.;f9cfdb54e121d241f2f2615cdce456137ae2df0cc8afd0c15d164f1df576ac4b;1;Potvrđeno

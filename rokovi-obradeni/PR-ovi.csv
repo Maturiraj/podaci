@@ -1,0 +1,96 @@
+﻿Repozitorij,PR,Stanje,Predmeti,Grana,Zadnja izmjena,Poveznica
+app,2,Spojen,HRV,fix/audit-p1,feat: dodaj hrvatski Game Mode pilot,https://github.com/Maturiraj/app/pull/2
+app,3,Nerazriješen,BIO,temp-check,docs(bio): add independent 2026 QA ledger,https://github.com/Maturiraj/app/pull/3
+app,5,Spojen,ENG,eng-simulator,fix(csp): media-src za audio slušanja s GitHub Release-a,https://github.com/Maturiraj/app/pull/5
+app,6,Spojen,HRV,"Hrvatski simulator: identitet pitanja, ispitni mod, gating, taksonomija, percentil (#6)",chore(qa): gradi lažni Supabase JWT u runtimeu umjesto literala,https://github.com/Maturiraj/app/pull/6
+app,16,Spojen,ENG,ADR-001 Faza 1: engleski bez ključeva u klijentu — serverska isporuka i ocjenjivanje (#16),"feat(engleski): free na rezultatima vidi ✓/✗ po pitanju, bez odgovora i obrazloženja",https://github.com/Maturiraj/app/pull/16
+app,17,Spojen,SOC,"ADR-001 Faza 2: sociologija bez ključeva u klijentu — iframe most, serverska isporuka i ocjenjivanje (#17)",engleski: otisak pokušaja i kroz automatsku predaju istekle sesije,https://github.com/Maturiraj/app/pull/17
+app,23,Spojen,KEM,fix/prijenos-kemija,fix: remove unused skripte data index,https://github.com/Maturiraj/app/pull/23
+app,39,Spojen,HRV,chore/hrv-skripte-2027,Uključi odobrene skripte za Hrvatski 2027 (Maturiraj/skripte#13),https://github.com/Maturiraj/app/pull/39
+app,40,Spojen,HRV,chore/hrv-pisanje-14,Uključi trenutačno spremanje i nazive kartica (Maturiraj/skripte#14),https://github.com/Maturiraj/app/pull/40
+app,54,Spojen,HRV|KEM,chore/skripte-2027-00288b0,"Zaključaj modul skripti s provjerenim izmjenama HRV, MAT, ENG i KEM na 00288b0",https://github.com/Maturiraj/app/pull/54
+app,57,Spojen,SOC|HRV,chore/skripte-hrv-soc,chore: zaključaj skripte na b2dba44 (popravak iscrtavanja hrvatskoga),https://github.com/Maturiraj/app/pull/57
+ispiti,1,Spojen,,chore/opseg-modula,chore: check module scope on pull requests,https://github.com/Maturiraj/ispiti/pull/1
+ispiti,2,Spojen,,feat/obiteljski-racun,Merge branch 'main' into feat/obiteljski-racun,https://github.com/Maturiraj/ispiti/pull/2
+ispiti,3,Spojen,BIO,fix/provjere-biologije,"fix: align biology tests, topics generator and manual rubric policy",https://github.com/Maturiraj/ispiti/pull/3
+ispiti,4,Spojen,HRV,plan/hrv-01-kljuc,Correct verified Croatian exam keys for summer 2025,https://github.com/Maturiraj/ispiti/pull/4
+ispiti,5,Spojen,,chore/upute-agenti,Merge branch 'main' into chore/upute-agenti,https://github.com/Maturiraj/ispiti/pull/5
+ispiti,6,Otvoren,,fix/lint-i-react,fix: resolve lint errors and React state regressions,https://github.com/Maturiraj/ispiti/pull/6
+ispiti,7,Spojen,SOC,fix/krace-objasnjenje-soc,fix: cap sociology explanations at 400 tokens,https://github.com/Maturiraj/ispiti/pull/7
+ispiti,8,Otvoren,POV,chore/baseline-povijest,"Uskladi pragove 21 nastavnog kviza iz Povijesti, Fizike i Psihologije",https://github.com/Maturiraj/ispiti/pull/8
+ispiti,9,Otvoren,,feat/pro-simulator,AI objašnjenje u engleskom simulatoru samo uz Pro,https://github.com/Maturiraj/ispiti/pull/9
+ispiti,10,Otvoren,,fix/cijene-simulatora,Čitaj početne cijene simulatora iz planova,https://github.com/Maturiraj/ispiti/pull/10
+ispiti,11,Otvoren,,feat/sluzbeni-odgovori,Zadrži otisak predaje pri nastavku i izuzmi zadatke bez ključa iz ocjene,https://github.com/Maturiraj/ispiti/pull/11
+ispiti,12,Otvoren,,feat/ljetni-rok,Merge branch 'feat/sluzbeni-odgovori' into feat/ljetni-rok,https://github.com/Maturiraj/ispiti/pull/12
+ispiti,13,Nerazriješen,,fix/provjera-rokova-2027,Uskladi izvor za generiranje engleskog ispita 2023. sa službenom objavom,https://github.com/Maturiraj/ispiti/pull/13
+ispiti,14,Otvoren,ENG,fix/eng-2023-ncvvo,Ispravi ključeve engleskog u 11 ispita prema službenim listovima,https://github.com/Maturiraj/ispiti/pull/14
+ispiti,15,Otvoren,,feat/provjera-gotove-aplikacije,Testiraj provjeru gotove aplikacije,https://github.com/Maturiraj/ispiti/pull/15
+ispiti,16,Otvoren,,fix/trening-dana,Trening dana: dopuni sesiju iz preostalih ispita kad se izabrani ne učita,https://github.com/Maturiraj/ispiti/pull/16
+skripte,1,Spojen,KEM,fix/kemija-sadrzaj,fix: remove unused skripte data index,https://github.com/Maturiraj/skripte/pull/1
+skripte,2,Spojen,,chore/opseg-modula,chore: check module scope on pull requests,https://github.com/Maturiraj/skripte/pull/2
+skripte,3,Spojen,,feat/obiteljski-racun,Merge branch 'main' into feat/obiteljski-racun,https://github.com/Maturiraj/skripte/pull/3
+skripte,4,Spojen,HRV|ENG,plan/skrip-01-upute,Uskladi maturalne upute za hrvatski i engleski,https://github.com/Maturiraj/skripte/pull/4
+skripte,5,Spojen,,chore/upute-agenti,Merge branch 'main' into chore/upute-agenti,https://github.com/Maturiraj/skripte/pull/5
+skripte,6,Otvoren,,fix/lint-i-react,fix: resolve lint errors and React state regressions,https://github.com/Maturiraj/skripte/pull/6
+skripte,7,Otvoren,POV,feat/povijest-skripta,Ukloni tvrdnje o učestalosti i bodovima bez službenog izvora,https://github.com/Maturiraj/skripte/pull/7
+skripte,8,Otvoren,INF,feat/informatika-skripta,Ukloni tvrdnje o učestalosti i bodovima bez službenog izvora,https://github.com/Maturiraj/skripte/pull/8
+skripte,9,Spojen,ENG,fix/eng-skripte-audit,fix: repair English lower-level exercises and viewer,https://github.com/Maturiraj/skripte/pull/9
+skripte,10,Otvoren,GEO,feat/geografija-skripta,Pripremi geografiju za čitanje prvog poglavlja bez prijave,https://github.com/Maturiraj/skripte/pull/10
+skripte,11,Otvoren,PSI,feat/psihologija-skripta,Ukloni tvrdnje o učestalosti i bodovima bez službenog izvora,https://github.com/Maturiraj/skripte/pull/11
+skripte,12,Otvoren,HRV,fix/hrv-matura-2027,fix: align Croatian skripta with the 2026/2027 catalogue (22/22),https://github.com/Maturiraj/skripte/pull/12
+skripte,13,Spojen,HRV,fix/hrv-katalog-2027,"Uskladi hrvatske skripte, esej, sažetak i izbor djela za maturu 2026./2027.",https://github.com/Maturiraj/skripte/pull/13
+skripte,14,Spojen,HRV,fix/hrv-pisanje-spremanje,Hrvatski: preimenuj kartice za pisanje i spremi nacrt pri svakom unosu,https://github.com/Maturiraj/skripte/pull/14
+skripte,15,Spojen,HRV,feat/hrv-vjezbe-2027,Dodaj osam usporednih vježbi uz epove i biblijsku prispodobu,https://github.com/Maturiraj/skripte/pull/15
+skripte,16,Spojen,,fix/upute-2027,Uskladi PR 16 s ispravcima korijena i JavaScripta iz PR-a 19,https://github.com/Maturiraj/skripte/pull/16
+skripte,17,Spojen,HRV,feat/hrv-primjeri-eseja,Ponudi ogledni esej i četiri samoprovjere za svaku stavku izbora 2027.,https://github.com/Maturiraj/skripte/pull/17
+skripte,18,Spojen,KEM,fix/kem-veze-2027,"Razjasni raspored elektrona, izoelektronske vrste i iznimke pri popunjavanju orbitala",https://github.com/Maturiraj/skripte/pull/18
+skripte,19,Spojen,MAT,fix/mat-a-apostrofi-i-korijeni,"fix(mat): popravi skripte P18-P20, kružnicu P09 i korijene",https://github.com/Maturiraj/skripte/pull/19
+skripte,20,Nerazriješen,,fix/cijene-skripte,Prikaži cijene Standarda i Proa iz zajedničkih planova,https://github.com/Maturiraj/skripte/pull/20
+skripte,21,Otvoren,,feat/prvo-poglavlje,Spoji main i odvoji popis poglavlja po predmetu,https://github.com/Maturiraj/skripte/pull/21
+skripte,22,Spojen,HRV,feat/hrv-kurikulum,Razdvoji čitanje 21 djela od vježbe argumentacije i dodaj šest nacrta za godišnji izbor,https://github.com/Maturiraj/skripte/pull/22
+skripte,23,Otvoren,,fix/besplatne-skripte,Spoji main,https://github.com/Maturiraj/skripte/pull/23
+skripte,24,Spojen,HRV,fix/hrv-plan-i-prijava,"fix(hrv): plan iz računa, poštena prijava greške i popis bez izmišljenih korisnika",https://github.com/Maturiraj/skripte/pull/24
+skripte,25,Spojen,SOC,feat/sociologija-s02-s12,feat(soc): svih 12 poglavlja sociologije,https://github.com/Maturiraj/skripte/pull/25
+skripte,26,Nerazriješen,SOC,feat/sociologija-stare-skripte,fix: link sociology chapters to the 2026/2027 exam catalogue,https://github.com/Maturiraj/skripte/pull/26
+skripte,27,Spojen,SOC,feat/soc-arhiva-2027,Zadrži izolaciju i napredak iz #28 te prenesi lokalne fontove u odvojeni okvir,https://github.com/Maturiraj/skripte/pull/27
+skripte,28,Spojen,SOC,fix/soc-okvir-i-demografija,fix(soc): odvojen okvir poglavlja i usklađena demografska tranzicija,https://github.com/Maturiraj/skripte/pull/28
+skripte,29,Otvoren,KEM,feat/kemija-stare-skripte,Ukloni tvrdnje o učestalosti i bodovima bez službenog izvora,https://github.com/Maturiraj/skripte/pull/29
+skripte,30,Otvoren,FIZ,feat/fizika-skripta,Ukloni tvrdnje o učestalosti i bodovima bez službenog izvora,https://github.com/Maturiraj/skripte/pull/30
+skripte,31,Otvoren,ETI,feat/etika-stare-skripte,Ukloni tvrdnje o učestalosti i bodovima bez službenog izvora,https://github.com/Maturiraj/skripte/pull/31
+skripte,32,Spojen,HRV,fix/hrv-poveznice-2027,Prati poveznice između vježbi istog poglavlja i sačuvaj odvojene nacrte,https://github.com/Maturiraj/skripte/pull/32
+skripte,33,Spojen,HRV,feat/hrv-prosudba-2027,Dodaj šest vježbi procjene i pisanja uz povratnu informaciju za svaki izbor,https://github.com/Maturiraj/skripte/pull/33
+skripte,34,Spojen,HRV,fix/hrv-ponovno-iscrtavanje,fix(hrv): poglavlje se ne iscrtava ponovno kad stigne plan,https://github.com/Maturiraj/skripte/pull/34
+skripte,35,Spojen,MAT,fix/mat-napredak-2027,Izračunaj napredak iz jedinstvenih točnih odgovora i odvoji razine Matematike,https://github.com/Maturiraj/skripte/pull/35
+skripte,36,Spojen,HRV,feat/hrv-dokazi-2027,Uvježbaj obrazlaganje kroz deset izvornih primjera uz zasebno spremanje,https://github.com/Maturiraj/skripte/pull/36
+skripte,37,Spojen,HRV,fix/hrv-glembajevi-27,"H16: razlikuj Angeliku i Castelli te provjeri prizore, citate i vježbe",https://github.com/Maturiraj/skripte/pull/37
+skripte,38,Spojen,HRV,fix/hrv-lektire-12-15,Razlikuj tiskane i PDF stranice kataloga uz Juditu,https://github.com/Maturiraj/skripte/pull/38
+skripte,39,Otvoren,HRV,feat/hrv-upute-53,Spoji main u upute za preostale 53 vježbe,https://github.com/Maturiraj/skripte/pull/39
+skripte,40,Spojen,HRV,fix/hrv-h31-tablica,Odvoji test tablice od mjesta dopune vježbi u #33,https://github.com/Maturiraj/skripte/pull/40
+skripte,41,Spojen,HRV,feat/hrv-matos-citanje,Provjeri izvore i slijed događaja u Camau bez preklapanja uvoza s #33,https://github.com/Maturiraj/skripte/pull/41
+skripte,42,Spojen,HRV,fix/hrv-h27-ulomak,Ograniči bodovanje eseja bez polaznog teksta,https://github.com/Maturiraj/skripte/pull/42
+skripte,43,Spojen,HRV,fix/hrv-prizori-za-argumente,Razlikuj pomisao na vagu od vaganja te preciziraj poglavlja i prizore,https://github.com/Maturiraj/skripte/pull/43
+skripte,44,Spojen,HRV,fix/hrv-h18-stih,Ispravi versifikacijske primjere i skener stihova u H18,https://github.com/Maturiraj/skripte/pull/44
+skripte,45,Spojen,HRV,fix/hrv-h24-narjecja,"H24: ponudi tri narječja, obrazloži 25 primjera i omogući točno bodovanje",https://github.com/Maturiraj/skripte/pull/45
+skripte,46,Spojen,HRV,fix/hrv-h21-zarez,Uskladi pravila zareza i vježbe sintakse u H21,https://github.com/Maturiraj/skripte/pull/46
+skripte,47,Spojen,HRV,fix/hrv-h23-listina,Ispravi povijest ranih jezičnih spomenika u H23,https://github.com/Maturiraj/skripte/pull/47
+skripte,48,Spojen,HRV,fix/hrv-redoslijed-opcija,H25–H28: miješaj pitanja i odgovore uz očuvanje ključa i objašnjenja,https://github.com/Maturiraj/skripte/pull/48
+skripte,49,Spojen,HRV,fix/hrv-h27-vjezbe,Preciziraj pitanja i upute za školski esej u H27,https://github.com/Maturiraj/skripte/pull/49
+skripte,50,Spojen,HRV,fix/hrv-h28-koraci,Uskladi pitanja i upute za sažetak u H28,https://github.com/Maturiraj/skripte/pull/50
+skripte,51,Spojen,HRV,fix/hrv-h25-pravopis,H25: razlikuj dopušteno od preporučenog pisanja i uskladi primjere i kvizove,https://github.com/Maturiraj/skripte/pull/51
+skripte,52,Spojen,HRV,fix/hrv-h26-znakovi,Učitaj stvarni modul H26 u testu i provjeri primjere u lekciji uz #48,https://github.com/Maturiraj/skripte/pull/52
+skripte,53,Spojen,HRV,fix/hrv-odabir-kviza,Izvuci pitanja iz cijele zbirke i uskladi miješanje dijagnostike i kviza,https://github.com/Maturiraj/skripte/pull/53
+skripte,54,Spojen,HRV,fix/hrv-h01-h05,Ispravi gradivo i pitanja Hrvatskog jezika H01–H05,https://github.com/Maturiraj/skripte/pull/54
+skripte,55,Spojen,HRV,fix/hrv-h06-h11,Ispravi sadržaj pitanja i lekcija Hrvatskog jezika H06–H11,https://github.com/Maturiraj/skripte/pull/55
+skripte,56,Spojen,HRV,fix/hrv-dijagnostika-38,Osposobi dijagnostiku H13–18 i H20–21 s ručnim prelaskom na sljedeće pitanje,https://github.com/Maturiraj/skripte/pull/56
+skripte,57,Spojen,HRV,fix/hrv-vidljivost,Provjeri prijelaz i kada poglavlje prikazuje objašnjenje nakon preskoka,https://github.com/Maturiraj/skripte/pull/57
+skripte,58,Spojen,HRV,fix/hrv-h17-h20,Ispravi primjere i odgovore u poglavljima H17–H20,https://github.com/Maturiraj/skripte/pull/58
+skripte,59,Spojen,HRV,fix/hrv-h21-h24,Uskladi susjedna pitanja s odobrenim ispravcima H21 i H23,https://github.com/Maturiraj/skripte/pull/59
+skripte,60,Spojen,HRV,fix/hrv-obrazlozenja-12,Objasni svih 25 dijagnostičkih pitanja H12–16 i uskladi primjer cezure,https://github.com/Maturiraj/skripte/pull/60
+skripte,61,Spojen,HRV,fix/hrv-obrazlozenja-17,Objasni dijagnostičke odgovore H17–H19,https://github.com/Maturiraj/skripte/pull/61
+skripte,62,Otvoren,HRV,fix/hrv-obrazlozenja-1,Prikaži obrazloženja dijagnostike H01–H05 prije nastavka,https://github.com/Maturiraj/skripte/pull/62
+skripte,63,Spojen,HRV,fix/hrv-povratna-22,Prikaži povratnu informaciju prije nastavka dijagnostike H22–H24,https://github.com/Maturiraj/skripte/pull/63
+skripte,64,Spojen,HRV,fix/hrv-povratna-11,Zadrži obrazloženja i preciziraj četiri dijagnostička pitanja H11,https://github.com/Maturiraj/skripte/pull/64
+skripte,65,Spojen,HRV,fix/hrv-povratna-25,Uskladi upute s dvanaest pitanja dijagnostike H25–H28,https://github.com/Maturiraj/skripte/pull/65
+skripte,66,Otvoren,BIO,feat/biologija-skripta,fix(biologija): ravnomjerniji ometači u kvizu prvoga poglavlja,https://github.com/Maturiraj/skripte/pull/66
+skripte,67,Otvoren,HRV,fix/hrv-djela-i-ai,Hrvatski: dopuni kraj Posljednjih Stipančića prema romanu,https://github.com/Maturiraj/skripte/pull/67
+skripte,68,Otvoren,HRV,feat/hrv-obvezatna-djela,"Hrvatski: lekcije za 37 zahtjeva čitanja, leksika i sažetka",https://github.com/Maturiraj/skripte/pull/68

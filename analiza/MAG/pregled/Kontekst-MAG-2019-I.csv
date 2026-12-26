@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2019-I-1;4;6;MAG-14-008;MAG-08;Zaključuje po čemu se vidi da je sin pao najniže.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-2;4;6;MAG-14-008;MAG-08;Tumači ponašanje starijeg brata.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-3;5;6;MAG-17-001;MAG-14;Objašnjava značenje arhaične riječi.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-4;6;6;MAG-14-003;MAG-08;Određuje kome je priča izvorno upućena.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-5;6;6;MAG-18-006;MAG-01;Definira žanr poučne priče.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-6;7;7;MAG-20-004;MAG-08;Navodi izvorni jezik dijela Biblije.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-7;7;7;MAG-20-004;MAG-08;Navodi broj evanđelja.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-8;4;7;MAG-15-013;MAG-13;Određuje sintaktičku službu infinitiva u rečenici.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-9;4;7;MAG-15-013;MAG-13;Pronalazi spoj riječi bez priložne oznake.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-10;4;7;MAG-16-004;MAG-14;Tumači značenje ustaljenog izraza.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-11;8;9;MAG-18-007;MAG-02;Prepoznaje figuru koja se ponavlja u strofama.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-12;8;9;MAG-18-007;MAG-02;Pronalazi riječi koje tvore anaforu.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-13;8;9;MAG-18-007;MAG-02;Prepoznaje pjesničku figuru u stihovima.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-14;8;9;MAG-14-001;MAG-07;Pronalazi izraz koji se odnosi na dio tijela voljene osobe.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-15;8;9;MAG-19-006;MAG-01;Određuje po čemu se pjesma razlikuje od antičkih primjera žanra.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-16;10;10;MAG-20-003;MAG-07;Navodi što je uslijedilo nakon nastanka pjesme.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-17;10;10;MAG-20-003;MAG-07;Navodi pjesmu zbog koje je autor udaljen sa sveučilišta.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-18;8;10;MAG-15-013;MAG-12;Određuje vrstu neličnog glagolskog oblika.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-19;10;10;MAG-16-002;MAG-14;Određuje pravilno rastavljanje riječi na slogove.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-20;8;10;MAG-15-011;MAG-10;Pronalazi stih bez nosnih suglasnika.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-21;11;13;MAG-14-001;MAG-06;Pronalazi položaj oca jednog lika.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-22;11;13;MAG-14-008;MAG-06;Zaključuje zašto otac daje prednost jednom proscu.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-23;11;13;MAG-14-005;MAG-06;Razlog koji ključ navodi kao neiznesen u ulomku je izrijekom spomenut pa zadatak nema jednoznačan odgovor.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Otvoreno
+MAG-2019-I-24;11;13;MAG-14-001;MAG-06;Zaključuje tko je oslovljena osoba.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-25;12;13;MAG-16-004;MAG-14;Tumači značenje ustaljenog izraza.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-26;14;14;MAG-14-001;MAG-06;Prisjeća se mjesta radnje romana.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-27;14;14;MAG-20-004;MAG-06;Navodi izvor autorove osnovne zamisli romana.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-28;14;14;MAG-19-003;MAG-06;Određuje stilski pravac autorovih romana.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-29;11;14;MAG-17-001;MAG-13;Određuje vrste zavisnih rečenica kojima lik obrazlaže stav.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-30;11;14;MAG-14-004;MAG-06;Tumači značenje riječi pisane velikim slovom.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-31;15;17;MAG-14-004;MAG-06;Tumači na koju osobinu upućuje slikoviti izraz.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-32;15;17;MAG-14-008;MAG-06;Zaključuje što su likovi mislili o junaku.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-33;15;17;MAG-14-008;MAG-06;Zaključuje što je junak nosio pri dolasku.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-34;16;17;MAG-14-004;MAG-06;Tumači značenje izraza u kontekstu.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-35;17;17;MAG-14-001;MAG-06;Imenuje vladara iz djela.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-36;18;18;MAG-20-004;MAG-06;Navodi broj pjevanja djela.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-37;18;18;MAG-20-003;MAG-06;Imenuje pjesnika s kojim je autor prijateljevao.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-38;18;18;MAG-20-003;MAG-06;Navodi mjesto autorove smrti.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-39;16;18;MAG-15-013;MAG-13;Određuje padežni oblik koji odgovara riječi u izrazu.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-40;15;18;MAG-17-001;MAG-11;Prepoznaje arhaični oblik s nastavkom različitim od suvremenog.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-41;19;19;MAG-14-001;MAG-08;Imenuje glavnog junaka antičkog epa.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-42;19;19;MAG-20-003;MAG-08;Imenuje vladara u čije je doba živio rimski pjesnik.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-43;19;19;MAG-20-004;MAG-05;Navodi kodeks koji čuva najstariju mađarsku pjesmu.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-44;20;20;MAG-20-003;MAG-05;Navodi jezik pjesnikova stvaralaštva.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-45;20;20;MAG-19-002|MAG-18-006;MAG-04;Prepoznaje prvu englesku renesansnu ljubavnu tragediju.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-46;20;20;MAG-20-003;MAG-05;Navodi mjesto života autora epa.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-47;20;20;MAG-20-004;MAG-05;Imenuje djelo objavljeno posmrtno na obljetnicu.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-48;20;20;MAG-18-006;MAG-01;Svrstava pjesmu u tematsku vrstu.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-49;21;21;MAG-19-004;MAG-02;Imenuje pjesmu pisanu određenom strofom.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-50;21;21;MAG-20-003;MAG-06;Navodi državu u kojoj se nalazi autorovo rodno mjesto.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-51;21;21;MAG-20-002;MAG-08;Povezuje lik s autorom romanesknog ciklusa.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-52;21;21;MAG-19-003;MAG-08;Povezuje pjesnika sa stilskim pravcem.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-53;21;21;MAG-20-004;MAG-07;Navodi godinu prve pjesničke zbirke.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-54;22;22;MAG-18-006;MAG-01;Određuje žanr proznog djela.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-55;22;22;MAG-14-001;MAG-08;Smješta radnju drame u povijesno razdoblje.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-56;23;23;MAG-16-002;MAG-14;Prepoznaje prezime bez tradicionalnog pravopisa.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-57;23;23;MAG-15-013;MAG-13;Određuje službu imenice u dativu.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-58;23;23;MAG-15-012;MAG-10;Određuje suglasničku promjenu u glagolskom obliku.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-59;24;24;MAG-17-001;MAG-14;Određuje nadređeni pojam zadane riječi.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-60;24;24;MAG-17-001;MAG-14;Određuje riječ hebrejskog podrijetla.;89fbc653ae164aafed913e0b69712fb9be97eae04eadc81f51cf8355b15bbe40;1;Potvrđeno
+MAG-2019-I-E;4;9;MAG-19-008|MAG-18-004;MAG-19;Piše jedan od dva interpretativna eseja, a paket ne sadrži kriterije bodovanja.;;;Pisanje

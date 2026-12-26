@@ -1,0 +1,49 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2013-I-K2-P1;4;4;KEM-13-012|KEM-13-014;KEM-16;Imenuje zadane spojeve i piše formule iz naziva.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P2.1;5;5;KEM-10-003;KEM-09;Bira metodu razdvajanja smjese dviju soli.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P2.2;5;5;KEM-10-003;KEM-09;Bira metodu razdvajanja čvrste smjese.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P2.3;5;5;KEM-10-003;KEM-09;Bira metodu izdvajanja pigmenta iz biljke.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P2.4;5;5;KEM-10-003;KEM-09;Bira metodu razdvajanja netopljive tvari od vode.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P2.5;5;5;KEM-10-003;KEM-09;Bira metodu razdvajanja vodene otopine soli.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P2.6;5;5;KEM-10-003;KEM-09;Bira metodu pročišćavanja vode.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P3.1;6;6;KEM-15-005;KEM-41;Imenuje vezu među molekulama alkohola.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P3.2;6;6;KEM-15-002;KEM-41;Određuje međumolekulske sile nepolarnih molekula.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P3.3;6;6;KEM-14-001;KEM-35;Prikazuje formulom peptidnu vezu.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P3.4;6;6;KEM-14-001;KEM-33;Imenuje vezu među jedinicama disaharida.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P4.1;7;7;KEM-14-014;KEM-05;Određuje prostornu građu molekule prema slici.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P4.2;7;7;KEM-14-014;KEM-05;Određuje prostornu građu molekule prema slici.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P4.3;7;7;KEM-14-014;KEM-05;Određuje prostornu građu molekule prema slici.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P4.4;7;7;KEM-14-014;KEM-05;Prepoznaje sliku trigonske bipiramide.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;1;Potvrđeno
+KEM-2013-I-K2-P5.1;8;8;KEM-16-001;KEM-07;Određuje jednadžbu reakcije iz grafa koncentracija.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;2;Potvrđeno
+KEM-2013-I-K2-P5.2;8;8;KEM-18-002;KEM-17;Računa novi ravnotežni sastav nakon dodavanja produkta.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;2;Potvrđeno
+KEM-2013-I-K2-P5.3;8;9;KEM-17-009;KEM-42;Računa srednju brzinu reakcije iz grafa.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;2;Potvrđeno
+KEM-2013-I-K2-P6.1;10;10;KEM-17-003;KEM-30;Piše jednadžbu dobivanja etera iz alkohola.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;2;Potvrđeno
+KEM-2013-I-K2-P6.2;10;10;KEM-17-005;KEM-30;Određuje vrstu reakcije nastajanja etera.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;2;Potvrđeno
+KEM-2013-I-K2-P6.3;10;10;KEM-17-003;KEM-31;Piše jednadžbu reakcije alkohola i kiseline.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;2;Potvrđeno
+KEM-2013-I-K2-P6.4;10;10;KEM-17-005;KEM-31;Imenuje reakciju nastajanja estera.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;2;Potvrđeno
+KEM-2013-I-K2-P6.5;10;10;KEM-17-005;KEM-31;Imenuje povratnu reakciju esterifikacije.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;2;Potvrđeno
+KEM-2013-I-K2-P6.6;10;10;KEM-17-003;KEM-31;Piše jednadžbu hidrolize estera.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;2;Potvrđeno
+KEM-2013-I-K2-P7.1;11;11;KEM-14-001;KEM-30;Crta funkcijsku skupinu aldehida.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;3;Potvrđeno
+KEM-2013-I-K2-P7.2;11;11;KEM-14-001;KEM-31;Crta funkcijsku skupinu karboksilne kiseline.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;3;Potvrđeno
+KEM-2013-I-K2-P7.3;11;11;KEM-14-001;KEM-31;Crta funkcijsku skupinu estera.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;3;Potvrđeno
+KEM-2013-I-K2-P7.4;11;11;KEM-14-001;KEM-32;Crta funkcijsku skupinu amida.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;3;Potvrđeno
+KEM-2013-I-K2-P7.5;11;11;KEM-14-001;KEM-30;Crta funkcijsku skupinu ketona.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;3;Potvrđeno
+KEM-2013-I-K2-P7.6;11;11;KEM-14-001;KEM-31;Crta funkcijsku skupinu anhidrida kiseline.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;3;Potvrđeno
+KEM-2013-I-K2-P8.1;12;12;KEM-16-008;KEM-13;Piše jednadžbu reakcije metala s kiselinom.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;3;Potvrđeno
+KEM-2013-I-K2-P8.2;12;12;KEM-12-012;KEM-19;Objašnjava kiselost otopine soli jednadžbom.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;3;Potvrđeno
+KEM-2013-I-K2-P8.3;12;12;KEM-13-001;KEM-19;Predviđa boju indikatora u kiseloj otopini.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;3;Potvrđeno
+KEM-2013-I-K2-P8.4;12;12;KEM-19-007;KEM-43;Uspoređuje entalpiju hidratacije i kristalne rešetke.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;3;Potvrđeno
+KEM-2013-I-K2-P9.1;13;13;KEM-16-008;KEM-12;Piše jednadžbu dobivanja vodika s agregacijskim stanjima.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;4;Potvrđeno
+KEM-2013-I-K2-P9.2;13;13;KEM-16-007;KEM-12;Imenuje smjesu plinovitih produkata.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;4;Potvrđeno
+KEM-2013-I-K2-P9.3;13;13;KEM-16-009;KEM-22;Određuje redoks ulogu reaktanta.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;4;Potvrđeno
+KEM-2013-I-K2-P10.1;14;14;KEM-16-002;KEM-07;Računa volumen kiseline za zadani ostatak hidroksidnih iona.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;4;Potvrđeno
+KEM-2013-I-K2-P10.2;14;14;KEM-12-010;KEM-19;Računa pH iz koncentracije oksonijevih iona.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;4;Potvrđeno
+KEM-2013-I-K2-P11.1;15;15;KEM-17-002;KEM-30;Određuje produkt reakcije fenola s lužinom.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;4;Potvrđeno
+KEM-2013-I-K2-P11.2;15;15;KEM-13-015;KEM-28;Imenuje produkt reakcije alkohola s halogenovodikom.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;4;Potvrđeno
+KEM-2013-I-K2-P11.3;15;15;KEM-17-003;KEM-30;Piše jednadžbu dobivanja aromatskoga etera.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;4;Potvrđeno
+KEM-2013-I-K2-P11.4;15;15;KEM-17-006;KEM-33;Piše jednadžbu dokazne reakcije za aldehid.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;4;Potvrđeno
+KEM-2013-I-K2-P11.5;15;15;KEM-13-014;KEM-30;Crta formulu spoja iz naziva.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;4;Potvrđeno
+KEM-2013-I-K2-P11.6;15;15;KEM-17-005;KEM-28;Određuje vrstu organske reakcije.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;5;Potvrđeno
+KEM-2013-I-K2-P12.1;16;16;KEM-11-007;KEM-09;Računa masu otopljene tvari iz molalnosti.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;5;Potvrđeno
+KEM-2013-I-K2-P12.2;16;16;KEM-12-007;KEM-09;Računa talište otopine neelektrolita.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;5;Potvrđeno
+KEM-2013-I-K2-P12.3;16;16;KEM-12-007;KEM-09;Računa molarnu masu iz sniženja ledišta.;30bbaff2d9fa0044d0a78ad41bf0a72722934475f987561caec87b26541d37bb;5;Potvrđeno

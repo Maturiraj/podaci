@@ -1,0 +1,65 @@
+15-001|Pretposljednja rečenica izrijekom imenuje povratnu kartu.
+15-002|Pismo odvojeno imenuje predmet, namjeru ohrabrivanja i tvrdnju o bliskosti.
+15-003|Uzročna surečenica izriče strah, a odgoda otvaranja pokazuje posljedicu.
+15-004|Odlazak i odnos s ocem zajedno obuhvaćaju pripovijest.
+15-005|Otac pomaže pri odlasku i ostavlja kartu. Oba podatka dopuštaju obrazloženu drukčiju interpretaciju.
+15-006|Karta mijenja početnu pretpostavku da je otac zabranio odlazak.
+15-007|Kći pod zabranom podrazumijeva sprečavanje putovanja.
+15-008|Slika šivanja povezuje fizičku udaljenost s obnovljenim odnosom.
+15-009|Parafraza razrješuje eliptičan odgovor o pratnji do vlaka.
+15-010|Uvrštavanje imenica na mjesto zamjenica vraća vršitelja i predmet radnje.
+15-011|Prilog sinoć i povratak u jutro omogućuju rekonstrukciju redoslijeda.
+16-001|Razdvaja kćerino znanje o vlastitom strahu od zaključka o očevim motivima.
+16-002|Rad i dug objašnjavaju uvjetovanost odluke. Riječ je o autorskom primjeru poetike.
+16-003|Promjena mjesta raspleta provjerava ovisi li neizvjesnost o strukturi.
+17-001|Broj učenika koji traže promjenu razlikuje se od broja posjeta.
+17-002|Vrijeme izlaska iz škole izravno utječe na izbor termina.
+17-003|Riječ zato povezuje zatvaranje i zahtjev učenika.
+17-004|Usporedba daje učestalost po smjenama bez izmišljanja omjera.
+17-005|Zagovaranje prijedloga razlikuje se od završnoga poziva na sudjelovanje.
+17-006|Tema je sužena na pokus utorkom u školskoj knjižnici.
+17-007|Prestanak priprema mogući je uzrok budućeg pada, bez tvrdnje o dokazanoj vezi.
+17-008|Jednak pristup knjigama povezuje podatke o smjenama i prijedlog urednice.
+17-009|Parafraza čuva omjer i vremenski okvir.
+17-010|Probno trajanje podrazumijeva procjenu prije stalne odluke.
+17-011|Stanka prve smjene i zauzetost druge razrješuju na koga se odnosi zamjenica.
+17-012|Četrdeset od 120 posjeta jest trećina. Broj različitih osoba ne može se izračunati.
+17-013|Podrška produljenju može supostojati s oprezom pri zaključivanju.
+17-014|Broj posjeta je provjerljiv, pravednost je prosudba.
+17-015|Zahtjev učenika i porast posjeta dvije su različite vrste potpore.
+17-016|Retoričko pitanje navodi čitatelja na razmatranje pravednosti.
+17-017|Slijed problema, podataka i poziva objašnjava kako članak potiče djelovanje.
+17-018|Prijenos u zapisnik pokazuje što se gubi uklanjanjem retoričkoga pitanja.
+17-019|Uklanjanje objašnjenja o natjecanjima slabi opravdanje za daljnje praćenje.
+17-020|Postotak, puni stupac, sitna napomena, prodajna namjera i uzorak uspoređeni su s dosegom evidencije.
+18-001|Držićevo djelo traži prepoznavanje autora i vrste uz razdoblje u odgovoru.
+18-002|Razlikuje govor jednoga lika od izmjene replika.
+18-003|Društveni uvjeti i svakodnevica zajednički upućuju na realizam.
+18-004|Anina odluka zbog stanarine upućuje na socijalnu karakterizaciju.
+18-005|Početni razgovor stražara i završetak monologa zajedno identificiraju dramu i omogućuju tumačenje sumnje.
+19-001|Ispred glavne surečenice u inverziji umeće se zarez.
+19-002|U kontekstu glagola čitanja riječ brzo označuje način.
+19-003|Isti oblik razlikuje se prema glagolskoj dopuni i prijedlogu.
+19-004|Dvije prefiksalne izvedenice podupiru isto ograničeno pravilo o d ispred p.
+19-005|U prvom licu jednine kondicionala potreban je oblik bih.
+19-006|Prihvaćena su oba uzročna veznika uz razliku prema vremenskom značenju.
+19-007|Odustajanje je značenje cijeloga izraza u kontekstu projekta.
+19-008|Datiranje ploče povezano je s razvojem glagoljice i hrvatskim značajkama jezika.
+20-001|Rečenica o produljenju utorkom obuhvaća temu i učinke.
+20-002|Glagol potaknuti upućuje na očekivani učinak članka.
+20-003|Prenosi oba dijela uredničina stava bez dodavanja vlastite procjene.
+20-004|Tri misli obuhvaćaju problem, rezultat pokusa i ograničenje.
+20-005|Udio posjeta nakon 18 sati podupire tvrdnju o korištenju termina.
+20-006|Pripreme mogu mijenjati tumačenje rasta, promjena zastora nema potporu u tekstu kao uzrok.
+20-007|Izravni poziv preoblikovan je u izvještavanje u trećoj osobi.
+20-008|Razlika između htio i htjeli objašnjava ispravak oblika.
+20-009|Suprotnim veznikom učenik povezuje rast i moguće drugo objašnjenje.
+21-001|Tvrdnja o odgodi i provjeri ima oslonac u dvama različitim prizorima.
+21-002|Dva navoda daju oslonac za parafrazu zahtjeva i provjeru doslovnosti citata o kraljevoj savjesti.
+21-003|Radni prijevod završetka monologa pokazuje sumnju, najavu i metaforu zamke.
+21-004|Monolog i umetnuta predstava povezuju se sa samopropitivanjem u humanizmu.
+21-005|Nacrt vraća zaključak na problem zadan u uvodu. Cijeli primjer nalazi se u H27.
+21-006|Kriterij razlikuje dva argumentacijska odlomka i traži prijelaz od dvojbe prema provjeri.
+21-007|Zamjena razgovornih izraza preciznim glagolima čini vidljivima i sumnju i djelovanje.
+21-008|Monolog i predstava u predstavi protumačeni su u kontekstu renesansne tragedije osvete.
+21-009|Lektura obuhvaća tvorbu pridjeva od stranog imena te preoblikovanje zavisnoga pitanja.

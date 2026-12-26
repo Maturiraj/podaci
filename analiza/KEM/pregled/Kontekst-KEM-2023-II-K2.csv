@@ -1,0 +1,34 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2023-II-K2-P1.1;4;4;KEM-13-014;KEM-27;Crta strukturnu formulu halogenalkana prema nazivu.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;2;Potvrđeno
+KEM-2023-II-K2-P1.2;4;4;KEM-13-012;KEM-16;Imenuje binarnu sol prema formuli.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;2;Potvrđeno
+KEM-2023-II-K2-P2.1;5;5;KEM-11-007;KEM-09;Računa masu soli za otopinu zadanog masenog udjela.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;2;Potvrđeno
+KEM-2023-II-K2-P2.2;5;5;KEM-12-007;KEM-09;Računa ledište otopine soli.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;2;Potvrđeno
+KEM-2023-II-K2-P3.1;6;6;KEM-18-002;KEM-17;Računa konstantu ravnoteže iz ravnotežnih koncentracija.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;2;Potvrđeno
+KEM-2023-II-K2-P3.2;6;6;KEM-18-004;KEM-18;Iz utjecaja zagrijavanja zaključuje o energijskoj vrsti reakcije.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;2;Potvrđeno
+KEM-2023-II-K2-P4;7;7;KEM-20-007;KEM-26;Računa jakost struje potrebnu za izlučivanje zadane mase metala.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;2;Potvrđeno
+KEM-2023-II-K2-P5.1;8;8;KEM-14-002;KEM-29;Označava asimetrični ugljikov atom u molekuli.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;2;Potvrđeno
+KEM-2023-II-K2-P5.2;8;8;KEM-17-005;KEM-28;Određuje vrstu reakcije dokazivanja nezasićenosti.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;2;Potvrđeno
+KEM-2023-II-K2-P6.1;9;9;KEM-12-010;KEM-19;Računa pH iz omjera koncentracija iona.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P6.2;9;9;KEM-12-010;KEM-19;Računa koncentraciju oksonijevih iona iz pH.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P6.3;9;9;KEM-16-007;KEM-15;Predviđa plin koji nastaje reakcijom hidrogenkarbonata s kiselinom.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P7.1;10;10;KEM-20-003;KEM-25;Iz napona članka određuje nepoznati metal.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P7.2;10;10;KEM-20-004;KEM-25;Piše ukupnu jednadžbu reakcije u članku.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P7.3;10;10;KEM-20-001;KEM-25;Shematski prikazuje galvanski članak.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P8.1;11;11;KEM-15-006;KEM-41;Imenuje pojavu više kristalnih oblika iste tvari.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P8.2;11;11;KEM-15-006;KEM-41;Razvrstava kristal prema građevnim jedinkama.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P8.3;11;11;KEM-16-008;KEM-15;Piše jednadžbu otapanja karbonata uz ugljikov dioksid.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P9.1;12;12;KEM-11-006;KEM-08;Računa volumen plina jednadžbom stanja.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P9.2;12;12;KEM-13-001;KEM-19;Iz boje indikatora određuje kiselost otopine.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P9.3;12;12;KEM-14-003;KEM-05;Crta Lewisovu strukturu poliatomskog iona.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P9.4;12;12;KEM-16-008;KEM-15;Ključ uz toplinski raspad navodi vodu u tekućem stanju, a pri temperaturi raspada ona nastaje kao para.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Otvoreno
+KEM-2023-II-K2-P10.1;13;13;KEM-16-008;KEM-12;Piše jednadžbu nastajanja vode iz elemenata.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P10.2;13;13;KEM-16-003|KEM-16-002;KEM-10;Određuje mjerodavni reaktant i računa masu produkta.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;3;Potvrđeno
+KEM-2023-II-K2-P10.3;13;13;KEM-14-005;KEM-02;Imenuje ugljikovodik izoelektronski s vodom.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;4;Potvrđeno
+KEM-2023-II-K2-P11.1;14;14;KEM-17-002;KEM-28;Određuje reagens za adiciju na alken.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;4;Potvrđeno
+KEM-2023-II-K2-P11.2;14;14;KEM-17-002;KEM-28;Određuje alkan iz kojeg supstitucijom nastaje halogenalkan.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;4;Potvrđeno
+KEM-2023-II-K2-P11.3;15;15;KEM-17-003;KEM-27;Piše jednadžbu potpunog izgaranja alkena.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;4;Potvrđeno
+KEM-2023-II-K2-P11.4;15;15;KEM-13-014;KEM-29;Crta strukturnu formulu geometrijskog izomera.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;4;Potvrđeno
+KEM-2023-II-K2-P12.1;16;16;KEM-17-001;KEM-23;Piše polureakciju redukcije.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;4;Potvrđeno
+KEM-2023-II-K2-P12.2;16;16;KEM-16-002;KEM-07;Računa volumen nastalog plina iz množine reaktanta.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;4;Potvrđeno
+KEM-2023-II-K2-P12.3;16;17;KEM-16-009;KEM-22;Određuje oksidacijski broj halogena u soli.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;4;Potvrđeno
+KEM-2023-II-K2-P12.4;16;17;KEM-18-004;KEM-18;Procjenjuje utjecaj tlaka na ravnotežu.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;4;Potvrđeno

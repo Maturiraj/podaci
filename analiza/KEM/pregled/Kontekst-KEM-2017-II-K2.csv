@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2017-II-K2-P1.1;4;4;KEM-13-012;KEM-16;Imenuje sol iz formule.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;2;Potvrđeno
+KEM-2017-II-K2-P1.2;4;4;KEM-13-012;KEM-31;Piše formulu estera iz naziva.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;2;Potvrđeno
+KEM-2017-II-K2-P2.1;5;5;KEM-12-009;KEM-13;Piše protolizu slabe organske kiseline i označava konjugirane parove.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;2;Potvrđeno
+KEM-2017-II-K2-P2.2;5;5;KEM-12-010;KEM-19;Računa pH iz koncentracije oksonijevih iona.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;2;Potvrđeno
+KEM-2017-II-K2-P3.1;6;6;KEM-12-005;KEM-09;Računa gustoću tekućine iz mase i volumena.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;2;Potvrđeno
+KEM-2017-II-K2-P3.2;6;6;KEM-11-004;KEM-06;Određuje molekulsku formulu iz masenih udjela i molarne mase.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;2;Potvrđeno
+KEM-2017-II-K2-P4.1;7;7;KEM-17-003;KEM-27;Piše jednadžbu pirolize alkana.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;2;Potvrđeno
+KEM-2017-II-K2-P4.2;7;7;KEM-17-003;KEM-28;Piše jednadžbu halogeniranja alkana.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;2;Potvrđeno
+KEM-2017-II-K2-P4.3;7;7;KEM-17-005;KEM-28;Određuje vrstu reakcije alkana s halogenom.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;2;Potvrđeno
+KEM-2017-II-K2-P4.4;7;7;KEM-13-015;KEM-28;Imenuje produkt adicije halogena na alken.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;2;Potvrđeno
+KEM-2017-II-K2-P5.1;8;8;KEM-13-011;KEM-20;Djelomično. Crta titracijsku krivulju iz tabličnih podataka.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;3;Potvrđeno
+KEM-2017-II-K2-P5.2;9;9;KEM-12-011;KEM-19;Određuje pH u točki ekvivalencije jake kiseline i jake baze.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;3;Potvrđeno
+KEM-2017-II-K2-P5.3;9;9;KEM-18-006;KEM-20;Računa koncentraciju kiseline iz rezultata titracije.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;3;Potvrđeno
+KEM-2017-II-K2-P5.4;9;9;KEM-13-006;KEM-45;Navodi zaštitnu opremu za rad s nagrizajućom tvari.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;3;Potvrđeno
+KEM-2017-II-K2-P6.1;10;10;KEM-20-001;KEM-25;Shematski prikazuje galvanski članak.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;3;Potvrđeno
+KEM-2017-II-K2-P6.2;10;10;KEM-20-003;KEM-25;Računa razliku standardnih elektrodnih potencijala.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;3;Potvrđeno
+KEM-2017-II-K2-P6.3;10;10;KEM-20-002;KEM-25;Određuje elektrodu kojoj raste masa.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;3;Potvrđeno
+KEM-2017-II-K2-P7.1;11;11;KEM-16-002;KEM-07;Računa masu produkta termičke razgradnje.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;3;Potvrđeno
+KEM-2017-II-K2-P7.2;11;11;KEM-16-004;KEM-11;Računa iskorištenje reakcije.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;3;Potvrđeno
+KEM-2017-II-K2-P7.3;11;11;KEM-14-014;KEM-05;Određuje prostornu građu molekule.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;3;Potvrđeno
+KEM-2017-II-K2-P8.1;12;12;KEM-16-008;KEM-15;Piše jednadžbu dobivanja amonijaka iz amonijeve soli.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;4;Potvrđeno
+KEM-2017-II-K2-P8.2;12;12;KEM-13-010;KEM-45;Objašnjava način skupljanja plina prema gustoći.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;4;Potvrđeno
+KEM-2017-II-K2-P8.3;12;12;KEM-13-011;KEM-45;Iz pokusa zaključuje o dvama svojstvima plina.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;4;Potvrđeno
+KEM-2017-II-K2-P9.1;13;13;KEM-16-003;KEM-10;Određuje mjerodavni reaktant iz mase i množinske koncentracije.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;4;Potvrđeno
+KEM-2017-II-K2-P9.2;13;13;KEM-16-008;KEM-14;Piše jednadžbu taloženja hidroksida željeza.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;4;Potvrđeno
+KEM-2017-II-K2-P10.1;14;14;KEM-16-001;KEM-07;Iz dijagrama zapisuje jednadžbu reakcije.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;4;Potvrđeno
+KEM-2017-II-K2-P10.2;14;14;KEM-17-010;KEM-42;Predviđa utjecaj temperature na brzinu reakcije.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;4;Potvrđeno
+KEM-2017-II-K2-P10.3;15;15;KEM-17-009;KEM-42;Uspoređuje prosječne brzine u dvama intervalima.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;4;Potvrđeno
+KEM-2017-II-K2-P10.4;15;15;KEM-17-011;KEM-42;Ucrtava koncentraciju katalizatora na kraju promatranja.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;4;Potvrđeno
+KEM-2017-II-K2-P11.1;16;16;KEM-17-004;KEM-35;Crta strukturu dipeptida.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;5;Potvrđeno
+KEM-2017-II-K2-P11.2;16;16;KEM-14-006;KEM-06;Računa masu jedne molekule.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;5;Potvrđeno
+KEM-2017-II-K2-P12.1;17;17;KEM-17-003;KEM-30;Piše jednadžbu gorenja alkohola.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;5;Potvrđeno
+KEM-2017-II-K2-P12.2;17;17;KEM-16-004;KEM-11;Računa iskorištenje iz izmjerene i teorijske topline.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;5;Potvrđeno
+KEM-2017-II-K2-P13.1;18;18;KEM-17-001;KEM-23;Piše polureakcije i ukupnu jednadžbu gorenja metala.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;5;Potvrđeno
+KEM-2017-II-K2-P13.2;18;18;KEM-16-007;KEM-14;Predviđa produkt reakcije metalnoga oksida s vodom.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;5;Potvrđeno
+KEM-2017-II-K2-P14.1;19;19;KEM-13-014;KEM-30;Crta strukturu soli fenola.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;6;Potvrđeno
+KEM-2017-II-K2-P14.2;19;19;KEM-12-005;KEM-09;Djelomično. Iz gustoće i brida ćelije računa broj atoma u ćeliji.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;6;Potvrđeno
+KEM-2017-II-K2-P15.1;20;20;KEM-12-002;KEM-41;Imenuje sile među slojevima grafita.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;6;Potvrđeno
+KEM-2017-II-K2-P15.2;20;20;KEM-16-008;KEM-12;Piše jednadžbu nepotpunoga izgaranja ugljika.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;6;Potvrđeno
+KEM-2017-II-K2-P16.1;21;21;KEM-18-001;KEM-17;Piše izraz za konstantu ravnoteže esterifikacije.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;6;Potvrđeno
+KEM-2017-II-K2-P16.2;21;21;KEM-18-002;KEM-17;Računa ravnotežnu množinu iz konstante ravnoteže.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;6;Potvrđeno
+KEM-2017-II-K2-P17.1;22;22;KEM-16-008;KEM-15;Piše jednadžbu neutralizacije.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;6;Potvrđeno
+KEM-2017-II-K2-P17.2;22;22;KEM-16-002;KEM-07;Računa množinu lužine za neutralizaciju dvoprotonske kiseline.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;6;Potvrđeno
+KEM-2017-II-K2-P18.1;23;23;KEM-16-002|KEM-11-006;KEM-08;Računa volumen nastaloga plina, pri čemu je jednadžba u zadatku otisnuta neizjednačena bez utjecaja na rezultat.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;7;Potvrđeno
+KEM-2017-II-K2-P18.2;23;23;KEM-19-001;KEM-43;Opisuje izmjenu tvari i energije izoliranoga sustava s okolinom.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;7;Potvrđeno

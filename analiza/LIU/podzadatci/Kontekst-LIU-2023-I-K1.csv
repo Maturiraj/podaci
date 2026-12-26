@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2023-I-K1-P17.1;20;20;LIU-11-001;LIU-11;Označeni otvor locira u gornjoj zoni glavnoga broda i povezuje ga s osvjetljenjem unutrašnjosti.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P17.2;20;20;LIU-11-001;LIU-11;Veliki luk prepoznaje kao razdjelnicu između broda i prostora svetišta.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P17.3;20;20;LIU-11-001;LIU-11;Na završetku broda razlikuje zakrivljeni pokrov svetišta od njegova okomitog zida.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P17.4;20;20;LIU-11-001;LIU-11;Nad oltarom prepoznaje zasebnu malu nadgradnju oslonjenu na stupove.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P18.1;21;21;LIU-11-002;LIU-10;Reprezentativnu građevinu prepoznaje prema oblikovanju rezidencijalnog sklopa.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P18.2;21;21;LIU-11-001;LIU-11;Antičku sakralnu građevinu prepoznaje po rasporedu hramskoga pročelja i tijela građevine.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P18.3;21;21;LIU-11-002;LIU-10;Na prikazu prepoznaje kršćansku sakralnu funkciju prema tipu povijesne arhitekture.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P18.4;21;21;LIU-11-002;LIU-10;Reprezentativnu kazališnu zgradu povezuje s izvornom namjenom izvođenja opere.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P19.1;22;22;LIU-12-009;LIU-03;Mrežu izraženih metalnih elemenata povezuje s vidljivim načinom prijenosa opterećenja.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P19.2;22;22;LIU-12-009;LIU-03;Primjer povezuje s konzolnim oslanjanjem prema volumenu istaknutom iznad donje ravnine.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P19.3;22;22;LIU-12-009;LIU-03;Odvaja nosivi kostur građevine od pretpostavke da je svaki vanjski zid nosiv.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P19.4;22;22;LIU-12-009;LIU-03;Zakrivljeni krov prepoznaje kao nosivu plohu usporedbom debljine i kontinuiteta materijala.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P20.1;23;23;LIU-10-004;LIU-06;Odnos likova i prepoznatljivih atributa čita kao prizor iz mitološkog skupa priča.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P20.2;23;23;LIU-10-004;LIU-06;U odjeći, gestama i odnosu figura prepoznaje konvenciju aristokratskog udvaranja.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P20.3;23;23;LIU-10-004;LIU-06;U prikazanoj radnji raspoznaje trag svakodnevice i običnih životnih poslova.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P20.4;23;23;LIU-12-002;LIU-16;Sakralnu temu prepoznaje prema figuralnim obilježjima i rasporedu svetih motiva.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P21.1;24;24;LIU-13-004;LIU-20;Prikazani modni detalj prepoznaje kao znak suvremene popularne kulture.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P21.2;24;24;LIU-13-004;LIU-20;Valutni motiv čita kao referenciju na stabilnost novca i društveno vrednovanje.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P21.3;24;24;LIU-13-004;LIU-20;Tiskani umetak u kolažu razlikuje od naslikanih i drugih pronađenih motiva.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P21.4;24;24;LIU-13-004;LIU-20;Označeni predmet tumači metaforički prema vezi pisanja ili javnog informiranja i intelektualnog djelovanja.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P22.1;25;25;LIU-10-002;LIU-03;Na instalaciji sa životinjom razlikuje sačuvani predmet, prozirnu posudu i medij u kojem se nalazi.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P22.2;25;25;LIU-10-002;LIU-03;U figuralnom objektu prepoznaje sastavljanje različitih gotovih ploha i slojeva odjeće.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P22.3;25;25;LIU-10-002;LIU-03;Tekstilne i krute obojene dijelove razlikuje prema vidljivom odnosu površine i objekta.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P22.4;25;25;LIU-10-002;LIU-03;U izvedbenom radu tumači vezu površine papira, nasutog materijala i neposredne uporabe tijela.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P23.1;26;26;LIU-10-003;LIU-08;U razlomljenom prizoru uočava konstrukciju optičkog dojma pokreta i brzine.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P23.2;26;26;LIU-10-003;LIU-08;Oštru deformaciju i sukob boja povezuje sa slikarskim iskazom snažnog osjećaja.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P23.3;26;26;LIU-10-003;LIU-08;U predmetnim oblicima prati geometrijsku razgradnju i prikaz iz više smjerova.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P23.4;26;26;LIU-10-003;LIU-08;Na apstraktnoj slici prepoznaje pravilnu mrežu i ograničeni izbor čistih boja.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P24.1;27;27;LIU-12-002;LIU-16;Motiv čita putem njegova simboličkoga značenja izvan doslovnog prikaza.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P24.2;27;27;LIU-12-002;LIU-16;Iz sažetog broja figura i atributa rekonstruira opsežniju svetu pripovijest.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P24.3;27;27;LIU-12-002;LIU-16;Prizor tumači prema slijedu radnji i odnosu više likova.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P24.4;27;27;LIU-12-002;LIU-16;Veličinu likova tumači prema pripisanoj važnosti unutar sakralne hijerarhije.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P25.1;28;28;LIU-11-009;LIU-13;Urbanističku cjelinu smješta u povijesni stil prema pravilnosti prostora i naglašenom planiranju.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P25.2;28;28;LIU-11-009;LIU-13;Povijesnu gradsku strukturu čita prema zbijenosti i odnosu gradskih ulica prema crkvenoj jezgri.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P25.3;28;28;LIU-11-009;LIU-13;Reprezentativnu cjelinu povezuje sa stilom prema prostornoj dramatizaciji glavnih osi.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P25.4;28;28;LIU-11-009;LIU-13;Gradsku strukturu prepoznaje prema ranosrednjovjekovnom oblikovanju prostornog središta i ruba.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P26.1;29;29;LIU-10-006;LIU-05;Prisutnost tijela u postupku tumači prema odnosu umjetnika, izloženosti i izazivanju straha.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P26.2;29;29;LIU-10-006;LIU-05;Razliku između umjetnice i gledatelja čita kroz dopuštenu intervenciju publike u tijek izvedbe.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P26.3;29;29;LIU-10-006;LIU-05;Javnu akciju prepoznaje po načinu na koji izlaganje tijela mijenja odnos prema prostoru i prolaznicima.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno
+LIU-2023-I-K1-P26.4;29;29;LIU-10-006;LIU-05;Na uporabu tijela gleda kroz kritičko propitivanje privremenih obrazaca koji se javno prihvaćaju.;214de2c5076de4233c8734250ca1dfad48db04b80319b9bbc3a36bc900b97856;1;Potvrđeno

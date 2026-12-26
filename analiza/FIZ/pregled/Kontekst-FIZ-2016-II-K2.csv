@@ -1,0 +1,12 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2016-II-K2-P25;4;4;FIZ-D22-009;FIZ-04;Dvije dionice različitih brzina daju ukupno vrijeme potrebno za srednju brzinu cijelog puta.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;1;Potvrđeno
+FIZ-2016-II-K2-P26;4;4;FIZ-D23-011;FIZ-11;Tražena dubina računa se iz viška ukupnog tlaka nad atmosferskim tlakom.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;1;Potvrđeno
+FIZ-2016-II-K2-P27;5;5;FIZ-D24-003;FIZ-15;Masa posude, primljena toplina i temperaturni porast određuju specifični toplinski kapacitet stakla.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;1;Potvrđeno
+FIZ-2016-II-K2-P28;5;5;FIZ-D25-002;FIZ-20;Gustoća namotaja i struja daju magnetsku indukciju u modelu duge zavojnice.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;1;Potvrđeno
+FIZ-2016-II-K2-P29;6;6;FIZ-D25-015;FIZ-23;Snaga koju zvučnik jednoliko raspodjeljuje po zadanoj površini određuje emitirani intenzitet.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;1;Potvrđeno
+FIZ-2016-II-K2-P30;6;6;FIZ-D26-006;FIZ-27;Izlazni rad kalija jest razlika energije fotona i najveće kinetičke energije elektrona.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;2;Potvrđeno
+FIZ-2016-II-K2-P31;7;7;FIZ-D22-010|FIZ-D22-013;FIZ-04|FIZ-06;Nakon prestanka vučne sile kinetičko trenje određuje stalno usporenje i vrijeme zaustavljanja.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;2;Potvrđeno
+FIZ-2016-II-K2-P32;7;7;FIZ-D24-003|FIZ-D24-006|FIZ-D22-006;FIZ-15|FIZ-02;Rad se određuje s p,V grafa te se s predanom toplinom povezuje promjenom unutarnje energije.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;2;Potvrđeno
+FIZ-2016-II-K2-P33;8;8;FIZ-D24-007;FIZ-16;Nakon dodira jednakih kugla očuvani se naboj podijeli, a Coulombova sila nakon razdvajanja određuje se iz novih naboja.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;2;Potvrđeno
+FIZ-2016-II-K2-P34;8;8;FIZ-D26-002;FIZ-25;Jednadžba tanke divergentne leće uz odgovarajuće predznake daje udaljenost i povećanje virtualne slike.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;2;Potvrđeno
+FIZ-2016-II-K2-P35;9;9;FIZ-D26-011;FIZ-29;Masa uzorka daje broj jezgara joda, a vrijeme poluraspada konstantu potrebnu za izračun aktivnosti.;465d26660ff05878186108b8f2d34706004871a9805f9535bd7723f9aba01886;2;Potvrđeno

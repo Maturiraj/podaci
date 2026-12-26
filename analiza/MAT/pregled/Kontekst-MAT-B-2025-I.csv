@@ -1,0 +1,46 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2025-I-1;6;6;MAT-B-09-001|MAT-B-09-003;MAT-B P01|MAT-B P03;Vrijednosti ponuđenih izraza s korijenima računaju se i razvrstavaju prema racionalnosti.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-2;6;6;MAT-B-09-001;MAT-B P01;Ispituje se zatvorenost navedenih brojevnih skupova s obzirom na pojedine računske operacije.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-3;6;6;MAT-B-09-003|MAT-B-09-004;MAT-B P03;Umnožak faktora preuređuje se uz svojstva trećega korijena i odgovarajuće potencije.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-4;7;7;MAT-B-09-002;MAT-B P03;Dijeljenjem eksponencijalnih zapisa dobiva se broj skupina jednakog broja čestica.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-5;7;7;MAT-B-09-007;MAT-B P02;Omjeri zarada triju osoba povezuju se u jednu razmjernu podjelu.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-6;7;7;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Dnevni postotci iz tablice povezuju se sa stalnom količinom ponuđenih ulaznica kako bi se dobio dnevni prosjek.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-7;8;8;MAT-B-09-005;MAT-B P04;Koeficijenti se uspoređuju s razvijenim kvadratom binoma.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-8;8;8;MAT-B-10-001;MAT-B P08;Dva uređena para iz tablice određuju predznake nagiba i odsječka.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-9;8;8;MAT-B-09-006|MAT-B-09-008;MAT-B P01|MAT-B P05;Djelomično. Izvodi se tablica predznaka linearnih faktora racionalne nejednadžbe uz isključenje nule nazivnika.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-10;9;9;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Prelazi se iz logaritamskoga oblika u potenciju pa se primjenjuje pravilo potenciranja, bez modeliranja.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-11;9;9;MAT-B-10-003;MAT-B P09;Prepoznaje se parabola koja se otvara prema dolje i ima negativan odsječak na ordinati.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-12;10;10;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;S grafa se očitava najmanja ordinata ograničena na zadani interval.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-13;10;10;MAT-B-10-005;MAT-B P17;Trošak iskopa po metru oblikuje aritmetički niz pa se računa ukupni zbroj.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-14;11;11;MAT-B-10-007;MAT-B N1;Prepoznaje se svojstvo koje vrijedi za svaki par sličnih trokuta.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-15;11;11;MAT-B-10-008;MAT-B P13;Jednakostranični trokut i promjer omogućuju povezivanje obodnoga kuta s odgovarajućim središnjim kutom.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-16;12;12;MAT-B-10-009;MAT-B N2;Na skici kvadra uspoređuju se prostorni pravci i utvrđuje koji siječe zadanu dijagonalu.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-17;12;12;MAT-B-10-014;MAT-B P14;Zadani odnos visine i promjera povezuje se s formulom volumena valjka.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-18;13;13;MAT-B-10-010;MAT-B P11;S mreže se očitavaju komponente dvaju vektora i zbrajaju po koordinatama.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-19;13;13;MAT-B-10-015;MAT-B P16;Medijan se određuje položajem srednjega elementa u sortiranom nizu.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-20;14;14;MAT-B-10-016;MAT-B N3;Traži se vjerojatnost komplementarnog događaja pri jednakim mogućnostima odabira.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-21;15;15;MAT-B-09-001;MAT-B P01;Traži se primjer racionalnog broja unutar otvorenog intervala.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-22;15;15;MAT-B-09-002|MAT-B-09-001;MAT-B P03|MAT-B P01;Rastav na proste faktore omogućuje usporedbu eksponenata i račun njihova zbroja.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-23;15;15;MAT-B-09-009;MAT-B P06;Kvadratna se jednadžba dovodi u standardni oblik i računaju se oba rješenja.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-24;15;15;MAT-B-10-002;MAT-B P08;Poznati početni i završni volumen određuju pravilo linearnog pražnjenja.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-25;16;16;MAT-B-09-011;MAT-B P10;Djelomično. Primjenjuje se višekratno postotno smanjenje u eksponencijalnom modelu uz zadano vrijeme, bez rješavanja eksponencijalne jednadžbe.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-26;16;16;MAT-B-10-011|MAT-B-10-012;MAT-B P08|MAT-B P12;Kut s pozitivnom apscisom daje nagib pravca. Ishodište određuje odsječak.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-27;16;16;MAT-B-10-008;MAT-B P13;Iz površine i polumjera upisane kružnice dobiva se poluopseg trokuta, a zatim opseg.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-28;16;16;MAT-B-10-007;MAT-B N1;Omjer površina prenosi se na omjer stranica jednakostraničnih trokuta.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-29;16;16;MAT-B-10-015;MAT-B P16;Iz prosjeka osam dana i sedam poznatih vrijednosti izvodi se osma temperatura.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-30;17;17;MAT-B-10-015;MAT-B P16;Frekvencije iz tablice povezuju se s veličinama isječaka kružnoga dijagrama. Ključ je grafički.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-31;17;17;MAT-B-09-002;MAT-B P03;Oba izraza preuređuju se u jednu potenciju zadane baze.;;;Skupina
+MAT-B-2025-I-31.1;17;17;MAT-B-09-002;MAT-B P03;Svođenjem obiju baza na pet primjenjuje se dijeljenje potencija s istom bazom.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-31.2;17;17;MAT-B-09-002;MAT-B P03;Izlučivanjem zajedničke potencije i preuređivanjem preostalog faktora dobiva se jedna potencija.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;1;Potvrđeno
+MAT-B-2025-I-32;18;18;MAT-B-09-007;MAT-B P02;Ista kontekstualna ponuda služi za udio mase i izračun jedinične cijene.;;;Skupina
+MAT-B-2025-I-32.1;18;18;MAT-B-09-007;MAT-B P02;Dio mase koji otpada na jednu vrstu iskazuje se kao postotak ukupne mase.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;2;Potvrđeno
+MAT-B-2025-I-32.2;18;18;MAT-B-09-007;MAT-B P02;Dvije kupnje određuju sustav linearnih jednadžbi za jedinične cijene.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;2;Potvrđeno
+MAT-B-2025-I-33;18;18;MAT-B-10-001|MAT-B-10-011|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Ista linearna funkcija zadaje graf i nazivnik funkcije kojoj se određuje domena.;;;Skupina
+MAT-B-2025-I-33.1;18;18;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Iz pravila linearne funkcije određuju se točke za crtanje pravca. Ključ je grafički.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;2;Potvrđeno
+MAT-B-2025-I-33.2;18;18;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Iz domene recipročnog izraza izuzima se nultočka zadane linearne funkcije.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;2;Potvrđeno
+MAT-B-2025-I-34;19;19;MAT-B-10-012|MAT-B-10-013;MAT-B P12;Iz istih podataka o trokutu računaju se visina i treća stranica.;;;Skupina
+MAT-B-2025-I-34.1;19;19;MAT-B-10-012;MAT-B P12;Visina na kraću stranicu dobiva se iz druge stranice i sinusa uključenoga kuta.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;2;Potvrđeno
+MAT-B-2025-I-34.2;19;19;MAT-B-10-013;MAT-B P12;Treća stranica određuje se poučkom o kosinusu iz dviju duljina i uključenoga kuta.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;2;Potvrđeno
+MAT-B-2025-I-35;19;19;MAT-B-10-012|MAT-B-10-014;MAT-B P12|MAT-B P14;Zajednički podatci o stošcu daju kut u osnom presjeku i volumen.;;;Skupina
+MAT-B-2025-I-35.1;19;19;MAT-B-10-012;MAT-B P12;Osni presjek stošca svodi određivanje traženog kuta na trigonometrijski omjer.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;2;Potvrđeno
+MAT-B-2025-I-35.2;19;19;MAT-B-10-014;MAT-B P14;Iz polumjera baze i visine izračunava se volumen stošca.;458abb5b157399f67502d58fa985726ea8cc61e34e368d2fa39cee84ed7dad2a;2;Potvrđeno

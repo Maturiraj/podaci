@@ -1,0 +1,22 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIL-2026-I-P1;10;10;FIL-09-001;FIL-02;Prepoznaje pitanje o prapočelu kao središte miletske filozofije.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P2;10;10;FIL-10-001;FIL-05;Prepoznaje determinizam prema tezi o predvidljivosti budućih stanja iz sadašnjih.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P3;10;10;FIL-11-003;FIL-08;Razlikuje analitički apriorni sud prema odnosu pojmova u sudu.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P4;11;11;FIL-11-004;FIL-09;Razlikuje teoriju istine kao podudarnosti sa stvarnošću od drugih teorija.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P5;11;11;FIL-12-006;FIL-11;Razlikuje normativnu moralnu prosudbu od opisnih iskaza.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P6;11;11;FIL-13-001;FIL-14;Povezuje račun ugode s njegovom ulogom u prosudbi moralne vrijednosti čina.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P7;11;11;FIL-12-006;FIL-11;Prepoznaje metaetičko istraživanje značenja moralnih iskaza.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P8;12;12;FIL-14-001;FIL-17;Identificira društveni ugovor kao teoretsko utemeljenje političke zajednice.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P9;12;12;FIL-14-006;FIL-20;Razlikuje političko učenje prema ulozi tradicije i odnosu prema naglim promjenama.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P10;12;12;FIL-14-001;FIL-16;Prepoznaje nositelja suverenosti u demokratskom poretku.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P11;13;13;FIL-09-004;FIL-02;Povezuje četiri metafizička pojma s njihovim suprotnostima.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P12;13;13;FIL-14-007;FIL-18|FIL-19|FIL-20;Povezuje četiri političkofilozofske tvrdnje s njihovim predstavnicima.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P13;14;14;FIL-09-002;FIL-02;Povezuje Spinozin pojam Boga s beskonačnom prirodom.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P14;14;14;FIL-10-001;FIL-03;Razlikuje Hegelovo polazište o racionalnosti zbilje od drugih sustava.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P15;14;14;FIL-11-004;FIL-08;Prepoznaje skepticizam prema težini uspostave sigurnoga suda među suprotstavljenim tvrdnjama.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P16;14;14;FIL-11-001;FIL-07;Povezuje znanje s istinitošću, opravdanjem i uvjetom da vjerovanje nije slučajno istinito.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P17;15;15;FIL-13-001;FIL-13;Razlikuje Kantovu autonomiju od utemeljenja normi u izvanjskim autoritetima.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P18;15;15;FIL-14-006;FIL-18;Djelomično. Povezuje autora Vladara s političkim opravdanjem iznimnih sredstava. Formulacija da su dopuštena sva raspoloživa sredstva preširoko sažima djelo.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P19;16;16;FIL-12-008;FIL-11;Razlikuje normativnu, deskriptivnu i metaetičku razinu istraživanja morala.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-P20;17;17;FIL-09-005;FIL-04;U zadanom primjeru žlice primjenjuje Aristotelovo objašnjenje tvarnog, djelatnog i svršnog uzroka. Model vrednovanja nastavlja se na sljedećoj stranici ključa.;da03d4e0e2cd67a7bb7ff36e46fb6cb34aae8bb809a577b26f3491541f58c9eb;1;Potvrđeno
+FIL-2026-I-E1;18;20;FIL-13-005|FIL-13-007|FIL-13-008|FIL-13-009;FIL-21|FIL-23|FIL-24;Smjernice traže analizu Suleymanovih argumenata o korisnosti, rizicima i nadzoru umjetne inteligencije te samostalnu etičku prosudbu tehnološke mogućnosti na primjerima postignuća i štete. Obrazac odvojeno prati uporabu pojmova, argumentaciju, primjere i navode te kompoziciju. Obrazac ne sadrži opisivače bodovnih razina.;1e449ed3d8cc213e00c03cdf4c99e25708d0d852691129d3e785da95f283f47b;5;Pisanje

@@ -1,0 +1,44 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2017-II-1;4;4;MAT-B-09-001;MAT-B P01;Ponuđene se vrijednosti uspoređuju s dvama zadanim razlomcima.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-2;4;4;MAT-B-09-001;MAT-B P01;Računaju se vrijednosti navedenih zapisa i utvrđuje cjelobrojnost.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-3;5;5;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Trajanje se rastavlja na dio prije ponoći i dio poslije ponoći.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-4;5;5;MAT-B-09-006;MAT-B P01;Dvije stroge granice prevode se u otvoreni interval.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-5;5;5;MAT-B-09-007|MAT-B-09-002;MAT-B P02|MAT-B P03;Milimetri se pretvaraju u decimetre pomoću odnosa jedinica.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-6;5;5;MAT-B-09-001;MAT-B P01;Provjeravaju se ponuđene brojčane tvrdnje.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-7;6;6;MAT-B-09-005;MAT-B P04;Razvijanjem ponuđenih zapisa provjerava se jednakost polinoma.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-8;6;6;MAT-B-09-010;MAT-B P06;Umnožak rješenja određuje se iz slobodnog i vodećega koeficijenta.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-9;6;6;MAT-B-09-008;MAT-B P05;Provjerava se koja ponuđena vrijednost zadovoljava zadanu nejednakost.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-10;7;7;MAT-B-10-008;MAT-B P13;Odnos tangente prema polumjeru i označeni kutovi određuju traženu mjeru.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-11;7;7;MAT-B-09-009|MAT-B-09-007;MAT-B P06|MAT-B P02;Brzine rada izražavaju se recipročnim vremenima, a njihov zbroj daje kvadratnu jednadžbu.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-12;8;8;MAT-B-10-001|MAT-B-10-002;MAT-B P08;Iz promjene argumenta i funkcijske vrijednosti izvodi se nagib pravca.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-13;8;8;MAT-B-09-005;MAT-B P04;Razlomak se faktorizira i krati radi očitavanja njegova brojnika.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-14;8;8;MAT-B-10-012;MAT-B P12;Djelomično. Iz kateta se dobiva hipotenuza, a visina se izvodi iz dvaju zapisa površine pravokutnog trokuta.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-15;9;9;MAT-B-10-014;MAT-B P14;Oplošje složenog tijela računa se iz vanjskih strana dvaju kvadara prema skici.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-16;9;9;MAT-B-10-002|MAT-B-09-007;MAT-B P08|MAT-B P02;Duljina i broj koraka daju brzine, kojima se određuje trenutak ili mjesto susreta.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-17;10;10;MAT-B-09-001|MAT-B-09-003;MAT-B P01|MAT-B P03;Računa se zadani brojevni izraz s korijenom i dijeljenjem.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-18;10;10;MAT-B-09-005;MAT-B P04;Iz formule s razlomkom izdvaja se tražena veličina.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-19;10;10;MAT-B-09-001;MAT-B P01;Cijeli se broj zaokružuje prema znamenki stotica.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-20;11;11;MAT-B-10-010;MAT-B P11;Djelomično. Sjecište dijagonala određuje polovište vektorske spojnice, odakle slijede koordinate suprotnog vrha.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-21;11;11;MAT-B-09-007;MAT-B P02;Iz konačne cijene i postotnog faktora porasta određuje se početna cijena goriva.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-22;11;11;MAT-B-09-007;MAT-B P02;Zasebno se rješavaju linearna jednadžba i sustav.;;;Skupina
+MAT-B-2017-II-22.1;11;11;MAT-B-09-007;MAT-B P02;Linearna se jednadžba sređuje otvaranjem zagrada i grupiranjem članova.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-22.2;11;11;MAT-B-09-007;MAT-B P02;Linearni se sustav rješava uklanjanjem nazivnika i eliminacijom.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-23;12;12;MAT-B-10-010|MAT-B-10-001|MAT-B-10-008;MAT-B P11|MAT-B P08|MAT-B P13;Odvojeno se određuje koordinatna duljina i crta funkcija opsega.;;;Skupina
+MAT-B-2017-II-23.1;12;12;MAT-B-10-010;MAT-B P11;Iz koordinatnih razlika računaju se duljine stranica pa se odabire najdulja.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-23.2;12;12;MAT-B-10-001|MAT-B-10-008;MAT-B P08|MAT-B P13;Opseg kružnice kao funkcija polumjera crta se za nenegativne argumente. Ključ je grafički.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-24;13;13;MAT-B-10-003;MAT-B P09;Ista parabola određuje maksimalnu vrijednost i pripadni graf.;;;Skupina
+MAT-B-2017-II-24.1;13;13;MAT-B-10-003;MAT-B P09;Maksimum kvadratne funkcije određuje se iz ordinate tjemena.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-24.2;13;13;MAT-B-10-003;MAT-B P09;Iz tjemena, smjera otvaranja i karakterističnih točaka crta se parabola. Ključ je grafički.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-25;14;14;MAT-B-09-008|MAT-B-09-011|MAT-B-09-002;MAT-B P05|MAT-B P10|MAT-B P03;Zasebno se rješavaju linearna nejednadžba i eksponencijalna jednadžba.;;;Skupina
+MAT-B-2017-II-25.1;14;14;MAT-B-09-008;MAT-B P05;Linearna se nejednadžba s razlomcima rješava svođenjem na zajednički nazivnik.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-25.2;14;14;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Eksponencijalna se jednadžba rješava preuređivanjem potencija bez modeliranja.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-26;14;14;MAT-B-09-007|MAT-B-09-005;MAT-B P02|MAT-B P04;Zasebno se modeliraju dobi i sređuje algebarski izraz.;;;Skupina
+MAT-B-2017-II-26.1;14;14;MAT-B-09-007;MAT-B P02;Dva uvjeta na sadašnju dob daju dob obiju osoba, a dodatni uvjet određuje proteklo vrijeme.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-26.2;14;14;MAT-B-09-005;MAT-B P04;Umnožak binoma razvija se i umanjuje za zadani kvadrat.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-27;15;15;MAT-B-10-015|MAT-B-09-007|MAT-B-10-002;MAT-B P16|MAT-B P02|MAT-B P08;Odvojeno se primjenjuje prosjek udaljenosti i opisuje model glasanja cvrčka.;;;Skupina
+MAT-B-2017-II-27.1;15;15;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Iz prosjeka se izvodi ukupna udaljenost, a minimum ostalih dana daje najveću preostalu vrijednost.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-27.2;15;15;MAT-B-10-002;MAT-B P08;Iz verbalnog opisa ovisnosti prepoznaju se koeficijent i konstanta linearnog modela.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-28;16;17;MAT-B-10-015|MAT-B-10-002;MAT-B P16|MAT-B P08;Isti grafovi gibanja daju početnu udaljenost, razmak susreta i intervale približavanja.;;;Skupina
+MAT-B-2017-II-28.1;16;16;MAT-B-10-015;MAT-B P16;Početna udaljenost očitava se kao razlika početnih ordinata.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-28.2;16;16;MAT-B-10-002|MAT-B-10-015;MAT-B P08|MAT-B P16;Iz dvaju sjecišta grafova očitavaju se vremena i računa razlika.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno
+MAT-B-2017-II-28.3;17;17;MAT-B-10-002|MAT-B-10-015;MAT-B P08|MAT-B P16;Na grafovima se izdvajaju intervali na kojima se njihova okomita udaljenost smanjuje.;7a70a817a00dc287dacb5f430bbbb6e32a052e679adf6d8dbf91ecaede7e0594;1;Potvrđeno

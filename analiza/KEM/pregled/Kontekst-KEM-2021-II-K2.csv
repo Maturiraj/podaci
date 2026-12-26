@@ -1,0 +1,33 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2021-II-K2-P1.1;4;4;KEM-13-015;KEM-27;Imenuje alken prema formuli.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;2;Potvrđeno
+KEM-2021-II-K2-P1.2;4;4;KEM-13-012;KEM-16;Piše formulu oksida prema nazivu.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;2;Potvrđeno
+KEM-2021-II-K2-P2.1;5;5;KEM-13-011;KEM-41;Djelomično. Prema broju atoma određuje tip kubične jedinične ćelije.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;2;Potvrđeno
+KEM-2021-II-K2-P2.2;5;5;KEM-12-005;KEM-41;Računa gustoću metala iz jedinične ćelije.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;2;Potvrđeno
+KEM-2021-II-K2-P3.1;6;6;KEM-16-009;KEM-22;Određuje oksidacijski broj klora u oksokiselini.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;2;Potvrđeno
+KEM-2021-II-K2-P3.2;6;6;KEM-17-001;KEM-23;Ključ kao produkt oksidacije navodi hipokloritni ion, a zadana jednadžba daje nedisociranu hipoklorastu kiselinu.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;2;Otvoreno
+KEM-2021-II-K2-P4;7;7;KEM-18-007;KEM-20;Iz pH i konstante ionizacije računa stupanj ionizacije.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;2;Potvrđeno
+KEM-2021-II-K2-P5.1;8;8;KEM-14-006;KEM-06;Računa masu jedne molekule.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;2;Potvrđeno
+KEM-2021-II-K2-P5.2;8;8;KEM-11-003;KEM-06;Računa maseni udio vodika u spoju.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;2;Potvrđeno
+KEM-2021-II-K2-P6;9;9;KEM-11-006|KEM-11-007;KEM-08;Iz masenoga udjela i gustoće računa volumen plina potreban za otopinu.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;3;Potvrđeno
+KEM-2021-II-K2-P7.1;10;10;KEM-13-011;KEM-19;Očitava volumen titranta s titracijske krivulje.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;3;Potvrđeno
+KEM-2021-II-K2-P7.2;10;10;KEM-13-001;KEM-19;Određuje boju indikatora u lužini.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;3;Potvrđeno
+KEM-2021-II-K2-P7.3;11;11;KEM-18-006;KEM-20;Računa koncentraciju lužine iz rezultata titracije.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;3;Potvrđeno
+KEM-2021-II-K2-P8.1;12;12;KEM-19-001;KEM-43;Određuje vrstu sustava prema izmjeni s okolinom.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;3;Potvrđeno
+KEM-2021-II-K2-P8.2;12;12;KEM-19-002;KEM-43;Iz promjene temperature razvrstava promjenu prema izmjeni topline.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;3;Potvrđeno
+KEM-2021-II-K2-P8.3;12;12;KEM-19-006;KEM-44;Crta entalpijski dijagram reakcije taloženja.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P9.1;13;13;KEM-16-007;KEM-14;Određuje plin nastao reakcijom metala s kiselinom i lužinom.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P9.2;13;13;KEM-16-008;KEM-14;Piše ionsku jednadžbu taloženja hidroksida.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P9.3;13;13;KEM-16-007;KEM-14;Određuje produkt otapanja amfoternoga hidroksida u lužini.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P9.4;13;13;KEM-16-008;KEM-15;Piše ionsku jednadžbu dokazivanja sulfatnih iona.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P10.1;14;14;KEM-17-003;KEM-31;Piše jednadžbu esterifikacije strukturnim formulama.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P10.2;14;14;KEM-17-005;KEM-30;Određuje vrstu reakcije dobivanja alkena iz alkohola.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P10.3;14;14;KEM-17-002;KEM-28;Određuje vrstu spoja nastaloga reakcijom alkohola s halogenovodikom.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P10.4;14;14;KEM-17-002;KEM-30;Određuje vrstu spoja nastaloga kondenzacijom alkohola.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P11.1;15;15;KEM-20-005;KEM-24;Prema elektrodnim potencijalima određuje najjači reducens.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P11.2;15;15;KEM-20-001;KEM-25;Shematski prikazuje galvanski članak.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P11.3;15;15;KEM-20-004;KEM-25;Piše ukupnu jednadžbu reakcije u članku.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P11.4;15;15;KEM-20-002;KEM-25;Određuje u kojoj se otopini smanjuje koncentracija iona.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;4;Potvrđeno
+KEM-2021-II-K2-P12.1;16;16;KEM-18-003;KEM-17;Iz dijagrama određuje tvar zadane ravnotežne koncentracije.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;5;Potvrđeno
+KEM-2021-II-K2-P12.2;16;16;KEM-17-008;KEM-42;Piše izraz za prosječnu brzinu reakcije.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;5;Potvrđeno
+KEM-2021-II-K2-P12.3;16;16;KEM-17-009;KEM-42;Računa prosječnu brzinu nastajanja produkta iz dijagrama.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;5;Potvrđeno
+KEM-2021-II-K2-P12.4;16;17;KEM-17-011;KEM-42;Procjenjuje utjecaj inhibitora na reakcijsku entalpiju.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;5;Potvrđeno

@@ -1,0 +1,20 @@
+B 0 86 154 5 Razlikovati što govornik želi od odluke domaćina koju prenosi.
+B 0 100 168 5 Izdvojiti što se promijenilo u dogovoru o pomoći i odvojiti to od zahvale za prethodnu ponudu.
+B 0 114 182 5 Prepoznati poticaj da sugovornik pođe na nastup iz očekivanog užitka i žaljenja zbog propuštene prilike.
+B 0 124 192 5 Razlikovati obavijest o sastanku skupine od onoga što govornik traži od osobe zbog zajedničkog rada.
+B 0 139 207 5 Povezati dopuštenje roditelja i uputu što ponijeti s glavnom svrhom poziva.
+B 0 280 312 7 Pratiti izgovorena slova prezimena, jer sam izgovor ne razlikuje ponuđene zapise.
+B 0 345 373 7 Razlikovati koliko je sugovornik platio svoju ulaznicu od najviše cijene i glasine koju prijatelj prenosi.
+B 0 404 426 7 Odvojiti dogovoreno vrijeme susreta ispred kina od početka filma.
+B 0 439 468 7 Razlikovati Billovu osobnu sklonost od boje kupljenog automobila i boja u kojima se model proizvodi.
+B 0 496 519 7 Pratiti kojim je poslom Christie trenutačno zauzeta i odvojiti ga od gotove zadaće i gradiva koje još treba ponoviti.
+B 0 601 680 7 Razlikovati odredište na kojem je Freda bila od mjesta od kojeg se udaljila.
+B 0 612 691 7 Odvojiti smještaj od mjesta gdje su večerali i činjenice da je ondje bila s prijateljem.
+B 0 625 704 7 Razlikovati koliko im je trajao odmor od toga koliko se na tom mjestu načelno može ostati.
+B 0 640 719 7 Odvojiti što su planirali raditi od aktivnosti kojoj se Freda posvetila zbog vremena.
+B 0 655 734 7 Razlikovati što joj se svidjelo upravo na ovom odmoru od pogleda koje inače voli i usputnog komentara o obrocima.
+B 0 819 903 7 Odvojiti kraj posluživanja doručka od preporuke za raniji završetak i vremena početka nastave.
+B 0 834 918 7 Razlikovati broj prostorije s računalima od sati u kojima je predviđena njihova uporaba.
+B 0 845 928 7 Razlučiti dan izleta od datuma za pripremu i predstavljanje projekata.
+B 0 859 942 8 Razlikovati za što nastavnik daje ulaznice od izbornog sadržaja koji nije uključen u cijenu tečaja.
+B 0 877 961 7 Provjeriti redoslijed izgovorenih znamenki broja za kontakt.

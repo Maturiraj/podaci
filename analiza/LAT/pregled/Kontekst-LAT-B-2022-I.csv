@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2022-I-1;4;4;LAT-B-34-001;LATB-09;Određuje službu zamjenice uz imenicu.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-2;4;4;LAT-B-33-003;LATB-04;Pretvara broj zapisan riječju u rimsku znamenku.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-3;4;4;LAT-B-34-005;LATB-13;Prevodi pitanje s gerundivom.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-4;5;5;LAT-B-34-001;LATB-09;Pronalazi indirektni objekt u rečenici.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-5;5;5;LAT-B-34-005;LATB-10;Prevodi akuzativ cilja s imenom grada.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-6;5;5;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-7;5;5;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice obilježje vode.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-8;6;6;LAT-B-34-005;LATB-13;Odabire prijevod stiha o željeznom dobu.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-9;6;6;LAT-B-34-004;LATB-13;Zaključuje smisao rečenice o vladavini boga.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-10;6;6;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-11;6;6;LAT-B-33-009;LATB-01;Prepoznaje antonim pridjeva.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-12;7;7;LAT-B-33-009;LATB-01;Prepoznaje značenje glagola.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-13;7;7;LAT-B-33-010;LATB-14;Povezuje suvremeni glagol sa značenjem latinske riječi.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-14;7;7;LAT-B-33-003;LATB-02;Određuje genitivni nastavak i rod imenice.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-15;7;7;LAT-B-33-009;LATB-01;Prepoznaje latinsku imenicu za zadano značenje.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-16;7;7;LAT-B-35-005;LATB-15;Povezuje antički grad s današnjim.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-17;8;8;LAT-B-35-002;LATB-15;Imenuje magistraturu zaduženu za popis građana.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-18;8;8;LAT-B-35-003;LATB-16;Imenuje boga s dva lica.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-19;8;8;LAT-B-35-008;LATB-14;Odabire izraz za zaključen predmet.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-20;8;8;LAT-B-35-001;LATB-15;Imenuje rijeku čiji je prelazak pokrenuo rat.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-21;10;12;LAT-B-34-001;LATB-09;Određuje službu imenice uz ime grada.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-22;10;12;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi odnosna zamjenica.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-23;10;12;LAT-B-34-004;LATB-13;Zaključuje na čemu autor temelji podatke.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-24;10;13;LAT-B-34-005;LATB-12;Prevodi ablativ apsolutni s imenicom.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-25;10;13;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz sa zamjenicom.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-26;10;13;LAT-B-34-004;LATB-13;Zaključuje koje obilježje narod nije imao.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-27;10;14;LAT-B-34-005;LATB-06;Prevodi perfektni glagolski oblik.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-28;10;14;LAT-B-34-004;LATB-13;Zaključuje o spajanju naroda.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-29;10;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što je omogućilo nastanak države.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-30;10;15;LAT-B-34-001;LATB-09;Određuje službu pridjeva u rečenici.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-31;10;15;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-32;10;15;LAT-B-34-001;LATB-09;Određuje službu zamjenice u genitivu.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-33;10;16;LAT-B-34-005;LATB-12;Prevodi nominativ s infinitivom.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-34;10;16;LAT-B-34-005;LATB-06;Prevodi perfekt deponentnoga glagola.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-35;10;16;LAT-B-34-004;LATB-13;Zaključuje u čemu država nije napredovala.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-36;10;17;LAT-B-34-001;LATB-09;Pronalazi indirektni objekt u rečenici.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;1;Potvrđeno
+LAT-B-2022-I-37;10;17;LAT-B-34-005;LATB-13;Prevodi izraz s prijedlogom za dio cjeline.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-38;10;17;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-39;10;18;LAT-B-34-001;LATB-09;Određuje službu riječi u rečenici.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-40;10;18;LAT-B-34-005;LATB-13;Prevodi dio rečenice o opasnostima.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-41;10;19;LAT-B-33-005;LATB-02;Preoblikuje imenicu u množinu.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-42;10;19;LAT-B-33-005;LATB-06;Preoblikuje indikativ perfekta u konjunktiv.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-43;10;19;LAT-B-33-005;LATB-04;Preoblikuje odnosnu zamjenicu u genitiv.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-44;10;20;LAT-B-33-003;LATB-02;Prepoznaje vrstu riječi.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-45;10;20;LAT-B-33-005;LATB-08;Preoblikuje particip prezenta u genitiv.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-46;10;20;LAT-B-33-003;LATB-05;Određuje stupanj priloga.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-47;10;20;LAT-B-33-005;LATB-03;Preoblikuje pridjev u komparativ.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-48;10;21;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-49;10;21;LAT-B-33-005;LATB-02;Preoblikuje imenicu u dativ jednine.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-50;10;21;LAT-B-33-005;LATB-02;Preoblikuje imenicu u genitiv množine.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-51;21;21;LAT-B-35-005;LATB-15;Povezuje antički grad s hrvatskim.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-52;21;21;LAT-B-35-003;LATB-16;Navodi latinski naziv višekatnica.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-53;22;22;LAT-B-35-001;LATB-16;Imenuje majku mitskoga junaka.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-54;22;22;LAT-B-35-001;LATB-15;Imenuje osobu koja je otkrila urotu.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno
+LAT-B-2022-I-55;22;22;LAT-B-35-001;LATB-15;Smješta rimski rat na kontinent.;916c231d80fe2b58d85f52712b119b36dc4a673b56ffa76d1e78520be14facec;2;Potvrđeno

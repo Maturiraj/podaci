@@ -1,0 +1,61 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2012-I-P1;4;4;SOC-09-011;S08;Prepoznaje se vrsta funkcije prema tome je li posljedica djelovanja očekivana.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P2;4;4;SOC-09-003;S03;Djelomično. Metoda stratifikacijskog istraživanja određuje se prema tome tko procjenjuje položaj ispitanika.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P3;4;4;SOC-10-007;S13;Društvena nejednakost prepoznaje se prema razlikama u dostupnosti društvenih dobara.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P4;4;4;;;Traži se stoljeće osamostaljivanja discipline, bez sociološkog tumačenja.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Povijesna iznimka
+SOC-2012-I-P5;5;5;SOC-09-013;S08;Razlikuju se Comteovi stadiji društvenog razvoja od drugih ponuđenih kategorija.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P6;5;5;SOC-09-012;S08;Autor se razvrstava u interakcionističku perspektivu.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P7;5;5;SOC-09-013;S08;Prepoznaje se sastavnica Weberova modela birokratskog ustroja.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P8;5;5;SOC-11-003;S20;Djelomično. Stil odlučivanja prepoznaje se prema tome koliko je vođa uključen u grupni proces.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P9;5;5;SOC-11-012;S24;Djelomično. Organizacija se prema Etzioniju razvrstava po vrsti poticaja članovima.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P10;6;6;SOC-11-021;S26;Djelomično. Provjerava se autorstvo pojma suvremenoga rizika bez njegova objašnjenja.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P11;6;6;SOC-11-004;S21;Djelomično. Identificira se grupa kao izvor mjerila za samoprocjenu, bez razlikovanja primarne i sekundarne grupe.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P12;6;6;SOC-11-002;S09;Imenuje se društveno usmjeravanje ponašanja prema prihvaćenim normama.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P13;6;6;SOC-10-005;S12;Prepoznaje se teorija koja devijantnost tumači društvenim značenjem i reakcijama.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P14;6;6;SOC-09-010;S09;Djelomično. Prepoznaje se stajalište o tuđoj kulturi prema mjerilima vlastite, bez usporedbe konkretnih norma.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P15;7;7;SOC-10-001;S09;Vrsta se kulture razlikuje prema rasprostranjenosti potrošnje i vrednovanju sadržaja.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P16;7;7;SOC-10-011;S16;Identitet se određuje prema naknadno stečenom zanimanju ili drugom društvenom izboru.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P17;7;7;SOC-11-009;S23;Učenje se razvrstava prema smjeru prijenosa znanja između naraštaja.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P18;7;7;SOC-11-010;S23;Prepoznaje se čimbenik koji djeluje tijekom odrastanja.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P19;7;7;SOC-11-011;S23;Djelomično. Imenuje se stajalište o utjecaju društvene okoline na ponašanje, bez primjera konkretnog čimbenika.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P20;8;8;SOC-10-022;S18;Suživot se razvrstava prema izostanku formalnog sklapanja braka.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P21;8;8;SOC-10-015;S17;Sociološki opis braka razlikuje se od opisa drugih obiteljskih ili partnerskih odnosa.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P22;8;8;SOC-10-005;S12;Nastavnikova prosudba učenika služi kao primjer društvene reakcije na odstupanje.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P23;8;8;;;Traže se posebna obilježja jedne religijske organizacije bez usporedbe temeljnih institucija.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Povijesna iznimka
+SOC-2012-I-P24;8;8;SOC-09-013;S08;Weberov tip vlasti prepoznaje se prema temelju legitimiteta vođe.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P25;9;9;;;Traži se naziv ideologije prema odnosu prema tradiciji, bez analize društvenih odnosa.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Povijesna iznimka
+SOC-2012-I-P26;9;9;SOC-11-015;S25;Djelomično. Provjerava se svrha obrazovanja prema Durkheimu, vezana uz držanje društva na okupu.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P27;9;9;SOC-11-007;S22;Pokret se prepoznaje prema protivljenju nadnacionalnoj korporativnoj dominaciji.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P28;9;9;SOC-11-015;S25;Djelomično. Prepoznaje se područje djelovanja civilnog društva u demokratskom političkom poretku.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P29;9;9;SOC-11-022;S26;Djelomično. Obilježje grada povezuje se s ulogom međunarodnih tokova u svjetskom gospodarstvu.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P30;10;10;SOC-11-021;S26;Načela održivosti razlikuju se od gospodarskih ciljeva koji ih ne poštuju.;9375c950160b073e9e4ce7edf399b4a6497e703b71f3022cc642d2931089013a;1;Potvrđeno
+SOC-2012-I-P31;11;11;SOC-09-013;S08;Comteova socijalna fizika povezuje se s društvenom strukturom i promjenama.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;1;Potvrđeno
+SOC-2012-I-P32;11;11;;;Traže se dva kulturno-povijesna pokreta važna za nastanak discipline bez primjene sociološke perspektive.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;1;Povijesna iznimka
+SOC-2012-I-P33;11;11;SOC-09-012;S08;Dva se autora povezuju s različitim sociološkim perspektivama.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;1;Potvrđeno
+SOC-2012-I-P34;11;11;SOC-09-003;S03;Razlikuju se metoda ispitivanja stavova i dio populacije na kojem se provodi.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;1;Potvrđeno
+SOC-2012-I-P35;12;12;SOC-11-004;S21;Društvene se grupe razvrstavaju prema bliskosti i povezanosti članova.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;2;Potvrđeno
+SOC-2012-I-P36;12;12;SOC-11-002;S09;Djelomično. Povećanje plaće razvrstava se prema smjeru vrednovanja i formalnosti društvene reakcije.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;2;Potvrđeno
+SOC-2012-I-P37;12;12;SOC-11-006;S22;Dva se oblika gomile razlikuju prema spontanosti i uređenosti nastanka.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;2;Potvrđeno
+SOC-2012-I-P38;12;12;SOC-10-008;S14;Weberovo se proširenje Marxova modela povezuje s dvjema dimenzijama stratifikacije.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;2;Potvrđeno
+SOC-2012-I-P39;12;12;SOC-10-009|SOC-11-017;S13|S24;Otvorenost sustava povezuje se s češćim zauzimanjem položaja na temelju postignuća.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;2;Potvrđeno
+SOC-2012-I-P40;13;13;SOC-11-009|SOC-11-010;S23|S23;Imenuju se vrsta rane socijalizacije i njezin najvažniji čimbenik.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;3;Potvrđeno
+SOC-2012-I-P41;13;13;SOC-11-002;S09;Definiraju se društvena pravila i navode dva primjera vrsta norma.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;3;Potvrđeno
+SOC-2012-I-P42;13;13;SOC-10-002|SOC-09-013;S10|S08;Povezuju se autor tumačenja rituala i vrsta obreda koja jača grupnu solidarnost.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;3;Potvrđeno
+SOC-2012-I-P43;13;13;SOC-10-001;S09;Umjetnički i tradicijski primjeri razvrstavaju se prema vrsti kulture kojoj pripadaju.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;3;Potvrđeno
+SOC-2012-I-P44;13;13;SOC-10-021;S18;Bračni se oblici razlikuju prema broju istodobnih supružnika.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;3;Potvrđeno
+SOC-2012-I-P45;14;14;SOC-11-010|SOC-11-015;S23|S25;Formalno prenošenje znanja povezuje se s institucijom koja ga provodi.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;4;Potvrđeno
+SOC-2012-I-P46;14;14;;;Traže se posebni nazivi dviju religijskih organizacija prema trajnosti i nastanku, bez usporedbe temeljnih institucija.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;4;Povijesna iznimka
+SOC-2012-I-P47;14;14;SOC-11-015;S25;Djelomično. Utvrđuje se poredak i uspoređuju oblici političkog odlučivanja unutar jedne institucije.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;4;Potvrđeno
+SOC-2012-I-P48;14;14;;;Traže se dvije političke ideologije prema odnosu prema individualizmu i jednakosti.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;4;Povijesna iznimka
+SOC-2012-I-P49;15;15;SOC-09-008|SOC-09-013;S05|S08;Poredak se razlikuje prema vlasništvu i tržištu te se povezuje s klasičnim tumačenjem razvoja.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;5;Potvrđeno
+SOC-2012-I-P50;15;15;SOC-11-021;S26;Djelomično. Prenosivo je prepoznavanje urbanizacije, a naziv posebnoga niza naselja traži urbanističku tipologiju.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;5;Potvrđeno
+SOC-2012-I-P51;16;16;SOC-09-007|SOC-09-012;S06|S08;Definiraju se dvije razine analize i navode primjer mikroperspektive i njezin autor.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;6;Potvrđeno
+SOC-2012-I-P52;16;16;SOC-09-013|SOC-09-004;S08|S02;Objašnjava se pozitivistički pristup i uspoređuje s Weberovim tumačenjem subjektivnih značenja.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;6;Potvrđeno
+SOC-2012-I-P53;17;17;SOC-11-017|SOC-11-003;S24|S20;Razlikuju se položaj i ponašanje vezano uz položaj te prepoznaje analiza predstavljanja pred drugima.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;7;Potvrđeno
+SOC-2012-I-P54;17;17;SOC-10-007|SOC-10-008;S13|S14;Objašnjava se strukturirana nejednakost i uspoređuju dva teorijska tumačenja.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;7;Potvrđeno
+SOC-2012-I-P55;18;18;SOC-10-001|SOC-09-011;S09|S08;Objašnjava se veza kulture sa simboličkom komunikacijom te identificira pripadajuća perspektiva.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;8;Potvrđeno
+SOC-2012-I-P56;18;18;SOC-11-009|SOC-11-012;S23|S24;Identificira se institucija resocijalizacije te se navode i objašnjavaju obilježja njezina ustroja.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;8;Potvrđeno
+SOC-2012-I-P57;19;19;SOC-10-016|SOC-10-019;S17|S19;Uspoređuju se odnosi moći u obitelji i različita tumačenja tradicionalne raspodjele uloga.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;9;Potvrđeno
+SOC-2012-I-P58;19;19;SOC-10-008|SOC-10-005;S14|S12;Uspoređuju se tumačenja obrazovanja na dvjema razinama i objašnjava posljedica društvenoga označavanja.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;9;Potvrđeno
+SOC-2012-I-P59;20;20;SOC-09-013|SOC-10-002;S08|S10;Objašnjavaju se dvije Durkheimove kategorije religije i uloga rituala u prijelazu između njih.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;10;Potvrđeno
+SOC-2012-I-P60;20;20;;;Traže se tri čimbenika demografskog računa bez čitanja podataka ili objašnjenja društvenih odnosa.;ddf44013e10cab154d42ff0c3bf7cb10532d374bd99aab634b1d11f7550c7faf;10;Povijesna iznimka

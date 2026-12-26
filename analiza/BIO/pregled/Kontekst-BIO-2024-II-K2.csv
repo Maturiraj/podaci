@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2024-II-K2-P41.1;4;4;BIO-40-006;BIO-07;Povezuje nastanak ATP-a s dijelovima stanice u kojima se zbiva.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;2;Potvrđeno
+BIO-2024-II-K2-P41.2;4;4;BIO-39-005;BIO-08;Prepoznaje molekule zajedničke fotosintezi i staničnom disanju.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;2;Potvrđeno
+BIO-2024-II-K2-P42.1;5;5;BIO-43-003;BIO-24;Iz prikazanog ekosustava povezuje organizme s položajima u hranidbenom lancu.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;2;Potvrđeno
+BIO-2024-II-K2-P42.2;5;5;BIO-36-001;BIO-25;Tumači posljedicu širenja kaulerpe za biomasu autohtone posidonije.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;2;Potvrđeno
+BIO-2024-II-K2-P43.1;6;6;BIO-14-003;BIO-05;Dopunjuje dihotomski ključ prema morfološkim obilježjima zadanih vrsta.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;2;Potvrđeno
+BIO-2024-II-K2-P43.2;6;6;BIO-14-001;BIO-01;Prepoznaje organizacijsku razinu na primjeru pripadnika jedne vrste u šumi.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;2;Potvrđeno
+BIO-2024-II-K2-P44.1;7;7;BIO-32-004;BIO-22;Povezuje razmnožavanje između udaljenih populacija s većom raznolikošću alela.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;2;Potvrđeno
+BIO-2024-II-K2-P44.2;7;7;BIO-29-005;BIO-20;Povezuje izoliranost s povećanom učestalošću recesivnih obilježja.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;2;Potvrđeno
+BIO-2024-II-K2-P45.1;8;8;BIO-12-004;BIO-11;Prati protok krvi od dolaska u srce kroz označene šupljine i žile.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;2;Potvrđeno
+BIO-2024-II-K2-P45.2;8;8;BIO-12-004;BIO-11;Razlikuje označene žile prema oksigeniranosti krvi.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;2;Potvrđeno
+BIO-2024-II-K2-P45.3;8;9;BIO-12-006;BIO-11;Uspoređuje srce poskoka i čovjeka prema učinkovitosti opskrbe kisikom.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;3;Potvrđeno
+BIO-2024-II-K2-P46.1;10;10;BIO-11-003;BIO-04;Povezuje funkcijski odgovarajuće dijelove stanica različita ustroja.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;3;Potvrđeno
+BIO-2024-II-K2-P46.2;10;10;BIO-31-003;BIO-22;Prepoznaje evolucijsku vezu organela i prokariotske stanice.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;3;Potvrđeno
+BIO-2024-II-K2-P46.3;10;10;BIO-17-006;BIO-04;Povezuje organiziranost biološke zajednice prokariota s prirodnim svojstvima stanica.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;3;Potvrđeno
+BIO-2024-II-K2-P47.1;11;11;BIO-24-006;BIO-18;Prepoznaje diobu iz slijeda prikazanih događaja.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;3;Potvrđeno
+BIO-2024-II-K2-P47.2;11;11;BIO-24-006;BIO-18;Povezuje događaje tijekom mejoze s genskom varijabilnošću potomstva.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;3;Potvrđeno
+BIO-2024-II-K2-P47.3;11;11;BIO-30-003;BIO-21;Povezuje događaje u reproduktivnim stanicama s mogućnošću nastanka mutacija.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;3;Potvrđeno
+BIO-2024-II-K2-P48.1;12;12;BIO-41-006;BIO-06;Objašnjava utjecaj dostupnog supstrata na oslobađanje ugljikova dioksida u kvasca.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;3;Potvrđeno
+BIO-2024-II-K2-P48.2;12;12;BIO-41-006;BIO-06;Iz mjerenja primjenjuje zaključak o pretvorbi šećera pri vrenju tijesta.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;3;Potvrđeno
+BIO-2024-II-K2-P48.3;12;13;BIO-42-005;BIO-10;Uspoređuje brzinu i iskoristivost vrenja i aerobnog metabolizma.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;3;Potvrđeno
+BIO-2024-II-K2-P49.1;13;13;BIO-22-002;BIO-25;Povezuje rasvjetu u špilji s promjenom uvjeta za populaciju šišmiša.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P49.2;13;13;BIO-43-003;BIO-24;Povezuje smanjenje brojnosti komaraca s hranidbenim posljedicama za lastavice.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P49.3;13;13;BIO-23-005;BIO-25;Povezuje melioraciju s gubitkom staništa ugroženih skupina ptica.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P50.1;14;14;BIO-48-002;BIO-27;Iz tablice povezuje životnu dob i obilježja bazalnoga metabolizma.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P50.2;14;14;BIO-38-002;BIO-07;Povezuje povećanu tjelesnu aktivnost s ukupnom metaboličkom potrošnjom.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P50.3;14;14;BIO-38-002;BIO-07;Povezuje dobne promjene metabolizma s održavanjem energetske ravnoteže.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P51.1;15;15;BIO-17-011;BIO-12;Prepoznaje vrstu povratne sprege u prikazanoj regulaciji.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P51.2;15;15;BIO-17-011;BIO-12;Povezuje sastav napitka s održavanjem vodne i ionske ravnoteže tijekom vježbanja.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P51.3;15;15;BIO-42-003;BIO-15;Povezuje isparavanje znoja s regulacijom tjelesne temperature.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P52.1;16;16;BIO-46-003;BIO-26;Razlikuje nezavisnu i zavisnu varijablu u istraživanju mineralnog gnojiva.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P52.2;16;16;BIO-48-002;BIO-27;Iz prikazanih podataka preračunava masu gnojiva na površinu parcele.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P52.3;16;17;BIO-51-002;BIO-25;Povezuje doziranje mineralnog gnojiva s prinosom i posljedicama za okoliš.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;4;Potvrđeno
+BIO-2024-II-K2-P53.1;18;18;BIO-29-005;BIO-20;Razlikuje autosomno od spolno vezanoga nasljeđivanja cistične fibroze.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;5;Potvrđeno
+BIO-2024-II-K2-P53.2;18;18;BIO-29-005;BIO-20;Iz zadanog nasljeđivanja procjenjuje može li majka imati oba recesivna obilježja.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;5;Potvrđeno
+BIO-2024-II-K2-P53.3;18;18;BIO-29-005;BIO-20;Određuje moguće genotipove potomaka iz križanja dvaju zadanih genotipova.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;5;Potvrđeno
+BIO-2024-II-K2-P53.4;18;19;BIO-30-003;BIO-21;Razlikuje posljedice pojedinačne somatske mutacije i nasljedne recesivne bolesti.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;5;Potvrđeno
+BIO-2024-II-K2-P54.1;20;20;BIO-34-002;BIO-23;Tumači odnos prikazanih biljaka prema tome kako jedna utječe na drugu.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;5;Potvrđeno
+BIO-2024-II-K2-P54.2;20;20;BIO-41-004;BIO-10;Razlikuje hranjive tvari koje poluparazitska biljka preuzima od domaćina.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;5;Potvrđeno
+BIO-2024-II-K2-P54.3;20;21;BIO-41-004;BIO-10;Povezuje izgled biljke i način prehrane s potpunim parazitizmom.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;5;Potvrđeno
+BIO-2024-II-K2-P54.4;20;21;BIO-43-005;BIO-24;Povezuje kvržice na korijenu djeteline s biološkom ulogom u kruženju dušika.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;5;Potvrđeno

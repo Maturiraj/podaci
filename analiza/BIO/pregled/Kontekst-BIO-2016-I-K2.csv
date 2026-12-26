@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2016-I-K2-P51.1;4;4;BIO-40-004;BIO-15;Tablica pokazuje unos kisika po kilogramu tjelesne mase. Veza s gubitkom topline odnosi se na usporedbu po jedinici mase.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P51.2;4;4;BIO-40-004;BIO-15;Iz podataka o potrošnji kisika zaključiti koja životinja lakše podnosi vruću klimu, što nije u proturječju s jesenskim zadatkom jer on pita za hladnu.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P52.1;5;5;BIO-12-002;BIO-18;Uspoređuje broj kromosoma između označenih embrionalnih stadija.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P52.2;5;5;BIO-28-002;BIO-18|BIO-19;Rane embrionalne stanice povezuje s razvojnim potencijalom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P53.1;6;6;BIO-34-001;BIO-22;Položaj velikog zatiljnog otvora povezuje s kretanjem i uspravnim držanjem.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P53.2;6;6;BIO-34-001;BIO-22;Iz tablice razlikuje obilježja lubanja gorile, australopiteka i čovjeka.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P54.1;7;7;BIO-26-006;BIO-18;Vrstu diobe određuje iz prikazanog početnog i završnog kromosomskog stanja.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P54.2;7;7;BIO-46-004;BIO-26;Procjenjuje kontrolu i nacrt eksperimenta o mutagenom učinku.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P55.1;8;8;BIO-39-005;BIO-08;Prepoznaje metabolički proces u označenoj boci pokusa.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P55.2;8;8;BIO-46-003;BIO-26;Iz postava pokusa izvodi hipotezu koja se može provjeriti.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P55.3;8;8;BIO-39-005;BIO-08;Iz diferencijalnih uvjeta pokusa određuje ograničavajući čimbenik.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P56.1;9;9;BIO-34-003;BIO-23;Uspoređuje ekološke niše galapagoških zeba prema njihovim resursima.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P56.2;9;9;BIO-32-005;BIO-22;Razdvajanje galapagoških populacija povezuje s razvojem ornitoloških vrsta.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P56.3;9;9;BIO-21-003;BIO-22;Razlike kljunova povezuje s dostupnim tipom hrane.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P57.1;10;10;BIO-40-005;BIO-10;Opterećenost mišića povezuje s dostupnošću kisika za aerobni metabolizam.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P57.2;10;10;BIO-18-001;BIO-13;Djelomično. U opisanom slučaju prepoznaje opći učinak analgetika na simptom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P57.3;10;10;BIO-18-001;BIO-13;Predloženi intenzitet treninga razmatra prema tegobama pri naporu.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P58.1;11;11;BIO-19-006;BIO-14;Nedostatak osvjetljenja ispod klizališta povezuje s gubitkom zelene boje trave.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P58.2;11;11;BIO-17-003;BIO-03;Promjenu boje pod pokrovom tumači promjenama u kloroplastima i pigmentima.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P58.3;11;11;BIO-39-005;BIO-08;Prepoznaje proizvod fotosinteze koji biljci nedostaje bez svjetlosti.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P59.1;12;12;BIO-43-007;BIO-25;Iz grafa uspoređuje ekološki otisak dviju država.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P59.2;13;13;BIO-43-007;BIO-25;Promjenu odnosa otiska i kapaciteta Kine povezuje s ljudskim djelovanjem.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P59.3;13;13;BIO-48-002;BIO-27;U zadanom razdoblju uspoređuje kapacitete okoliša dviju država.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P60.1;13;13;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Trtičnu žlijezdu povezuje s održavanjem vodoodbojnosti perja.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P60.2;13;13;BIO-44-005;BIO-23;Razliku srčane frekvencije pelikana povezuje s energetskom prednošću skupnog leta.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K2-P60.3;13;13;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Glatkoću i strukturu perja povezuje s načinom leta.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P61.1;14;14;BIO-41-004;BIO-10;Prehranu stanice A određuje iz prisutnosti fotosintetskih tvorba.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P61.2;14;14;BIO-11-001;BIO-02|BIO-03;Na crtežu označava organel važan za stanični turgor.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P61.3;14;14;BIO-26-007;BIO-18;Na crtežu prepoznaje tvorbu povezanu s raspodjelom kromosoma tijekom diobe.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P61.4;14;14;BIO-27-002;BIO-17;Prepoznaje zajedničku staničnu tvorbu potrebnu za sintezu proteina.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P62.1;15;15;BIO-15-001;BIO-05;S prikaza prepoznaje člankonošce iste skupine prema obilježjima odraslih jedinki.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P62.2;15;15;BIO-39-004;BIO-01;Uzdušnički sustav leptira povezuje s manjim zahtjevom za optjecajni prijenos kisika.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P62.3;15;15;BIO-24-002;BIO-19;Hranjenje leptira povezuje s oprašivanjem kadulje.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P62.4;15;15;BIO-44-005;BIO-23;Prepoznaje primjer zadružnog člankonošca prisutnog u Hrvatskoj.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P63.1;16;16;BIO-29-005;BIO-20;Iz krvnih grupa i podataka o roditeljima određuje genotipove ABO i Rh.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P63.2;16;16;BIO-29-005;BIO-20;Prikazuje moguće kombinacije alela u gametama jednog roditelja.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P63.3;16;16;BIO-29-005;BIO-20;Iz križanja roditelja izvodi moguće genotipove djece.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P63.4;16;16;BIO-29-005;BIO-20;Računa vjerojatnost zajedničkoga fenotipa ABO i Rh.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P64.1;17;17;BIO-26-006;BIO-18;Opisuje ponašanje kromosoma u označenoj fazi diobe.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P64.2;17;17;BIO-26-006;BIO-18;Identificira fazu obilježene stanice prema rasporedu kromosoma.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P64.3;17;17;BIO-12-002;BIO-18;U tablici razlikuje broj kromosoma od broja molekula DNA u fazama diobe.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P64.4;17;17;BIO-24-006;BIO-18;Metafaze I i II uspoređuje prema tome što se nalazi u ekvatorijalnoj ravnini.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P65.1;18;18;BIO-19-002;BIO-13;Prepoznaje ulazna vrata infekcije unutar opisanoga lanca.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P65.2;18;18;BIO-19-002;BIO-13;Prisutnost koliformnih bakterija tumači kao epidemiološki pokazatelj onečišćenja vode.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P65.3;18;18;BIO-18-005;BIO-13;Vrstu liječenja povezuje s bakterijskom prirodom infekcije.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P65.4;19;19;BIO-48-003;BIO-27;Iz grafa zaključuje kako se onečišćenje mijenja s udaljenošću od izvora.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P66.1;21;21;BIO-20-007;BIO-22|BIO-23;Iz slike i uvjeta staništa identificira odgovarajuću skupinu biljaka.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P66.2;21;21;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Odabire morfološku prilagodbu biljke na prikazani okolišni stres.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P66.3;21;21;BIO-20-007;BIO-22|BIO-23;Vezom građe biljke i uvjeta okoliša zaključuje o intenzitetu transpiracije.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno
+BIO-2016-I-K2-P66.4;21;21;BIO-24-005;BIO-19;Preživljavanje sezonski nepovoljnih uvjeta povezuje s mirovanjem sjemenki.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;2;Potvrđeno

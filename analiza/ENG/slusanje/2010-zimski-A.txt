@@ -1,0 +1,25 @@
+A 0 84 223 12 Razlučiti što je govornicu navelo na početak treniranja od uspjeha i samodiscipline koje je stekla poslije.
+A 0 110 249 12 Odvojiti osjećaj uspjeha koji govornik sada traži u sportu od mogućnosti profesionalne zarade o kojoj tek razmišlja.
+A 0 138 277 12 Usporediti što govornik želi radi školskih obveza s očekivanjima zbog kojih ipak nastavlja trenirati.
+A 0 167 306 12 Razlikovati što govorniku znači da ga u školi primjećuju od tjelesne spremnosti koju opisuje kao popratnu korist.
+A 0 194 333 12 Iz onoga što govornik navodi kao uvjet za nastavak treniranja izdvojiti glavni razlog, uz spomen kondicije kao dodatne koristi.
+A 0 442 478 14 Razlikovati usputni komentar o meniju i cijeni od pogodnosti na kojoj sugovornice temelje odluku kada nemaju vremena.
+A 0 511 543 14 Odvojiti što Jack zaključuje o tome kako i zašto suučenica govori od pridjeva koji joj pripisuju drugi.
+A 0 571 602 14 Razlučiti Rubyjinu odmjerenu procjenu rezultata od olakšanja koje izričito povezuje sa završetkom ispita.
+A 0 632 671 11 Odrediti što povezuje sjećanje na dječje kupnje, današnje želje i roditeljske troškove.
+A 0 706 734 14 Iz sjedenja u hladu i kratkih ulazaka u more radi rashlađivanja zaključiti kakvo je bilo vrijeme.
+A 0 761 794 13 Odvojiti plan zbog kojega je Grace krenula u grad od naknadnog susreta i dogovora o obroku.
+A 0 824 858 14 Zaključiti o žanru iz tempa i napetosti te odvojiti pokušaj unošenja drame i smijeh zbog nevjerodostojnog kraja.
+A 0 889 920 13 Razlikovati pritisak roditelja i nastavnice od povoda zbog kojega Emily sama odlučuje poboljšati ocjene.
+A 0 1032 1159 13 Razlikovati restoran s vlastitim parkiralištem od mjesta gdje se u blizini može tražiti parkirno mjesto.
+A 0 1047 1174 14 Iz prijedloga da automobil ostave gdje jest i nastave pješice zaključiti koji je restoran najbliži.
+A 0 1063 1190 13 Pratiti redoslijed od odabira jela i stavljanja na pladanj do plaćanja i odvojiti ga od posluživanja za stolom.
+A 0 1080 1207 13 ?Podatak o prekidu rada između ručka i večere slijedi neposredno nakon prijedloga drugog restorana od onog označenog u službenom ključu.
+A 0 1097 1224 13 ?Usporediti ograničene jelovnike s kasnijom izričitom preporukom zbog raznovrsne ponude. Za taj se podatak snimka i ključ razilaze.
+A 0 1108 1235 14 ?Razlikovati koga u toj usporedbi navode kao dvije jeftinije alternative i zašto se poslije predomisle. Snimka i ključ daju različitu vezu.
+A 0 1338 1515 14 Razlikovati što par naizgled postiže prema van od onoga kako kritičar opisuje njihov život iza zatvorenih vrata.
+A 0 1349 1526 14 Iz odnosa prema poslu i tuđim osjećajima zaključiti koju crtu kritičar ističe kod Sama.
+A 0 1376 1553 13 Razlučiti nekadašnju karijeru i posao na koji se tek želi javiti od Larine sadašnje svakodnevice.
+A 0 1406 1583 13 Razlikovati odluku koju par stvarno donosi od prijedloga koji kritičar smatra mudrijim i mogućnosti razlaza.
+A 0 1441 1618 13 Odvojiti stvarnu nominaciju filma od nominacija za koje kritičar misli da ih je glumačka postava zaslužila.
+A 0 1468 1645 14 Odvojiti kritičarev sud o vizualnom oblikovanju filma od komentara o likovima i tonu prikaza.

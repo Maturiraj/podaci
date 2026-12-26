@@ -1,0 +1,42 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2010-I-P1;4;4;SOC-09-011;S08;Perspektiva se prepoznaje po objašnjenju društvene zbilje kao proizvoda interakcije.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P2;4;4;SOC-09-003;S03;Metoda se prepoznaje prema sustavnom proučavanju sadržaja udžbenika.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P3;4;4;SOC-09-003;S03;Terensko se istraživanje prepoznaje prema sudjelovanju istraživača u aktivnostima navijača.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P4;4;4;SOC-11-017;S24;Stečeni se položaj razlikuje od položaja koji je pojedincu pripisan.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P5;5;5;SOC-10-002;S10;Djelomično. Vrsta rituala određuje se prema povezanosti i zajedništvu skupine u zadanom primjeru.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P6;5;5;SOC-09-010;S09;Djelomično. Imenuje se stajalište koje vjerovanja i ponašanje tumači prema pravilima njihove kulture.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P7;5;5;SOC-11-015;S25;Prepoznaje se pojam za stabilne društvene obrasce u obrazovanju i obitelji.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P8;5;5;SOC-09-008;S05;Pristup se razlikuje prema predodžbi napretka od jednostavnijih k složenijim društvenim oblicima.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P9;5;5;SOC-10-011;S16;Sekundarni se identitet razlikuje prema tome što nastaje nakon najranijega odgoja.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P10;6;6;SOC-09-013;S08;Vlast se povezuje s legitimnošću kao svojstvom određene vrste moći.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P11;6;6;SOC-11-012;S24;Djelomično. Uže razvrstavanje zanimanja čita se kao primjer društvene podjele rada.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P12;6;6;;;Traži se naziv demografske razlike između useljenih i iseljenih, bez analize podataka.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Povijesna iznimka
+SOC-2010-I-P13;6;6;SOC-11-022;S26;Djelomično. Tip grada imenuje se prema ulozi središta u globalnom gospodarstvu.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P14;6;6;SOC-09-013;S08;Djelomično. Provjerava se poseban primjer religije u Durkheimovu opusu, bez razrade sociološke uloge religije.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P15;7;7;SOC-09-013;S08;Obilježja tipa solidarnosti određuju se prema sličnosti članova i njihovim zajedničkim vrijednostima.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P16;7;7;SOC-09-013;S08;Weberov se pojam povezuje s promjenom značenja racionalnih i religijskih postupaka u modernosti.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P17;7;7;SOC-09-007;S06;Mikrorazina se identificira po neposrednoj interakciji u malim grupama.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P18;7;7;SOC-09-008;S05;Industrijsko se društvo razlikuje od drugih tipova organizacije rada i prostora.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P19;8;8;SOC-09-011;S08;Interakcionizam se određuje prema tumačenju osobnosti i svakodnevne komunikacije.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P20;8;8;SOC-10-008;S14;Weberovo tumačenje klase povezuje položaj pojedinca s vlasništvom i tržišnim mogućnostima.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;1;Potvrđeno
+SOC-2010-I-P21;8;8;SOC-10-007;S13;Društveno razlikovanje položaja razlučuje se od njihove hijerarhizacije.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P22;8;8;SOC-10-018;S19;Suvremena obitelj razmatra se prema rastu udjela određenih tipova kućanstava.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P23;8;8;SOC-11-021;S26;Djelomično. Određena svojstva grada primjenjiva su na tumačenje industrijalizacije, uz posebnu gradsku tipologiju.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P24;9;9;SOC-09-008;S05;Djelomično. Način odnosa zaposlenika i poslodavaca uspoređuje se unutar užih modela proizvodnje.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P25;10;10;SOC-11-004;S21;Primjeri aktivnosti povezuju se s različitim vrstama grupa prema obilježjima odnosa među članovima.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P26;10;10;SOC-11-002;S09;Primjeri se razvrstavaju prema vrsti i obvezatnosti društvene norme.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P27;11;11;SOC-10-005;S12;Mertonovi se tipovi adaptacije razlikuju prema prihvaćanju ili odbacivanju društvenih ciljeva i sredstava.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P28;11;11;SOC-10-008;S14;Povezuju se teoretičari i njihova različita objašnjenja slojevitosti društva.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P29;12;12;SOC-11-015;S25;Djelomično. Opisi se pridružuju pojedinim funkcijama religije kao jedne temeljne institucije.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P30;13;16;SOC-11-020;S25;Imenuje se proces smanjenja društvenoga utjecaja religije.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P31;13;16;SOC-11-008;S23;Pojam se utvrđuje prema obiteljskom i društvenom usvajanju norma i vrijednosti.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P32;13;16;SOC-11-020;S25;Prepoznaje se pomak religioznosti iz institucionalne u privatnu sferu.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P33;13;16;SOC-10-011;S16;Obiteljski i kulturni sadržaji povezuju se s oblikovanjem kolektivnog identiteta prema polaznome tekstu.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P34;15;17;SOC-11-020;S25;Djelomično. Iz tablice se očitava najmanja učestalost jedne religijske prakse. Čestica je prikladna i za S28.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P35;14;18;SOC-10-002;S10;Polazna tablica sadrži više od dva obreda prijelaza, a ključ proizvoljno priznaje samo jedan par.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Otvoreno
+SOC-2010-I-P36;15;18;SOC-11-020;S25;Djelomično. Uspoređuju se stupci religijskih skupina u tablici. Ključ navodi razliku kao postotak, dok je mjerna jedinica za razliku postotni bod.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;2;Potvrđeno
+SOC-2010-I-P37;18;18;;;Traži se specifičan koncept civilne religije kao posvećenja sekularnih simbola bez analize institucionalne promjene.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;3;Povijesna iznimka
+SOC-2010-I-P38;13;18;SOC-09-003;S03;Prepoznaje se metoda prema načinu prikupljanja iskaza religioznosti u navedenom istraživanju.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;3;Potvrđeno
+SOC-2010-I-P39;13;19;SOC-11-010|SOC-11-020;S23|S25;Pojam se povezuje s obiteljskim prijenosom prakse i očitavanjem njezinih oblika i učestalosti u tablici.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;3;Potvrđeno
+SOC-2010-I-P40;13;19;SOC-10-011|SOC-11-010;S16|S23;Podatci se rabe za vezu između obiteljskog prijenosa religioznosti i pripadnosti široj zajednici.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;4;Potvrđeno
+SOC-2010-I-P41;15;20;SOC-11-020;S25;Djelomično. Povezuju se rezultati samoidentifikacije i podatci o sudjelovanju u religijskim praksama. Ne mjeri se promjena tijekom vremena.;e2884041fe61417b7058ec51a5a284aec67c57077924e3b324216bf24600a526;4;Potvrđeno

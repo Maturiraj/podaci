@@ -1,0 +1,34 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2020-I-K2-P1.1;4;4;KEM-13-015;KEM-30;Imenuje trovalentni alkohol prema strukturnoj formuli.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;2;Potvrđeno
+KEM-2020-I-K2-P1.2;4;4;KEM-13-012;KEM-16;Piše formulu sulfida prema nazivu.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;2;Potvrđeno
+KEM-2020-I-K2-P2;5;5;KEM-12-007;KEM-09;Računa ledište smjese glikola i vode.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;2;Potvrđeno
+KEM-2020-I-K2-P3.1;6;6;KEM-16-008;KEM-13;Piše jednadžbu ionizacije slabe kiseline s agregacijskim stanjima.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;2;Potvrđeno
+KEM-2020-I-K2-P3.2;6;6;KEM-18-007;KEM-20;Računa stupanj ionizacije iz konstante i koncentracije.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;2;Potvrđeno
+KEM-2020-I-K2-P4.1;7;7;KEM-15-001;KEM-29;Crta ciklički alkohol izomeran zadanome ketonu.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;3;Potvrđeno
+KEM-2020-I-K2-P4.2;7;7;KEM-11-003;KEM-06;Računa maseni udio vodika u spoju.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;3;Potvrđeno
+KEM-2020-I-K2-P5.1;8;8;KEM-17-008;KEM-42;Piše izraz za prosječnu brzinu nastajanja produkta.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;3;Potvrđeno
+KEM-2020-I-K2-P5.2;8;8;KEM-17-009;KEM-42;Računa prosječnu brzinu reakcije iz promjene koncentracije reaktanta.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;3;Potvrđeno
+KEM-2020-I-K2-P6.1;9;9;KEM-13-010;KEM-45;Imenuje pribor za titraciju.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;3;Potvrđeno
+KEM-2020-I-K2-P6.2;9;9;KEM-13-001;KEM-19;Određuje boju indikatora nakon točke ekvivalencije.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;3;Potvrđeno
+KEM-2020-I-K2-P6.3;9;9;KEM-16-008;KEM-14;Piše jednadžbu neutralizacije s agregacijskim stanjima.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;3;Potvrđeno
+KEM-2020-I-K2-P7.1;10;10;KEM-11-006;KEM-08;Računa parcijalni tlak iz množinskoga udjela.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;3;Potvrđeno
+KEM-2020-I-K2-P7.2;10;10;KEM-14-006;KEM-06;Računa prosječnu relativnu molekulsku masu smjese plinova.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;3;Potvrđeno
+KEM-2020-I-K2-P7.3;10;10;KEM-11-007;KEM-09;Računa volumni udio plina u zraku.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;4;Potvrđeno
+KEM-2020-I-K2-P8.1;11;11;KEM-10-002;KEM-09;Određuje vrstu koloidnoga sustava.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;4;Potvrđeno
+KEM-2020-I-K2-P8.2;11;11;KEM-16-003|KEM-16-002;KEM-10;Određuje mjerodavni reaktant i računa masu nastale vode.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;4;Potvrđeno
+KEM-2020-I-K2-P9.1;12;12;KEM-12-005;KEM-09;Djelomično. Prema gustoćama određuje položaj slojeva u epruveti.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;4;Potvrđeno
+KEM-2020-I-K2-P9.2;12;12;KEM-10-001;KEM-09;Ključ navodi ljubičastu boju, a otopina joda u benzenu (aromatsko otapalo) crvene je do crvenosmeđe boje.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;4;Otvoreno
+KEM-2020-I-K2-P9.3;12;12;KEM-15-002;KEM-41;Određuje prevladavajuće međumolekulsko djelovanje ugljikovodika.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;4;Potvrđeno
+KEM-2020-I-K2-P9.4;13;13;KEM-16-002;KEM-07;Računa masu produkta gorenja.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;4;Potvrđeno
+KEM-2020-I-K2-P10.1;14;14;KEM-15-003;KEM-03;Piše elektronsku konfiguraciju atoma prijelaznoga metala.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P10.2;14;14;KEM-16-008;KEM-15;Piše jednadžbu taložne reakcije s agregacijskim stanjima.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P10.3;14;14;KEM-13-012;KEM-16;Imenuje kompleksni kation.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P10.4;15;15;KEM-18-002;KEM-17;Računa konstantu ravnoteže iz ravnotežnih koncentracija.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P11.1;16;16;KEM-10-001;KEM-09;Djelomično. Objašnjava način skupljanja plina njegovom gustoćom.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P11.2;16;16;KEM-13-001;KEM-19;Iz boje indikatora zaključuje o kiselosti otopine.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P11.3;16;16;KEM-16-008;KEM-15;Piše jednadžbu istiskivanja halogena iz halogenida.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P11.4;16;17;KEM-20-004;KEM-26;Piše ukupnu jednadžbu elektrolize vodene otopine soli.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P12.1;18;18;KEM-14-001;KEM-35;Prepoznaje skupinu spojeva prema funkcijskim skupinama.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P12.2;18;18;KEM-14-001;KEM-35;Imenuje funkcijske skupine u molekuli.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P12.3;18;18;KEM-17-007;KEM-35;Imenuje reakciju dokazivanja proteina.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno
+KEM-2020-I-K2-P12.4;18;19;KEM-17-007;KEM-35;Piše ionsku jednadžbu taloženja pri dokazivanju sumpora u aminokiselini.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;5;Potvrđeno

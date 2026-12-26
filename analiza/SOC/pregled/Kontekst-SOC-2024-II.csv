@@ -1,0 +1,39 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2024-II-P1;6;6;SOC-09-011;S08;Teorijska se perspektiva identificira prema tumačenju društva preko međusobno ovisnih dijelova.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P2;6;6;SOC-09-012;S08;Kazališna metafora dovodi se u vezu s autorom sociološkoga pristupa.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P3;6;6;SOC-09-007;S06;Mikrorazina se prepoznaje prema vrsti odnosa, u usporedbi s pojavama na razini cijeloga društva.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P4;6;6;SOC-09-003;S03;Djelomično. Imenuje se skupina obuhvaćena istraživanjem, bez razrade uzorkovanja ili usporedbe metoda.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P5;7;7;SOC-10-001;S09;Formalna sankcija razmatra se prema pravilima koja određuju neprihvatljivo ponašanje.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P6;7;7;SOC-09-003;S03;Metoda se određuje prema uporabi policijskih izvještaja kao izvora podataka.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P7;7;7;SOC-10-003;S10;Skupina se identificira prema razlikovnim obrascima u odnosu na dominantnu kulturu.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P8;8;8;SOC-10-010;S15;Okomita pokretljivost određuje se prema društvenom obilježju koje se pri njoj mijenja.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P9;8;8;SOC-10-021;S18;Podvrsta braka prepoznaje se prema broju i spolu supružnika.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P10;8;8;SOC-10-011;S16;Izdvaja se primjer koji ne proizlazi iz pripadnosti društvenoj skupini ili društvenom položaju.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P11;8;8;SOC-10-017;S17;Funkcija obitelji utvrđuje se prema društvenom značenju udaje u tradicionalnome društvu.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P12;9;9;SOC-09-008;S05;Pristup se razlikuje po cikličkom razumijevanju povijesti civilizacija.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P13;9;9;SOC-11-003;S20;Profesionalni i hijerarhijski odnosi povezuju se s obilježjem interakcije unutar organizacije.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P14;9;9;SOC-11-021;S26;Djelomično. Pojam se povezuje s ulaskom stranaca u postojeće grupe. Ne traži se analiza uzroka ili posljedica procesa.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P15;9;9;SOC-11-009;S23;Prepoznaje se novi oblik usvajanja znanja i uloga tijekom života, nakon ranog odgoja.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P16;10;10;SOC-11-015;S25;Vrsta institucije određuje se prema donošenju javnih odluka i odgovornosti za demokratske procese.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P17;11;11;SOC-09-006;S05;Tip društva razlikuje se prema otvorenosti za religijsku različitost.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P18;11;11;SOC-09-008;S05;Povijesni tip identificira se prema ulozi znanosti, usluga i komunikacijskih tehnologija u gospodarstvu.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P19;11;11;SOC-10-005;S12;Teorija se prepoznaje prema pretpostavci da se devijantno ponašanje stječe učenjem.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P20;11;11;SOC-10-009;S14;Povijesni oblik stratifikacije prepoznaje se prema njegovu razvoju uz kapitalizam i industrijalizaciju.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P21;12;12;SOC-10-011;S16;Identitet se razlikuje prema izvoru pripadnosti unutar srodničke skupine.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P22;12;12;SOC-10-016;S17;Tipovi obitelji povezuju se s kriterijem prema kojem se međusobno razlikuju.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P23;12;12;SOC-10-007;S13;U primjeru profesionalnoga uspona treba prepoznati nejednakost vidljivu u primanjima, društvenom sloju i načinu života.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P24;12;12;SOC-11-004;S21;Vrsta grupe prepoznaje se prema emocionalnoj bliskosti i intenzitetu komunikacije.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P25;13;13;SOC-11-006;S22;Glasine i modni trendovi razvrstavaju se prema obliku kolektivnog ponašanja.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P26;13;13;SOC-11-010;S23;Prepoznaje se čimbenik koji priprema pojedince za formalne i profesionalne uloge.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P27;13;13;SOC-11-017;S24;Vrsta položaja utvrđuje se prema mogućnosti da ga pojedinac stekne trudom i napredovanjem.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P28;13;13;SOC-11-004;S21;Djelomično. Imenuje se grupa čiji standardi služe samoprocjeni. Zadatak ne traži razlikovanje primarne i sekundarne grupe.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;1;Potvrđeno
+SOC-2024-II-P29.1;14;14;SOC-09-012;S08;Teoretičar se identificira preko pojma društvenih činjenica u tumačenju teškoća lika.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;2;Potvrđeno
+SOC-2024-II-P29.2;14;14;SOC-10-005;S12;Teorija se primjenjuje na alkoholizam u okolnostima promjenjivih ciljeva i dostupnih sredstava.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;2;Potvrđeno
+SOC-2024-II-P30.1;15;15;SOC-10-017;S17;Funkcija se prepoznaje po dogovoru o zajedničkom životu i održavanju kuće.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;2;Potvrđeno
+SOC-2024-II-P30.2;15;15;SOC-10-016;S17;Vrsta obitelji određuje se prema sastavu kućanstva iz teksta.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;2;Potvrđeno
+SOC-2024-II-P31.1;16;16;SOC-11-004;S21;Grupa se razvrstava prema radnim odnosima u opisanom uredu.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;2;Potvrđeno
+SOC-2024-II-P31.2;16;16;SOC-11-012;S24;Djelomično. Prepoznaje se oblik organizacije u Weberovu smislu, uz usredotočenost na formalno ustrojstvo iz primjera.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;2;Potvrđeno
+SOC-2024-II-P32.1;18;19;SOC-11-010;S23;Iz tablice se izdvaja socijalizacijski čimbenik čiji slom utječe na pojavu određenoga obrasca beskućništva.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;2;Potvrđeno
+SOC-2024-II-P32.2;18;19;SOC-10-005;S12;Prema tablici treba izdvojiti životni obrazac i teorijom etiketiranja objasniti kako društvena reakcija može održavati problem.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;2;Potvrđeno
+SOC-2024-II-P33.1;20;21;SOC-11-003;S20;Iz teksta se izdvaja primjer odnosa ostvarenog bez fizičke prisutnosti druge osobe.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;3;Potvrđeno
+SOC-2024-II-P33.2;20;21;SOC-11-003;S20;Potrebno je imenovati odnos među pojedincima i objasniti kako izolacija i usamljenost prema tekstu djeluju na pojedinčevo zdravlje.;6234bdb1d81bab3fc741189059f02492929c06bd0165a2b3d8fca328f136d50c;3;Potvrđeno

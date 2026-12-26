@@ -1,0 +1,25 @@
+A 0 87 238 12 Ponavljanje iste svakodnevice objašnjava zašto je poziv prihvaćen. Opuštanje je doživljaj nakon dolaska.
+A 0 116 267 12 Briga zbog troškova studija prethodi odluci o sezonskom radu. Uživanje u krajoliku slijedi poslije.
+A 0 149 300 12 Ponavljanje uzbuđenja u više sportova upućuje na zajednički motiv. Tečaj je tek budući plan.
+A 0 176 327 12 Molba prijatelja promijenila je prvotni plan ostanka kod kuće. Zarada je dodatna korist.
+A 0 205 356 12 Početna nevoljkost i želja da pokaže pripadnost skupini razjašnjavaju motiv odlaska.
+A 0 464 496 13 Prigovori se odnose na oblikovanje likova. Pohvala zasebno opisuje kako ih glumci čine uvjerljivima.
+A 0 524 554 13 U završnoj pogodbenoj rečenici navodi bez kojega razloga ne bi prihvatio posao.
+A 0 582 611 14 Osjećaj se zaključuje iz nemogućnosti da bude svoja. Moguće buduće poniženje još se nije dogodilo.
+A 0 638 668 14 Zajednički uvjeti za sve temelj su njegove procjene testa. Neizvjesnost se odnosi na rezultat.
+A 0 696 729 11 Klima i očuvanje krajolika povezani su privlačenjem gostiju i zaštitom gospodarske djelatnosti.
+A 0 760 790 13 Izraz da se može osloniti na njega opisuje osobinu. Prijateljstvo spominje kao mogućnost.
+A 0 818 850 14 Poklon je postojao. Govornik krivnju za nastavak sukoba veže uz propuštenu priliku za ispriku.
+A 0 880 909 13 Stvarno mjesto gledanja suprotstavljeno je željenoj projekciji i naknadnom žaljenju zbog izlaska.
+A 0 993 1120 14 Izlazak iz grada i potreba prijevoza razlikuju položaj restorana od same mogućnosti sjedenja u vrtu.
+A 0 1025 1152 13 Širina ukupne ponude izričito se uspoređuje sa specijalizacijom za jednu vrstu hrane.
+A 0 1051 1178 14 Uvrštenje u vodič ima veću težinu od lokalne poznatosti i govornikova osobnog izbora.
+A 0 1070 1197 14 Stupanj formalnosti izvodi se iz zahtjeva za odijevanje i zabrane svakodnevne odjeće.
+A 0 1080 1207 14 Uspoređuje se cijena cijeloga obroka. Povoljna vrijednost za novac ne znači najnižu cijenu.
+A 0 1102 1229 14 Mogućnost pješačenja suprotstavljena je kratkoj vožnji i potrebi za automobilom.
+A 0 1313 1463 12 Poveznica obiteljskoga i školskoga iskustva jest traženje priznanja. Slava dolazi poslije.
+A 0 1336 1486 14 Stav prema ulozi proizlazi iz usporedbe s drugim likom. Treba izdvojiti audiciju i neugodan kostim.
+A 0 1359 1509 13 Razlikuje se razlog koji je dao voditelj odabira od načina na koji je glumac doznao za audiciju.
+A 0 1382 1532 13 Suprotstavljanje dvaju regionalnih govora otkriva predmet primjedbe. Pjevanje je hipotetsko.
+A 0 1404 1554 14 Poštovanje kolega i skromnost pri nominaciji određuju stav prema svečanosti.
+A 0 1427 1577 11 Završni opis pustolovina za obitelj i niz akcijskih prizora daju okvir žanra. Humor i ljubav su dodatni elementi.

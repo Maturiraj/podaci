@@ -1,0 +1,52 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2021-II-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava nudi li egzistencijalna formulacija stvarni protuprimjer općem sudu.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Prepoznaje raspored dvaju egzistencijalnih dosega u negaciji tvrdnje.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikuje negaciju opće tvrdnje od jačeg nijekanja za cijelu skupinu.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P2.1;5;5;LOG-09-004;LOG-06;Razlikuje koncesivno povezivanje dviju radnji od implikacije.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P2.2;5;5;LOG-09-004;LOG-06;Provjerava smjer implikacije zadan izrazom samo ako.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P2.3;5;5;LOG-09-004;LOG-06;Provjerava izražavaju li refleksivni argumenti vlastitu osobu u oba zadana odnosa.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P3.1;6;6;LOG-09-004;LOG-06;Provjerava doseg egzistencijalnog i univerzalnog kvantifikatora u odnosu opomene i ljubavi.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P3.2;6;6;LOG-09-004;LOG-06;Provjerava ostaje li univerzalni doseg zajednički dvjema pogodbenim tvrdnjama.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P3.3;6;6;LOG-09-004;LOG-06;Razlikuje tvrdnju o isključivosti subjekta od tvrdnje koja obuhvaća samo njegov slučaj.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P4.1;7;7;LOG-12-004;LOG-18;Provjerava slijedi li različitost dviju imenovanih osoba iz suprotnih odnosa prema Borutu.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P4.2;7;7;LOG-12-004;LOG-18;Provjerava slijedi li uvjetna tvrdnja o srodstvu iz zadanih odnosa.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P4.3;7;7;LOG-12-004;LOG-18;Provjerava može li se iz pojedinačnih srodničkih tvrdnji izvesti postojanje osobe bez nećaka.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P5.1;8;8;LOG-11-005;LOG-17;Razlikuje prijenos djelovanja od prijenosa njegova štetnoga svojstva.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P5.2;8;8;LOG-11-005;LOG-17;Razlikuje uključivu disjunkciju od isključivosti tražene zaključkom.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P5.3;8;8;LOG-11-005;LOG-17;Provjerava egzistencijalni zaključak povezivanjem pravednosti, mudrosti i razumnosti.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P5.4;8;8;LOG-11-005;LOG-17;Razlikuje izostanak spoznaje od spoznaje suprotne tvrdnje.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P6.1;9;9;LOG-12-004;LOG-18;Provjerava kontrapozitivni zaključak uz dodatnu premisu o ideji ljubavi.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P6.2;9;9;LOG-12-004;LOG-18;Ispituje slijedi li pojedinačni kondicional za slučaj prisutne stvari.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P6.3;9;9;LOG-12-004;LOG-18;Ispituje slijedi li pojedinačni kondicional za slučaj odsutne stvari.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P7.1;10;10;LOG-10-007|LOG-10-012;LOG-07|LOG-10;Prepoznaje događaj koji Locke objašnjava u odlomku.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P7.2;10;10;LOG-10-007|LOG-10-012;LOG-07|LOG-10;Razlikuje pretpostavku objašnjenja od navedenoga primjera mogućih ideja.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P7.3;10;10;LOG-10-007|LOG-10-012;LOG-07|LOG-10;Provjerava pripadaju li glad i toplina dosegu objašnjenja danog u odlomku.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P7.4;10;10;LOG-12-004;LOG-18;Provjerava iskazuje li izvor potpuno odsustvo ideja prije rođenja.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P8.1;11;11;LOG-10-010;LOG-09;Razlikuje opis raspršenja svjetlosti i izraz koji se njime definira.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P8.2;11;11;LOG-10-010;LOG-09;Razlikuje usporedbu vrsta sustava od diobe pojma navedenih čestica.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P9.1;12;12;LOG-10-011;LOG-08;Uspoređuje opsege dvaju načina borbe opisanih u tekstu.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P9.2;12;12;LOG-10-011;LOG-08;Procjenjuje odnos između pojma opisanog tipa vladara i pojma dugovječnosti.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P10;13;13;LOG-09-006|LOG-09-007;LOG-08;Rekonstruira smjer strelica između podređenih i nadređenih pojmova na temelju Lockeova odlomka.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P11.1;14;14;LOG-11-002;LOG-15;Uspoređuje opći sud i egzistencijalni sud koji mijenja doseg unutarnje kvantifikacije.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P11.2;14;14;LOG-11-002;LOG-15;Provjerava odnos dvaju sudova s različitim položajem subjekta i predikata.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P11.3;14;14;LOG-11-002;LOG-15;Razlikuje promjenu dosega unutarnje kvantifikacije od protuslovlja među sudovima.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;1;Potvrđeno
+LOG-2021-II-P12.1;15;15;LOG-10-004;LOG-13;Provjerava svojstvo kondicionala koji permutira članove konjunkcije.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P12.2;15;15;LOG-10-004;LOG-13;Provjerava može li uvjetna formula s različitim sastavnicama biti neistinita.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P12.3;15;15;LOG-10-004;LOG-13;Klasificira pogodbu s nijekanjem disjunkcije i konjunkcije.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P12.4;15;15;LOG-10-004;LOG-13;Ispituje valjanost dvopogodbe između različito strukturiranih izraza.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P13.1;16;16;LOG-11-003;LOG-15;Dopunjuje početnu pretpostavku prema iskazu koji se poslije opetuje.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P13.2;16;16;LOG-11-003;LOG-15;Dopunjuje rezultat zatvaranja unutarnjeg poddokaza uvođenjem kondicionala.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P13.3;16;16;LOG-11-003;LOG-15;Dopunjuje završni kondicional prema granicama vanjskog poddokaza.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P14.1;17;17;LOG-11-002;LOG-15;Provjerava tvrdnju da svi i samo valjani sudovi imaju danu istovrijednost.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P14.2;17;17;LOG-11-002;LOG-15;Vrednuje formulaciju konkluzije nakon obrata odnosa istovrijednosti.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P14.3;17;17;LOG-11-005;LOG-17;Određuje slijedi li konačna tvrdnja iz polazne tvrdnje i simetričnosti istovrijednosti.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P15.1;18;18;LOG-09-006|LOG-09-007;LOG-08;Ucrtava opći odnos komplementa pojma C i područja B.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P15.2;18;18;LOG-09-006|LOG-09-007;LOG-08;Ucrtava razdvojenost područja A i B.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P15.3;18;18;LOG-09-006|LOG-09-007;LOG-08;Iz dovršenog dijagrama izvodi odnos područja A i C.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P16;19;19;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Negira univerzalni sud uz pravilno vezanje kvantifikatora ideje i prosudbe.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P17.1;20;20;LOG-10-010;LOG-09;Izdvaja dvije skupine unutar Kantove diobe.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P17.2;20;20;LOG-10-010;LOG-09;Prepoznaje kriterij diobe prema podrijetlu sadržaja.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P18.1;21;21;LOG-10-010;LOG-09;Izdvaja pojam definiran u Lockeovu odlomku.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P18.2;21;21;LOG-10-010;LOG-09;Prepoznaje najbliži rodni dio pojma koji se u odlomku definira.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Izračunava vrijednosti dviju složenih konjunkcija uvjetnih formula.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno
+LOG-2021-II-P20;22;23;LOG-09-003;LOG-05;Formalizira cijeli argument o stjecanju i zadržavanju vlasti prema ključu na sljedećoj stranici.;f417fe266297005e5142dd5245fa17bfaa22fee7c4dcc49423177fad49d0cc81;2;Potvrđeno

@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2021-I-K1-P1;4;4;KEM-10-001;KEM-09;Prepoznaje homogenu smjesu.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P2;4;4;KEM-10-003;KEM-09;Djelomično. Prepoznaje postupak izdvajanja tvari iz krvi.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P3;4;4;KEM-14-005;KEM-02;Prepoznaje izotope prema protonskome i nukleonskome broju.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P4;5;5;KEM-10-005;KEM-04;Iz uzastopnih energija ionizacije određuje broj valentnih elektrona.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P5;5;5;KEM-14-001;KEM-27;Prepoznaje keton prema funkcijskoj skupini.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P6;6;6;KEM-17-004;KEM-33;Određuje par molekula koje povezuje glikozidna veza.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P7;6;6;KEM-13-011;KEM-41;Djelomično. Iz crteža jedinične ćelije računa broj atoma.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P8;7;7;KEM-11-012;KEM-41;Iz faznoga dijagrama određuje faznu promjenu.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P9;7;7;KEM-11-005|KEM-11-006;KEM-08;Računa molarni volumen idealnoga plina.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P10;8;8;KEM-16-001;KEM-07;Iz dijagrama koncentracija određuje jednadžbu reakcije.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P11;8;8;KEM-16-002;KEM-07;Računa množinu lužine za neutralizaciju.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P12;9;9;KEM-16-003;KEM-10;Iz dijagrama određuje množinu reaktanta u suvišku.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P13;9;9;KEM-10-004;KEM-04;Uspoređuje bazičnost oksida elemenata iste periode.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P14;10;10;KEM-16-005;KEM-04;Procjenjuje reaktivnost metala s vodom.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P15;10;10;KEM-16-008;KEM-07;Prepoznaje reakciju analize.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P16;10;10;KEM-16-007;KEM-15;Prepoznaje reakciju neutralizacije.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P17;10;10;KEM-16-009;KEM-22;Određuje oksidans i reducens.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P18;11;11;KEM-17-001;KEM-23;Odabire polureakciju redukcije.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P19;11;11;KEM-17-003;KEM-27;Odabire jednadžbu pirolize alkana.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P20;11;11;KEM-15-002;KEM-41;Određuje prevladavajuće međumolekulsko djelovanje halogeniranoga ugljikovodika.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P21;12;12;KEM-19-004;KEM-43;Povezuje entalpije stvaranja iona s reakcijskom entalpijom.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P22;12;12;KEM-19-004;KEM-43;Iz toplinskoga kapaciteta računa reakcijsku entalpiju.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P23;13;13;KEM-19-004;KEM-43;Računa reakcijsku entalpiju Hessovim zakonom.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P24;13;13;KEM-20-001;KEM-25;Odabire ispravan crtež galvanskoga članka.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P25;14;14;KEM-20-004;KEM-25;Određuje polureakciju na negativnome polu akumulatora.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P26;14;14;KEM-20-002;KEM-25;Prema elektrokemijskome nizu određuje koji metal ne može biti pozitivna elektroda.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P27;14;14;KEM-13-005;KEM-25;Djelomično. Uspoređuje utjecaj izvora struje na okoliš.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P28;15;15;KEM-17-008;KEM-42;Odabire izraz za prosječnu brzinu reakcije.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P29;15;15;KEM-17-010;KEM-42;Određuje koji dodatak usporava reakciju.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P30;15;15;KEM-13-002;KEM-21;Određuje zastupljene vrste u smjesi slabe kiseline i njezine soli.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P31;16;16;KEM-18-007;KEM-20;Računa konstantu ionizacije slabe baze iz stupnja ionizacije.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P32;16;16;KEM-12-009;KEM-35;Djelomično. Određuje oblik aminokiseline pri visokome pH.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P33;16;16;KEM-12-007;KEM-09;Prepoznaje konstantu u izrazu za sniženje ledišta.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P34;17;17;KEM-13-009;KEM-45;Prepoznaje značenje piktograma opasnosti.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno
+KEM-2021-I-K1-P35;17;17;KEM-16-009;KEM-22;Djelomično. Određuje svojstva plinovitoga redukcijskog sredstva u visokoj peći.;b42467fa05aeed81b1eaff77987b267dd5d89d99ad3bd9cc6a17976563763501;1;Potvrđeno

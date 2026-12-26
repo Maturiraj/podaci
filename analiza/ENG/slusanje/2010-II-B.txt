@@ -1,0 +1,20 @@
+B 0 85 143 5 Odvoji vijest koju Fiona javlja o putovanju od kratkog poziva na kraju poruke.
+B 0 97 155 5 Poveži vrijeme polaska vlaka s uputom o dolasku na kolodvor.
+B 0 108 166 5 Razluči problem koji je Liz zatekla od onoga što traži da George učini.
+B 0 118 176 5 Razlikuj obavijest o kašnjenju od upute sudionicima kako da započnu sastanak.
+B 0 130 188 5 Uoči što govornik želi učiniti s Jenny i gdje se dogovaraju vidjeti, uz odvajanje razloga za razgovor.
+B 0 259 293 7 ?Izravno provjeri slovkanje prezimena. Radni prijepis drukčije zapisuje izgovorenu riječ i pojedina slova.
+B 0 325 353 7 ?Provjeri izgovor cijene i prijelaz u izraz za trajanje. Radni prijepis u oba prolaza dodaje brojku na kraju iznosa. Odvoji cijenu sata od iznosa koji sugovornik daje.
+B 0 378 404 7 Razlikuj broj sobe od vremena predavanja i od ranijeg vremena kada učenici trebaju doći.
+B 0 429 451 7 Razlikuj dan dogovoren za intervju od dana putovanja i dana potrebnog za pripremu.
+B 0 471 499 7 Razlikuj početnu želju i ponuđene boje od boje koju kupkinja prihvaća nakon provjere veličine.
+B 0 586 666 7 Odvoji prigodu za zabavu od onoga čemu se Kev nada i kako prijatelj opisuje večer.
+B 0 598 678 7 Izdvoji naziv odredišne ulice i kućni broj. Ostale se ulice spominju kao dijelovi puta.
+B 0 616 696 7 Poredaj vrijeme susreta kod Keva, početak zabave i dogovoreno vrijeme njihova dolaska.
+B 0 631 711 7 Razlikuj što će prijatelj ponijeti Dorinoj majci od onoga što Kev odluči dati Dori.
+B 0 643 723 7 Prati prijedloge prijevoza nakon zabave i izdvoji posljednji dogovor.
+B 0 804 879 7 Razlikuj godinu kupnje imanja, godinu izgradnje sadašnje kuće i kraj obiteljskog vlasništva.
+B 0 824 899 7 Odvoji dan kada je kuća zatvorena od dana kada je posjet moguć samo do određenog sata.
+B 0 836 911 7 Razlikuj mjesto gdje se kupuje knjiga o kući od mjesta gdje se može zatražiti vodič ili razgledati zbirka.
+B 0 849 924 7 Usporedi ljetni raspored događanja i poveži glazbene izvedbe s odgovarajućim mjesecom.
+B 0 861 936 7 Razlikuj redovnu ulaznicu za odraslu osobu od dječje i obiteljske cijene.

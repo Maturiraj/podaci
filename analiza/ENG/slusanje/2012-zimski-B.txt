@@ -1,0 +1,20 @@
+B 0 87 148 5 Prepoznati što govornik želi poručiti opisom prazne večeri i pitanjem ima li sugovornik kakav prijedlog.
+B 0 99 160 5 Odvojiti odluku da govornik sada neće čekati od mjesta i vremena susreta koji su prije dogovoreni.
+B 0 112 173 5 Prepoznati odluku govornika prema uputi da ga ne čekaju i razlogu zbog kojeg večeras mijenja plan.
+B 0 124 185 5 Zaključiti što govornik očekuje odmah iz upozorenja o vremenu do zatvaranja trgovina.
+B 0 135 196 5 Odrediti što govornik predlaže slušatelju i razlikovati poziv na druženje od podataka o klubu.
+B 0 270 296 7 Pratiti pojedinačno izgovorena slova prezimena i provjeriti početno slovo jer izgovor imena može zavarati.
+B 0 318 353 8 Odvojiti cijenu materijala za suknju koju je Ruby sama izradila od cijene suknje u izlogu i cijene kompleta.
+B 0 386 421 7 Razlučiti što je uvjet za sudjelovanje od iskustva i posebne obuće o kojima govore.
+B 0 454 487 7 Izdvojiti razlog ostanka kod kuće i razlikovati preneseno značenje osjećaja od bolesti i kućanskih poslova koje je obavila.
+B 0 517 547 8 Iz proizvoda koje još trebaju kupiti zaključiti gdje se sada nalaze i razlikovati to od spomenute obuće i plana odlaska na piće.
+B 0 640 727 8 Razlikovati tko putuje na obalu od toga čija je kuća i s kim Brandon provodi vrijeme kad stigne.
+B 0 653 740 8 Iz razloga koji Brandon navodi za boravak u kući zaključiti kakvo je vrijeme bilo.
+B 0 665 752 8 Razlikovati mjesto gdje je Brandon jeo od restorana iz kojeg je naručio hranu i povezati mjesto s kućom u kojoj boravi.
+B 0 679 766 8 Iz gubitka zanimanja i želje za odlaskom zaključiti kako se Brandon osjećao nakon više dana iste aktivnosti.
+B 0 692 779 8 Razlikovati početnu zabavu i kasniji umor od onoga što Brandon kaže da je iz odmora naučio.
+B 0 879 972 7 Odvojiti vrijeme zatvaranja ulaznih vrata od roka za kupnju pojedinačne ulaznice unutar parka i kraja radnog vremena.
+B 0 890 983 7 Razlikovati obvezu da se ostane na stazi od uvjetnih pravila za hranjenje životinja i kupanje.
+B 0 910 1003 7 Razlikovati jezik obiteljskog zvučnog vodiča od jezika dostupnih u redovnom vodiču.
+B 0 929 1022 7 Razlikovati dobnu skupinu kojoj je namijenjeno igralište od pravila koja vrijede za labirint.
+B 0 941 1034 7 Usporediti ponudu triju trgovina i povezati dječji poklon s opisanim asortimanom.

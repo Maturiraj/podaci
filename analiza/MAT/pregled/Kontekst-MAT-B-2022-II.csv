@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2022-II-1;4;4;MAT-B-09-001;MAT-B P01;Razvrstavaju se prikazani brojevi prema racionalnosti.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-2;4;4;MAT-B-09-001|MAT-B-09-003;MAT-B P01|MAT-B P03;Izraz s drugim korijenom vrednuje se i zaokružuje na zadani broj decimala.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-3;4;4;MAT-B-09-002|MAT-B-09-007;MAT-B P03|MAT-B P02;Razmjer između promjera i pretvorba milimetara daju znanstveni zapis rezultata.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-4;5;5;MAT-B-10-002;MAT-B P08;Konstantni član linearnog modela pretvorbe tumači se kao trošak neovisan o iznosu.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-5;5;5;MAT-B-09-007;MAT-B P02;Postotno povećanje udjela prve minute računa se relativno, a zatim zbraja s početnim udjelom.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-6;5;5;MAT-B-10-001;MAT-B P08;Stalna razlika uzastopnih ordinata u tablici omogućuje upis nedostajuće ordinatne vrijednosti.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-7;6;6;MAT-B-10-010;MAT-B P11;Sa skice se očitavaju komponente vektora za zbroj i njegovu duljinu.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-8;6;6;MAT-B-09-005;MAT-B P04;Provjerava se ekvivalentnost zapisa algebarskih razlomaka u njihovoj domeni.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-9;7;7;MAT-B-09-005;MAT-B P04;Prepoznaje se faktor nakon grupiranja članova zadanoga izraza.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-10;7;7;MAT-B-10-006;MAT-B N1;Uspoređuju se svojstva stranica, kutova i karakterističnih točaka jednakostraničnoga trokuta.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-11;7;7;MAT-B-10-008|MAT-B-10-012;MAT-B P13|MAT-B P12;Obodni kut određuje pripadni središnji kut, a polutetiva i kut određuju polumjer.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-12;8;8;MAT-B-10-015;MAT-B P16;Grafički se prikazi provjeravaju prema dvjema skupinama podataka iz tablice.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-13;10;10;MAT-B-10-013;MAT-B P12;Sve tri duljine stranica zadane na skici omogućuju račun označenoga kuta poučkom o kosinusu.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-14;10;10;MAT-B-10-014;MAT-B P14;Odnos osnovnog brida i visine daje visinu pobočke potrebnu za oplošje piramide.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-15;11;11;MAT-B-09-008;MAT-B P05;Odnosi godišnjih uroda daju linearnu nejednadžbu za početni urod.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-16;11;11;MAT-B-10-005;MAT-B P17;Iz razlike niza i zadanoga zbroja izračunava se broj članova aritmetičkog niza.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-17;11;11;MAT-B-10-003;MAT-B P09;Gornja granica slike daje ordinatu tjemena i nepoznati slobodni koeficijent.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-18;12;12;MAT-B-09-011;MAT-B P10;Djelomično. Rješenje se smješta u interval prema monotonosti eksponencijalne funkcije, bez modeliranja.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-19;12;12;MAT-B-10-016;MAT-B N3;Navesti pretpostavku o jednolikoj raspodjeli datuma rođenja.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-20;12;12;MAT-B-09-002|MAT-B-09-001;MAT-B P03|MAT-B P01;Potencije se rastavljaju na faktore radi određivanja broja znamenaka nula.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-21;13;13;MAT-B-09-001;MAT-B P01;Odvojeno se poredaju negativni brojevi i izračunava brojevni izraz.;;;Skupina
+MAT-B-2022-II-21.1;13;13;MAT-B-09-001;MAT-B P01;Negativni brojevi u mješovitim zapisima uspoređuju se u istom formatu.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-21.2;13;13;MAT-B-09-001;MAT-B P01;Računaju se zagrade pa dijeljenje i oduzimanje racionalnih brojeva.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-22;14;14;MAT-B-09-005;MAT-B P04;Zasebno se izdvaja varijabla iz formule i očitava koeficijent sređenog izraza.;;;Skupina
+MAT-B-2022-II-22.1;14;14;MAT-B-09-005;MAT-B P04;Tražena varijabla izdvaja se preuređivanjem linearne formule.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-22.2;14;14;MAT-B-09-005;MAT-B P04;Kvadriranjem binoma i reduciranjem članova traži se koeficijent uz linearnu potenciju.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-23;14;14;MAT-B-09-002|MAT-B-09-004;MAT-B P03;Zasebno se sređuju potencija iste baze i zapis u obliku korijena.;;;Skupina
+MAT-B-2022-II-23.1;14;14;MAT-B-09-002;MAT-B P03;Sve se potencije svode na jednu bazu pa se računaju eksponenti.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-23.2;14;14;MAT-B-09-004;MAT-B P03;Kvocijent se preuređuje pravilima racionalnih eksponenata i zapisuje kao jedan korijen.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-24;15;15;MAT-B-10-015;MAT-B P16;Iz istog prikaza temperature računaju se raspon i prosjek najviših vrijednosti.;;;Skupina
+MAT-B-2022-II-24.1;15;15;MAT-B-10-015;MAT-B P16;Iz mjerenja se uzimaju najveća i najmanja vrijednost radi računanja raspona.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-24.2;15;15;MAT-B-10-015;MAT-B P16;Odabire se pet najviših očitanih vrijednosti i računa njihov prosjek.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-25;16;16;MAT-B-09-006|MAT-B-09-009;MAT-B P01|MAT-B P06;Zasebno se daju primjeri elemenata skupa i rješava kvadratna nejednadžba.;;;Skupina
+MAT-B-2022-II-25.1;16;16;MAT-B-09-006;MAT-B P01;Traže se dva primjera elemenata izvan isključenog intervala.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-25.2;16;16;MAT-B-09-009|MAT-B-09-006;MAT-B P06|MAT-B P01;Predznaci dvaju linearnih faktora određuju interval rješenja kvadratne nejednadžbe.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-26;16;17;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Iz grafa se određuje prvo pravilo, a iz drugoga pravila njegova domena.;;;Skupina
+MAT-B-2022-II-26.1;16;16;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Iz zadanoga grafa prepoznaju se položaj i parametri odgovarajućega pravila.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-26.2;17;17;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Domena se određuje iz dopuštenosti argumenta korijena.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-27;17;17;MAT-B-10-011|MAT-B-10-010;MAT-B P08|MAT-B P11;Zasebno se primjenjuju jednakost nagiba i jednakost vektorskih komponenata.;;;Skupina
+MAT-B-2022-II-27.1;17;17;MAT-B-10-011;MAT-B P08;Jednakost nagiba dvaju pravaca određuje parametar u općoj jednadžbi.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-27.2;17;17;MAT-B-10-010;MAT-B P11;Iz jednakosti vektora očitavaju se jednakosti njihovih odgovarajućih komponenata.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-28;18;18;MAT-B-09-007;MAT-B P02;Postotni i omjerni problemi rješavaju se u dvama odvojenim kontekstima.;;;Skupina
+MAT-B-2022-II-28.1;18;18;MAT-B-09-007;MAT-B P02;Uzastopne podjele prema dvama omjerima daju traženi broj učenica.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-28.2;18;18;MAT-B-09-007;MAT-B P02;Odnos početnih cijena određuje jedinične cijene, a novi se iznos računa primjenom popusta.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-29;19;19;MAT-B-10-012|MAT-B-10-013;MAT-B P12;Zasebno se označavaju stranice pravokutnog trokuta i računa kut u drugom trokutu.;;;Skupina
+MAT-B-2022-II-29.1;19;19;MAT-B-10-012;MAT-B P12;Djelomično. Iz Pitagorina poučka prepoznaje se hipotenuza i popunjavaju se oznake kateta, bez trigonometrijskih omjera.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-29.2;19;19;MAT-B-10-013;MAT-B P12;Zbroj kutova daje treći kut, a stranica i kut povezuju se sa zadanom stranicom poučkom o sinusima.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-30;20;20;MAT-B-09-007|MAT-B-10-007;MAT-B P02|MAT-B N1;Zasebno se pretvaraju jedinice volumena i računa stranica romba u trokutu.;;;Skupina
+MAT-B-2022-II-30.1;20;20;MAT-B-09-007;MAT-B P02;Najprije se pretvaraju kubni metri, a zatim izračunava broj starih jedinica volumena.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno
+MAT-B-2022-II-30.2;20;20;MAT-B-10-007;MAT-B N1;Umetnuti romb i usporedni bridovi daju slične trokute i jednadžbu za duljinu stranice romba.;7024778d36a5ec1c93a23825cdb7d60de78af2683eaf6e9ca9f8e411ce30777b;1;Potvrđeno

@@ -1,0 +1,45 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2015-II-K1-P1;4;4;BIO-14-001;BIO-01;Određuje organizacijsku razinu na primjeru jezera.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P2;4;4;BIO-47-003;BIO-27;Računa povećanje okulara iz ukupnog povećanja i povećanja objektiva.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P3;4;4;BIO-48-001;BIO-26;Reda etape znanstvenoga istraživanja.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P4;5;5;BIO-11-002;BIO-02;Prepoznaje skupinu lipida iz strukture prikazane molekule.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P5;5;5;BIO-11-001;BIO-03;Povezuje orijentaciju fosfolipida u membrani s njihovim svojstvima.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P6;5;5;BIO-11-002;BIO-02;Primjenjuje pravila komplementarnosti na brojčane udjele baza.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P7;5;5;BIO-11-001;BIO-03;Povezuje model tekućega mozaika s odgovarajućom staničnom tvorbom.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P8;6;6;BIO-12-002;BIO-18;Računa broj molekula DNA u zadanoj fazi stanične diobe.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P9;6;6;BIO-12-002;BIO-18;Prepoznaje prikazanu fazu mejoze prema položaju kromosoma.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P10;6;6;BIO-11-003;BIO-04;Povezuje bakterijsku stijenku s kemijskim sastavom.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P11;7;7;BIO-27-007;BIO-04;Povezuje prirodnu gensku razmjenu s prikazanim događajem u bakterijskoj populaciji.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P12;7;7;BIO-41-006;BIO-06;Prepoznaje izvor energije za kemoautotrofne organizme.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P13;7;7;BIO-38-004;BIO-03;Povezuje unos hranjive čestice u amebu s tipom prijenosa.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P14;8;8;BIO-14-004;BIO-05;Razlikuje slobodnoživuće protiste od ljudskih parazita.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P15;8;8;BIO-12-002;BIO-18;Povezuje oplodnju kritosjemenjača s ploidnošću endosperma.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P16;8;8;BIO-12-004;BIO-16;Povezuje raspored mišića s kretanjem odgovarajuće skupine životinja.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P17;8;8;BIO-18-005;BIO-13;Djelomično. Povezuje zadanu ABO i Rh skupinu s antigenima i protutijelima.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P18;8;8;BIO-18-006;BIO-13;Djelomično. Razlikuje mogućnosti presađivanja navedenih organa.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P19;9;9;BIO-12-004;BIO-10;Razvrstava umnjak prema vrsti i položaju zuba.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P20;9;9;BIO-41-006;BIO-06;Povezuje probavni pH s promjenom djelovanja enzima sline.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P21;9;9;BIO-13-003;BIO-01;Razlikuje egzokrinu od endokrine žlijezde.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P22;9;9;BIO-19-001;BIO-13;Povezuje probavne simptome i gubitak vode s razvojem akutne bolesti.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P23;9;9;BIO-23-007;BIO-19;Povezuje izlučevine muškog spolnog sustava sa sastavom sjemene tekućine.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P24;10;10;BIO-23-007;BIO-19;Povezuje jajovod s ulogom u razmnožavanju.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P25;10;10;BIO-20-003;BIO-14;Prepoznaje označeni dio oka na shemi.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;1;Potvrđeno
+BIO-2015-II-K1-P26;10;10;BIO-27-002;BIO-17;Određuje mjesto prikazanog procesa sinteze proteina.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P27;11;11;BIO-29-005;BIO-20;Iz rodoslovlja razlikuje obrazac nasljeđivanja svojstva.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P28;11;11;BIO-30-003;BIO-21;Povezuje poremećaj s povećanim brojem autosoma.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P29;11;11;BIO-32-002;BIO-22;Smješta pojavu papratnjača u geološku povijest.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P30;12;12;BIO-32-003;BIO-22;Povezuje obilježje kljunaša sa zajedničkim podrijetlom sisavaca.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P31;12;12;BIO-34-001;BIO-22;Povezuje australopiteke s geografskim podrijetlom fosilnih nalaza.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P32;12;12;BIO-34-002;BIO-23;Iz karte i klimatskog konteksta prepoznaje obilježeni biom.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P33;13;13;BIO-34-003;BIO-23;Povezuje široko rasprostranjenu vrstu s obilježjem areala.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P34;13;13;BIO-43-005;BIO-24;Povezuje opisani proces s ciklusom pripadnog kemijskog elementa.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P35;13;13;BIO-43-003;BIO-24;Prepoznaje osnovnu i biomasom najzastupljeniju trofičku skupinu.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P36;13;13;BIO-48-003;BIO-27;Iz pokusa s pastrvom tumači utjecaj temperature na razvoj zametka.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P37;14;14;BIO-40-006;BIO-07;Povezuje metaboličke reakcije s odgovarajućim dijelom eukariotske stanice.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P38;14;14;BIO-14-004;BIO-05;Povezuje carstva s njihovim predstavnicima.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P39;15;15;BIO-15-001;BIO-05;Povezuje heterotrofne protiste s pripadajućim obilježjima.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P40;15;15;BIO-12-004;BIO-09;Povezuje biljni organ s njegovom funkcijom.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;2;Potvrđeno
+BIO-2015-II-K1-P41;16;16;BIO-15-001;BIO-05;Povezuje zaštićene vrste životinja s taksonomskim skupinama.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K1-P42;16;16;BIO-16-005;BIO-10;Povezuje nedostatak vitamina s posljedicama za organizam.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K1-P43;17;17;BIO-32-003;BIO-22;Razvrstava evolucijske dokaze prema znanstvenoj grani.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K1-P44;17;17;BIO-22-002;BIO-25;Povezuje djelovanja ljudi s promjenama hrvatskih ekosustava.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno

@@ -1,0 +1,38 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2011-II-1;4;4;MAT-B-09-001;MAT-B P01;Konačan decimalni zapis određuje pripadnost brojevnom skupu.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-2;4;4;MAT-B-09-001;MAT-B P01;Dijeljenje razlomaka izvodi se prije zbrajanja i konačnog kraćenja.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-3;4;4;MAT-B-09-007;MAT-B P02;Duljina se prevodi iz centimetara u metre pa u stope pomoću zadanoga omjera.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-4;5;5;;;Paralelne dužine povezuju označene kutove preko presječnica. Račun kutova nema zaseban ishod.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Povijesna iznimka
+MAT-B-2011-II-5;5;5;MAT-B-10-012|MAT-B-09-003;MAT-B P12|MAT-B P03;Djelomično. Pitagorinim se poučkom računa duljina nepoznate stranice pravokutnoga trokuta.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-6;6;6;MAT-B-09-005;MAT-B P04;Dva racionalna člana svode se na zajednički nazivnik i sređuju.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-7;6;6;MAT-B-09-007;MAT-B P02;Razlika cijena dijeli se početnom cijenom radi postotka sniženja.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-8;6;6;MAT-B-09-008|MAT-B-09-006;MAT-B P05|MAT-B P01;Članovi s nepoznanicom izdvajaju se i rješenje zapisuje kao skup.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-9;7;7;MAT-B-09-007|MAT-B-09-005;MAT-B P02|MAT-B P04;Zadana se formula preuređuje tako da se izdvoji tražena veličina.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-10;7;7;MAT-B-09-002;MAT-B P03;Položaj zagrada i parnost eksponenta određuju predznak i vrijednost potencije.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-11;7;7;MAT-B-09-007;MAT-B P02;Omjer zauzetih i praznih sjedala daje broj putnika, iz kojega se izdvaja udio odraslih.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-12;8;8;MAT-B-09-007;MAT-B P02;Kilometri i sati pretvaraju se u metre i minute prije dijeljenja udaljenosti vremenom.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-13;8;8;MAT-B-09-001|MAT-B-10-015;MAT-B P01|MAT-B P16;Aritmetička sredina danih koordinata i dodatan pomak određuju koordinate točaka.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-14;8;8;MAT-B-09-007|MAT-B-09-002;MAT-B P02|MAT-B P03;Dva se razlomačka smanjenja primjenjuju uzastopno na količinu u znanstvenom zapisu.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-15;9;9;MAT-B-09-007;MAT-B P02;Ukupna količina i zbroj masnoća iz dviju vrsta mlijeka daju linearne odnose za smjesu.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-16;9;9;MAT-B-10-001;MAT-B P08;Zadani odsječak na ordinatnoj osi izdvaja odgovarajući linearni graf.;b01626a9799227ece5c09b82db5b093e49cfd315fe26bb69996a6d18f7a51eed;1;Potvrđeno
+MAT-B-2011-II-17;10;10;MAT-B-09-001|MAT-B-10-008;MAT-B P01|MAT-B P13;Najprije se zaokružuje kružna konstanta, a potom izračunava i zaokružuje zadani izraz s polumjerom.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-18;10;10;MAT-B-09-007;MAT-B P02;Jednostavna jednadžba preuređuje se tako da nepoznanica bude sama.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-19;10;10;MAT-B-09-009;MAT-B P06;Kvadratna se jednadžba sređuje i bira rješenje negativnog predznaka.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-20;11;11;;;Površina četverokuta na koordinatnoj mreži dobiva se rastavom ili dopunom lika. Račun nema zaseban ishod.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Povijesna iznimka
+MAT-B-2011-II-21;11;11;MAT-B-09-005;MAT-B P04;Množe se svi članovi dvaju binoma i reduciraju slični članovi.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-22;11;11;MAT-B-09-007;MAT-B P02;Površina pločica određuje masu ljepila, a zadani omjer količinu vode.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-23;12;12;MAT-B-09-007;MAT-B P02;U istoj se čestici iz dviju dobi računa kvocijent, a iz drugoga kvocijenta i mentalne dobi izvodi nepoznata stvarna dob.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-24;12;12;MAT-B-09-007|MAT-B-09-005;MAT-B P02|MAT-B P04;Uklanjanjem nazivnika dobiva se linearni sustav uz izuzimanje nulte vrijednosti nazivnika.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-25;12;12;MAT-B-09-007|MAT-B-10-002;MAT-B P02|MAT-B P08;Tarifa telefona povezuje trajanje razgovora i mjesečni račun u oba smjera.;;;Skupina
+MAT-B-2011-II-25.1;12;12;MAT-B-09-007|MAT-B-10-002;MAT-B P02|MAT-B P08;Trajanje razgovora pretvara se u minute i primjenjuje se model mjesečnog računa.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-25.2;12;12;MAT-B-09-007|MAT-B-10-002;MAT-B P02|MAT-B P08;Iz plaćenoga iznosa odbija se stalna stavka te iz jedinične cijene računa trajanje.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-26;13;13;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Jedan se pravac crta iz pravila, a drugom se pravilu dolazi iz nacrtanoga grafa.;;;Skupina
+MAT-B-2011-II-26.1;13;13;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Nagib i odsječak određuju točke za crtanje pravca. Ključ je grafički.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-26.2;13;13;MAT-B-10-011;MAT-B P08;S prikazanog pravca očitavaju se karakteristične točke za jednadžbu.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-27;14;14;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Prikaz stanovništva županija služi procjeni vrijednosti, brojenju i usporedbi krajnjih vrijednosti.;;;Skupina
+MAT-B-2011-II-27.1;14;14;MAT-B-10-015;MAT-B P16;Visina grafičkog prikaza za odabranu županiju daje procjenu broja stanovnika.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-27.2;14;14;MAT-B-10-015;MAT-B P16;Broje se županije čije su prikazane vrijednosti strogo ispod granice.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-27.3;14;14;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Najveća i najmanja očitana vrijednost uspoređuju se njihovim omjerom.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-28;15;15;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Iz sastava obroka računaju se energija i udio ugljikohidrata.;;;Skupina
+MAT-B-2011-II-28.1;15;15;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Tablične energetske vrijednosti skaliraju se na zadanu masu dvaju sastojaka pa zbrajaju u kilokalorijama.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno
+MAT-B-2011-II-28.2;15;15;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Iz tabličnih udjela i masa dvaju sastojaka računa se udio ugljikohidrata u ukupnoj masi obroka.;7a54d03cdf5c721d4d59b5a67dd1d54ef9a269c1cbed9ff8a602b9c7711c58a5;1;Potvrđeno

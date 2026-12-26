@@ -1,0 +1,37 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2017-I-P1;4;4;INF-09-002;INF-03;Povezuje nastavak datoteke s formatom videozapisa.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P2;4;4;INF-09-010;INF-20;Tumači ulogu oznake protokola u adresi web-stranice.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P3;4;4;INF-09-009;INF-18;Prepoznaje ikonu za pretvaranje označenog teksta u velika slova.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P4;5;5;INF-09-010;INF-20;Povezuje postavku početne stranice preglednika s automatskim otvaranjem zadanoga portala.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P5;5;5;INF-09-009;INF-18;Prepoznaje postupak filtriranja prema razlikama prikazanih tablica.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P6;5;5;INF-09-001;INF-01;Razvrstava tvrdi disk prema tehnologiji pohrane.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P7;6;6;INF-09-001;INF-01;Tumači kraticu za svojstvo tvrdoga diska.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P8;6;6;INF-09-004;INF-04;Pretvara zadani nenegativni dekadski broj u binarni zapis.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P9;6;6;INF-09-004;INF-04;Pretvara binarni zapis s razlomljenim dijelom u heksadekadski zapis.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P10;6;6;INF-09-004;INF-05;Prepoznaje svojstvo zapisa negativnog broja metodom dvojnog komplementa.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P11;6;6;INF-09-001;INF-01;Povezuje mjeru izvedbe procesora s brojem instrukcija u jedinici vremena.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P12;7;7;INF-09-005;INF-06;Prepoznaje obilježje logičke funkcije koja je tautologija.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P13;7;7;INF-09-005;INF-06;Procjenjuje logički izraz za ponuđene trojke ulaznih vrijednosti.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P14;7;7;INF-09-005;INF-06;Povezuje logička vrata iz slike s logičkim izrazom sklopa.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P15;7;7;INF-09-005;INF-06;Povezuje složeni uvjet koji uključuje djeljivost i cjelobrojno dijeljenje s opisom brojeva koji ga zadovoljavaju.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P16;8;8;INF-09-008;INF-10;Prati aritmetičke naredbe i uvjet koji određuje granu ispisa.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P17;8;8;INF-09-008;INF-12;Prepoznaje algoritam za pronalazak najbližeg manjeg broja s traženom zadnjom znamenkom.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P18;9;9;INF-09-008;INF-15;Dopunjuje računanje prosjeka koji se zasniva na uvjetno prikupljenim pozitivnim unosima.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P19;10;10;INF-09-009;INF-18;Prepoznaje prečac za pomicanje točke umetanja na kraj dokumenta.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P20;10;10;INF-09-010;INF-20;Djelomično. Iz brzine i trajanja mrežnog prijenosa računa veličinu digitalnoga zapisa.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P21;10;10;INF-09-005;INF-06;Pojednostavnjuje zadani logički izraz uz ograničenje broja operacija i operanada.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P22;10;10;INF-09-004;INF-04;Pretvara binarni zapis s razlomljenim dijelom u dekadski.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P23;11;11;INF-09-004;INF-05;Iz trajanja, veličine videozapisa po sekundi i broja fotografija računa potreban kapacitet medija.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P24;11;11;INF-09-007;INF-09;Pretvara pseudokod u matematički zapis poštujući redoslijed korjenovanja, dijeljenja i množenja.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P25;11;11;INF-09-008;INF-13;Prati vanjsku petlju i unutarnje brojanje bitova te ažuriranje najboljeg rezultata.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P26;12;12;INF-09-007;INF-09;Iz matematičkih međurezultata određuje vrijednost konjunkcije i disjunkcije dviju relacija.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P27;12;12;INF-09-008;INF-10;Iz zadanoga programa prati izdvajanje znamenaka i izbor grane pri usporedbi njihovih vrijednosti.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P28;13;13;INF-09-008;INF-13;Prati uvjetnu promjenu rezultata pri smanjivanju broja unutar petlje.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P29;13;13;INF-09-008;INF-13;Prati dva brojača prema ishodu usporedbe u ugniježđenim brojačkim petljama.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P30;14;14;INF-09-004;INF-04;Dopunjuje nedostajuće znamenke usklađivanjem oktalnog i heksadekadskog zapisa iste vrijednosti.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P31;14;14;INF-09-004;INF-05;Tumači i računa s predznačenim brojevima predstavljenima u 8-bitovnim registrima.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P32;15;15;INF-09-004;INF-05;Djelomično. Pretvara heksadekadski zapis u binarni i određuje karakteristiku prema standardu IEEE 754. Povijesno pitanje ulazi u pojedinosti tog standarda.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P33;15;15;INF-09-005;INF-06;Iz tablice istinitosti izvodi izraz za tražene kombinacije i analizira njegovo ponašanje.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P34;16;16;INF-09-009;INF-18;Organizira zadane podatke u tablicu te piše potrebne funkcije i uvjetne izračune. Ključ je raspoređen na prvoj i drugoj stranici.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;1;Potvrđeno
+INF-2017-I-P35;17;17;INF-09-008;INF-15;Propisati ispis za slučaj bez traženih brojeva ili prihvatiti oba ponašanja.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;2;Potvrđeno
+INF-2017-I-P36;18;18;INF-09-008;INF-16;Piše algoritam koji usporedbama nalazi najveću vrijednost među trima unosima i ispisuje povezano ime.;294a746497835dfabe9d2a1f3e5f8b68b7acee94e4a34d7fe2a0d31f45a1f44e;2;Potvrđeno

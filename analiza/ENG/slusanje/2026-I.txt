@@ -1,0 +1,45 @@
+A 2 5 159 14 Povezati tuđe sumnje s odlukom o putovanju i odvojiti ih od naknadno stečenih prijateljstava.
+A 2 38 192 12 Povezati tvrdnju o čekanju drugih s primjerima svakodnevnih odluka tijekom puta.
+A 2 71 225 12 Razlučiti zašto je govorniku važna samoća i kako ona mijenja njegovo ponašanje prema nepoznatima.
+A 2 97 251 14 Iz potrebe za odmakom i duljine odlaska zaključiti što govornik očekuje od puta.
+A 2 132 286 12 Razlikovati početni problem u svakodnevici od osjećaja koji se razvio tijekom putovanja.
+A 4 5 41 14 Zaključiti kakav je Billov konačan stav prema izmjenama unatoč primjedbi o dodatnom radu.
+A 4 75 105 13 Razlučiti što je prevagnulo pri odluci od sporednih prednosti i nedostataka stana.
+A 4 133 166 14 Povezati promjenu obiteljskih okolnosti s dijelom razgovora o neizbježnosti odluke.
+A 4 195 226 14 Usporediti majčine izraze dobrodošlice i ograde u dogovoru o terminu.
+A 4 257 302 13 Razlikovati glavni prigovor na automobil od dvaju dodatnih nedostataka.
+A 4 344 377 14 Procijeniti stav putnika prema odlasku prema njegovim reakcijama na opis putovanja i termin.
+A 4 409 445 13 Razlikovati mjesto obreda od lokacija popratnih događaja.
+A 4 478 512 14 ?Razlikovati Daisyjin stav koji prenosi sugovornik od majčinih pretpostavki. Izravno provjeriti repliku u kojoj se prijepisi dvaju prolaza razilaze oko negacije.
+A 6 4 187 13 Usporediti tri mirisa prema dojmu koji stvaraju u trenucima iscrpljenosti.
+A 6 43 226 13 Pratiti promjenu dojma nakon prvog nanošenja i razlikovati je od neposrednog učinka.
+A 6 72 255 13 Razlikovati izražajnost koja može zasmetati od suptilnijih opisa mirisa.
+A 6 99 282 13 Odvojiti opis promjenjivosti jednoga mirisa od opisa postojanosti drugih.
+A 6 134 317 14 Procijeniti koji opis podupire izbor poklona kad ukus primatelja nije poznat.
+A 6 164 347 13 Usporediti opise mirisa prema tome koliku pozornost privlače.
+A 8 4 197 14 Razlikovati Patrickov osobni razlog od roditeljskih očekivanja i organizacije školskog dana.
+A 8 43 236 13 Razlikovati dugoročnu svrhu discipline od primjera pravila i njihovih neposrednih učinaka.
+A 8 78 271 13 Pratiti koji kriterij Patrick izdvaja nakon što nabroji više prednosti škole.
+A 8 107 300 14 Zaključiti kako učenici doživljavaju svoje okolnosti iz Patrickova odgovora na stereotip.
+A 8 141 334 13 Odvojiti osobni učinak aktivnosti od opisa dostupnih programa i opreme.
+A 8 172 365 13 Razlikovati što je pomoglo baš Patricku od općih savjeta o prilagodbi.
+B 2 5 72 5 Prepoznati namjeru poruke iz savjeta o reakciji na pozornost drugih.
+B 2 17 84 5 Razlikovati zahvalnost za doprinos od glavnog savjeta o načinu rada.
+B 2 30 97 5 Izdvojiti završni poticaj od ponude pomoći u novoj situaciji.
+B 2 44 111 5 Razlučiti problem s projektom od savjeta kako reagirati na njega.
+B 2 58 125 5 Prepoznati namjeru poticaja uz objašnjenje uloge pokušaja i pogrešaka.
+B 4 6 40 7 Razlikovati sniženu pojedinačnu cijenu od ukupnoga troška. Pitanje je u množini, a govornica preuzima trošak za dvije osobe.
+B 4 71 105 7 ?Izravno provjeriti slovkanje prezimena. Radni prijepis drukčije zapisuje izgovoreno ime i slijed slova.
+B 4 137 172 7 Izdvojiti prvi korak u razgledavanju od ostalih prijedloga za obilazak grada.
+B 4 204 234 7 Razlikovati uvjete iz dvaju oglasa od vještina koje se stječu na poslu.
+B 4 262 294 7 ?Razlikovati uvjet prijave od razloga zbog kojega upis nije ostvaren. Provjeriti referent roka u zvuku jer se pripovijedanje dotiče i novca i vremena.
+B 6 5 121 7 Razlučiti konačan razlog odabira vozila od prvotnih teškoća u potrazi.
+B 6 32 148 7 Razlikovati otkazani izlet od aktivnosti koje su ga zamijenile.
+B 6 56 172 8 Zaključiti što je Jakeu smetalo iz njegova žaljenja i komentara na raspored putovanja.
+B 6 74 190 7 Razlikovati prvotno mjesto povrata automobila od dvaju mjesta povezanih s letovima.
+B 6 96 212 7 Odvojiti okolnost koja je omogućila ukrcaj od problema s vožnjom i prtljagom.
+B 8 4 124 7 Razlikovati prvi poticaj zanimanju od iskustava koja su ga poslije produbila.
+B 8 30 150 7 Razlikovati temu knjige iz 1962. od ostalih ekoloških problema toga doba.
+B 8 49 169 7 Razlučiti Carsonin stvarni odgovor od optužbe i onoga čega su se kolege pribojavali.
+B 8 71 191 7 Razlikovati cilj koji zagovara autorica od tumačenja kritičara.
+B 8 96 216 7 Povezati pretpostavljeni današnji prioritet autorice s razlikama među nabrojenim prijetnjama.

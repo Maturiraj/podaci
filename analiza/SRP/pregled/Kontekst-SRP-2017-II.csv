@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2017-II-1;4;4;SRP-18-005;SRP-10;Prepoznaje roman među popisanim Dositejevim djelima.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-2;4;4;SRP-19-008;SRP-11;Smješta vrijeme i mjesto radnje popisanog romana.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-3;4;4;SRP-21-002;SRP-14;Prepoznaje suvremeni roman prema obilježjima.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-4;4;4;SRP-18-005;SRP-10;Određuje jezik popisanih besjeda.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-5;5;5;SRP-18-014;SRP-10;Određuje lik popisanog spjeva prema stihovima.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-6;5;5;SRP-18-011;SRP-10;Određuje mješovit govor lika popisane komedije.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-7;6;6;SRP-18-013;SRP-10;Tumači izreku iz ulomka popisane komedije.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-8;6;6;SRP-18-013;SRP-10;Određuje uzrok izobličenja lika popisane komedije.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-9;6;6;SRP-21-005;SRP-14;Određuje za koga se moli u popisanoj zbirci.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-10;6;6;SRP-21-005;SRP-14;Određuje lik popisanog romana prema svjetonazoru.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-11;6;6;SRP-17-004;SRP-09;Prisjeća se autora žitija.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-12;7;7;SRP-21-003;SRP-14;Prepoznaje pjesmu o pjesničkom stvaranju.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-13;7;7;SRP-18-006;SRP-10;Prisjeća se Vukove vremenske podjele junačkih pjesama.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-14;7;7;SRP-19-005;SRP-11;Određuje figuru na kojoj se temelji pripovijedanje.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-15;7;7;;;Traži razdoblje romana koji nije na današnjem popisu.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Povijesna iznimka
+SRP-2017-II-16;8;8;SRP-15-003;SRP-07;Određuje vrstu rime u strofi.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-17;8;8;SRP-18-012;SRP-10;Zaključuje o čemu razmišlja lirski glas.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-18;8;8;SRP-20-002;SRP-12;Prepoznaje popisano djelo prema temi.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-19;8;8;SRP-20-009;SRP-12;Određuje stanje lirskoga glasa u popisanoj pjesmi.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-20;9;9;SRP-18-012;SRP-10;Određuje teme popisane zbirke.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-21;9;9;SRP-19-004;SRP-11;Tumači razlog postupka lika u ulomku.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-22;9;9;SRP-18-004;SRP-10;Određuje tko su slušatelji popisanih besjeda.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-23;9;9;SRP-18-011;SRP-10;Određuje lirsku vrstu popisane pjesme.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-24;10;10;SRP-19-012;SRP-12;Povezuje čuvenu rečenicu s piscem.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-25;10;10;SRP-20-009;SRP-12;Određuje temu popisane pjesme.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-26;10;10;SRP-20-002;SRP-12;Pronalazi zajedničko obilježje djela popisanog pisca.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-27;10;10;SRP-17-004;SRP-09;Određuje tipik u čijem je sklopu popisano žitije.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-28;10;10;SRP-20-002;SRP-12;Prepoznaje lik popisane satirične drame.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-29;11;11;;;Traži autora romana koji nije na današnjem popisu.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Povijesna iznimka
+SRP-2017-II-30;11;11;SRP-16-013;SRP-08;Imenuje lirske pjesme vezane uz poslove.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-31;11;11;SRP-21-010;SRP-02;Uspoređuje mjesto naglaska u parovima riječi.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-32;11;11;SRP-21-008;SRP-01;Ključ za dva usporediva zemljopisna naziva primjenjuje različito pravilo velikoga slova, pa je označena rečenica pravopisno sporna.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Otvoreno
+SRP-2017-II-33;11;11;SRP-21-011;SRP-02;Imenuje glasovnu promjenu u sklonidbi.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-34;12;12;SRP-22-002;SRP-03;Prepoznaje gradivnu imenicu.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-35;12;12;SRP-22-005;SRP-04;Određuje tvorbeni model složenice.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-36;12;12;SRP-22-010;SRP-05;Prepoznaje zavisnosloženu uvjetnu rečenicu.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-37;12;12;SRP-23-001;SRP-04;Određuje porijeklo posuđenica.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-38;12;12;SRP-22-015;SRP-04;Svrstava riječ prema porijeklu i upotrebi.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-39;13;13;SRP-23-014;SRP-01;Imenuje književni jezik prema opisu nastanka.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;1;Potvrđeno
+SRP-2017-II-40;13;13;SRP-24-001;SRP-01;Povezuje gramatiku s autorom.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-41;14;14;SRP-23-010;SRP-01;Prisjeća se godine iz rasprave o azbuci (u literaturi se tumači različito).;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-42;14;14;SRP-21-005;SRP-14;Prepoznaje popisani roman prema opisu.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-43;14;14;SRP-19-003;SRP-11;Povezuje popisani roman s autorom.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-44;14;14;SRP-20-015;SRP-14;Prepoznaje popisanog pisca prema simbolu.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-45;15;15;SRP-23-011;SRP-09;Vremenski smješta najstariji spomenik pismenosti.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-46;15;15;SRP-19-001;SRP-11;Određuje fazu realizma popisanog pisca.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-47;15;15;SRP-18-005;SRP-10;Imenuje baroknog pisca prema podacima.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-48;15;15;SRP-19-008;SRP-11;Prisjeća se glavnog lika popisane pripovijetke.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-49;15;15;SRP-16-011;SRP-08;Svrstava popisanu pjesmu u ciklus.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-50;16;16;;;Traži roman koji nije na današnjem popisu.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Povijesna iznimka
+SRP-2017-II-51;16;16;SRP-18-005;SRP-10;Prisjeća se primatelja popisanog programskog pisma.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-52;16;16;;;Traži roman koji nije na današnjem popisu.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Povijesna iznimka
+SRP-2017-II-53;16;16;SRP-19-008;SRP-11;Određuje vrstu popisanog romana prema sadržaju.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-54;16;16;SRP-21-005;SRP-14;Prisjeća se imena lika popisanog romana.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-55;17;17;SRP-19-008;SRP-11;Prema ulomku prepoznaje popisanu pripovijetku.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-56;17;17;SRP-22-002;SRP-03;Određuje vrstu imeničke zamjenice.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-57;17;17;SRP-22-007;SRP-05;Određuje vrstu riječi u službi izravnoga objekta.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-58;18;18;SRP-22-003;SRP-03;Tvori vokativ imenice.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-59;17;18;SRP-22-003;SRP-03;Određuje glagolski način.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-60;17;18;SRP-22-006;SRP-05;Određuje vrstu predikata.;e1d7ae4056105aeb5a5c35c733f7f92a794a25b7ee441b256c4d4410ff967d57;2;Potvrđeno
+SRP-2017-II-E;4;6;SRP-24-005|SRP-24-006;SRP-18;Interpretativni esej o ulomku popisane pjesme prema smjernicama, a paket ne sadrži kriterije vrednovanja.;;;Pisanje

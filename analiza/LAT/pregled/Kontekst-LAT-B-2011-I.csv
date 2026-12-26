@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2011-I-1;4;4;LAT-B-33-003;LATB-02;Prepoznaje padež i broj imeničke sintagme.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-2;4;4;LAT-B-33-005;LATB-03;Svodi nepravilni komparativ na pozitiv.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-3;4;4;LAT-B-33-005;LATB-04;Pretvara broj zapisan riječima u rimske znamenke.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-4;4;4;LAT-B-33-005;LATB-06;Svodi perfektni oblik na prezent.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-5;5;5;LAT-B-33-003;LATB-08;Prepoznaje neodređeni glagolski oblik na primjeru.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;1;Potvrđeno
+LAT-B-2011-I-7;6;6;LAT-B-33-003;LATB-03;Određuje stupanj pridjeva.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;1;Potvrđeno
+LAT-B-2011-I-8;6;6;LAT-B-33-004;LATB-08;Gramatički određuje perifrastični aktivni oblik.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;1;Potvrđeno
+LAT-B-2011-I-9;6;6;LAT-B-33-007;LATB-12;Imenuje konstrukciju u kratkoj rečenici.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;1;Potvrđeno
+LAT-B-2011-I-10;7;7;LAT-B-33-006;LATB-10;Upisuje imenicu u padežu koji traži prijedlog.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;2;Potvrđeno
+LAT-B-2011-I-11;8;8;LAT-B-33-008;LATB-01;U paketu nema ključa za ovaj zadatak (dopuna rječničkoga oblika imenice).;;;Otvoreno
+LAT-B-2011-I-12;8;8;LAT-B-33-008;LATB-01;U paketu nema ključa za ovaj zadatak (rječnički oblik glagola).;;;Otvoreno
+LAT-B-2011-I-13;8;8;LAT-B-33-008;LATB-01;U paketu nema ključa za ovaj zadatak (rječnički oblik glagola iz rečenice).;;;Otvoreno
+LAT-B-2011-I-14;8;8;LAT-B-33-008;LATB-01;U paketu nema ključa za ovaj zadatak (sinonim).;;;Otvoreno
+LAT-B-2011-I-15;9;9;LAT-B-33-010;LATB-14;U paketu nema ključa za ovaj zadatak (podrijetlo suvremene riječi).;;;Otvoreno
+LAT-B-2011-I-16;10;10;LAT-B-35-003;LATB-16;Utvrđuje tko je izgovarao svadbenu formulu.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-17;10;10;LAT-B-35-001;LATB-15;Imenuje događaj koji označava kraj republike.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-18;10;10;LAT-B-35-001;LATB-15;Prepoznaje životinje iz legende o obrani Kapitolija.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-19;10;10;LAT-B-35-003;LATB-16;Povezuje vječnu vatru s božanstvom.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-20;11;11;LAT-B-35-005;LATB-15;Imenuje grad stradao u vulkanskoj erupciji.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-21;12;14;LAT-B-34-004;LATB-13;Izdvaja iz teksta podatak o podrijetlu braće.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;3;Potvrđeno
+LAT-B-2011-I-22;12;14;LAT-B-34-002;LATB-04;Određuje na koga se odnosi zamjenica.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-23;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice čime se isticala mladost braće.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-24;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz teksta kakav je bio odgoj.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-25;12;15;LAT-B-34-004;LATB-13;Odgovara na latinskom čija su pisma sačuvana.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;4;Potvrđeno
+LAT-B-2011-I-26;12;15;LAT-B-34-004;LATB-13;Zaključuje pod čijom su skrbi odrasli.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-27;12;15;LAT-B-34-002;LATB-04;Određuje na koga se odnosi prijedložni izraz sa zamjenicom.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-28;12;16;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što su majci djeca.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-29;12;16;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice kako je majka opisana.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-30;12;16;LAT-B-34-004;LATB-13;Utvrđuje iz teksta čime se gošća ponosila.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;5;Potvrđeno
+LAT-B-2011-I-31;12;17;LAT-B-34-002;LATB-03;Određuje s kojom se riječi slaže pridjev.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-32;12;17;LAT-B-34-004;LATB-13;Tumači smisao dijela rečenice o razgovoru.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-33;12;18;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice odakle su se djeca vratila.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-34;12;18;LAT-B-34-004;LATB-13;Utvrđuje smisao rečenice s dvostrukim nijekanjem.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-35;12;18;LAT-B-34-004;LATB-13;Odgovara na latinskom što su braća htjela uzburkati.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;6;Potvrđeno
+LAT-B-2011-I-36;12;18;LAT-B-33-005;LATB-04;Mijenja broj pokazne zamjenice u istom padežu.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;6;Potvrđeno
+LAT-B-2011-I-37;12;19;LAT-B-34-001;LATB-09;Određuje službu riječi u rečenici.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;7;Potvrđeno
+LAT-B-2011-I-38;12;19;LAT-B-33-005;LATB-06;Mijenja broj perfektnoga glagolskog oblika.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;7;Potvrđeno
+LAT-B-2011-I-39;12;19;LAT-B-33-007;LATB-12;Imenuje konstrukciju u dijelu rečenice.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;7;Potvrđeno
+LAT-B-2011-I-40;12;19;LAT-B-33-005;LATB-03;Preoblikuje prilog u komparativ.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;7;Potvrđeno
+LAT-B-2011-I-41;12;19;LAT-B-33-008;LATB-01;Navodi latinsku imenicu za zadani pojam.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;7;Potvrđeno
+LAT-B-2011-I-42;12;20;LAT-B-33-008;LATB-01;Navodi značenje imenice.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;8;Potvrđeno
+LAT-B-2011-I-43;12;20;LAT-B-33-008;LATB-01;Navodi osnovni glagol složenice.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;8;Potvrđeno
+LAT-B-2011-I-44;20;20;LAT-B-35-001;LATB-15;Imenuje vrstu reformi braće Grakha.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;8;Potvrđeno
+LAT-B-2011-I-45;20;20;LAT-B-35-002;LATB-15;Imenuje službu koju su braća obnašala.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;8;Potvrđeno
+LAT-B-2011-I-46;20;20;LAT-B-35-008;LATB-14;Razrješava kraticu osobnoga imena.;ce13d9075de2ff539e2968d14cbe8bf03d1e53f328b2b8a8f1da737e3492f211;8;Potvrđeno
+LAT-B-2011-I-47;21;21;LAT-B-35-001;LATB-15;Ključ je povijesno sporan jer je ponuđeni sukob staleža završio prije doba braće Grakha.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Otvoreno
+LAT-B-2011-I-48;21;21;LAT-B-35-008;LATB-15;Povezuje poznatu izreku s govornikom, iako zadatak netočno kaže da je njome počinjao govor.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-49;21;21;LAT-B-35-002;LATB-15;Navodi povlasticu pučkoga tribuna.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno
+LAT-B-2011-I-50;21;21;LAT-B-35-002;LATB-15;Utvrđuje čiju je odluku tribunski veto mogao poništiti.;18123fb1c60c5fd6454c91b13fe6c7942a6656263175aae1f81152f56828e929;1;Potvrđeno

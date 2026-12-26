@@ -1,0 +1,71 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2026-II-1;6;6;LAT-A-11-005;LATA-15;Prevodi dio rečenice u perfektu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-2;6;6;LAT-A-11-005;LATA-08;Prevodi prijedložni izraz smjera.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-3;6;6;LAT-A-11-005;LATA-10;Prevodi nominalni ablativ apsolutni.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-4;7;7;LAT-A-11-005;LATA-02;Razumije brojevni izraz za udaljenost.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-5;7;7;LAT-A-11-007;LATA-22;Prepoznaje književno razdoblje prema vremenskome opsegu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-6;7;7;LAT-A-11-016;LATA-22;Prepoznaje povjesničara prema sadržaju djela.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-7;7;7;LAT-A-11-026;LATA-17;Povezuje poznati stih s pjesnikom.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-8;8;8;LAT-A-11-021;LATA-23;Prepoznaje hrvatskoga latinista.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-9;8;8;LAT-A-10-013;LATA-17;Prepoznaje imenicu izvan značenjske skupine.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-10;8;8;LAT-A-10-013;LATA-17;Bira imenicu zadanoga značenja.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-11;8;8;LAT-A-10-013;LATA-17;Bira imenicu zadanoga značenja.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-12;8;8;LAT-A-12-006;LATA-17;Povezuje osobno ime s latinskim pridjevom.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-13;9;9;LAT-A-10-013;LATA-17;Prepoznaje par sinonima.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-14;9;9;LAT-A-10-013;LATA-01;Bira genitivni nastavak imenice.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-15;9;9;LAT-A-12-006;LATA-17;Povezuje suvremeni pojam s latinskim glagolom.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-16;9;9;LAT-A-12-008;LATA-17;Povezuje latinski izraz s uporabom.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-17;9;9;LAT-A-12-001;LATA-19;Imenuje ratove protiv Kartage.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-18;10;10;LAT-A-12-001;LATA-23;Povezuje antičko naselje s današnjim gradom.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-19;10;10;LAT-A-12-004;LATA-20;Imenuje reformatora kalendara.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-20;10;10;LAT-A-12-005;LATA-20;Povezuje sustav grijanja s nazivom.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-21;10;10;LAT-A-12-006;LATA-17;Prepoznaje riječ koja nije latinskoga podrijetla.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-22;11;11;LAT-A-12-002;LATA-19;Prepoznaje izvanrednu magistraturu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-23;14;14;LAT-A-11-005;LATA-08;Prevodi genitiv uz imenicu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-24;14;14;LAT-A-11-001;LATA-08;Određuje sintaktičku službu imenice.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-25;14;14;LAT-A-11-004;LATA-15;Zaključuje što proizlazi iz rečenice o povratku.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-26;15;15;LAT-A-11-002;LATA-14;Određuje antecedent odnosne zamjenice.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-27;15;15;LAT-A-11-005;LATA-08;Prevodi prijedložni izraz odvajanja.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-28;15;15;LAT-A-11-002;LATA-15;Određuje imenicu s kojom se slaže superlativ.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-29;16;16;LAT-A-11-005;LATA-05;Prevodi zanijekani perfekt nepravilnoga glagola.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-30;16;16;LAT-A-11-004;LATA-15;Razumije što bi moglo izazvati sumnju.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-31;16;16;LAT-A-11-002;LATA-15;Određuje imenicu uz koju stoji posvojna zamjenica.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-32;17;17;LAT-A-11-005;LATA-14;Prevodi irealnu pogodbenu protazu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-33;17;17;LAT-A-11-005;LATA-15;Prevodi glagolski oblik u perfektu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-34;17;17;LAT-A-11-004;LATA-15;Razumije objašnjenje zemljopisnoga naziva.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-35;18;18;LAT-A-11-001;LATA-08;Pronalazi objekt u rečenici.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-36;18;18;LAT-A-11-004;LATA-15;Zaključuje o trajanju putovanja.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;1;Potvrđeno
+LAT-A-2026-II-37;18;18;LAT-A-11-010;LATA-22;Navodi broj govora u autorovu ciklusu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-38;18;18;LAT-A-11-011;LATA-22;Prepoznaje kome je upućen poznati početak govora.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-39;19;19;LAT-A-10-005;LATA-04;Preoblikuje glagol u infinitiv prezenta.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-40;19;19;LAT-A-10-005;LATA-03;Tvori komparativ priloga.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-41;19;19;LAT-A-10-005;LATA-02;Preoblikuje sintagmu u akuzativ jednine.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-42;20;20;LAT-A-10-009;LATA-13;Određuje vrstu zavisne rečenice.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-43;20;20;LAT-A-12-005;LATA-20;Imenuje rimsku cestu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-44;20;20;LAT-A-12-001;LATA-19;Imenuje člana drugoga trijumvirata.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-45;20;20;LAT-A-12-002;LATA-19;Navodi latinski naziv prvoga senatora.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-46;20;20;LAT-A-12-008;LATA-17;Navodi izreku sa značenjem nikada.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-47;24;24;LAT-A-11-005;LATA-10;Prevodi ablativ apsolutni.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-48;24;24;LAT-A-11-001;LATA-08;Određuje sintaktičku službu imenice u stihu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-49;24;24;LAT-A-11-005;LATA-18;Prevodi glagolski oblik iz stiha.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-50;25;25;LAT-A-11-005;LATA-18;Prevodi posvojni genitiv.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-51;25;25;LAT-A-11-005;LATA-18;Prevodi eliptični izraz.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-52;25;25;LAT-A-11-002;LATA-16;Određuje imenicu s kojom se slaže pridjev.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-53;26;26;LAT-A-11-001;LATA-08;Određuje sintaktičku službu prijedložnoga izraza.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-54;26;26;LAT-A-11-005;LATA-18;Prevodi sintagmu s genitivom.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-55;26;26;LAT-A-11-004;LATA-18;Prepoznaje stanje izraženo pitanjem.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-56;27;27;LAT-A-11-005;LATA-18;Prevodi vremenski prilog.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-57;27;27;LAT-A-11-005;LATA-18;Prevodi oblik imenice u stihu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-58;27;27;LAT-A-11-005;LATA-18;Prevodi imperativni izraz.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-59;27;27;LAT-A-11-002;LATA-16;Određuje imenicu s kojom se slaže pridjev.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-60;28;28;LAT-A-11-002;LATA-16;Određuje imenicu uz koju stoji pokazni pridjev.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-61;28;28;LAT-A-11-015;LATA-22;Prepoznaje pjesnika izvan zadanoga doba.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-62;28;28;LAT-A-11-016;LATA-22;Pripisuje djelo pjesniku.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-63;29;29;LAT-A-10-007;LATA-10;Prepoznaje sintaktičku konstrukciju u stihu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-64;29;29;LAT-A-10-002;LATA-01;Određuje mjesto naglaska u riječi.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-65;29;29;LAT-A-10-005;LATA-01;Preoblikuje imenicu u genitiv množine.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-66;29;29;LAT-A-10-010;LATA-16;Prepoznaje prvu stopu heksametra.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-67;30;30;LAT-A-12-001;LATA-19;Povezuje antičku pokrajinu s današnjom.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-68;30;30;LAT-A-12-001;LATA-21;Imenuje junakova suparnika iz mita.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-69;30;30;LAT-A-12-006;LATA-17;Navodi značenje latinske osnove pojma.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno
+LAT-A-2026-II-70;30;30;LAT-A-12-008;LATA-17;Navodi latinski izraz za povod ratu.;ddab50f9fffd63cc457b39a907e7b74c9407dfe08ef6031ef237ff6bba32d229;2;Potvrđeno

@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2017-II-K2-P51.1;4;4;BIO-15-001;BIO-05;Raspored provodnih snopova presjeka stabljike koristi za razvrstavanje kritosjemenjača.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K2-P51.2;4;4;BIO-13-003;BIO-01;S položajem označenog tkiva povezuje njegovu provodnu ili mehaničku funkciju.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K2-P52.1;5;5;BIO-12-002;BIO-18;Broj kromosoma hibrida izvodi iz haploidnih doprinosa roditeljskih vrsta.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;3;Potvrđeno
+BIO-2017-II-K2-P52.2;5;5;BIO-24-006;BIO-18;Sterilnost hibrida povezuje s teškoćom sparivanja kromosoma tijekom mejoze.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P53.1;5;5;BIO-41-004;BIO-10;Opis uzorka koristi za razvrstavanje bakterija prema prehrani.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P53.2;5;5;BIO-47-003;BIO-27;Iz prikaza rasta broja kolonija određuje ograničavajući čimbenik.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P54.1;6;6;BIO-38-004;BIO-03;Prema promjeni mase nalazi uzorak u najrazrijeđenijoj otopini.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P54.2;6;6;BIO-38-004;BIO-03;Gubitak mase tumači izlaskom vode iz stanica zbog osmotskoga gradijenta.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P55.1;7;7;BIO-11-002;BIO-02|BIO-03;Iz prikazane molekularne građe izvodi agregacijsko stanje pri sobnoj temperaturi.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P55.2;7;7;BIO-11-002;BIO-02|BIO-03;Prepoznaje krvni spoj čija je građevna podjedinica prikazana.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P55.3;7;7;BIO-11-002;BIO-02|BIO-03;Uspoređuje sastav nukleotida RNA i DNA.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P56.1;8;8;BIO-16-005;BIO-10;Povezuje trudničku prehranu i izvore esencijalnih aminokiselina.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P56.2;8;8;BIO-30-003;BIO-17|BIO-21;Rizik rendgenskog zračenja povezuje s oštećenjem nasljedne upute tijekom razvoja.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P56.3;8;8;BIO-18-005;BIO-13;Rano dojenje povezuje s prijenosom zaštitnih sastavnica novorođenčetu.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P57.1;9;9;BIO-18-005;BIO-13;Iz krivulje protutijela identificira primarni odgovor.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P57.2;9;9;BIO-18-005;BIO-13;Na grafu označava razdoblje ponovljenog imunološkog odgovora.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P57.3;9;9;BIO-48-002;BIO-27;Uspoređuje brzine odgovora iz promjene koncentracije po vremenskom intervalu.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;4;Potvrđeno
+BIO-2017-II-K2-P58.1;10;10;BIO-43-003;BIO-24;Povezuje žitarice i prikazane potrošače prema hranidbenim vezama.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;5;Potvrđeno
+BIO-2017-II-K2-P58.2;10;10;BIO-43-003;BIO-24;Tumači odnos trofičke razine i nakupljanja pesticida.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;5;Potvrđeno
+BIO-2017-II-K2-P58.3;10;10;BIO-22-002;BIO-25;Utjecaj pesticida na ljusku jajeta povezuje s ugroženošću određenih populacija.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;5;Potvrđeno
+BIO-2017-II-K2-P59.1;11;11;BIO-24-005;BIO-19;Na sjemenki označava pričuvni dio koji hrani mladu biljku.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;5;Potvrđeno
+BIO-2017-II-K2-P59.2;11;11;BIO-24-005;BIO-19;Stadij osušenih supki povezuje s prijelazom na samostalnu prehranu.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;5;Potvrđeno
+BIO-2017-II-K2-P59.3;11;11;BIO-19-006;BIO-14;Promjenu vlažnosti i temperature povezuje s prekidom mirovanja sjemenke.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;5;Potvrđeno
+BIO-2017-II-K2-P60.1;12;12;BIO-34-003;BIO-23;Iz krivulja tolerancije određuje populaciju planinskog izvora.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;5;Potvrđeno
+BIO-2017-II-K2-P60.2;12;12;BIO-34-003;BIO-23;Na grafu označava maksimum gustoće vrste B.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;5;Potvrđeno
+BIO-2017-II-K2-P60.3;12;12;BIO-34-003;BIO-23;S krivulje određuje granice preživljavanja vrste B prema temperaturi.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;5;Potvrđeno
+BIO-2017-II-K2-P61.1;13;13;BIO-12-006;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;U građi krvotoka krokodila prepoznaje mjesto mogućeg miješanja krvi.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;5;Potvrđeno
+BIO-2017-II-K2-P61.2;13;13;BIO-20-001;BIO-14;Vrstu krvi u lijevom aortnom luku tumači za stanje dugog ronjenja.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P61.3;13;13;BIO-15-004;BIO-12|BIO-15;Promjenu protoka tijekom ronjenja povezuje s acidobaznim stanjem plazme.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P61.4;13;13;BIO-40-004;BIO-15;Uspoređuje srčanu frekvenciju krokodila na kopnu i pri uranjanju.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P62.1;14;14;BIO-12-002;BIO-18;Na slici ciklusa tumači učinak označenog procesa na broj kromosoma.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P62.2;14;14;BIO-12-002;BIO-18;Uspoređuje ploidnost dviju označenih tvorbi.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P62.3;14;14;BIO-24-006;BIO-18;Na prikazu označava tvorbe nastale redukcijskom diobom.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P62.4;14;14;BIO-12-002;BIO-18;Broj kromosoma označene strukture izvodi iz stadija poznate ploidnosti.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P63.1;15;15;BIO-24-002;BIO-19;Iz prikaza ciklusa moljca određuje sezonsku pojavu jaja na kukuruzu.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P63.2;15;15;BIO-24-005;BIO-19;Broji razvojne cikluse kukuruznog moljca u godini.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P63.3;15;15;BIO-36-002;BIO-23|BIO-25;Procjenjuje ekološki odnos u zadanom primjeru biološke zaštite usjeva.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P63.4;15;15;BIO-22-002;BIO-25;Način obrade ostataka usjeva povezuje s prezimljavanjem kukuruznog moljca.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P64.1;16;16;BIO-47-003;BIO-27;S vremenskog grafa izravno očitava potrošnju kisika u četvrtom satu.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;6;Potvrđeno
+BIO-2017-II-K2-P64.2;16;16;BIO-38-002;BIO-07;Razdoblje sna prepoznaje prema nižoj metaboličkoj potrošnji.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;7;Potvrđeno
+BIO-2017-II-K2-P64.3;16;16;BIO-41-005;BIO-23;Nagli porast potrošnje kisika povezuje s intenzivnom aktivnošću hrčka.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;7;Potvrđeno
+BIO-2017-II-K2-P64.4;16;16;BIO-48-002;BIO-27;Iz zadanog omjera promjena funkcija računa procjenu metabolizma u hibernaciji.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;7;Potvrđeno
+BIO-2017-II-K2-P65.1;17;17;BIO-43-003;BIO-24;U shemi lanca označava proizvođače.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;7;Potvrđeno
+BIO-2017-II-K2-P65.2;17;17;BIO-43-003;BIO-24;Predviđa posljedice izlova određene trofičke razine na ostale potrošače.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;7;Potvrđeno
+BIO-2017-II-K2-P65.3;17;17;BIO-43-003;BIO-24;Povezuje položaj u lancu s najmanjom pripadnom biomasom.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;7;Potvrđeno
+BIO-2017-II-K2-P65.4;17;17;BIO-43-002;BIO-24;Na prikazu označava člana s najmanje raspoložive energije.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;8;Potvrđeno
+BIO-2017-II-K2-P66.1;18;18;BIO-48-003;BIO-27;Iz prikazanih rezultata povezuje površinu svjetlećeg organa i plodnost ženki.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;8;Potvrđeno
+BIO-2017-II-K2-P66.2;18;18;BIO-20-008;BIO-22|BIO-23;Oponašanje signala druge vrste tumači prema koristi u ponašanju ženke.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;8;Potvrđeno
+BIO-2017-II-K2-P66.3;18;18;BIO-21-003;BIO-22;Odbojno djelovanje na grabežljivce povezuje s preživljavanjem ličinki.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;8;Potvrđeno
+BIO-2017-II-K2-P66.4;19;19;BIO-22-002;BIO-25;Svjetlosno onečišćenje povezuje s otežanom komunikacijom krijesnica.;e921b424e183d40b9fff5b82379bf9dde2cb0aff9564a8b87b476d85a43eec5e;8;Potvrđeno

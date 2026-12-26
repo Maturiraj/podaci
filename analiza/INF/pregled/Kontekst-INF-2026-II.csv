@@ -1,0 +1,46 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2026-II-P1;6;6;INF-09-004;INF-04;Pretvorba se objašnjava težinskim zbrojem znamenaka binarnog zapisa.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P2;6;6;INF-09-001;INF-01;Funkcija priručne memorije razlikuje se od trajne pohrane prema brzini pristupa.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P3;6;6;INF-09-002;INF-03;Ekstenzija se prepoznaje kao oznaka formata datoteke.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P4;6;6;INF-09-002;INF-03;Uloga operacijskog sustava izvodi se iz upravljanja organizacijom datoteka.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P5;7;7;INF-09-002;INF-03;Slikovne se datoteke razlikuju od ostalih formata prema nastavku naziva.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P6;7;7;INF-09-004;INF-05;Djelomično. Uspoređuju se binarne jedinice kapaciteta i potencije broja dva, bez pretvaranja samoga zapisa podataka.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P7;7;7;INF-09-011;INF-19;Djelomično. Prepoznaje se princip održavanja istih inačica datoteka na uređajima, bez provođenja zajedničkog rada.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P8;7;7;INF-09-004;INF-05;Broj piksela, dubina boje i broj snimaka zajedno određuju binarnu veličinu pohrane.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P9;8;8;INF-09-005;INF-06;Uvjeti djeljivosti i donje granice prevode se u izraz uz očuvanje redoslijeda logičkih operacija.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P10;8;8;INF-09-007;INF-09;Prioritet operatora i korjenovanje prenose se iz programskog zapisa u matematički izraz.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P11;9;9;INF-09-007;INF-09;Nove vrijednosti prate se redom prema tome koja se prethodna vrijednost još rabi u izrazu.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P12;9;9;INF-09-008;INF-13;Grananje unutar petlje prati se dok se zbog promjene količnika uvjet može prestati ispunjavati.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P13;10;10;INF-09-008;INF-12;Početni unos bira se usporedbom broja iteracija za oba načina promjene broja.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P14;11;11;INF-09-008;INF-15;Dopunjuje se ažuriranje zbroja nakon provjere parnosti pojedinog unosa.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P15;12;12;INF-09-008;INF-17;Ponuđeni se postupci uspoređuju prema tome pronalaze li najmanji zajednički višekratnik u različitim slučajevima.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P16;14;14;INF-09-012;INF-21;Djelomično. Razlikuju se prava uporabe, izmjene i dijeljenja programskog koda, bez analize konkretnog zajedničkog projekta.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P17;14;14;INF-09-013;INF-22;Phishing se prepoznaje prema svrsi neovlaštenog prikupljanja osjetljivih podataka.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P18;14;14;INF-09-011;INF-20;Odabiru se alati namijenjeni komunikaciji i koordinaciji pri timskom projektu.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P19;15;15;INF-09-005;INF-06;Za zadano stanje izračunava se složeni izraz izmjenom negacije, konjunkcije i disjunkcije.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P20;15;15;INF-09-005;INF-06;Tablica se popunjava za svaku ulaznu kombinaciju prema strukturi zadanog izraza.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P21;15;15;INF-09-004;INF-05;Raspon predznačenih vrijednosti povezuje se s veličinom zapisa u bajtovima.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P22;16;16;INF-09-008;INF-10;Izračunavaju se aritmetički uvjeti i utvrđuje koja se od međusobno isključivih grana izvodi.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P23;16;16;INF-09-008;INF-12;Prati se međuovisna promjena dviju varijabli do trenutka prestanka uvjeta.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P24;17;17;INF-09-009;INF-18;Iz neporedanih podataka oblikuje se tablica u kojoj su godine i vrste voća dosljedno označene.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P25;17;17;INF-09-010;INF-20;Djelomično. Brzina uzlaznog prijenosa razlikuje se od silazne te se primjenjuje na količinu podataka. Zadatak računa idealizirano trajanje internetske usluge.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P26.1;18;18;INF-09-004;INF-04;Binarni sadržaj registra grupira se u četvorke i prevodi u heksadekadske znamenke.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P26.2;18;18;INF-09-004;INF-05;Bitovi se tumače kao predznačeni zapis, a ne samo kao cijeli broj bez predznaka.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P27.1;18;18;INF-09-004;INF-04;Provodi se zbrajanje binarnih zapisa uz prijenos između mjesta.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P27.2;18;18;INF-09-004;INF-04;Po mjestima zapisa izračunava se tražena dekadska vrijednost.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P28.1;19;19;INF-09-004;INF-05;Iz veličine tekstovne datoteke i broja stranica izvodi se broj jednako kodiranih znakova na stranici.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P28.2;19;19;INF-09-004;INF-05;Djelomično. Nakon usklađivanja jedinica određuju se slobodan kapacitet i broj cijelih datoteka.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P29.1;19;19;INF-09-008;INF-11;Posljednji unos određuje vrijednost pomoćne varijable izračunate u tijelu petlje.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P29.2;19;19;INF-09-008;INF-15;Prati se zbroj ostataka nakon obrade svih zadanih unosa.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P30.1;20;20;INF-09-008;INF-13;Za manji unos prati se grana koja zbraja broj prije svakog uklanjanja posljednje znamenke.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P30.2;20;20;INF-09-008;INF-13;Za veći unos prati se grana s postupnom promjenom akumulatora i izdvajanjem znamenaka.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;1;Potvrđeno
+INF-2026-II-P31.1;21;21;INF-09-008;INF-15;Brojač se mijenja prema razlici dviju uzastopno obrađenih znamenaka.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;2;Potvrđeno
+INF-2026-II-P31.2;21;21;INF-09-008;INF-12;Završna razlika ovisi o posljednjoj iteraciji i tome kada se ažurira prethodna znamenka.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;2;Potvrđeno
+INF-2026-II-P32.1;22;22;INF-09-008;INF-13;Za ulaze koji zadovoljavaju oba uvjeta prate se izdvajanje vodećeg dijela i njegovo pribrajanje.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;2;Potvrđeno
+INF-2026-II-P32.2;22;22;INF-09-008;INF-13;Za ostale ulaze u drugoj se grani zbrajaju ostatci pri dijeljenju.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;2;Potvrđeno
+INF-2026-II-P33.1;23;23;INF-09-008;INF-13;Prati se akumulator vanjske petlje koja prethodi unutarnjoj obradi.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;2;Potvrđeno
+INF-2026-II-P33.2;23;23;INF-09-008;INF-13;Treba uvažiti ponovno postavljanje umnoška prije svake unutarnje petlje.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;2;Potvrđeno
+INF-2026-II-P34.1;24;24;INF-09-008;INF-11;Jednaki pomaci i zakreti ponavljaju se od zadanog vrha do povratka u početnu točku.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;2;Potvrđeno
+INF-2026-II-P34.2;24;26;INF-09-008;INF-11;Opis zadane funkcije navodi drugi početni vrh nego slika. Ključ daje traženi lik samo uz ponašanje sa slike, a ne uz opisano.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;2;Otvoreno
+INF-2026-II-P35;28;28;INF-09-008;INF-10;Uskladiti velika slova poruke s uputom i ispraviti sintaksu grane u C primjeru.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;2;Potvrđeno
+INF-2026-II-P36;29;29;INF-09-008;INF-15;Čuva se preostali kapacitet i broji svaka spremljena fotografija uz obradu točno deset unosa.;863e931d3065d6780c6c2c7ae46da3524fccd2ed73459a8c7bc86e18c41fd008;2;Potvrđeno

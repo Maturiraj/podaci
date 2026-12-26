@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2024-II-K1-P1;6;6;BIO-11-002;BIO-02;Prepoznaje biomolekulu na temelju strukture prikazanoga monomera.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P2;6;6;BIO-11-004;BIO-04;Povezuje različite razine organizacije DNA u eukariotskoj stanici.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P3;7;7;BIO-27-002;BIO-17;Iz prikazanoga genskog koda zaključuje o antikodonu odgovarajuće tRNA.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P4;8;8;BIO-12-004;BIO-11;Povezuje različitu građu dišnih organa s pripadnim skupinama organizama.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P5;8;8;BIO-11-005;BIO-03;Povezuje staničnu strukturu amebe s osmoregulacijom.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P6;9;9;BIO-13-003;BIO-01;Iz mjera modela procjenjuje učinkovitost izmjene tvari u epitelnim stanicama.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P7;10;10;BIO-20-004;BIO-14;Razlikuje faze provođenja impulsa iz promjena ionske raspodjele.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P8;11;11;BIO-38-004;BIO-03;Prati prijenos kroz model polupropusne membrane bez kanala.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P9;11;11;BIO-17-011;BIO-15;Povezuje promjenu hormonalne regulacije s koncentracijom kalcijevih iona u krvi.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P10;12;12;BIO-18-005;BIO-13;Djelomično. Povezuje izbor krvi pri hitnoj transfuziji s kompatibilnošću krvnih grupa.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P11;12;12;BIO-20-009;BIO-14;Prepoznaje hormon koji izlučuje označena endokrina žlijezda.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P12;12;12;BIO-12-005;BIO-16;Povezuje anatomsku prilagodbu životinje s preživljavanjem u odgovarajućem staništu.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P13;13;13;BIO-21-002;BIO-14;Povezuje aktivaciju žarne stanice moruzgve s podražajem.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P14;13;13;BIO-32-005;BIO-22;Tumači moguću selekcijsku korist sličnosti kukavice i sokola.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P15;13;13;BIO-32-003;BIO-22;Povezuje sličnosti nesrodnih organizama sa sličnim okolišnim uvjetima.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P16;13;13;BIO-23-004;BIO-25;Povezuje obnovu šuma s djelovanjem ljudi na okoliš.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P17;14;14;BIO-20-007;BIO-23;Povezuje vrijeme cvatnje biljke s uvjetima listopadne šume.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P18;14;14;BIO-24-005;BIO-19;Uspoređuje dominaciju gametofita u životnim ciklusima biljaka.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P19;14;14;BIO-25-006;BIO-19;Povezuje vrstu uzročnika spolno prenosive bolesti s ograničenjem primjene antibiotika.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P20;15;15;BIO-25-005;BIO-19;Procjenjuje fazu menstrualnog ciklusa prema datumu menstruacije.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P21;15;15;BIO-24-001;BIO-19;Prepoznaje životinju koja se razmnožava spolno i nespolno.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P22;15;15;BIO-29-005;BIO-20;Djelomično. Izvodi ishod nasljeđivanja gena koji se prenose citoplazmatski.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P23;16;16;BIO-12-002;BIO-18;Iz ploidnosti računa broj kromosoma i molekula DNA u profazi II.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P24;16;16;BIO-27-002;BIO-17;Iz duljine polipeptida određuje broj nukleotida u kodonima uključujući stop-kodon.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P25;16;16;BIO-30-003;BIO-21;Prati posljedice nerazdvajanja spolnih kromosoma za nastale stanice i potomstvo.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P26;17;17;BIO-29-005;BIO-20;Prepoznaje obrazac nasljeđivanja iz prikazanih rodoslovlja.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P27;17;17;BIO-12-002;BIO-18;Iz tetraploidnosti krumpira izvodi sastav kromosomskog seta i broj bivalenata.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P28;18;18;BIO-30-005;BIO-21;Razlikuje doprinos genetske upute prikazanih žaba kloniranom potomku.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P29;19;19;BIO-13-002;BIO-01;Uspoređuje obilježja ptice, majmuna i guštera u Vennovu dijagramu.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P30;19;19;BIO-33-003;BIO-22;Povezuje dugotrajnu primjenu antibiotika s evolucijskim utjecajem čovjeka.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P31;20;20;BIO-32-005;BIO-22;Povezuje boju krila brezove grbice i promijenjene uvjete s prirodnom selekcijom.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P32;20;20;BIO-34-002;BIO-23;Prepoznaje stvarni odnos predatora i plijena među ponuđenim parovima.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P33;20;20;BIO-43-003;BIO-24;Određuje položaj s najvećim nakupljanjem onečišćivala u lancu.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P34;21;21;BIO-38-004;BIO-03;Povezuje učestalost stezanja mjehurića papučice s osmozom u različitim uvjetima.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P35;21;21;BIO-43-002;BIO-24;Povezuje razgradnju nakon pomora organizama s promjenom kisika i dušikovih spojeva.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P36;21;21;BIO-39-003;BIO-08;Povezuje cijanobakterije s energetskim pretvorbama i razvojem aerobnih uvjeta.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P37;22;22;BIO-40-006;BIO-07;Tumači simbolički prikaz reakcija staničnoga metabolizma.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P38;22;22;BIO-12-004;BIO-10;Povezuje sastav izmeta s apsorpcijom i funkcijom probavila.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P39;23;23;BIO-22-003;BIO-25;Povezuje prometnicu uz mrijestilište sa zaštitom populacije vodozemaca.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno
+BIO-2024-II-K1-P40;23;23;BIO-46-004;BIO-26;Iz nacrta pokusa procjenjuje prikladnost kombinacija uvjeta za mjerenje transpiracije.;7d26bb0808a251d9af2c9f69cd3d336b3dfebb1aea46ffeeb726d18b87c35e18;1;Potvrđeno

@@ -1,0 +1,45 @@
+A 2 1 159 14 Početni osjećaj da se društveni život ne mijenja razlikovati od veze i mogućnosti studiranja koje su uslijedile.
+A 2 27 185 12 Iz početnih okolnosti nakon umirovljenja i opisa tečaja izdvojiti razlog izlaska iz svakodnevice.
+A 2 60 218 13 Razlikovati prijateljičinu molbu koja je pokrenula odlazak na tečaj i naknadni akademski uspjeh.
+A 2 88 246 14 Iz želje da iskuša može li usvojiti novu vještinu zaključiti što je potaknulo upis.
+A 2 123 281 14 Razlikovati nezadovoljstvo ranijim poslovima od veze i zajedničkog poduzeća nastalih poslije.
+A 4 2 35 13 Izdvojiti razlog ulaganja u obuku iz usporedbe sadašnjeg zanimanja i ranijih javnih nastupa.
+A 4 68 100 14 Razlikovati što će sugovornica raditi dok nadzire nećakinju od sporta koji uči nećakinja i od želje da završi knjigu.
+A 4 130 161 14 Odabrati stvarno mjesto proslave prema otkazanoj volonterskoj aktivnosti i kućanskom poslu do kojega nije došlo.
+A 4 193 225 14 Pripisani uzrok uspjeha iz konkretne okolnosti snimanja razlikovati od uvodnih zapažanja o darovitosti i mrežama.
+A 4 255 286 14 Iz molbe za raniji dolazak prepoznati funkciju poruke. Razgovor o nalazima tek se najavljuje.
+A 4 317 355 12 Iz primjera o roditeljima, školama i radu izdvojiti zajedničku temu osobnog razvoja.
+A 4 393 424 13 Izdvojiti uvjet bez kojega osoba ne bi otišla i razlikovati ga od sadržaja za djecu i tematike festivala.
+A 4 456 490 13 Razlikovati glavnu profesionalnu težnju od već ostvarene dohodovne koristi.
+A 6 16 186 13 Usporediti opseg objašnjenja i razlikovati temeljitost prikaza od rasprave o mogućim učincima.
+A 6 35 205 13 Razlikovati dojam o pristupačnosti vlasnika od dojma o sadržaju ponude.
+A 6 56 226 13 Razlučiti opću reputaciju od pojedinačnih javnih poslova i dvosmislene opaske o trećem vlasniku.
+A 6 82 252 13 Usporediti stupnjeve oslanjanja na lokalne obrtnike i izdvojiti najdosljedniju vezu sa zajednicom.
+A 6 102 272 13 Odvojiti opis održivog postupanja od rada koji je samo uvjerljivo predstavljen.
+A 6 123 293 14 Procijeniti vrijednost ponude iz opravdanosti troška i razrađenosti plana, uz razlikovanje najniže cijene.
+A 8 9 195 13 Odvojiti najsnažnije istaknutu privlačnost od svestranosti materijala i zanimanja za povijest.
+A 8 35 221 13 Razlikovati ranije omiljeni postupak i dijelove procesa koji govornici pružaju različite vrste zadovoljstva.
+A 8 62 248 13 Razlikovati vlastito nadahnuće od tuđeg tumačenja stvaralaštva i sklonosti kupaca.
+A 8 93 279 13 Razlučiti kanal stvarne prodaje od nezavisnog izlaganja i mogućnosti povratne informacije na sajmu.
+A 8 129 315 14 Završnu aluziju na noćno nebo povezati s jednim od ranije opisanih predmeta.
+A 8 157 343 13 Odvojiti savjet o opremi i usvajanju tehnike od onoga što je govornici pomoglo na vlastitom početku.
+B 2 1 79 5 Prepoznati smisao isprike i obećanja nakon otkazivanja dolaska.
+B 2 16 94 5 Razlikovati povratnu informaciju o izvještaju od dogovora o susretu.
+B 2 29 107 5 Uočiti da govornik očekuje javljanje ako se primatelj želi pridružiti.
+B 2 44 122 5 Iz isprike i molbe da ga saslušaju zaključiti svrhu poruke.
+B 2 62 140 5 Izdvojiti traženu pomoć iz objašnjenja o parkiranju i sastanku.
+B 4 3 36 8 Iz odnosa prijave i početka utrke izvesti vrijeme početka. Izostaviti vrijeme dolaska gledatelja.
+B 4 67 102 7 ?Radni prijepis oba puta odvaja niz slova prezimena. Izravno provjeriti redoslijed izgovorenih slova u snimci.
+B 4 136 168 7 Razlikovati izričiti razlog odlaska s posla od iscrpljenosti koju pretpostavlja sugovornik i od naknadnoga plana putovanja.
+B 4 200 236 8 Iz načina na koji mladić govori o nastavi izvesti dojam koji je ostavio pri susretu.
+B 4 270 300 8 Odvojiti očekivanje prije koncerta i primjedbe o izgledu izvođača od reakcije nakon slušanja.
+B 6 8 137 7 Izdvojiti osobu koja ju je vodila pri prvom usponu. Razlikovati je od članova obitelji spomenutih radi usporedbe.
+B 6 33 162 7 Razlikovati podrijetlo supruga od zemlje podrijetla sugovornice i kasnijeg mjesta stanovanja.
+B 6 51 180 7 Povezati teškoću s posljednjim usponom, dok se vjetar i zdravstvene poteškoće spominju uz druge pohode.
+B 6 79 208 7 Razdvojiti prethodno radno mjesto i ranije vođenje pohoda od sadašnje djelatnosti.
+B 6 103 232 7 Razlikovati već dovršeno snimanje od sljedećeg plana vođenja skupina i uloge obitelji u tom planu.
+B 8 2 132 7 Pratiti redoslijed između samostalnog razgledavanja, školske prezentacije i privremeno zatvorenoga postava.
+B 8 34 164 7 Razlikovati obveznu aktivnost od stanke i neobveznih pitanja.
+B 8 51 181 7 Odvojiti uvjet prijave od opreme koju daje organizator i savjeta o odjeći.
+B 8 74 204 7 Povezati dodatne školske bodove s određenom aktivnosti među istodobnim mogućnostima.
+B 8 104 234 7 ?Potvrditi sluhom na koje se navedeno vrijeme odnosi izraz jedan sat kasnije. Usporediti završetak obveznog sudjelovanja i zatvaranje muzeja.

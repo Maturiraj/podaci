@@ -1,0 +1,55 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2016-I-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Opseg dvaju nijekanja uz bol i radost.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Egzistencijalni protuprimjer s boli i bez radosti.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Nijekanje zajedničkog doživljaja boli i radosti.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P2.1;5;5;LOG-09-004;LOG-06;Konjunkcija opisa Odette i usmjerene relacije ljubljenja.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P2.2;5;5;LOG-09-004;LOG-06;Razlika između veznika ali i disjunkcije.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P2.3;5;5;LOG-09-004;LOG-06;Razlika između opisa prevarenog Siegfrieda i pogodbe.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P3.1;6;6;LOG-09-004;LOG-06;Nijekanje univerzalnog suda o tome koga Siegfried ljubi.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P3.2;6;6;LOG-09-004;LOG-06;Isti egzistencijalni svjedok za obje relacije.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P3.3;6;6;LOG-09-004;LOG-06;Opseg nijekanja i redoslijed relacija začarati i prevariti.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P4.1;7;7;LOG-12-003;LOG-18;Dosljednost dodane tvrdnje o prekršenom sporazumu.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P4.2;7;7;LOG-12-003;LOG-18;Mogućnost nepravde uz izostanak prethodnog sporazuma.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P4.3;7;7;LOG-12-003;LOG-18;Dosljednost ponuđene definicije s iznesenim poimanjem nepravde.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P5.1;8;8;LOG-11-005;LOG-17;Zamjena redoslijeda dvaju kvantifikatora u odnosu ljubljenja.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P5.2;8;8;LOG-11-005;LOG-17;Usmjerenost odnosa poznavanja kroz niz uvjeta.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P5.3;8;8;LOG-11-005;LOG-17;Egzistencijalni prijelaz od morskih životinja do morskih pasa.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P5.4;8;8;LOG-11-005;LOG-17;Doseg zaključka o određenosti djelovanja i odnosa prema njemu.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P6.1;9;9;LOG-11-003|LOG-12-006;LOG-15|LOG-19;Uvođenje pojedinačnog slučaja iz univerzalne premise o Zeusovu djetetu.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P6.2;9;9;LOG-11-003|LOG-12-006;LOG-15|LOG-19;Provjera jednog koraka nakon uvođenja svjedoka.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P6.3;9;9;LOG-11-003|LOG-12-006;LOG-15|LOG-19;Provjera izvedbe s pomoću relacije okrutnosti i naklonosti.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P7.1;10;10;LOG-12-004;LOG-18;Koreferencija dvaju imena.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P7.2;10;10;LOG-12-004;LOG-18;Razlika ekstenzionalnog konteksta i iskaza o vjerovanju.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P7.3;10;10;LOG-12-004;LOG-18;Doseg tvrdnje o supstituciji u neprozirnim rečenicama.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P7.4;10;10;LOG-12-004;LOG-18;Razlika odsutnosti jamstva za supstituciju i izričitog nijekanja vjerovanja.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P8.1;11;11;LOG-10-010;LOG-09;Izraz o građi za padeže u sastavu definicije.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P8.2;11;11;LOG-10-010;LOG-09;Identifikacija pojma koji se definira u različitim iskazima.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P9.1;12;12;LOG-10-011;LOG-08;Odnos izdašnosti i darežljivosti.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P9.2;12;12;LOG-10-011;LOG-08;Suprotnost opisanih poroka manjka i pretjerivanja.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P10.1;13;13;LOG-10-011;LOG-08;Provjera odnosa B prema A u području C.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P10.2;13;13;LOG-10-011;LOG-08;Domet uključenja C u B pod egzistencijalnim uvjetom.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P10.3;13;13;LOG-10-011;LOG-08;Odnos B prema C po zajedničkom svjedoku.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;1;Potvrđeno
+LOG-2016-I-P10.4;13;13;LOG-10-011;LOG-08;Može li se odrediti odnos A prema B iz zadanih uvjeta.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P11.1;14;14;LOG-11-002;LOG-15;Odnos dvaju sudova s različitim redoslijedom kvantifikatora.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P11.2;14;14;LOG-11-002;LOG-15;Odnos posebnog opsega i opće niječne formulacije.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P11.3;14;14;LOG-11-002;LOG-15;Provjera odnosa univerzalnog suda i tvrdnje o nekim pticama.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P12.1;15;15;LOG-10-004;LOG-13;Klasifikacija pogodbe uz složene uvjete i nijekanje.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P12.2;15;15;LOG-10-004;LOG-13;Klasifikacija disjunkcije koja sadržava pogodbu.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P12.3;15;15;LOG-10-004;LOG-13;Klasifikacija nijekanja izvan složene konjunkcije.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P12.4;15;15;LOG-10-004;LOG-13;Klasifikacija disjunkcije s bikondicionalom.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P13.1;16;16;LOG-11-003;LOG-15;Dokazni korak koji daje konjunkciju.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P13.2;16;16;LOG-11-003;LOG-15;Pravilo za ponovnu uporabu izvedenog suda.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P13.3;16;16;LOG-11-003;LOG-15;Pravilo kojim se zatvara poddokaz s protuslovljem.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P14.1;17;17;LOG-11-005;LOG-17;Istinitost opće tvrdnje o valjanosti i istinitoj premisi.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P14.2;17;17;LOG-11-005;LOG-17;Istinitost tvrdnje da može postojati zaključak bez istinitih premisa.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P14.3;17;17;LOG-11-005;LOG-17;Valjanost prijelaza od dviju premisa do konkluzije.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P15.1;18;18;LOG-09-006;LOG-08;Oznaka za svjedoka u dijelu A izvan C.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P15.2;18;18;LOG-09-006;LOG-08;Prikaz uključenja cijelog B u C.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P15.3;18;18;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Čitanje odnosa A i B iz označenih područja.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;2;Potvrđeno
+LOG-2016-I-P16;19;19;LOG-09-003|LOG-11-002;LOG-03|LOG-04|LOG-15;Nijekanje konjunkcije o položaju Zemlje i ljudskom uzroku promjene klime.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;3;Potvrđeno
+LOG-2016-I-P17.1;20;20;LOG-10-010;LOG-09;Diobena cjelina prvog grananja mišljenja o užitku.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;3;Potvrđeno
+LOG-2016-I-P17.2;20;20;LOG-10-010;LOG-09;Diobena cjelina ponovnog grananja jednoga stava.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;3;Potvrđeno
+LOG-2016-I-P18.1;21;21;LOG-10-010;LOG-09;Pojam Fustelove historijske metode koji se definira.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;3;Potvrđeno
+LOG-2016-I-P18.2;21;21;LOG-10-010;LOG-09;Izdvajanje odredbe metode od popratnoga povijesnog opisa.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;3;Potvrđeno
+LOG-2016-I-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Izračun dviju formula s nijekanim složenim dijelovima na zadanim redcima.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;3;Potvrđeno
+LOG-2016-I-P20;22;23;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Formaliziranje uvjeta o lovačkoj prilagodbi, razvoju mozga i podjeli poslova u jednome sudu.;e7c90486caaf88d2f3f2da4956f15e53f30996b50258f20c318e0dadea6071bd;3;Potvrđeno

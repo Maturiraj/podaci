@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2016-II-K2-P1.1;4;4;KEM-13-015;KEM-30;Imenuje alkohol prema nomenklaturi.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;2;Potvrđeno
+KEM-2016-II-K2-P1.2;4;4;KEM-13-012;KEM-16;Piše formulu soli iz naziva.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;2;Potvrđeno
+KEM-2016-II-K2-P2.1;5;5;KEM-11-007;KEM-09;Računa masu vode u otopini zadanoga masenog udjela.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;2;Potvrđeno
+KEM-2016-II-K2-P2.2;5;5;KEM-12-007;KEM-09;Računa povišenje vrelišta otopine neelektrolita.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;2;Potvrđeno
+KEM-2016-II-K2-P3.1;6;6;KEM-17-004;KEM-35;Piše jednadžbu nastajanja dipeptida.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;2;Potvrđeno
+KEM-2016-II-K2-P3.2;6;6;KEM-14-006;KEM-06;Računa relativnu molekulsku masu aminokiseline iz strukture.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;2;Potvrđeno
+KEM-2016-II-K2-P3.3;6;6;KEM-13-014;KEM-35;Crta aminokiselinu u dipolarnom obliku.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;2;Potvrđeno
+KEM-2016-II-K2-P3.4;6;6;KEM-13-004;KEM-35;Navodi skupinu spojeva iz hrane koji su izvor aminokiseline.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;2;Potvrđeno
+KEM-2016-II-K2-P4.1;7;7;KEM-13-011;KEM-09;Djelomično. Crta dijagram topljivosti prema tablici.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;3;Potvrđeno
+KEM-2016-II-K2-P4.2;8;8;KEM-11-010;KEM-09;Računa maseni udio soli u zasićenoj otopini iz podataka o topljivosti.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;3;Potvrđeno
+KEM-2016-II-K2-P4.3;8;8;KEM-11-011;KEM-09;Procjenjuje zasićenost otopine iz molalnosti i topljivosti.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;3;Potvrđeno
+KEM-2016-II-K2-P4.4;8;8;KEM-19-007;KEM-43;Iz temperaturne ovisnosti topljivosti zaključuje o promjeni temperature pri otapanju.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;3;Potvrđeno
+KEM-2016-II-K2-P5.1;9;9;KEM-16-008;KEM-13;Piše jednadžbu reakcije metala s kiselinom.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;3;Potvrđeno
+KEM-2016-II-K2-P5.2;9;9;KEM-16-002;KEM-07;Računa masu soli iz mase metala.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;3;Potvrđeno
+KEM-2016-II-K2-P5.3;9;9;KEM-17-001;KEM-23;Piše polureakcije i ukupnu redoks jednadžbu.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;3;Potvrđeno
+KEM-2016-II-K2-P6.1;10;10;KEM-16-001;KEM-07;Iz dijagrama koncentracija zapisuje jednadžbu reakcije.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Potvrđeno
+KEM-2016-II-K2-P6.2;10;10;KEM-17-011;KEM-42;Prepoznaje ulogu tvari koja ubrzava reakciju.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Potvrđeno
+KEM-2016-II-K2-P6.3;10;10;KEM-18-001;KEM-17;Piše izraz za tlačnu konstantu ravnoteže.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Potvrđeno
+KEM-2016-II-K2-P7.1;11;11;KEM-17-003;KEM-27;Piše jednadžbu izgaranja alkana.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Potvrđeno
+KEM-2016-II-K2-P7.2;11;11;KEM-16-004;KEM-11;Računa iskorištenje reakcije uz mjerodavni reaktant.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Potvrđeno
+KEM-2016-II-K2-P8.1;12;12;KEM-17-003;KEM-28;Piše jednadžbu dehidratacije alkohola.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Potvrđeno
+KEM-2016-II-K2-P8.2;12;12;KEM-17-006;KEM-28;Piše jednadžbu dokazivanja alkena bromnom vodom.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Potvrđeno
+KEM-2016-II-K2-P8.3;12;12;KEM-17-003;KEM-30;Crta produkt reakcije alkohola s ketonom, ali zadatak tu adiciju netočno naziva supstitucijom.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Otvoreno
+KEM-2016-II-K2-P8.4;12;12;KEM-17-006;KEM-27;Imenuje reagens za dokazivanje dvostruke veze.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Potvrđeno
+KEM-2016-II-K2-P9.1;13;13;KEM-16-008;KEM-15;Piše ravnotežnu reakciju baze i karboksilne kiseline.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Potvrđeno
+KEM-2016-II-K2-P9.2;13;13;KEM-18-004;KEM-18;Procjenjuje učinak povećanja koncentracije reaktanta na produkt.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;4;Potvrđeno
+KEM-2016-II-K2-P10.1;13;13;KEM-16-009;KEM-22;Određuje oksidacijski broj sumpora.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;5;Potvrđeno
+KEM-2016-II-K2-P10.2;13;13;KEM-17-001;KEM-23;Piše polureakciju oksidacije iz zadane redoks reakcije.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;5;Potvrđeno
+KEM-2016-II-K2-P11.1;14;14;KEM-18-004;KEM-18;Predviđa pomak ravnoteže pri povećanju tlaka.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;5;Potvrđeno
+KEM-2016-II-K2-P11.2;14;14;KEM-18-004;KEM-18;Predviđa pomak ravnoteže pri povišenju temperature.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;5;Potvrđeno
+KEM-2016-II-K2-P12.1;15;15;KEM-20-005;KEM-24;Iz niza potencijala bira tvar koja može oksidirati metal.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;5;Potvrđeno
+KEM-2016-II-K2-P12.2;15;15;KEM-20-006;KEM-24;Piše jednadžbu redukcije iona metalom.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;5;Potvrđeno
+KEM-2016-II-K2-P13.1;16;16;KEM-16-008;KEM-23;Piše jednadžbu reakcije halogena s karboksilnom kiselinom.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;5;Potvrđeno
+KEM-2016-II-K2-P13.2;16;16;KEM-17-009;KEM-42;Računa prosječnu brzinu trošenja reaktanta iz dijagrama.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;5;Potvrđeno
+KEM-2016-II-K2-P14.1;17;17;KEM-16-002;KEM-07;Računa množinu dikiseline potrebne za neutralizaciju.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;5;Potvrđeno
+KEM-2016-II-K2-P14.2;17;17;KEM-12-009;KEM-13;Piše konjugiranu kiselinu i bazu zadanoga iona.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;5;Potvrđeno
+KEM-2016-II-K2-P15.1;18;18;KEM-19-006;KEM-44;Crta entalpijski dijagram egzotermnoga otapanja.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;6;Potvrđeno
+KEM-2016-II-K2-P15.2;18;18;KEM-18-004;KEM-18;Predlaže kako povećati topljivost plina.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;6;Potvrđeno
+KEM-2016-II-K2-P16.1;19;19;KEM-20-001;KEM-25;Crta skicu galvanskoga članka s označenim elektrodama.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;6;Potvrđeno
+KEM-2016-II-K2-P16.2;19;19;KEM-20-003;KEM-25;Računa razliku standardnih potencijala.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;6;Potvrđeno
+KEM-2016-II-K2-P17.1;20;20;KEM-20-007;KEM-26;Računa volumen plina nastaloga elektrolizom.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;7;Potvrđeno
+KEM-2016-II-K2-P17.2;20;20;;;Računa relativnu pogrešku mjerenja, što katalog ne obuhvaća.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;7;Povijesna iznimka
+KEM-2016-II-K2-P17.3;20;20;KEM-11-006;KEM-08;Računa množinu plina iz jednadžbe stanja.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;7;Potvrđeno
+KEM-2016-II-K2-P18.1;21;21;KEM-16-008;KEM-13;Piše jednadžbu prema opisu po kojem dušična kiselina s metalom daje vodik, što je stručno sporno.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;7;Otvoreno
+KEM-2016-II-K2-P18.2;21;21;KEM-17-010;KEM-42;Procjenjuje utjecaj usitnjenosti na brzinu reakcije.;37d3a728a606225be69dc4671046976b7897bd58effb29677596bd1ec39a09a5;7;Potvrđeno

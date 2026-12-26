@@ -1,0 +1,71 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+GRK-2026-I-1;6;9;GRK-09-004;GRK-15;Prepoznaje prvotno ime filozofa iz biografskoga ulomka.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-2;6;9;GRK-09-004;GRK-15;Utvrđuje koju tjelesnu osobinu navodi jedan od spomenutih izvora.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-3;6;9;GRK-09-004;GRK-15;Izdvaja pjesničku vrstu koju tekst ne pripisuje filozofu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-4;6;9;GRK-09-005;GRK-15;Iz konteksta utvrđuje koga filozof zaziva u stihu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-5;10;10;GRK-09-001;GRK-10;Određuje rečeničnu službu finitnoga glagola.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-6;10;10;GRK-09-001;GRK-10;Određuje rečeničnu službu vlastitoga imena u nominativu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-7;10;10;GRK-09-001;GRK-10;Određuje rečeničnu službu prijedložnoga izraza.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-8;11;11;GRK-09-006;GRK-13;Bira prijevod glagola s genitivom.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-9;11;11;GRK-09-006;GRK-13;Bira prijevod glagola govorenja.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-10;11;11;GRK-09-006;GRK-13;Bira prijevod infinitiva futura vezanoga uz natjecanje.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-11;12;12;GRK-09-006;GRK-13;Bira prijevod epskoga oblika osobne zamjenice.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-12;12;12;GRK-11-001;GRK-20;Smješta pisca u književno razdoblje prema stoljeću života.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-13;12;12;GRK-12-001;GRK-17;Prepoznaje vladara koji je zatvorio filozofsku školu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-14;12;12;GRK-10-001;GRK-20;Prepoznaje oblik većine Platonovih djela.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-15;13;13;GRK-10-011;GRK-02;Mijenja broj imenice prve deklinacije u akuzativu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-16;13;13;GRK-10-011;GRK-02;Mijenja broj imenice druge deklinacije u genitivu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-17;13;13;GRK-10-011;GRK-02;Mijenja broj imenice druge deklinacije u dativu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-18;6;13;GRK-10-009;GRK-08;Pronalazi u tekstu medio-pasivni particip prema gramatičkom opisu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-19;6;13;GRK-10-009;GRK-08;Pronalazi u tekstu pasivni infinitiv aorista.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-20;14;14;GRK-10-008;GRK-01;Stavlja naglasak na nominativ množine imenice muškoga roda prve deklinacije.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-21;14;14;GRK-10-008;GRK-01;Stavlja naglasak na akuzativ imenice treće deklinacije.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-22;14;14;GRK-10-008;GRK-01;Stavlja naglasak na dativ množine rednoga broja.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-23;18;18;GRK-09-004;GRK-15;Utvrđuje redoslijed božičina braka prema stihu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-24;18;18;GRK-09-004;GRK-15;Prepoznaje značenje epiteta božice u stihu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-25;18;18;GRK-09-005;GRK-15;Iz smisla stihova zaključuje tko smije imati kraljevsku vlast.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-26;18;18;GRK-09-004;GRK-15;Utvrđuje koga je božica trebala roditi.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-27;19;19;GRK-09-002;GRK-11;Određuje značenjsku vrstu veznika.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-28;19;19;GRK-09-002;GRK-11;Određuje vrstu zavisne rečenice.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-29;19;19;GRK-09-001;GRK-12;Određuje sintaktičku vrstu participa.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-30;20;20;GRK-09-007;GRK-13;Prevodi pridjev u genitivu množine.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-31;20;20;GRK-09-007;GRK-13;Prevodi imenicu u množini srednjega roda.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-32;20;20;GRK-09-007;GRK-13;Prevodi ime božanstva u genitivu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-33;20;20;GRK-09-007;GRK-13;Prevodi imenicu srodstva u dativu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-34;21;21;GRK-11-001;GRK-18;Određuje književnu vrstu Heziodova teksta.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-35;21;21;GRK-09-007;GRK-13;Bira hrvatski prijevod grčkoga naslova epa.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;1;Potvrđeno
+GRK-2026-I-36;21;21;GRK-11-001;GRK-18;Smješta pjesnika u književno razdoblje.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-37;22;22;GRK-10-009;GRK-05;Određuje oblik imperfekta.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-38;22;22;GRK-10-009;GRK-08;Određuje oblik participa aorista.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-39;22;22;GRK-10-009;GRK-07;Određuje oblik optativa prezenta.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-40;23;23;GRK-10-009;GRK-08;Određuje oblik infinitiva aorista medija.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-41;23;23;GRK-10-009;GRK-08;Određuje oblik participa prezenta.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-42;23;23;GRK-10-006;GRK-18;Bira ispravnu shemu daktilskoga heksametra.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-43;23;23;GRK-10-005;GRK-18;Imenuje način uklanjanja hijata.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-44;24;24;GRK-10-012;GRK-13;Pronalazi imenicu zadanoga značenja i navodi rječnički oblik.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-45;24;24;GRK-10-012;GRK-13;Pronalazi imenicu za čast i navodi rječnički oblik.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-46;24;24;GRK-10-012;GRK-13;Pronalazi imenicu za muškarca i navodi rječnički oblik.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-47;25;25;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za ljubitelja svemira.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-48;25;25;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za ustaljeni skup riječi.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-49;25;25;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za objedinjavanje dijelova.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-50;26;26;GRK-11-013;GRK-17;Imenuje istraživača minojske palače.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-51;26;26;GRK-12-001;GRK-17;Imenuje vojnu službu atenskoga državnika.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-52;26;26;GRK-10-002;GRK-20;Djelomično. Imenuje filozofa prema nauku o prapočelu, a katalog pokriva samo obilježja predstavnika filozofije.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-53;26;26;GRK-11-004;GRK-20;Imenuje Platonov dijalog prema mitu koji sadrži.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-54;26;26;GRK-11-014;GRK-17;Imenuje stari naizmjenični smjer pisanja.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-55;26;26;GRK-12-002;GRK-17;Imenuje pobjednički polis u Peloponeskom ratu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-56;27;27;GRK-11-008;GRK-16;Prepoznaje božanstvo blizanca.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-57;27;27;GRK-11-002;GRK-18;Prepoznaje predstavnika monodijske lirike.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-58;27;27;GRK-11-006;GRK-16;Prepoznaje junakinju iz mita o potopu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-59;27;27;GRK-11-008;GRK-16;Prepoznaje Trojanca prema božanskoj majci.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-60;28;28;GRK-11-003;GRK-19;Prepoznaje tragičara koji je uveo drugoga glumca.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-61;28;28;GRK-11-016;GRK-19;Prepoznaje značenje naziva za dio kazališta.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-62;28;28;GRK-11-003;GRK-19;Povezuje tragičarevo rodno mjesto s njegovom dramom.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-63;28;28;GRK-11-001;GRK-19;Imenuje četvrti dio tragičke tetralogije.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-64;28;28;GRK-11-003;GRK-20;Prepoznaje filozofa koji je osnovao školu u Krotonu.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-65;29;29;GRK-12-006;GRK-17;Imenuje grčku naseobinu na Hvaru.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-66;29;29;GRK-11-015;GRK-17;Prepoznaje mjesto održavanja Pitijskih igara.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-67;29;29;GRK-11-006;GRK-16;Prepoznaje boga prema priči o dvostrukom rođenju.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-68;29;29;GRK-11-002;GRK-20;Prepoznaje logografa među grčkim piscima.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-69;29;29;GRK-11-004;GRK-19;Prepoznaje tragediju s povijesnom temom.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno
+GRK-2026-I-70;30;30;GRK-11-004;GRK-20;Prepoznaje autora djela sjećanja na Sokrata.;cc729a5106303bb02f182386a6868ab1f8ccb85a68c8f5ec70181a6fadfe804e;2;Potvrđeno

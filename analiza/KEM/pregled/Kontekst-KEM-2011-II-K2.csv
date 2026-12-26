@@ -1,0 +1,49 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2011-II-K2-P1.1;4;4;KEM-13-004;KEM-27;Prepoznaje zasićene ugljikovodike među prikazima formula.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;1;Potvrđeno
+KEM-2011-II-K2-P1.2;4;4;KEM-15-001;KEM-29;Prepoznaje strukturne izomere među formulama.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;1;Potvrđeno
+KEM-2011-II-K2-P1.3;4;4;KEM-13-004;KEM-27;Prepoznaje nezasićene ugljikovodike.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;1;Potvrđeno
+KEM-2011-II-K2-P2.1;5;5;KEM-10-001;KEM-09;Razvrstava tvari i prepoznaje smjese.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;2;Potvrđeno
+KEM-2011-II-K2-P2.2;5;5;KEM-10-001;KEM-09;Razvrstava tvari i prepoznaje kemijske spojeve.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;2;Potvrđeno
+KEM-2011-II-K2-P2.3;5;5;KEM-10-001;KEM-09;Razvrstava tvari i prepoznaje elementarne tvari.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;2;Potvrđeno
+KEM-2011-II-K2-P3.1;5;5;KEM-17-011;KEM-42;Na dijagramu određuje energiju aktivacije katalizirane reakcije.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;2;Potvrđeno
+KEM-2011-II-K2-P3.2;5;5;KEM-17-011;KEM-42;Na dijagramu određuje energiju aktivacije nekatalizirane reakcije.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;2;Potvrđeno
+KEM-2011-II-K2-P3.3;5;5;KEM-19-006;KEM-44;Na dijagramu određuje promjenu entalpije.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;2;Potvrđeno
+KEM-2011-II-K2-P4.1;6;6;KEM-16-009;KEM-22;Izdvaja oksidanse među zadanim vrstama.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;3;Potvrđeno
+KEM-2011-II-K2-P4.2;6;6;KEM-16-009;KEM-22;Izdvaja reducense među zadanim vrstama.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;3;Potvrđeno
+KEM-2011-II-K2-P4.3;6;6;KEM-16-009;KEM-22;Određuje vrste s atomom zadanoga oksidacijskog broja.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;3;Potvrđeno
+KEM-2011-II-K2-P5.1;7;7;KEM-14-011|KEM-14-004;KEM-40|KEM-02;Dopunjava jednadžbu fuzije i određuje brojeve čestica.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;4;Potvrđeno
+KEM-2011-II-K2-P5.2;7;7;KEM-14-003;KEM-03;Crta Lewisovu formulu molekule i navodi agregacijsko stanje.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;4;Potvrđeno
+KEM-2011-II-K2-P5.3;7;7;KEM-14-003|KEM-14-014;KEM-05;Crta Lewisovu formulu molekule s prostornom građom.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;4;Potvrđeno
+KEM-2011-II-K2-P6.1;8;8;KEM-16-008;KEM-12;Piše jednadžbu raspada dušikova oksida.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;5;Potvrđeno
+KEM-2011-II-K2-P6.2;8;8;KEM-16-001;KEM-07;Pridružuje krivulje parcijalnih tlakova sudionicima reakcije.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;5;Potvrđeno
+KEM-2011-II-K2-P6.3;8;8;KEM-14-003;KEM-03;Crta Lewisove formule triju molekula.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;5;Potvrđeno
+KEM-2011-II-K2-P6.4;8;8;KEM-14-014;KEM-05;Određuje oblik molekule.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;5;Potvrđeno
+KEM-2011-II-K2-P7.1;9;9;KEM-16-007;KEM-23;Određuje reaktant koji nedostaje u redoks jednadžbi.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;6;Potvrđeno
+KEM-2011-II-K2-P7.2;9;9;KEM-17-001;KEM-23;Izjednačuje jednadžbu redoks reakcije.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;6;Potvrđeno
+KEM-2011-II-K2-P7.3;9;9;KEM-16-002|KEM-11-006;KEM-07;Računa volumen plina iz množine reaktanta.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;6;Potvrđeno
+KEM-2011-II-K2-P7.4;9;9;KEM-16-008;KEM-13;Piše jednadžbu disocijacije kiseline u vodi.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;6;Potvrđeno
+KEM-2011-II-K2-P7.5;9;9;KEM-16-007;KEM-12;Određuje oksid nastao potpunim izgaranjem.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;6;Potvrđeno
+KEM-2011-II-K2-P7.6;9;9;KEM-16-008;KEM-13;Određuje broj stupnjeva disocijacije kiseline.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;6;Potvrđeno
+KEM-2011-II-K2-P8.1;10;10;KEM-12-007;KEM-09;Računa osmotski tlak slane vode.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;7;Potvrđeno
+KEM-2011-II-K2-P8.2;10;10;KEM-11-007;KEM-09;Preračunava koncentraciju iona i uspoređuje je s granicom.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;7;Potvrđeno
+KEM-2011-II-K2-P9.1;11;11;KEM-16-007;KEM-12;Određuje tvar iz reakcijske sheme metala s kisikom.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;8;Potvrđeno
+KEM-2011-II-K2-P9.2;11;11;KEM-16-007;KEM-15;Određuje sol nastalu reakcijom oksida s kiselinom.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;8;Potvrđeno
+KEM-2011-II-K2-P9.3;11;11;KEM-16-007;KEM-14;Određuje lužinu nastalu reakcijom metala s vodom.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;8;Potvrđeno
+KEM-2011-II-K2-P9.4;11;11;KEM-16-007;KEM-14;Određuje plin nastao reakcijom metala s vodom.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;8;Potvrđeno
+KEM-2011-II-K2-P9.5;11;11;KEM-19-002;KEM-43;Određuje je li reakcija egzotermna.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;8;Potvrđeno
+KEM-2011-II-K2-P9.6;11;11;KEM-16-008;KEM-14;Piše jednadžbu reakcije metalnoga oksida s vodom.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;8;Potvrđeno
+KEM-2011-II-K2-P10.1;12;12;KEM-17-002;KEM-28;Shema je stručno sporna jer kiselinski katalizirana hidratacija ne daje primarni alkohol iz kandidata odgovora.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;9;Otvoreno
+KEM-2011-II-K2-P10.2;12;12;KEM-17-006;KEM-27;Imenuje reagens za dokaz dvostruke veze.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;9;Potvrđeno
+KEM-2011-II-K2-P10.3;12;12;KEM-17-005;KEM-28;Imenuje karakterističnu reakciju dvostruke veze.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;9;Potvrđeno
+KEM-2011-II-K2-P10.4;12;12;KEM-14-006;KEM-06;Molekulska masa ovisi o produktu stručno sporne reakcijske sheme.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;9;Otvoreno
+KEM-2011-II-K2-P11.1;13;13;KEM-18-002;KEM-17;Računa ravnotežne množine reaktanata.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;10;Potvrđeno
+KEM-2011-II-K2-P11.2;13;13;KEM-11-007;KEM-09;Računa množinsku koncentraciju produkta.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;10;Potvrđeno
+KEM-2011-II-K2-P11.3;13;13;KEM-18-002;KEM-17;Računa koncentracijsku konstantu ravnoteže.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;10;Potvrđeno
+KEM-2011-II-K2-P11.4;13;13;KEM-18-004;KEM-18;Predlaže promjenu tlaka za povoljniji prinos.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;10;Potvrđeno
+KEM-2011-II-K2-P11.5;13;13;KEM-18-004;KEM-18;Procjenjuje pomak ravnoteže pri povišenju temperature.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;10;Potvrđeno
+KEM-2011-II-K2-P12.1;14;14;KEM-17-002;KEM-30;Određuje produkt redukcije aldehida.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;11;Potvrđeno
+KEM-2011-II-K2-P12.2;14;14;KEM-17-002;KEM-28;Određuje produkt kloriranja aromatskoga aldehida.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;11;Potvrđeno
+KEM-2011-II-K2-P12.3;14;14;KEM-17-002;KEM-31;Određuje produkt oksidacije aldehida.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;11;Potvrđeno
+KEM-2011-II-K2-P12.4;14;14;KEM-17-002;KEM-31;Određuje sol nastalu neutralizacijom kiseline.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;11;Potvrđeno
+KEM-2011-II-K2-P12.5;14;14;KEM-17-006;KEM-33;Imenuje reagens za dokaz aldehidne skupine.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;11;Potvrđeno
+KEM-2011-II-K2-P12.6;14;14;KEM-18-004;KEM-18;Procjenjuje pomak ravnoteže pri dodavanju reaktanta.;2eb19d924209efe2a83fe27725209bc4e3e461f796b9014f232ca240cf1bca9c;11;Potvrđeno

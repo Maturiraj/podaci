@@ -1,0 +1,56 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2012-I-K1-P1;4;4;LIU-11-012;LIU-25;Identifikacija trga prema odnosu središta i bočnoga obuhvata na tlocrtu.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P2;5;5;LIU-10-003;LIU-08;Pravac prikaza maski prema boji i stilizaciji.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P3;6;6;LIU-10-001;LIU-01;Organizacija površine vaze prema rasporedu ornamenata.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P4;6;6;LIU-11-002;LIU-10;Sastavnica arkade prema konstruktivnom odnosu elemenata.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P5;7;7;LIU-10-002;LIU-03;Slikarska tehnika prikazanoga profilnog portreta.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P6;8;8;LIU-10-001;LIU-01;Dva postupka oblikovanja volumena u figuralnom prizoru.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P7;9;9;LIU-11-008;LIU-13;Dva obilježja tlocrtnog ustroja grada.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P8;10;10;LIU-10-001;LIU-01;Dvije kompozicijske odrednice prizora u interijeru.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P9;11;11;LIU-11-002;LIU-10;Dva arhitektonska elementa na prikazanoj crkvi.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P10;11;11;LIU-11-002;LIU-10;Razlikovanje dvaju arhitektonskih redova karakterističnih za arhaiku.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P11;12;12;LIU-11-002;LIU-10;Nazivi četiriju označenih elemenata na presjeku antičkog reda.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P12;13;13;LIU-10-002;LIU-03;Prepoznavanje materijala četiriju skulpturalnih djela iz prikaza.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P13;14;14;LIU-11-002;LIU-10;Nazivi četiriju prostornih elemenata na vanjštini sakralnog sklopa.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P14;15;15;LIU-12-002;LIU-16;Klasifikacija četiriju motiva prema temi slike.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P15;16;16;LIU-10-001;LIU-05;Povezivanje četiriju skulptura s odnosom dominantne mase prema prostoru.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;1;Potvrđeno
+LIU-2012-I-K1-P16.1;18;18;LIU-10-001;LIU-01;Označavanje kadra unutar reljefnog polja.;4552bf041704d375a05e162ca4390e32429301834ecd2bdf3f2af9f8fb1e2380;1;Potvrđeno
+LIU-2012-I-K1-P16.2;18;19;LIU-10-001;LIU-05;Prepoznavanje dvaju obilježja reljefa s mnoštvom figura.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P16.3;18;19;LIU-10-008;LIU-25;Djelomično. Odredba stoljeća izrade reljefnog polja. Traženi podatak o pojedinačnom djelu nije istovjetan radu s imenovanim djelima u katalogu za 2027.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P16.4;18;19;LIU-10-008;LIU-25;Djelomično. Atribucija reljefnog polja umjetniku. Traženi podatak o pojedinačnom djelu nije istovjetan radu s imenovanim djelima u katalogu za 2027.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P17.1;20;20;LIU-11-002;LIU-10;Položaj bačvastoga svoda na fotografiji crkvenog interijera.;4552bf041704d375a05e162ca4390e32429301834ecd2bdf3f2af9f8fb1e2380;2;Potvrđeno
+LIU-2012-I-K1-P17.2;20;21;LIU-11-002;LIU-10;Prepoznavanje dvaju stvarnih konstruktivnih elemenata.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P17.3;20;21;LIU-11-002;LIU-10;Razlikovanje naslikanog konstruktivnog elementa od stvarnih.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P17.4;20;21;LIU-11-002;LIU-10;Vrsta prostora iz kojega je snimljen svod.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P18.1;22;22;LIU-10-001;LIU-05;Označavanje osi simetrije pravokutnog reljefa.;4552bf041704d375a05e162ca4390e32429301834ecd2bdf3f2af9f8fb1e2380;3;Potvrđeno
+LIU-2012-I-K1-P18.2;22;23;LIU-11-002;LIU-10;Dva arhitektonska motiva koja dijele reljefne prizore.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P18.3;22;23;LIU-10-001;LIU-05;Odnos tematskih cjelina prema redovima lučnih polja.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P18.4;22;23;LIU-10-001;LIU-05;Oblikovna značajka ukupne kompozicije reljefa.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P19.1;24;25;LIU-11-002;LIU-10;Razlikovanje stvarnih od iluzionistički naslikanih dijelova stropa.;4552bf041704d375a05e162ca4390e32429301834ecd2bdf3f2af9f8fb1e2380;4;Potvrđeno
+LIU-2012-I-K1-P19.2;24;25;LIU-10-001;LIU-01;Dva postupka prostornog skraćenja u stropnome prikazu.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P19.3;24;25;LIU-10-001;LIU-01;Prepoznavanje odgovarajuće značajke iluzionističkog prikaza.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P19.4;24;25;LIU-12-004;LIU-15;Stilsko razdoblje sakralnoga svodnog oslika.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P20.1;26;26;LIU-10-001;LIU-01;Granice kadra u sakralnom prizoru unutar lučne cjeline.;4552bf041704d375a05e162ca4390e32429301834ecd2bdf3f2af9f8fb1e2380;5;Potvrđeno
+LIU-2012-I-K1-P20.2;26;27;LIU-10-002;LIU-03;Dva postupka izvedbe slikano-reljefnog djela.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P20.3;26;27;LIU-12-002;LIU-16;Ikonografska epizoda iz Kristova života.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P20.4;26;27;LIU-12-004;LIU-15;Stilsko razdoblje prizora u arhitektonskom okviru.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P21.1;28;28;LIU-12-002;LIU-16;Prepoznavanje sakralne teme iz lica i odnosa likova na detalju.;4552bf041704d375a05e162ca4390e32429301834ecd2bdf3f2af9f8fb1e2380;6;Potvrđeno
+LIU-2012-I-K1-P21.2;28;29;LIU-10-002;LIU-03;Dva postupka obrade prikazanoga kiparskog djela.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P21.3;28;29;LIU-10-008;LIU-25;Djelomično. Atribucija skulpturalne skupine prema prikazanom detalju. Traženi podatak o pojedinačnom djelu nije istovjetan radu s imenovanim djelima u katalogu za 2027.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P21.4;28;29;LIU-10-008;LIU-25;Djelomično. Vremenski smještaj skulpture prema stoljeću. Traženi podatak o pojedinačnom djelu nije istovjetan radu s imenovanim djelima u katalogu za 2027.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P22.1;30;30;LIU-11-007;LIU-25;Djelomično. Određivanje grada prema dijelu pročelja katedrale. Traženi podatak o pojedinačnom djelu nije istovjetan radu s imenovanim djelima u katalogu za 2027.;4552bf041704d375a05e162ca4390e32429301834ecd2bdf3f2af9f8fb1e2380;7;Potvrđeno
+LIU-2012-I-K1-P22.2;30;31;LIU-10-001;LIU-05;Dva načina oblikovanja reljefnih glava na pročelju.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P22.3;30;31;LIU-10-001;LIU-05;Oblik kadra pojedinačnog figuralnog prikaza na građevini.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P22.4;30;31;LIU-10-008;LIU-25;Djelomično. Stoljeće nastanka prikazanoga kiparskog djela. Traženi podatak o pojedinačnom djelu nije istovjetan radu s imenovanim djelima u katalogu za 2027.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P23.1;32;33;LIU-11-008;LIU-13;Lociranje mauzoleja na zračnoj snimci urbane cjeline.;4552bf041704d375a05e162ca4390e32429301834ecd2bdf3f2af9f8fb1e2380;8;Potvrđeno
+LIU-2012-I-K1-P23.2;32;33;LIU-11-008;LIU-13;Prepoznavanje dvaju pojmova povezanih s planom gradske cjeline.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P23.3;32;33;LIU-11-008;LIU-13;Povijesno razdoblje organizacije prikazanoga sklopa.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P23.4;32;33;LIU-11-012;LIU-25;Djelomično. Određivanje grada prema zračnoj snimci povijesne jezgre. Traženi podatak o pojedinačnom djelu nije istovjetan radu s imenovanim djelima u katalogu za 2027.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P24.1;34;34;LIU-12-002;LIU-16;Prepoznavanje sakralne teme iz linearne grafike s licem.;4552bf041704d375a05e162ca4390e32429301834ecd2bdf3f2af9f8fb1e2380;9;Potvrđeno
+LIU-2012-I-K1-P24.2;34;35;LIU-10-001;LIU-01;Dva primjerena obilježja grafičkog oblikovanja glave.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P24.3;34;35;LIU-10-002;LIU-03;Postupak kojim je ostvaren snažan crno-bijeli odnos na grafici.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P24.4;34;35;LIU-10-002;LIU-03;Grafička tehnika prikazanog otiska.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P25.1;36;37;LIU-10-001;LIU-01;Ucrtavanje linija konvergencije u prikazu arhitektonskog prostora.;4552bf041704d375a05e162ca4390e32429301834ecd2bdf3f2af9f8fb1e2380;10;Potvrđeno
+LIU-2012-I-K1-P25.2;36;37;LIU-10-001;LIU-01;Dva obilježja prostornog poretka likova.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P25.3;36;37;LIU-10-001;LIU-01;Način oblikovanja figura u sakralnom prizoru.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno
+LIU-2012-I-K1-P25.4;36;37;LIU-10-001;LIU-01;Prepoznavanje arhitektonskih elemenata po kojima se provjerava perspektivno skraćenje.;e4c510fbed6e4f53ebbe8d16717033ab6e4194d1aad327d86d906eddd7fe4c31;2;Potvrđeno

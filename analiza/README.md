@@ -1,8 +1,10 @@
 # Od ispitnog pitanja do ispravka skripte
 
+[Tablica napretka svih osam faza za 35 planova](../NAPREDAK.md) · [Katalozi i vremenici](../rokovi-obradeni/Katalozi/README.md)
+
 [Pregled 35 planova i razina](Predmeti.csv) · [Prvi primjer — Hrvatski jezik](HRV/README.md)
 
-Svaki red u pregledu predstavlja jedan plan. Razine A i B mogu imati odvojene planove. Stupac Faza razlikuje pripremljene izvore od obrade pitanja. Za [Hrvatski](HRV/Faze.md) postoji višegodišnja radna matrica. Za još [12 planova](../pilot/README.md) pokrenuta je obrada prvog roka 2026. preko `alati/pilot.py`.
+Svaki red u pregledu predstavlja jedan plan. Razine A i B mogu imati odvojene planove. Stupac Faza razlikuje pripremljene izvore od obrade pitanja. Za [Hrvatski](HRV/Faze.md) postoji višegodišnja radna matrica. [Pilot za 12 planova](../pilot/README.md) proširen je na povijesne rokove svih 35 planova. Za izvore, ograničenja i naredbe za obnovu slijedi poveznice iz [tablice napretka](../NAPREDAK.md). Nakon obnove predmetnih datoteka pokreni `python alati/analiza.py` i `python alati/napredak.py`.
 
 ## Postupak za svaki plan
 

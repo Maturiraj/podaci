@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2023-II-1;4;4;MAT-B-09-001;MAT-B P01;Ispituju se tvrdnje o elementima i odnosima zadanih brojevnih skupova.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-2;4;4;MAT-B-09-001;MAT-B P01;Suprotni brojevi prepoznaju se prema njihovu algebarskom odnosu.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-3;4;4;MAT-B-09-002;MAT-B P03;Razlikuje se predznak ispred potencije od predznaka u njezinoj bazi.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-4;5;5;MAT-B-09-004;MAT-B P03;Zadana potencija racionalnog eksponenta izračunava se pomoću korijena.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-5;5;5;MAT-B-09-007;MAT-B P02;Postotak povrata na početnu cijenu računa se u odnosu na uvećanu cijenu.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-6;5;5;MAT-B-09-005;MAT-B P04;Izraz sa zagradom preuređuje se algebarskim identitetom.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-7;6;6;MAT-B-09-009;MAT-B P06;U ponuđenim jednadžbama provjerava se pripadnost zadanoga korijena.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-8;6;6;MAT-B-09-010;MAT-B P06;Iz oblika s kvadratom binoma prepoznaje se diskriminanta kvadratne jednadžbe.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-9;6;6;MAT-B-10-016;MAT-B N3;Vjerojatnost se određuje brojanjem povoljnih strana pravilne kockice.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-10;7;7;MAT-B-10-015;MAT-B P16;Ukupni postignuti golovi izvode se iz prosjeka i broja utakmica.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-11;7;7;MAT-B-10-002;MAT-B P08;Dva podatka o proizvodnji određuju linearnu vremensku promjenu.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-12;8;8;MAT-B-10-001;MAT-B P08;Na ponuđenim grafovima uspoređuju se nagib i odsječak zadane linearne funkcije.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-13;8;8;MAT-B-10-011;MAT-B P08;Uvrštavanjem poznate ordinate u jednadžbu pravca određuje se apscisa.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-14;9;9;MAT-B-10-010;MAT-B P11;Komponente nacrtanoga vektora očitavaju se s mreže i množe zadanim skalarom radi koordinata završne točke.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-15;9;9;MAT-B-10-006;MAT-B N1;Prepoznaje se karakteristična točka određena simetralama stranica trokuta.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-16;10;10;MAT-B-10-007;MAT-B N1;Omjer odgovarajućih duljina sličnih trokuta prenosi se kvadriranjem na omjer površina.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-17;10;10;MAT-B-10-008;MAT-B P13;Na skici s kružnicom označeni se kutovi povezuju preko pripadnih lukova.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-18;10;10;MAT-B-10-012;MAT-B P12;Najmanji se kut određuje prema kraćoj kateti i tangensu iz duljina kateta.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-19;11;11;MAT-B-10-005;MAT-B P17;Među ponuđenim nizovima traži se onaj kojemu razlike uzastopnih članova nisu stalne.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-20;11;11;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Ograničenja u formulama razlikuju funkciju definiranu na cijelom skupu realnih brojeva.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-21;12;12;MAT-B-09-002;MAT-B P03;Astronomske se veličine računaju s pomoću potencija desetice i znanstvenoga zapisa.;;;Skupina
+MAT-B-2023-II-21.1;12;12;MAT-B-09-002;MAT-B P03;Znanstveni se zapisi polumjera svode na usporedive eksponente za zatraženi račun.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-21.2;12;12;MAT-B-09-002;MAT-B P03;Količine u različitim velikim jedinicama zapisuju se i uspoređuju potencijama desetice.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-22;12;12;MAT-B-09-002|MAT-B-09-005;MAT-B P03|MAT-B P04;Isti monomi služe za množenje i račun negativne potencije.;;;Skupina
+MAT-B-2023-II-22.1;12;12;MAT-B-09-002|MAT-B-09-005;MAT-B P03|MAT-B P04;Množe se koeficijenti i potencije istih varijabli.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-22.2;12;12;MAT-B-09-002;MAT-B P03;Negativna potencija monoma preuređuje se pravilima potenciranja.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-23;13;13;MAT-B-09-005;MAT-B P04;Dva se izraza sređuju algebarskim identitetom i operacijama s razlomcima.;;;Skupina
+MAT-B-2023-II-23.1;13;13;MAT-B-09-005;MAT-B P04;Umnožak binoma i trinoma prepoznaje se kao identitet zbroja kubova.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-23.2;13;13;MAT-B-09-005;MAT-B P04;Dijeljenje algebarskih razlomaka pretvara se u množenje recipročnim razlomkom pa se krate faktori.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-24;13;13;MAT-B-09-007;MAT-B P02;Zasebno se rješava linearni sustav i razdjeljuje iznos u zadanom omjeru.;;;Skupina
+MAT-B-2023-II-24.1;13;13;MAT-B-09-007;MAT-B P02;Rješava se linearni sustav zadanih jednadžbi.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-24.2;13;13;MAT-B-09-007;MAT-B P02;Ukupan se iznos razdjeljuje prema zbroju omjernih dijelova.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-25;14;14;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Isti kružni dijagram služi za dopunu stupaca i račun traženog udjela.;;;Skupina
+MAT-B-2023-II-25.1;14;14;MAT-B-10-015;MAT-B P16;Brojčane učestalosti iz kružnog dijagrama prenose se u visine nedostajućih stupaca. Ključ je grafički.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-25.2;14;14;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Učestalosti svih skupina koje zadovoljavaju uvjet uspoređuju se s ukupnim brojem učenika.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-26;15;15;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Isti pravac služi za crtanje i za jednadžbu paralelnoga pravca.;;;Skupina
+MAT-B-2023-II-26.1;15;15;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Iz zadane jednadžbe crta se pravac s odgovarajućim nagibom. Ključ je grafički.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-26.2;15;15;MAT-B-10-011;MAT-B P08;Zadržava se nagib zadanog pravca te se bira nenulti odsječak radi isključenja ishodišta.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-27;16;16;MAT-B-10-003|MAT-B-09-009;MAT-B P09|MAT-B P06;Ista putanja lopte određuje najvišu točku i mjesto pada.;;;Skupina
+MAT-B-2023-II-27.1;16;16;MAT-B-10-003;MAT-B P09;Najviša točka putanje određuje se prema ordinati tjemena parabole.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-27.2;16;16;MAT-B-10-003|MAT-B-09-009;MAT-B P09|MAT-B P06;Povratak na tlo daje pozitivnu nultočku kvadratnog modela.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-28;16;16;MAT-B-10-013|MAT-B-10-012;MAT-B P12;Podatci o istom trokutu služe za račun kuta i visine.;;;Skupina
+MAT-B-2023-II-28.1;16;16;MAT-B-10-013;MAT-B P12;Tupi kut leži nasuprot duljoj stranici, a drugi se kut nalazi poučkom o sinusima.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-28.2;16;16;MAT-B-10-012|MAT-B-10-013;MAT-B P12;Kutovi dobiveni poučkom o sinusima služe izračunu visine pomoću pravokutnoga trokuta.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-29;17;17;MAT-B-10-014;MAT-B P14;Isti pravokutni trokut određuje bazu prizme i presjek rotacijskog tijela.;;;Skupina
+MAT-B-2023-II-29.1;17;17;MAT-B-10-014;MAT-B P14;Dopunjuje se druga kateta i računa volumen trostrane prizme iz površine baze.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-29.2;17;17;MAT-B-10-014;MAT-B P14;Rotacijom oko katete nastaje stožac kojemu se iz kateta i hipotenuze određuje oplošje.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-30;17;17;MAT-B-09-011|MAT-B-10-004;MAT-B P10|MAT-B P08|MAT-B P09;Za istu eksponencijalnu funkciju određuju se nultočka i slika.;;;Skupina
+MAT-B-2023-II-30.1;17;17;MAT-B-09-011;MAT-B P10;Djelomično. Nultočka se određuje rješavanjem eksponencijalne jednadžbe, bez konteksta modeliranja.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno
+MAT-B-2023-II-30.2;17;17;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Slika eksponencijalne funkcije određuje se pozitivnošću potencije i okomitim pomakom.;f09c9f7eff4b0fffa4d7658afe96cbf74b311f427a5643f9e5c749acc70ce11d;1;Potvrđeno

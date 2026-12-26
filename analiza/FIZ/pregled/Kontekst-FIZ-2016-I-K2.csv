@@ -1,0 +1,12 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2016-I-K2-P25;4;4;FIZ-D22-009|FIZ-D22-006;FIZ-04|FIZ-02;Nagib pravca položaja u vremenu daje srednju brzinu pri jednolikom gibanju.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;1;Potvrđeno
+FIZ-2016-I-K2-P26;5;5;FIZ-D23-011;FIZ-11;Tlak na podlogu računa se iz težine čovjeka i zadane površine.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;1;Potvrđeno
+FIZ-2016-I-K2-P27;5;5;FIZ-D24-003;FIZ-15;Bilanca predane i primljene topline dviju masa vode određuje zajedničku ravnotežnu temperaturu.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;1;Potvrđeno
+FIZ-2016-I-K2-P28;6;6;FIZ-D25-002;FIZ-20;Odnos indukcije i udaljenosti od ravnog vodiča omogućuje račun struje.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;1;Potvrđeno
+FIZ-2016-I-K2-P29;6;6;FIZ-D25-015;FIZ-23;Razina zvuka računa se kao logaritam omjera zadanog intenziteta i praga čujnosti.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;2;Potvrđeno
+FIZ-2016-I-K2-P30;7;7;FIZ-D26-007;FIZ-27;Brzina elektrona u mikroskopu daje količinu gibanja za de Brogliejev izraz.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;3;Potvrđeno
+FIZ-2016-I-K2-P31;7;7;FIZ-D22-012|FIZ-D22-013|FIZ-D23-001;FIZ-06;Dodirna sila određuje se iz zajedničke akceleracije dvaju tijela i jednadžbe sila jednog tijela.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;3;Potvrđeno
+FIZ-2016-I-K2-P32;8;8;FIZ-D24-005|FIZ-D24-006;FIZ-15;Apsolutne temperature spremnika određuju omjer toplina u Carnotovu ciklusu i omogućuju bilancu rada.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;4;Potvrđeno
+FIZ-2016-I-K2-P33;8;8;FIZ-D24-010;FIZ-16;Navesti da se spajaju istoimene ploče.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;4;Potvrđeno
+FIZ-2016-I-K2-P34;9;9;FIZ-D26-002;FIZ-25;Jednadžba konvergentne leće određuje položaj slike novčića, a povećanje njezinu veličinu.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;5;Potvrđeno
+FIZ-2016-I-K2-P35;10;10;FIZ-D26-011|FIZ-D22-006;FIZ-29|FIZ-02;S grafa se očitava vrijeme poluraspada za račun aktivnosti pri zadanom broju čestica.;870d62d7616d67cbbf9353a389b64c4a53437413c7efcac5da4113a3fdd45fe3;5;Potvrđeno

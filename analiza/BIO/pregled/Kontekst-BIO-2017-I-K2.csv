@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2017-I-K2-P51.1;4;4;BIO-20-004;BIO-14;U situaciji stresa prepoznaje primarni endokrini odgovor koji mijenja disanje.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;1;Potvrđeno
+BIO-2017-I-K2-P51.2;4;4;BIO-15-004;BIO-12|BIO-15;Promjenu disanja u vrećicu povezuje s koncentracijom plinova u krvi.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;1;Potvrđeno
+BIO-2017-I-K2-P52.1;4;4;BIO-43-003;BIO-24;Povezuje redoslijed trofičkih razina s obrnutim odnosom prema biomasi.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;1;Potvrđeno
+BIO-2017-I-K2-P52.2;5;5;BIO-43-002;BIO-24;Razlikuje prijenos energije hranidbenim lancem od gubitaka metabolizmom.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;2;Potvrđeno
+BIO-2017-I-K2-P53.1;5;5;BIO-19-002;BIO-13;Razlikuje biološkog vektora malarije od uzročnika.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;2;Potvrđeno
+BIO-2017-I-K2-P53.2;5;5;BIO-19-002;BIO-13;Prepoznaje javnozdravstvenu mjeru prekida prijenosa malarije.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;2;Potvrđeno
+BIO-2017-I-K2-P54.1;6;6;BIO-20-007;BIO-22|BIO-23;Prema tablici povezuje dimenzije pingvina i geografsko područje.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;3;Potvrđeno
+BIO-2017-I-K2-P54.2;6;6;BIO-40-004;BIO-15;Omjer površine i volumena povezuje s očekivanim gubitkom topline.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;3;Potvrđeno
+BIO-2017-I-K2-P55.1;7;7;BIO-30-003;BIO-17|BIO-21;Na kariogramu locira kromosomsku promjenu iz pitanja.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;4;Potvrđeno
+BIO-2017-I-K2-P55.2;7;7;BIO-12-002;BIO-18;Iz kariograma određuje broj autosoma i spolnih kromosoma u gametama.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;4;Potvrđeno
+BIO-2017-I-K2-P55.3;7;7;BIO-12-002;BIO-18;Prema rasporedu spolnih kromosoma tumači spol osobe.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;4;Potvrđeno
+BIO-2017-I-K2-P56.1;8;8;BIO-24-002;BIO-19;Partenokarpiju povezuje s odsutnošću sjemenki i rasprostranjivanjem.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;5;Potvrđeno
+BIO-2017-I-K2-P56.2;8;8;BIO-24-001;BIO-19;Opisani nastanak ploda razlikuje od oplodnje i razvoja sjemenke.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;5;Potvrđeno
+BIO-2017-I-K2-P56.3;8;8;BIO-24-002;BIO-19;Partenokarpiju procjenjuje u uzgoju plodova kod kojih je jestiva sjemenka.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;5;Potvrđeno
+BIO-2017-I-K2-P57.1;9;9;BIO-24-005;BIO-19;U ciklusu trešnje prepoznaje proces nastajanja ženskog gametofita.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;6;Potvrđeno
+BIO-2017-I-K2-P57.2;9;9;BIO-24-002;BIO-19;Na slici povezuje označeni dio biljke s pripadnim reproduktivnim procesom.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;6;Potvrđeno
+BIO-2017-I-K2-P57.3;9;9;BIO-24-005;BIO-19;Prepoznaje generaciju kojoj pripada označena tvorba trešnje.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;6;Potvrđeno
+BIO-2017-I-K2-P58.1;10;10;BIO-38-004;BIO-03;Iz promjene mase krumpira uspoređuje koncentracije otopina.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;7;Potvrđeno
+BIO-2017-I-K2-P58.2;10;10;BIO-38-004;BIO-03;Traži uzorak bez neto osmotskog učinka u zadanom pokusu.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;7;Potvrđeno
+BIO-2017-I-K2-P58.3;10;10;BIO-48-003;BIO-27;Iz prethodne promjene mase predviđa učinak premještanja uzorka među otopinama.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;7;Potvrđeno
+BIO-2017-I-K2-P59.1;11;11;BIO-11-002;BIO-02|BIO-03;Prepoznaje funkcionalnu skupinu koja se uklanja deaminacijom.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;8;Potvrđeno
+BIO-2017-I-K2-P59.2;11;11;BIO-20-001;BIO-14;Nastanak ureje povezuje s pripadnim ljudskim organom.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;8;Potvrđeno
+BIO-2017-I-K2-P59.3;11;11;BIO-18-005;BIO-13;Prepoznaje medicinski postupak koji nadomješta slabiju bubrežnu funkciju.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;8;Potvrđeno
+BIO-2017-I-K2-P60.1;12;12;BIO-16-004;BIO-23;Manji parcijalni tlak kisika na visini povezuje s brojnošću eritrocita.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;9;Potvrđeno
+BIO-2017-I-K2-P60.2;12;12;BIO-16-004;BIO-23;Trajanje boravka povezuje s vremenom potrebnim za aklimatizaciju.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;9;Potvrđeno
+BIO-2017-I-K2-P60.3;12;12;BIO-50-002;BIO-28;Nalaz o aklimatizaciji povezuje s pripremom sportaša.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;9;Potvrđeno
+BIO-2017-I-K2-P61.1;13;13;BIO-11-001;BIO-02|BIO-03;Ulogu stanične tvorbe D povezuje s njezinim izgledom na slici.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;10;Potvrđeno
+BIO-2017-I-K2-P61.2;13;13;BIO-11-003;BIO-04;Razlikuje prikazanu životinjsku tvorbu od struktura biljne stanice.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;10;Potvrđeno
+BIO-2017-I-K2-P61.3;13;13;BIO-27-002;BIO-17;Među označenim tvorbama identificira mjesta nastanka peptidnih veza.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;10;Potvrđeno
+BIO-2017-I-K2-P61.4;13;13;BIO-11-001;BIO-02|BIO-03;Na temelju prikaza objašnjava pripadnu funkciju označene tvorbe F.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;10;Potvrđeno
+BIO-2017-I-K2-P62.1;14;14;BIO-12-006;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Označeni skup krvnih žila povezuje s odgovarajućim krvotokom.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;11;Potvrđeno
+BIO-2017-I-K2-P62.2;14;14;BIO-13-003;BIO-01;Položaj žile na shemi povezuje s njezinim poprečnim presjekom.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;11;Potvrđeno
+BIO-2017-I-K2-P62.3;14;14;BIO-20-001;BIO-14;Protjecanje krvi pod djelovanjem kontrakcija mišića povezuje s vrstom označene žile.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;11;Potvrđeno
+BIO-2017-I-K2-P62.4;15;15;BIO-20-001;BIO-14;Iz presjeka prepoznaje krvnu žilu čija stijenka ne može aktivno regulirati protok. Grafički dio odgovora nalazi se na prethodnoj stranici.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;12;Potvrđeno
+BIO-2017-I-K2-P63.1;16;16;BIO-24-005;BIO-19;U ciklusu biljke uspoređuje tok i učinak označenih procesa.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;13;Potvrđeno
+BIO-2017-I-K2-P63.2;16;16;BIO-12-002;BIO-18;Razlučuje ploidnost triju uzastopnih tvorbi.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;13;Potvrđeno
+BIO-2017-I-K2-P63.3;16;16;BIO-12-002;BIO-18;Na slici ciklusa označava haploidne tvorbe.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;13;Potvrđeno
+BIO-2017-I-K2-P63.4;16;16;BIO-12-002;BIO-18;Iz broja kromosoma u sporama izvodi broj označenih stadija.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;13;Potvrđeno
+BIO-2017-I-K2-P64.1;17;17;BIO-39-002;BIO-08;Prepoznaje pionirske organizme koji omogućuju početak stvaranja podloge.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;14;Potvrđeno
+BIO-2017-I-K2-P64.2;17;17;BIO-22-002;BIO-25;Povezuje ispašu koza s razvojem ili zastojem stadija sukcesije.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;14;Potvrđeno
+BIO-2017-I-K2-P64.3;17;17;BIO-17-008;BIO-13;Sa slike prepoznaje stabilniji kasni stadij sukcesije.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;14;Potvrđeno
+BIO-2017-I-K2-P64.4;17;17;BIO-17-008;BIO-13;Tumači prirodne procese koji omogućuju uspostavu šumske zajednice.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;14;Potvrđeno
+BIO-2017-I-K2-P65.1;18;18;BIO-43-003;BIO-24;Iz hranidbene mreže identificira primarne potrošače.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;15;Potvrđeno
+BIO-2017-I-K2-P65.2;18;18;BIO-43-003;BIO-24;Predviđa posljedicu porasta brojnosti označene populacije po njezine prethodnike.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;15;Potvrđeno
+BIO-2017-I-K2-P65.3;19;19;BIO-43-002;BIO-24;Odabire vršne članove lanca prema najmanjoj količini raspoložive energije. Zaokruživanje se odnosi na prikaz na prethodnoj stranici.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;16;Potvrđeno
+BIO-2017-I-K2-P65.4;19;19;BIO-43-003;BIO-24;Određuje hranidbenu vezu između označenog organizma i proizvođača.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;16;Potvrđeno
+BIO-2017-I-K2-P66.1;20;20;BIO-41-004;BIO-10;Razlikuje miksotrofa od organizama koji imaju samo jedan način prehrane.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;17;Potvrđeno
+BIO-2017-I-K2-P66.2;20;20;BIO-41-004;BIO-10;Prikazani organizam A razvrstava prema načinu pribavljanja hranjiva.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;17;Potvrđeno
+BIO-2017-I-K2-P66.3;20;20;BIO-41-004;BIO-10;Na slici prepoznaje polunametnika prema kombinaciji prehrambenih obilježja.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;17;Potvrđeno
+BIO-2017-I-K2-P66.4;20;20;BIO-20-001;BIO-14;Transpiraciju polunametnika povezuje s pribavljanjem vode i mineralnih tvari.;565ab809168089ca45988b3d033cd2ec1b783db9b0483808f3028d264e286f12;17;Potvrđeno

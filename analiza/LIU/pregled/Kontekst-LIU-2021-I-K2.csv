@@ -1,0 +1,16 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2021-I-K2-P1;6;6;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;U prizoru Arnolfinijevih određuje sredinu kadra prema okomitoj osi formata.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;1;Potvrđeno
+LIU-2021-I-K2-P2;7;7;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Smjer osvjetljenja izvodi iz položaja prozora i osvijetljenih strana likova i predmeta.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;1;Potvrđeno
+LIU-2021-I-K2-P3;8;8;LIU-12-002;LIU-16;Na okviru zrcala razlikuje minijaturnu scenu Raspeća od niza ostalih prikaza.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;1;Potvrđeno
+LIU-2021-I-K2-P4;9;9;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Prema obrisima prikazanih predmeta izdvaja iz slikarske cjeline područje koje odgovara uvećanom detalju.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;2;Potvrđeno
+LIU-2021-I-K2-P5;10;10;LIU-14-001;LIU-21;Na stražnjemu zidu razlikuje umjetnikov zapis od drugih oslikanih detalja.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;2;Potvrđeno
+LIU-2021-I-K2-P6;4;11;LIU-10-004;LIU-06;Sadržaj tumači povezivanjem položaja para, odjeće, predmeta u prostoriji i odnosa prema promatraču.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;3;Potvrđeno
+LIU-2021-I-K2-P7;4;12;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Rezultate grafičke analize povezuje s vidljivim skraćenjima poda, namještaja i arhitekture.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;3;Potvrđeno
+LIU-2021-I-K2-P8;4;13;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Privid volumena prati na naborima, tijelima i namještaju mijenjanjem tona, boje i sjene.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;3;Potvrđeno
+LIU-2021-I-K2-P9;4;13;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Konveksno zrcalo uključuje u čitanje dubine i prostora izvan izravno prikazanoga dijela sobe.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;4;Potvrđeno
+LIU-2021-I-K2-P10;4;14;LIU-12-002;LIU-16;Čita simboličke funkcije sitnih predmeta i detalja u prikazu para i sobe.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;4;Potvrđeno
+LIU-2021-I-K2-P11;4;15;LIU-10-008;LIU-25;Djelo identificira prema figuralnom paru, interijeru i središnjem zrcalu.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;4;Potvrđeno
+LIU-2021-I-K2-P12;4;15;LIU-14-004;LIU-25;Autorstvo potvrđuje prepoznavanjem slike i oslikanog zapisa na zidu.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;4;Potvrđeno
+LIU-2021-I-K2-P13;4;15;LIU-10-002;LIU-03;Vrstu slike određuje prema uzajamnom odnosu njezina izvedbenog formata i nositelja.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;4;Potvrđeno
+LIU-2021-I-K2-P14;4;15;LIU-10-002;LIU-03;Učinak glatkih prijelaza i sitnih detalja povezuje s materijalom i slikarskim postupkom.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;4;Potvrđeno
+LIU-2021-I-K2-P15;4;16;LIU-10-008;LIU-25;Prikaz datira prema povijesno potvrđenom razdoblju nastanka Van Eyckove slike.;f38501a9c4202f2624b91f5526ba50026ffbb086c0249ae14404abded96e2cee;4;Potvrđeno

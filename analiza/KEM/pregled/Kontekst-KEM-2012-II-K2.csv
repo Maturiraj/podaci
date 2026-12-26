@@ -1,0 +1,54 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2012-II-K2-P1.1;4;4;KEM-13-015;KEM-27;Imenuje nezasićeni ugljikovodik iz strukturne formule.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;1;Potvrđeno
+KEM-2012-II-K2-P1.2;4;4;KEM-13-015;KEM-31;Imenuje ester iz sažete formule.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;1;Potvrđeno
+KEM-2012-II-K2-P1.3;4;4;KEM-13-012;KEM-16;Imenuje anorganski spoj iz zadane formule.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;1;Potvrđeno
+KEM-2012-II-K2-P1.4;4;4;KEM-13-012;KEM-16;Piše formulu anorganskoga spoja iz naziva.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;1;Potvrđeno
+KEM-2012-II-K2-P1.5;4;4;KEM-13-012;KEM-16;Piše formulu anorganskoga spoja iz naziva.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;1;Potvrđeno
+KEM-2012-II-K2-P1.6;4;4;KEM-13-014;KEM-31;Piše formulu karboksilne kiseline iz naziva.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;1;Potvrđeno
+KEM-2012-II-K2-P2.1;5;5;KEM-17-002;KEM-31;Određuje kiselinu od koje nastaje zadani ester.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;2;Potvrđeno
+KEM-2012-II-K2-P2.2;5;5;KEM-13-015;KEM-31;Imenuje karboksilnu kiselinu.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;2;Potvrđeno
+KEM-2012-II-K2-P2.3;5;5;KEM-17-002;KEM-30;Određuje alkohol od kojega nastaje zadani ester.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;2;Potvrđeno
+KEM-2012-II-K2-P2.4;5;5;KEM-13-015;KEM-30;Imenuje alkohol.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;2;Potvrđeno
+KEM-2012-II-K2-P2.5;5;5;KEM-13-015;KEM-31;Imenuje ester iz strukturne formule.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;2;Potvrđeno
+KEM-2012-II-K2-P2.6;5;5;KEM-14-001;KEM-31;Određuje skupinu spojeva kojoj produkt pripada.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;2;Potvrđeno
+KEM-2012-II-K2-P3.1;6;6;KEM-16-009;KEM-22;Određuje jedinku koja se reducira.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;3;Potvrđeno
+KEM-2012-II-K2-P3.2;6;6;KEM-20-005;KEM-25;Objašnjava spontanost reakcije u bateriji.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;3;Potvrđeno
+KEM-2012-II-K2-P3.3;6;6;KEM-20-004;KEM-25;Piše katodnu reakciju baterije.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;3;Potvrđeno
+KEM-2012-II-K2-P3.4;7;7;KEM-16-003;KEM-10;Računom određuje mjerodavni reaktant.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;4;Potvrđeno
+KEM-2012-II-K2-P3.5;7;7;KEM-20-007;KEM-26;Računa trajanje rada baterije iz naboja.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;4;Potvrđeno
+KEM-2012-II-K2-P4.1;8;8;KEM-16-002|KEM-11-006;KEM-07;Računa množinu reaktanta za zadani volumen plina.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;5;Potvrđeno
+KEM-2012-II-K2-P4.2;9;9;KEM-19-004;KEM-44;Računa toplinu za zagrijavanje s promjenom agregacijskoga stanja.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;6;Potvrđeno
+KEM-2012-II-K2-P5.1;10;10;KEM-12-002;KEM-41;Pridružuje fizikalna svojstva spoju prema građi.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;7;Potvrđeno
+KEM-2012-II-K2-P5.2;10;10;KEM-12-002;KEM-41;Pridružuje fizikalna svojstva spoju prema građi.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;7;Potvrđeno
+KEM-2012-II-K2-P5.3;10;10;KEM-12-002;KEM-41;Pridružuje fizikalna svojstva spoju prema građi.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;7;Potvrđeno
+KEM-2012-II-K2-P6.1;10;10;KEM-10-001;KEM-09;Razvrstava tvar prema sastavu.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;7;Potvrđeno
+KEM-2012-II-K2-P6.2;10;10;KEM-10-001;KEM-09;Razvrstava tvar prema sastavu.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;7;Potvrđeno
+KEM-2012-II-K2-P6.3;10;10;KEM-10-001;KEM-09;Razvrstava tvar prema sastavu.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;7;Potvrđeno
+KEM-2012-II-K2-P7.1;11;11;KEM-14-003;KEM-03;Crta Lewisovu formulu organske kiseline.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;8;Potvrđeno
+KEM-2012-II-K2-P7.2;11;11;KEM-13-012;KEM-31;Imenuje soli karboksilne kiseline.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;8;Potvrđeno
+KEM-2012-II-K2-P7.3;11;11;KEM-13-012;KEM-31;Piše formulu soli karboksilne kiseline.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;8;Potvrđeno
+KEM-2012-II-K2-P7.4;11;11;KEM-17-003;KEM-31;Piše jednadžbu dobivanja soli karboksilne kiseline.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;8;Potvrđeno
+KEM-2012-II-K2-P7.5;11;11;KEM-13-015;KEM-31;Imenuje ester kiseline i alkohola.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;8;Potvrđeno
+KEM-2012-II-K2-P7.6;11;11;KEM-13-015;KEM-31;Imenuje najjednostavniju dikarboksilnu kiselinu.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;8;Potvrđeno
+KEM-2012-II-K2-P8.1;12;12;KEM-16-008;KEM-15;Piše jednadžbu nastajanja soli iz dvaju plinova.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;9;Potvrđeno
+KEM-2012-II-K2-P8.2;12;12;KEM-12-002;KEM-08;Zaključuje o brzinama čestica plinova iz mjesta nastajanja prstena.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;9;Potvrđeno
+KEM-2012-II-K2-P8.3;12;12;KEM-12-012;KEM-19;Piše jednadžbu ionizacije kiseline u vodi.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;9;Potvrđeno
+KEM-2012-II-K2-P8.4;12;12;KEM-12-009;KEM-13;Određuje ulogu vode prema Brønstedu i Lowryju.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;9;Potvrđeno
+KEM-2012-II-K2-P8.5;12;12;KEM-18-001;KEM-20;Piše izraz za konstantu ionizacije kiseline.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;9;Potvrđeno
+KEM-2012-II-K2-P9.1;13;13;KEM-12-012;KEM-19;Kandidat odgovora stručno je sporan jer prikazuje potpunu dvostupanjsku ionizaciju slabe kiseline.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;10;Otvoreno
+KEM-2012-II-K2-P9.2;13;13;KEM-14-003;KEM-03;Crta Lewisovu strukturu iona.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;10;Potvrđeno
+KEM-2012-II-K2-P9.3;13;13;KEM-16-008;KEM-15;Piše jednadžbu neutralizacije slabe kiseline lužinom.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;10;Potvrđeno
+KEM-2012-II-K2-P9.4;13;13;KEM-13-012;KEM-16;Imenuje razvijeni plin.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;10;Potvrđeno
+KEM-2012-II-K2-P9.5;13;13;KEM-12-012;KEM-19;Piše jednadžbu hidrolize aniona soli.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;10;Potvrđeno
+KEM-2012-II-K2-P10.1;14;14;KEM-17-003;KEM-30;Piše jednadžbu alkoholnoga vrenja.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;11;Potvrđeno
+KEM-2012-II-K2-P10.2;14;14;KEM-16-007;KEM-12;Predviđa promjenu vapnene vode pod utjecajem plina.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;11;Potvrđeno
+KEM-2012-II-K2-P10.3;14;14;KEM-17-003;KEM-30;Piše jednadžbu potpunoga izgaranja alkohola.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;11;Potvrđeno
+KEM-2012-II-K2-P10.4;14;14;KEM-19-002;KEM-43;Određuje je li izgaranje egzotermno.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;11;Potvrđeno
+KEM-2012-II-K2-P10.5;14;14;KEM-16-007;KEM-15;Predviđa promjenu boje bezvodne soli u dodiru s vodom.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;11;Potvrđeno
+KEM-2012-II-K2-P10.6;14;14;KEM-10-001;KEM-15;Kandidat odgovora imenuje proces umjesto svojstva tvari koja veže vodu pa je stručno sporan.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;11;Otvoreno
+KEM-2012-II-K2-P11.1;15;15;KEM-10-002;KEM-09;Razvrstava primjer u koloidni sustav.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;12;Potvrđeno
+KEM-2012-II-K2-P11.2;15;15;KEM-10-002;KEM-09;Razvrstava primjer u koloidni sustav.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;12;Potvrđeno
+KEM-2012-II-K2-P11.3;15;15;KEM-10-002;KEM-09;Razvrstava primjer u koloidni sustav.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;12;Potvrđeno
+KEM-2012-II-K2-P12.1;15;15;KEM-10-005;KEM-04;Pridružuje prikaz pojmu afiniteta prema elektronu.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;12;Potvrđeno
+KEM-2012-II-K2-P12.2;15;15;KEM-10-005;KEM-04;Pridružuje prikaz pojmu energije ionizacije.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;12;Potvrđeno
+KEM-2012-II-K2-P12.3;15;15;KEM-19-003;KEM-44;Pridružuje prikaz promjeni agregacijskoga stanja.;3585a55bb9aa50ddd19d8eec0c4a6cf439722f5a88be39f2d892aadc5e539658;12;Potvrđeno

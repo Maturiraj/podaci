@@ -1,0 +1,61 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2012-I-1;4;4;LAT-A-10-001;LATA-01;Primjenjuje pravila klasičnoga izgovora na zadanu riječ.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-2;4;4;LAT-A-10-002;LATA-01;Određuje mjesto naglaska u ponuđenim riječima.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-3;4;4;LAT-A-10-004;LATA-01;Određuje padež i broj imenice u rečenici.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-4;4;4;LAT-A-11-001;LATA-08;Određuje rečeničnu službu glagolskog oblika.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-5;5;5;LAT-A-10-006;LATA-02;Bira oblik pridjeva koji se slaže sa subjektom.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-6;6;6;LAT-A-10-006;LATA-02;Upisuje oblik pokazne zamjenice uz imenicu.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;1;Potvrđeno
+LAT-A-2012-I-7;6;6;;;Priređivač je uz ključ zabilježio da je u zadanoj rečenici ispuštena riječ potrebna za smislen odgovor i prekrižio zadatak.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;1;Izuzeto u knjižici
+LAT-A-2012-I-8;7;7;LAT-A-10-005;LATA-02;Broj zadan riječju zapisuje rimskim znamenkama.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;2;Potvrđeno
+LAT-A-2012-I-9;7;7;LAT-A-10-007;LATA-09;Prepoznaje infinitivnu konstrukciju u rečenici.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;2;Potvrđeno
+LAT-A-2012-I-10;7;7;LAT-A-10-009;LATA-14;Određuje vrstu zavisne rečenice s veznikom cum.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;2;Potvrđeno
+LAT-A-2012-I-11;8;8;LAT-A-10-013;LATA-17;Odabire sinonim zadane imenice.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-12;8;8;LAT-A-12-006;LATA-17;Prepoznaje riječ koja nije latinskoga podrijetla.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-13;8;8;LAT-A-10-013;LATA-17;Odabire latinsku riječ prema značenju.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-14;8;8;LAT-A-12-001;LATA-21;Prepoznaje sastav glavne božanske trijade.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-15;9;9;LAT-A-12-008;LATA-17;Povezuje latinski izraz s gladijatorskim igrama.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-16;10;10;LAT-A-12-005;LATA-20;Imenuje zgradu zasjedanja senata.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;3;Potvrđeno
+LAT-A-2012-I-17;10;10;LAT-A-10-012;LATA-17;Navodi rječnički oblik glagola.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;3;Potvrđeno
+LAT-A-2012-I-18;10;10;LAT-A-12-001;LATA-19;Poznaje predaju o broju rimskih kraljeva.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;3;Potvrđeno
+LAT-A-2012-I-19;10;10;LAT-A-12-001;LATA-19;Imenuje cara najvećega opsega države, a u ključu je prvi upis ispravljen.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;3;Potvrđeno
+LAT-A-2012-I-20;11;11;LAT-A-11-006;LATA-19;Smješta ostatke antičkoga grada u današnju državu.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;4;Potvrđeno
+LAT-A-2012-I-21;12;14;LAT-A-11-004;LATA-18;Iz teksta utvrđuje udaljenost grada od tabora.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;5;Potvrđeno
+LAT-A-2012-I-22;14;14;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje što su napadači počeli činiti.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-23;14;14;LAT-A-11-005;LATA-08;Prevodi ablativ vremena.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-24;15;15;LAT-A-11-005;LATA-10;Odabire prijevod ablativa apsolutnoga.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-25;12;15;LAT-A-11-004;LATA-18;Iz teksta utvrđuje što su neprijatelji bacali.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;6;Potvrđeno
+LAT-A-2012-I-26;15;15;LAT-A-11-004;LATA-18;Prepoznaje radnju koja se u opisu opsade nije dogodila.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-27;16;16;LAT-A-11-002;LATA-08;Određuje imenicu uz koju se slaže pridjev.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-28;16;16;LAT-A-11-005;LATA-14;Odabire prijevod vremenske rečenice s veznikom cum.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-29;12;16;LAT-A-11-004;LATA-18;Iz teksta utvrđuje tko je zapovijedao gradom.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;7;Potvrđeno
+LAT-A-2012-I-30;12;16;LAT-A-11-004;LATA-18;Iz teksta zaključuje od koga se traži pomoć.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;8;Potvrđeno
+LAT-A-2012-I-31;17;17;LAT-A-10-005;LATA-03;Tvori superlativ priloga.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;8;Potvrđeno
+LAT-A-2012-I-32;17;17;LAT-A-10-004;LATA-04;Gramatički određuje glagolski oblik.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;8;Potvrđeno
+LAT-A-2012-I-33;17;17;LAT-A-10-005;LATA-01;Mijenja broj imeničke sintagme u ablativu.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;8;Potvrđeno
+LAT-A-2012-I-34;17;17;LAT-A-10-009;LATA-14;Određuje vrstu zavisne rečenice sa zamjenicom.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;8;Potvrđeno
+LAT-A-2012-I-35;18;18;LAT-A-11-010;LATA-22;Prepoznaje autorov navod među početcima poznatih djela.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-36;18;18;LAT-A-11-010;LATA-22;Imenuje autorovo djelo o građanskom ratu.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-37;18;18;LAT-A-11-024;LATA-22;Prepoznaje obilježje autorova stila.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-38;18;18;LAT-A-12-001;LATA-19;Poznaje godinu smrti rimskoga državnika.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-39;18;18;LAT-A-12-001;LATA-19;Imenuje galskoga vođu poraženoga u ratu.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;9;Potvrđeno
+LAT-A-2012-I-40;19;19;LAT-A-12-003;LATA-19;Imenuje glavne prometnice tabora prema uobičajenim školskim nazivima.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;10;Potvrđeno
+LAT-A-2012-I-41;20;22;LAT-A-11-004;LATA-18;Iz prvoga stiha utvrđuje adresate pjesme.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;11;Potvrđeno
+LAT-A-2012-I-42;22;22;LAT-A-11-002;LATA-14;Određuje imenicu na koju se odnosi odnosna zamjenica.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-43;22;22;LAT-A-11-004;LATA-18;Tumači usporedbu kojom se izražava privrženost.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-44;23;23;LAT-A-11-004;LATA-18;Tumači što se u stihovima uspoređuje.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-45;20;23;LAT-A-11-004;LATA-18;Iz teksta utvrđuje tko se nije odvajao od gospodarice.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;12;Potvrđeno
+LAT-A-2012-I-46;23;23;LAT-A-11-002;LATA-18;Određuje na koga se odnosi particip u stihu.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-47;24;24;LAT-A-11-004;LATA-18;Tumači smisao stiha o odlasku u podzemlje.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-48;24;24;LAT-A-11-004;LATA-18;Utvrđuje komu se pjesnik obraća.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-49;20;24;LAT-A-11-004;LATA-18;Iz stiha utvrđuje kakav je bio oteti ljubimac.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;13;Potvrđeno
+LAT-A-2012-I-50;20;25;LAT-A-11-004;LATA-18;Iz stihova utvrđuje uzrok crvenih očiju.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;14;Potvrđeno
+LAT-A-2012-I-51;25;25;LAT-A-10-005;LATA-02;Mijenja broj sintagme s posvojnom zamjenicom.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;14;Potvrđeno
+LAT-A-2012-I-52;25;25;LAT-A-10-003;LATA-03;Određuje vrstu riječi.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;14;Potvrđeno
+LAT-A-2012-I-53;25;25;LAT-A-10-004;LATA-05;Gramatički određuje oblik nepravilnoga glagola.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;14;Potvrđeno
+LAT-A-2012-I-54;25;25;LAT-A-10-005;LATA-02;Tvori nominativ osobne zamjenice.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;14;Potvrđeno
+LAT-A-2012-I-55;26;26;LAT-A-11-009|LAT-A-11-010;LATA-22;Svrstava pjesnika u njegov književni krug.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-56;26;26;LAT-A-11-010;LATA-22;Prepoznaje pridjevak koji se veže uz pjesnika.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-57;26;26;LAT-A-11-009;LATA-22;Svrstava pjesnika u književno razdoblje.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Potvrđeno
+LAT-A-2012-I-58;26;26;LAT-A-11-025;LATA-16;Navedeni stihovi imaju ponavljanje i na početku i na kraju, pa dvije ponuđene figure mogu biti točne, a na listu je prva oznaka ispravljena.;a258c674bdfcbd84dbdac675baa35ea1e230585106ba4e22f569214ea0e6ab16;1;Otvoreno
+LAT-A-2012-I-59;27;27;LAT-A-11-010;LATA-22;Imenuje pjesničko ime voljene žene.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;15;Potvrđeno
+LAT-A-2012-I-60;27;27;LAT-A-12-001;LATA-21;Imenuje pratnju božice ljubavi.;456710d2f138cecab86001f8fa8b819d3c39914bd174771b33535db4fe3b1c6d;15;Potvrđeno

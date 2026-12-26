@@ -1,0 +1,52 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2011-II-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Nijekanje univerzalne pogodbe o doživljenoj i budućoj ljubavi.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikovanje opće pogodbe i egzistencijalnog protuprimjera.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjera mijenja li se modalna ili vremenska tvrdnja pri nijekanju.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P2.1;5;5;LOG-09-004;LOG-06;Provjera niječnog suda o tome tko je vladar.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P2.2;5;5;LOG-09-004;LOG-06;Provjera poretka argumenata relacije privrženosti.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P2.3;5;5;LOG-09-004;LOG-06;Provjera odnosa uzajamnog nijekanja i disjunkcije.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P3.1;6;6;LOG-09-004;LOG-06;Određivanje opsega kvantifikatora i negacije u relaciji privrženosti.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P3.2;6;6;LOG-09-004;LOG-06;Provjera čuva li se isti svjedok za privrženost i izostanak cijenjenja.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P3.3;6;6;LOG-09-004;LOG-06;Provjera smjera uvjeta koji veže vladara i njegov refleksivni odnos.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P4.1;7;7;LOG-12-008;LOG-18;Razlikovanje premise o sličnosti kralježnjaka i konkluzije argumenta.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P4.2;7;7;LOG-12-008;LOG-18;Provjera može li ponuđena poveznica popuniti krnji zaključak.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P4.3;7;7;LOG-12-008;LOG-18;Provjera orijentacije uvjeta o zajedničkom podrijetlu u ulozi nedostajuće premise.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P5.1;8;8;LOG-10-003;LOG-12;Odredivost vrijednosti suda c uz tri naznačena istinita suda.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P5.2;8;8;LOG-10-003;LOG-12;Odredivost vrijednosti suda b uz istinitost c i d.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P5.3;8;8;LOG-10-003;LOG-12;Može li samo c odrediti istinosnu vrijednost a.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P5.4;8;8;LOG-10-003;LOG-12;Može li b odrediti istinosnu vrijednost e.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P6.1;9;9;LOG-12-004;LOG-18;Procjena egzistencijalne tvrdnje prema univerzalnom ograničenju iz premise.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P6.2;9;9;LOG-12-004;LOG-18;Provjera dosega premise o provjeri znanja i poznavanju sadržaja.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P6.3;9;9;LOG-12-004;LOG-18;Razjašnjenje uloge razumijevanja jezičnog izraza u utvrđivanju logičke posljedice.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P7.1;10;10;LOG-11-001;LOG-17;Razlikovanje dokazivanja oblika zaključivanja i dokaza jednokratnog suda.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P7.2;10;10;LOG-11-001;LOG-17;Prepoznavanje izravnog ili neizravnog postupka u ulomku.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P7.3;10;10;LOG-11-001;LOG-17;Provjera deduktivne strukture teksta.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P7.4;10;10;LOG-11-001;LOG-17;Domet općenitosti dokaza pri zamjeni pojmova.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P8.1;11;11;LOG-10-010;LOG-09;Provjera navodi li tekst iscrpne članove svake diobe.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P8.2;11;11;LOG-10-010;LOG-09;Razlikovanje neposredne diobene cjeline i užega člana u Platonovu lancu.;6d1015bb481abd87159cb5049e95ce0098cb30debcc73f04d96676ca9196cddc;1;Potvrđeno
+LOG-2011-II-P9.1;12;12;LOG-10-011;LOG-08;Usporedba opsega A i B iz dviju univerzalnih i dviju egzistencijalnih tvrdnji.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;1;Potvrđeno
+LOG-2011-II-P9.2;12;12;LOG-10-011;LOG-08;Provjera odnosa dvaju komplemenata nakon određivanja početnih opsega.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;1;Potvrđeno
+LOG-2011-II-P10;13;13;LOG-09-007|LOG-10-011;LOG-08;Ocrtavanje podređenosti i ukrštenosti među općim, potvrdnim i posebno-potvrdnim sudovima.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;2;Potvrđeno
+LOG-2011-II-P11.1;14;14;LOG-11-002;LOG-15;Provjera odnosa dvaju univerzalnih sudova o darežljivosti uz suprotnu kvalitetu.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;3;Potvrđeno
+LOG-2011-II-P11.2;14;14;LOG-11-002;LOG-15;Usporedba univerzalnog nijekanja i posebnog suda o darežljivima.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;3;Potvrđeno
+LOG-2011-II-P11.3;14;14;LOG-11-002;LOG-15;Usporedba egzistencijalnog ne-darežljivca i opće tvrdnje o darežljivima.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;3;Potvrđeno
+LOG-2011-II-P12.1;15;15;LOG-10-003;LOG-12;Određivanje A iz izričite premise.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;4;Potvrđeno
+LOG-2011-II-P12.2;15;15;LOG-10-003;LOG-12;Određivanje B preko bikondicionala.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;4;Potvrđeno
+LOG-2011-II-P12.3;15;15;LOG-10-003;LOG-12;Izvedba vrijednosti C iz konzekventa zadanog uvjeta.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;4;Potvrđeno
+LOG-2011-II-P12.4;15;15;LOG-10-003;LOG-12;Izvedba vrijednosti D iz istoga složenog konzekventa.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;4;Potvrđeno
+LOG-2011-II-P13.1;16;16;LOG-11-003;LOG-15;Izbor pravila koje izdvaja sastavnicu iz konjunkcije.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;5;Potvrđeno
+LOG-2011-II-P13.2;16;16;LOG-11-003;LOG-15;Izbor pravila primjene zadane pogodbe uz ranije izveden antecedent.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;5;Potvrđeno
+LOG-2011-II-P13.3;16;16;LOG-11-003;LOG-15;Odabir pravila koje zaključuje pogodbu nakon poddokaza.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;5;Potvrđeno
+LOG-2011-II-P14.1;17;17;LOG-11-003;LOG-15;Prepoznavanje pretpostavke presudne za prijelaz na nadređeni opseg.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;6;Potvrđeno
+LOG-2011-II-P14.2;17;17;LOG-11-003;LOG-15;Prepoznavanje pretpostavke koja daje nespojiv položaj pojedinačnog predmeta.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;6;Potvrđeno
+LOG-2011-II-P14.3;17;17;LOG-10-004;LOG-13;Prosudba zadovoljivosti triju pretpostavki iz protuslovlja.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;6;Potvrđeno
+LOG-2011-II-P15.1;18;18;LOG-09-006;LOG-08;Prikaz C kao dijela A.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;7;Potvrđeno
+LOG-2011-II-P15.2;18;18;LOG-09-006;LOG-08;Smještaj svjedoka u presjek B i C.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;7;Potvrđeno
+LOG-2011-II-P15.3;18;18;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Izvođenje odnosa A i B preko istoga svjedoka.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;7;Potvrđeno
+LOG-2011-II-P16;19;19;LOG-09-004|LOG-10-004;LOG-06|LOG-13;Djelomično. Zadatak vježba nijekanje egzistencijalnoga suda. Predstavljeni iskaz i ogledni odgovor prešutno pretpostavljaju da skup sadržava barem jednu rečenicu.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;8;Potvrđeno
+LOG-2011-II-P17.1;20;20;LOG-10-012;LOG-10;Prepoznavanje statusa i dosega hipoteze koju Darwin iznosi.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;9;Potvrđeno
+LOG-2011-II-P17.2;20;20;LOG-10-012;LOG-10;Razlikovanje objašnjene pojave od pretpostavke kojom je tumači.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;9;Potvrđeno
+LOG-2011-II-P18.1;21;21;LOG-10-010;LOG-09;Izdvajanje pojma koji se definira u objašnjenju o divergenciji.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;10;Potvrđeno
+LOG-2011-II-P18.2;21;21;LOG-10-010;LOG-09;Izdvajanje definicijskog izraza od ostatka argumentacije o raznolikosti.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;10;Potvrđeno
+LOG-2011-II-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Vrednovanje formule s bikondicionalom i formule s uzastopnim nijekanjima i pogodbom.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;11;Potvrđeno
+LOG-2011-II-P20;22;23;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Sastavljanje jedne iskazne formule koja čuva redoslijed i ovisnost premisa i konkluzije iz argumenta o razvoju očiju.;f26646fc02e49ae09c408d8f1c839e7394301fdb9664639573b9bee7e4a4ca0a;11;Potvrđeno

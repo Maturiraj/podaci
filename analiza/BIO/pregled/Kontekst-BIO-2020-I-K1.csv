@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2020-I-K1-P1;4;4;BIO-17-011;BIO-12;Povezuje gubitak elektrolita znojenjem s mišićnim grčevima.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P2;4;4;BIO-17-002;BIO-23;Povezuje zaleđenost ribnjaka s uvjetima izmjene plinova.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P3;4;4;BIO-11-002;BIO-02;Prepoznaje biomolekulu gradivne uloge u biljnoj stanici.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P4;5;5;BIO-20-003;BIO-14;Povezuje čunjiće s vidnom funkcijom.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P5;5;5;BIO-12-004;BIO-11;Povezuje žilu s povratkom oksigenirane krvi u srce.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P6;5;5;BIO-14-001;BIO-01;Reda organizacijske razine prema rastu složenosti.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P7;5;5;BIO-25-005;BIO-19;Prepoznaje promjene sekrecijske faze menstruacijskog ciklusa.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P8;5;5;BIO-27-001;BIO-17;Povezuje ligazu s replikacijom DNA.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P9;6;6;BIO-27-002;BIO-17;Računa broj kodona iz duljine polipeptida.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P10;6;6;BIO-12-002;BIO-18;Računa broj molekula DNA u anafaznim kromosomima.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P11;6;6;BIO-24-005;BIO-19;Prepoznaje spolnu generaciju u životnom ciklusu klobuka.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P12;6;6;BIO-32-003;BIO-22;Povezuje obilježje kljunaša s evolucijskim odnosom prema plodvašima.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P13;7;7;BIO-34-001;BIO-22;Povezuje promijenjenu vegetaciju miocena s evolucijom hominida.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P14;7;7;BIO-32-005;BIO-22;Povezuje oblik kljuna zeba s prilagodbom i prirodnom selekcijom.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P15;7;7;BIO-39-002;BIO-08;Prepoznaje zajedničko obilježje različitih autotrofnih načina prehrane.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P16;8;8;BIO-39-005;BIO-08;Povezuje energiju za sintezu ATP-a s tilakoidnim reakcijama.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P17;8;8;BIO-38-004;BIO-03;Tumači doprinos natrij-kalijeve crpke membranskom potencijalu.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P18;8;8;BIO-11-001;BIO-02;Prepoznaje stanični organel u kojem se razgrađuju čestice hrane amebe.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P19;9;9;BIO-41-006;BIO-06;Iz grafa povezuje aktivnost probavnoga enzima s pH.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P20;9;9;BIO-41-001;BIO-07;Povezuje pojačanu energetsku potrebu prsnog mišića s brojem staničnih organela.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P21;9;9;BIO-43-005;BIO-24;Povezuje mahunarke i njihove simbionte s kruženjem dušika.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P22;10;10;BIO-17-011;BIO-12;Povezuje unos vode, koncentraciju krvi i hormonsku regulaciju.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P23;10;10;BIO-16-005;BIO-10;Povezuje prehrambenu naviku s mogućim nedostatkom vitamina.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P24;10;10;BIO-18-005;BIO-13;Djelomično. Prepoznaje nekompatibilnost pri transfuziji prema krvnim grupama.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P25;10;10;BIO-18-005;BIO-13;Tumači posljedicu autoimunoga napada na štitnjaču.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P26;11;11;BIO-38-004;BIO-03;Iz mikroskopskog prikaza prepoznaje okolišni čimbenik koji mijenja stanje biljne stanice.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P27;11;11;BIO-16-005;BIO-10;Povezuje anemiju s mogućim prehrambenim nedostatkom.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P28;11;11;BIO-18-005;BIO-13;Povezuje cijepljenje i oblik stečene imunosti.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P29;12;12;BIO-48-003;BIO-27;Iz podataka pokusa zaključuje o učinku obojenosti krzna na preživljavanje.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P30;12;12;BIO-34-002;BIO-23;Razlikuje učinke odnosa predatora i plijena na populacije.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P31;13;13;BIO-36-001;BIO-25;Tumači svojstvo invazivnog pajasena u kontinentalnom području.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P32;13;13;BIO-51-002;BIO-25;Povezuje ljudsku aktivnost s pojačanim UV-zračenjem pri tlu.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P33;13;13;BIO-23-005;BIO-25;Povezuje isušivanje nizinskih staništa s ugroženošću stabala.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P34;13;13;BIO-22-003;BIO-25;Povezuje sedrene barijere s odgovarajućim zaštićenim područjem.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P35;13;13;BIO-12-005;BIO-09;Povezuje obilježja lijeske s načinom oprašivanja.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P36;14;14;BIO-12-006;BIO-11;Uspoređuje sisavce i gmazove prema prilagodbi važnoj za termoregulaciju.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P37;14;14;BIO-12-005;BIO-09;Povezuje raspored i otvorenost puči kaktusa sa sušom.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P38;14;14;BIO-12-005;BIO-16;Povezuje različite sposobnosti plivanja dupina s prostorom njihova staništa.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P39;15;15;BIO-12-004;BIO-10;Razlikuje sheme probavila prema građi i funkciji.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno
+BIO-2020-I-K1-P40;15;15;BIO-45-004;BIO-26;Povezuje Darwinov i Wallaceov rad sa znanstvenim doprinosom evolucijskoj teoriji.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;1;Potvrđeno

@@ -1,0 +1,89 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+GRK-2015-I-1;4;6;GRK-09-004;GRK-15;Iz pjesničkoga ulomka utvrđuje kada gost hvali opisanu ženu.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-2;4;6;GRK-09-004;GRK-15;Izdvaja po čemu je opisana žena bez premca.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-3;4;6;GRK-09-004;GRK-15;Razumije poredbu kojom se opisuje ponašanje lika.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-4;4;7;GRK-09-004;GRK-15;Utvrđuje kada je more mirno prema ulomku.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-5;4;7;GRK-09-005;GRK-15;Razumije poredbu promjenjivosti lika i mora.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-6;8;8;GRK-09-002;GRK-11;Određuje vrstu zavisne rečenice.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-7;8;8;GRK-09-001;GRK-12;Određuje vrstu participa u rečenici.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-8;8;8;GRK-09-001;GRK-09;Određuje vrstu genitiva uz komparativ.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-9;9;9;GRK-09-002;GRK-10;Određuje vrstu veznika.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-10;10;10;GRK-10-010;GRK-05;Morfološki opisuje stegnuti prezent.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-11;10;10;GRK-10-010;GRK-05;Morfološki opisuje futurski oblik.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-12;10;10;GRK-10-010;GRK-08;Morfološki opisuje aorisni infinitiv.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-13;11;11;GRK-10-010;GRK-08;Morfološki opisuje mediopasivni particip.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-14;12;14;GRK-09-001;GRK-10;Određuje rečeničnu službu zamjenice uz particip.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-15;12;14;GRK-09-001;GRK-10;Određuje rečeničnu službu glagola.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-16;12;14;GRK-09-001;GRK-10;Određuje rečeničnu službu imena uz particip.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-17;12;15;GRK-09-001;GRK-10;Određuje rečeničnu službu prijedložnoga izraza.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-18;12;16;GRK-09-006;GRK-15;Bira točan prijevod rečenice s participom i infinitivom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-19;12;16;GRK-09-006;GRK-15;Bira točan prijevod rečenice s participima u genitivu.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-20;12;16;GRK-09-006;GRK-15;Bira točan prijevod kratkoga odgovora s nominativima.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-21;17;17;GRK-10-003;GRK-19;Imenuje prozodijsku pojavu kojom se uklanja hijat.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-22;17;17;GRK-10-004;GRK-18;Bira metričku shemu jampskoga stiha.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-23;18;18;GRK-10-011;GRK-08;Upisuje traženi mediopasivni infinitiv.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-24;18;18;GRK-10-011;GRK-05;Upisuje traženi oblik imperfekta pomoćnoga glagola.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-25;18;18;GRK-10-011;GRK-05;Upisuje traženi oblik imperfekta.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-26;19;19;GRK-10-011;GRK-05;Upisuje traženi oblik aorista.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-27;20;20;GRK-09-006;GRK-12;Bira točan prijevod rečenice s obzirom na glagolsko vrijeme.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-28;20;20;GRK-09-006;GRK-11;Bira točan prijevod irealne pogodbene rečenice.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-29;20;20;GRK-09-006;GRK-12;Bira točan prijevod rečenice s participom uz glagol činjenja se.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-30;21;21;GRK-09-006;GRK-12;Bira točan prijevod rečenice s futurom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-31;22;22;GRK-10-011;GRK-04;Mijenja broj zamjenice u akuzativu.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-32;22;22;GRK-10-011;GRK-02;Mijenja broj imenice treće deklinacije u genitivu.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-33;22;22;GRK-10-011;GRK-04;Mijenja broj upitne zamjenice.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;1;Potvrđeno
+GRK-2015-I-34;23;23;GRK-10-011;GRK-02;Mijenja broj imenice treće deklinacije.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-35;23;23;GRK-10-011;GRK-02;Mijenja broj imenice srednjega roda s članom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-36;23;23;GRK-10-011;GRK-02;Mijenja broj imenice prve deklinacije u akuzativu.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-37;24;24;GRK-09-001;GRK-10;Spaja imenicu s oblikom neodređene zamjenice.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-38;24;24;GRK-09-001;GRK-10;Spaja imenicu srednjega roda s oblikom neodređene zamjenice.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-39;24;24;GRK-09-001;GRK-10;Spaja imenicu u dativu množine sa zamjenicom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-40;24;24;GRK-09-001;GRK-10;Spaja imenicu u genitivu sa zamjenicom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-41;24;24;GRK-09-001;GRK-10;Spaja imenicu u dativu jednine sa zamjenicom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-42;25;25;GRK-10-011;GRK-12;Dopunjuje genitiv apsolutni odgovarajućim participom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-43;25;25;GRK-10-011;GRK-05;Bira finitni oblik glagola uz subjekt.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-44;25;25;GRK-10-011;GRK-08;Bira infinitiv u konstrukciji akuzativa s infinitivom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-45;26;26;GRK-10-011;GRK-05;Bira oblik pomoćnoga glagola prema licu subjekta.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-46;26;26;GRK-10-011;GRK-05;Bira glagolski oblik koji se slaže s upitnom zamjenicom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-47;27;27;GRK-10-011;GRK-03;Bira oblik superlativa uz imenicu srednjega roda.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-48;27;27;GRK-10-011;GRK-03;Bira vokativ pridjeva uz imenicu.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-49;27;27;GRK-10-011;GRK-03;Bira oblik pridjeva u genitivu.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-50;28;28;GRK-10-011;GRK-03;Bira oblik pridjeva uz imenicu u akuzativu.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-51;28;28;GRK-10-011;GRK-03;Bira oblik pridjevske riječi uz imenicu u dativu množine.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-52;29;29;GRK-10-009;GRK-05;Prepoznaje zadani oblik aorista.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-53;29;29;GRK-10-009;GRK-06;Prepoznaje zadani mediopasivni oblik perfekta.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-54;29;29;GRK-10-009;GRK-08;Prepoznaje zadani aorisni infinitiv.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-55;30;30;GRK-10-009;GRK-08;Prepoznaje zadani pasivni particip aorista.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-56;30;30;GRK-10-009;GRK-05;Prepoznaje zadani oblik futura.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-57;31;31;GRK-10-013;GRK-13;Povezuje riječ s njezinom istoznačnicom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-58;31;31;GRK-10-013;GRK-13;Povezuje riječ s njezinom istoznačnicom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-59;31;31;GRK-10-013;GRK-13;Povezuje riječ s njezinom istoznačnicom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-60;31;31;GRK-10-013;GRK-13;Povezuje riječ s njezinom istoznačnicom.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-61;32;32;GRK-10-012;GRK-13;Navodi rječnički oblik imenice iz rečenice.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-62;32;32;GRK-10-012;GRK-13;Navodi rječnički oblik imenice iz kosoga padeža.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-63;32;32;GRK-10-012;GRK-13;Navodi rječnički oblik glagola iz participa.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-64;33;33;GRK-10-012;GRK-13;Navodi rječnički oblik glagola iz aorisnoga participa.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-65;34;34;GRK-10-014;GRK-14;Bira naziv straha prema grčkim sastavnicama.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-66;34;34;GRK-10-014;GRK-14;Bira naziv znanosti o opisu stijena (bliska je i jedna druga ponuđena riječ).;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-67;34;34;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za osjetljivost na vremenske promjene.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-68;35;35;GRK-11-008;GRK-16;Povezuje majku s kćeri iz grčkoga mita.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-69;35;35;GRK-11-008;GRK-16;Povezuje majku s kćeri iz grčkoga mita.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-70;35;35;GRK-11-008;GRK-16;Povezuje majku s kćeri iz tebanskoga ciklusa.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-71;35;35;GRK-11-008;GRK-16;Povezuje božansku majku s kćeri.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-72;35;35;GRK-11-008;GRK-16;Povezuje božansku majku s kćeri.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-73;36;36;GRK-11-007;GRK-16;Imenuje izraz za slabu točku prema obilježju mitskoga junaka.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-74;36;36;GRK-11-012;GRK-17;Imenuje mjesto održavanja misterijskih svetkovina.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;2;Potvrđeno
+GRK-2015-I-75;36;36;GRK-11-012;GRK-17;Određuje gdje je bilo svetište boga liječništva.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-76;37;37;GRK-12-001;GRK-17;Utvrđuje što je povijesnoj osobi bio imenovani lik.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-77;37;37;GRK-11-013;GRK-17;Smješta arheološko nalazište u današnju državu.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-78;38;38;GRK-11-004;GRK-18;Navodi predmet koji božanski kovač izrađuje za junaka epa.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-79;38;38;GRK-12-001;GRK-17;Navodi kraljevstvo poznatoga vladara.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-80;38;38;GRK-11-002;GRK-20;Imenuje povjesničara prema shvaćanju pokretača povijesti.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-81;39;39;GRK-11-012;GRK-17;Određuje zemljopisni položaj pokrajine.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-82;39;39;GRK-11-002;GRK-18;Imenuje predstavnicu monodijske lirike.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-83;39;39;GRK-11-006;GRK-16;Dopunjuje priču o junaku i kretskoj kraljevni.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-84;40;40;GRK-11-002;GRK-18;Imenuje autora poučnoga epa.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-85;40;40;GRK-11-001;GRK-19;Prepoznaje književnu vrstu prema učinku koji joj pripisuje teorija.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-86;40;40;GRK-12-002;GRK-17;Imenuje središte helenističke civilizacije.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-87;41;41;GRK-11-015;GRK-17;Određuje boga u čiju su se čast održavale sportske igre.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno
+GRK-2015-I-88;41;41;GRK-12-004;GRK-17;Imenuje državne robove u grčkome polisu.;e0af8b97f7370837a2f90df03a1b36e5cc9d256ada9dc808bd0abc2922221f50;3;Potvrđeno

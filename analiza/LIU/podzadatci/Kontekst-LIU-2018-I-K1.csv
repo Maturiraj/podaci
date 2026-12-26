@@ -1,0 +1,25 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2018-I-K1-P17.1;20;20;LIU-11-002;LIU-10;Prepoznaje prvi označeni element središnjeg dijela pročelja prema njegovu geometrijskom obliku.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P17.2;20;20;LIU-11-002;LIU-10;Prepoznaje drugi označeni element uz vertikalnu raščlambu pročelja.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P17.3;20;20;LIU-11-002;LIU-10;Prepoznaje treći element prema nizu otvora između središnjeg polja i portala.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P17.4;20;20;LIU-11-002;LIU-10;Prepoznaje četvrti element prema prostoru nad ulaznim otvorom.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P18.1;21;21;LIU-11-008;LIU-13;Povezuje prvo označeno mjesto na planu sklopa s namjenom odabrane građevine.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P18.2;21;21;LIU-11-008;LIU-13;Povezuje drugo označeno mjesto na uzvisini s namjenom izdvojene građevine.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P18.3;21;21;LIU-11-008;LIU-13;Povezuje treće označeno mjesto uz bočni dio padine s namjenom prostora.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P18.4;21;21;LIU-11-008;LIU-13;Povezuje četvrto označeno mjesto na izduženom dijelu plana s njegovom namjenom.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P19.1;22;22;LIU-10-003;LIU-08;Određuje pravac prve slike prema lomljenju oblika i prostorne strukture.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P19.2;22;22;LIU-10-003;LIU-08;Određuje pravac druge slike prema geometriji i preklapanju krugova u boji.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P19.3;22;22;LIU-10-003;LIU-08;Određuje pravac portreta prema intenzivnim kontrastima i neslikarskom koloritu lica.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P19.4;22;22;LIU-10-003;LIU-08;Određuje pravac prikaza prema postupku nastanka mrlja i otiska.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P20.1;23;23;LIU-11-007;LIU-25;Identificira građevinu prema prvom centralnom kružnom tlocrtu i prstenu stupova.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P20.2;23;23;LIU-11-007;LIU-25;Identificira građevinu prema izduženom križnom tlocrtu i raščlambi brodova.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P20.3;23;23;LIU-11-007;LIU-25;Identificira građevinu prema ritmičnom nizanju zaobljenih prostornih dijelova trećeg plana.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P20.4;23;23;LIU-11-007;LIU-25;Identificira građevinu prema valovito oblikovanom obuhvatu njezina središnjeg prostora.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P21.1;24;24;LIU-10-006;LIU-05;Povezuje fotografiju nagomilanih predmeta s postupkom izlaganja i gledanja rada.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P21.2;24;24;LIU-10-006;LIU-05;Povezuje rad u zamračenu prostoru s odnosom videa i režiranog prizora.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P21.3;24;24;LIU-10-006;LIU-05;Povezuje izvedbu na ulici s odgovarajućim opisom umjetničke akcije.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P21.4;24;24;LIU-10-006;LIU-05;Povezuje niz prikaza tijela s ulogom dokumentiranja i traga tijekom izvođenja.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P22.1;25;25;LIU-10-001;LIU-05;Povezuje različito usmjerenu masu s opisom njezina odnosa prema okolnom prostoru.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P22.2;25;25;LIU-10-001;LIU-05;Povezuje zatvorenu masu s odgovarajućim odnosom prema okolnom prostoru.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P22.3;25;25;LIU-10-001;LIU-05;Povezuje plošno istanjenu masu s odnosom njezinih triju dimenzija.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno
+LIU-2018-I-K1-P22.4;25;25;LIU-10-001;LIU-05;Povezuje linijski istanjenu masu s odnosom njezinih triju dimenzija.;70239afd066d96c8495c59f7bd44b93aaff1bb332b47ba6d6560326e0d81e243;1;Potvrđeno

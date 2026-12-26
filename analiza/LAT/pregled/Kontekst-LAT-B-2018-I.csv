@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2018-I-1;4;4;LAT-B-33-002;LATB-01;Određuje koja riječ ima naglasak na predzadnjem slogu.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-2;4;4;LAT-B-33-006;LATB-03;Dopunjava rečenicu pridjevom usklađenim s imenicom.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-3;4;4;LAT-B-33-003;LATB-04;Pretvara rimski broj u arapski.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-4;4;4;LAT-B-33-003;LATB-06;Prepoznaje vrijeme i lice glagolskoga oblika.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-5;5;5;LAT-B-34-001;LATB-09;Određuje službu zamjenice u rečenici.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-6;5;5;LAT-B-34-005;LATB-13;Odabire prijevod rečenice s genitivom dijela.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-7;5;5;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-8;5;5;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi odnosna zamjenica.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-9;5;5;LAT-B-34-004;LATB-13;Zaključuje o poruci stiha upućenoga ocu.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-10;6;6;LAT-B-34-005;LATB-05;Prevodi imperativ s objektom.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-11;6;6;LAT-B-33-003;LATB-02;Određuje genitivni nastavak i rod imenice.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-12;6;6;LAT-B-33-009;LATB-01;Prepoznaje značenje pridjeva.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-13;6;6;LAT-B-33-009;LATB-01;Prepoznaje sinonim glagola.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-14;6;6;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam sa značenjem latinske riječi.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-15;7;7;LAT-B-33-010;LATB-14;Prepoznaje riječ latinskoga korijena među posuđenicama.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-16;7;7;LAT-B-35-001;LATB-15;Smješta politički savez trojice u stoljeće.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-17;7;7;LAT-B-35-003;LATB-16;Imenuje očinsku vlast u obitelji.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-18;7;7;LAT-B-35-003;LATB-16;Imenuje stambene zgrade siromašnih.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-19;7;7;LAT-B-35-001;LATB-15;Imenuje junaka obrane grada.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-20;8;8;LAT-B-35-008;LATB-14;Razrješava kraticu osobnoga imena.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-21;10;12;LAT-B-34-005;LATB-06;Prevodi perfektni glagolski oblik sa subjektom.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-22;10;12;LAT-B-34-004;LATB-13;Zaključuje smisao podatka o broju građana.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-23;10;12;LAT-B-34-002;LATB-08;Određuje na koju se riječ odnosi particip.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-24;10;13;LAT-B-34-005;LATB-11;Odabire prijevod namjerne rečenice.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-25;10;13;LAT-B-34-005;LATB-13;Prevodi dio rečenice s objektom u dativu.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-26;10;13;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-27;10;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice kakav je bio kralj.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-28;10;14;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-29;10;15;LAT-B-34-002;LATB-04;Određuje na koga se odnosi zamjenica.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-30;10;15;LAT-B-34-005;LATB-13;Prevodi ablativ uzroka.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-31;10;15;LAT-B-34-004;LATB-13;Zaključuje o posljedici bolesti.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-32;10;16;LAT-B-34-005;LATB-13;Odabire prijevod niječnoga dijela rečenice.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-33;10;16;LAT-B-34-004;LATB-13;Procjenjuje koja tvrdnja ne proizlazi iz rečenice.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-34;10;16;LAT-B-34-004;LATB-13;Utvrđuje što je obilježilo vladavinu.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-35;10;16;LAT-B-34-004;LATB-13;Izdvaja iz rečenice trajanje vladavine.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-36;10;17;LAT-B-33-004;LATB-02;Gramatički određuje oblik imenice.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-37;10;17;LAT-B-33-005;LATB-07;Preoblikuje konjunktiv imperfekta u futur pasivni.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-38;10;17;LAT-B-33-005;LATB-04;Preoblikuje pokaznu zamjenicu u množinu.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;1;Potvrđeno
+LAT-B-2018-I-39;10;17;LAT-B-33-005;LATB-03;Preoblikuje komparativ u superlativ.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-40;10;18;LAT-B-33-005;LATB-02;Svodi oblik množine na genitiv jednine.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-41;10;18;LAT-B-33-003;LATB-05;Prepoznaje vrstu riječi.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-42;10;18;LAT-B-33-005;LATB-06;Preoblikuje perfekt u prezent.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-43;10;18;LAT-B-33-007;LATB-12;Izdvaja dijelove konstrukcije akuzativa s infinitivom.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-44;18;18;LAT-B-33-008;LATB-01;Navodi rječnički oblik glagola.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-45;19;19;LAT-B-33-008;LATB-01;Navodi rječnički oblik imenice.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-46;19;19;LAT-B-33-008;LATB-01;Navodi osnovni glagol složenice.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-47;19;19;LAT-B-33-008;LATB-01;Navodi sinonim imenice.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-48;19;19;LAT-B-33-010;LATB-14;Povezuje suvremeni glagol s latinskim izvornikom.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-49;19;19;LAT-B-33-008;LATB-01;Navodi imenicu od koje je izveden pridjev.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-50;20;20;LAT-B-35-002;LATB-15;Imenuje naslov vladara prije republike.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-51;20;20;LAT-B-35-001;LATB-15;Navodi broj rimskih brežuljaka.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-52;20;20;LAT-B-35-005;LATB-15;Imenuje pokrajinu u kojoj je grad osnovan.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-53;20;20;LAT-B-35-001;LATB-16;Navodi grad podrijetla osnivača.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-54;20;20;LAT-B-35-001;LATB-16;Imenuje narod iz legende o otmici žena.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno
+LAT-B-2018-I-55;21;21;LAT-B-35-001;LATB-15;Imenuje nasljednika kralja.;a5fbc4b01b48dd3389ebfbe1826b461cd8f2b0698f4929724ff9cf16f8222055;2;Potvrđeno

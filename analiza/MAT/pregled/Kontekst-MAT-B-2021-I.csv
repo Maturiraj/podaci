@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2021-I-1;4;4;MAT-B-09-001;MAT-B P01;Razlomak se uspoređuje s ponuđenim vrijednostima.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-2;4;4;MAT-B-10-015;MAT-B P16;Sredina se dobiva dijeljenjem zbroja podataka njihovim brojem.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-3;4;4;MAT-B-09-007;MAT-B P02;Jedinična cijena iz poznate količine određuje cijenu manje količine.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-4;5;5;MAT-B-09-005;MAT-B P04;Zadana linearna jednakost preuređuje se radi izdvajanja tražene varijable.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-5;5;5;MAT-B-10-010;MAT-B P11;Duljina spojnice točaka dobiva se kao modul vektora njihovih koordinatnih razlika.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-6;5;5;MAT-B-09-007;MAT-B P02;Linearna se jednadžba rješava prije uvećavanja njezina rješenja.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-7;6;6;MAT-B-09-010;MAT-B P06;Nakon preuređivanja kvadratne jednadžbe traži se zbroj korijena.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-8;6;6;MAT-B-09-007|MAT-B-09-002;MAT-B P02|MAT-B P03;Pretvorba gustoće kombinira grame i kubne centimetre prema odgovarajućim faktorima.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-9;6;6;MAT-B-09-007;MAT-B P02;Omjerni dijelovi dvaju kutova primjenjuju se na razliku između punoga zbroja kutova trokuta i poznatoga kuta.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-10;6;6;MAT-B-10-012;MAT-B P12;Djelomično. Poznata kateta i hipotenuza daju drugu katetu Pitagorinim poučkom, bez trigonometrijskih omjera.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-11;7;7;MAT-B-09-005;MAT-B P04;Razlika i dijeljenje algebarskih razlomaka preuređuju se radi očitavanja skraćenoga brojnika.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-12;7;7;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Iz očitanih učestalosti računa se omjer brojeva izostanaka.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-13;8;8;MAT-B-10-003;MAT-B P09;Sa zadanoga grafa parabole utvrđuje se koja tvrdnja o funkciji vrijedi.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-14;8;8;MAT-B-10-003;MAT-B P09;Položaj tjemena određuje okomitu os simetrije parabole.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-15;9;9;MAT-B-10-012;MAT-B P12;Djelomično. Površina jednakostraničnih trokuta određuje njihovu stranicu, a raspored na skici duljinu ograde.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-16;9;9;MAT-B-09-007;MAT-B P02;Odnosi triju ušteđevina zapisuju se kao linearne jednadžbe i zbrajaju.;228375763ace15b343d1d7d27947950dc3b8b6f1e3a09aed32a2d2f9ac553f69;1;Potvrđeno
+MAT-B-2021-I-17;10;10;MAT-B-09-001|MAT-B-09-003;MAT-B P01|MAT-B P03;Računa se zadani brojevni izraz uz ispravan redoslijed operacija.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-18;10;10;MAT-B-09-007;MAT-B P02;Zadani postotak prevodi se u faktor i primjenjuje na osnovicu.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-19;10;10;MAT-B-09-006;MAT-B P01;Odvojeno se evidentiraju prirodni brojevi u rasponu i zapis realnoga intervala.;;;Skupina
+MAT-B-2021-I-19.1;10;10;MAT-B-09-006;MAT-B P01;U zadanom otvorenom intervalu izdvajaju se prirodni brojevi.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-19.2;10;10;MAT-B-09-006;MAT-B P01;Riječima opisan skup prevodi se u interval s uključenim rubom.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-20;11;11;MAT-B-09-001|MAT-B-09-002|MAT-B-09-005;MAT-B P01|MAT-B P03|MAT-B P04;Zasebno se računaju brojevni i algebarski izraz.;;;Skupina
+MAT-B-2021-I-20.1;11;11;MAT-B-09-001|MAT-B-09-002;MAT-B P01|MAT-B P03;Zadane se racionalne vrijednosti uvrštavaju u brojevni izraz s potencijom.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-20.2;11;11;MAT-B-09-005;MAT-B P04;Otvaraju se zagrade, računaju umnošci i reduciraju slični članovi.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-21;11;11;MAT-B-09-001|MAT-B-09-008;MAT-B P01|MAT-B P05;Odvojeno se uklanja apsolutna vrijednost i provjerava uvjet na ostatak pri dijeljenju.;;;Skupina
+MAT-B-2021-I-21.1;11;11;MAT-B-09-001|MAT-B-09-008;MAT-B P01|MAT-B P05;Predznak linearnog izraza na zadanoj domeni određuje uklanjanje apsolutne vrijednosti.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-21.2;11;11;MAT-B-09-001;MAT-B P01;Traži se primjer troznamenkastog broja u zadanom razredu ostataka.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-22;12;12;MAT-B-10-008;MAT-B P13;Kružnica se promatra kroz kut tangente i duljinu luka.;;;Skupina
+MAT-B-2021-I-22.1;12;12;MAT-B-10-008;MAT-B P13;Tangenta i polumjer kroz diralište tvore karakterističan kut.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-22.2;12;12;MAT-B-10-008;MAT-B P13;Omjer središnjeg i punog kuta primjenjuje se na opseg kružnice.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-23;12;12;MAT-B-10-014;MAT-B P14;Odvojeno se računaju dimenzija kugle i površina mrežnog lika.;;;Skupina
+MAT-B-2021-I-23.1;12;12;MAT-B-10-014;MAT-B P14;Iz formule za volumen kugle izvodi se polumjer.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-23.2;12;12;;;Površina mrežnog lika dobiva se rastavom na ravninske likove. U katalogu nema pripadnog ishoda za taj postupak.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Povijesna iznimka
+MAT-B-2021-I-24;13;13;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Zasebno se određuje jednadžba paralelnoga pravca i crta linearni graf.;;;Skupina
+MAT-B-2021-I-24.1;13;13;MAT-B-10-011;MAT-B P08;Paralelni pravac zadržava nagib, a zadana točka određuje odsječak.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-24.2;13;13;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Iz pravila linearne funkcije određuju se točke za crtanje pravca. Ključ je grafički.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-25;14;14;MAT-B-10-004|MAT-B-10-001|MAT-B-10-002;MAT-B P08|MAT-B P09|MAT-B P10;Provjerava se poredak vrijednosti padajuće funkcije i postavlja model cijene usluge.;;;Skupina
+MAT-B-2021-I-25.1;14;14;MAT-B-10-004|MAT-B-10-001;MAT-B P08|MAT-B P09|MAT-B P10;Padajuća funkcija obrće redoslijed vrijednosti prema redoslijedu argumenata.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-25.2;14;14;MAT-B-10-002;MAT-B P08;Fiksni izlazak i promjenjiv trošak po satu oblikuju linearni model cijene usluge.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-26;14;14;MAT-B-09-011;MAT-B P10;Isti model poribljavanja služi za početno stanje i vrijeme do cilja.;;;Skupina
+MAT-B-2021-I-26.1;14;14;MAT-B-09-011;MAT-B P10;Djelomično. Zadanom se eksponencijalnom modelu izračunava početna vrijednost, bez rješavanja jednadžbe.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-26.2;14;14;MAT-B-09-011;MAT-B P10;Eksponencijalni model poribljavanja izjednačava se s ciljnim brojem radi određivanja vremena.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-27;15;15;MAT-B-09-008|MAT-B-09-007|MAT-B-09-011|MAT-B-09-002;MAT-B P05|MAT-B P02|MAT-B P10|MAT-B P03;Zasebno se rješavaju nejednadžba, linearni sustav i eksponencijalna jednadžba.;;;Skupina
+MAT-B-2021-I-27.1;15;15;MAT-B-09-008;MAT-B P05;Nejednadžba se sređuje skupljanjem linearnih članova uz promjenu znaka pri dijeljenju negativnim brojem.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-27.2;15;15;MAT-B-09-007;MAT-B P02;Iz linearnoga sustava eliminira se druga varijabla radi tražene vrijednosti.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-27.3;15;15;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Eksponencijalna jednadžba rješava se izjednačavanjem eksponenata, bez modeliranja.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-28;16;16;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Zasebno se pretvara vrijeme, određuje postotni sastav slitine i modelira broj putnika.;;;Skupina
+MAT-B-2021-I-28.1;16;16;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Dani i minute pretvaraju se u sate prije zbrajanja.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-28.2;16;16;MAT-B-09-007;MAT-B P02;Iz mase bakra i njegova udjela računa se ukupna masa pa masa srebra.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno
+MAT-B-2021-I-28.3;16;16;MAT-B-09-007;MAT-B P02;Uzastopne promjene broja putnika daju linearnu jednadžbu.;d5ad91db5602738ed446a8af08c39d2791f2432783737ce133677e4cede78762;1;Potvrđeno

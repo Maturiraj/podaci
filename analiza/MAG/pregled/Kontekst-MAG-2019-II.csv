@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2019-II-1;4;6;MAG-17-001;MAG-14;Objašnjava značenje riječi iz ulomka.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-2;4;6;MAG-14-004;MAG-06;Tumači povijesnu važnost pisma za suvremene čitatelje.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-3;4;6;MAG-18-007;MAG-02;Prepoznaje stilsku figuru među izrazima.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-4;6;6;MAG-14-008;MAG-08;Određuje glavnu temu romana u stihu.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-5;6;6;MAG-18-006;MAG-01;Određuje žanr djela.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-6;4;7;MAG-17-001;MAG-11;Određuje vrstu složenica iz ulomka.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-7;4;7;MAG-17-001;MAG-11;Određuje istoznačni oblik priložne riječi.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-8;8;11;MAG-D11-016;MAG-08;Objašnjava tko je mitološki lik spomenut u ulomku.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-9;8;11;MAG-14-001;MAG-04;Pronalazi optužbe jednog lika protiv drugoga.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-10;8;11;MAG-14-005;MAG-04;Određuje postupak kojim lik vrijeđa suprugu.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-11;11;11;MAG-14-008;MAG-08;Imenuje glavnog protivnika naslovnog junaka.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-12;11;11;MAG-14-008;MAG-08;Karakterizira brak glavnih likova.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-13;12;12;MAG-14-001;MAG-08;Smješta radnju drame u stoljeće.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-14;8;12;MAG-15-013;MAG-12;Prepoznaje oblik koji izražava sadašnje vrijeme.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-15;8;12;MAG-15-013;MAG-12;Određuje vrstu riječi arhaične čestice, pri čemu ponuđene kategorije nisu posve precizne.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-16;12;12;MAG-15-012;MAG-10;Prepoznaje suglasničku promjenu u zadanim riječima.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-17;13;14;MAG-14-008;MAG-07;Zaključuje zašto lik teško podnosi drugu osobu.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-18;13;14;MAG-14-001;MAG-07;Zaključuje u kakvu je odnosu jedan lik s glavnim.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-19;13;14;MAG-17-001;MAG-14;Pronalazi riječ prenesenog značenja u ulomku.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-20;13;14;MAG-16-004;MAG-14;Tumači značenje ustaljenog izraza.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-21;14;14;MAG-14-001;MAG-07;Navodi kada počinje radnja romana.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-22;15;15;MAG-14-001;MAG-07;Prisjeća se nastavka radnje.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-23;15;15;MAG-14-005;MAG-07;Izdvaja tvrdnju koja ne pripada poruci romana.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-24;15;15;MAG-14-008;MAG-07;Određuje glavnu temu romana.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-25;15;15;MAG-20-003;MAG-07;Navodi državu u kojoj se nalazi autorov rodni grad.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-26;15;15;MAG-14-008;MAG-07;Imenuje lik kroz koji autor iznosi svoje stavove.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-27;16;16;MAG-14-008;MAG-07;Zaključuje o autorovu političkom stavu iz okvirnih poglavlja.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-28;16;16;MAG-14-001;MAG-07;Imenuje povijesnu osobu iz uvodnog poglavlja.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-29;13;16;MAG-17-001;MAG-14;Određuje istoznačnicu zadane riječi.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-30;13;16;MAG-17-001;MAG-13;Određuje vrstu zavisne surečenice.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-31;17;18;MAG-14-005;MAG-05;Određuje godišnje doba čiji motivi prevladavaju.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-32;17;18;MAG-14-003;MAG-05;Određuje komu se lirski subjekt obraća na kraju.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-33;17;18;MAG-14-004;MAG-05;Zaključuje o kojem je oružju riječ u stihu.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-34;17;18;MAG-14-008;MAG-05;Određuje osnovnu misao pjesme.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-35;17;18;MAG-17-001;MAG-14;Izdvaja značenje koje arhaična riječ nema.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-36;17;19;MAG-18-007;MAG-02;Određuje vrstu stalnog ukrasnog izraza.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-37;17;19;MAG-18-008;MAG-02;Određuje vrstu rime.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-38;17;19;MAG-18-009;MAG-02;Određuje metričku strukturu stiha.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-39;17;19;MAG-15-013;MAG-13;Određuje koji rečenični dio nedostaje u prvoj strofi.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-40;17;19;MAG-15-013;MAG-12;Pronalazi strofu s naglašenim oblicima osobnih zamjenica.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-41;20;20;MAG-18-006;MAG-01;Imenuje prozni žanr usmene predaje.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-42;20;20;MAG-18-006|MAG-18-009;MAG-01|MAG-02;Imenuje vrstu pjesme u kojoj grafički izgled nosi značenje.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-43;20;20;MAG-18-006;MAG-01;Prepoznaje žanr prema podrijetlu naziva.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-44;21;21;MAG-14-001;MAG-08;Prisjeća se rasporeda grešnika u Danteovu djelu.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-45;21;21;MAG-14-001;MAG-05;Prisjeća se komu se pjesnik obraća na kraju pjesme.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-46;21;21;MAG-20-004;MAG-05;Imenuje prevoditelja prve cjelovite Biblije.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-47;21;21;MAG-19-003;MAG-05;Izdvaja obilježje koje nije barokno.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-48;21;21;MAG-19-003;MAG-08;Imenuje dramatičare francuskog klasicizma.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-49;22;22;MAG-14-001;MAG-05;Određuje vremenski raspon radnje epa.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-50;22;22;MAG-14-005;MAG-08;Određuje ključni motiv pjesme.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-51;22;22;MAG-20-003;MAG-06;Navodi ustanovu u kojoj je autor bio tajnik.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-52;22;22;MAG-20-004;MAG-08;Navodi izvor autorove zamisli romana.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-53;22;22;MAG-20-003;MAG-07;Povezuje muzu s pjesnikom.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-54;23;23;MAG-19-003;MAG-06;Imenuje književni pravac prema opisu.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-55;23;23;MAG-14-008;MAG-08;Tumači zašto junakinja ne zaslužuje oprost.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-56;24;24;MAG-16-002;MAG-14;Pravopisno načelo iz pitanja primjenjuje se u više ponuđenih riječi prema uobičajenom školskom tumačenju.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Otvoreno
+MAG-2019-II-57;24;24;MAG-17-001;MAG-14;Određuje podrijetlo posuđenice.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-58;24;24;MAG-15-013;MAG-13;Određuje sintaktičku službu količinskog izraza.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-59;25;25;MAG-15-011;MAG-10;Prepoznaje slivenik među glasovima.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-60;25;25;MAG-15-013;MAG-12;Izdvaja vrstu riječi koja zadanom obliku ne pripada.;4885c1d6df3ec7c8784637dcefad92f6f7521188965fd5fb65306817d4c02483;1;Potvrđeno
+MAG-2019-II-E;4;7;MAG-19-008|MAG-18-004;MAG-19;Piše jedan od dva interpretativna eseja, a paket ne sadrži kriterije bodovanja.;;;Pisanje

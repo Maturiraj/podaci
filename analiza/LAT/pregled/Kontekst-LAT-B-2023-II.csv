@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2023-II-1;4;4;LAT-B-34-005;LATB-13;Prevodi pokaznu zamjenicu.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-2;4;4;LAT-B-34-004;LATB-13;Zaključuje koji podatak daje rečenica s rednim brojem.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-3;4;4;LAT-B-34-001;LATB-09;Određuje službu imenice u rečenici.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-4;5;5;LAT-B-34-005;LATB-13;Odabire prijevod rečenice sa željnim konjunktivom.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-5;5;5;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pokazna zamjenica.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-6;5;5;LAT-B-34-005;LATB-13;Prevodi zamjenicu u dativu.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-7;5;5;LAT-B-34-001;LATB-09;Pronalazi apoziciju u rečenici.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-8;6;6;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-9;6;6;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice obilježje obnašane službe.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-10;6;6;LAT-B-34-005;LATB-13;Odabire prijevod rečenice s perfektom.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-11;6;6;LAT-B-33-009;LATB-01;Prepoznaje antonim riječi.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-12;7;7;LAT-B-33-009;LATB-01;Prepoznaje značenje pridjeva.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-13;7;7;LAT-B-33-003;LATB-02;Određuje genitivni nastavak imenice.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-14;7;7;LAT-B-33-010;LATB-14;Ključ je sporan jer prema uobičajenim rječnicima sve ponuđene riječi dolaze iz latinskoga.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Otvoreno
+LAT-B-2023-II-15;7;7;LAT-B-33-009;LATB-01;Prepoznaje latinski pridjev za zadano značenje.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-16;7;7;LAT-B-35-008;LATB-14;Prepoznaje svadbenu formulu.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-17;8;8;LAT-B-35-001;LATB-16;Prepoznaje božanstvo s istim imenom u grčkoj mitologiji.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-18;8;8;LAT-B-35-007;LATB-15;Razlikuje slavoluke izvan Rima od rimskih.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-19;8;8;LAT-B-35-001;LATB-15;Razlikuje događaj koji ne pripada razdoblju republike.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-20;8;8;LAT-B-35-001;LATB-15;Povezuje kralja s njegovim djelom.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-21;10;12;LAT-B-34-001;LATB-09;Određuje službu pridjeva uz imenicu.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-22;10;12;LAT-B-34-001;LATB-09;Određuje službe dviju riječi u rečenici.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-23;10;12;LAT-B-34-005;LATB-13;Prevodi brojevnu sintagmu.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-24;10;13;LAT-B-34-001;LATB-09;Određuje službu imenice u genitivu.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-25;10;13;LAT-B-34-004;LATB-13;Zaključuje o ostanku u gradu.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-26;10;13;LAT-B-34-002;LATB-08;Određuje na koju se riječ odnosi particip.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-27;10;14;LAT-B-34-001;LATB-09;Određuje službu poimeničene riječi.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-28;10;14;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz s povratnom zamjenicom.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-29;10;14;LAT-B-34-005;LATB-13;Prevodi niječnu rečenicu s objektom.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-30;10;15;LAT-B-34-001;LATB-10;Određuje službu prijedložnoga izraza.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-31;10;15;LAT-B-34-002;LATB-04;Određuje na koga se odnosi odnosna zamjenica.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-32;10;15;LAT-B-34-004;LATB-13;Zaključuje o stjecanju časti i bogatstva.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-33;10;16;LAT-B-34-005;LATB-13;Prevodi dio rečenice s deponentnim perfektom.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-34;10;16;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;1;Potvrđeno
+LAT-B-2023-II-35;10;16;LAT-B-34-005;LATB-13;Prevodi dio rečenice o mirovanju.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-36;10;17;LAT-B-34-004;LATB-13;Zaključuje od koga je tražen novac.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-37;10;17;LAT-B-34-005;LATB-13;Prevodi niječni dio posljedične rečenice.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-38;10;17;LAT-B-34-004;LATB-13;Tumači naziv srodstva u rečenici.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-39;10;18;LAT-B-34-001;LATB-09;Određuje službu imenice u genitivu.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-40;10;18;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što je izbjegnuto.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-41;10;19;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-42;10;19;LAT-B-33-005;LATB-06;Preoblikuje imperfekt u futur prvi.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-43;10;19;LAT-B-33-003;LATB-05;Prepoznaje vrstu riječi.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-44;10;19;LAT-B-33-005;LATB-02;Preoblikuje imenicu u množinu.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-45;10;20;LAT-B-33-003;LATB-04;Određuje vrstu zamjenice.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-46;10;20;LAT-B-33-005;LATB-02;Preoblikuje prijedložni izraz u množinu.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-47;10;20;LAT-B-33-005;LATB-04;Preoblikuje zamjenicu u ablativ.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-48;10;20;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-49;10;21;LAT-B-33-005;LATB-03;Preoblikuje pridjev u komparativ.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-50;10;21;LAT-B-33-005;LATB-08;Preoblikuje perfekt u particip prezenta.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-51;21;21;LAT-B-35-008;LATB-14;Razrješava kraticu osobnoga imena.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-52;21;21;LAT-B-35-008;LATB-14;Navodi izreku povezanu s početkom građanskoga rata.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-53;21;21;LAT-B-35-001;LATB-15;Imenuje područje dugotrajnoga ratovanja.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-54;22;22;LAT-B-35-001;LATB-17;Imenuje govornika prijatelja opisane osobe.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno
+LAT-B-2023-II-55;22;22;LAT-B-35-001;LATB-15;Imenuje politički savez.;be5e982011dfee4c1507532bd45e2868d0ef5b44758aab21ee19efd7fc4637b4;2;Potvrđeno

@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2010-I-1;4;4;LAT-B-34-001;LATB-09;Određuje koja riječ u rečenici služi kao imenski atribut.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-2;4;4;LAT-B-33-005;LATB-02;Preoblikuje imenicu treće deklinacije u nominativ množine.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-3;4;4;LAT-B-33-003;LATB-06;Prepoznaje vrijeme i način zadanoga glagolskog oblika.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-4;5;5;LAT-B-33-005;LATB-03;Svodi komparativ priloga na pozitiv.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-5;5;5;LAT-B-33-005;LATB-07;Preoblikuje aktivnu rečenicu u pasivnu.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u četverosložnoj riječi.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;1;Potvrđeno
+LAT-B-2010-I-7;6;6;LAT-B-33-005;LATB-04;Mijenja broj sintagmi sa zamjenicom i imenicom.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;1;Potvrđeno
+LAT-B-2010-I-8;6;6;LAT-B-33-005;LATB-03;Tvori superlativ od komparativa.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;1;Potvrđeno
+LAT-B-2010-I-9;6;6;LAT-B-33-007;LATB-12;Imenuje rečeničnu konstrukciju uz pasivni glagol govorenja.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;1;Potvrđeno
+LAT-B-2010-I-10;7;7;LAT-B-33-006;LATB-06;Upisuje oblik glagola u zabrani.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;2;Potvrđeno
+LAT-B-2010-I-11;8;8;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje imenice iz rečenice.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;3;Potvrđeno
+LAT-B-2010-I-12;8;8;LAT-B-33-008;LATB-01;Navodi antonim zadanoga glagola u rječničkom obliku.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;3;Potvrđeno
+LAT-B-2010-I-13;8;8;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;3;Potvrđeno
+LAT-B-2010-I-14;8;8;LAT-B-33-008;LATB-01;Navodi sinonim vremenskoga priloga.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;3;Potvrđeno
+LAT-B-2010-I-15;9;9;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje imenice.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;4;Potvrđeno
+LAT-B-2010-I-16;10;10;LAT-B-35-001;LATB-16;Povezuje božicu s njezinim mitološkim suprugom.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-17;10;10;LAT-B-35-003;LATB-16;Imenuje dio rimske kuće prema njegovoj namjeni.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-18;10;10;LAT-B-35-003;LATB-16;Imenuje očinsku vlast u rimskoj obitelji.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-19;10;10;LAT-B-35-008;LATB-14;Povezuje poznati latinski izraz s autorom.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-20;11;11;LAT-B-35-008;LATB-14;Prepoznaje latinski izraz prema njegovu značenju.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-21;12;14;LAT-B-34-004;LATB-13;Izdvaja iz teksta tko je protjeran iz grada.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;5;Potvrđeno
+LAT-B-2010-I-22;12;14;LAT-B-33-009;LATB-01;Prepoznaje značenje glagolskoga oblika u kontekstu.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-23;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz teksta na koji se način djelovalo.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-24;12;15;LAT-B-34-002;LATB-04;Određuje na koga se odnosi pokazna zamjenica.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-25;12;15;LAT-B-34-004;LATB-13;Pronalazi u tekstu sredstva kojima je grad pritisnut.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;6;Potvrđeno
+LAT-B-2010-I-26;12;15;LAT-B-34-005;LATB-13;Odabire prijevod dijela rečenice.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-27;12;16;LAT-B-34-004;LATB-13;Zaključuje iz teksta čemu se vladar divio.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-28;12;16;LAT-B-34-005;LATB-13;Odabire prijevod dijela rečenice s posljedičnim smislom.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-29;12;16;LAT-B-34-004;LATB-13;Tumači značenje pogodbenoga dijela rečenice.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-30;12;17;LAT-B-34-004;LATB-13;Izdvaja iz teksta koga junak nije mogao sam potisnuti.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;7;Potvrđeno
+LAT-B-2010-I-31;12;17;LAT-B-34-005;LATB-12;Odabire prijevod ablativa apsolutnog.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-32;12;17;LAT-B-34-004;LATB-13;Utvrđuje iz teksta mjesto napada.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-33;12;17;LAT-B-34-004;LATB-13;Utvrđuje iz teksta što je junak udvostručio.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-34;12;18;LAT-B-34-004;LATB-13;Pronalazi u tekstu broj zavjerenika.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-35;12;18;LAT-B-34-002;LATB-04;Određuje na koga se odnosi zamjenica.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;8;Potvrđeno
+LAT-B-2010-I-36;12;18;LAT-B-33-005;LATB-05;Mijenja način glagolskoga oblika u imperfektu.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;8;Potvrđeno
+LAT-B-2010-I-37;12;18;LAT-B-34-001;LATB-09;Određuje službu participa u rečenici.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;8;Potvrđeno
+LAT-B-2010-I-38;12;18;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;8;Potvrđeno
+LAT-B-2010-I-39;12;19;LAT-B-33-005;LATB-10;Preoblikuje prijedložni izraz u akuzativ.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;9;Potvrđeno
+LAT-B-2010-I-40;12;19;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;9;Potvrđeno
+LAT-B-2010-I-41;12;19;LAT-B-33-008;LATB-01;Navodi antonim glagola u rječničkom obliku.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;9;Potvrđeno
+LAT-B-2010-I-42;12;19;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskim glagolom.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;9;Potvrđeno
+LAT-B-2010-I-43;12;19;LAT-B-33-008;LATB-01;Navodi drugo značenje poznate imenice.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;9;Potvrđeno
+LAT-B-2010-I-44;20;20;LAT-B-35-002;LATB-15;Navodi trajanje mandata najviše republikanske službe.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;10;Potvrđeno
+LAT-B-2010-I-45;20;20;LAT-B-35-001;LATB-15;Imenuje državno uređenje uspostavljeno nakon kraljevstva.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;10;Potvrđeno
+LAT-B-2010-I-46;20;20;LAT-B-35-003;LATB-16;Imenuje rimsko božanstvo s dva lica.;eb2c4ff15c08ca54395ccb8e3af1c3e6b615391da9527982e2b627214b835455;10;Potvrđeno
+LAT-B-2010-I-47;20;20;LAT-B-35-001;LATB-15;Imenuje posljednjega rimskog kralja.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-48;20;20;LAT-B-35-005;LATB-15;Povezuje drevni narod s današnjom pokrajinom.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-49;21;21;LAT-B-35-001;LATB-15;Tumači nadimak rimskoga junaka.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno
+LAT-B-2010-I-50;21;21;LAT-B-35-001;LATB-15;Smješta u godinu pad kraljevstva.;4f253aac0f57a3029be9cdbaeedb23205bb37f46334ae7f15fac6d6521768cf2;1;Potvrđeno

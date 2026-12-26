@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2017-I-K1-P1;4;4;KEM-10-001;KEM-09;Razlikuje čistu tvar od smjesa.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P2;4;4;KEM-11-008;KEM-07;Računa volumen razrijeđene otopine iz koncentracija na bocama.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P3;5;5;KEM-11-004;KEM-06;Određuje molekulsku formulu iz masenoga udjela i molekulske mase.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P4;5;5;KEM-14-004;KEM-02;Računa broj neutrona u izotopu.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P5;5;5;KEM-13-004;KEM-35;Djelomično. Procjenjuje tvrdnje o građi proteina koji prenosi kisik.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P6;5;5;KEM-10-005;KEM-04;Iz konfiguracija određuje element najmanje energije ionizacije.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P7;5;5;KEM-12-006;KEM-09;Prepoznaje koligativno svojstvo.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P8;6;6;KEM-12-003;KEM-41;Djelomično. Procjenjuje viskoznost tekućine iz dijagrama temperature.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P9;6;6;KEM-12-003;KEM-41;Predviđa raslojavanje tople i hladne vode zbog razlike gustoće.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P10;7;7;KEM-11-012;KEM-41;Određuje trojnu točku iz faznoga dijagrama.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P11;7;7;KEM-16-004;KEM-11;Računa iskorištenje reakcije iz masa reaktanta i produkta.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P12;8;8;KEM-17-002;KEM-30;Bira spoj koji se može dobiti adicijom i supstitucijom.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P13;9;9;KEM-17-002;KEM-30;Određuje produkt reakcije ketona i alkohola.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P14;9;9;KEM-17-006;KEM-28;Bira jednadžbu reakcije koja obezbojuje bromnu vodu.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P15;10;10;KEM-17-005;KEM-28;Određuje vrstu reakcije nastanka alkena iz alkohola.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P16;10;10;KEM-17-003;KEM-27;Bira jednadžbu potpunoga izgaranja arena.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P17;11;11;KEM-20-005;KEM-24;Prema nizu reaktivnosti određuje metal koji reagira s jednom otopinom.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P18;11;11;KEM-16-009;KEM-22;Određuje redukcijsko sredstvo.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P19;11;11;KEM-16-009;KEM-22;Određuje oksidacijski broj fosfora u anionu.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P20;12;12;KEM-19-006;KEM-44;Tumači entalpijski dijagram otapanja soli.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P21;12;12;KEM-19-001;KEM-43;Opisuje prijenos topline između otvorenoga sustava i okoline.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P22;12;12;KEM-15-005;KEM-41;Prepoznaje molekulu koja ne stvara vodikove veze sa sebi jednakima.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P23;13;13;KEM-14-013;KEM-05;Bira niz spojeva s ionskom vezom.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P24;13;13;KEM-11-006;KEM-08;Djelomično. Bira dijagram ovisnosti kinetičke energije čestica o temperaturi.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P25;14;14;KEM-19-004;KEM-43;Računa promjenu entalpije iz kalorimetrijskih podataka.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P26;14;14;KEM-20-004;KEM-26;Određuje katodnu reakciju pri elektrolizi otopine soli.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P27;15;15;KEM-20-005;KEM-24;Prepoznaje metal koji ne reagira s kiselinom.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P28;15;15;KEM-13-007;KEM-37;Procjenjuje izvor energije s najmanje stakleničkih plinova.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P29;15;15;;;Pita za postupak zaštite aluminija od korozije, što katalog ne obuhvaća.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Povijesna iznimka
+KEM-2017-I-K1-P30;15;15;KEM-17-011;KEM-42;Određuje energiju aktivacije i entalpiju katalizirane reakcije.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P31;16;16;KEM-17-011;KEM-42;Određuje veličinu na koju katalizator ne utječe.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P32;16;16;KEM-17-010|KEM-17-011;KEM-42;Procjenjuje istodobni učinak katalizatora i povišene temperature.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P33;16;16;KEM-17-011;KEM-35;Djelomično. Imenuje dio enzima odgovoran za katalizu.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P34;16;16;KEM-17-010;KEM-42;Uspoređuje brzinu reakcije prema usitnjenosti metala.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P35;17;17;KEM-18-004;KEM-18;Procjenjuje utjecaj količine katalizatora na ravnotežu.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P36;17;17;KEM-13-011;KEM-09;Iz dijagrama topljivosti plina predviđa učinak zagrijavanja.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P37;18;18;KEM-11-009;KEM-09;Računa masu tvari izlučene hlađenjem zasićene otopine.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P38;18;18;KEM-13-002;KEM-21;Određuje vrstu koja održava kiselost krvi.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P39;19;19;KEM-18-006;KEM-20;Djelomično. Iz titracijske krivulje prepoznaje vrstu titracije.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P40;19;19;KEM-12-011;KEM-19;Prepoznaje sol koja daje kiselu otopinu.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P41;20;20;KEM-18-003;KEM-17;Iz dijagrama i stehiometrije prepoznaje tvar prema ravnotežnoj koncentraciji.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P42;20;20;;;Računa relativnu pogrešku mjerenja, što katalog ne obuhvaća.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Povijesna iznimka
+KEM-2017-I-K1-P43;20;20;KEM-13-006;KEM-45;Navodi postupak pri dodiru kiseline s kožom.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P44;21;21;KEM-13-009;KEM-45;Tumači piktogram opasnosti na boci.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno
+KEM-2017-I-K1-P45;21;21;KEM-16-008;KEM-14;Bira jednadžbu reakcije alkalijskoga metala s vodom.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;1;Potvrđeno

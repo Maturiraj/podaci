@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2023-I-K2-P41.1;4;4;BIO-23-007;BIO-19;Povezuje označeni organ s mjestom oplodnje u čovjeka.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;1;Potvrđeno
+BIO-2023-I-K2-P41.2;4;4;BIO-23-007;BIO-19;Povezuje povećanje označenoga organa s anatomskim posljedicama.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;1;Potvrđeno
+BIO-2023-I-K2-P42.1;5;5;BIO-32-005;BIO-22;Prepoznaje evolucijski proces na prikazu grananja populacija.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;1;Potvrđeno
+BIO-2023-I-K2-P42.2;5;5;BIO-32-005;BIO-22;Primjenjuje prikazani evolucijski obrazac na odnos čovjeka i čimpanze.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;1;Potvrđeno
+BIO-2023-I-K2-P43.1;6;6;BIO-48-003;BIO-27;Iz pomaka krivulja prepoznaje predatora i obrazlaže zaključak.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;1;Potvrđeno
+BIO-2023-I-K2-P43.2;6;6;BIO-34-002;BIO-23;Povezuje dodavanje drugoga predatora i moguću kompeticiju s promjenom brojnosti risa.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;1;Potvrđeno
+BIO-2023-I-K2-P44.1;7;7;BIO-16-002;BIO-09;Povezuje vlažnost zraka s intenzitetom transpiracije.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;1;Potvrđeno
+BIO-2023-I-K2-P44.2;7;7;BIO-38-004;BIO-03;Povezuje ulazak vode u korijen s osmotskim prijenosom.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;1;Potvrđeno
+BIO-2023-I-K2-P45.1;8;8;BIO-13-003;BIO-01;Razlikuje vrste žlijezda prema načinu razvoja iz epitela.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;1;Potvrđeno
+BIO-2023-I-K2-P45.2;8;8;BIO-12-004;BIO-10;Povezuje nastalu žlijezdu i njezin produkt s probavom u ustima.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P45.3;8;9;BIO-20-009;BIO-14;Povezuje endokrinu građu žlijezde s vrstom njezina produkta.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P46.1;9;9;BIO-34-002;BIO-23;Povezuje mutualističke mikroorganizme čovjeka i goveda s organskim sustavom.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P46.2;9;9;BIO-41-004;BIO-10;Prepoznaje polisaharid koji razgrađuju probavni simbionti.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P46.3;9;9;BIO-41-006;BIO-06;Povezuje prirodni metabolizam probavnih simbionata s nastankom plina.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P47.1;10;10;BIO-12-004;BIO-09;Prepoznaje označeno provodno tkivo biljke.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P47.2;10;10;BIO-12-004;BIO-09;Uspoređuje građu i metaboličku aktivnost stanica dvaju provodnih tkiva.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P47.3;10;10;BIO-15-001;BIO-05;Razlikuje biljnu skupinu bez razvijenih provodnih cijevi.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P48.1;11;11;BIO-20-004;BIO-14;Tumači funkciju označenog dijela refleksnog luka.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P48.2;11;11;BIO-20-004;BIO-14;Povezuje anatomiju refleksnog luka s nemogućnošću voljne kontrole.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P48.3;11;11;BIO-42-004;BIO-07;Povezuje aktivnost označenoga organa s trošenjem ATP-a.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P49.1;12;12;BIO-43-007;BIO-25;Povezuje korištenje poljoprivrednog ostatka s manjom ovisnošću o fosilnim gorivima.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P49.2;12;12;BIO-42-003;BIO-15;Povezuje zagrijavanje organskog otpada s vidljivom kondenzacijom vode.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P49.3;12;12;BIO-41-004;BIO-10;Iz uvjeta osvjetljenja zaključuje o prevladavajućem tipu prehrane euglene.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P50.1;13;13;BIO-26-006;BIO-18;Prepoznaje ulogu označene strukture tijekom stanične diobe.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P50.2;13;13;BIO-12-002;BIO-18;Računa broj molekula DNA u označenim fazama ili stanicama.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;2;Potvrđeno
+BIO-2023-I-K2-P50.3;13;13;BIO-26-006;BIO-18;Iz prikazanih obilježja razlikuje staničnu diobu biljaka i životinja.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;3;Potvrđeno
+BIO-2023-I-K2-P51.1;14;14;BIO-13-003;BIO-01;Na histološkom prikazu prepoznaje tvorno tkivo.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;3;Potvrđeno
+BIO-2023-I-K2-P51.2;14;14;BIO-41-001;BIO-07;Uspoređuje energetsku potrošnju tvornog i trajnog tkiva.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;3;Potvrđeno
+BIO-2023-I-K2-P51.3;14;14;BIO-41-006;BIO-06;Povezuje nisku temperaturu s aktivnošću enzima u tvornom tkivu.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;3;Potvrđeno
+BIO-2023-I-K2-P52.1;15;15;BIO-48-002;BIO-27;Iz podataka određuje kombinaciju uvjeta povezanu s najvećim rastom rakova.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;3;Potvrđeno
+BIO-2023-I-K2-P52.2;15;15;BIO-46-003;BIO-26;Razlikuje nezavisnu i zavisnu varijablu u istraživanju rasta.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;3;Potvrđeno
+BIO-2023-I-K2-P52.3;15;15;BIO-48-003;BIO-27;Provjerava slijedi li iz podataka tvrdnja o gustoći jedinki i masi.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;3;Potvrđeno
+BIO-2023-I-K2-P53.1;16;16;BIO-40-008;BIO-15;Povezuje prijenos glukoze s izlučivanjem hormona gušterače.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;3;Potvrđeno
+BIO-2023-I-K2-P53.2;16;16;BIO-38-004;BIO-03;Razvrstava membranski prijenos glukoze prema utrošku energije.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;4;Potvrđeno
+BIO-2023-I-K2-P53.3;16;17;BIO-38-004;BIO-03;Povezuje aktivni prijenos glukoze s mehanizmom na membrani epitela.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;4;Potvrđeno
+BIO-2023-I-K2-P53.4;16;17;BIO-38-004;BIO-03;Povezuje kretanje vode s koncentracijskim gradijentom pri prijenosu glukoze.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;4;Potvrđeno
+BIO-2023-I-K2-P54.1;18;18;BIO-29-006;BIO-20;Iz rodoslovlja izvodi genotip osobe za spolno vezano obilježje.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;4;Potvrđeno
+BIO-2023-I-K2-P54.2;18;18;BIO-29-006;BIO-20;Određuje fenotipove potomaka iz prikazanog rodoslovlja.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;4;Potvrđeno
+BIO-2023-I-K2-P54.3;18;18;BIO-29-006;BIO-20;Računa vjerojatnost prijenosa recesivnoga alela gametom.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;4;Potvrđeno
+BIO-2023-I-K2-P54.4;18;18;BIO-29-006;BIO-20;Prikazuje zadano križanje za spolno vezano nasljedno obilježje.;cacf6d34f9734c2bfb0a8e6801467d045f871365c3d6ff5c3bb002d7a1486590;4;Potvrđeno

@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2023-II-K1-P1;4;4;KEM-10-005;KEM-04;Poreda elemente prema polumjeru atoma.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P2;4;4;KEM-11-002;KEM-45;Razlikuje ekstenzivno od intenzivnih svojstava.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P3;4;4;KEM-11-003;KEM-06;Računa maseni udio atoma iz molekulske formule.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P4;4;4;KEM-11-004;KEM-06;Određuje empirijsku formulu oksida iz masenog udjela.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P5;5;5;KEM-11-008;KEM-09;Računa masu vode za razrjeđivanje otopine.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P6;5;5;KEM-11-007;KEM-09;Računa množinsku koncentraciju iz masenog udjela i gustoće.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P7;6;6;KEM-11-012;KEM-41;Iz faznog dijagrama određuje faznu promjenu pri promjeni uvjeta.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P8;6;6;KEM-12-005;KEM-09;Računa volumen jednog mola metala iz gustoće.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P9;7;7;KEM-12-008;KEM-13;Prepoznaje česticu koja ne može biti Lewisova kiselina.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P10;7;7;KEM-12-009;KEM-14;Prepoznaje Brønsted-Lowryjeve baze u jednadžbi.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P11;7;7;KEM-13-010;KEM-45;Prepoznaje laboratorijsko posuđe sa slike.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P12;8;8;KEM-14-005;KEM-02;Prepoznaje par izotopa među nuklidima.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P13;8;8;KEM-14-008;KEM-03;Tumači zračenje pri prijelazu elektrona na nižu razinu.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P14;8;8;KEM-14-013;KEM-05;Određuje vrstu veze u molekulama elementarnih tvari.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P15;8;8;KEM-14-014;KEM-05;Predviđa prostornu građu prema VSEPR modelu.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P16;9;9;KEM-15-002;KEM-41;Određuje dominantne međumolekulske interakcije.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P17;9;9;KEM-16-001;KEM-07;Iz grafa koncentracija određuje jednadžbu reakcije.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P18;10;10;KEM-16-004;KEM-11;Računa iskorištenje reakcije nastajanja oksida.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P19;10;10;KEM-16-007;KEM-13;Predviđa plinoviti produkt reakcije metala s kiselinom.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P20;10;10;KEM-16-009;KEM-22;Određuje oksidacijski broj ugljika u organskim molekulama.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P21;11;11;KEM-17-008;KEM-42;Bira izraz za prosječnu brzinu nastajanja produkta.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P22;11;11;KEM-17-009;KEM-42;Računa prosječnu brzinu reakcije iz tablice koncentracija.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P23;12;12;KEM-17-010;KEM-42;Procjenjuje utjecaj usitnjenosti reaktanta na brzinu.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P24;12;12;KEM-17-011;KEM-42;Prepoznaje na što djeluje katalizator.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P25;12;12;KEM-18-001;KEM-17;Iz izraza za konstantu ravnoteže određuje jednadžbu.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P26;13;13;KEM-18-006;KEM-20;Računa koncentraciju kiseline iz titracije lužinom.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P27;13;13;KEM-18-007;KEM-20;Računa stupanj ionizacije slabe kiseline.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P28;13;13;KEM-18-008;KEM-20;Uspoređuje jakost kiselina prema konstantama ionizacije.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P29;14;14;KEM-19-002;KEM-43;Prepoznaje endotermnu promjenu.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P30;14;14;KEM-19-002;KEM-43;Prepoznaje promjenu pri kojoj sustav predaje energiju.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P31;14;14;KEM-19-004;KEM-43;Računa reakcijsku entalpiju obrnute i prepolovljene reakcije.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P32;14;14;KEM-19-005;KEM-43;Računa energiju cijepanja veza iz entalpije veze.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P33;15;15;KEM-20-005;KEM-26;Predviđa promjenu na metalnim pločicama u otopini soli.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P34;15;15;KEM-20-005;KEM-26;Bira česticu koja može istisnuti metal iz otopine.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno
+KEM-2023-II-K1-P35;15;15;KEM-20-004;KEM-25;Određuje reakciju na pozitivnom polu galvanskog članka.;4be14404fc0a0a272b8f7423f239d257e73653bf0e7c2e57812d414dbe165ff1;1;Potvrđeno

@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2016-I-K1-P1;4;4;BIO-11-002;BIO-02|BIO-03;Vosak razvrstava u skupinu biomolekula prema kemijskim obilježjima.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P2;4;4;BIO-11-006;BIO-04;Razlikuje podloge prema tome pružaju li virusu živu stanicu domaćina.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P3;4;4;BIO-11-005;BIO-03;Amebinu prehranu i razmjenu plinova povezuje s odgovarajućom staničnom tvorbom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P4;4;4;BIO-38-004;BIO-03;Soljenje mesa tumači osmotskim smanjenjem dostupnosti vode.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P5;5;5;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Prepoznaje kožnu prilagodbu vidre povezanu s plivanjem.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P6;5;5;BIO-13-003;BIO-01;Hrskavične prstene povezuje s održavanjem otvorenoga dušnika.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P7;5;5;BIO-24-002;BIO-19;Na slici cvijeta identificira tvorbu koja privlači oprašivače.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P8;5;5;BIO-24-006;BIO-18;Razlikuje mejozom nastale tvorbe od gameta u životnom ciklusu cvjetnice.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P9;6;6;BIO-30-003;BIO-17|BIO-21;Na kariogramu prepoznaje kromosomsku mutaciju.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P10;6;6;BIO-12-002;BIO-18;Iz diploidnog broja kućnog miša razlučuje autosome i spolne kromosome.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P11;6;6;BIO-27-004;BIO-19;Razlikuje tijek i produkte oogeneze i spermatogeneze.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P12;7;7;BIO-12-002;BIO-18;Iz haploidnog broja gamete izvodi diploidni broj tjelesne stanice.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P13;7;7;BIO-26-006;BIO-18;Fazu mitoze prepoznaje prema ponovnoj pojavi dviju jezgara.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P14;7;7;BIO-18-005;BIO-13;Promjenu timusa u pubertetu povezuje s njegovom imunosnom funkcijom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P15;7;7;BIO-24-005;BIO-19;Na prikazu metageneze razlikuje stadije uhatog klobuka.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P16;8;8;BIO-24-005;BIO-19;Razlučuje izmjenu generacija na životnom ciklusu morske salate.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P17;8;8;BIO-44-007;BIO-22;Povezuje rezultat Millerova pokusa s nastankom organskih spojeva.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P18;8;8;BIO-34-001;BIO-22;Fosilni nalaz iz Krapine povezuje s odgovarajućom ljudskom vrstom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P19;9;9;BIO-32-003;BIO-22;Iz ponuđenih parova prepoznaje analogiju organa.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P20;9;9;BIO-41-004;BIO-10;Prepoznaje organizam koji parazitski koristi pšenicu kao domaćina.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P21;9;9;BIO-41-002;BIO-21;Proizvodnju jogurta povezuje s mliječnokiselim vrenjem.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P22;9;9;BIO-15-004;BIO-12|BIO-15;Usporeno disanje povezuje s promjenom plinova i pH krvi.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P23;9;9;BIO-40-007;BIO-10;Učinak lipaze povezuje s hidrolizom odgovarajuće skupine biomolekula.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P24;10;10;BIO-20-001;BIO-14;Porast ureje u krvi povezuje s mogućim poremećajem izlučivanja.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P25;10;10;BIO-20-001;BIO-14;Žvakanje škrobnog obroka povezuje s aktivnom žlijezdom i njezinim enzimom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P26;10;10;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Označenu sisulju povezuje s pribavljanjem tvari iz domaćina.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P27;11;11;BIO-20-001;BIO-14;Na prikazu disanja identificira označeni plin i smjer njegove difuzije.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P28;11;11;BIO-38-004;BIO-03;Promjenu stanice luka nakon prijenosa među otopinama tumači osmozom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P29;12;12;BIO-39-002;BIO-08;Primarnu proizvodnju u moru povezuje s čimbenikom koji je najviše ograničuje.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P30;12;12;BIO-43-002;BIO-24;Prepoznaje potrošača koji organsku tvar pretvara u sekundarnu proizvodnju.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P31;12;12;BIO-39-005;BIO-08;Tumači sudbinu vode u označenom metaboličkom procesu.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P32;13;13;BIO-16-004;BIO-23;Dulji boravak na velikoj visini povezuje s prilagodbom broja krvnih stanica.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P33;13;13;BIO-25-006;BIO-19;Razlikuje barijernu zaštitu od kontracepcije koja ne sprječava zarazu gonorejom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P34;13;13;BIO-18-005;BIO-13;Opisane simptome para tumači kao znak koji upućuje na infekciju.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P35;13;13;BIO-20-007;BIO-22|BIO-23;Lososovu selidbu između mora i rijeke povezuje s osmoregulacijom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P36;14;14;BIO-17-001;BIO-12|BIO-15;Kontraktilnu vakuolu papučice povezuje s održavanjem ravnoteže vode.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P37;14;14;BIO-16-004;BIO-23;Aktivaciju centra za gubitak topline povezuje s termoregulacijskim odgovorom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P38;14;14;BIO-19-001;BIO-13;Ličinku trihinele u mišiću svrstava prema odnosu s domaćinom.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P39;15;15;BIO-30-003;BIO-17|BIO-21;Nastanak krušne pšenice na prikazu tumači spajanjem i promjenom kromosomskih setova.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P40;15;15;BIO-23-005;BIO-25;Smanjenje populacije šišmiša povezuje s ljudskim zahvatima.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P41;16;16;BIO-22-002;BIO-25;Emisije sumporova dioksida povezuje s okolišnom posljedicom industrijskog onečišćenja.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P42;16;16;BIO-20-006;BIO-22|BIO-23;Učinak unesene vrste sisavca povezuje sa smanjenjem populacije poskoka.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P43;16;16;BIO-43-003;BIO-24;Iz prikazane mreže određuje trofičku razinu najveće biomase.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P44;17;17;BIO-22-003;BIO-25;Kombinacijom poplavnog režima, regije i staništa prepoznaje park prirode.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P45;17;17;BIO-17-008;BIO-13;Uspoređuje prikazani odnos u korijenu s drugim parovima organizama.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P46;18;18;BIO-17-008;BIO-13;Uspoređuje rast dviju papučica odvojeno i u zajedničkom uzgoju.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P47;19;19;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Hitinsku strukturu na jeziku puža povezuje s načinom prehrane.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P48;19;19;BIO-20-002;BIO-14;Smjer rasta korijena tumači prema vanjskom podražaju prikazanom na slici.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P49;19;19;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Nametnički život povezuje s redukcijom organskih struktura.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno
+BIO-2016-I-K1-P50;19;19;BIO-28-005;BIO-18;Povezuje uzgoj kožnih stanica za transplantat s obnovom tkiva nakon opeklina.;7ce1e30bfddec63440c7314300ff04dd96c955b220781e5d6e3d26a3b44340d9;1;Potvrđeno

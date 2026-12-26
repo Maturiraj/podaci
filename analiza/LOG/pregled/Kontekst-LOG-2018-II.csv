@@ -1,0 +1,52 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2018-II-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Nijekanje pogodbe uz posredno izraženu univerzalnost.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Povezivanje istinite pretpostavke s nijekanom posljedicom.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikovanje nijekanja antecedenta od njegova zadržavanja.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P2.1;5;5;LOG-09-004;LOG-06;Konjunkcija dvaju susreta i poredak argumenata.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P2.2;5;5;LOG-09-004;LOG-06;Smjer relacije u obama susretima i u radnjama koje slijede.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P2.3;5;5;LOG-09-004;LOG-06;Opseg nijekanja i bikondicional s objema stranama.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P3.1;6;6;LOG-09-004;LOG-06;Nijekanje univerzalne pogodbe nad dvama kvantifikatorima.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P3.2;6;6;LOG-09-004;LOG-06;Provjera argumentnog poretka u obrnutoj relaciji.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P3.3;6;6;LOG-09-004;LOG-06;Formaliziranje iznimke sebe iz kvantificirane tvrdnje.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P4.1;7;7;LOG-11-004|LOG-12-006;LOG-15|LOG-19;Provjera uloge petoga suda u podargumentu do četvrtog.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P4.2;7;7;LOG-11-004|LOG-12-006;LOG-15|LOG-19;Određivanje izvodi li se šesti sud iz sedmog u prikazanom lancu.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P4.3;7;7;LOG-11-004|LOG-12-006;LOG-15|LOG-19;Razgraničenje završnog zaključka i njegove premise.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P5.1;8;8;LOG-11-005;LOG-17;Prijelaz s općeg uvjeta o seriji na pojedino računalo.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P5.2;8;8;LOG-11-005;LOG-17;Učinci nijekanja nužnog uvjeta na egzistencijalni zaključak.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P5.3;8;8;LOG-11-005;LOG-17;Mogućnost presjeka dviju skupina s istim svojstvom.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P5.4;8;8;LOG-11-005;LOG-17;Mogućnost zaključka o ljubljenju s obzirom na usmjerenost sličnosti.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P6.1;9;9;LOG-12-004;LOG-18;Smjer uvjeta između najbolje vlade i opsega vlasti.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P6.2;9;9;LOG-12-004;LOG-18;Razlika načelnog gesla i tvrdnje o postojanju takve vlade.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P6.3;9;9;LOG-12-004;LOG-18;Povezivanje dvaju gesla u disjunktivni uvjet dostatnosti.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P7.1;10;10;LOG-10-008|LOG-12-007;LOG-11|LOG-19;Razlika indukcije i izvoda iz pretpostavke o visini.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P7.2;10;10;LOG-11-004|LOG-12-007;LOG-15|LOG-19;Uloga uvjetne tvrdnje o samousporedbi u zaključku.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P7.3;10;10;LOG-12-004;LOG-18;Razlikovanje najvišeg i višeg od svakoga.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P7.4;10;10;LOG-12-004;LOG-18;Uloga konteksta u prividnom sukobu dvaju iskaza.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P8.1;11;11;LOG-10-010;LOG-09;Razlikovanje primjera istraživanja i razdiobe nadređenog pojma.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P8.2;11;11;LOG-10-010;LOG-09;Utvrđivanje definicije entelehije u objašnjenju.;fe780a713dafa6a6131292048bb7c85fc4d56e13ebdbaca6d1eeacaebcea797e;1;Potvrđeno
+LOG-2018-II-P9.1;12;12;LOG-09-006;LOG-08;Ucrtavanje odnosa komičnog i ozbiljnog u prvi Vennov dijagram. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P9.2;12;12;LOG-09-006;LOG-08;Ucrtavanje odnosa igre i onoga što je po sebi komično za igrača ili promatrača. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P10;13;13;LOG-09-007|LOG-10-011;LOG-08;Preslikavanje Kantove razdiobe sudova i podređenih obilježja na dijagram. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P11.1;14;14;LOG-11-002;LOG-15;Odnos opće potvrde i općeg nijekanja istog kriterija pisma. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P11.2;14;14;LOG-11-002;LOG-15;Odnos općeg i posebnog suda s nijekanjem uvjeta o pismu. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P11.3;14;14;LOG-11-002;LOG-15;Provjera obrata subjektne i predikatne uloge u zadanoj formulaciji. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P12.1;15;15;LOG-10-004;LOG-13;Klasifikacija disjunkcije dviju konjunkcija četiriju literala. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P12.2;15;15;LOG-10-004;LOG-13;Klasifikacija konjunkcije pozitivne disjunkcije i nijekanih članova. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P12.3;15;15;LOG-10-004;LOG-13;Klasifikacija pogodbe s disjunktivnim antecedentom i konjunktivnim konsekvensom. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P12.4;15;15;LOG-10-004;LOG-13;Klasifikacija bikondicionala s istim stranama kao u prethodnom zadatku. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P13.1;16;16;LOG-11-003;LOG-15;Određivanje pravila uz prvi traženi dokazni korak. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P13.2;16;16;LOG-11-003;LOG-15;Određivanje pravila i prethodnih redaka u poddokazu. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P13.3;16;16;LOG-11-003;LOG-15;Određivanje pravila kojim se koristi dovršeni poddokaz. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P14.1;17;17;LOG-10-004;LOG-13;Istinitost opće tvrdnje o odnosu valjanosti i zadovoljivosti. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P14.2;17;17;LOG-10-004;LOG-13;Provjera zadovoljivosti formule s nijekanjem posljedice iste varijable. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P14.3;17;17;LOG-11-005;LOG-17;Ocjena valjanosti na temelju slijeda između premisa i konkluzije. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P15.1;18;18;LOG-09-006;LOG-08;Označavanje praznine presjeka A i C. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P15.2;18;18;LOG-09-006;LOG-08;Prikaz uključenja B u C. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P15.3;18;18;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Izvođenje odnosa A i B iz dviju dijagramskih premisa. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P16;19;19;LOG-09-003|LOG-09-004|LOG-11-002;LOG-04|LOG-06|LOG-15;Nijekanje pogodbe o tolerantnosti i svim suradnicima kao zamjena za izvorni vanjski oblik. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P17.1;20;20;LOG-10-010;LOG-09;Prepoznavanje nadređenog pojma u diobama samoglasnika. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P17.2;20;20;LOG-10-010;LOG-09;Razlučivanje kriterija kvantitete i kvalitete. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P18.1;21;21;LOG-10-010;LOG-09;Pojam određen prvom Kantovom definicijom u ulomku. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P18.2;21;21;LOG-10-010;LOG-09;Izraz koji obavlja funkciju definensa u drugoj definiciji. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Evaluacija obiju složenih formula s četirima varijablama na traženim redcima. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno
+LOG-2018-II-P20;22;23;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Formalizacija argumenta o oligarhiji i brojnosti ili imetku vladajućih u dvjema državama. U paketu nije objavljen ključ za otvorene zadatke.;;;Otvoreno

@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2018-I-K2-P51.1;4;4;BIO-34-003;BIO-23;Iz rezultata o temperaturi i brojnosti mlađi određuje najmanje pogodan dio potoka.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P51.2;4;4;BIO-48-003;BIO-27;Iz mjerenja uspoređuje pomladak i odrasle jedinke na istom dijelu potoka.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P52.1;5;5;BIO-12-002;BIO-18;Na slici određuje meiotičku fazu u kojoj se odvaja homologni set.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P52.2;5;5;BIO-26-006;BIO-18;Na prikazanoj stanici prepoznaje interfazu prema stanju jezgre i kromatina.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P53.1;6;6;BIO-40-005;BIO-10;U zatvorenoj tikvici prepoznaje anaerobnu razgradnju prema prikazanom ishodu.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P53.2;6;6;BIO-41-002;BIO-21;Djelovanje bakterija mliječnokiselog vrenja povezuje s probavljivošću proizvoda.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P54.1;6;6;BIO-19-002;BIO-13;Trihomonijazu povezuje s tipičnim načinom prijenosa.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P54.2;6;6;BIO-25-006;BIO-19;Prepoznaje odgovarajući oblik zaštite od spolno prenosive infekcije.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P55.1;7;7;BIO-28-002;BIO-18|BIO-19;Iz prikazanog slijeda ranog embrionalnog razvoja prepoznaje označenu tvorbu.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P55.2;7;7;;;Službenom odlukom priznat je bod svim pristupnicima jer je podzadatak izvan tadašnjeg kataloga.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Priznato svima
+BIO-2018-I-K2-P55.3;7;7;BIO-28-005;BIO-18;Ranu razvojnu fazu povezuje s potencijalom stanica za diferencijaciju.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P56.1;8;8;BIO-24-006;BIO-18;Na prikazu cvijeta određuje mjesto i vrstu diobe kojom nastaju mikrospore.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P56.2;8;8;BIO-24-002;BIO-19;Građu označenoga dijela cvijeta povezuje s oprašivanjem.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P56.3;8;8;BIO-24-002;BIO-19;Građu i svojstva ploda trešnje povezuje s rasprostranjivanjem.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P57.1;9;9;BIO-38-004;BIO-03;Promjenu mase uzoraka krumpira pripisuje membranskom prijenosu vode.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P57.2;9;9;BIO-38-004;BIO-03;Iz promjena mase razlikuje otopine prema koncentraciji u odnosu na stanice.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P57.3;9;9;BIO-48-003;BIO-27;Na temelju početnog gubitka vode predviđa ishod premještanja uzorka u druge osmotske uvjete.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P58.1;10;10;BIO-20-001;BIO-14;Nakon konzumiranja kave tumači promjenu izlučivanja vode putem nefrona.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P58.2;10;10;BIO-16-003;BIO-03;Povezuje manjak tjelesne vode s promjenom koncentracije krvne plazme.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P58.3;10;10;BIO-20-004;BIO-14;Prepoznaje hormon koji regulira očuvanje vode kroz učinak na nefron.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P59.1;11;11;BIO-12-004;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Razliku u građi kostiju povezuje s funkcijom i opterećenjem.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P59.2;11;11;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Šupljine u kralješcima tumači prema lakšem nošenju dugog vrata.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P59.3;11;11;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Razliku u pneumatizaciji kostiju ptica povezuje s načinom kretanja.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P60.1;12;12;BIO-48-003;BIO-27;Prikazane rezultate koristi pri provjeri početne pretpostavke pokusa.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P60.2;12;12;BIO-47-004;BIO-27;Brojčane rezultate prepoznaje kao sastavnicu odgovarajućeg dijela znanstvenog članka.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P60.3;12;12;BIO-46-004;BIO-26;Povezuje vjerodostojnost rezultata s ponavljanjem i odgovarajućim uzorcima.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P61.1;13;13;BIO-11-003;BIO-04;Staničnu stijenku i membranu povezuje s građom opisane bakterije.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P61.2;13;13;BIO-41-004;BIO-10;Ulogu simbionata u probavilu biljojeda povezuje s probavom biljne stijenke.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P61.3;13;13;BIO-34-003;BIO-23;Iz vremena udvostručenja na više temperatura određuje povoljniji raspon rasta.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P61.4;13;13;BIO-17-006;BIO-04;Istodobnost prijepisa i prevođenja povezuje s prokariotskom organizacijom stanice.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;2;Potvrđeno
+BIO-2018-I-K2-P62.1;14;14;BIO-20-001;BIO-14;Preusmjerenje krvi u krokodila povezuje s okolnostima disanja ili ronjenja.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P62.2;14;14;BIO-12-004;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Vrstu krvi u plućnoj arteriji veže uz prikaz optoka na kopnu.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P62.3;14;14;BIO-20-001;BIO-14;Preusmjereni optok kroz želučanu stijenku povezuje s njezinom funkcijom.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P62.4;15;15;BIO-40-004;BIO-15;Nižu tjelesnu temperaturu povezuje s manjim metaboličkim zahtjevima.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P63.1;15;15;BIO-12-002;BIO-18;Prema grafičkom ciklusu mahovine utvrđuje mijenja li označeni proces ploidnost.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P63.2;15;15;BIO-24-005;BIO-19;Opisuje ulogu označenog procesa unutar životnog ciklusa mahovine.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P63.3;15;15;BIO-12-002;BIO-18;Na slici označava diploidne tvorbe mahovine.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P63.4;15;15;BIO-12-002;BIO-18;Iz zadanog broja kromosoma diploidnog stadija određuje broj u sporama.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P64.1;16;16;BIO-43-003;BIO-24;U mreži označava položaje na kojima se očekuje manji broj jedinki.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P64.2;16;16;BIO-43-003;BIO-24;Predviđa učinak pada brojnosti jedne populacije na nadređene članove mreže.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P64.3;16;16;BIO-43-002;BIO-24;Utvrđuje na kojoj je razini hranidbene mreže najviše raspoložive energije.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P64.4;16;16;BIO-43-003;BIO-24;Prepoznaje trofičku ulogu označenih organizama u prikazanom ekosustavu.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P65.1;17;17;BIO-34-003;BIO-23;Temperaturni optimum izvodi iz maksimuma gustoće vrste B.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P65.2;17;17;BIO-34-003;BIO-23;Iz širine krivulja određuje populaciju veće temperaturne valencije.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P65.3;17;17;BIO-34-003;BIO-23;Očitava temperaturne intervale s najmanjom gustoćom vrste A.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P65.4;17;17;BIO-34-003;BIO-23;U zadanom rasponu uspoređuje smjer promjena brojnosti dviju vrsta.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P66.1;18;18;BIO-12-004;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Prepoznaje označene dijelove dišnog sustava ptice.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P66.2;18;18;BIO-39-004;BIO-01;Uspoređuje djelotvornost opskrbe kisikom kod ptice i sisavca na velikoj visini.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P66.3;18;18;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Oblik krila orla povezuje s mogućnošću jedrenja.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno
+BIO-2018-I-K2-P66.4;18;18;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Prepoznaje kosturnu prilagodbu za prihvat letnih mišića.;d951946680c1edc75fe8d3e8696fc5f838492ff1417c8c1dc4588f8afed42595;3;Potvrđeno

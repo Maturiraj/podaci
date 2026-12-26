@@ -1,0 +1,57 @@
+A1 1.0 Q1 Čimbenici ponašanja nisu izravna provjera predmeta istraživanja. Dodati razliku ponašanja i doživljaja.
+A2 1.3 T2 Horoskop i provjerljivost tvrdnje.
+A3 1.4 T1 Tri grane na primjerima. Provjeriti primjenu ostalih područja rada.
+A4 2.1 T2 Odabir metode. Dodati usporedbu prednosti i ograničenja dviju metoda za isti problem.
+A5 3.4 T2 Objava podataka i etičke obveze istraživača.
+A6 2.3 T1 Tumačenje korelacije. Proširiti na pristran uzorak.
+A7 3.1 T1 Nacrt pokusa s rasvjetom, uzorkom, dvjema skupinama, kontrolom uvjeta, pristankom i mjerom ishoda.
+B1 5.1 T1,T2,Q1 Grupiranje, dubina i konstantnost. Provjeriti i perceptivne varke.
+B2 4.1 T1,T2,Q4 Osjet i percepcija, očekivanje i funkcija percepcije.
+B3 6.2 T1,T2 Vrste dugoročnog pamćenja i zadržavanje broja.
+B4 7.2 T1 Interferencija. Usporediti s drugim uzrocima zaboravljanja.
+B5 7.3 T2 Plan ponavljanja. Tražiti obrazloženje nalazom istraživanja.
+B6 8.1 T2 Klasično uvjetovanje straha. Za druge oblike vidi iduću vezu.
+B6 9.2 T1,T2 Posljedice ponašanja i razlikovanje oblika učenja.
+B7 10.1 T1,Q2 Sastavnice emocionalne reakcije i vrste emocija.
+B8 10.2 T2 Različita procjena istog događaja i emocionalna reakcija.
+B9 10.3 Q5 Aktivacija i uspješnost. Dodati učinak na pamćenje i pažnju.
+B10 11.1 T1,T2 Potrebe i aktivnosti. Provjeriti odnos motivacije i ponašanja.
+B11 13.1 T1 Tjelesna reakcija na stres. Frustraciju provjeriti odvojeno.
+B11 12.3 T1 Prepreka ostvarenju cilja i reakcija na neuspjeh.
+B12 13.2 T2 Primjena na ponovljeni neuspjeh. Dodati reakciju na frustraciju.
+B13 13.3 T1,Q2 Strategije suočavanja. Tražiti obrazloženu usporedbu na istoj situaciji.
+B14 14.1 T1,Q3,Q4 Omjerni IQ, dobne norme i raspodjela. Dodati zadatak o razlikama unutar skupina i među njima.
+B15 15.3 T2 Uspoređivanje sposobnosti dviju generacija.
+B16 14.3 T2,Q2 Kulturna i jezična pristranost te utjecaj nasljeđa. Dodati primjer djelovanja prehrane i školovanja.
+B17 15.1 T1,Q1 Prepoznavanje modela. Usporediti objašnjenja različitih modela za isti uspjeh.
+B18 17.3 T1 Temperament, modeli u obitelji i poticanje među vršnjacima u primjeru dispečera.
+B19 16.1 T1,T2 Psihoanalitički i humanistički pristup. Dodati usporedbu svih traženih pristupa.
+B20 17.2 T1,T2 Izbor tehnike za posao i dob ispitanika.
+B21 18.1 T2 Razlikovanje poremećaja. Za terapije vidi zasebnu vezu.
+B21 19.1 T1,Q1,Q2 Terapijski postupci. Zatražiti usporedbu dvaju načina liječenja.
+B22 19.2 Q3 Zaštitni čimbenik. Dodati procjenu rizične situacije i izvora pomoći.
+B23 19.3 T2,Q4 Školske aktivnosti i prepoznavanje stigmatizacije.
+B24 20.3 Q4 Sazrijevanje. Dopuniti primjerom međudjelovanja nasljeđa i okoline.
+B25 21.2 T1,Q4 Adolescencija i starost. Povezati emocionalne, socijalne i kognitivne promjene kroz više dobi.
+B26 20.1 T2 Piagetova konzervacija u dvjema dobima.
+B27 21.4 T2 Pojam o sebi i samopoštovanje. Provjeriti promjene tijekom razvoja.
+B28 22.1 T1,T2 Roditeljski postupci, stilovi i posljedice ponašanja.
+C1 23.3 T2 Neverbalne poruke. Povezati s atribucijom i oblikovanjem dojma.
+C2 23.1 T1 Dojam pri odabiru kandidata i njegova posljedica.
+C3 24.2 T1 Odnos predrasuda i diskriminacije. Dodati nastanak stavova učenjem.
+C4 24.1 T2 Sastavnice stava. Tražiti i analizu predrasude.
+C5 24.2 T1 Selektivno opažanje ponašanja učenika u timu i održavanje predrasude.
+C6 24.3 Q5 Očekivanja trenera i samoispunjavajuće proročanstvo.
+C7 24.4 Q4 Smanjenje predrasuda. Tražiti obrazloženje uvjeta kontakta.
+C8 25.1 T1,Q3 Natjecanje za resurs. Dodati individualnu razinu sukoba.
+C9 25.2 T1,T2 Dogovor oko korištenja dvorane i asertivna komunikacija.
+C10 25.4 Q1 Prepoznavanje emocija. Dodati razliku između socijalne i emocionalne inteligencije.
+C11 26.0 T2,Q3 Radijska ekipa ilustrira normu, ulogu, neformalni status i kohezivnost.
+C12 26.1 T1,T2,Q4 Utjecaj publike, odgovornost i poslušnost.
+C13 27.2 T1,Q4 Poruke uvjeravanja. Dodati analizu političke kampanje.
+C14 27.3 T2,Q2 Otpornost na nagovor i slabi protuargumenti.
+C15 27.3 T2 Primjena na nagovor vršnjaka. Povezati odluku s konkretnim istraživačkim nalazom.
+C16 28.1 T1 Reakcija prolaznika na nesreću i odluka o pomoći.
+C17 28.2 Q1,Q3 Čimbenici pomaganja i procjena rizika.
+C18 28.3 T2 Plan akcije. Tražiti zasebno objašnjenje doprinosa solidarnosti.
+C19 28.3 T2 Planiranje prosocijalne akcije.

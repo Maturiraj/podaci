@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+GEO-2016-I-K1-P1;4;4;;;Razlikuje grane fizičke i društvene geografije. Katalog nema izravnu stavku o podjeli disciplina.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Povijesna iznimka
+GEO-2016-I-K1-P2;4;4;GEO-21-003;GEO-01;Uspoređuje planete prema duljini rotacije.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P3;4;4;;;Tumači najdulji dan na zadanoj širini prema godišnjem položaju Zemlje, bez izravnog kataloškog ishoda za insolaciju po datumima.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Povijesna iznimka
+GEO-2016-I-K1-P4;4;4;GEO-23-010|GEO-23-011;GEO-08;Veže crnicu istočne Europe uz izvornu vegetaciju.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P5;5;5;GEO-16-008|GEO-16-009;GEO-12|GEO-04;Očitava popis na grafikonu u određenom podtipu ukupnoga kretanja stanovništva.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P6;5;5;GEO-10-006|GEO-22-001;GEO-20|GEO-24;Djelomično. Povezuje pojedini lokalitet kulturne baštine s civilizacijom bez obrazlaganja identiteta ili zaštite.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P7;6;6;GEO-16-012;GEO-13;Djelomično. Razlikuje službene jezike Belgije bez interpretiranja jezične strukture.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P8;6;6;GEO-25-003|GEO-18-013;GEO-16;Odvaja društvene preduvjete poljoprivrede od prirodnih.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P9;6;6;GEO-22-001;GEO-24;Djelomično. Traži saveznu državu jednoga zaštićenoga lokaliteta bez razloga njegove zaštite.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P10;6;6;;;Prepoznaje državu prema njezinu vlastitom nazivu. Nema zasebnog zahtjeva za endonim.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Povijesna iznimka
+GEO-2016-I-K1-P11;6;6;GEO-10-002;GEO-20;Djelomično. Traži članstvo iz jednog povijesnog vala proširenja bez uloge integracije.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P12;7;7;GEO-10-001;GEO-20;Djelomično. Poznaje matičnu državu jedne kompanije bez analize njezina gospodarskog utjecaja.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P13;7;7;GEO-23-009|GEO-25-003;GEO-08|GEO-16;Uspoređuje hrvatske reljefne cjeline prema pogodnosti za ratarstvo.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P14;7;7;GEO-22-007;GEO-24;Djelomično. Poznaje položaj konkretne zaštićene cjeline.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P15;7;7;GEO-15-006|GEO-13-007;GEO-09|GEO-06;Veže rijeku uz reljefnu cjelinu u hrvatskom riječnom sustavu.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P16;7;7;GEO-13-009|GEO-13-011;GEO-07;Razlikuje klimatski podtip zapadne Istre uz njezin geografski položaj.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P17;8;8;;;Povezuje slijed astronomskih datuma s porastom trajanja dana. Nema izravan ishod o duljini dana.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Povijesna iznimka
+GEO-2016-I-K1-P18;8;8;GEO-13-009;GEO-07;Razlikuje termički ekvator od geometrijskoga i od položaja maksimuma zagrijavanja.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P19;8;8;GEO-10-011|GEO-19-005;GEO-20;Razvrstava države prema kategorizaciji ljudskoga razvoja iz razdoblja ispita.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P20;8;8;GEO-25-001;GEO-16;Djelomično. Poznaje vodeće azijske proizvođače određene kulture bez podataka za usporedbu.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P21;9;9;;;Traži poznavanje pojedinih brazilskih susjeda bez tumačenja granica.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Povijesna iznimka
+GEO-2016-I-K1-P22;9;9;GEO-10-002;GEO-20;Djelomično. Razlikuje zajednička članstva u dvjema integracijama prema stanju iz 2015.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P23;9;9;GEO-16-001;GEO-21;Djelomično. Razlikuje županije prema dodiru s dvjema državama bez analize nastanka granice.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P24;9;9;GEO-15-005|GEO-15-006;GEO-09;Razlikuje hrvatske tekućice prema tipologiji oborinskog i snježnog dotoka.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P25;10;10;;;Povezuje topografske znakove s objektima. U novome katalogu nema zasebnoga zahtjeva za tu konvenciju.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Povijesna iznimka
+GEO-2016-I-K1-P26;10;10;GEO-13-009|GEO-13-011;GEO-07;Povezuje svjetske regije s dominantnim klimatskim razredima.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P27;11;11;GEO-18-008|GEO-18-012;GEO-15;Povezuje definicije prostornih oblika velikih gradskih regija.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P28;11;11;GEO-19-007;GEO-17|GEO-03;Djelomično. Razlikuje pojedine rude prema metalu koji daju bez tumačenja geografskoga razmještaja resursa.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P29;12;12;;;Spaja australske upravne regije i gradove prema regionalnoj topografiji. Nema izravnog ishoda.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Povijesna iznimka
+GEO-2016-I-K1-P30;12;12;GEO-17-005|GEO-17-007;GEO-14|GEO-11;Djelomično. Locira četiri imenovane pustinje prema državama bez tumačenja njihova nastanka.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P31;13;13;GEO-15-006|GEO-23-006;GEO-09|GEO-24;Djelomično. Spaja hrvatske ribnjake i rijeke bez procjene održivosti uzgoja.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P32;13;13;GEO-20-006;GEO-18;Djelomično. Povezuje naselja i povijesnu mrežu autocesta bez tumačenja prometne funkcije.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P33;14;14;;;Očitava opću kartografsku boju na topografskoj karti. Katalog nema izravan zahtjev o toj konvenciji.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Povijesna iznimka
+GEO-2016-I-K1-P34;14;14;;;Prepoznaje antičkog učenjaka prema istraživanju Zemljina opsega. Nema izravnog ishoda o povijesti discipline.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Povijesna iznimka
+GEO-2016-I-K1-P35;14;14;GEO-16-012;GEO-13;Razlikuje gospodarsku strukturu prema odnosu aktivnoga i neaktivnoga stanovništva.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P36;15;15;GEO-20-006;GEO-18;Djelomično. Traži ime vodeće putničke luke određenoga grada bez analize njene funkcije.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P37;15;15;GEO-10-002|GEO-10-010;GEO-20|GEO-21;Povezuje kraticu gospodarske skupine s imenovanim brzorastućim državama.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P38;15;15;;;Po površini i povijesnoj državnoj pripadnosti razlikuje pojedine azijske države. Nema izravnog zahtjeva.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Povijesna iznimka
+GEO-2016-I-K1-P39;15;15;GEO-19-007;GEO-17;Prepoznaje energent u imenovanim hrvatskim termoelektranama.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno
+GEO-2016-I-K1-P40;15;15;GEO-15-003|GEO-22-006;GEO-09|GEO-24;Povezuje hrvatske parkove prirode s međunarodnim popisom močvara.;7efad23c8abeb0febc851a94f3754302a5f179c225fc5b4c687d12bb54794f0f;1;Potvrđeno

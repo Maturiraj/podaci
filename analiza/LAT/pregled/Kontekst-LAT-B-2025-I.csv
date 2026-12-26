@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2025-I-1;6;6;LAT-B-34-005;LATB-13;Prevodi niječni glagolski izraz.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-2;6;6;LAT-B-34-005;LATB-10;Prevodi vremenski prijedložni izraz.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-3;6;6;LAT-B-34-005;LATB-07;Prevodi pasivni perfekt.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-4;7;7;LAT-B-34-005;LATB-12;Prevodi rečenicu s akuzativom i infinitivom.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-5;7;7;LAT-B-34-004;LATB-13;Utvrđuje što se spominje u rečenici.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-6;7;7;LAT-B-34-005;LATB-13;Odabire prijevod rečenice s perfektom.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-7;7;7;LAT-B-34-005;LATB-13;Prevodi genitiv množine.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-8;8;8;LAT-B-34-005;LATB-13;Prevodi niječni nepravilni glagol.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-9;8;8;LAT-B-34-001;LATB-10;Određuje službu prijedložnoga izraza.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-10;8;8;LAT-B-34-001;LATB-09;Pronalazi indirektni objekt u rečenici.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-11;8;8;LAT-B-33-009;LATB-01;Prepoznaje latinski glagol za zadano značenje.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-12;9;9;LAT-B-33-009;LATB-01;Prepoznaje značenje imenice.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-13;9;9;LAT-B-33-009;LATB-01;Prepoznaje sinonim glagola.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-14;9;9;LAT-B-33-003;LATB-05;Djelomično. Zadatak uspoređuje veznike u ustaljenom izrazu, što katalog pokriva samo kroz prepoznavanje oblika.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-15;9;9;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam sa značenjem latinske riječi.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-16;9;9;LAT-B-35-001;LATB-15;Imenuje rijeku uz koju je grad osnovan.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-17;10;10;LAT-B-35-005;LATB-15;Razlikuje primorsko rimsko naselje od kopnenih.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-18;10;10;LAT-B-35-001;LATB-15;Imenuje Romulova nasljednika.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-19;10;10;LAT-B-35-001;LATB-16;Imenuje božicu mudrosti.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-20;10;10;LAT-B-35-009;LATB-14;Prepoznaje pravni izraz prema značenju.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-21;12;14;LAT-B-34-004;LATB-13;Zaključuje koji podatak daje dio rečenice.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-22;12;14;LAT-B-34-002;LATB-08;Određuje na koju se riječ odnosi particip.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-23;12;14;LAT-B-34-001;LATB-09;Određuje službu imenice u genitivu.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-24;12;15;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-25;12;15;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice obilježje obnašanja službe.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-26;12;15;LAT-B-34-004;LATB-13;Zaključuje tko je koga poučavao.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-27;12;15;LAT-B-34-001;LATB-09;Pronalazi atribut u rečenici.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-28;12;16;LAT-B-34-004;LATB-13;Zaključuje o ishodu konzulovih pothvata.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-29;12;16;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-30;12;16;LAT-B-34-005;LATB-11;Prevodi namjernu rečenicu.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-31;12;17;LAT-B-34-001;LATB-09;Razlikuje priložne oznake od druge službe.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-32;12;17;LAT-B-34-005;LATB-13;Odabire prijevod dijela rečenice o isključenju iz senata.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-33;12;17;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže neodređena zamjenica.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-34;12;18;LAT-B-34-005;LATB-10;Prevodi mjesni prijedložni izraz.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-35;12;18;LAT-B-34-005;LATB-13;Prevodi rečenicu s rednim pridjevom u predikatnoj službi.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;1;Potvrđeno
+LAT-B-2025-I-36;12;18;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice komu se govornik usprotivio.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-37;12;18;LAT-B-34-001;LATB-09;Određuje službu pridjeva uz imenicu.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-38;12;19;LAT-B-34-001;LATB-09;Pronalazi direktni objekt u rečenici.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-39;12;19;LAT-B-34-004;LATB-13;Utvrđuje što se iznosilo na sprovodu.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-40;12;19;LAT-B-34-005;LATB-13;Prevodi genitiv pokazne zamjenice.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-41;12;20;LAT-B-33-005;LATB-06;Preoblikuje perfekt u futur drugi.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-42;12;20;LAT-B-33-005;LATB-03;Svodi superlativ na pozitiv.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-43;12;20;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-44;12;21;LAT-B-33-004;LATB-06;Gramatički određuje perfektni glagolski oblik.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-45;12;21;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-46;12;21;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na riječ.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-47;12;21;LAT-B-33-005;LATB-02;Preoblikuje sintagmu u množinu.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-48;12;22;LAT-B-33-005;LATB-08;Preoblikuje gerundivni oblik glagola u infinitiv perfekta.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-49;12;22;LAT-B-33-005;LATB-02;Preoblikuje imenicu u nominativ množine.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-50;12;22;LAT-B-33-005;LATB-08;Preoblikuje infinitiv u particip prezenta.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-51;22;22;LAT-B-35-004;LATB-15;Imenuje građevinu na trgu prema namjeni.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-52;22;22;LAT-B-35-001;LATB-15;Imenuje glavnoga neprijatelja Rima.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-53;23;23;LAT-B-35-008;LATB-14;Navodi izreku o neposrednoj opasnosti.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-54;23;23;LAT-B-35-001;LATB-15;Navodi broj ratova s protivnikom.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno
+LAT-B-2025-I-55;23;23;LAT-B-35-002;LATB-15;Navodi latinski naziv za redoslijed službi.;09570ce8ab9eedbc93939046918fbbe7f34b9daba9144d83f7aa4511eb466317;2;Potvrđeno

@@ -1,0 +1,74 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+GRK-2018-I-1;4;6;GRK-09-004;GRK-15;Pronalazi u Demostenovu ulomku odgovor na govornikovo uvodno pitanje.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-2;4;6;GRK-09-004;GRK-15;Utvrđuje kako govor Atenjana treba biti ocijenjen prema ulomku.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-3;4;6;GRK-09-005;GRK-15;Iz konteksta zaključuje o čemu bi trebali razmisliti slušatelji na koje govornik upozorava.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-4;4;7;GRK-09-004;GRK-15;Prepoznaje koji je grad u ulomku prepušten Tebancima.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-5;4;7;GRK-09-004;GRK-15;Prepoznaje što je prema ulomku prepušteno Bizantincima.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-6;8;8;GRK-09-001;GRK-12;Prepoznaje sintaktičku konstrukciju s infinitivom u zadanoj rečenici.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-7;8;8;GRK-09-002;GRK-11;Određuje vrstu pogodbene rečenice.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-8;8;8;GRK-09-002;GRK-11;Određuje značenjsku vrstu veznika zavisne rečenice.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-9;9;9;GRK-10-010;GRK-05;Potpuno opisuje finitni glagolski oblik iz teksta.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-10;9;9;GRK-10-010;GRK-08;Potpuno opisuje infinitiv iz teksta.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-11;9;9;GRK-10-010;GRK-08;Potpuno opisuje particip iz teksta.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-12;10;10;GRK-10-010;GRK-08;Potpuno opisuje aoristni infinitiv.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-13;11;11;GRK-09-007;GRK-13;Prevodi pokaznu zamjenicu u zadanoj rečenici.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-14;11;11;GRK-09-007;GRK-13;Prevodi glagolski oblik u zadanoj rečenici.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-15;11;11;GRK-09-007;GRK-12;Prevodi particip u sklopu rečenice.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-16;14;14;GRK-09-001;GRK-10;Određuje rečeničnu službu glagola s negacijom.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-17;14;14;GRK-09-001;GRK-10;Određuje rečeničnu službu imenske riječi uz prijelazni glagol.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-18;14;14;GRK-09-001;GRK-10;Određuje rečeničnu službu prijedložnoga izraza.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-19;15;15;GRK-09-001;GRK-10;Određuje rečeničnu službu imenice u genitivu.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-20;16;16;GRK-09-006;GRK-15;Bira točan prijevod stihova iz Eshilova ulomka.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-21;16;16;GRK-09-006;GRK-15;Bira točan prijevod rečenice s obzirom na glagolsko vrijeme.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-22;16;16;GRK-09-006;GRK-15;Bira točan prijevod s obzirom na lice glagola i vremensku rečenicu.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-23;17;17;GRK-10-011;GRK-08;Mijenja broj participa.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-24;17;17;GRK-10-011;GRK-03;Mijenja broj oblika pridjeva sa značenjem cjeline.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-25;17;17;GRK-10-011;GRK-04;Mijenja broj pokazne zamjenice.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-26;18;18;GRK-10-011;GRK-02;Mijenja broj imenice treće deklinacije s članom.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-27;19;19;GRK-10-005;GRK-18;Imenuje način uklanjanja hijata u zadanoj riječi.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-28;19;19;GRK-10-006;GRK-18;Bira ispravnu metričku shemu zadanoga stiha.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-29;20;20;GRK-10-008;GRK-01;Stavlja naglasak na zadani padež imenice prve deklinacije.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;1;Potvrđeno
+GRK-2018-I-30;20;20;GRK-10-008;GRK-01;Stavlja naglasak na genitiv množine imenice treće deklinacije.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-31;20;20;GRK-10-008;GRK-01;Stavlja naglasak na nominativ množine imenice prema nominativu jednine.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-32;21;21;GRK-10-011;GRK-05;Tvori indikativ aorista zadanoga glagola u rečenici.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-33;21;21;GRK-10-011;GRK-08;Tvori infinitiv prezenta zadanoga glagola u rečenici.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-34;21;21;GRK-10-011;GRK-08;Tvori particip prezenta zadanoga glagola u rečenici.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-35;22;22;GRK-10-011;GRK-08;Bira glagolski oblik koji odgovara sintaksi rečenice.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-36;22;22;GRK-10-011;GRK-05;Bira lični glagolski oblik koji upotpunjuje stih.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-37;22;22;GRK-10-011;GRK-10;Bira glagolski oblik koji se slaže sa subjektom srednjega roda u množini.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-38;23;23;GRK-10-011;GRK-05;Bira glagolski oblik koji se slaže s licem i brojem subjekta.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-39;24;24;GRK-10-011;GRK-03;Povezuje oblik pridjeva s imenicom istoga roda, broja i padeža.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-40;24;24;GRK-10-011;GRK-03;Povezuje oblik pridjeva srednjega roda s odgovarajućom imenicom.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-41;24;24;GRK-10-011;GRK-03;Povezuje akuzativ množine pridjeva s odgovarajućom imenicom.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-42;24;24;GRK-10-011;GRK-03;Povezuje dativ množine pridjeva s odgovarajućom imenicom.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-43;25;25;GRK-10-011;GRK-04;Bira oblik pokazne zamjenice koji se slaže s imenicom.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-44;25;25;GRK-10-011;GRK-03;Bira oblik pridjeva s dva završetka koji se slaže s imenicom.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-45;25;25;GRK-10-011;GRK-03;Bira oblik pridjeva koji se slaže s imenicom srednjega roda u množini.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-46;26;26;GRK-10-011;GRK-04;Bira oblik pokazne zamjenice u dativu množine.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-47;27;27;GRK-10-009;GRK-08;Prema gramatičkom opisu bira točan oblik aoristnoga participa.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-48;27;27;GRK-10-009;GRK-06;Prema gramatičkom opisu bira točan oblik pasivnoga aorista.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-49;27;27;GRK-10-009;GRK-08;Prema gramatičkom opisu bira točan oblik infinitiva prezenta.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-50;28;28;GRK-10-009;GRK-07;Prema gramatičkom opisu bira točan oblik imperativa aorista.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-51;29;29;GRK-10-012;GRK-13;Navodi rječnički oblik glagola iz participa.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-52;29;29;GRK-10-012;GRK-13;Navodi rječnički oblik imenice druge deklinacije.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-53;29;29;GRK-10-012;GRK-13;Navodi rječnički oblik deponentnoga glagola iz participa.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-54;30;30;GRK-10-012;GRK-13;Navodi rječnički oblik imenice treće deklinacije.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-55;31;31;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za granu gramatike.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-56;31;31;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za postupak vezan uz kamen.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-57;31;31;GRK-12-004;GRK-17;Prepoznaje oblik vladavine prema njegovu temeljnom načelu.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-58;32;32;GRK-11-005;GRK-16;Imenuje prapočetno stanje svijeta u grčkoj mitologiji.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-59;32;32;GRK-11-013;GRK-17;Imenuje kipara povezanoga s radionicom u Olimpiji.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-60;32;32;GRK-11-002;GRK-20;Imenuje filozofa koji pripada kiničkoj školi.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-61;33;33;GRK-11-005;GRK-16;Imenuje božicu prema srodstvu i božanskoj ulozi.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-62;33;33;GRK-11-016;GRK-17;Navodi kazališni naziv za glavnoga glumca.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-63;33;33;GRK-11-002;GRK-18;Imenuje lirskoga pjesnika prema vrsti pjesama.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-64;34;34;GRK-09-010;GRK-20;Prepoznaje Herodotov kriterij pri izboru izvora.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-65;34;34;GRK-10-002;GRK-20;Djelomično. Prepoznaje nauk predsokratovskoga filozofa o prapočelu, a katalog pokriva samo obilježja predstavnika filozofije.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-66;34;34;GRK-12-002;GRK-17;Datira presudnu bitku između Makedonaca i grčkih polisa.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-67;35;35;GRK-11-006;GRK-16;Prepoznaje rješenje zagonetke iz tebanskoga mita.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-68;35;35;GRK-11-007;GRK-16;Povezuje božicu s njezinom svetom životinjom.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;2;Potvrđeno
+GRK-2018-I-69;35;35;GRK-12-001;GRK-17;Razlikuje vojskovođe od osobe poznate po književnom radu (ta je osoba povijesno obnašala i vojnu službu, pa novu česticu treba preciznije sročiti).;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;3;Potvrđeno
+GRK-2018-I-70;35;35;GRK-11-012;GRK-17;Razlikuje grčka svetišta od mjesta koje to nije.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;3;Potvrđeno
+GRK-2018-I-71;35;35;GRK-11-004;GRK-20;Prepoznaje djelo koje ne pripada Ksenofontovu opusu.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;3;Potvrđeno
+GRK-2018-I-72;36;36;GRK-11-004;GRK-18;Razlikuje likove Ilijade od lika iz drugoga ciklusa.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;3;Potvrđeno
+GRK-2018-I-73;36;36;GRK-11-001;GRK-18;Razlikuje pjesničke književne vrste od prozne.;609fcd69ebdc54af0b14f9546d35f0dbfc2aaf789d58f9ed5b812b941cb7485a;3;Potvrđeno

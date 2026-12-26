@@ -1,0 +1,43 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2024-I-K1-P1;6;6;LIU-11-002;LIU-10;Raščlanjuje građu, raspored ili obilježja prikazane arhitekture.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P2;7;7;LIU-10-002;LIU-03;Prepoznaje medij i postupak izrade prema vidljivim svojstvima djela.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P3;8;8;LIU-11-002;LIU-10;Razvrstava primjer prema njegovim stilskim obilježjima.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P4;9;9;LIU-11-002;LIU-10;Raščlanjuje građu, raspored ili obilježja prikazane arhitekture. Čita prostorne odnose u tlocrtu.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P5;10;10;LIU-10-001;LIU-01;Analizira kompoziciju stilizirane ljudske figure iz frontalnoga prikaza.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P6;11;11;LIU-11-002;LIU-10;Raščlanjuje građu, raspored ili obilježja prikazane arhitekture. Polazi od prikazane konstrukcije, pročelja ili prostornoga sklopa.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P7;12;12;LIU-10-001;LIU-01;Čita vidljive poteze kista i izdvaja obilježje koje nije prisutno.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P8;13;13;LIU-13-004;LIU-20;Povezuje sredstva popularne kulture i masovnih medija s promatranim djelom.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P9;14;14;LIU-11-002;LIU-10;Raščlanjuje građu, raspored ili obilježja prikazane arhitekture. Čita položaj elemenata u presjeku.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P10;15;15;LIU-11-010;LIU-13;Tumači odnos skulpture i javnoga urbanog prostora.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P11;16;16;LIU-10-004;LIU-06;Djelomično. Prepoznaje temu prema likovnim motivima. Puna usporedba prikaza iz različitih razdoblja nije zadana. Razlučuje glavnu temu prema vidljivim motivima.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P12;17;17;LIU-11-002;LIU-10;Razvrstava primjer prema njegovim stilskim obilježjima.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P13;18;18;LIU-10-006;LIU-05;Razlikuje umjetnički zahvat u krajoliku prema obliku i kontekstu izvedbe.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P14;19;19;LIU-10-001;LIU-01;Prepoznaje način redanja i organizacije figura na reljefnom prikazu.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P15;20;20;LIU-11-008;LIU-13;Raščlanjuje prostornu organizaciju i sastavnice urbanističke cjeline.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P16;21;21;LIU-10-001;LIU-18;Analizira ili određuje vizualnu organizaciju filmskoga kadra ili fotografije.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P17;22;22;LIU-11-002;LIU-10;Raščlamba pročelja prema označenim elementima.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P18;23;23;LIU-12-009;LIU-03;Povezuje oblogu različitih zgrada s materijalom.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P19;24;24;LIU-10-002;LIU-03;Razlikuje postupke izrade kipa po vidljivim tragovima.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P20;25;25;LIU-10-004;LIU-06;Djelomično. Razlikuje slikarske teme prema prikazanim motivima. Zadatak ne traži obrazloženu usporedbu prikaza.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P21;26;26;LIU-13-004;LIU-20;Uspoređuje društvene teme u različitim vizualnim oblicima.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P22;27;27;LIU-11-002;LIU-10;Prepoznaje položaj kiparskih cjelina u arhitekturi antičkoga hrama.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P23;28;28;LIU-10-001;LIU-01;Razlikuje oblike slikarstva prema mjestu izvedbe i vrsti podloge.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P24;29;29;LIU-11-012;LIU-25;Povezuje prikaze urbanističkih cjelina s gradovima.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P25;30;30;LIU-12-002;LIU-16;Razvrstava ikonografske postupke prema oblikovanju svetoga sadržaja.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P26;31;31;LIU-10-006;LIU-05;Uspoređuje sredstva i zamisli konceptualnih i izvedbenih radova.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;1;Potvrđeno
+LIU-2024-I-K1-P27.1;32;32;LIU-10-001;LIU-04;Grafički izdvaja traženo obilježje na slikovnom predlošku.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;2;Potvrđeno
+LIU-2024-I-K1-P27.2;32;32;LIU-10-001;LIU-01;Analizira vidljive likovne elemente i njihovu ulogu u oblikovanju cjeline. Razlikuje prostorni odnos kiparske mase i podloge.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;2;Potvrđeno
+LIU-2024-I-K1-P28.1;33;33;LIU-10-001;LIU-04;Grafički izdvaja traženo obilježje na slikovnom predlošku.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;2;Potvrđeno
+LIU-2024-I-K1-P28.2;33;33;LIU-10-003;LIU-08;Razvrstava primjer prema njegovim stilskim obilježjima.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;2;Potvrđeno
+LIU-2024-I-K1-P29.1;34;34;LIU-10-001;LIU-18;Grafički označava traženi kompozicijski ili prostorni element kadra.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;3;Potvrđeno
+LIU-2024-I-K1-P29.2;34;34;LIU-10-001;LIU-18;Analizira ili određuje vizualnu organizaciju filmskoga kadra ili fotografije. Uspoređuje mjerilo prikazanoga lika i okolnoga prostora.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;3;Potvrđeno
+LIU-2024-I-K1-P30.1;35;35;LIU-10-008;LIU-25;Prepoznaje povijesni i stilski odnos prikazanih djela.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;3;Potvrđeno
+LIU-2024-I-K1-P30.2;35;35;LIU-11-012;LIU-25;Identificira autora prikazanoga djela.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;3;Potvrđeno
+LIU-2024-I-K1-P31.1;36;36;LIU-10-003;LIU-08;Razvrstava prikazane primjere kronološki prema vidljivim stilskim obilježjima. Redoslijed treba opravdati stilskim pokazateljima i čitanjem razlika među djelima.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;3;Potvrđeno
+LIU-2024-I-K1-P31.2;36;36;LIU-11-002;LIU-10;Razvrstava primjer prema njegovim stilskim obilježjima.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;3;Potvrđeno
+LIU-2024-I-K1-P32.1;37;37;LIU-11-002;LIU-10;Grafički izdvaja traženi arhitektonski element ili usklađuje pogled i tlocrt. Čita prostorne odnose u tlocrtu.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;4;Potvrđeno
+LIU-2024-I-K1-P32.2;37;37;LIU-11-002;LIU-10;Raščlanjuje građu, raspored ili obilježja prikazane arhitekture. Čita prostorne odnose u tlocrtu.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;4;Potvrđeno
+LIU-2024-I-K1-P33.1;38;38;LIU-12-002;LIU-16;Na prikazu izdvaja element potreban za ikonografsku ili tematsku analizu.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;4;Potvrđeno
+LIU-2024-I-K1-P33.2;38;38;LIU-12-002;LIU-16;Čita ikonografsko značenje motiva, atributa ili likova u prikazanom djelu.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;4;Potvrđeno
+LIU-2024-I-K1-P34.1;39;39;LIU-13-001;LIU-19;U prikazu pronalazi motiv bitan za razumijevanje reprezentacije moći ili društvenoga komentara.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;4;Potvrđeno
+LIU-2024-I-K1-P34.2;39;39;LIU-13-001;LIU-19;Povezuje likovni prikaz s povijesnim kontekstom ili iskazivanjem moći.;41fa29abc1ad63ae500fedd7f0a83fd3818a2a76fe0218d0a52052cbbcd86a76;4;Potvrđeno

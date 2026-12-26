@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2023-II-K1-P17.1;20;20;LIU-11-002;LIU-10;Na pročelju prepoznaje okrugli otvor prema položaju i obliku.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P17.2;20;20;LIU-11-002;LIU-10;Izduženi vertikalni završetak raščlambe prepoznaje kao zasebni gotički graditeljski ukras.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P17.3;20;20;LIU-11-002;LIU-10;Plitki pravokutni članak razlikuje od slobodnostojećeg stupa.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P17.4;20;20;LIU-11-002;LIU-10;Prati istaknuti vodoravni profil koji završava ili dijeli građevno tijelo.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P18.1;21;21;LIU-11-002;LIU-10;Prvu građevinu identificira prema arhitektonskim elementima vezanim uz obavljanje obreda.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P18.2;21;21;LIU-11-003;LIU-12;Po organizaciji kuće i vanjskom volumenu prepoznaje prvotnu namjenu stanovanja.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P18.3;21;21;LIU-11-002;LIU-10;Javnu arhitekturu povezuje s izvornom uporabom prostora za izlaganje.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P18.4;21;21;LIU-11-002;LIU-10;Masivni obodni i obrambeni oblik prepoznaje kao trag fortifikacijske namjene.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P19.1;22;22;LIU-10-002;LIU-03;Kiparski materijal povezuje s toplinskim učvršćivanjem nakon oblikovanja.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P19.2;22;22;LIU-10-002;LIU-03;Obrađenu organsku masu prepoznaje prema uklanjanju materijala odgovarajućim alatom.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P19.3;22;22;LIU-10-002;LIU-03;Iz oblika izdvojenih iz čvrste podloge određuje način obrade kamena.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P19.4;22;22;LIU-10-002;LIU-03;Metalnu figuru povezuje s oblikovanjem u kalupu i naknadnom obradom površine.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P20.1;23;23;LIU-10-004;LIU-06;Temu utvrđuje prema odijevanju i gestama otmjene društvene skupine.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P20.2;23;23;LIU-10-004;LIU-06;Sliku razvrstava prema prepoznatljivoj radnji svakodnevnog života.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P20.3;23;23;LIU-13-001;LIU-19;Zbivanje povezuje s konkretnim javnim događajem ili osobama povijesnog značenja.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P20.4;23;23;LIU-10-004;LIU-06;Prema likovima i njihovim atributima određuje prizor iz mitološke pripovijesti.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P21.1;24;24;LIU-13-004;LIU-20;Umnožene proizvode i reklamni jezik čita kao kritički komentar usmjeren na potrošnju.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P21.2;24;24;LIU-12-010;LIU-17;Prepoznatljivu tehničku napravu ili stroj povezuje s prikazom promjene uvjetovane industrijom ili tehnologijom.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P21.3;24;24;LIU-13-004;LIU-20;Figuralno oblikovanje povezuje s kulturno proizvedenim očekivanjima o tjelesnom izgledu.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P21.4;24;24;LIU-13-006;LIU-20;Simboliku zajedništva i javno usmjerenu poruku tumači kao političku propagandu.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P22.1;25;25;LIU-11-005;LIU-14;Skulpturu lokalizira na uspravnoj strani ulaznog otvora.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P22.2;25;25;LIU-11-005;LIU-14;Skulpturalne figure povezuje s nizom oko zakrivljene arhitektonske profilacije otvora.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P22.3;25;25;LIU-11-005;LIU-14;Središnju figuru povezuje s nosačem koji dijeli portal na dva ulaza.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P22.4;25;25;LIU-11-005;LIU-14;Reljefni prikaz smješta unutar gornjeg polukružnog polja iznad ulaza.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P23.1;26;26;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;U prikazu razdvaja različite istodobne poglede na isti predmet ili prostor.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P23.2;26;26;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Perspektivni postupak određuje prema širenju rubova prema dubini umjesto prema zajedničkom nedogledu.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P23.3;26;26;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Prostorni učinak čita prema smjenjivanju toplih i hladnih boja.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P23.4;26;26;LIU-10-001;LIU-01|LIU-05|LIU-02|LIU-04;Vidljive rubove i prostorne pravce povezuje s organizacijom zajedničkog sjecišta.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P24.1;27;27;LIU-11-009;LIU-13;Povezuje raspored trga s razmjernim, pročišćenim i geometrijski uređenim prostorom.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P24.2;27;27;LIU-11-009;LIU-13;Naglašeni scenski učinak trga smješta u barokni prostorni kontekst.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P24.3;27;27;LIU-11-009;LIU-13;Trg povezuje s namjernom manipulacijom tlocrta i odstupanjima od pravilne prostorne sheme.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P24.4;27;27;LIU-11-009;LIU-13;Zatvoreniji trg i odnos prema zbijenoj uličnoj mreži tumači u povijesnom okviru gotičkog urbanizma.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P25.1;28;28;LIU-12-002;LIU-16;Izdvojeni motiv u slici čita kao simbol s prenesenim sakralnim značenjem.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P25.2;28;28;LIU-12-002;LIU-16;Prepoznaje način kojim je prikazani sadržaj reduciran na mali broj znakova.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P25.3;28;28;LIU-12-002;LIU-16;Nejednake veličine likova objašnjava njihovom različitom sakralnom važnošću.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P25.4;28;28;LIU-12-002;LIU-16;Iz povezanosti likova i njihovih postupaka rekonstruira prikazani pripovjedni događaj.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P26.1;29;29;LIU-10-006;LIU-05;Prepoznaje oblik umjetničkog događaja utemeljenog na izvedbi i okolnostima njezina trajanja.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P26.2;29;29;LIU-10-006;LIU-05;Rad razvrstava prema odnosu prema ulici i intervenciji u javnu okolinu.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P26.3;29;29;LIU-10-006;LIU-05;Uporabu prirodnog prostora i materijala razlikuje od prenošenja krajolika na slikovnu podlogu.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno
+LIU-2023-II-K1-P26.4;29;29;LIU-10-006;LIU-05;Elektroničku pokretnu sliku prepoznaje kao nosivi medij, a ne samo kao dokument rada.;724a75aa971d400647b195b185429f4dd06485500a668669701ab9f9e8899324;1;Potvrđeno

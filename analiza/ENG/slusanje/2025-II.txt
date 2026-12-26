@@ -1,0 +1,45 @@
+A 2 0 181 12 Razlikovati umjetničku namjeru govornika od društvenog komentara i mogućnosti zarade.
+A 2 33 214 14 Iz promjene odnosa prema publici zaključiti što govornici stvaranje danas znači.
+A 2 73 254 12 Razlikovati okolnosti ulaska u umjetnost i razlog zbog kojega joj se govornik vraća.
+A 2 108 289 14 Prepoznati što govornik izdvaja kao svrhu svojega rada među mjerilima umjetničkog uspjeha.
+A 2 146 327 12 Razlučiti početno zadovoljstvo stvaranjem od sadašnjega cilja.
+A 4 0 35 13 Povezati odluku o učenju jezika s namjerom govornice i razlikovati je od sporednih koristi.
+A 4 69 102 13 Razlučiti osobnu pohvalu pojedinoj vrsti rada od onoga što govornica samo preporučuje posjetiteljima.
+A 4 134 164 13 Razlikovati prvu motivaciju za prijavu od pogodnosti koje govornik tek očekuje.
+A 4 193 224 13 Razlikovati prijašnje putovanje i putovanje s popisa želja od potvrđenoga odredišta.
+A 4 254 288 13 Odvojiti kriterij kojem sugovornik daje prednost od drugih uvjeta za najam.
+A 4 324 361 14 Iz završnoga komentara razlučiti osjećaj nakon utakmice od razočaranja na početku.
+A 4 395 430 14 Iz promjena raspoloženja i primjera uspjeha izvesti cjelovitu procjenu osobe.
+A 4 465 498 12 Odrediti središnju temu govora iza primjera o mašti, raspoloženju i empatiji.
+A 6 0 173 13 Povezati promjenu termina drugoga angažmana s nemogućnošću redovitog pohađanja predmeta.
+A 6 30 203 13 Usporediti učestalost nastave i zahtjeve pojedinih izbornih predmeta.
+A 6 48 221 13 Razlikovati alternativne aktivnosti za sudjelovanje od uvjeta za opravdavanje izostanaka.
+A 6 79 252 13 Razlikovati praktičnu korist predmeta od mogućnosti dobivanja bodova u redovnoj nastavi.
+A 6 109 282 13 Odvojiti privremenu zamjenu iz inozemstva od nastavnika koji su redovito zaduženi za predmet.
+A 6 139 312 14 Iz podataka o slobodnim mjestima i listi čekanja zaključiti o interesu učenika.
+A 8 0 161 13 Razlikovati osobni motiv za pokretanje tvrtke od ponuđenoga obiteljskog poslovnog modela.
+A 8 43 204 13 Odvojiti područje kojim se njegova tvrtka stvarno bavi od općenitih ciljeva drugih tvrtki.
+A 8 63 224 13 Razlikovati najteži izazov pri pokretanju poslovanja od poteškoća koje je lakše savladao.
+A 8 95 256 12 Izdvojiti glavni poslovni savjet među prijedlozima o rastu i suradnicima.
+A 8 115 275 13 Odvojiti zamjerku uvjetima rada od drugih poslovnih briga navedenih u razgovoru.
+A 8 135 296 13 Razlikovati prioritet za budući razvoj od mogućeg širenja i partnerstava.
+B 2 0 87 5 Odrediti svrhu poruke o kvaru prema preuzimanju odgovornosti za trošak.
+B 2 13 100 5 Razlikovati kritiku kupljenog proizvoda od zahtjeva za pomoći u rješavanju problema.
+B 2 33 120 5 Prepoznati uvjet pod kojim govornica prihvaća skuplji prijedlog.
+B 2 50 137 5 Iz odgovora izdvojiti stav prema ponuđenoj pomoći u traženju posla.
+B 2 67 154 5 Razlikovati mišljenje o predloženom poklonu od podatka o cijeni i dostupnosti.
+B 4 1 46 7 ?Izravno provjeriti slijed izgovorenih slova. Automatski prijepis različito zapisuje izgovoreno prezime.
+B 4 92 123 7 Razlikovati razmatrane haljine od završnog izbora prema prigodi i dojmu.
+B 4 150 188 8 Iz različitih želja članova obitelji i zaključka razgovora odrediti kamo idu.
+B 4 226 266 7 ?Provjeriti cijene i odnos novoga iznosa prema prijašnjemu. ASR izostavlja neke izgovorene brojke.
+B 4 309 346 8 Razlikovati što Andy najviše ističe od kratkih reakcija na pojedinosti zabave.
+B 6 0 118 7 Razlikovati očev motiv za početak vježbanja od početnoga stava djevojke.
+B 6 24 142 6 Utvrditi zašto je konkretna igra bila pogodna za provjeru sposobnosti.
+B 6 52 170 6 Iz opisa načina podučavanja i reakcije izdvojiti odnos prema vježbanju.
+B 6 71 189 7 Razlikovati dob na prvom natjecanju od broja mečeva i dobi drugih natjecateljica.
+B 6 91 209 6 Odvojiti sadašnju procjenu vlastite karijere od očeva stava o uspjehu.
+B 8 0 120 7 Razlikovati najavljenu opasnost od nevremena koje se već udaljilo.
+B 8 25 145 7 Utvrditi posljedicu nevremena na jugu i odvojiti je od posljedica koje nisu prijavljene.
+B 8 52 172 7 Iz rezultata ankete utvrditi najčešću reakciju nakon najave opasnosti.
+B 8 72 192 7 Razdvojiti postupak prijatelja od ranije primljenoga savjeta.
+B 8 99 219 7 ?Potvrditi izgovoreni sat i razlikovati sljedeću vremensku prognozu od večernjeg razgovora. ASR nejasno bilježi najavu.

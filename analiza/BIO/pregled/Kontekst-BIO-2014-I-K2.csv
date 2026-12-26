@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2014-I-K2-P45.1;4;4;BIO-47-002;BIO-26;Prepoznaje dio mikroskopa koji osvjetljava preparat.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P45.2;4;4;BIO-47-002;BIO-26;Identificira označenu sastavnicu mikroskopa.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P45.3;4;4;BIO-47-003;BIO-27;Objašnjava izračun ukupnog povećanja svjetlosnoga mikroskopa.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P45.4;4;4;BIO-47-002;BIO-26;Prepoznaje dio mikroskopa za izoštravanje slike.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P46.1;5;5;BIO-11-001;BIO-02;Razlikuje glatki i hrapavi endoplazmatski retikulum na shemi stanice.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P46.2;5;5;BIO-11-001;BIO-02;Povezuje doradu bjelančevina s organelom u sekrecijskom putu.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P46.3;5;5;BIO-11-001;BIO-02;Povezuje označenu staničnu tvorbu s njezinom ulogom.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P46.4;5;5;BIO-38-004;BIO-03;Razvrstava način membranskoga prijenosa glukoze.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P47.1;6;6;BIO-15-001;BIO-05;Razvrstava pepelnice u skupinu gljiva.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P47.2;6;6;BIO-24-006;BIO-18;Povezuje nastanak askospora s tipom stanične diobe.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P47.3;6;6;BIO-19-001;BIO-13;Povezuje tip biljne bolesti s odgovarajućim načelom zaštite.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P47.4;6;6;BIO-15-001;BIO-05;Prepoznaje drugoga parazitskog predstavnika gljiva na vinovoj lozi.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P48.1;7;7;BIO-24-002;BIO-19;Povezuje prekid mirovanja s početkom razvoja biljke.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P48.2;7;7;BIO-24-002;BIO-19;Prepoznaje razvojni učinak izlaganja biljke niskoj temperaturi.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P48.3;7;7;BIO-48-002;BIO-27;Iz kalendara očitava razdoblje cvatnje biljke.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P48.4;7;7;BIO-16-002;BIO-09;Povezuje biljne regulacijske tvari s klijanjem.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P49.1;8;8;BIO-24-005;BIO-19;Prepoznaje označene životne stadije žabe.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P49.2;8;8;BIO-12-004;BIO-11;Prepoznaje razvojni stadij žabe prema načinu disanja.;316e89fea2d7009f4adb3965d801a82e41141055846afa39ba6b8d93d2eb8f57;1;Potvrđeno
+BIO-2014-I-K2-P49.3;8;8;BIO-15-002;BIO-05;Povezuje vodozemce i ribe prema zajedničkom pretku.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P49.4;8;8;BIO-22-001;BIO-25;Prepoznaje endem podzemnih krških voda.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P50.1;9;9;BIO-48-002;BIO-27;Očitava maksimum krivulje primarnoga imunosnog odgovora.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P50.2;9;9;BIO-18-005;BIO-13;Uspoređuje vrijeme do odgovora u dvjema imunosnim reakcijama.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P50.3;9;9;BIO-18-005;BIO-13;Povezuje prebolijevanje vodenih kozica s tipom aktivne imunosti.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P50.4;9;9;BIO-18-005;BIO-13;Povezuje dugotrajnu imunološku memoriju s vrstom imunosnih stanica.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P51.1;10;10;BIO-12-004;BIO-16;Prepoznaje označeni dio potpornoga sustava.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P51.2;10;10;BIO-16-005;BIO-10;Povezuje nedostatak minerala s promjenom kosti.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno
+BIO-2014-I-K2-P51.3;10;10;BIO-17-011;BIO-15;Povezuje životno razdoblje žena s promjenom rizika osteoporoze.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P51.4;10;10;BIO-13-003;BIO-01;Prepoznaje ulogu hrskavice na spojevima kostiju.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P52.1;11;11;BIO-29-006;BIO-20;Iz rodoslovlja određuje genotip označene osobe.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P52.2;11;11;BIO-29-006;BIO-20;Određuje genotip oboljelih osoba dviju generacija.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P52.3;11;11;BIO-29-006;BIO-20;Iz spolno vezanoga križanja određuje genotip označenog potomka.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P52.4;11;11;BIO-29-006;BIO-20;Objašnjava različite ishode među sinovima iste nositeljice.;316e89fea2d7009f4adb3965d801a82e41141055846afa39ba6b8d93d2eb8f57;2;Potvrđeno
+BIO-2014-I-K2-P53.1;12;12;BIO-48-003;BIO-27;Iz povijesnog prikaza tumači promjenu koncentracije stakleničkih plinova.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P53.2;12;12;BIO-35-003;BIO-23;Povezuje temperaturne promjene s prilagodbom biljaka u geološkoj prošlosti.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P53.3;12;13;BIO-32-001;BIO-22;Povezuje promjenu u građi lista s mutacijom i prirodnom selekcijom.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P53.4;12;13;BIO-32-003;BIO-22;Povezuje način fosilizacije biljnog materijala s geološkim dokazima.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P54.1;14;14;BIO-41-004;BIO-10;Prepoznaje prikazanoga razlagača prema njegovu načinu prehrane.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P54.2;14;14;BIO-43-003;BIO-24;Sastavlja tročlani hranidbeni lanac od prikazanih organizama.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P54.3;14;14;BIO-34-002;BIO-23;Povezuje prikazani kopneni ekosustav s odgovarajućim biomom.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno
+BIO-2014-I-K2-P54.4;14;14;BIO-34-002;BIO-23;Povezuje šumsku pticu sa slojem šume u kojemu živi.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;4;Potvrđeno

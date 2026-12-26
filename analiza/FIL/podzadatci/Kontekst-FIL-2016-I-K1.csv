@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIL-2016-I-K1-P1.1;4;4;FIL-09-001;FIL-02;Razvrstava pitanje o tome što postoji prema njegovu filozofskom predmetu.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P1.2;4;4;FIL-09-001;FIL-01;Djelomično. Identificira disciplinu koja razmatra valjanost iskaza. Formalna logika nije izdvojeno područje kataloga FIL-a.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P1.3;4;4;FIL-14-001;FIL-16;Razvrstava pitanje legitimne vlasti prema području filozofije.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P1.4;4;4;FIL-11-001;FIL-06;Razvrstava pitanje o znanju prema njegovu predmetu.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P2.1;4;4;FIL-10-002;FIL-04;Povezuje Demokrita s odgovarajućim učenjem o materiji i počelima.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P2.2;4;4;FIL-10-002;FIL-05;Povezuje Sartrea s pravcem koji polazi od ljudske egzistencije i samoodređenja.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P2.3;4;4;FIL-13-003;FIL-15;Povezuje Seneku s pripadajućom antičkom etičkom školom.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P2.4;4;4;FIL-11-005;FIL-09;Povezuje Jamesa s odgovarajućim pristupom istini i praktičnim učincima.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P3.1;5;5;FIL-10-001;FIL-03;Djelomično. Povezuje djelo o razvoju svijesti i duha s autorom. Izravno provjerava autorstvo.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P3.2;5;5;FIL-11-002;FIL-06;Djelomično. Povezuje djelo o uporabi jezika s autorom. Katalog nema zaseban ishod filozofije jezika.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P3.3;5;5;FIL-14-007;FIL-18;Djelomično. Povezuje djelo o ugovornoj političkoj zajednici s autorom. Izravno provjerava autorstvo.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno
+FIL-2016-I-K1-P3.4;5;5;FIL-11-001;FIL-06;Djelomično. Povezuje antički korpus o zaključivanju s autorom. Zadatak ne traži primjenu logičke metode.;65732d395b7b82426606c33fa0f30fe130bfa197a135a4b05e87708180d9fd41;1;Potvrđeno

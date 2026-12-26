@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2016-II-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na riječ sa slijedom ci.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-2;4;4;LAT-B-33-003;LATB-05;Prepoznaje vrstu riječi.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-3;4;4;LAT-B-34-001;LATB-09;Određuje službu zamjenice u dativu.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-4;4;4;LAT-B-33-005;LATB-03;Preoblikuje prilog u komparativ.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-5;5;5;LAT-B-33-005;LATB-05;Preoblikuje imperativ jednine u množinu.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-6;6;6;LAT-B-33-005;LATB-08;Preoblikuje infinitiv prezenta u infinitiv perfekta.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-7;6;6;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-8;6;6;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-9;7;7;LAT-B-33-006;LATB-04;Upisuje posvojnu zamjenicu usklađenu s imenicom.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-10;7;7;LAT-B-33-006;LATB-03;Upisuje pridjev usklađen s imenicom.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik glagola.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-12;8;8;LAT-B-33-008;LATB-01;Navodi antonim imenice.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-13;8;8;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-14;8;8;LAT-B-33-008;LATB-01;Navodi latinsku riječ za zadani pojam.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-15;9;9;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje glagola iz izreke.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-16;10;10;LAT-B-35-008;LATB-14;Odabire izraz za nepripremljen nastup.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-17;10;10;LAT-B-35-003;LATB-16;Imenuje vrstu rimske gradske kuće.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-18;10;10;LAT-B-35-001;LATB-16;Imenuje božanskoga praoca Rimljana.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-19;10;10;LAT-B-35-001;LATB-15;Određuje što su najstarije rimske zakonske ploče.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-20;11;11;LAT-B-35-007;LATB-15;Smješta rimski slavoluk u hrvatski grad.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-21;12;14;LAT-B-34-004;LATB-13;Odgovara na latinskom što je car priredio.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-22;12;14;LAT-B-34-005;LATB-13;Odabire prijevod dijela rečenice s brojem i genitivom.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-23;12;14;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-24;12;15;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice u čiju je čast darivanje.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-25;12;15;LAT-B-34-004;LATB-13;Odgovara na latinskom komu je dar namijenjen.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-26;12;15;LAT-B-34-005;LATB-12;Odabire prijevod rečenice s akuzativom i infinitivom.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-27;12;16;LAT-B-34-005;LATB-13;Prevodi imenicu s genitivom vrste.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-28;12;16;LAT-B-34-004;LATB-13;Zaključuje o obnovi starog običaja.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-29;12;17;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi broj.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-30;12;17;LAT-B-34-004;LATB-13;Odgovara na latinskom kakvi su plesovi prikazani.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-31;12;17;LAT-B-34-004;LATB-13;Zaključuje gdje je car upisao svoje ime.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-32;12;18;LAT-B-34-004;LATB-13;Utvrđuje iz teksta kakvi su hramovi obnovljeni.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-33;12;18;LAT-B-34-002;LATB-03;Određuje s kojom se riječi slaže pridjev.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-34;12;18;LAT-B-34-005;LATB-13;Odabire prijevod dijela rečenice o posvećenju.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-35;12;19;LAT-B-34-004;LATB-13;Odgovara čiji je forum naveden.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-36;12;19;LAT-B-33-005;LATB-02;Mijenja broj prijedložne sintagme.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-37;12;19;LAT-B-33-005;LATB-04;Preoblikuje neodređenu zamjenicu u dativ.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-38;12;19;LAT-B-33-005;LATB-07;Preoblikuje aktivni perfekt u pasivni.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;1;Potvrđeno
+LAT-B-2016-II-39;12;19;LAT-B-33-004;LATB-06;Gramatički određuje konjunktiv pluskvamperfekta.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-40;12;20;LAT-B-33-005;LATB-03;Preoblikuje superlativ u komparativ.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-41;20;20;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskom imenicom.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-42;20;20;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik imenice.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-43;20;20;LAT-B-33-008;LATB-01;Navodi sinonim glagola.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-44;20;20;LAT-B-35-001;LATB-16;Imenuje braću boga mora.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-45;21;21;LAT-B-35-004;LATB-15;Navodi latinsko ime glavnoga rimskog trga.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-46;21;21;LAT-B-35-007;LATB-15;Smješta rimski zid u provinciju.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-47;21;21;LAT-B-35-001;LATB-15;Imenuje carevog nasljednika.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-48;21;21;LAT-B-35-007;LATB-15;Navodi današnje ime carskoga mauzoleja.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-49;21;21;LAT-B-35-003;LATB-16;Razlikuje dijelove termi od gradske ulice.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno
+LAT-B-2016-II-50;22;22;LAT-B-35-008;LATB-14;Prepoznaje izreku povezanu s antičkim kazalištem.;ab90b6bef4c82a5160ae669fcbac333db7ec2540b9d8144970b2f9c539f5ae0e;2;Potvrđeno

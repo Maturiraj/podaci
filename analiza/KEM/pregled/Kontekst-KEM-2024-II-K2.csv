@@ -1,0 +1,34 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2024-II-K2-P1.1;4;4;KEM-13-015;KEM-30;Imenuje ciklički diol prema strukturnoj formuli.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;2;Potvrđeno
+KEM-2024-II-K2-P1.2;4;4;KEM-13-012;KEM-16;Piše formulu soli prema nazivu.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;2;Potvrđeno
+KEM-2024-II-K2-P2;5;5;KEM-11-004;KEM-06;Iz masenih udjela određuje nemetal i formulu drugog oksida.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;2;Potvrđeno
+KEM-2024-II-K2-P3.1;6;6;KEM-19-004;KEM-43;Računa reakcijsku entalpiju iz oslobođene topline.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;2;Potvrđeno
+KEM-2024-II-K2-P3.2;6;6;KEM-19-002;KEM-43;Određuje je li reakcija egzotermna ili endotermna.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;2;Potvrđeno
+KEM-2024-II-K2-P4.1;7;7;KEM-16-002;KEM-07;Računa volumen kiseline za reakciju s karbonatom.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;3;Potvrđeno
+KEM-2024-II-K2-P4.2;7;7;KEM-12-011;KEM-19;Predviđa kiselost otopine soli.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;3;Potvrđeno
+KEM-2024-II-K2-P5.1;8;8;KEM-12-007;KEM-09;Računa ebulioskopsku konstantu iz povišenja vrelišta.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;3;Potvrđeno
+KEM-2024-II-K2-P5.2;8;8;KEM-14-003;KEM-05;Crta Lewisovu strukturu molekule.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;3;Potvrđeno
+KEM-2024-II-K2-P6.1;9;9;KEM-16-009;KEM-22;Određuje oksidacijski broj karbonilnog ugljika u esteru.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;3;Potvrđeno
+KEM-2024-II-K2-P6.2;9;9;KEM-17-003;KEM-31;Piše jednadžbu lužnate hidrolize estera.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;4;Potvrđeno
+KEM-2024-II-K2-P6.3;9;9;KEM-17-009;KEM-42;Računa prosječnu brzinu trošenja reaktanta iz tablice.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;4;Potvrđeno
+KEM-2024-II-K2-P7.1;10;10;KEM-13-011;KEM-45;Očitava volumen plina s mjerne skale na slici.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;4;Potvrđeno
+KEM-2024-II-K2-P7.2;10;10;KEM-20-004;KEM-26;Piše anodnu reakciju elektrolize vode.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;4;Potvrđeno
+KEM-2024-II-K2-P7.3;11;11;KEM-20-007;KEM-26;Računa vrijeme elektrolize za zadanu množinu vode.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;4;Potvrđeno
+KEM-2024-II-K2-P8.1;11;11;KEM-12-010|KEM-16-003;KEM-19;Računa pH smjese nakon neutralizacije uz reaktant u suvišku.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;4;Potvrđeno
+KEM-2024-II-K2-P8.2;11;11;KEM-12-009;KEM-13;Određuje konjugiranu bazu kiseline.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P9.1;12;12;KEM-16-007;KEM-14;Predviđa produkt reakcije metalnog oksida s vodom.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P9.2;12;12;KEM-16-008;KEM-14;Piše jednadžbu reakcije nitrida s vodom.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P9.3;12;12;KEM-17-001;KEM-23;Piše polureakciju redukcije nemetala.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P9.4;12;12;KEM-14-007;KEM-03;Prikazuje raspored elektrona po ljuskama.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P10.1;13;13;KEM-18-002;KEM-17;Računa ravnotežni parcijalni tlak iz konstante.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P10.2;13;13;KEM-11-006;KEM-08;Računa broj molekula plina iz tlaka jednadžbom stanja.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P10.3;13;13;KEM-18-004;KEM-18;Procjenjuje utjecaj dodatka reaktanta na ravnotežu.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P10.4;13;13;KEM-15-002;KEM-41;Određuje međumolekulske interakcije polarne molekule.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P11.1;14;14;KEM-17-002;KEM-30;Predviđa produkt redukcije aldehida.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P11.2;14;14;KEM-17-002;KEM-31;Predviđa produkt oksidacije aldehida.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;5;Potvrđeno
+KEM-2024-II-K2-P11.3;14;14;KEM-17-005;KEM-30;Određuje vrstu reakcije hidrogenacije aldehida.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;6;Potvrđeno
+KEM-2024-II-K2-P11.4;14;14;KEM-15-001;KEM-29;Crta ketonski izomer aldehida.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;6;Potvrđeno
+KEM-2024-II-K2-P12.1;15;15;KEM-14-001;KEM-30;Imenuje označenu funkcijsku skupinu.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;6;Potvrđeno
+KEM-2024-II-K2-P12.2;15;15;KEM-11-003;KEM-06;Računa maseni udio vodika u spoju.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;6;Potvrđeno
+KEM-2024-II-K2-P12.3;15;15;KEM-18-001;KEM-17;Iz izraza za konstantu piše jednadžbu reakcije.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;6;Potvrđeno
+KEM-2024-II-K2-P12.4;15;15;KEM-15-003;KEM-03;Piše elektronsku konfiguraciju aniona.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;6;Potvrđeno

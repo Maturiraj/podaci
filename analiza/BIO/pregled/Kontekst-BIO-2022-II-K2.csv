@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2022-II-K2-P41.1;4;4;BIO-20-004;BIO-14;Prepoznaje dio neurona koji prenosi signal izravno mišiću.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P41.2;4;4;BIO-20-004;BIO-14;Povezuje oštećenje označene strukture s provođenjem živčanoga impulsa.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P42.1;5;5;BIO-34-001;BIO-22;Tumači podatke o nasljednom doprinosu neandertalaca ljudskim populacijama.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P42.2;5;5;BIO-34-001;BIO-22;Povezuje fosilnu građu s razlikama među predstavnicima roda Homo.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P43.1;6;6;BIO-34-003;BIO-23;Iz slikovnog prikaza očitava toleranciju populacije na kisik.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P43.2;6;6;BIO-34-003;BIO-23;Određuje širinu tolerancije populacije prema otopljenom kisiku.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P44.1;7;7;BIO-48-002;BIO-27;Uspoređuje specifičnu potrošnju kisika dviju prikazanih vrsta.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P44.2;7;7;BIO-42-003;BIO-15;Povezuje specifičnu potrošnju kisika s energetskim zahtjevima vrste.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P45.1;8;8;BIO-12-004;BIO-11;Prepoznaje shemu optjecajnoga sustava čovjeka.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P45.2;8;8;BIO-12-004;BIO-11;Iz sheme razlikuje arterije od ostalih žila.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P45.3;8;8;BIO-12-006;BIO-11;Uspoređuje krv iz srca vodozemaca i sisavaca prema oksigeniranosti.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P46.1;9;9;BIO-12-002;BIO-18;Prepoznaje faze u kojima kromosom sadržava dvije molekule DNA.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P46.2;9;9;BIO-11-004;BIO-04;Uspoređuje građu istog kromosoma u dvjema fazama.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P46.3;9;9;BIO-24-008;BIO-18;Računa broj mitotskih ciklusa potreban za nastanak zadane skupine stanica.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P47.1;10;10;BIO-48-003;BIO-27;Iz podataka povezuje dob ispitanica s maksimalnom potrošnjom kisika.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P47.2;10;10;BIO-42-004;BIO-07;Povezuje kondiciju i potrošnju kisika s proizvodnjom ATP-a.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P47.3;10;10;BIO-18-001;BIO-13;Povezuje redovitu aktivnost s aerobnim kapacitetom.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P48.1;11;11;BIO-12-006;BIO-11;Uspoređuje dišnu građu prikazanih životinja.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P48.2;11;11;BIO-12-005;BIO-16;Povezuje šuplje kosti s prilagodbom za kretanje.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P48.3;11;11;BIO-42-003;BIO-15;Prepoznaje vrste koje održavaju stalnu tjelesnu temperaturu.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;2;Potvrđeno
+BIO-2022-II-K2-P49.1;12;12;BIO-18-006;BIO-13;Povezuje mjerenje specifičnih antitijela s osjetljivošću na pelud.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P49.2;12;12;BIO-18-006;BIO-13;Povezuje izloženost peludu s izraženošću simptoma.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P49.3;12;13;BIO-18-006;BIO-13;Prepoznaje tvari koje potiču reakciju preosjetljivosti.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P50.1;14;14;BIO-34-002;BIO-23;Iz obilježja biljke zaključuje o dostupnosti vode u tlu.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P50.2;14;14;BIO-46-003;BIO-26;Prepoznaje mjereni ishod istraživanja djelovanja herbicida.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P50.3;14;14;BIO-43-003;BIO-24;Iz obilježja primarnih proizvođača tumači njihov doprinos energiji hranidbene mreže.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P51.1;15;15;BIO-43-006;BIO-24;Na shemi označuje smjer pada raspoložive kemijske energije.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P51.2;15;15;BIO-43-003;BIO-24;Prepoznaje prikaz trofičkih razina prema broju organizama.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P51.3;15;15;BIO-43-003;BIO-24;Iz hranidbenih veza predviđa učinak promjene brojnosti kukca na biljnu biomasu.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P52.1;16;16;BIO-47-004;BIO-27;Prepoznaje mjesto prikazanog rezultata u strukturi znanstvenog rada.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P52.2;16;16;BIO-46-003;BIO-26;Izdvaja zavisnu varijablu iz opisa istraživanja klijanja.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P52.3;16;16;BIO-41-003;BIO-10;Povezuje početno klijanje s energijom iz rezervi sjemenke.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P53.1;17;17;BIO-43-001;BIO-24;Povezuje osnovu hidrotermalnog ekosustava s izvorom energije.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P53.2;17;17;BIO-14-004;BIO-05;Razvrstava primarne proizvođače hidrotermalnog ekosustava.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P53.3;17;17;BIO-34-002;BIO-23;Povezuje preživljavanje cjevastoga mnogočetinaša s njegovim simbiontima.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P53.4;17;17;BIO-43-001;BIO-24;Predviđa posljedicu prestanka izvora energije za primarnu proizvodnju.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P54.1;18;18;BIO-30-003;BIO-21;Prepoznaje posljedicu kromosomskog loma nastalog prije replikacije.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P54.2;18;18;BIO-30-003;BIO-21;Povezuje promjenu kromosoma s mogućim ishodom mitoze.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P54.3;18;18;BIO-30-003;BIO-21;Povezuje deleciju dijela jezgre s generacijom u ciklusu mahovine.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno
+BIO-2022-II-K2-P54.4;18;19;BIO-27-001;BIO-17;Povezuje djelovanje ligaze sa spajanjem dijelova okosnice molekule DNA.;3cc92a11d8b3e447e94508be59efb0048eaec4977762212d833c6b13b30e84bc;3;Potvrđeno

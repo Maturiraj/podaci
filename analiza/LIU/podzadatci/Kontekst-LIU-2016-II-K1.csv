@@ -1,0 +1,25 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2016-II-K1-P17.1;19;19;LIU-11-002;LIU-10;Razvrstava prvi tlocrt prema broju zaobljenih krakova i središnjem ustroju.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P17.2;19;19;LIU-11-002;LIU-10;Razvrstava drugi tlocrt prema spoju pravokutnog i kratkih zaobljenih dijelova.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P17.3;19;19;LIU-11-002;LIU-10;Razvrstava treći tlocrt prema obuhvatu i rasporedu radijalnih proširenja.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P17.4;19;19;LIU-11-002;LIU-10;Razvrstava četvrti tlocrt prema produljenju glavne osi i poprečnoj raščlambi.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P18.1;20;20;LIU-10-001;LIU-04;Klasificira vrstu slike prema izvedbi detaljnog prizora grada i polja.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P18.2;20;20;LIU-10-001;LIU-04;Klasificira krilnu slikanu cjelinu prema obliku i odnosu prema oltarnom prostoru.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P18.3;20;20;LIU-10-001;LIU-04;Klasificira višefiguralni prizor prema obliku slikane površine i arhitektonskom kontekstu.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P18.4;20;20;LIU-10-001;LIU-04;Klasificira kružni figuralni prikaz prema strukturi njegove obojene površine.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P19.1;21;21;LIU-11-012;LIU-25;Povezuje zvjezdoliku planiranu utvrdu s gradom iz popisa.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P19.2;21;21;LIU-11-012;LIU-25;Povezuje nepravilno razvedenu povijesnu urbanu cjelinu s gradom iz popisa.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P19.3;21;21;LIU-11-012;LIU-25;Povezuje prikaz s ortogonalnom mrežom i pravokutnim otvorenim prostorima s gradom iz popisa.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P19.4;21;21;LIU-11-012;LIU-25;Povezuje grad kružne konfiguracije na uzvisini s ponuđenim imenima.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P20.1;22;22;LIU-10-001;LIU-01;Djelomično. Razvrstava Andaluzijskog psa prema filmskoj vrsti. Ta razdioba služi kao povijesna dopuna aktualnom katalogu.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P20.2;22;22;LIU-10-001;LIU-01;Djelomično. Razvrstava Let iznad kukavičjeg gnijezda prema filmskoj vrsti. Ta razdioba služi kao povijesna dopuna aktualnom katalogu.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P20.3;22;22;LIU-10-001;LIU-01;Djelomično. Razvrstava Moderna vremena prema filmskoj vrsti. Ta razdioba služi kao povijesna dopuna aktualnom katalogu.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P20.4;22;22;LIU-10-001;LIU-01;Djelomično. Razvrstava Vertigo prema filmskoj vrsti. Ta razdioba služi kao povijesna dopuna aktualnom katalogu.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P21.1;23;23;LIU-10-002;LIU-03;Prepoznaje materijal bloka s urezanim pojedinostima prema dodiru ploha i obradi.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P21.2;23;23;LIU-10-002;LIU-03;Prepoznaje materijal glatke zaobljene skulpture s otvorom.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P21.3;23;23;LIU-10-002;LIU-03;Prepoznaje materijal dinamične figuralne skulpture prema završnoj obradi.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P21.4;23;23;LIU-10-002;LIU-03;Prepoznaje materijal lomljenih ploha skulpturalne glave.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P22.1;24;24;LIU-12-002;LIU-16;Određuje slikarsku temu prizora s figurama unutar prostranog tamnog krajobraza.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P22.2;24;24;LIU-12-002;LIU-16;Određuje temu figuralne kompozicije prema odnosima prikazanih osoba.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P22.3;24;24;LIU-12-002;LIU-16;Određuje temu krajolika s mnoštvom ljudi i njihovim aktivnostima.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno
+LIU-2016-II-K1-P22.4;24;24;LIU-12-002;LIU-16;Određuje temu prizora prema predmetima, hrani i posuđu u središtu kompozicije.;12cfeebf5c5ff34ab795377fd42d41defa53f41f8dc4d9569e9a9a8de591467e;1;Potvrđeno

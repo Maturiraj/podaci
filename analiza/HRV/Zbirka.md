@@ -18,7 +18,7 @@ U šest se pred tvornicom skupilo dvadeset krojačica. Za dvanaest sati rada sva
 
 ### N
 
-Urednica školskog lista predlaže da knjižnica utorkom ostane otvorena do 19 sati. Učenici druge smjene izlaze u 18 sati, upravo kad knjižnica zatvara vrata. U rujnu je zato njih 30 zatražilo dulje radno vrijeme. U listopadu je knjižnica probno radila sat dulje. Broj posjeta utorkom porastao je s 80 na 120. Oko trećine listopadskih posjeta bilo je nakon 18 sati. Učenici prve smjene i dalje dolaze češće od učenika druge smjene. Njima odgovara jutarnji termin. U čitaonici su u listopadu promijenjeni zastori. „Zar bi raspored trebao odlučivati o tome tko može do knjige?” pita urednica. Smatra da je produljenje najpravednije rješenje. Predlaže još mjesec dana praćenja jer su u listopadu počele i pripreme za natjecanja. Prije glasovanja pošaljite vijeću svoje iskustvo.
+Urednica školskog lista predlaže da knjižnica utorkom ostane otvorena do 19 sati. Učenici druge smjene izlaze u 18 sati, upravo kad knjižnica zatvara vrata. U rujnu je zato njih 30 zatražilo dulje radno vrijeme. U listopadu je knjižnica probno radila sat dulje. Broj posjeta utorkom porastao je s 80 na 120. Oko trećine listopadskih posjeta bilo je nakon 18 sati. Učenici prve smjene i dalje dolaze češće od učenika druge smjene. Dok su učenici druge smjene ujutro na treningu, učenici prve smjene imaju stanku između sati. Njima odgovara jutarnji termin. U čitaonici su u listopadu promijenjeni zastori. „Zar bi raspored trebao odlučivati o tome tko može do knjige?” pita urednica. Smatra da je produljenje najpravednije rješenje. Predlaže još mjesec dana praćenja jer su u listopadu počele i pripreme za natjecanja. Prije glasovanja pošaljite vijeću svoje iskustvo.
 
 ### T
 
@@ -31,11 +31,16 @@ Listopad | 80 | 40 | 120
 
 ### M
 
-Objava bez potpisa tvrdi da 100 % učenika želi dulji rad knjižnice. Izvor je anketa s deset odgovora u grupi „Čitam navečer”. Anonimni autor poziva na kupnju članske iskaznice. Školski list donosi broj posjeta iz evidencije knjižnice i navodi datume mjerenja.
+Anonimna objava · SVI ŽELE DULJI RAD!
+Za dulji rad  ██████████  100 %
+Kupite člansku iskaznicu već danas!
+Sitnim slovima ispod oglasa piše da se svih deset dobrovoljnih sudionika ankete u grupi „Čitam navečer” izjasnilo za dulji rad knjižnice.
+
+Školski list donosi broj posjeta iz evidencije knjižnice i navodi datume mjerenja.
 
 ### S
 
-Urednica školskog lista u članku „Još jedan sat” zagovara produljenje rada knjižnice. Za vježbu upotrijebi tekst N. Riječ je o kratkim koracima za pripremu sažetka, ne o cjelovitom ispitu.
+Urednica školskog lista u članku „Još jedan sat” zagovara produljenje rada knjižnice. Slijedi tekst N za vježbanje pojedinih koraka sažimanja.
 
 ### E
 
@@ -59,11 +64,11 @@ Karta za povratak. Potvrđuje je pretposljednja rečenica.
 
 izdvojiti izravno navedenu temu teksta, namjenu i ideju teksta
 
-**Polazište P** · Izdvoji izrijekom navedenu temu, svrhu i ideju pisma.
+**Polazište P** · Izdvoji izrijekom navedenu temu, svrhu i ideju pisma. Za svaku navedi riječ ili izraz koji te usmjerio.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Odlazak od kuće, ohrabrenje primatelja i očuvanje bliskosti unatoč udaljenosti.
+Izraz „o odlasku od kuće” imenuje temu. Namjerna rečenica „da te ohrabrim” otkriva svrhu. Tvrdnja da „odlazak ne prekida bliskost” izriče ideju. Sama riječ „odlazak” ne govori zašto je pismo napisano.
 
 </details>
 
@@ -267,11 +272,11 @@ Učenici prve smjene dolaze češće od učenika druge.
 
 odrediti namjenu teksta
 
-**Polazište N** · Čemu služi završni poziv?
+**Polazište N** · Koja je namjena cijeloga članka i čemu služi završni poziv?
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Potiče učenike da prije odluke dostave iskustva vijeću.
+Urednica želi pridobiti čitatelje za dulji rad knjižnice i uključiti ih u donošenje odluke. Prijedlog obrazlaže rasporedom i podatcima o posjetima, a na kraju poziva učenike da vijeću prenesu svoja iskustva.
 
 </details>
 
@@ -343,7 +348,7 @@ odrediti upućivačke odnose u tekstu na temelju gramatičkih i logičkih povezn
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Na učenike prve smjene. Povezuju ih češći dolasci i termin koji im odgovara.
+Na učenike prve smjene. Upravo su oni subjekt glavne surečenice i mogu doći ujutro za vrijeme stanke, dok je druga skupina zauzeta treningom.
 
 </details>
 
@@ -423,11 +428,11 @@ Najprije pokazuje potrebu, zatim nudi podatke i tek tada traži sudjelovanje uč
 
 procijeniti kako stilski postupci kojima se autor koristi pridonose ostvarivanju namjene teksta
 
-**Polazište N** · Procijeni bi li za službeni zapisnik bilo bolje retoričko pitanje ili neutralan prikaz rasporeda. Obrazloži.
+**Polazište N** · Kako uredničino pitanje o rasporedu podupire njezin prijedlog? Zamijeni ga rečenicom za službeni zapisnik i procijeni što se time mijenja.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Neutralan prikaz preciznije bilježi činjenice. Retoričko pitanje prikladnije je za zagovaranje jer usmjerava čitatelja prema stavu.
+Pitanje počinje riječju „zar” i navodi čitatelja da odbaci ograničavanje pristupa knjigama. Tako urednica pitanje radnoga vremena predstavlja kao pitanje pravednosti. U zapisnik bi moglo ući „Nastava druge smjene završava u vrijeme zatvaranja knjižnice.” Činjenica ostaje, a čitatelj sam prosuđuje je li raspored pravedan.
 
 </details>
 
@@ -435,11 +440,11 @@ Neutralan prikaz preciznije bilježi činjenice. Retoričko pitanje prikladnije 
 
 procijeniti kako struktura teksta pridonosi namjeni teksta
 
-**Polazište N** · Procijeni prijedlog da se iz članka izbaci podatak o natjecanjima kako bi završetak bio uvjerljiviji.
+**Polazište N** · Zašto se nakon podatka o rastu posjeta spominju natjecanja, a tek potom poziv učenicima? Što bi se promijenilo izostavljanjem podatka o natjecanjima?
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Zaključak bi zvučao odlučnije, ali bi se izgubilo drugo moguće objašnjenje rasta i oslabio temelj za odgovornu odluku.
+Rast posjeta ide u prilog prijedlogu. Podatak o pripremama uvodi drugo moguće objašnjenje rasta pa završni poziv na prikupljanje iskustava ima jasnu svrhu. Bez ograde bi zaključak zvučao odlučnije, ali bi se stvorio dojam da je produljenje jedini mogući uzrok.
 
 </details>
 
@@ -447,11 +452,11 @@ Zaključak bi zvučao odlučnije, ali bi se izgubilo drugo moguće objašnjenje 
 
 procijeniti točnost i vjerodostojnost teksta na temelju obilježja teksta (odabira jezika, povezanosti teme i strukture, izvora, grafičkih elemenata)
 
-**Polazište M** · Procijeni tvrdnju o svim učenicima s obzirom na uzorak, interes autora i školski izvor.
+**Polazište M** · Procijeni tvrdnju o svim učenicima. Objasni kako na vjerodostojnost utječu istaknuti postotak, raspored informacija, izbor ispitanika i poziv na kupnju. Što se može provjeriti u školskome izvoru?
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Deset samoodabranih čitatelja ne predstavlja cijelu školu. Prodaja stvara interes, a evidencija posjeta ne mjeri stav svih učenika. Treba širi uzorak i provjerljiv izvor.
+Naslov „SVI” i puni stupac sugeriraju jednoglasnost cijele škole. Tek sitna napomena ispod oglasa otkriva da je sudjelovalo deset dobrovoljaca iz čitateljske grupe. Postotak može biti točan za tih deset odgovora, ali ne opravdava zaključak o svima. Prodajni interes traži dodatnu provjeru. Evidencija potvrđuje posjete, a za mišljenje učenika trebalo bi ispitati reprezentativan uzorak.
 
 </details>
 
@@ -507,13 +512,20 @@ Socijalnu karakterizaciju. Materijalni položaj objašnjava odluku lika.
 
 ### [HRV-18-005](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=18) · H01, H02, H03, H04, H05, H06, H07, H08, H09, H10, H32
 
-svrstati primjere iz književnih tekstova u književno djelo, književnopovijesno razdoblje ili prema književnoteorijskim pojmovima * Napomena: Obrazovni ishodi vezani su uz obvezatna književna djela navedena u tablici 4. Čitanje književnoga teksta – obvezatni književni tekstovi i djela propisana predmetnim kurikulumom prema ishodu SŠ HJ B.3.2. (Biblija, Homerovi epovi Ilijada i Odiseja, odabrani srednjovjekovni nacionalni epovi, Eneida Publija Vergilija Marona, Judita Marka Marulića, Osman Ivana Gundulića).
+Dva ulomka iz iste drame · radni prijevod s engleskoga<br>
+<br>
+I.<br>
+BERNARDO: Tko je ondje?<br>
+FRANCISCO: Ne, ti meni odgovori. Stani i otkrij tko si!<br>
+<br>
+II.<br>
+„Predstava je zamka u koju ću uhvatiti kraljevu savjest.”
 
-Poveži tri prizora s djelom i piscem. Straža na zidinama, pojava očeva duha, predstava kao provjera kraljeve krivnje.
+Prepoznaj djelo i pisca prema dvama ulomcima. Odredi kojemu prizoru pripada svaki i objasni što ih povezuje.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Hamlet, William Shakespeare. Zajedno ta tri prizora razlikuju dramu od drugih tragedija.
+William Shakespeare, Hamlet. Na početku prvoga čina Bernardo i Francisco traže da se sugovornik otkrije. Na kraju drugoga čina Hamlet planira otkriti kraljevu krivnju pomoću predstave. U prvome prizoru sumnja se odnosi na identitet stražara, a u drugome na skriveni zločin.
 
 </details>
 
@@ -611,7 +623,7 @@ Poveži Bašćansku ploču s pismom i približnim vremenom nastanka te objasni v
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Glagoljica, oko 1100. godine. Važan je rani pisani spomenik hrvatskoga jezika.
+Bašćanska ploča nastala je oko 1100. godine. Glagoljična slova pokazuju prijelaz od oblih prema uglatim oblicima. U crkvenoslavenskome tekstu prepoznaju se hrvatske jezične značajke. Ploča bilježi darovanje zemlje i spominje kralja Zvonimira.
 
 </details>
 
@@ -709,7 +721,7 @@ primjenjivati norme hrvatskoga standardnog jezika
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Učenici bi htjeli dulje radno vrijeme. Obvezno ispraviti oblik htjeli.
+„Učenici bi htjeli dulje radno vrijeme.” U množini glagolski pridjev radni glasi „htjeli”, a u jednini muškoga roda „htio”. Zamjenom izraza „duži rad” preciziramo da je riječ o radnome vremenu knjižnice.
 
 </details>
 
@@ -741,25 +753,34 @@ Sumnja usporava osvetu i potiče Hamletovu samostalnu provjeru. Dvojba o Duhu od
 
 ### [HRV-21-002](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=21) · H27
 
-uspoređivati, povezivati, zaključivati, obrazlagati i procjenjivati, citirati, parafrazirati i oprimjerivati kako bi se razradili ključni argumenti
+William Shakespeare, Hamlet · radni prijevod s engleskoga<br>
+<br>
+Duh u I. činu, 5. prizoru<br>
+„Osveti moje gnusno i neprirodno umorstvo.”<br>
+<br>
+Hamlet u II. činu, 2. prizoru<br>
+„Predstava je zamka u koju ću uhvatiti kraljevu savjest.”
 
-**Polazište E** · Usporedi dva prizora, parafraziraj Duhov zahtjev i navedi kratak citat iz svojega izdanja uz objašnjenje.
+**Polazište E** · Usporedi Duhov zahtjev i Hamletovu odluku. Prvi navod parafraziraj, a dio drugoga citiraj i objasni kako podupire tvoj zaključak.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Duh zahtijeva osvetu, a Hamlet na dvoru traži vlastitu potvrdu. Citat mora biti točan, smješten u prizor i povezan s tvrdnjom.
+Duh traži da sin kazni njegova ubojicu. Hamlet, međutim, prije osvete želi ispitati kraljevu reakciju. Na kraju monologa zamišlja kako će „uhvatiti kraljevu savjest”. Metafora hvatanja otkriva da predstavu shvaća kao način razotkrivanja skrivene krivnje. Citat je uklopljen u vlastitu rečenicu i protumačen.
 
 </details>
 
 ### [HRV-21-003](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=21) · H27
 
-izdvojiti tematske, strukturne i stilske posebnosti zadanoga ulomka i povezati ih s djelom u cjelini
+Shakespeare, Hamlet. Kako Hamletova potreba za provjerom istine utječe na njegovo djelovanje? Osloni se na susret s Duhom i predstavu pred dvorom. Za citate se služi svojim izdanjem drame. Slijede vježbe pojedinih kriterija.<br>
+<br>
+William Shakespeare, Hamlet, II. čin, 2. prizor · završetak monologa, radni prijevod s engleskoga, izostavljen dio označen zagradama.<br>
+„Duh što sam ga vidio možda je đavao. […] Trebam pouzdaniji oslonac od toga. Predstava je zamka u koju ću uhvatiti kraljevu savjest.”
 
-**Polazište E** · Izdvoji motiv, strukturni postupak i obilježje izraza koji podupiru tezu.
+**Polazište E** · Izdvoji motiv, strukturni postupak i obilježje izraza u ulomku. Poveži ih s izvedbom pred dvorom.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Sumnja, predstava u predstavi i upitne formulacije u monolozima. Za svaki element objasniti kako otkriva nesigurnost.
+Sumnja u Duha dovodi do odluke da se prikupi dokaz. U monologu Hamlet sam sebi oblikuje plan, a njegova završna metafora predočuje predstavu kao zamku. Na dvoru se ta najava ostvaruje postupkom predstave u predstavi. Kraljeva reakcija Hamletu postaje znak koji je tražio.
 
 </details>
 
@@ -803,11 +824,11 @@ Prvi donosi tvrdnju o sumnji i dokaz iz susreta s Duhom. Drugi povezuje tu dvojb
 
 upotrebljavati rječnik primjeren stilu školskoga eseja i rasponu
 
-**Polazište E** · Preoblikuj „Hamlet kuži da nešto ne štima i ide to skužiti.”
+**Polazište E** · Preoblikuj „Hamlet kuži da nešto ne štima i ide to skužiti.” Imenuj izvor dvojbe i odaberi dva različita glagola za sumnju i djelovanje.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Hamlet posumnja u istinitost iskaza pa odluči provjeriti kraljevu krivnju. Traži se precizan rječnik bez razgovornih izraza.
+„Hamlet sumnja u istinitost Duhova iskaza pa odlučuje provjeriti kraljevu krivnju.” Glagol „sumnja” imenuje stanje lika, a „provjeriti” svrhu postupka. Izraz „Duhova iskaza” otkriva što je upitno. Tako se uklanjaju razgovorni izrazi i neodređeno ponavljanje.
 
 </details>
 
@@ -815,11 +836,11 @@ Hamlet posumnja u istinitost iskaza pa odluči provjeriti kraljevu krivnju. Tra�
 
 upotrebljavati književnoteorijske i književnopovijesne pojmove
 
-**Polazište E** · Objasni razliku između monologa i predstave u predstavi u svojoj argumentaciji.
+**Polazište E** · Kako Hamlet u monologu i predstavi u predstavi pristupa svojoj obvezi osvete? Oblikuj argument povezujući oba postupka s renesansnom tragedijom osvete.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Monolog iznosi unutarnji sukob, a umetnuta predstava djeluje kao provjera pred drugim likovima. Oba pojma treba protumačiti na primjeru.
+U renesansnoj tragediji osvete očekuje se da sin kazni očeva ubojicu. Hamlet u monologu nakon susreta s glumcima preispituje vlastitu neodlučnost i pouzdanost Duhova iskaza. U predstavi u predstavi pred kraljem se prikazuje prizor nalik ubojstvu njegova brata. Tako privatna dvojba prelazi u javnu provjeru. Odgoda osvete postaje sredstvo traženja dokaza.
 
 </details>
 
@@ -881,7 +902,7 @@ HR SŠ A.4.3. Učenik čita u skladu s određenom svrhom raspravljačke tekstove
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Razlikovati tvrdnju, dokaze i ograničenja dvaju izvora. Obrazložiti odluku.
+Objava može biti razlog da se ispita interes, ali deset dobrovoljaca nije dovoljno za trajnu odluku. Provjerio bih koliko različitih učenika zaista dolazi poslije 18 sati i koliki bi bili troškovi dodatnoga rada.
 
 </details>
 
@@ -929,7 +950,7 @@ HR SŠ A.4.4. Učenik piše raspravljačke tekstove u kojima ostvaruje obilježj
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Izložiti sud, dokaz o pristranosti uzorka i odgovor na moguću obranu ankete.
+„Svih deset sudionika podupire prijedlog, što vrijedi uzeti u obzir. Ipak, u grupi za večernje čitanje najlakše ćemo pronaći upravo učenike kojima taj termin odgovara. Prije zaključka o cijeloj školi pitajmo učenike obiju smjena, uključujući one koji rijetko posuđuju knjige.” Odgovor priznaje što anketa pokazuje i objašnjava zašto je potreban širi uzorak.
 
 </details>
 
@@ -1229,7 +1250,7 @@ HR SŠ C.1.1. Učenik prosuđuje utjecaj medijskih tekstova na svakodnevni živo
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Povezati tvrdnju o većini s pritiskom na odluku i navesti provjeru prije kupnje.
+Poruka da svi podupiru produljenje može stvoriti pritisak da se kupnjom pridruži većini. Anketa se odnosi na radno vrijeme, a ne na kupnju iskaznice. Prije plaćanja valja provjeriti izdavatelja i što je u cijenu uključeno.
 
 </details>
 
@@ -1241,7 +1262,7 @@ HR SŠ C.2.1. Učenik prosuđuje utjecaj medijskih tekstova na oblikovanje živo
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Razlikovati poticaj čitanju i stvaranje dojma da svi moraju imati isti raspored.
+Ponavljanje može učenika podsjetiti da odvoji vrijeme za knjigu. Ako se uz poruku stalno pojavljuje riječ „svi”, može steći pogrešan dojam da mora čitati navečer čak i kad mu bolje odgovara jutro.
 
 </details>
 
@@ -1253,7 +1274,7 @@ HR SŠ C.3.1. Učenik prosuđuje utjecaj medijskih tekstova na oblikovanje stavo
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Objasniti privid jednodušnosti i moguću marginalizaciju manjine.
+Netko tko ne želi produljenje mogao bi pomisliti da je jedini i prešutjeti prigovor. Postotak opisuje samo odgovore ljudi iz grupe pa se iz njega ne može zaključiti koliko je učenika izvan grupe protiv prijedloga.
 
 </details>
 
@@ -1265,7 +1286,7 @@ HR SŠ C.4.1. Učenik kritički procjenjuje utjecaj medijskih tekstova na doživ
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Objasniti kako suženi uzorak može pretvoriti jednu naviku u mjerilo identiteta.
+Ako se grupa „Čitam navečer” prikaže kao glas svih čitatelja, večernji termin može postati navodno mjerilo ozbiljnoga čitanja. Učenik koji svakoga jutra čita sat vremena pokazuje zašto termin nije mjera čitateljske navike.
 
 </details>
 
@@ -1381,13 +1402,17 @@ Povezati odnos prema hrani, tijelu i ratnoj prijetnji.
 
 ### [HRV-D15-006](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=15) · H32, H29
 
-Matoš, Antun Gustav, Camao, Cvijet sa raskršća, Kip domovine leta 188*
+A. G. Matoš, Camao · Kamenski promatra portret. „[...] mrke, nespokojne oči uperio je sa slike na njega kao ždrijela pune dvocijevke.”<br>
+<br>
+A. G. Matoš, Cvijet sa raskršća · Prepričan prizor. Izabela želi ostati sa Solusom. Putnik je privučen djevojkom, no odlučuje nastaviti put sam.<br>
+<br>
+A. G. Matoš, Kip domovine leta 188* · Pepica odbija pobjeći pred vojskom. „Nedem, Joškec, nedem! Kaj mi moreju ovi grintavci? Ja nis’ niš kriva!” U završnici pripovjedač kaže „I nju i njega zakopaše krišom – krišom, dragi čitaoče, krišom…”
 
-Kako se u trima novelama mijenja odnos stvarnosti i zamišljenoga?
+Što u opisu portreta otkriva doživljaj opasnosti u Kamenskoga? Usporedi ga s Pepičinim odnosom prema prijetnji.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Usporediti ulogu papige u noveli „Camao”, susret s Izabelom u Cvijetu sa raskršća i simbolički prikaz domovine u Kipu domovine leta 188*.
+Oči su uspoređene s cijevima napunjene puške. Kamenski nepomičan portret doživljava kao oružje upereno u sebe. Pepici prijeti stvarna vojska, ali ona se poziva na svoju nedužnost. U prvome prizoru strah oživljava sliku, a u drugome povjerenje u pravednost potiskuje strah.
 
 </details>
 
@@ -1441,13 +1466,18 @@ Povezati obrazovanje, materijalne prepreke i društveni položaj.
 
 ### [HRV-D15-011](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=15) · H32, H30
 
-Šimić, Antun Branko, izbor iz poezije
+A. B. Šimić, Zapuštena · ulomak<br>
+<br>
+I dok žena stojeći po strani<br>
+Čeka<br>
+vučje lice jelo proguta<br>
+i ode
 
-Kako raspored stihova usmjerava čitanje odabrane pjesme?
+Prepiši ulomak kao jednu rečenicu. Što se mijenja kad glagol „Čeka” prestane biti zaseban stih?
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Imenovati pjesmu te obrazložiti učinak dvaju prijeloma stiha ili grafičkih isticanja.
+U prozi pogled odmah prelazi s čekanja na jelo. U pjesmi zaseban redak zadržava čitatelja uz ženinu radnju. Glagoli „proguta” i „ode” zatim u dva kratka koraka dovršavaju dolazak drugoga lika. Razlika u trajanju naglašava neravnopravnost susreta.
 
 </details>
 
@@ -1635,13 +1665,17 @@ Povezati odnos prema hrani, tijelu i ratnoj prijetnji. Svaki argument mora imati
 
 ### [HRV-D21-006](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=21) · H27, H29
 
-Matoš, Antun Gustav, izbor iz novela
+A. G. Matoš, Camao · Kamenski promatra portret. „[...] mrke, nespokojne oči uperio je sa slike na njega kao ždrijela pune dvocijevke.”<br>
+<br>
+A. G. Matoš, Cvijet sa raskršća · Prepričan prizor. Izabela želi ostati sa Solusom. Putnik je privučen djevojkom, no odlučuje nastaviti put sam.<br>
+<br>
+A. G. Matoš, Kip domovine leta 188* · Pepica odbija pobjeći pred vojskom. „Nedem, Joškec, nedem! Kaj mi moreju ovi grintavci? Ja nis’ niš kriva!” U završnici pripovjedač kaže „I nju i njega zakopaše krišom – krišom, dragi čitaoče, krišom…”
 
-Pripremi tezu i dva argumenta za esej. Kako se u trima novelama mijenja odnos stvarnosti i zamišljenoga?
+Kako Matoš gradi napetost između želje za bliskošću i opasnosti ili gubitka? Oblikuj tezu i dva argumenta za Camao i Cvijet sa raskršća.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Usporediti ulogu papige u noveli „Camao”, susret s Izabelom u Cvijetu sa raskršća i simbolički prikaz domovine u Kipu domovine leta 188*. Svaki argument mora imati uporište u djelu i tumačenje.
+Teza može glasiti da oba susreta nose nagovještaj prekida, ali se zapreka pojavljuje na različitim mjestima. U Camau pogled naslikanoga muža prodire u intimni prostor. Usporedba s oružjem najavljuje nasilje. U Cvijetu sa raskršća zapreka je Solusova odluka. Njegov odlazak pokazuje koliko mu je vlastita sloboda važna čak i kada mu se nudi bliskost.
 
 </details>
 
@@ -1695,13 +1729,28 @@ Povezati obrazovanje, materijalne prepreke i društveni položaj. Svaki argument
 
 ### [HRV-D21-011](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=21) · H27, H30
 
-Šimić, Antun Branko, izbor iz poezije
+A. B. Šimić, Opomena · početak i završetak<br>
+<br>
+Čovječe pazi<br>
+da ne ideš malen<br>
+ispod zvijezda!<br>
+[…]<br>
+Na svom koncu<br>
+mjesto u prah<br>
+pređi sav u zvijezde!<br>
+<br>
+A. B. Šimić, Zapuštena · ulomak<br>
+<br>
+I dok žena stojeći po strani<br>
+Čeka<br>
+vučje lice jelo proguta<br>
+i ode
 
-Pripremi tezu i dva argumenta za esej. Kako raspored stihova usmjerava čitanje odabrane pjesme?
+Kako prijelomi stihova usmjeravaju pozornost na ljudski život? Oblikuj tezu i pokaži učinak jednoga prijeloma iz svake pjesme.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Imenovati pjesmu te obrazložiti učinak dvaju prijeloma stiha ili grafičkih isticanja. Svaki argument mora imati uporište u djelu i tumačenje.
+Šimić izdvajanjem riječi daje težinu onome što bi u običnome govoru moglo proći nezapaženo. U Opomeni stanka nakon „malen” odgađa otkrivanje mjerila čovjekove malenosti. Tek sljedeći stih otvara prostor zvijezda. U Zapuštenoj se čekanje izdvaja u cijeli stih pa se čitatelj mora zadržati na onome što drugi lik jedva primjećuje.
 
 </details>
 
@@ -1865,13 +1914,17 @@ Povezati Dživinu ulogu, Stančevu lakovjernost i preoblačenje mladića s učin
 
 ### [HRV-D22-004](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=22) · H27, H29
 
-Matoš, Antun Gustav, izbor iz novela (Camao, Cvijet sa raskršća, Kip domovine leta 188*)
+A. G. Matoš, Camao · Kamenski promatra portret. „[...] mrke, nespokojne oči uperio je sa slike na njega kao ždrijela pune dvocijevke.”<br>
+<br>
+A. G. Matoš, Cvijet sa raskršća · Prepričan prizor. Izabela želi ostati sa Solusom. Putnik je privučen djevojkom, no odlučuje nastaviti put sam.<br>
+<br>
+A. G. Matoš, Kip domovine leta 188* · Pepica odbija pobjeći pred vojskom. „Nedem, Joškec, nedem! Kaj mi moreju ovi grintavci? Ja nis’ niš kriva!” U završnici pripovjedač kaže „I nju i njega zakopaše krišom – krišom, dragi čitaoče, krišom…”
 
-Sastavi nacrt eseja za 2026./27. Kako se čitateljeva očekivanja mijenjaju u završetcima triju Matoševih novela?
+Sastavi nacrt eseja o tome kako završetci triju novela mijenjaju smisao ranijih prizora. Poveži barem dva prizora u istom argumentu.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Za svaku novelu navesti očekivanje i završni obrat ili promjenu perspektive. Razlikovati osobni doživljaj od alegorije domovine.
+Teza. Završetak čitatelju otkriva što su likovi podcijenili i što su spremni izgubiti. Prvi argument. U Camau nasilni rasplet daje težinu slici oružja, a u Kipu domovine leta 188* tajni pokop pobija Pepičino uvjerenje da će je nedužnost zaštititi. Ponavljanje riječi „krišom” i obraćanje čitatelju iznose u javnost upravo ono što se pokušalo skriti. Drugi argument. Solus sam bira odlazak. Zato se raskršće naknadno može čitati kao mjesto izbora između prisnosti i slobode. Zaključak neka poveže različit stupanj slobode likova s posljedicama njihovih odluka.
 
 </details>
 
@@ -1889,12 +1942,27 @@ Razlikovati glumljeno ludilo od predstave na dvoru i obrazložiti kako svaka utj
 
 ### [HRV-D22-006](https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=22) · H27, H30
 
-Šimić, Antun Branko, izbor iz poezije.
+A. B. Šimić, Opomena · početak i završetak<br>
+<br>
+Čovječe pazi<br>
+da ne ideš malen<br>
+ispod zvijezda!<br>
+[…]<br>
+Na svom koncu<br>
+mjesto u prah<br>
+pređi sav u zvijezde!<br>
+<br>
+A. B. Šimić, Zapuštena · ulomak<br>
+<br>
+I dok žena stojeći po strani<br>
+Čeka<br>
+vučje lice jelo proguta<br>
+i ode
 
-Sastavi nacrt eseja za 2026./27. Kako Šimićev izraz mijenja čitateljev doživljaj čovjekove prolaznosti?
+Sastavi nacrt eseja o tome može li čovjek izići iz svoje skučenosti u Opomeni i Zapuštenoj. Poveži govor, pjesničku sliku i oblik stiha.
 
 <details><summary>Rješenje ili kriterij</summary>
 
-Odabrati dvije pjesme, imenovati ih i usporediti učinak pjesničkih slika, slobodnoga stiha i prostornoga rasporeda.
+Teza. Opomena poziva svakoga čovjeka da nadiđe vlastitu malenost, dok Zapuštena prikazuje ženu kojoj svakodnevica sužava mogućnost promjene. U prvome argumentu poveži izravno obraćanje i imperative s prijelazom od položaja ispod zvijezda do mogućega prelaska u zvijezde. U drugome suprotstavi ženin izdvojeni stih o čekanju i sliku vučjega lica koje hranu brzo guta. U zaključku objasni razliku između poziva na promjenu i prikaza rutine.
 
 </details>

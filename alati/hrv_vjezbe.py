@@ -1,5 +1,6 @@
 """Autorski materijali za provjeru zahtjeva. Bez simuliranja službenih zadataka."""
 
+from hrv_citanje import VJEZBE
 from analiza import read, write, root
 from collections import Counter
 import re
@@ -9,17 +10,17 @@ texts = {
     "L": """Na kraju perona držala sam neotvoreno pismo. Sinoć ga je otac gurnuo pod vrata. Nisam ga otvorila jer sam se bojala još jedne zabrane. Jutros sam na kolodvoru vidjela kako otac podiže moj kovčeg. „Ideš sa mnom?” pitala sam. „Samo do vlaka.” On ga je odnio do vrata vagona. Kad je vlak krenuo, otvorila sam omotnicu. Iz nje je ispala karta za povratak. Pruga je zašila našu šutnju.""",
     "P": """Pišem ti o odlasku od kuće da te ohrabrim. Želim da znaš da odlazak ne prekida bliskost.""",
     "R": """U šest se pred tvornicom skupilo dvadeset krojačica. Za dvanaest sati rada svaka je primala jedva koliko je stajao kruh. Ana nije mogla odbiti još jednu smjenu. Dvije su stanarine već dospjele, a vlasnik je sobe svako jutro provjeravao sandučić.""",
-    "N": """Urednica školskog lista predlaže da knjižnica utorkom ostane otvorena do 19 sati. Učenici druge smjene izlaze u 18 sati, upravo kad knjižnica zatvara vrata. U rujnu je zato njih 30 zatražilo dulje radno vrijeme. U listopadu je knjižnica probno radila sat dulje. Broj posjeta utorkom porastao je s 80 na 120. Oko trećine listopadskih posjeta bilo je nakon 18 sati. Učenici prve smjene i dalje dolaze češće od učenika druge smjene. Njima odgovara jutarnji termin. U čitaonici su u listopadu promijenjeni zastori. „Zar bi raspored trebao odlučivati o tome tko može do knjige?” pita urednica. Smatra da je produljenje najpravednije rješenje. Predlaže još mjesec dana praćenja jer su u listopadu počele i pripreme za natjecanja. Prije glasovanja pošaljite vijeću svoje iskustvo.""",
+    "N": """Urednica školskog lista predlaže da knjižnica utorkom ostane otvorena do 19 sati. Učenici druge smjene izlaze u 18 sati, upravo kad knjižnica zatvara vrata. U rujnu je zato njih 30 zatražilo dulje radno vrijeme. U listopadu je knjižnica probno radila sat dulje. Broj posjeta utorkom porastao je s 80 na 120. Oko trećine listopadskih posjeta bilo je nakon 18 sati. Učenici prve smjene i dalje dolaze češće od učenika druge smjene. Dok su učenici druge smjene ujutro na treningu, učenici prve smjene imaju stanku između sati. Njima odgovara jutarnji termin. U čitaonici su u listopadu promijenjeni zastori. „Zar bi raspored trebao odlučivati o tome tko može do knjige?” pita urednica. Smatra da je produljenje najpravednije rješenje. Predlaže još mjesec dana praćenja jer su u listopadu počele i pripreme za natjecanja. Prije glasovanja pošaljite vijeću svoje iskustvo.""",
     "T": """Probni rad knjižnice · posjeti utorkom
 Mjesec | Prije 18 h | Od 18 h | Ukupno
 Rujan | 80 | zatvoreno | 80
 Listopad | 80 | 40 | 120""",
-    "M": """Objava bez potpisa tvrdi da 100 % učenika želi dulji rad knjižnice. Izvor je anketa s deset odgovora u grupi „Čitam navečer”. Anonimni autor poziva na kupnju članske iskaznice. Školski list donosi broj posjeta iz evidencije knjižnice i navodi datume mjerenja.""",
-    "S": """Urednica školskog lista u članku „Još jedan sat” zagovara produljenje rada knjižnice. Za vježbu upotrijebi tekst N. Riječ je o kratkim koracima za pripremu sažetka, ne o cjelovitom ispitu.""",
+    "M": """Anonimna objava · SVI ŽELE DULJI RAD!\nZa dulji rad  ██████████  100 %\nKupite člansku iskaznicu već danas!\nSitnim slovima ispod oglasa piše da se svih deset dobrovoljnih sudionika ankete u grupi „Čitam navečer” izjasnilo za dulji rad knjižnice.\n\nŠkolski list donosi broj posjeta iz evidencije knjižnice i navodi datume mjerenja.""",
+    "S": """Urednica školskog lista u članku „Još jedan sat” zagovara produljenje rada knjižnice. Slijedi tekst N za vježbanje pojedinih koraka sažimanja.""",
     "E": """Shakespeare, Hamlet. Kako Hamletova potreba za provjerom istine utječe na njegovo djelovanje? Osloni se na susret s Duhom i predstavu pred dvorom. Za citate se služi svojim izdanjem drame. Slijede vježbe pojedinih kriterija.""",
 }
 items = """L|Što je bilo u omotnici?|Karta za povratak. Potvrđuje je pretposljednja rečenica.
-P|Izdvoji izrijekom navedenu temu, svrhu i ideju pisma.|Odlazak od kuće, ohrabrenje primatelja i očuvanje bliskosti unatoč udaljenosti.
+P|Izdvoji izrijekom navedenu temu, svrhu i ideju pisma. Za svaku navedi riječ ili izraz koji te usmjerio.|Izraz „o odlasku od kuće” imenuje temu. Namjerna rečenica „da te ohrabrim” otkriva svrhu. Tvrdnja da „odlazak ne prekida bliskost” izriče ideju. Sama riječ „odlazak” ne govori zašto je pismo napisano.
 L|Zašto pripovjedačica isprva ne otvara pismo i što čini zbog toga?|Boji se nove zabrane pa odgađa otvaranje do polaska vlaka.
 L|Odredi temu bez prepričavanja zapleta.|Odlazak od kuće i promjena odnosa kćeri i oca.
 L|Koju misao povezuju očeva pomoć i karta?|Prihvaćanje odlaska može biti izraz bliskosti. Dopušteno je drugo tumačenje potkrijepljeno objema pojedinostima.
@@ -36,27 +37,27 @@ N|Koliko je učenika u rujnu tražilo promjenu?|Trideset. Broj posjeta mjeri ne�
 N|Koji podatak omogućuje vijeću da odabere sat produljenja?|Druga smjena završava u 18 sati kad se knjižnica zatvara.
 N|Zašto su učenici prema tekstu podnijeli zahtjev?|Završetak nastave podudara se sa zatvaranjem knjižnice pa ne stignu do knjiga.
 N|Koja skupina prema izravnoj usporedbi češće dolazi?|Učenici prve smjene dolaze češće od učenika druge.
-N|Čemu služi završni poziv?|Potiče učenike da prije odluke dostave iskustva vijeću.
+N|Koja je namjena cijeloga članka i čemu služi završni poziv?|Urednica želi pridobiti čitatelje za dulji rad knjižnice i uključiti ih u donošenje odluke. Prijedlog obrazlaže rasporedom i podatcima o posjetima, a na kraju poziva učenike da vijeću prenesu svoja iskustva.
 N|Odredi užu temu teksta.|Probno produljenje rada školske knjižnice utorkom.
 N|Zašto bi se nakon završetka natjecanja broj posjeta mogao smanjiti i uz isto radno vrijeme?|Dio posjeta mogao je biti vezan uz pripreme. Riječ je o mogućem objašnjenju, a ne o dokazanom uzroku.
 N|Koja misao povezuje raspored smjena s prijedlogom urednice?|Radno vrijeme treba omogućiti pristup knjigama neovisno o smjeni.
 N|Preoblikuj rečenicu o trećini posjeta.|Približno svaki treći listopadski posjet utorkom zabilježen je nakon 18 sati.
 N|Što znači „probno” u opisu rada?|Privremeno, radi procjene prije trajne odluke.
-N|Na koju se skupinu odnosi „njima” i koji podatak to podupire?|Na učenike prve smjene. Povezuju ih češći dolasci i termin koji im odgovara.
+N|Na koju se skupinu odnosi „njima” i koji podatak to podupire?|Na učenike prve smjene. Upravo su oni subjekt glavne surečenice i mogu doći ujutro za vrijeme stanke, dok je druga skupina zauzeta treningom.
 T|Koliki dio listopadskih posjeta otpada na novi termin? Znači li to da je došlo 40 novih osoba?|40 od 120, odnosno trećina. Tablica broji posjete, pa se ista osoba može pojaviti više puta.
 N|Kakav stav urednica zauzima prema produljenju?|Podupire ga i traži dodatno praćenje prije trajne odluke.
 N|Razdvoji provjerljiv podatak od vrijednosnog suda o pravednosti.|Rast s 80 na 120 provjerljiv je u evidenciji. Ocjena da je promjena najpravednija izražava stav.
 N|Kojim dvama podatcima urednica podupire prijedlog?|Zahtjevom 30 učenika i porastom broja posjeta. Prihvatljiv je i broj posjeta u posljednjem satu.
 N|Što urednica postiže retoričkim pitanjem?|Povezuje radno vrijeme s pravednošću i uključuje čitatelja u prosudbu.
 N|Kako redoslijed od problema preko pokusa do poziva služi svrsi članka?|Najprije pokazuje potrebu, zatim nudi podatke i tek tada traži sudjelovanje učenika.
-N|Procijeni bi li za službeni zapisnik bilo bolje retoričko pitanje ili neutralan prikaz rasporeda. Obrazloži.|Neutralan prikaz preciznije bilježi činjenice. Retoričko pitanje prikladnije je za zagovaranje jer usmjerava čitatelja prema stavu.
-N|Procijeni prijedlog da se iz članka izbaci podatak o natjecanjima kako bi završetak bio uvjerljiviji.|Zaključak bi zvučao odlučnije, ali bi se izgubilo drugo moguće objašnjenje rasta i oslabio temelj za odgovornu odluku.
-M|Procijeni tvrdnju o svim učenicima s obzirom na uzorak, interes autora i školski izvor.|Deset samoodabranih čitatelja ne predstavlja cijelu školu. Prodaja stvara interes, a evidencija posjeta ne mjeri stav svih učenika. Treba širi uzorak i provjerljiv izvor.
+N|Kako uredničino pitanje o rasporedu podupire njezin prijedlog? Zamijeni ga rečenicom za službeni zapisnik i procijeni što se time mijenja.|Pitanje počinje riječju „zar” i navodi čitatelja da odbaci ograničavanje pristupa knjigama. Tako urednica pitanje radnoga vremena predstavlja kao pitanje pravednosti. U zapisnik bi moglo ući „Nastava druge smjene završava u vrijeme zatvaranja knjižnice.” Činjenica ostaje, a čitatelj sam prosuđuje je li raspored pravedan.
+N|Zašto se nakon podatka o rastu posjeta spominju natjecanja, a tek potom poziv učenicima? Što bi se promijenilo izostavljanjem podatka o natjecanjima?|Rast posjeta ide u prilog prijedlogu. Podatak o pripremama uvodi drugo moguće objašnjenje rasta pa završni poziv na prikupljanje iskustava ima jasnu svrhu. Bez ograde bi zaključak zvučao odlučnije, ali bi se stvorio dojam da je produljenje jedini mogući uzrok.
+M|Procijeni tvrdnju o svim učenicima. Objasni kako na vjerodostojnost utječu istaknuti postotak, raspored informacija, izbor ispitanika i poziv na kupnju. Što se može provjeriti u školskome izvoru?|Naslov „SVI” i puni stupac sugeriraju jednoglasnost cijele škole. Tek sitna napomena ispod oglasa otkriva da je sudjelovalo deset dobrovoljaca iz čitateljske grupe. Postotak može biti točan za tih deset odgovora, ali ne opravdava zaključak o svima. Prodajni interes traži dodatnu provjeru. Evidencija potvrđuje posjete, a za mišljenje učenika trebalo bi ispitati reprezentativan uzorak.
 -|Tko je napisao Novelu od Stanca i kojoj vrsti pripada?|Marin Držić, renesansna farsa.
 -|Objasni razliku između monologa i dijaloga.|U monologu govori jedan lik u duljoj cjelini, a dijalog čine izmjene replika među sugovornicima.
 -|Koja poetika naglašava društvenu uvjetovanost lika i prikaz svakodnevice? Obrazloži.|Realizam. Lik se promatra u konkretnom društvenom okružju, često kroz njegove materijalne prilike.
 R|Koju vrstu karakterizacije prepoznaješ u činjenici da Ana zbog stanarine prihvaća smjenu?|Socijalnu karakterizaciju. Materijalni položaj objašnjava odluku lika.
--|Poveži tri prizora s djelom i piscem. Straža na zidinama, pojava očeva duha, predstava kao provjera kraljeve krivnje.|Hamlet, William Shakespeare. Zajedno ta tri prizora razlikuju dramu od drugih tragedija.
+-|Prepoznaj djelo i pisca prema dvama ulomcima. Odredi kojemu prizoru pripada svaki i objasni što ih povezuje.|William Shakespeare, Hamlet. Na početku prvoga čina Bernardo i Francisco traže da se sugovornik otkrije. Na kraju drugoga čina Hamlet planira otkriti kraljevu krivnju pomoću predstave. U prvome prizoru sumnja se odnosi na identitet stražara, a u drugome na skriveni zločin.
 -|Ispravi „Kada je stigao vlak putnici su ustali.”|Kada je stigao vlak, putnici su ustali. Zavisna surečenica prethodi glavnoj.
 -|Kojoj vrsti riječi pripada „brzo” u rečenici „Brzo čita”?|Prilog. Izriče način čitanja.
 -|Razvrstaj „sestri” u „Dajem sestri knjigu” i „Govorim o sestri” prema padežu. Osloni se na ustroj rečenice.|Prvi je dativ primatelja, drugi lokativ uz prijedlog o. Oblici se podudaraju.
@@ -64,7 +65,7 @@ R|Koju vrstu karakterizacije prepoznaješ u činjenici da Ana zbog stanarine pri
 -|Izdvoji pogrešku u rečenici „Ja bi pročitala roman.”|U prvom licu jednine treba bih. Ispravno je „Ja bih pročitala roman.”
 -|Upiši jedan od izraza „dok”, „jer” ili „zato što” tako da označiš uzrok. „Ostala sam kod kuće ___ je padala kiša.”|Jer ili zato što. Oba uvode uzrok. Prihvatiti i obrazloženje zašto vremensko „dok” mijenja smisao.
 -|Što znači „digao je ruke od projekta”?|Odustao je od projekta. Značenje izraza nadilazi doslovnu kretnju.
--|Poveži Bašćansku ploču s pismom i približnim vremenom nastanka te objasni važnost.|Glagoljica, oko 1100. godine. Važan je rani pisani spomenik hrvatskoga jezika.
+-|Poveži Bašćansku ploču s pismom i približnim vremenom nastanka te objasni važnost.|Bašćanska ploča nastala je oko 1100. godine. Glagoljična slova pokazuju prijelaz od oblih prema uglatim oblicima. U crkvenoslavenskome tekstu prepoznaju se hrvatske jezične značajke. Ploča bilježi darovanje zemlje i spominje kralja Zvonimira.
 S|Napiši rečenicu koja imenuje temu izvornika N.|Urednica razmatra učinke duljega rada knjižnice utorkom.
 S|Kako u sažetku prenijeti namjenu članka N?|Autorica nastoji potaknuti raspravu o prilagodbi radnog vremena potrebama učenika.
 S|Izrazi stav autorice bez svojega komentara.|Urednica podupire produljenje i predlaže dodatno praćenje.
@@ -72,25 +73,25 @@ S|Sažmi tri ključne misli teksta N.|Raspored ograničava pristup, pokus bilje�
 S|Koja brojčana pojedinost podupire misao o korištenju novoga termina?|U dodatnom je satu ostvarena otprilike trećina listopadskih posjeta utorkom.
 S|Što bi izostavio između zamjene zastora i početka priprema za natjecanja? Zašto?|Zastore. Pripreme mogu objasniti dio porasta, pa su važne za tumačenje rezultata.
 S|Parafraziraj završni poziv iz N bez izravnog obraćanja.|Urednica poziva učenike da prije glasovanja podijele svoja iskustva s vijećem.
-S|Ispravi rečenicu sažetka „Učenici bi htijeli duži rad.”|Učenici bi htjeli dulje radno vrijeme. Obvezno ispraviti oblik htjeli.
+S|Ispravi rečenicu sažetka „Učenici bi htijeli duži rad.”|„Učenici bi htjeli dulje radno vrijeme.” U množini glagolski pridjev radni glasi „htjeli”, a u jednini muškoga roda „htio”. Zamjenom izraza „duži rad” preciziramo da je riječ o radnome vremenu knjižnice.
 S|Poveži rast posjeta i ograničenje zaključka jednom rečenicom.|Posjeta je bilo više, no na porast su mogle utjecati i pripreme za natjecanja.
 E|Postavi tezu i dva argumenta za polazno pitanje.|Sumnja usporava osvetu i potiče Hamletovu samostalnu provjeru. Dvojba o Duhu odgađa djelovanje, dok predstava omogućuje opažanje kraljeve reakcije.
-E|Usporedi dva prizora, parafraziraj Duhov zahtjev i navedi kratak citat iz svojega izdanja uz objašnjenje.|Duh zahtijeva osvetu, a Hamlet na dvoru traži vlastitu potvrdu. Citat mora biti točan, smješten u prizor i povezan s tvrdnjom.
-E|Izdvoji motiv, strukturni postupak i obilježje izraza koji podupiru tezu.|Sumnja, predstava u predstavi i upitne formulacije u monolozima. Za svaki element objasniti kako otkriva nesigurnost.
+E|Usporedi Duhov zahtjev i Hamletovu odluku. Prvi navod parafraziraj, a dio drugoga citiraj i objasni kako podupire tvoj zaključak.|Duh traži da sin kazni njegova ubojicu. Hamlet, međutim, prije osvete želi ispitati kraljevu reakciju. Na kraju monologa zamišlja kako će „uhvatiti kraljevu savjest”. Metafora hvatanja otkriva da predstavu shvaća kao način razotkrivanja skrivene krivnje. Citat je uklopljen u vlastitu rečenicu i protumačen.
+E|Izdvoji motiv, strukturni postupak i obilježje izraza u ulomku. Poveži ih s izvedbom pred dvorom.|Sumnja u Duha dovodi do odluke da se prikupi dokaz. U monologu Hamlet sam sebi oblikuje plan, a njegova završna metafora predočuje predstavu kao zamku. Na dvoru se ta najava ostvaruje postupkom predstave u predstavi. Kraljeva reakcija Hamletu postaje znak koji je tražio.
 E|Poveži potragu za istinom sa strukturom, stilom i renesansnim kontekstom djela.|Predstava unutar drame provjerava iskaz autoriteta. Monolozi pokazuju samopropitivanje koje se može povezati s humanističkim interesom za pojedinca. Utemeljiti na prizoru.
 E|Izradi nacrt uvoda, razrade i zaključka.|Uvod imenuje problem i tezu. Razrada povezuje sumnju u Duha s provjerom na dvoru. Zaključak odgovara kako potreba za dokazom odgađa i usmjerava postupke.
 E|Razradi dva odlomka s jasnim prijelazom.|Prvi donosi tvrdnju o sumnji i dokaz iz susreta s Duhom. Drugi povezuje tu dvojbu s predstavom i tumači kraljevu reakciju. Svaki treba imati vlastiti zaključak.
-E|Preoblikuj „Hamlet kuži da nešto ne štima i ide to skužiti.”|Hamlet posumnja u istinitost iskaza pa odluči provjeriti kraljevu krivnju. Traži se precizan rječnik bez razgovornih izraza.
-E|Objasni razliku između monologa i predstave u predstavi u svojoj argumentaciji.|Monolog iznosi unutarnji sukob, a umetnuta predstava djeluje kao provjera pred drugim likovima. Oba pojma treba protumačiti na primjeru.
+E|Preoblikuj „Hamlet kuži da nešto ne štima i ide to skužiti.” Imenuj izvor dvojbe i odaberi dva različita glagola za sumnju i djelovanje.|„Hamlet sumnja u istinitost Duhova iskaza pa odlučuje provjeriti kraljevu krivnju.” Glagol „sumnja” imenuje stanje lika, a „provjeriti” svrhu postupka. Izraz „Duhova iskaza” otkriva što je upitno. Tako se uklanjaju razgovorni izrazi i neodređeno ponavljanje.
+E|Kako Hamlet u monologu i predstavi u predstavi pristupa svojoj obvezi osvete? Oblikuj argument povezujući oba postupka s renesansnom tragedijom osvete.|U renesansnoj tragediji osvete očekuje se da sin kazni očeva ubojicu. Hamlet u monologu nakon susreta s glumcima preispituje vlastitu neodlučnost i pouzdanost Duhova iskaza. U predstavi u predstavi pred kraljem se prikazuje prizor nalik ubojstvu njegova brata. Tako privatna dvojba prelazi u javnu provjeru. Odgoda osvete postaje sredstvo traženja dokaza.
 E|Lektoriraj „U Shakespearovoj tragediji Hamlet sumnja dali je duh pouzdan.”|U Shakespeareovoj tragediji Hamlet se pita je li Duh pouzdan. Provjeriti oblik posvojnog pridjeva i odvojeno pisanje čestice li.""".splitlines()
 extra = """L|Pročitaj priču da bi rekonstruirao jutro i opiši peron koristeći samo dostupne podatke.|Odvojiti radnje od opisa mjesta. Ne izmišljati vrijeme polaska ni boje predmeta.
 N|Pripremi bilješku o ishodu probnog rada za ravnatelja.|Izdvojiti razdoblje, broj posjeta prije i poslije promjene te ograničenje zaključka.
 N|Odvoji uputu učenicima od dijela kojim se zagovara produljenje.|Poziv na slanje iskustava uputa je, a obrazloženje pravednosti argumentacija.
-M|Procijeni je li dostupno dovoljno dokaza da se odobri produljenje.|Razlikovati tvrdnju, dokaze i ograničenja dvaju izvora. Obrazložiti odluku.
+M|Procijeni je li dostupno dovoljno dokaza da se odobri produljenje.|Objava može biti razlog da se ispita interes, ali deset dobrovoljaca nije dovoljno za trajnu odluku. Provjerio bih koliko različitih učenika zaista dolazi poslije 18 sati i koliki bi bili troškovi dodatnoga rada.
 L|Napiši opis perona za vodič i kratku priču o rastanku za školski list.|Opis organizirati prostorno, priču vremenski. Razlikovati neutralan i osoban stil.
 T|Izloži rezultate vijeću u trima rečenicama.|Imenovati mjesece, navesti ukupne vrijednosti i objasniti što tablica ne mjeri.
 N|Napiši uputu za slanje prijedloga i obrazloži zašto se prikupljaju.|Uputa mora imati korake, adresata i rok prije glasovanja. Obrazloženje daje razlog.
-M|Napiši kratak odgovor autoru objave i razmotri protuargument.|Izložiti sud, dokaz o pristranosti uzorka i odgovor na moguću obranu ankete.
+M|Napiši kratak odgovor autoru objave i razmotri protuargument.|„Svih deset sudionika podupire prijedlog, što vrijedi uzeti u obzir. Ipak, u grupi za večernje čitanje najlakše ćemo pronaći upravo učenike kojima taj termin odgovara. Prije zaključka o cijeloj školi pitajmo učenike obiju smjena, uključujući one koji rijetko posuđuju knjige.” Odgovor priznaje što anketa pokazuje i objašnjava zašto je potreban širi uzorak.
 L|Odredi padež i službu riječi „kovčeg” u rečenici o ocu pa zamijeni imenicu zamjenicom.|Akuzativ, izravni objekt. Otac ga podiže.
 L|Premjesti zavisnu surečenicu o polasku vlaka iza glavne.|Otvorila sam omotnicu kad je vlak krenuo. U neutralnom poretku izostavlja se zarez.
 L|Odredi obilježja oblika „pismom” i upotrijebi ga u drugoj rečenici.|Imenica srednjega roda, instrumental jednine. Iznenadio me pismom.
@@ -115,10 +116,10 @@ E|Usporedi tumačenje Hamletove odgode kao opreza i kao slabosti.|Razlikovati č
 -|Usporedi ulogu grada u Dubravki i Noveli od Stanca.|Razlikovati alegorijsku slobodu i svakodnevnu pokladnu šalu te barokni i renesansni kontekst.
 -|Protumači Lucijinu sudbinu u Posljednjim Stipančićima u svjetlu obiteljske hijerarhije.|Povezati obrazovanje, položaj sina i kćeri te društvenu kritiku realizma.
 -|Poredaj Držića, Gundulića i Novaka pa objasni promjene prikaza društva.|Renesansa, barok, realizam. Usporediti komički, alegorijski i društveno-analitički prikaz na djelima.
-M|Kako objava može utjecati na odluku o kupnji iskaznice?|Povezati tvrdnju o većini s pritiskom na odluku i navesti provjeru prije kupnje.
-M|Kako bi ponavljanje poruke o večernjem čitanju moglo mijenjati navike?|Razlikovati poticaj čitanju i stvaranje dojma da svi moraju imati isti raspored.
-M|Kako izraz „100 %” može utjecati na stav o učenicima koji se ne slažu?|Objasniti privid jednodušnosti i moguću marginalizaciju manjine.
-M|Kako bi zaključak ankete mogao oblikovati predodžbu o „pravom čitatelju”?|Objasniti kako suženi uzorak može pretvoriti jednu naviku u mjerilo identiteta.
+M|Kako objava može utjecati na odluku o kupnji iskaznice?|Poruka da svi podupiru produljenje može stvoriti pritisak da se kupnjom pridruži većini. Anketa se odnosi na radno vrijeme, a ne na kupnju iskaznice. Prije plaćanja valja provjeriti izdavatelja i što je u cijenu uključeno.
+M|Kako bi ponavljanje poruke o večernjem čitanju moglo mijenjati navike?|Ponavljanje može učenika podsjetiti da odvoji vrijeme za knjigu. Ako se uz poruku stalno pojavljuje riječ „svi”, može steći pogrešan dojam da mora čitati navečer čak i kad mu bolje odgovara jutro.
+M|Kako izraz „100 %” može utjecati na stav o učenicima koji se ne slažu?|Netko tko ne želi produljenje mogao bi pomisliti da je jedini i prešutjeti prigovor. Postotak opisuje samo odgovore ljudi iz grupe pa se iz njega ne može zaključiti koliko je učenika izvan grupe protiv prijedloga.
+M|Kako bi zaključak ankete mogao oblikovati predodžbu o „pravom čitatelju”?|Ako se grupa „Čitam navečer” prikaže kao glas svih čitatelja, večernji termin može postati navodno mjerilo ozbiljnoga čitanja. Učenik koji svakoga jutra čita sat vremena pokazuje zašto termin nije mjera čitateljske navike.
 E|Usporedi kratku popularnu preradbu Hamleta po izboru s izvornom dramom i svojim doživljajem.|Imenovati preradbu, prepoznati promjenu značenja i povezati je s vlastitim kulturnim navikama.
 -|Objasni što ti danas znači motiv slobode u Dubravki.|Navesti prizor, obilježje dubrovačke baštine i osobni odnos prema njemu.
 -|Usporedi Petrarkin ljubavni izraz s pjesmom hrvatskoga petrarkista po izboru.|Navesti oba teksta, zajedničku sliku i hrvatsku prilagodbu europske tradicije.
@@ -238,6 +239,15 @@ def generate():
         if preferred.get(key) in checked:
             ref = preferred[key]
         context = name if src == "Djelo" else texts.get(src, "")
+        if key in VJEZBE:
+            assert src=="Djelo"
+            context,q,a=VJEZBE[key]
+        if key == "HRV-18-005":
+            context = "Dva ulomka iz iste drame · radni prijevod s engleskoga\n\nI.\nBERNARDO: Tko je ondje?\nFRANCISCO: Ne, ti meni odgovori. Stani i otkrij tko si!\n\nII.\n„Predstava je zamka u koju ću uhvatiti kraljevu savjest.”"
+        if key == "HRV-21-002":
+            context = "William Shakespeare, Hamlet · radni prijevod s engleskoga\n\nDuh u I. činu, 5. prizoru\n„Osveti moje gnusno i neprirodno umorstvo.”\n\nHamlet u II. činu, 2. prizoru\n„Predstava je zamka u koju ću uhvatiti kraljevu savjest.”"
+        if key == "HRV-21-003":
+            context += "\n\nWilliam Shakespeare, Hamlet, II. čin, 2. prizor · završetak monologa, radni prijevod s engleskoga, izostavljen dio označen zagradama.\n„Duh što sam ga vidio možda je đavao. […] Trebam pouzdaniji oslonac od toga. Predstava je zamka u koju ću uhvatiti kraljevu savjest.”"
         if src == "S":
             context += " " + texts["N"]
         if src == "L" and "L i R" in q:
@@ -293,7 +303,7 @@ def generate():
             [
                 f"### [{key}]({url}) · {ch}",
                 "",
-                name,
+                context.replace("\n","<br>\n") if key in VJEZBE or key in {"HRV-18-005","HRV-21-002","HRV-21-003"} else name,
                 "",
                 ("**Polazište " + src + "** · " if src in texts else "") + q,
                 "",

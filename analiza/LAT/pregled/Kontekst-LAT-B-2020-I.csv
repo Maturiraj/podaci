@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2020-I-1;4;4;LAT-B-33-002;LATB-01;Određuje koja riječ ima naglasak na predzadnjem slogu.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-2;4;4;LAT-B-33-006;LATB-03;Dopunjava pitanje pridjevom usklađenim sa subjektom.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-3;4;4;LAT-B-33-003;LATB-04;Pretvara rimski broj u riječ.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-4;4;4;LAT-B-33-003;LATB-06;Prepoznaje glagolsko vrijeme predikata.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-5;5;5;LAT-B-34-001;LATB-09;Određuje službu zamjenice u rečenici.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-6;5;5;LAT-B-34-005;LATB-13;Odabire prijevod upitne rečenice.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-7;5;5;LAT-B-34-005;LATB-13;Prevodi dio rečenice s prezentom i zamjenicom.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-8;5;5;LAT-B-34-002;LATB-08;Određuje na koju se imenicu odnosi particip.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-9;6;6;LAT-B-34-004;LATB-13;Zaključuje o čemu govori rečenica.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-10;6;6;LAT-B-34-004;LATB-13;Zaključuje o poruci rečenice o dolasku.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-11;6;6;LAT-B-33-003;LATB-02;Određuje genitivni nastavak i rod imenice.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-12;6;6;LAT-B-33-009;LATB-01;Prepoznaje značenje imenice.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-13;6;6;LAT-B-33-009;LATB-01;Prepoznaje sinonim glagola.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-14;7;7;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam sa značenjem latinskoga glagola.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-15;7;7;LAT-B-33-010;LATB-14;Razlikuje riječ koja nema latinski korijen.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-16;7;7;LAT-B-35-001;LATB-15;Smješta veliki ustanak u vladavinu cara.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-17;7;7;LAT-B-35-003;LATB-16;Utvrđuje čin sklapanja patricijskoga braka.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-18;7;7;LAT-B-35-003;LATB-16;Ključ je sporan jer nijedna ponuđena prostorija prema školskom gradivu nije blagovaonica.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Otvoreno
+LAT-B-2020-I-19;8;8;LAT-B-35-001;LATB-15;Imenuje junaka prema nadimku.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-20;8;8;LAT-B-35-008;LATB-14;Razrješava kraticu osobnoga imena.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-21;10;12;LAT-B-34-005;LATB-10;Prevodi vremenski prijedložni izraz.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-22;10;12;LAT-B-34-002;LATB-03;Određuje na koju se imenicu odnosi pridjev.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-23;10;13;LAT-B-34-004;LATB-13;Zaključuje kakav je bio pogreb.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-24;10;13;LAT-B-34-005;LATB-13;Prevodi apoziciju u genitivu.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-25;10;13;LAT-B-34-004;LATB-13;Zaključuje o slavi za života.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-26;10;14;LAT-B-34-005;LATB-13;Prevodi dio rečenice s participom i povratnom zamjenicom.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-27;10;14;LAT-B-34-002;LATB-08;Određuje na koju se riječ odnosi particip.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-28;10;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice broj konzulata.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-29;10;15;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-30;10;15;LAT-B-34-004;LATB-13;U službenom ključu uz ovaj broj nema upisanog odgovora.;;;Otvoreno
+LAT-B-2020-I-31;10;15;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice razlog sumnjičavosti vladara.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-32;10;16;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-33;10;16;LAT-B-34-004;LATB-13;Zaključuje o dobi u trenutku smrti.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-34;10;17;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-35;10;17;LAT-B-34-005;LATB-13;Prevodi dio rečenice s imperfektom i infinitivom.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-36;10;18;LAT-B-34-001;LATB-09;Određuje službu imenice u rečenici.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-37;10;18;LAT-B-33-005;LATB-07;Preoblikuje perfekt aktivni u imperfekt pasivni.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-38;10;18;LAT-B-33-005;LATB-04;Pretvara broj iz teksta u rimske znamenke.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;1;Potvrđeno
+LAT-B-2020-I-39;10;18;LAT-B-33-003;LATB-02;Određuje padež imenice.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-40;10;19;LAT-B-33-005;LATB-08;Preoblikuje particip perfekta u particip futura.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-41;10;19;LAT-B-33-004;LATB-06;Gramatički određuje konjunktiv pluskvamperfekta.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-42;10;19;LAT-B-33-005;LATB-03;Preoblikuje superlativ u pozitiv.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-43;10;19;LAT-B-33-005;LATB-02;Preoblikuje imenicu u množinu.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-44;19;19;LAT-B-33-008;LATB-01;Navodi rječnički oblik glagola za zadani pojam.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-45;20;20;LAT-B-33-008;LATB-01;Navodi latinsku imenicu za zadani pojam.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-46;20;20;LAT-B-33-008;LATB-01;Navodi osnovni glagol složenice.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-47;20;20;LAT-B-33-008;LATB-01;Navodi antonim glagola.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-48;20;20;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskim glagolom.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-49;20;20;LAT-B-33-008;LATB-01;Navodi značenje pridjeva.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-50;21;21;LAT-B-35-002;LATB-15;Imenuje redoslijed magistratura.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-51;21;21;LAT-B-35-002;LATB-15;Navodi trajanje konzulske službe.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-52;21;21;LAT-B-35-004;LATB-15;Povezuje hram na glavnom trgu s osobom kojoj je posvećen.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-53;21;21;LAT-B-35-003;LATB-16;Imenuje posudu za posmrtne ostatke.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-54;21;21;LAT-B-35-003;LATB-16;Imenuje duhove predaka u rimskoj religiji.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno
+LAT-B-2020-I-55;22;22;LAT-B-35-007;LATB-15;Povezuje mauzolej s carem.;1308ec7b5dce2ac1e74c1f11dfa1b7849b8eb59e87f1497e902a36c32d2b5e1c;2;Potvrđeno

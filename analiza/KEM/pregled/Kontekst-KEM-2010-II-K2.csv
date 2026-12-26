@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2010-II-K2-P1.1;4;4;KEM-10-002;KEM-09;Razvrstava koloidni sustav prema vrsti.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P1.2;4;4;KEM-10-002;KEM-09;Razvrstava koloidni sustav prema vrsti.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P1.3;4;4;KEM-10-002;KEM-09;Razvrstava koloidni sustav prema vrsti.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P1.4;4;4;KEM-10-002;KEM-09;Razvrstava koloidni sustav prema vrsti.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P1.5;4;4;KEM-10-002;KEM-09;Razvrstava koloidni sustav prema vrsti.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P1.6;4;4;KEM-10-002;KEM-09;Razvrstava koloidni sustav prema vrsti.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P2.1;5;5;KEM-13-012;KEM-16;Piše formulu soli iz naziva.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P2.2;5;5;KEM-13-012;KEM-16;Piše formulu soli iz naziva.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P2.3;5;5;KEM-13-012;KEM-16;Piše formulu kisele soli iz naziva.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P2.4;5;5;KEM-13-012;KEM-16;Imenuje sol iz formule.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P2.5;5;5;KEM-13-012;KEM-16;Imenuje hidratiziranu sol iz formule.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P2.6;5;5;KEM-13-012;KEM-16;Imenuje sol iz formule.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P3.1;6;6;KEM-10-005;KEM-04;Poreda izoelektronske jedinke po veličini.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P3.2;6;6;KEM-14-005;KEM-02;Prepoznaje zajedničko obilježje izoelektronskih jedinki.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P3.3;6;6;KEM-15-003;KEM-03;Piše elektronsku konfiguraciju atoma.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P3.4;6;6;KEM-14-003;KEM-03;Crta Lewisove simbole atoma i iona.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;2;Potvrđeno
+KEM-2010-II-K2-P4;7;7;KEM-12-005;KEM-09;Djelomično. Računa broj atoma u elementarnoj ćeliji iz gustoće i određuje vrstu slagaline.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;3;Potvrđeno
+KEM-2010-II-K2-P5.1;8;8;KEM-14-005|KEM-13-012;KEM-02|KEM-16;Piše formulu soli od izoelektronskih iona.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;3;Potvrđeno
+KEM-2010-II-K2-P5.2;8;8;KEM-12-005;KEM-09;Djelomično. Računa gustoću soli iz dimenzija elementarne ćelije.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;3;Potvrđeno
+KEM-2010-II-K2-P5.3;8;8;;;Traži koordinacijski broj iona u kristalu, što katalog ne obuhvaća.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;3;Povijesna iznimka
+KEM-2010-II-K2-P5.4;8;8;KEM-20-007;KEM-26;Računa naboj potreban za elektrolitičko izlučivanje metala.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;3;Potvrđeno
+KEM-2010-II-K2-P6.1;9;9;KEM-16-008;KEM-15;Piše jednadžbu žarenja karbonata s agregacijskim stanjima.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;4;Potvrđeno
+KEM-2010-II-K2-P6.2;9;9;KEM-13-012|KEM-16-007;KEM-16|KEM-15;Imenuje produkte žarenja karbonata.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;4;Potvrđeno
+KEM-2010-II-K2-P6.3;9;9;KEM-16-002;KEM-07;Računa volumen plina iz mase reaktanta.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;4;Potvrđeno
+KEM-2010-II-K2-P7.1;10;10;KEM-16-008;KEM-14;Piše jednadžbu reakcije metalnoga oksida s vodom.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;4;Potvrđeno
+KEM-2010-II-K2-P7.2;10;10;KEM-16-008;KEM-15;Piše jednadžbu neutralizacije lužine kiselinom.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;4;Potvrđeno
+KEM-2010-II-K2-P7.3;10;10;KEM-13-012;KEM-16;Imenuje nastalu sol.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;4;Potvrđeno
+KEM-2010-II-K2-P7.4;10;10;KEM-14-003;KEM-03;Crta Lewisovu strukturu aniona.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;4;Potvrđeno
+KEM-2010-II-K2-P8.1;11;11;KEM-18-001;KEM-17;Piše izraz za tlačnu konstantu ravnoteže.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;5;Potvrđeno
+KEM-2010-II-K2-P8.2;11;11;KEM-18-004;KEM-18;Procjenjuje utjecaj temperature na ravnotežu.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;5;Potvrđeno
+KEM-2010-II-K2-P8.3;11;11;KEM-18-004;KEM-18;Procjenjuje utjecaj tlaka na ravnotežu.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;5;Potvrđeno
+KEM-2010-II-K2-P8.4;11;11;KEM-18-004;KEM-18;Procjenjuje utjecaj dodavanja reaktanta na ravnotežu.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;5;Potvrđeno
+KEM-2010-II-K2-P8.5;11;11;KEM-17-011;KEM-42;Objašnjava učinak katalizatora na ravnotežni sustav.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;5;Potvrđeno
+KEM-2010-II-K2-P8.6;11;11;KEM-19-006;KEM-44;Crta entalpijski dijagram egzotermne reakcije.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;5;Potvrđeno
+KEM-2010-II-K2-P9.1;12;12;KEM-13-013;KEM-06;Određuje molekulsku formulu iz strukturne.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;5;Potvrđeno
+KEM-2010-II-K2-P9.2;12;12;KEM-11-003;KEM-06;Računa maseni udio elementa u spoju.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;5;Potvrđeno
+KEM-2010-II-K2-P9.3;12;12;KEM-16-002;KEM-07;Određuje broj hidroksidnih iona za neutralizaciju kiseline.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;6;Potvrđeno
+KEM-2010-II-K2-P9.4;12;12;KEM-13-012;KEM-31;Piše formulu soli organske kiseline.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;6;Potvrđeno
+KEM-2010-II-K2-P9.5;12;12;KEM-17-003;KEM-31;Piše jednadžbu esterifikacije.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;6;Potvrđeno
+KEM-2010-II-K2-P9.6;12;12;KEM-13-015;KEM-31;Imenuje nastali ester.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;6;Potvrđeno
+KEM-2010-II-K2-P10.1;13;13;KEM-20-001;KEM-24;Piše shemu galvanskoga članka.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;6;Potvrđeno
+KEM-2010-II-K2-P10.2;13;13;KEM-20-004;KEM-25;Piše elektrodne polureakcije.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;6;Potvrđeno
+KEM-2010-II-K2-P10.3;13;13;KEM-20-004;KEM-25;Piše ukupnu jednadžbu reakcije u članku.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;6;Potvrđeno
+KEM-2010-II-K2-P10.4;13;13;KEM-20-003;KEM-25;Računa napon članka iz standardnih potencijala.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;6;Potvrđeno
+KEM-2010-II-K2-P10.5;13;13;KEM-20-005;KEM-26;Predviđa korozijsko ponašanje oštećene metalne prevlake.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;6;Potvrđeno

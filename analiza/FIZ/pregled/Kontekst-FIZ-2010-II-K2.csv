@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2010-II-K2-P25;4;4;FIZ-D23-004|FIZ-D22-014;FIZ-08|FIZ-05;Visina pada iz mirovanja dobiva se iz udarne kinetičke energije uz očuvanje mehaničke energije.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;1;Potvrđeno
+FIZ-2010-II-K2-P26;4;4;FIZ-D23-009;FIZ-10;Površinsko ubrzanje teže računa se iz mase Marsa i njegova polumjera.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;1;Potvrđeno
+FIZ-2010-II-K2-P27;5;5;FIZ-D24-003;FIZ-15;Rad obavljen na plinu pri stalnom tlaku određuje iznos smanjenja obujma.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;2;Potvrđeno
+FIZ-2010-II-K2-P28;5;5;FIZ-D25-008;FIZ-21;Ukupna impedancija serijskoga RC spoja određuje se iz omskog i kapacitivnog otpora.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;2;Potvrđeno
+FIZ-2010-II-K2-P29;6;6;FIZ-D25-011;FIZ-22;Uvjet rezonantne frekvencije radio prijamnika povezuje kapacitet i induktivitet titrajnog kruga.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;2;Potvrđeno
+FIZ-2010-II-K2-P30;6;6;FIZ-D26-013;FIZ-26;Svojstveno vrijeme života povećava se u laboratoriju prema relativističkom faktoru za zadanu brzinu.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;2;Potvrđeno
+FIZ-2010-II-K2-P31;7;7;FIZ-D22-012|FIZ-D22-013;FIZ-06;U sustavu dvaju tijela napetost niti i zajednička akceleracija izvode se iz sila na svako tijelo.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;3;Potvrđeno
+FIZ-2010-II-K2-P32;7;7;FIZ-D24-003;FIZ-15;Primljena toplina dijeli se na zagrijavanje vode i aluminijskog lonca pri istom porastu temperature.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;3;Potvrđeno
+FIZ-2010-II-K2-P33.1;8;8;FIZ-D25-005|FIZ-D25-006;FIZ-21;Iz induciranog napona i geometrije gibanja u magnetskom polju izvodi se duljina štapa.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;3;Potvrđeno
+FIZ-2010-II-K2-P33.2;8;8;FIZ-D25-003|FIZ-D25-005;FIZ-20|FIZ-21;Polaritet se određuje prema smjeru magnetske sile na pozitivne naboje u pokretnom štapu.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;3;Potvrđeno
+FIZ-2010-II-K2-P34;9;9;FIZ-D28-007|FIZ-D28-008|FIZ-D28-009|FIZ-D30-011;FIZ-02|FIZ-32;Ponovljena mjerenja razmaka interferentnih pruga daju srednju vrijednost i pripadnu apsolutnu pogrešku.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;4;Potvrđeno
+FIZ-2010-II-K2-P35;9;9;FIZ-D26-005;FIZ-21|FIZ-23;Djelomično. Iz valne duljine maksimuma procjenjuje se temperatura, a površina crnog tijela zahtijeva i Stefan-Boltzmannov zakon.;1820dc6f3cfd0acded765be73b7a2c22699a44dc75a3e39a4b0621a9a4005236;4;Potvrđeno

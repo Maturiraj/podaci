@@ -1,0 +1,39 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2023-I-P1;4;4;SOC-09-004;S02;Znanstveni se pristup prepoznaje po sustavnom prikupljanju i usporedbi podataka.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P2;4;4;SOC-09-012;S07;Teoretičar se identificira prema sukobu klasa oko sredstava za proizvodnju.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P3;4;4;SOC-09-013;S08;Durkheimovo objašnjenje društvene pojave povezuje se sa slabljenjem veza i solidarnosti.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P4;5;5;SOC-09-005;S04;Sljedeća istraživačka etapa određuje se u odnosu na pregled prethodnih spoznaja.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P5;5;5;SOC-09-008;S05;Povijesni tip društva određuje se prema prevladavajućoj gospodarskoj djelatnosti.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P6;5;5;SOC-09-006;S05;Zaštita zdravlja razlikuje se prema razvijenosti i formalizaciji društvenih institucija.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P7;5;5;SOC-10-002;S10;Djelomično. Obrazac ponašanja za održavanje zajedništva treba imenovati bez usporedbe rituala.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P8;6;6;SOC-10-004;S11;Zadatak povezuje devijantno ponašanje s odgovarajućom društvenom reakcijom.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P9;6;6;SOC-10-010;S15;Vrsta pokretljivosti određuje se i prema smjeru promjene i prema razdoblju u životu pojedinca.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P10;6;6;SOC-10-011;S16;Primarni identitet razlikuje se od izvora identiteta oblikovanih kasnijim izborima.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P11;6;6;SOC-10-017;S17;Prepoznaje se funkcija obitelji koja se ostvaruje učenjem i interakcijom s djetetom.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P12;7;7;SOC-11-003;S20;Wirthov opis bezličnih odnosa povezuje se s uvjetima svakodnevne interakcije u suvremenom načinu života.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P13;7;7;SOC-11-005;S22;Ponašanje u privremenoj kolektivnoj situaciji razlikuje se od samostalnoga ponašanja ili stabilnih grupnih odnosa.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P14;7;7;SOC-11-003;S20;Primjeri prijenosa informacija i dogovaranja upućuju na osnovni pojam interakcije.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P15;7;7;SOC-11-012;S24;Djelomično. Prepoznaje se hijerarhija kao način formalnog ustroja organizacije. Zadatak ne traži iscrpan opis društvene strukture.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P16;8;8;SOC-11-013;S24;Iz opisa obveza prema različitim ljudima prepoznaje se sukob uloga.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P17;9;9;SOC-11-002;S09;Opća mjerila poželjnosti razlikuju se od konkretnih pravila ponašanja.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P18;9;9;SOC-09-003;S03;Metoda se prepoznaje prema uporabi kontrolne skupine u provjeri pretpostavljene veze.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P19;9;9;SOC-10-004;S11;Formalna reakcija na ponašanje razvrstava se prema ovlastima tijela koje ju izriče.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P20;9;9;SOC-10-009;S14;Stratifikacijski sustav određuje se prema potpunoj vlasti jedne skupine nad drugom.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P21;10;10;SOC-10-011;S16;Vrsta identiteta prepoznaje se prema obrazovanju ili zaposlenju kao izvoru pripadnosti.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P22;10;10;SOC-10-021;S18;Podvrsta poligamije određuje se prema broju i spolu supružnika.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P23;10;10;SOC-10-016;S17;Obitelj se identificira prema broju odraslih koji je čine s djecom.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P24;10;10;SOC-11-021;S26;Načelo suvremenoga razvoja povezuje gospodarski i tehnološki napredak s očuvanjem zdravlja i okoliša.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P25;10;10;SOC-11-006;S22;Promjenjivi trendovi u izgledu i ponašanju razvrstavaju se prema obliku kolektivnog ponašanja.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P26;11;11;SOC-11-017;S24;Mjesto u društvenoj strukturi prepoznaje se prema profesiji, resursima i drugim obilježjima.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P27;11;11;SOC-11-008;S23;Pojam se imenuje prema učenju normi, vrijednosti i obrazaca društvenoga ponašanja.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P28;11;11;SOC-11-004;S21;Vrsta grupe određuje se prema obiteljskim vezama i bliskosti članova.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;1;Potvrđeno
+SOC-2023-I-P29.1;12;12;SOC-10-005;S12;Mehanizam devijantnosti prepoznaje se po usvajanju ponašanja u bliskoj skupini.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;2;Potvrđeno
+SOC-2023-I-P29.2;12;12;SOC-10-008;S14;Marxov se kriterij klasnog položaja primjenjuje na ponašanje opisano u ulomku.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;2;Potvrđeno
+SOC-2023-I-P30.1;13;13;SOC-10-016;S17;Vrsta obitelji iz teksta određuje se prema raspodjeli moći.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;2;Potvrđeno
+SOC-2023-I-P30.2;13;13;SOC-09-013;S08;Weberov se pojam prepoznaje po vezi religijskih vrijednosti i svakodnevnih gospodarskih praksi.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;2;Potvrđeno
+SOC-2023-I-P31.1;14;14;SOC-11-009;S23;Boravak u bolnici povezuje se s tipom socijalizacije koji uključuje učenje novih pravila i navika.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;2;Potvrđeno
+SOC-2023-I-P31.2;14;14;SOC-11-015;S25;Djelomično. Prepoznaje se Goffmanova vrsta ustanove iz primjera bolnice. Podjela ustanova prema načinu nadzora uža je od podjele temeljnih institucija.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;2;Potvrđeno
+SOC-2023-I-P32.1;16;17;SOC-10-019;S19;Djelomično. Iz tablice se čita kako se razlika u zaposlenosti prema spolu mijenja s brojem djece. Samo očitanje ne objašnjava uzrok obrasca.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;2;Potvrđeno
+SOC-2023-I-P32.2;16;17;SOC-10-019|SOC-10-016;S19|S17;Djelomično. Iz obrasca zaposlenosti zaključiti o tipu obitelji prema moći kao školsku interpretaciju.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;2;Potvrđeno
+SOC-2023-I-P33.1;18;19;SOC-09-004;S02;Znanstveno se tumačenje razlikuje od primjera nesustavnog zaključivanja izdvojenog iz teksta.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;2;Potvrđeno
+SOC-2023-I-P33.2;18;19;SOC-09-011;S08;Perspektiva se prepoznaje i objašnjava primjenom na odnos između definicije situacije i njezinih posljedica.;8f80f2c53f9b9db82da856ce97d0ac2fb5731765b3d0024745d137e07434ae54;2;Potvrđeno

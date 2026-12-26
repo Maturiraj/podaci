@@ -1,0 +1,39 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2023-II-P1;4;4;SOC-09-001;S01;Proučavanje društvenih odnosa razlikuje se od predmeta drugih znanosti.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P2;4;4;SOC-09-003;S03;Metoda se prepoznaje po sustavnoj usporedbi reklamnih poruka kao izvora podataka.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P3;4;4;SOC-09-006;S05;Tip se društva određuje prema sporosti promjena, ulozi religije i ustaljenosti uloga.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P4;4;4;SOC-09-006;S05;Svojstva modernoga društva razlikuju se od obilježja drugih povijesnih tipova.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P5;5;5;SOC-09-011;S08;Perspektiva se identificira prema paru pojmova o ustroju društva i doprinosu njegovih dijelova.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P6;5;5;SOC-09-012;S08;Autor se prepoznaje po shvaćanju sociologije kao znanosti koja otkriva društvene zakonitosti.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P7;5;5;SOC-10-001;S09;Kulturna sastavnica prepoznaje se po očekivanju kako se pojedinci trebaju ponašati u poznatim situacijama.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P8;5;5;SOC-10-007;S13;Društveni kriteriji nejednakosti razlikuju se od tjelesne različitosti koja sama po sebi ne određuje društveni položaj.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P9;6;6;SOC-10-009;S14;Stratifikacijski sustav razlikuje se prema otvorenosti za promjenu položaja na temelju postignuća.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P10;6;6;SOC-10-016;S17;Djelomično. Obiteljski se oblik identificira prema liniji nasljeđivanja statusa i imovine, bez usporedbe oblika obitelji.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P11;6;6;SOC-10-023;S19;Brak se povezuje s pravilom koje određuje pripadnost partnera različitim srodničkim skupinama.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P12;7;7;SOC-11-007;S22;Obrazac organiziranja ljudi oko interesa iz polaznog opisa povezuje se s kolektivnim djelovanjem radi promjene.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P13;7;7;SOC-11-004;S21;Sekundarna skupina prepoznaje se prema usmjerenosti interakcije na određenu svrhu.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P14;7;7;SOC-09-009;S05;Širi proces imenuje se prema promjenama proizvodnje, znanosti i organizacije.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P15;8;8;SOC-11-024;S27;Informacijsko-komunikacijska tehnologija povezuje se s nastankom novih mreža društvenih odnosa.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P16;8;8;SOC-11-021;S26;Načelo razvoja prepoznaje se prema ravnoteži između uporabe resursa i zaštite okoliša.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P17;9;9;SOC-09-003;S03;Djelomično. Pristup se razlikuje prema brojčanim podatcima i velikom obuhvatu. Posebna metoda prikupljanja podataka nije zadana.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P18;9;9;SOC-10-008;S14;U Marxovu se modelu klasni položaj određuje odnosom pojedinaca prema sredstvima za proizvodnju.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P19;9;9;SOC-10-001;S09;Predmeti iz različitih društava razvrstavaju se prema vrsti kulturnih sastavnica.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P20;9;9;SOC-10-005;S12;Teorija devijantnosti povezuje se s učenjem ponašanja unutar bliske grupe.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P21;10;10;SOC-11-017;S24;Društveni položaj prepoznaje se prema bogatstvu, ugledu i moći koji ga određuju.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P22;10;10;SOC-09-011;S07;Sukob privilegiranih i neprivilegiranih skupina služi razlikovanju teorijskih perspektiva.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P23;10;10;SOC-10-011;S16;Identitet se određuje prema pripadnosti srodničkoj skupini.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P24;10;10;SOC-11-004;S21;Stručno usavršavanje služi kao primjer svrhovitih odnosa sekundarne grupe.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P25;10;10;SOC-11-006;S22;Slijeđenje promjenjivih trendova razvrstava se kao oblik kolektivnog ponašanja.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P26;11;11;SOC-11-013;S24;Uloge se određuju prema očekivanim ponašanjima, obvezama i pravima vezanim uz položaj.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P27;11;11;SOC-11-007;S22;Vrsta pokreta razlikuje se prema opsegu i brzini željene društvene promjene.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P28;11;11;SOC-09-013;S08;Weberov se postupak prepoznaje prema tumačenju značenja koje ljudi pridaju svojemu djelovanju.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;1;Potvrđeno
+SOC-2023-II-P29.1;12;12;SOC-10-005;S12;Pokušaj prepisivanja i njegova društvena interpretacija služe prepoznavanju postupka etiketiranja.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;2;Potvrđeno
+SOC-2023-II-P29.2;12;12;SOC-10-005;S12;Perspektiva o devijantnosti prepoznaje se prema naglasku na odnosima i reakcijama pojedinaca.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;2;Potvrđeno
+SOC-2023-II-P30.1;13;13;SOC-10-003;S10;Skupina se definira prema stilu života i ponašanju koji je izdvajaju unutar šire kulture.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;2;Potvrđeno
+SOC-2023-II-P30.2;13;13;SOC-10-002;S10;Djelomično. Iz opisa se izdvaja obredno ponašanje navijača, bez usporedbe rituala među društvima.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;2;Potvrđeno
+SOC-2023-II-P31.1;14;14;SOC-11-017;S24;Mjesto u društvenoj hijerarhiji treba razlikovati od ponašanja i obveza koje iz njega proizlaze.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;2;Potvrđeno
+SOC-2023-II-P31.2;14;14;SOC-10-008;S14;Uspjeh i napredovanje iz teksta povezuju se s teorijskom perspektivom o društvenom raslojavanju.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;2;Potvrđeno
+SOC-2023-II-P32.1;16;17;SOC-11-021;S26;Djelomično. Traži se očitanje smjera dviju krivulja o urbanom i ruralnom stanovništvu. Zadatak je prikladan i za S28.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;2;Potvrđeno
+SOC-2023-II-P32.2;16;17;SOC-11-021;S26;Ključ za puni broj bodova traži i imenovanje procesa koje pitanje uopće ne zahtijeva.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;2;Otvoreno
+SOC-2023-II-P33.1;18;19;SOC-11-009;S23;Učenje ranih iskustava u obitelji prepoznaje se kao određena vrsta socijalizacije.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;3;Potvrđeno
+SOC-2023-II-P33.2;18;19;SOC-10-010;S15;Obrazlaže se kako manjak resursa i mogućnosti u nižim slojevima utječe na društvenu pokretljivost.;81b3768b89f5bfa6b0d288dba6f6f15b456cb7b95bec24925fd498b8571ffa77;3;Potvrđeno

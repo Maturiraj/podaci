@@ -1,0 +1,41 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2015-II-K1-P1;4;4;KEM-13-009;KEM-45;Prepoznaje značenje piktograma opasnosti.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P2;4;4;KEM-19-003;KEM-44;Određuje faznu promjenu suhoga leda na zraku.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P3;4;4;KEM-12-001;KEM-41;Određuje tip kristala prema fizikalnim svojstvima.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P4;4;4;KEM-10-002;KEM-09;Razvrstava koloidni sustav prema agregacijskim stanjima faza.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P5;5;5;KEM-16-007;KEM-15;Određuje ione koji ostaju u otopini nakon taloženja.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P6;5;5;KEM-10-002;KEM-09;Djelomično. Prepoznaje sol čijom reakcijom nastaje koloidni talog.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P7;5;5;KEM-15-006;KEM-41;Djelomično. Prepoznaje tip jedinične ćelije sa slike građevine.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P8;6;6;KEM-10-005;KEM-04;Određuje skupinu elementa najmanje elektronegativnosti.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P9;6;6;KEM-13-004;KEM-33;Iz Fischerovih projekcija prepoznaje ketozu.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P10;6;6;KEM-16-002;KEM-07;Računa volumen lužine za neutralizaciju kiseline.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P11;6;6;KEM-13-014;KEM-27;Iz strukturne formule određuje molekulsku formulu heterocikla.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P12;7;7;KEM-20-007;KEM-26;Računa naboj potreban za redukciju zadane množine iona.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P13;7;7;KEM-12-010;KEM-19;Uspoređuje kiselost otopina iz pH i koncentracija.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P14;7;7;KEM-13-004;KEM-33;Razvrstava monosaharid prema funkcijskoj skupini i broju ugljikovih atoma.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P15;7;7;KEM-16-003;KEM-10;Računa preostalu množinu reaktanta u suvišku.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P16;7;7;KEM-16-005;KEM-04;Bira tvar koja istiskuje brom iz otopine njegove soli.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P17;8;8;KEM-16-007;KEM-12;Predviđa produkt reakcije dušikova oksida sa zrakom.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P18;8;8;KEM-17-002;KEM-28;Određuje produkt adicije vode na alken.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P19;8;8;KEM-17-002;KEM-36;Djelomično. Prepoznaje monomer zadanoga polimera.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P20;8;8;KEM-17-007;KEM-35;Imenuje reakciju za dokazivanje proteina.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P21;8;8;KEM-17-007;KEM-33;Prepoznaje skupinu biomolekula koja daje reakciju s jodom.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P22;9;9;KEM-18-002;KEM-17;Iz konstante ravnoteže izvodi odnos ravnotežnih koncentracija.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P23;9;9;KEM-19-003;KEM-44;Predviđa tijek temperature pri zagrijavanju smjese leda i vode.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P24;9;9;KEM-19-004;KEM-43;Računa reakcijsku entalpiju zbrajanjem jednadžbi.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P25;10;10;KEM-17-010;KEM-42;Određuje čimbenik koji ubrzava reakciju.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P26;10;10;KEM-17-011;KEM-42;Opisuje djelovanje katalizatora na sustav u ravnoteži.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P27;10;10;KEM-18-004;KEM-18;Određuje kako smanjiti stupanj disocijacije plina.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P28;10;10;KEM-18-004;KEM-18;Predviđa pomak ravnoteže nakon dodatka reaktanta.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P29;11;11;KEM-18-005;KEM-19;Navodi vrijednost konstante ionizacije vode.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P30;11;11;KEM-16-006;KEM-15;Bira tvar za smanjenje kiselosti tla.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P31;11;11;KEM-12-009;KEM-13;Određuje konjugiranu kiselinu zadanoga iona.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P32;11;11;KEM-12-011;KEM-19;Uspoređuje kiselost uzoraka iz svakodnevice.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P33;11;11;KEM-12-011;KEM-19;Bira tvar koja povisuje pH vode.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P34;12;12;KEM-12-009;KEM-35;Određuje oblik aminokiseline u kiseloj otopini.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P35;12;12;KEM-16-009;KEM-22;Određuje oksidacijski broj sumpora u soli.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P36;12;12;KEM-16-009;KEM-22;Prepoznaje promjenu koja je oksidacija.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P37;13;13;KEM-16-009;KEM-23;Određuje redukcijsko sredstvo u reakciji.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P38;13;13;KEM-20-005;KEM-24;Iz potencijala zaključuje s kojom otopinom metal ne reagira.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P39;14;14;KEM-20-002;KEM-25;Iz potencijala određuje moguću promjenu na elektrodama članka.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno
+KEM-2015-II-K1-P40;14;14;KEM-20-004;KEM-26;Određuje elektrolizu u kojoj na katodi ne nastaje vodik.;d8a7ce9ebaddbda0673545b51831f196abb9c3b4e297cc9da36f2a77d6edd952;1;Potvrđeno

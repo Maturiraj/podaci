@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2012-II-K2-P25;4;4;FIZ-D23-009|FIZ-D23-010;FIZ-10;Centripetalna sila stijene je gravitacijsko djelovanje Saturna. Masa stijene i udaljenost od središta određuju masu planeta.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;1;Potvrđeno
+FIZ-2012-II-K2-P26;4;4;FIZ-D23-004|FIZ-D23-007;FIZ-08;Nakon odraza preostali dio kinetičke energije pretvara se u gravitacijsku energiju uspona.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;1;Potvrđeno
+FIZ-2012-II-K2-P27;5;5;FIZ-D24-001;FIZ-13|FIZ-14;Pri izobarnoj promjeni omjer volumena jednak je omjeru apsolutnih temperatura.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;1;Potvrđeno
+FIZ-2012-II-K2-P28;5;5;FIZ-D25-008;FIZ-21;Kapacitivni otpor iz frekvencije i kapaciteta kombinira se s omskim otporom u impedanciji.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;1;Potvrđeno
+FIZ-2012-II-K2-P29;6;6;FIZ-D26-003;FIZ-24;Gustoća zareza i valna duljina daju kut drugog maksimuma optičke rešetke.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;1;Potvrđeno
+FIZ-2012-II-K2-P30;6;6;FIZ-D26-008;FIZ-28;Energija fotona jednaka je razlici Bohrovih energija između četvrte i druge razine.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;2;Potvrđeno
+FIZ-2012-II-K2-P31;7;7;FIZ-D22-009;FIZ-04;Suprotno gibanje automobila i kamiona daje relativnu brzinu približavanja za račun vremena ili položaja susreta.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;2;Potvrđeno
+FIZ-2012-II-K2-P32;7;7;FIZ-D24-005;FIZ-15;Poznate temperature određuju Carnotovu korisnost za račun rada po ciklusu.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;2;Potvrđeno
+FIZ-2012-II-K2-P33.1;8;8;FIZ-D25-006|FIZ-D22-006;FIZ-21|FIZ-02;Najveći inducirani napon odgovara dionici najvećeg iznosa nagiba grafa magnetskog toka.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;2;Potvrđeno
+FIZ-2012-II-K2-P33.2;8;8;FIZ-D25-006|FIZ-D28-014;FIZ-21|FIZ-02;Promjena toka po jedinici vremena u izdvojenom intervalu određuje napon prema Faradayevu zakonu.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;2;Potvrđeno
+FIZ-2012-II-K2-P34;9;9;FIZ-D25-009|FIZ-D28-012;FIZ-22|FIZ-02;S očitanom amplitudom brzine i periodom dobiva se najveća akceleracija harmonijskog titranja.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;2;Potvrđeno
+FIZ-2012-II-K2-P35;10;10;FIZ-D26-006;FIZ-27;Energija fotona i izlazni rad kalija određuju maksimalnu energiju elektrona i zaustavni napon.;7231960e6ed3f6c3b389c915efc79b8499d564a8c5b78f257e3115046cba28c9;2;Potvrđeno

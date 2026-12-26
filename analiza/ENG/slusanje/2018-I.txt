@@ -1,0 +1,45 @@
+A 2 2 140 14 Iz priče o odrastanju odvoji osobu kojoj se govornik i dalje divi od osobe koju je upoznao zahvaljujući njezinu poticaju.
+A 2 27 165 12 Razlikuj koga je govornik isprva oponašao od osobe čija mu je pomoć promijenila život.
+A 2 56 194 12 Prati od koga govornik isprva traži pomoć i utvrdi čiji doprinos prepoznaje kad se osvrne na odrastanje.
+A 2 83 221 12 Odvoji utjecaj obitelji i slavne osobe od izvora utjehe i vodstva koji govornica ističe.
+A 2 109 247 12 Poveži opis teškoća pri odrastanju sa spomenom osobe s kojom govornik i dalje razgovara o djetinjstvu.
+A 4 3 33 14 Poveži tri prijedloga s onim što su prijatelji već čuli od Molly. Zaključi što je nakon tih primjedbi ostalo kao mogućnost.
+A 4 60 102 11 Utvrdi čemu služe Markovi komentari o ponuđenim terminima i vrstama hrane.
+A 4 140 181 14 Razlikuj kako se Dina obično osjeća, kako su reagirali roditelji i kako opisuje vlastiti doživljaj ovoga nastupa.
+A 4 214 253 13 Odvoji osobnu motivaciju i temu istraživanja od okolnosti koja je prekinula razgovor.
+A 4 287 316 14 Poveži opis pijeska, vode i posjetitelja s procjenom komu plaža odgovara. Odvoji dojmove dvaju govornika.
+A 4 344 379 11 Prati obraćanje slušateljima nakon opisa teškoća. Iz glagola i završne poruke odredi namjeru govornice.
+A 4 409 447 13 Razdvoji način slanja ponude, tražene podatke i naplatu te utvrdi koji se postupak opisuje kao prijevara.
+A 4 479 515 12 Odredi koje skupine nekretnina izvještaj uspoređuje. Poveži podatak o deset londonskih općina s glavnim nalazom istraživanja.
+A 6 1 164 13 Razlikuj mjesto uz vodu od naselja sagrađenoga na mjestu nekadašnjeg jezera i naselja u brdima.
+A 6 30 193 13 Odvoji postojeću autobusnu vezu od ukinute usluge i od zajedničkih vožnji osobnim automobilom.
+A 6 58 221 13 Usporedi ponudu mjesta za izlaske i zabavu s opisima mirnih obiteljskih četvrti.
+A 6 83 246 14 Zaključi kako raspored kuća i veličina okućnica utječu na mogućnost da stanari imaju vlastiti mir.
+A 6 110 273 13 Prati sadašnje podatke o sigurnosti i razlikuj ih od ranijih problema ili mjera uvedenih zbog njih.
+A 6 135 298 13 Usporedi za koje se troškove može ostvariti porezna olakšica u svakoj četvrti.
+A 8 5 178 14 Odvoji što Lizzie govori o medalji i snimci završetka utrke od njezine procjene vlastitih sposobnosti.
+A 8 30 203 13 Prati trenutak u kojem se promijenio njezin odnos prema biciklizmu i uoči što ju je tada privuklo.
+A 8 59 232 13 Prati kada se prekinula usredotočenost na utrku i odvoji to od načina na koji obično dobro vozi.
+A 8 88 261 12 Pronađi što je potiče da vozi i razlikuj tu motivaciju od rizika i posljedica padova.
+A 8 108 281 13 Odvoji što Lizzie smatra glavnim odricanjem od napomena o obvezama i izlascima.
+A 8 131 304 14 Usporedi kako govori o utrci i o medijskim obvezama nakon nje. Iz te usporedbe izvedi njezin stav o slavi.
+B 2 2 65 5 Prepoznaj koji podatak pošiljatelj želi saznati o osobi s prošle zabave.
+B 2 15 78 5 Poveži obavijest o nesreći, zabrinutost i najavu posjeta da bi odredio namjeru poruke.
+B 2 29 92 5 Odvoji potvrdu dolaska od podatka potrebnog za popis na ulazu.
+B 2 39 102 5 Razlikuj rok za pisani odgovor od odluke koju odgovor treba sadržavati.
+B 2 48 111 5 Razlikuj što je već dogovoreno o dostavi od pojedinosti koju primatelj još treba odrediti.
+B 4 2 38 7 Razlikuj boju koju govornica obično bira, onu koju joj je predložila prijateljica i boju koju je na kraju odabrala.
+B 4 70 115 8 Poveži dogovor o terminu i pitanje na kraju razgovora. Odvoji svrhu dolaska od usputnih ideja.
+B 4 153 195 7 ?Izravno provjeri izgovorena slova prezimena. Ponuđeni se oblici razlikuju samo jednim slovom.
+B 4 235 279 7 Razlikuj udaljenost s ranijega znaka, od tada prijeđeni put i pretvaranje preostale udaljenosti u drugu mjernu jedinicu.
+B 4 319 361 7 Razlikuj okus koji govornik najčešće bira od okusa koje samo ponekad uzima.
+B 6 15 131 8 Zaključi iz opisa vremena i dugih dana kod kuće kakvi su praznici bili Alanu.
+B 6 23 139 7 Razlikuj čije ponašanje Beatrice opisuje i što joj kod bake konkretno smeta.
+B 6 44 160 6 Usporedi što su im darovi značili u djetinjstvu s time kako ih doživljavaju sada.
+B 6 74 190 7 Izdvoji što je Beatrice već odlučila za sljedeću godinu od ideja o odredištu koje tek razmatra.
+B 6 96 212 8 ?U zvuku provjeri izmjenu govornika pri kraju razgovora. Razlikuj Alanov sadašnji stav od dojma iz djetinjstva i primjedbe o mlađoj djeci.
+B 8 8 130 7 Razlikuj novo mjesto okupljanja od uobičajenog polazišta i mjesta prometne gužve.
+B 8 26 148 7 Odvoji što osiguravaju škola i centar od onoga što učenici trebaju ponijeti za odabrani sport.
+B 8 47 169 7 Prati redoslijed dviju iznimki u rečenici. Poveži oznake za prvu i drugu aktivnost s pravim sportom.
+B 8 75 197 7 Razlikuj opremu i pomoć osigurane na licu mjesta od uvjeta koji mora biti ispunjen prije penjanja.
+B 8 89 211 7 Razdvoji što se može birati, što je zajednički dio večeri i što je otkazano zbog obnove.

@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2015-I-K2-P45.1;4;4;BIO-47-002;BIO-26;Prepoznaje metodu promatranja stanica u opisanom pokusu.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K2-P45.2;4;4;BIO-47-003;BIO-27;Iz ukupnog povećanja i povećanja objektiva računa povećanje okulara.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K2-P45.3;4;4;BIO-38-004;BIO-03;Prepoznaje osmotski prijenos vode kroz membranu.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K2-P45.4;4;4;BIO-38-004;BIO-03;Iz promjene otopine predviđa osmotski učinak na stanicu luka.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K2-P46.1;5;5;BIO-26-006;BIO-18;Povezuje početak citokineze s fazom mitoze.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K2-P46.2;5;5;BIO-11-004;BIO-04;Povezuje vraćanje kromosoma u kromatin s fazom mitoze.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K2-P46.3;5;5;BIO-12-002;BIO-18;Određuje broj kromosoma stanice kćeri nakon mitoze.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K2-P46.4;5;5;BIO-24-008;BIO-18;Povezuje način citokineze s razlikom građe životinjske i biljne stanice.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K2-P47.1;6;6;BIO-14-004;BIO-05;Prepoznaje heterotrofnoga protista na prikazu.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;3;Potvrđeno
+BIO-2015-I-K2-P47.2;6;6;BIO-15-002;BIO-05;Povezuje prikazanog protista s evolucijskim podrijetlom druge skupine.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P47.3;6;6;BIO-15-001;BIO-05;Svrstava označeni organizam u pripadnu skupinu protista.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P47.4;6;6;BIO-11-003;BIO-04;Prepoznaje tip stanice zajednički protistima.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P48.1;7;7;BIO-13-003;BIO-01;Prepoznaje stanice označene na prikazu puči.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P48.2;7;7;BIO-39-005;BIO-08;Povezuje zatvaranje puči s promjenom intenziteta fotosinteze.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P48.3;7;7;BIO-11-001;BIO-02;Uspoređuje organele stanica puči i okolnih stanica.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P48.4;7;7;BIO-12-005;BIO-09;Prepoznaje uobičajen položaj puči na listu kritosjemenjače.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P49.1;8;8;BIO-12-004;BIO-10;Povezuje građu probavila zeca s biljnom prehranom.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P49.2;8;8;BIO-12-004;BIO-10;Povezuje probavne enzime zeca sa žlijezdom koja ih izlučuje.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P49.3;8;8;BIO-12-004;BIO-10;Povezuje različite funkcije zuba s pripadnom skupinom kralježnjaka.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P49.4;8;8;BIO-43-003;BIO-24;Određuje položaj organizma u zadanom hranidbenom lancu.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P50.1;9;9;BIO-20-004;BIO-14;Prepoznaje označeni dio živčanoga sustava podražen pri porođaju.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P50.2;9;9;BIO-23-007;BIO-19;Povezuje hormon s kontrakcijama maternice i porođajem.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P50.3;9;9;BIO-24-002;BIO-19;Ključ kraj prvoga porođajnog doba veže uz događaj koji nije njegova fiziološka granica.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Otvoreno
+BIO-2015-I-K2-P50.4;9;9;BIO-25-005;BIO-19;Povezuje dojenje s regulacijom gonadotropnih hormona.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P51.1;10;10;BIO-12-004;BIO-11;Prepoznaje označeni grkljan na shemi dišnog sustava.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P51.2;10;10;BIO-12-004;BIO-11;Povezuje pleuralnu tekućinu s pokretima pluća.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P51.3;10;10;BIO-12-004;BIO-11;Povezuje difuziju kisika s razlikom parcijalnih tlakova.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P51.4;10;10;BIO-19-002;BIO-13;Povezuje sustavnu prevenciju s učestalošću bakterijske plućne bolesti.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P52.1;11;11;BIO-29-005;BIO-20;Iz opisa nasljeđivanja određuje genotipove roditelja.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P52.2;11;11;BIO-29-005;BIO-20;Određuje moguće gamete obaju roditelja za dva obilježja.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;4;Potvrđeno
+BIO-2015-I-K2-P52.3;11;11;BIO-29-005;BIO-20;Prikazuje kombinacije genotipova potomaka za zadano križanje.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;5;Potvrđeno
+BIO-2015-I-K2-P52.4;11;11;BIO-29-006;BIO-20;Procjenjuje može li sin naslijediti spolno vezano obilježje.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;5;Potvrđeno
+BIO-2015-I-K2-P53.1;12;12;BIO-32-005;BIO-22;Povezuje nastanak više vrsta zeba iz zajedničkoga pretka s evolucijskim procesom.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;5;Potvrđeno
+BIO-2015-I-K2-P53.2;12;12;BIO-32-004;BIO-22;Prepoznaje jedan od čimbenika evolucijskih promjena.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;5;Potvrđeno
+BIO-2015-I-K2-P53.3;12;12;BIO-31-005;BIO-22;Navodi primjer čovjekova utjecaja umjetnom selekcijom.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;5;Potvrđeno
+BIO-2015-I-K2-P53.4;12;12;BIO-45-003;BIO-26;Povezuje paleontologiju s proučavanjem znanstvenih dokaza o prošlosti života.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;5;Potvrđeno
+BIO-2015-I-K2-P54.1;13;13;BIO-42-003;BIO-15;Prepoznaje homeotermnu životinju na slikovnom prikazu.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;5;Potvrđeno
+BIO-2015-I-K2-P54.2;13;13;BIO-12-005;BIO-16;Povezuje vidrinu građu s lovom plijena.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;5;Potvrđeno
+BIO-2015-I-K2-P54.3;13;13;BIO-43-003;BIO-24;Iz hranidbene mreže predviđa učinak porasta broja grabežljivaca na plijen.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;5;Potvrđeno
+BIO-2015-I-K2-P54.4;13;13;BIO-47-001;BIO-26;Predlaže prikladno mjerenje primarne proizvodnje u vodi.;f7285511bfa91949badd1df4c4531db041697edfcd4ff963f4dd571204d5d532;5;Potvrđeno

@@ -1,0 +1,37 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2018-II-P1;4;4;INF-09-001;INF-01;Razvrstava operacijske sustave prema vrsti računalnoga uređaja kojemu su namijenjeni.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P2;4;4;INF-09-001;INF-01;Opisuje postupak kojim operacijski sustav preslaguje dijelove datoteka na disku.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P3;4;4;INF-09-009;INF-18;Odabire tabličnu funkciju i točan raspon za brojanje brojčanih vrijednosti.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P4;5;5;INF-09-009;INF-18;Prepoznaje mogućnost prelamanja teksta koja odgovara položaju slike u prikazanom dokumentu.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P5;5;5;INF-09-013;INF-22;Prepoznaje vrstu neželjenoga softvera prema učestalom iskakanju oglasa.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P6;5;5;INF-09-001;INF-01;Prepoznaje glavnu komponentu koja fizički povezuje računalne dijelove.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P7;6;6;INF-09-001;INF-01;Djelomično. Prepoznaje najmanju jedinicu na koju se raspoređuju podaci na zadanom disku.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P8;6;6;INF-09-001;INF-01;Prepoznaje svojstvo kojim se opisuje skener.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P9;6;6;INF-09-004;INF-04;Provjerava dopuštenost znamenaka u navedenim bazama brojevnih sustava.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P10;6;6;INF-09-004;INF-04;Uspoređuje brojeve zapisane u različitim bazama prema broju nula u binarnome zapisu.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P11;6;6;INF-09-004;INF-05;Određuje donju granicu vrijednosti pri zapisu predznaka i apsolutne vrijednosti.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P12;7;7;INF-09-005;INF-06;Iz izlaznih vrijednosti u tablici prepoznaje disjunktivni normalni oblik funkcije.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P13;7;7;INF-09-005;INF-06;Utvrđuje koliko trojki ulaznih vrijednosti daje traženi izlaz logičkog izraza.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P14;7;7;INF-09-005;INF-06;Bira najkraći od ponuđenih logičkih izraza koji zadržava zadanu tablicu istinitosti.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P15;8;8;INF-09-007;INF-09;Prepoznaje matematičku formulu ekvivalentnu naredbi napisanoj u pseudokodu.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P16;8;8;INF-09-005;INF-06;Povezuje složenu kombinaciju nejednakosti s intervalom njezinih rješenja.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P17;9;9;INF-09-008;INF-15;Bira algoritam koji zbroj deset pročitanih vrijednosti pretvara u prosjek.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P18;10;10;INF-09-008;INF-12;Dopunjuje ispis rezultata petlje koja uklanja znamenke do one prve slijeva.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P19;11;11;INF-09-009;INF-18;Čita linijski grafikon i uspoređuje rast temperature u početnom dijelu razdoblja.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P20;11;11;INF-09-004;INF-05;Iz trajanja zvuka i dostupne memorije izvodi najveću brzinu zapisa zvučne datoteke.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P21;12;12;INF-09-004;INF-04;Iz širine heksadekadskog zapisa i početne znamenke zaključuje koliko je znamenaka potrebno u oktalnom sustavu.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P22;12;12;INF-09-004;INF-05;Računa ukupne ili raspoložive kapacitete više medija nakon usklađivanja jedinica.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P23;12;12;INF-09-004;INF-05;Iz broja znakova po retku, broja redaka i ASCII kodiranja izvodi veličinu datoteke.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P24;12;12;INF-09-008;INF-16;Dopunjuje višestruko grananje kojim se određuje najveća od tri vrijednosti.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P25;13;13;INF-09-008;INF-13;Prati uvjetno brojanje unutar dviju ugniježđenih brojačkih petlji.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P26;13;13;INF-09-007;INF-09;Prati redoslijed aritmetičkih operacija i promjenu vrijednosti nakon pridruživanja.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P27;14;14;INF-09-008;INF-10;Prati više uzastopnih uvjeta i ažuriranje traženih rezultata.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P28;14;14;INF-09-008;INF-12;Prati petlju koja povećava ulaz do dosezanja zadanoga praga.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P29;15;15;INF-09-008;INF-13;Prati uvjetne promjene broja i brojanje prolazaka u petlji s uvjetom izlaska.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P30;15;15;INF-09-004;INF-05;Čita zapis cijeloga broja u dvojnom komplementu i određuje sadržaj registra nakon zbrajanja.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P31;16;16;INF-09-004;INF-05;Pretvara memorijske kapacitete u usporedive jedinice i određuje krajnje vrijednosti.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P32;16;16;INF-09-004;INF-04;Pretvara dekadski broj s razlomljenim dijelom u binarni i heksadekadski zapis.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P33;17;17;INF-09-005;INF-06;Čita logički sklop i izražava njegovo ponašanje prema traženim prikazima.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;1;Potvrđeno
+INF-2018-II-P34;18;18;INF-09-009;INF-18;Raspoređuje podatke po razredima i piše formule za izračun i uvjetno brojanje.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;2;Potvrđeno
+INF-2018-II-P35;19;19;INF-09-008;INF-16;Piše algoritam koji iz niza opravdanih izostanaka određuje najveću vrijednost.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;2;Potvrđeno
+INF-2018-II-P36;20;20;INF-09-008;INF-10;Piše algoritam koji uz ostatak pri dijeljenju stranice utvrđuje koliko pločica treba za kvadratni tlocrt.;abb8f49d05260268b3eb7a86244433044f90734d3e213ff24e1012ea86b621b2;2;Potvrđeno

@@ -1,0 +1,45 @@
+A 2 0 151 12 Prepoznati govornikov zaključak o vrijednosti vremena uloženog u trening.
+A 2 30 181 12 Povezati pobjede i poraze s onim što se uči za buduće situacije.
+A 2 59 210 14 Iz usporedbe školskog i sportskog uspjeha zaključiti kako se mijenja slika o sebi.
+A 2 88 239 12 Razlikovati korist vježbanja od društvenih prilika koje govornik propušta.
+A 2 114 265 12 Odvojiti dojam o izgledu sportaša od procjene posljedica velikih napora.
+A 4 1 34 13 Prepoznati kriterij izbora dostavljača među prednostima koje svi nude.
+A 4 64 97 13 Razlučiti razlog prihvaćanja položaja od očekivanja o plaći i vlastitih sposobnosti.
+A 4 126 161 14 Izdvojiti osobni dojam studenta iz opisa boja i tumačenja namjere slikara.
+A 4 194 226 11 Prepoznati zajedničku temu procjena učenika unatoč spominjanju predmeta i ponašanja razreda.
+A 4 254 288 13 Razlikovati nedavni povratak s puta od posljednjeg posjeta pojedinom gradu.
+A 4 319 359 14 Razabrati motiv za prihvaćanje poziva i razlučiti čiji je sud o osobi koja poziva.
+A 4 396 429 13 Razlikovati uobičajeno odredište od zadnjeg odmora i mogućeg idućeg plana.
+A 4 463 493 13 Pratiti redoslijed jutarnjih događaja i utvrditi zašto je učenica propustila prijevoz.
+A 6 7 164 13 Razlikovati ocjenu kritike od preporuke poznanika i stava sugovornika.
+A 6 58 215 14 Zaključiti u kojoj predstavi publika utječe na tijek izvedbe.
+A 6 74 231 14 Razlikovati opis završetka predstave od usputne prenesene uporabe naziva dramske vrste.
+A 6 82 239 13 Razlučiti temu pomaganja u radnji od namjene prihoda predstave.
+A 6 102 259 13 Pratiti ispravak pretpostavke o osobi koja režira predstavu.
+A 6 127 284 13 Usporediti termine prikazivanja i vrijeme završetka različitih predstava.
+A 8 4 168 13 Razlikovati tko je potaknuo igračicu na golf od ranijih sportskih poticaja.
+A 8 32 196 12 Odvojiti središnji izazov tijekom natjecanja od vanjskih okolnosti igre.
+A 8 57 221 13 Redoslijedom pripremnih koraka odrediti što prethodi samom udarcu.
+A 8 77 241 12 Razlučiti nedostatak profesionalnog života od prehrambene navike i užitka u igri.
+A 8 109 273 12 Odvojiti glavni savjet početnicima od opisa iskusnih igrača.
+A 8 137 301 13 Razlučiti prvi sljedeći korak od planova nakon predaha.
+B 2 0 66 6 Odrediti što sugovornik savjetuje osobi pri završetku ispita.
+B 2 15 81 6 Prepoznati uvjet pod kojim se govornik može pridružiti društvu.
+B 2 22 88 6 Razlučiti potrebu za pomoći od ponude slanja podataka.
+B 2 36 102 6 Prepoznati prijedlog za večer iza opisa napornog rada.
+B 2 50 116 6 Povezati savjet o prošlom sukobu s preporučenim postupkom.
+B 4 3 45 7 ?Provjeriti slovkanje prezimena jer radni prijepis zamjenjuje suglasnike.
+B 4 84 117 7 ?Prepoznati glas muškarca i odvojiti njegov uobičajen ručak od prijedloga za danas.
+B 4 146 179 8 Pratiti završni dogovor o kupnji ulaznice nakon prijedloga posudbe novca.
+B 4 207 238 8 Iz opisa vježbanja izlaganja zaključiti kako se učenica osjeća unatoč tremi.
+B 4 268 306 7 ?Provjeriti preciznost roka jer izraz za najkasniji završetak uključuje i samu granicu.
+B 6 2 101 7 Razlikovati glavni razlog dolaska u grad od mogućnosti u slobodno vrijeme.
+B 6 17 116 7 Odvojiti motiv slikanja od povremene prodaje radova turistima.
+B 6 34 133 6 Povezati opis uličnih prizora s dojmom koji umjetnica želi prenijeti.
+B 6 58 157 7 Razlučiti što je potaknulo povratak od posljedica prestanka rada.
+B 6 77 176 7 Uočiti izraz kojim sugovornica izdvaja najdražu među uspomenama.
+B 8 6 100 7 Razlikovati vrijeme sastanka učenika od otvaranja parka i početka aktivnosti.
+B 8 29 123 7 Odvojiti zaduženja učenika od školskih narudžbi i obveza voditelja.
+B 8 46 140 7 Razlučiti predloženu aktivnost od onih koje se ne mogu organizirati.
+B 8 59 153 7 Utvrditi što se naplaćuje i razlikovati trošak od podsjetnika na putnu ispravu.
+B 8 71 165 7 Razlikovati mjesto okupljanja za povratak od obližnjeg orijentira.

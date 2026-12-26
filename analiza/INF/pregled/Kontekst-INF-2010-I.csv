@@ -1,0 +1,33 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2010-I-P1;4;4;INF-09-002;INF-03;Povezuje nastavak datoteke s formatom zvučnoga zapisa.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P2;4;4;INF-09-010;INF-20;Djelomično. Razlikuje sintaktički valjan zapis IP adrese od ponuđenih nepravilnih zapisa.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P3;4;4;INF-09-010;INF-20;Prepoznaje valjani oblik adrese elektroničke pošte.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P4;4;4;INF-09-009;INF-18;Prepoznaje oblikovanje kojim se znak prikazuje kao eksponent.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P5;5;5;INF-09-007;INF-09;Pretvara pseudokod u matematički izraz uz očuvanje redoslijeda računanja.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P6;5;5;INF-09-009;INF-18;Prati promjenu relativnih i fiksnih referenci pri kopiranju formule u drugu ćeliju.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P7;6;6;INF-09-009;INF-18;Tumači prikazanu formulu i podatke te određuje izračunanu vrijednost ćelije.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P8;6;6;INF-09-009;INF-18;Očitava udio iz grafičkog prikaza i računa pripadni broj glasova.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P9;7;7;INF-09-004;INF-05;Računa zauzet i preostali kapacitet memorijskoga medija. Povijesni zadatak rabi binarno značenje oznaka za kapacitet.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P10;7;7;INF-09-001;INF-01;Prepoznaje tehnologiju pohrane memorijskoga ključića.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P11;7;7;INF-09-001;INF-01;Uspoređuje brzinu pristupa različitih vrsta memorije.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P12;7;7;INF-09-004;INF-04;Prepoznaje zapis koji sadrži znamenku nedopuštenu u oktalnom sustavu.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P13;7;7;INF-09-004;INF-04;Pretvara heksadekadski broj u oktalni.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P14;8;8;INF-09-004;INF-04;Pretvara heksadekadski broj u binarni.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P15;8;8;INF-09-004;INF-05;Iz širine registra i metode zapisa određuje traženu granicu predznačenih cijelih brojeva.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P16;8;8;INF-09-004;INF-05;Primjenjuje ASCII tablicu kako bi iz brojčanog zapisa pročitao odgovarajuće znakove. Za pretvorbu se koristi ASCII tablica iz pomoćne knjižice.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P17;8;8;INF-09-005;INF-06;Pojednostavnjuje zadanu logičku formulu uz očuvanje vrijednosti za sve ulaze.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P18;9;9;INF-09-005;INF-06;Iz prikazanih logičkih vrata i njihovih veza određuje jednadžbu.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P19;10;10;INF-09-005;INF-06;Prepoznaje pojednostavnjeni izraz koji je ekvivalentan prikazanom sklopu.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P20;10;10;INF-09-007;INF-09;Računa vrijednost izraza s cjelobrojnim količnikom i ostatkom.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P21;11;11;INF-09-007;INF-09;Prati ažuriranje varijabli tijekom nizova pridruživanja.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P22;11;11;INF-09-008;INF-10;Prati izvršenje uvjetnih naredbi kako bi odredio ispis.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P23;12;12;INF-09-007;INF-09;Prati promjene vrijednosti varijable u zadanom kodu.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P24;12;12;INF-09-008;INF-12;Prati petlju i završnu vrijednost akumulatora nakon obrade ulaza.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P25;13;13;INF-09-005;INF-06;Određuje istinitost izraza iz usporedbi i kombinacije logičkih operatora.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P26;13;13;INF-09-008;INF-13;Prati uvjetno brojanje ostataka u petlji s cjelobrojnim dijeljenjem.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P27;14;14;INF-09-008;INF-10;Prati usporedbe i uvjetne zamjene vrijednosti.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P28;14;14;INF-09-001;INF-01;Prepoznaje skup programa koji se prvi izvršava pri pokretanju računala.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P29;14;14;INF-09-004;INF-05;Iz broja stranica, znakova po stranici i njihove širine kodiranja računa veličinu datoteke.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P30;15;15;INF-09-005;INF-06;Pojednostavnjuje logički izraz uz zadano ograničenje logičkih operatora.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P31;15;15;INF-09-004;INF-04;Pretvara heksadekadske znamenke u binarni zapis.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno
+INF-2010-I-P32;15;15;INF-09-005;INF-06;Popunjava izlazni stupac tablice istinitosti prema prikazanom sklopu.;567f38798ce9833612ad47c93e691fbd4082b7668e6330881d74cb8e26baaa95;1;Potvrđeno

@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2017-II-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Traženje umijeća koje nema nijednu svrhu kojoj teži.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlika između protuprimjera i općeg nijekanja.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlika svrhe kojoj se ne teži i izostanka svake takve svrhe.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P2.1;5;5;LOG-09-004;LOG-06;Oba smjera usporedbe triju likova i opseg nijekanja.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P2.2;5;5;LOG-09-004;LOG-06;Smjer implikacije koji uvodi izraz samo ako.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P2.3;5;5;LOG-09-004;LOG-06;Odvajanje prava na prijestolje od opisa osobe kao kralja.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P3.1;6;6;LOG-09-004;LOG-06;Egzistencijalno povezivanje prava i nijekanja nasljeđivanja.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P3.2;6;6;LOG-09-004;LOG-06;Opseg nijekanja nad općim sudom s dvama kvantifikatorima.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P3.3;6;6;LOG-09-004;LOG-06;Ponavljanje iste varijable kod vlastita prijestolja.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P4.1;7;7;LOG-12-004|LOG-11-005;LOG-18|LOG-17;Razlikovanje pojedine vrline od skupa uvjeta ugodnog života.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P4.2;7;7;LOG-12-004|LOG-11-005;LOG-18|LOG-17;Primjena obrnute implikacije u slučaju nepravednosti.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P4.3;7;7;LOG-12-004|LOG-11-005;LOG-18|LOG-17;Kontrapozicija uvjeta i opseg nijekanja niza vrlina.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P5.1;8;8;LOG-11-005;LOG-17;Razlikovanje razreda dobrih vozača, muževa i ljudi.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P5.2;8;8;LOG-11-005;LOG-17;Nužan uvjet iskrenosti i odnos dviju vrsta prijateljstva.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P5.3;8;8;LOG-11-005;LOG-17;Kvantifikatori uz znanstvenice i modele.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P5.4;8;8;LOG-11-005;LOG-17;Uvođenje određenog prijestolja kao protuprimjera općem sudu.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P6.1;9;9;LOG-12-004;LOG-18;Može li se iz premisa izdvojiti zagovornik kojemu je stalo.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P6.2;9;9;LOG-12-004;LOG-18;Provjera obveznosti postojanja zagovornika kojemu nije stalo.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P6.3;9;9;LOG-12-004;LOG-18;Uključenost obiju skupina u tvrdnju o ugrožavanju javnog interesa.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P7.1;10;10;LOG-12-004;LOG-18;Razlikovanje predikacije od jednakosti u primjerima glagola biti.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P7.2;10;10;LOG-12-004;LOG-18;Domet razlike značenja u uspoređenim kontekstima.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;1;Potvrđeno
+LOG-2017-II-P7.3;10;10;LOG-12-004;LOG-18;Provjera predikatskog i relacijskog čitanja primjera.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P7.4;10;10;LOG-12-004;LOG-18;Usporedba značenja zbog formulacija o neparnom broju.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P8.1;11;11;LOG-10-010;LOG-09;Prepoznavanje objašnjenja pojma duše kao definicije.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P8.2;11;11;LOG-10-010;LOG-09;Razlikovanje opisa i potpune razdiobe ljudske duše.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P9;12;12;LOG-09-006;LOG-08;Ucrtavanje odnosa endema, relikata i vrsta ograničenog područja iz opisa opsega.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P10;13;13;LOG-10-005;LOG-06;Evaluacija dvomjesnih predikata prema rodoslovlju i obrnutim relacijama.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P11.1;14;14;LOG-11-002;LOG-15;Usporedba univerzalnog zahtjeva za atributom s nijekanjem i njegovim dosegom.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P11.2;14;14;LOG-11-002;LOG-15;Prepoznavanje odnosa poricanja i potvrde postojanja supstancije s atributom.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P11.3;14;14;LOG-11-002;LOG-15;Odnos egzistencijalne tvrdnje i općeg poricanja atributa.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P12.1;15;15;LOG-10-004;LOG-13;Klasifikacija disjunkcije konjunktivnih alternativa.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P12.2;15;15;LOG-10-004;LOG-13;Klasifikacija prve pogodbe iz niza.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P12.3;15;15;LOG-10-004;LOG-13;Klasifikacija druge pogodbe s obzirom na raspored nijekanja.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;2;Potvrđeno
+LOG-2017-II-P12.4;15;15;LOG-10-004;LOG-13;Provjera zadnje formule s obzirom na mogućnost istinitog tumačenja.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P13.1;16;16;LOG-11-003;LOG-15;Izdvajanje formule koju daje početni korak dokaznog lanca.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P13.2;16;16;LOG-11-003;LOG-15;Popunjavanje retka unutar pomoćne pretpostavke.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P13.3;16;16;LOG-11-003;LOG-15;Izdvajanje formule koja dovršava traženi prijelaz.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P14.1;17;17;LOG-11-002;LOG-15;Djelomično. Uputa za 14.1 označuje P2 kao prvu premisu iako je u zaključku prva označena P1. Ključ prihvaća obje procjene.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P14.2;17;17;LOG-11-002;LOG-15;Ocjena zaključne tvrdnje razlikovanjem protuslovlja od suprotnosti kategoričkih sudova.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P14.3;17;17;LOG-11-005;LOG-17;Procjena slijeda uz sastav premisa i njihovih logičkih odnosa.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P15.1;18;18;LOG-09-006;LOG-08;Prikaz uključenja A u B nakon tumačenja nijekanja.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P15.2;18;18;LOG-09-006;LOG-08;Prikaz uključenja B u C iz općega niječnog suda o komplementu.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P15.3;18;18;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Izvođenje veze A i C iz dvaju uključenja.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P16;19;19;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Univerzalni doseg nijekanja egzistencijalnog suda o tajnama koje se neće saznati.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P17.1;20;20;LOG-10-010;LOG-09;Prepoznavanje cjeline dioba u ulomku o potrebama.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P17.2;20;20;LOG-10-010;LOG-09;Skupine unutar razdiobe potrebe označene uvjetom u nalogu.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P18.1;21;21;LOG-10-010;LOG-09;Izdvajanje najbližeg roda iz znanstvene definicije.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P18.2;21;21;LOG-10-010;LOG-09;Prepoznavanje definiranog pojma iz iste rečenice.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;3;Potvrđeno
+LOG-2017-II-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Izračun dviju složenih formula u zadanim kombinacijama, uključujući usporedbu pogodbi.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;4;Potvrđeno
+LOG-2017-II-P20;22;23;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Pretvaranje argumenta o uvredama, argumentima i pogrešnom uvjerenju u jedan iskaz logike sudova.;6f031036bedcb69aa5933ab3485caa02dfc6f1e110eea1d41ef00ddeacdd993d;4;Potvrđeno

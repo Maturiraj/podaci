@@ -1,0 +1,52 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2012-I-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Opseg nijekanja obiju obveza prema prijateljima.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Odvajanje nijekanog antecedenta od nijekane posljedice.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjera može li sud koji tvrdi djelomično izvršenje biti puna negacija.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P2.1;5;5;LOG-09-004;LOG-06;Razlikovanje pogodbe od bikondicionala uz nijekanje vjerovanja.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P2.2;5;5;LOG-09-004;LOG-06;Provjera smjera relacije vjerovanja Defore i Plestrine.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P2.3;5;5;LOG-09-004;LOG-06;Odnos između dviju skupina negacija u formalizaciji.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P3.1;6;6;LOG-09-004;LOG-06;Provjera dosega nijekanja prema općem sudu o iskrenosti.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P3.2;6;6;LOG-09-004;LOG-06;Provjera univerzalnog uvjeta o tome komu Defora vjeruje.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P3.3;6;6;LOG-09-004;LOG-06;Provjera dvaju univerzalnih kvantifikatora o naivnosti i vjerovanju.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P4.1;7;7;LOG-12-008;LOG-18;Određivanje je li egzistencijalni sud dovoljna prešućena premisa.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P4.2;7;7;LOG-12-008;LOG-18;Provjera je li opći sud u predloženom smjeru dostatan.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P4.3;7;7;LOG-12-008;LOG-18;Povezivanje dviju izričitih tvrdnji odgovarajućim uvjetom.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P5.1;8;8;LOG-11-004|LOG-12-006;LOG-15|LOG-19;Ocjena formalnog slijeda od četvrtog suda do trećeg.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P5.2;8;8;LOG-11-004|LOG-12-006;LOG-15|LOG-19;Provjera može li se treći sud izvesti iz drugoga.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P5.3;8;8;LOG-11-004|LOG-12-006;LOG-15|LOG-19;Uloga trećeg i četvrtog suda u podargumentu do petog.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P5.4;8;8;LOG-11-004|LOG-12-006;LOG-15|LOG-19;Uloga međukonkluzije u izvođenju prvoga suda.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P6.1;9;9;LOG-12-004;LOG-18;Provjera smjera o uzroku i razlici atributa.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P6.2;9;9;LOG-12-004;LOG-18;Razlikovanje tvrdnje o postojanju uzroka od općeg uvjeta.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P6.3;9;9;LOG-12-004;LOG-18;Izvođenje uvjeta o atributima iz dvaju općih sudova.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P7.1;10;10;LOG-10-010;LOG-09;Razlikovanje ilustracije općeg suda i definicije neparnosti.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P7.2;10;10;LOG-10-007;LOG-07;Razlikovanje mogućnosti iskustvenog opovrgavanja i dokazivanja.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P7.3;10;10;LOG-10-007;LOG-07;Ocjena parapraze o mogućnosti osporavanja općeg suda.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P7.4;10;10;LOG-10-006|LOG-10-007;LOG-07|LOG-12;Provjera obilježja stvarnog protuprimjera tvrdnji o smrtnosti.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P8.1;11;11;LOG-10-012;LOG-10;Razlikovanje hipoteze u teoriji etiketiranja od izlaganja njezinih postavki.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P8.2;11;11;LOG-10-010;LOG-09;Utvrđivanje definicijskog statusa određenja devijantnog ponašanja.;c646dcb3dc409de7960904dbb1e3ad47cad32c02962eb0efe4db47af0b9cadad;1;Potvrđeno
+LOG-2012-I-P9.1;12;12;LOG-10-011;LOG-08;Provjera dopuštaju li tekstni sudovi nadređenost jednog taksonomskog pojma drugomu.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;1;Potvrđeno
+LOG-2012-I-P9.2;12;12;LOG-10-011;LOG-08;Provjera dopuštaju li zadani sudovi koordiniranost dviju užih skupina.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;1;Potvrđeno
+LOG-2012-I-P10;13;13;LOG-09-007|LOG-10-011;LOG-08;Ucrtavanje nadređenosti prema opisanim temperamentima, izražavanju osjećaja i općem raspoloženju.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;2;Potvrđeno
+LOG-2012-I-P11.1;14;14;LOG-11-002;LOG-15;Usporedba dvostrukog kvantificiranja o vlasti i građanima.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;3;Potvrđeno
+LOG-2012-I-P11.2;14;14;LOG-11-002;LOG-15;Provjera učinka dvaju nijekanja na odnos sudova.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;3;Potvrđeno
+LOG-2012-I-P11.3;14;14;LOG-11-002;LOG-15;Provjera ekvivalencije općeg suda i nijekanog egzistencijalnog suda.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;3;Potvrđeno
+LOG-2012-I-P12.1;15;15;LOG-10-003;LOG-12;Određivanje B preko veze s nijekanim A.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;4;Potvrđeno
+LOG-2012-I-P12.2;15;15;LOG-10-003;LOG-12;Određivanje C iz konjunkcije u posljedici istinite pogodbe.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;4;Potvrđeno
+LOG-2012-I-P12.3;15;15;LOG-10-003;LOG-12;Određivanje D iz iste konjunkcije.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;4;Potvrđeno
+LOG-2012-I-P12.4;15;15;LOG-10-003;LOG-12;Određivanje E preko usklađivanja zadnje pogodbe s ostalima.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;4;Potvrđeno
+LOG-2012-I-P13.1;16;16;LOG-11-003;LOG-15;Određivanje uloge retka koji otvara ugniježđeni poddokaz.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;5;Potvrđeno
+LOG-2012-I-P13.2;16;16;LOG-11-003;LOG-15;Utvrđivanje pravila za zaključak iz protuslovlja u dosegu pretpostavke.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;5;Potvrđeno
+LOG-2012-I-P13.3;16;16;LOG-11-003;LOG-15;Određivanje završnog pravila koje zatvara vanjski poddokaz.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;5;Potvrđeno
+LOG-2012-I-P14.1;17;17;LOG-11-002;LOG-15;Ocjena premise o zajedničkoj istinitosti i neistinitosti protuslovnih sudova.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;6;Potvrđeno
+LOG-2012-I-P14.2;17;17;LOG-11-002;LOG-15;Ocjena premise o zajedničkoj istinitosti suprotnih sudova.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;6;Potvrđeno
+LOG-2012-I-P14.3;17;17;LOG-11-005;LOG-17;Provjera može li konkluzija o dvama odnosima slijediti iz danih uvjeta.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;6;Potvrđeno
+LOG-2012-I-P15.1;18;18;LOG-09-006;LOG-08;Ucrtavanje praznog presjeka A i C.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;7;Potvrđeno
+LOG-2012-I-P15.2;18;18;LOG-09-006;LOG-08;Smještaj svjedoka u presjek C i B.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;7;Potvrđeno
+LOG-2012-I-P15.3;18;18;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Izvod odnosa A i B nakon kombiniranja dvaju unosa.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;7;Potvrđeno
+LOG-2012-I-P16;19;19;LOG-09-003|LOG-09-004|LOG-11-002;LOG-04|LOG-06|LOG-15;Nijekanje općeg suda o isključivoj disjunkciji pobjednika obuhvaća dva tipa protuprimjera.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;8;Potvrđeno
+LOG-2012-I-P17.1;20;20;LOG-10-010;LOG-09;Utvrđivanje razdiobne cjeline u opisu pogrešaka.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;9;Potvrđeno
+LOG-2012-I-P17.2;20;20;LOG-10-010;LOG-09;Razlikovanje kriterija intencionalnosti i vrste misaone tvorbe.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;9;Potvrđeno
+LOG-2012-I-P18.1;21;21;LOG-10-010;LOG-09;Izdvajanje potpune definicije temeljnoga vjerovanja.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;10;Potvrđeno
+LOG-2012-I-P18.2;21;21;LOG-10-010;LOG-09;Izdvajanje cjelovite definicije znanja s dvjema alternativama.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;10;Potvrđeno
+LOG-2012-I-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Vrednovanje bikondicionala s disjunkcijom i konjunkcije dviju pogodbi u zadanim redcima.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;11;Potvrđeno
+LOG-2012-I-P20;22;23;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Izražavanje cijelog argumenta o pravednosti ekonomskog sustava kao jedne iskazne formule.;23d9f0783939955f6fe48e7f44015b6d4223c29901bf76964b47d551815c117f;11;Potvrđeno

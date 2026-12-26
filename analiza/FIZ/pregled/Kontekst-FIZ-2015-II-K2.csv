@@ -1,0 +1,12 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2015-II-K2-P25;4;4;FIZ-D23-012|FIZ-D23-013;FIZ-11;Dodatna težina čovjeka mora se uravnotežiti dodatnim uzgonom istisnute vode.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;1;Potvrđeno
+FIZ-2015-II-K2-P26;4;4;FIZ-D22-014|FIZ-D23-004;FIZ-05|FIZ-08;Poznata visina slobodnog pada daje udarnu brzinu bez gubitaka mehaničke energije.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;1;Potvrđeno
+FIZ-2015-II-K2-P27;5;5;FIZ-D23-006|FIZ-D24-003;FIZ-08|FIZ-15;Toplinska energija prenesena u zadanom vremenu daje snagu grijača.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;1;Potvrđeno
+FIZ-2015-II-K2-P28;5;5;FIZ-D25-008;FIZ-21;Induktivni otpor idealne zavojnice određuju induktivitet i frekvencija struje.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;1;Potvrđeno
+FIZ-2015-II-K2-P29;6;6;FIZ-D26-002;FIZ-25;Poznati upadni kut i indeks dijamanta upotrebljavaju se u zakonu loma.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;1;Potvrđeno
+FIZ-2015-II-K2-P30;6;6;FIZ-D26-007|FIZ-D24-003;FIZ-27|FIZ-15;Ukupni porast energije iz apsorpcije dobiva se umnoškom broja fotona i energije pojedinog fotona.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;1;Potvrđeno
+FIZ-2015-II-K2-P31;7;7;FIZ-D22-010|FIZ-D22-013;FIZ-04|FIZ-06;Iz promjene brzine u zadanom vremenu dobiva se usporenje i faktor trenja na vodoravnoj pisti.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;1;Potvrđeno
+FIZ-2015-II-K2-P32;8;8;FIZ-D24-002|FIZ-D22-006;FIZ-13|FIZ-14|FIZ-02;Iz tlaka i volumena na dvjema točkama grafa određuje se promjena unutarnje energije jednoatomnog plina.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;2;Potvrđeno
+FIZ-2015-II-K2-P33;9;9;FIZ-D24-014|FIZ-D24-015;FIZ-18|FIZ-19;Poznati napon između označenih točaka i shema kruga daju jednadžbe za nepoznati otpornik.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;2;Potvrđeno
+FIZ-2015-II-K2-P34;10;10;FIZ-D25-009|FIZ-D28-012;FIZ-22|FIZ-02;Amplituda i period očitani s grafa određuju maksimalnu brzinu titranja utega.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;2;Potvrđeno
+FIZ-2015-II-K2-P35;11;11;FIZ-D26-008;FIZ-28;Drugi dio traži emisiju iz osnovnog stanja, koja fizikalno nije moguća. Ključ računa prijelaz s pobuđene razine, što uputa ne kaže.;dce6e6eaa909a253559f209aa40a300ec3fd13f2bced08ac54003c8ffb83c768;2;Otvoreno

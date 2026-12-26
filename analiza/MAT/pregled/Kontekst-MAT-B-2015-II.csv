@@ -1,0 +1,44 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2015-II-1;4;4;MAT-B-09-001|MAT-B-09-006;MAT-B P01;Provjerava se pripadnost ponuđenih brojeva intervalu sa zadanim rubovima.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-2;4;4;MAT-B-09-003|MAT-B-09-001;MAT-B P03|MAT-B P01;Vrednuje se izraz s korijenom pa se rezultat zaokružuje.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-3;4;4;MAT-B-09-001;MAT-B P01;Ponuđeni zapisi razvrstavaju se prema racionalnosti.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-4;5;5;MAT-B-09-005;MAT-B P04;Otvaraju se zagrade pa se reduciraju slični članovi.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-5;5;5;MAT-B-09-002|MAT-B-09-004;MAT-B P03;Svojstva potencija i korijena primjenjuju se za provjeru ponuđenih jednakosti.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-6;5;5;MAT-B-09-002;MAT-B P03;Omjer znanstvenih zapisa računa se dijeljenjem faktora i potencija desetice.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-7;5;5;MAT-B-09-007;MAT-B P02;Stope i inči prevode se na metre uz zadane pretvorbene odnose.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-8;5;5;MAT-B-10-008;MAT-B P13;Zadani opseg daje polumjer potreban za površinu kruga.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-9;6;6;MAT-B-09-008|MAT-B-09-006;MAT-B P05|MAT-B P01;Ponuđene se linearne nejednadžbe uspoređuju sa zadanim poluintervalom.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-10;6;6;MAT-B-09-005;MAT-B P04;Formula se preuređuje tako da se izdvoji tražena brzina.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-11;7;7;MAT-B-10-003;MAT-B P09;Faktorizirani zapis prepoznaje se prema nultočkama i smjeru otvaranja parabole.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-12;8;8;MAT-B-09-007;MAT-B P02;Duljine dionica računaju se kao umnošci brzina i usklađenih vremenskih razmaka.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-13;8;8;MAT-B-09-007;MAT-B P02;Ukupna površina plakata uspoređuje se s površinom zida prema zadanim mjerama.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-14;9;9;MAT-B-10-011;MAT-B P08;Paralelni pravci prepoznaju se po jednakim nagibima.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-15;9;9;MAT-B-09-007;MAT-B P02;Odnosi triju pozitivnih brojeva povezuju se s poznatom razlikom dviju krajnjih vrijednosti.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-16;9;9;MAT-B-09-005;MAT-B P04;Verbalni postupak prevodi se u algebarski izraz i primjenjuje identitet razlike kvadrata.;f987bdf61fcae27f8dcdd7b384ed4034ae71a3d14e09ed0f098cb96300951b64;1;Potvrđeno
+MAT-B-2015-II-17;10;10;MAT-B-09-007;MAT-B P02;Postotak se pretvara u faktor i množi osnovicom.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-18;10;10;MAT-B-09-007;MAT-B P02;Zadana vrijednost linearnoga izraza daje jednadžbu za argument.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-19;10;10;MAT-B-09-009;MAT-B P06;Rješava se kvadratna jednadžba i odabire manji korijen.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-20;10;10;MAT-B-09-008;MAT-B P05;Linearna se nejednadžba s razlomcima rješava svođenjem na zajednički nazivnik.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-21;11;11;MAT-B-09-005;MAT-B P04;Razlika razlomaka svodi se na zajednički nazivnik i krati.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-22;11;11;MAT-B-09-007|MAT-B-09-011|MAT-B-09-002;MAT-B P02|MAT-B P10|MAT-B P03;Rješavaju se linearni sustav i eksponencijalna jednadžba.;;;Skupina
+MAT-B-2015-II-22.1;11;11;MAT-B-09-007;MAT-B P02;Eliminacijom u linearnom sustavu određuje se tražena koordinata rješenja.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-22.2;11;11;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Eksponencijalna se jednadžba rješava izjednačavanjem eksponenata, bez modeliranja.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-23;12;12;MAT-B-10-001|MAT-B-10-004|MAT-B-10-011;MAT-B P08|MAT-B P09|MAT-B P10;Presjek s apscisom i crtež određuju se iz linearnog pravila.;;;Skupina
+MAT-B-2015-II-23.1;12;12;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Presjek s apscisom određuje se iz uvjeta da je vrijednost linearne funkcije nula.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-23.2;12;12;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Pravac se crta iz karakterističnih točaka njegova pravila. Ključ je grafički.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-24;13;13;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Podatci o dohotku služe računu srednje vrijednosti i relativne promjene.;;;Skupina
+MAT-B-2015-II-24.1;13;13;MAT-B-10-015;MAT-B P16;Iz četiri podatka o dohotku računa se aritmetička sredina.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-24.2;13;13;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Očitana se promjena dohotka uspoređuje s prijašnjim dohotkom kao osnovicom.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-25;14;14;MAT-B-10-003;MAT-B P09;Kvadratni model udjela ugljikova monoksida primjenjuje se na jednu godinu i na određivanje minimuma.;;;Skupina
+MAT-B-2015-II-25.1;14;14;MAT-B-10-003;MAT-B P09;Zadana se godina uvodi u kvadratni model i računa predviđena vrijednost.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-25.2;14;14;MAT-B-10-003;MAT-B P09;Minimum modela određuje se apscisom tjemena i prevodi u godinu.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-26;14;14;MAT-B-10-014;MAT-B P14;Iz dimenzija prostornog tijela računaju se površina i obujam.;;;Skupina
+MAT-B-2015-II-26.1;14;14;MAT-B-10-014;MAT-B P14;Zadane se prostorne dimenzije koriste za račun ukupne površine tijela.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-26.2;14;14;MAT-B-10-014;MAT-B P14;Iz duljina prikazanoga tijela određuje se obujam u traženoj mjernoj jedinici.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-27;15;15;MAT-B-09-007;MAT-B P02;Vremenski opis signala primjenjuje se na kraj ponavljanja i stanje u jednom trenutku.;;;Skupina
+MAT-B-2015-II-27.1;15;15;MAT-B-09-007;MAT-B P02;Djelomično. Iz broja tonova, trajanja jednoga tona i stanke računa se vrijeme završetka ponovljenog upozorenja.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-27.2;15;15;MAT-B-09-007;MAT-B P02;Djelomično. Proteklo se vrijeme uspoređuje s višekratnicima trajanja pojedinoga tona i s vremenskom stankom.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-28;16;16;MAT-B-10-002|MAT-B-10-015|MAT-B-10-001;MAT-B P08|MAT-B P16;Grafovi cijena vožnje daju cijenu, jednaku cijenu i parametre linearnog pravila.;;;Skupina
+MAT-B-2015-II-28.1;16;16;MAT-B-10-002|MAT-B-10-015;MAT-B P08|MAT-B P16;S prikaza cjenovnog modela očitava se cijena za zadanu vožnju.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-28.2;16;16;MAT-B-10-002|MAT-B-10-015;MAT-B P08|MAT-B P16;Jednaka cijena dvaju taksija određuje se apscisom sjecišta njihovih grafova.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno
+MAT-B-2015-II-28.3;16;16;MAT-B-10-001|MAT-B-10-002;MAT-B P08;Pravilo linearnoga modela izvodi se iz početne naknade i cijene po kilometru.;16492ebbd56893dc8444f6a1bfaf965b72802ccec34390193753204c8b9ce371;1;Potvrđeno

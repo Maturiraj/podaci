@@ -1,0 +1,45 @@
+A 2 2 167 12 Odvojiti dječju želju i naknadno zadovoljstvo poslom od razloga zbog kojega je govornica odabrala zanimanje.
+A 2 32 197 14 Povezati opis radnih uvjeta sa završnom rečenicom o tome zašto govornik ustraje u izboru.
+A 2 62 227 12 Razlučiti što je željela obitelj od onoga što govornica cijeni u svojem poslu.
+A 2 99 264 14 Iz suprotnosti između studija i života izvan grada zaključiti što je odredilo izbor profesije.
+A 2 132 297 12 Razlikovati osobnu motivaciju novinara od razloga koje pripisuje drugim ljudima.
+A 4 2 38 12 Razmotriti koji stav govornik ističe nakon što prizna trošak putovanja i njegov utjecaj na okoliš.
+A 4 71 104 13 Razlikovati naviku prijateljice, govornici idealan raspored i njezinu stvarnu učestalost kupnje.
+A 4 132 164 14 Procijeniti stupanj oduševljenja razlikujući očekivanja prije koncerta od konačnog dojma.
+A 4 191 227 13 Pratiti tko prvi komu govori i razlikovati taj postupak od reakcije treće osobe.
+A 4 260 296 12 Razlučiti usamljenost i zbrku prvih dana od završne ocjene cijeloga tjedna.
+A 4 327 361 14 Iz govornikina osjećaja obveze i završne primjedbe zaključiti kamo su na kraju otišli.
+A 4 390 426 14 Prepoznati žanr iz opisa vremena radnje. Odvojiti knjigu koju čita od žanrova koje inače voli.
+A 4 459 497 14 Razlikovati kritiku trošenja koju navodi govornik od njegova stava prema obilježavanju rođendana.
+A 6 2 186 13 Razlikovati emisije pri vožnji i uvjete proizvodnje od ukupne procjene utjecaja na okoliš.
+A 6 44 228 13 Odvojiti brzinu ubrzavanja od brzine punjenja baterije.
+A 6 74 258 13 Zajedno uzeti u obzir prtljažnik i prostor za putnike pri usporedbi triju vozila.
+A 6 102 286 13 ?Povezati usporedbu dosega s odgovarajućim modelom. Radni prijepis različito zapisuje ime istoga automobila.
+A 6 132 316 13 Razlikovati težinu vozila od drugih spomenutih obilježja i povezati je sa sigurnošću putnika.
+A 6 161 345 13 Razlikovati cijenu na akciji od relativne cijene drugih modela i procjene buduće cijene.
+A 8 1 190 13 Odvojiti uspjeh i zaradu od osobnog motiva koji je Joea naveo na pisanje scenarija.
+A 8 35 224 14 Povezati pritiske kojima je izložena dobna skupina s izborom glavnoga lika.
+A 8 66 255 13 Razlikovati istraživanje načina prikaza glavnoga lika od izbora glumaca.
+A 8 98 287 13 Pratiti slijed događaja prije nego što producenti prihvate scenarij, uključujući Joeov povratak komediji.
+A 8 128 317 14 Razlikovati kako se pripremao za režiju od njegova obrazloženja zašto je sam režirao.
+A 8 155 344 13 Razlikovati kako je Jenny prvi put privukla pozornost i kako je provjerena njezina prikladnost.
+B 2 2 68 5 Odvojiti obavijest o Tomovu izostanku od onoga što pošiljatelj traži od primatelja.
+B 2 14 80 5 Razlikovati uzrok svađe od savjeta o sljedećem koraku.
+B 2 25 91 5 Prepoznati svrhu ponude iz usporedbe troškova dvaju načina uređenja.
+B 2 39 105 5 Razlikovati informaciju o trajanju akcije od poticaja na djelovanje.
+B 2 51 117 5 Povezati savjet o upotrebi šminke s namjerom cijele poruke.
+B 4 1 36 8 Iz termina putovanja i opisa snijega zaključiti koja je planirana aktivnost.
+B 4 71 110 7 ?Izravno provjeriti slovkanje prezimena. Radni prijepis različito zapisuje izgovorenu riječ i pojedina slova.
+B 4 143 177 8 Razlikovati ranije zgode od onoga što se upravo dogodilo, prema završnoj obavijesti medicinske sestre.
+B 4 211 247 8 Iz primjera majčinih pitanja protumačiti njezino ponašanje. Pratiti na koga se odnose ostali opisi.
+B 4 279 313 7 Odvojiti odredište buduće konferencije od gradova u pričama o prošlim putovanjima.
+B 6 1 127 7 Razlikovati prvi poticaj Gordonovu zanimanju od izvora iz kojega je poslije učio.
+B 6 25 151 7 Razdvojiti prvotni plan, misli tijekom uspona i odluku na vrhu.
+B 6 51 177 7 Razlikovati uzrok teškoće pri usponu od vremenskih uvjeta i pripreme.
+B 6 73 199 7 Razlikovati što su vidjeli od aktivnosti koje su željeli ostvariti, a nisu stigli.
+B 6 96 222 8 Razlikovati očevu stručnost od osobnog razloga zašto Gordon voli trenirati s njim.
+B 8 1 118 7 Odvojiti vrijeme ulaska skupine od polaska iz škole i otvaranja za posjetitelje.
+B 8 22 139 7 Razlučiti rezervirani program od programa koji bi mogli dodati i onoga koji je propao zbog vremena.
+B 8 40 157 7 Rekonstruirati redoslijed iz nekoliko razdvojenih napomena o mjestima koja će posjetiti.
+B 8 60 177 7 Razlikovati mjesto za školske skupine od prostora za pojedince i onoga koji će se vidjeti izdaleka.
+B 8 81 198 7 Pratiti na koji se iznos odnosi povećanje cijene, uz razlikovanje triju paketa.

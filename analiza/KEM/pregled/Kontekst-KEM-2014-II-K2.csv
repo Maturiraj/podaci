@@ -1,0 +1,50 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2014-II-K2-P1.1;4;4;KEM-13-012;KEM-16;Imenuje anorganski spoj iz zadane formule.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P1.2;4;4;KEM-13-012;KEM-16;Imenuje anorganski spoj iz zadane formule.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P1.3;4;4;KEM-13-012;KEM-16;Imenuje anorganski spoj iz zadane formule.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P1.4;4;4;KEM-13-014;KEM-30;Piše formulu dvovalentnoga alkohola iz naziva.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P1.5;4;4;KEM-13-014;KEM-27;Piše formulu alkana iz naziva.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P1.6;4;4;KEM-13-012;KEM-16;Piše formulu anorganskoga spoja iz naziva.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P2.1;5;5;KEM-13-010;KEM-45;Povezuje mjerenje kiselosti s odgovarajućom eksperimentalnom metodom.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P2.2;5;5;KEM-13-010;KEM-45;Povezuje sniženje ledišta s metodom njegova određivanja.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P2.3;5;5;KEM-13-010;KEM-45;Povezuje povišenje vrelišta s metodom njegova određivanja.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P2.4;5;5;KEM-13-010;KEM-45;Povezuje optičku aktivnost s metodom njezina mjerenja.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P3.1;6;6;KEM-15-004;KEM-04;Određuje element prema sličnosti svojstava i rasponu protonskoga broja.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P3.2;6;6;KEM-15-004;KEM-04;Određuje element iz elektronske konfiguracije valentnih orbitala.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P3.3;6;6;KEM-14-005;KEM-02;Piše znak iona izoelektronskoga s plemenitim plinom.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P3.4;6;6;KEM-10-005;KEM-04;Određuje element treće periode s najvećim atomom.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P4.1;7;7;KEM-11-011;KEM-09;Iz dijagrama topljivosti određuje vrstu otopine prema zasićenosti.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P4.2;7;7;KEM-11-011;KEM-09;Iz dijagrama topljivosti određuje vrstu otopine prema zasićenosti.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P4.3;7;7;KEM-11-011;KEM-09;Iz dijagrama topljivosti određuje vrstu otopine prema zasićenosti.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P4.4;7;7;KEM-11-011;KEM-09;Iz dijagrama topljivosti određuje vrstu otopine prema zasićenosti.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;2;Potvrđeno
+KEM-2014-II-K2-P5.1;8;8;KEM-11-004;KEM-06;Određuje molekulsku formulu iz masenih udjela i molekulske mase.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;3;Potvrđeno
+KEM-2014-II-K2-P5.2;8;8;KEM-14-001;KEM-30;Crta funkcijsku skupinu koja daje reakciju srebrnoga zrcala.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;3;Potvrđeno
+KEM-2014-II-K2-P5.3;8;8;KEM-17-003;KEM-30;Piše jednadžbu dobivanja aldehida iz primarnoga alkohola.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;3;Potvrđeno
+KEM-2014-II-K2-P5.4;8;8;KEM-17-003;KEM-30;Crta produkt adicije alkohola na aldehid.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;3;Potvrđeno
+KEM-2014-II-K2-P5.5;8;8;KEM-17-006;KEM-33;Dopunjava i izjednačava jednadžbu Fehlingove reakcije.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;3;Potvrđeno
+KEM-2014-II-K2-P6.1;9;9;KEM-18-007;KEM-20;Računa stupanj ionizacije slabe kiseline iz konstante.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;4;Potvrđeno
+KEM-2014-II-K2-P6.2;9;9;KEM-12-009;KEM-13;Piše formulu konjugirane baze.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;4;Potvrđeno
+KEM-2014-II-K2-P6.3;9;9;KEM-12-012;KEM-19;Jednadžbom hidrolize objašnjava lužnatost otopine soli.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;4;Potvrđeno
+KEM-2014-II-K2-P7.1;10;10;KEM-17-011;KEM-42;Prepoznaje katalizator u reakcijskome mehanizmu.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;4;Potvrđeno
+KEM-2014-II-K2-P7.2;10;10;KEM-17-011;KEM-42;Djelomično. Zbraja korake mehanizma u ukupnu jednadžbu.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;4;Potvrđeno
+KEM-2014-II-K2-P7.3;10;10;KEM-17-010;KEM-42;Djelomično. Prepoznaje korak koji određuje brzinu reakcije.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;4;Potvrđeno
+KEM-2014-II-K2-P7.4;10;10;KEM-17-008;KEM-42;Piše izraz za brzinu prvoga koraka.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;4;Potvrđeno
+KEM-2014-II-K2-P8.1;11;11;KEM-11-008|KEM-12-010;KEM-19;Računa koncentraciju i pH lužine nakon razrjeđivanja.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;5;Potvrđeno
+KEM-2014-II-K2-P8.2;11;11;KEM-16-002;KEM-07;Računa volumen lužine za neutralizaciju dvoprotonske kiseline.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;5;Potvrđeno
+KEM-2014-II-K2-P9.1;12;12;KEM-17-002;KEM-30;Određuje reaktante i produkte koji nedostaju u shemi reakcija alkohola.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;5;Potvrđeno
+KEM-2014-II-K2-P9.2;12;12;KEM-17-005;KEM-30;Imenuje vrstu reakcije kojom alkohol daje alken.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;5;Potvrđeno
+KEM-2014-II-K2-P9.3;12;12;KEM-17-005;KEM-30;Određuje vrstu reakcije nastanka alkoksida, a supstitucija iz ključa stručno je sporna jer je reakcija s metalom redoks proces.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;5;Otvoreno
+KEM-2014-II-K2-P10.1;13;13;KEM-13-001;KEM-19;Određuje boju indikatora u lužnatoj otopini.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P10.2;13;13;KEM-13-001;KEM-19;Traži boju metiloranža u neutralnoj otopini, a ključ odstupa od stvarne boje iznad raspona prijelaza i točna boja nije ponuđena.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Otvoreno
+KEM-2014-II-K2-P10.3;13;13;KEM-13-001;KEM-19;Određuje boju indikatora u kiseloj otopini.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P10.4;13;13;KEM-13-001;KEM-19;Određuje boju indikatora u kiseloj otopini.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P11.1;14;14;KEM-20-002;KEM-25;Na slici članka prepoznaje zadanu elektrodu.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P11.2;14;14;KEM-20-004;KEM-25;Piše polureakciju na pozitivnoj elektrodi.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P11.3;14;14;KEM-20-001;KEM-25;Zapisuje shemu galvanskoga članka.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P11.4;14;14;KEM-20-003;KEM-25;Računa nepoznati standardni elektrodni potencijal polučlanka.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P11.5;14;14;KEM-20-001;KEM-25;Djelomično. Imenuje prikazani galvanski članak.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P11.6;14;14;KEM-20-004;KEM-25;Piše ukupnu jednadžbu reakcije u članku.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P12.1;15;15;KEM-14-003;KEM-03;Crta Lewisovu strukturu reaktanta s dušikom.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P12.2;15;15;KEM-14-003;KEM-03;Crta Lewisovu strukturu vode.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P12.3;15;15;KEM-14-003;KEM-03;Crta Lewisovu strukturu nastaloga kationa.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno
+KEM-2014-II-K2-P12.4;15;15;KEM-14-003;KEM-03;Crta Lewisovu strukturu nastaloga aniona.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;6;Potvrđeno

@@ -1,0 +1,89 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+GRK-2010-II-1;4;6;GRK-09-004;GRK-15;Iz povijesnoga ulomka utvrđuje rodbinski odnos dvaju vladara.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-2;4;6;GRK-09-004;GRK-15;Izdvaja podatak o prvotnom cilju vladareva pohoda.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-3;4;6;GRK-09-004;GRK-15;Utvrđuje čiji je sin lik spomenut u tekstu.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-4;4;7;GRK-09-004;GRK-15;Razumije savjet koji lik iznosi o protivnicima.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-5;4;7;GRK-09-005;GRK-15;Razumije očekivanu posljedicu predloženih postupaka.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-6;8;8;GRK-09-001;GRK-12;Prepoznaje participsku konstrukciju u genitivu.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-7;8;8;GRK-09-002;GRK-11;Određuje vrstu zavisne rečenice prema vezniku.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-8;8;8;GRK-09-001;GRK-12;Prepoznaje infinitivnu konstrukciju.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-9;9;9;GRK-09-002;GRK-11;Određuje vrstu zavisne rečenice.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-10;10;10;GRK-10-010;GRK-05;Morfološki opisuje glagolski oblik u prošlom vremenu.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-11;10;10;GRK-10-010;GRK-05;Morfološki opisuje oblik pomoćnoga glagola.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-12;10;10;GRK-10-010;GRK-08;Morfološki opisuje mediopasivni infinitiv.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-13;11;11;GRK-10-010;GRK-07;Morfološki opisuje mediopasivni konjunktiv.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-14;12;14;GRK-09-001;GRK-10;Određuje rečeničnu službu podcrtane imenice.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-15;12;14;GRK-09-001;GRK-10;Određuje rečeničnu službu podcrtanoga glagola.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-16;12;14;GRK-09-001;GRK-10;Određuje rečeničnu službu dativne skupine uz particip.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-17;12;15;GRK-09-001;GRK-10;Određuje rečeničnu službu imenice uz infinitiv.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-18;12;16;GRK-09-006;GRK-15;Bira točan prijevod dijela povijesnoga ulomka.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-19;12;17;GRK-09-006;GRK-15;Bira točan prijevod rečenice iz ulomka.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-20;12;17;GRK-09-006;GRK-15;Bira točan prijevod stihova epigrama s participima.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-21;18;18;GRK-10-003;GRK-18;Imenuje vrstu dvostiha u kojem je sastavljen natpis.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-22;18;18;GRK-10-004;GRK-18;Bira metričku shemu drugoga stiha elegijskoga dvostiha.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-23;19;19;GRK-09-001;GRK-10;Spaja dijelove rečenice s obraćanjem i zabranom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-24;19;19;GRK-09-001;GRK-10;Spaja dijelove rečenice u smislenu cjelinu s infinitivom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-25;19;19;GRK-09-001;GRK-10;Spaja particip i predikat s odgovarajućim subjektom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-26;19;19;GRK-09-001;GRK-10;Spaja subjekt i particip s predikatima.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-27;20;20;GRK-09-006;GRK-12;Bira točan prijevod pogodbene rečenice s infinitivima futura.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-28;21;21;GRK-09-006;GRK-12;Bira točan prijevod epskih stihova s obzirom na glagolsko vrijeme.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-29;21;21;GRK-09-006;GRK-12;Bira točan prijevod rečenice s infinitivom i genitivom apsolutnim.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-30;21;21;GRK-09-006;GRK-12;Bira točan prijevod rečenice s participima.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-31;22;22;GRK-10-011;GRK-02;Mijenja broj imenice srednjega roda s članom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-32;22;22;GRK-10-011;GRK-02;Mijenja broj imenice u dativu.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-33;22;22;GRK-10-011;GRK-02;Mijenja broj imenice treće deklinacije u dativu.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-34;23;23;GRK-10-011;GRK-04;Mijenja broj pokazne zamjenice.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-35;23;23;GRK-10-011;GRK-02;Mijenja broj imenice treće deklinacije u akuzativu.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-36;23;23;GRK-10-011;GRK-02;Mijenja broj imenice druge deklinacije s članom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-37;24;24;GRK-09-001;GRK-10;Spaja zamjenicu s imenskom skupinom koja se s njom slaže.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-38;24;24;GRK-09-001;GRK-10;Spaja pokaznu zamjenicu s imenicom istoga roda i padeža.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-39;24;24;GRK-09-001;GRK-10;Spaja upitnu zamjenicu s imenicom s kojom se slaže.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-40;24;24;GRK-09-001;GRK-10;Spaja pokaznu zamjenicu s imenicom u množini.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-41;24;24;GRK-09-001;GRK-10;Spaja zamjenicu srednjega roda s imenicom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-42;25;25;GRK-10-011;GRK-08;Dopunjuje rečenicu participom koji se slaže sa subjektom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-43;25;25;GRK-10-011;GRK-10;Bira predikat koji se slaže sa subjektom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-44;25;25;GRK-10-011;GRK-05;Bira glagolski oblik koji odgovara epskoj formuli.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-45;26;26;GRK-10-011;GRK-08;Bira infinitiv kao dopunu glagola govorenja.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-46;26;26;GRK-10-011;GRK-05;Bira finitni oblik glagola u izričnoj rečenici.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-47;27;27;GRK-10-011;GRK-03;Bira oblik pridjeva koji se slaže s imenicom u genitivu množine.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-48;27;27;GRK-10-011;GRK-03;Bira oblik pridjeva uz imenicu u akuzativu množine.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-49;27;27;GRK-10-011;GRK-03;Bira oblik superlativa koji se slaže s imenicom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-50;28;28;GRK-10-011;GRK-03;Bira oblik pridjeva uz imenicu ženskoga roda.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-51;28;28;GRK-10-011;GRK-03;Bira oblik pridjeva u dativu množine.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-52;29;29;GRK-10-009;GRK-06;Prepoznaje zadani pasivni oblik aorista.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-53;29;29;GRK-10-009;GRK-08;Prepoznaje zadani oblik aorisnoga participa.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-54;29;29;GRK-10-009;GRK-05;Prepoznaje zadani oblik futura.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-55;30;30;GRK-10-009;GRK-05;Prepoznaje zadani oblik perfekta.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-56;30;30;GRK-10-009;GRK-05;Prepoznaje zadani oblik stegnutoga prezenta.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-57;31;31;GRK-10-013;GRK-13;Povezuje riječ s pojmom suprotnoga značenja.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-58;31;31;GRK-10-013;GRK-13;Povezuje riječ s pojmom suprotnoga značenja.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-59;31;31;GRK-10-013;GRK-13;Povezuje riječ s pojmom suprotnoga značenja.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-60;31;31;GRK-10-013;GRK-13;Povezuje riječ s pojmom suprotnoga značenja.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-61;31;31;GRK-10-013;GRK-13;Povezuje riječ s pojmom suprotnoga značenja.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-62;32;32;GRK-10-014;GRK-14;Prepoznaje riječ grčkoga podrijetla među ponuđenima.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-63;32;32;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za tegobu na moru.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-64;32;32;GRK-10-014;GRK-14;Bira riječ grčkoga podrijetla prema opisu značenja.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-65;33;33;GRK-10-014;GRK-14;Bira riječ grčkoga podrijetla prema doslovnom značenju.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-66;33;33;GRK-10-014;GRK-14;Bira naziv grčkoga podrijetla za zemljopisno ime.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-67;33;33;GRK-10-014;GRK-14;Bira naziv znanosti prema opisu njezina predmeta.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-68;34;34;GRK-11-008;GRK-16;Povezuje roditelje s djetetom iz vladarske obitelji.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-69;34;34;GRK-11-008;GRK-16;Povezuje mitske roditelje s djetetom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-70;34;34;GRK-11-008;GRK-16;Povezuje mitske roditelje s djetetom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-71;34;34;GRK-11-008;GRK-16;Povezuje roditelje iz trojanskoga ciklusa s djetetom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-72;34;34;GRK-11-008;GRK-16;Povezuje božanske roditelje s djetetom.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-73;35;35;GRK-11-002;GRK-18;Imenuje začetnika jambografije.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-74;35;35;GRK-11-004;GRK-18;Imenuje liričara prema motivu njegovih političkih pjesama.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-75;35;35;GRK-11-007;GRK-16;Imenuje muzu prema području koje štiti.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-76;36;36;GRK-11-004;GRK-20;Prepoznaje filozofovo djelo koje nije u dijaloškom obliku.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-77;36;36;GRK-09-011;GRK-20;Određuje obilježje dijalekta jednoga historiografa.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-78;37;37;GRK-11-001;GRK-19;Imenuje korsku pjesmu iz koje se razvila tragedija.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-79;37;37;GRK-11-004;GRK-20;Navodi prapočelo prema učenju predsokratovca.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-80;37;37;GRK-11-002;GRK-19;Imenuje tragičara prema poznatoj izjavi o njegovu djelu.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-81;38;38;GRK-11-001;GRK-18;Navodi drugi naziv za monodijsku liriku.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-82;38;38;GRK-11-004;GRK-19;Imenuje tragediju prema njezinim likovima.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-83;38;38;GRK-11-002;GRK-18;Imenuje začetnika ljubavne elegije.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-84;39;39;GRK-11-002;GRK-18;Imenuje elegičara ratne tematike.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-85;39;39;GRK-11-016;GRK-19;Prepoznaje dio strukture grčke tragedije.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-86;39;39;GRK-11-002;GRK-20;Imenuje osnivača filozofske škole (predaja ga pripisuje i drugom filozofu koji nije ponuđen).;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-87;40;40;GRK-11-004;GRK-20;Prepoznaje pseudonim vezan uz povijesno djelo.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno
+GRK-2010-II-88;40;40;GRK-11-004;GRK-19;Imenuje sačuvanu satirsku igru.;e743a9185d79e21aebbd5f2a12f22b89782aa8e6f15a8e97e1cf44c2b8038ed6;1;Potvrđeno

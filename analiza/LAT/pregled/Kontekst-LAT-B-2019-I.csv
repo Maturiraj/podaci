@@ -1,0 +1,56 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2019-I-1;4;4;LAT-B-33-002;LATB-01;Određuje koja riječ ima naglasak na trećem slogu od kraja.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-2;4;4;LAT-B-33-006;LATB-03;Dopunjava rečenicu pridjevom usklađenim s imenicom.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-3;4;4;LAT-B-33-003;LATB-04;Pretvara rimski broj u riječ.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-4;4;4;LAT-B-33-003;LATB-05;Prepoznaje glagolsko vrijeme predikata.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-5;5;5;LAT-B-34-001;LATB-09;Određuje službu riječi u rečenici.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-6;5;5;LAT-B-34-005;LATB-13;Odabire prijevod pitanja u perfektu.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-7;5;5;LAT-B-34-005;LATB-13;Prevodi rastavljenu imeničku sintagmu.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-8;5;5;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-9;5;5;LAT-B-34-004;LATB-13;Zaključuje koji podatak daje rečenica s datumom.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-10;6;6;LAT-B-34-004;LATB-13;Tumači smisao kratke rečenice o bogovima.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-11;6;6;LAT-B-33-003;LATB-02;Određuje genitivni nastavak i rod imenice.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-12;6;6;LAT-B-33-009;LATB-01;Prepoznaje značenje pridjeva.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-13;6;6;LAT-B-33-009;LATB-01;Prepoznaje sinonim glagola.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-14;6;6;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam sa značenjem latinske riječi.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-15;7;7;LAT-B-33-010;LATB-14;Razlikuje riječ koja nije latinskoga podrijetla.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-16;7;7;LAT-B-35-001;LATB-15;Imenuje protivnika rimskoga vojskovođe.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-17;7;7;LAT-B-35-003;LATB-16;Utvrđuje tko je nasljeđivao vlast u obitelji.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-18;7;7;LAT-B-35-003;LATB-16;Imenuje prostoriju rimske kuće.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-19;7;7;LAT-B-35-001;LATB-15;Imenuje vladara kojega je junak htio ubiti.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-20;8;8;LAT-B-35-008;LATB-14;Prepoznaje kraticu osobnoga imena.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-21;10;12;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-22;10;12;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže komparativ.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-23;10;13;LAT-B-34-005;LATB-13;Prevodi dio rečenice s povratnom zamjenicom.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-24;10;13;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi odnosna zamjenica.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-25;10;13;LAT-B-34-005;LATB-13;Prevodi vremenski priložni izraz.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-26;10;14;LAT-B-34-004;LATB-13;Zaključuje smisao rečenice o zatvorenim prolazima.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-27;10;14;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-28;10;14;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže redni pridjev.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-29;10;15;LAT-B-34-005;LATB-13;Prevodi dio rečenice sa subjektom i predikatom.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-30;10;15;LAT-B-34-005;LATB-13;Prevodi dio rečenice s perfektom.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-31;10;15;LAT-B-34-004;LATB-13;Zaključuje o gubicima iz ablativa apsolutnoga.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-32;10;16;LAT-B-34-004;LATB-13;Zaključuje smisao uzročnoga dijela rečenice.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-33;10;16;LAT-B-34-005;LATB-12;Prevodi ablativ apsolutni.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-34;10;17;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-35;10;17;LAT-B-34-005;LATB-13;Prevodi dio rečenice s infinitivom.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-36;10;18;LAT-B-34-001;LATB-09;Određuje službu zamjenice u rečenici.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-37;10;18;LAT-B-33-005;LATB-10;Preoblikuje prijedložni izraz u množinu.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-38;10;18;LAT-B-33-005;LATB-06;Preoblikuje perfekt u futur drugi.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;1;Potvrđeno
+LAT-B-2019-I-39;10;18;LAT-B-33-005;LATB-02;Preoblikuje sintagmu u dativ jednine.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-40;10;19;LAT-B-33-003;LATB-04;Određuje padež i broj zamjenice.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-41;10;19;LAT-B-33-005;LATB-04;Pretvara redni broj u rimske znamenke.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-42;10;19;LAT-B-33-007;LATB-12;Ključ je sporan jer je akuzativ u rečenici objekt infinitiva, a ne njegov subjekt, pa navedena konstrukcija nije potvrđena.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Otvoreno
+LAT-B-2019-I-43;10;19;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-44;10;19;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje imenice.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-45;10;20;LAT-B-33-008;LATB-01;Navodi sinonim imenice.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-46;20;20;LAT-B-33-008;LATB-01;Navodi značenje imenice.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-47;10;20;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje glagola iz participa.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-48;20;20;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskim glagolom.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-49;10;20;LAT-B-33-008;LATB-01;Navodi antonim glagola.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-50;21;21;LAT-B-35-008;LATB-14;Razrješava kraticu osobnoga imena.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-51;21;21;LAT-B-35-008;LATB-14;Navodi poznatu izreku o brzoj pobjedi.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-52;21;21;LAT-B-35-001;LATB-15;Imenuje područje dugotrajnoga ratovanja.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-53;21;21;LAT-B-35-001;LATB-15;Imenuje protivnika u građanskom ratu.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-54;21;21;LAT-B-35-003;LATB-16;Preračunava rimski kalendarski naziv u datum.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno
+LAT-B-2019-I-55;22;22;LAT-B-35-001;LATB-15;Imenuje rijeku čiji je prelazak pokrenuo rat.;bf5cecc2489f864fce7b07f8c7e11102f53862d5ef57a3e5624293bbd9838791;2;Potvrđeno

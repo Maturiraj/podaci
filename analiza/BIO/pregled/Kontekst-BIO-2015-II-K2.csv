@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2015-II-K2-P45.1;4;4;BIO-11-003;BIO-04;Prepoznaje prikazanu stanicu bez jezgre i nukleoida.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K2-P45.2;4;4;BIO-11-003;BIO-04;Prepoznaje tvorbu zajedničku svim prikazanim tipovima stanica.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K2-P45.3;4;4;BIO-31-003;BIO-22;Prepoznaje organel povezan s endosimbiotskim podrijetlom.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K2-P45.4;4;4;BIO-45-004;BIO-26;Povezuje prva mikroskopska promatranja živih stanica sa znanstvenikom.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K2-P46.1;5;5;BIO-11-001;BIO-02;Prepoznaje označenu staničnu tvorbu.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K2-P46.2;5;5;BIO-11-001;BIO-02;Objašnjava ulogu označene stanične tvorbe.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K2-P46.3;5;5;BIO-11-001;BIO-02;Uspoređuje ovojnice dviju označenih staničnih tvorbi.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K2-P46.4;5;5;BIO-11-001;BIO-02;Povezuje stvaranje mjehurića s označenim organelom.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K2-P47.1;6;6;BIO-34-002;BIO-23;Razlikuje organizme koji izgrađuju lišaj.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K2-P47.2;6;6;BIO-34-002;BIO-23;Prepoznaje biotički odnos u lišaju.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;3;Potvrđeno
+BIO-2015-II-K2-P47.3;6;6;BIO-34-002;BIO-23;Povezuje odsutnost lišajeva s kvalitetom zraka.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P47.4;6;6;BIO-21-001;BIO-23;Povezuje lišajeve s pionirskim naseljavanjem podloge.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P48.1;7;7;BIO-23-007;BIO-19;Na prikazu reproduktivne strukture prepoznaje pelud.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P48.2;7;7;BIO-23-007;BIO-19;Prepoznaje označenu tvorbu na prikazanom biljnom reproduktivnom organu.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P48.3;7;7;BIO-24-002;BIO-19;Povezuje oplodnju s razvojem označene biljne strukture.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P48.4;7;7;BIO-24-002;BIO-19;Objašnjava zašto oplodnja kritosjemenjača uključuje dva spajanja stanica.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P49.1;8;8;BIO-24-002;BIO-19;Prepoznaje tip preobrazbe vretenca.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P49.2;8;8;BIO-24-002;BIO-19;Povezuje ličinački stadij vretenca s njegovim staništem.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P49.3;8;8;BIO-15-001;BIO-05;Prepoznaje karakteristične privjeske na prsnim kolutićima vretenca.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P49.4;8;8;BIO-23-005;BIO-25;Povezuje ugroženost vretenaca s promjenama njihova staništa.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P50.1;9;9;BIO-20-009;BIO-14;Prepoznaje označenu endokrinu žlijezdu.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P50.2;9;9;BIO-23-007;BIO-19;Povezuje mehanički podražaj s aktivacijom hormonske regulacije pri porođaju.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P50.3;9;9;BIO-24-002;BIO-19;Razlikuje događaj u trećem porođajnom dobu.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P50.4;9;9;BIO-18-005;BIO-13;Povezuje prvo majčino mlijeko s prijenosom imunoglobulina.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P51.1;10;10;BIO-12-004;BIO-11;Prepoznaje žilu koja dovodi oksigeniranu krv u srce.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P51.2;10;10;BIO-12-004;BIO-11;Povezuje osrčje s njegovom zaštitnom funkcijom.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P51.3;10;10;BIO-12-004;BIO-11;Prepoznaje arterije koje opskrbljuju srčani mišić.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P51.4;10;10;BIO-50-002;BIO-28;Povezuje medicinski uređaj s poremećajem stvaranja srčanog impulsa.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P52.1;11;11;BIO-29-005;BIO-20;Iz opisa nasljeđivanja određuje genotipove roditelja.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P52.2;11;11;BIO-29-005;BIO-20;Određuje moguće gamete obaju roditelja za dva obilježja.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P52.3;11;11;BIO-29-005;BIO-20;Prikazuje kombinacije genotipova potomaka za zadano križanje.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;6;Potvrđeno
+BIO-2015-II-K2-P52.4;11;11;BIO-29-005;BIO-20;Iz mogućih genotipova opisuje fenotip potomaka za oba obilježja.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;4;Potvrđeno
+BIO-2015-II-K2-P53.1;12;12;BIO-32-003;BIO-22;Potkrepljuje konvergenciju morskoga psa i dupina zajedničkim funkcionalnim obilježjem.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;5;Potvrđeno
+BIO-2015-II-K2-P53.2;12;12;BIO-32-005;BIO-22;Povezuje slične okolišne uvjete s konvergentnim prilagodbama.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;5;Potvrđeno
+BIO-2015-II-K2-P53.3;12;12;BIO-32-003;BIO-22;Prepoznaje naziv za organe slične funkcije različitoga podrijetla.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;5;Potvrđeno
+BIO-2015-II-K2-P53.4;12;12;BIO-15-001;BIO-05;Razvrstava morskoga psa i dupina prema skupinama kralježnjaka.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;5;Potvrđeno
+BIO-2015-II-K2-P54.1;13;13;BIO-43-005;BIO-24;Uspoređuje promjene prikazanih koncentracija atmosferskih plinova.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;5;Potvrđeno
+BIO-2015-II-K2-P54.2;13;13;BIO-43-005;BIO-24;Određuje izvor atmosferskog ugljikova dioksida.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;5;Potvrđeno
+BIO-2015-II-K2-P54.3;13;13;BIO-51-002;BIO-25;Povezuje prekomjernu uporabu CFC-a s posljedicom za atmosferu.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;5;Potvrđeno
+BIO-2015-II-K2-P54.4;13;13;BIO-43-007;BIO-25;Povezuje obnovljive izvore energije s emisijama i koncentracijom plina.;e8a372b2eecdc9ba5e1bacfcf0012e8c8d98f323db1fb511fe6358e753ba81af;5;Potvrđeno

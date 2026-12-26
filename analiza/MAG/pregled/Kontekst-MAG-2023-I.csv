@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2023-I-1;6;6;MAG-14-001|MAG-D11-016;MAG-08;Imenuje roditelje mitološkog junaka.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-2;4;6;MAG-14-001;MAG-08;Prisjeća se gdje su se sugovornici zajedno borili.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-3;4;6;MAG-14-008;MAG-08;Tumači savjet koji proizlazi iz razgovora.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-4;6;6;MAG-14-003;MAG-08;Određuje slušatelje junakova pripovijedanja.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-5;6;6;MAG-18-007;MAG-02;Prepoznaje eposku konvenciju u izrazima.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-6;7;7;MAG-14-001;MAG-08;Navodi koga junak još susreće u podzemlju.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-7;7;7;MAG-14-008;MAG-08;Određuje ideal čovjeka u epu.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-8;7;7;MAG-19-004;MAG-02;Izdvaja točnu tvrdnju o antičkom stihu.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-9;4;7;MAG-17-001;MAG-14;Objašnjava značenje riječi iz ulomka.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-10;4;7;MAG-17-004;MAG-14;Određuje stil ulomka prema jeziku.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-11;8;8;MAG-14-004;MAG-05;Tumači značenje metafore cvijeta.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-12;8;8;MAG-14-005;MAG-05;Pronalazi stihove u kojima se osjeća prijetnja nestanka.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-13;8;9;MAG-14-001;MAG-05;Pronalazi osobinu pripisanu stablu.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-14;8;9;MAG-14-005;MAG-05;Izdvaja osjećaj koji pjesma ne izražava.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-15;8;9;MAG-14-004;MAG-05;Tumači alegorijsko značenje pjesme.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-16;9;9;MAG-20-003;MAG-05;Navodi jezik pjesnikova stvaralaštva.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-17;8;9;MAG-18-006;MAG-01;Izdvaja obilježje koje nije tipično za epigram.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-18;8;10;MAG-D11-016;MAG-05;Objašnjava tko je mitološki lik iz pjesme.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-19;8;10;MAG-15-013;MAG-13;Izdvaja vrstu rečenice po modalnosti koje nema u tekstu.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-20;8;10;MAG-14-008;MAG-05;Određuje što najviše izaziva čuđenje lirskog subjekta.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-21;11;12;MAG-14-001;MAG-08;Pronalazi početno mjesto radnje novele.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-22;11;12;MAG-14-005;MAG-03;Izdvaja obilježje koje ne opisuje način pripovijedanja u prvom odlomku.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-23;11;12;MAG-14-001;MAG-08;Pronalazi događaj koji donosi obrat.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-24;11;12;MAG-14-008;MAG-08;Određuje osobinu koja pokreće postupke lika.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-25;13;13;MAG-18-007;MAG-03;Prepoznaje oblik pripovijedanja u ulomku.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-26;13;13;MAG-20-004;MAG-08;Imenuje autora koji je oblikovao tipičnog junaka.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-27;13;13;MAG-14-008;MAG-08;Određuje temeljnu osobinu junaka književnosti o činovnicima.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-28;11;13;MAG-17-001;MAG-14;Objašnjava značenje glagola u kontekstu.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-29;11;14;MAG-17-001;MAG-13;Određuje odnos surečenica.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-30;11;14;MAG-17-001;MAG-11;Određuje vrstu složenice.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-31;15;16;MAG-14-001;MAG-07;Pronalazi čemu lik teži na početku ulomka.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-32;15;16;MAG-14-008;MAG-07;Određuje odnos lika prema poslanju.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-33;15;16;MAG-14-006;MAG-07;Određuje ton koji stvaraju kolokvijalni izrazi.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-34;15;16;MAG-14-008;MAG-07;Tumači zadaću koju lik dobiva na kraju.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-35;16;16;MAG-18-006;MAG-01;Određuje žanr djela.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-36;17;17;MAG-19-010|MAG-19-011;MAG-07;Uspoređuje junaka s biblijskim predloškom.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-37;17;17;MAG-20-006;MAG-08;Prepoznaje izreku iz zadanog djela.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-38;15;17;MAG-17-001;MAG-13;Određuje vrstu zavisne surečenice.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-39;15;17;MAG-17-001;MAG-14;Bira istoznačnicu zadanog glagola.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-40;15;17;MAG-15-013;MAG-12;Određuje vrstu riječi u kontekstu strofe.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-41;18;18;MAG-D11-016;MAG-08;Imenuje grčko božanstvo vina i kazališta.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-42;18;18;MAG-20-003;MAG-08;Smješta rimskog pjesnika u stoljeće.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-43;18;18;MAG-19-007|MAG-18-006;MAG-01;Objašnjava latinski književni pojam.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-44;19;19;MAG-20-004;MAG-05;Imenuje najstariji potpuno mađarski kodeks.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-45;19;19;MAG-19-004;MAG-02;Izdvaja obilježje koje ne pripada autorovoj strofi.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-46;19;19;MAG-18-006;MAG-01;Definira lirski žanr.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-47;19;19;MAG-19-003;MAG-05;Izdvaja obilježje koje nije barokno.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-48;19;19;MAG-20-004;MAG-06;Navodi podnaslov himne.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-49;20;20;MAG-20-003;MAG-06;Imenuje pjesnika koji pripada romantičarskoj trojici.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-50;20;20;MAG-20-005;MAG-08;Prepoznaje djelo s toposom putovanja.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-51;20;20;MAG-19-004;MAG-02;Određuje stihovni oblik pjesme.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-52;20;20;MAG-20-006;MAG-08;Prepoznaje pjesmu iz citata.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-53;21;21;MAG-20-005;MAG-08;Izdvaja par likova koji pripadaju različitim djelima.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-54;21;21;MAG-18-007;MAG-02;Prepoznaje stilsku figuru u stihu.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-55;21;21;MAG-20-004;MAG-07;Navodi datum dana poezije.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-56;22;22;MAG-16-002;MAG-14;Određuje pravilno sklonjen oblik vlastitog imena.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-57;22;22;MAG-16-002;MAG-14;Određuje pravopisno načelo u riječi.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-58;22;22;MAG-15-013;MAG-12;Prepoznaje oblik koji vrijedi za dva glagolska načina.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-59;23;23;MAG-15-013;MAG-12;Određuje vrstu riječi u službi posvojnog atributa.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-60;23;23;MAG-16-004;MAG-14;Tumači značenje ustaljenog izraza.;f6ea79e38d3794bb2fd0b64802059f7e3f32504105814d86f51ff315f3d5d8ce;1;Potvrđeno
+MAG-2023-I-E;4;7;MAG-19-008|MAG-18-004;MAG-19;Piše jedan od dva interpretativna eseja, a paket ne sadrži kriterije bodovanja.;;;Pisanje

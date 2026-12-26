@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2015-I-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje klasični izgovor na riječ s udvojenim suglasnicima.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-2;4;4;LAT-B-33-005;LATB-02;Preoblikuje imenicu u množinu.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-3;4;4;LAT-B-33-003;LATB-04;Pretvara rimski broj u arapski.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-4;4;4;LAT-B-33-005;LATB-04;Preoblikuje osobnu zamjenicu u dativ jednine.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-5;5;5;LAT-B-33-005;LATB-06;Preoblikuje imperfekt u perfekt.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-7;6;6;LAT-B-33-005;LATB-03;Tvori komparativ priloga.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-8;6;6;LAT-B-33-005;LATB-05;Mijenja broj imperativa.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-9;7;7;LAT-B-33-006;LATB-02;Upisuje imenicu četvrte deklinacije u padežu uz prijedlog.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-10;7;7;LAT-B-33-006;LATB-04;Upisuje broj usklađen s imenicom.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik glagola.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-12;8;8;LAT-B-33-008;LATB-01;Navodi značenje pridjeva.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-13;8;8;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje zamjenice.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-14;8;8;LAT-B-33-008;LATB-01;Navodi sinonim imenice.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-15;9;9;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-16;10;10;LAT-B-35-008;LATB-14;Odabire izreku o jutarnjem nadahnuću.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-17;10;10;LAT-B-35-008;LATB-14;Razlikuje vremenske kratice od ostalih.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-18;10;10;LAT-B-35-003;LATB-16;Objašnjava rimski sustav grijanja.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-19;10;10;LAT-B-35-001;LATB-16;Povezuje mit o godišnjim dobima s božanstvima.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-20;11;11;LAT-B-35-003;LATB-16;Imenuje dječji privjesak slobodnorođenih.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-21;12;14;LAT-B-34-004;LATB-13;Odgovara na latinskom tko je posvetio žrtvenik.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-22;12;14;LAT-B-34-005;LATB-10;Utvrđuje položaj žrtvenika iz prijedložnoga izraza.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-23;12;14;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi odnosna zamjenica.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-24;12;15;LAT-B-34-005;LATB-12;Odabire prijevod akuzativa s infinitivom.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-25;12;15;LAT-B-34-004;LATB-13;Utvrđuje iz teksta kamo je car došao.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-26;12;15;LAT-B-34-005;LATB-06;Prevodi pluskvamperfekt.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-27;12;16;LAT-B-34-004;LATB-13;Zaključuje što se na imenovani dan nije dogodilo.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-28;12;16;LAT-B-34-004;LATB-13;Utvrđuje vršitelja radnje imenovanja dana.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-29;12;17;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice tko je izdao nalog.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-30;12;17;LAT-B-34-004;LATB-13;Zaključuje kome je još iskazana ista čast.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-31;12;17;LAT-B-34-005;LATB-10;Prevodi vremenski prijedložni izraz.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-32;12;18;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice odakle se car vratio.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-33;12;18;LAT-B-34-005;LATB-12;Procjenjuje koji prijevod ablativa apsolutnog nije moguć.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-34;12;19;LAT-B-34-005;LATB-13;Odabire prijevod dijela rečenice s gerundivom.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-35;12;19;LAT-B-34-004;LATB-13;Izdvaja iz teksta mjesto žrtvenika.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-36;12;19;LAT-B-34-001;LATB-10;Određuje službu prijedložnoga izraza.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-37;12;19;LAT-B-33-003;LATB-02;Određuje padež i broj imenice.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-38;12;20;LAT-B-33-005;LATB-05;Preoblikuje perfekt u prezent.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-39;12;20;LAT-B-33-005;LATB-08;Ključ navodi pasivni infinitiv koji nije pravilan školski oblik zadanoga glagola.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Otvoreno
+LAT-B-2015-I-40;12;20;LAT-B-33-007;LATB-12;Izdvaja ablativ apsolutni bez participa.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-41;20;20;LAT-B-33-008;LATB-01;Navodi antonim prijedloga.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-42;20;20;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-43;12;21;LAT-B-33-008;LATB-01;Navodi rječnički oblik imenice iz rečenice.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-44;21;21;LAT-B-35-001;LATB-15;Imenuje Augustova nasljednika.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-45;21;21;LAT-B-35-001;LATB-15;Imenuje uređenje koje počinje s Augustom.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;1;Potvrđeno
+LAT-B-2015-I-46;21;21;LAT-B-35-002;LATB-15;Imenuje polje gdje su vojskovođe čekale trijumf.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;2;Potvrđeno
+LAT-B-2015-I-47;21;21;LAT-B-35-002;LATB-15;Imenuje najnižu magistraturu.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;2;Potvrđeno
+LAT-B-2015-I-48;22;22;LAT-B-35-003;LATB-16;Navodi zadaću Vestinih svećenica.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;2;Potvrđeno
+LAT-B-2015-I-49;22;22;LAT-B-35-002;LATB-16;Imenuje svećenika koji gata po pticama.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;2;Potvrđeno
+LAT-B-2015-I-50;22;22;LAT-B-35-004;LATB-15;Razlikuje građevine glavnoga trga od ostalih.;0d4858bef16697f37fa34f15eece20e1dc1a961bbf2733ed690faa4131c318ea;2;Potvrđeno

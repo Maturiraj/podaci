@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2023-II-K2-P41.1;4;4;BIO-23-007;BIO-19;Povezuje označeni organ s razvojem fetusa.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P41.2;4;4;BIO-23-007;BIO-19;Uspoređuje uloge dviju označenih struktura reproduktivnog sustava.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P42.1;5;5;BIO-27-001;BIO-17;Povezuje replikaciju DNA sa stabilnošću kromosomskoga sastava.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P42.2;5;5;BIO-30-003;BIO-21;Povezuje promjenu broja kromosoma s mogućim sastavom reproduktivnih stanica.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P43.1;6;6;BIO-34-003;BIO-23;Očitava širinu ekološke valencije za salinitet na prikazu dviju vrsta.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P43.2;6;6;BIO-34-002;BIO-23;Povezuje ekološko preklapanje treće vrste s mogućom kompeticijom.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P44.1;7;7;BIO-48-002;BIO-27;Iz podataka reda organizme prema intenzitetu metabolizma.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P44.2;7;7;BIO-41-004;BIO-10;Povezuje prehranu sjemenkama s odgovarajućom prilagodbom organizma.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P45.1;8;8;BIO-47-003;BIO-27;Računa povećanje okulara prema povećanju objektiva i ukupnom povećanju.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P45.2;8;8;BIO-47-003;BIO-27;Iz mjerila i povećanja određuje stvarni promjer vakuole.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P45.3;8;8;BIO-38-004;BIO-03;Određuje smjer osmoze za biljnu stanicu u hipotoničnoj otopini.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P46.1;9;9;BIO-27-002;BIO-17;Smješta prikazani korak sinteze proteina u odgovarajući dio stanice.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P46.2;9;9;BIO-27-002;BIO-17;Prepoznaje označenu molekulu na shemi sinteze proteina.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P46.3;9;9;BIO-27-002;BIO-17;Očitava genski kod i zapisuje slijed mRNA u traženom smjeru.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P47.1;10;10;BIO-40-006;BIO-07;Prepoznaje metabolički proces zajednički svim prikazanim stanicama.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P47.2;10;10;BIO-38-004;BIO-03;Prepoznaje selektivne stanične granice u različitim tipovima stanica.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P47.3;10;11;BIO-31-003;BIO-22;Povezuje označeni organel s prokariotskim pretkom.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;2;Potvrđeno
+BIO-2023-II-K2-P48.1;11;11;BIO-11-006;BIO-04;Prepoznaje prirodnu skupinu domaćina prikazanoga nestaničnog entiteta.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P48.2;11;11;BIO-11-006;BIO-04;Tumači ulogu označene strukture u prirodnom ciklusu.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P48.3;11;11;BIO-11-006;BIO-04;Povezuje strukturne dijelove prikazanog nestaničnog entiteta s nasljednom uputom.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P49.1;12;12;BIO-51-002;BIO-25;Povezuje promjenu ozonskog omotača s izloženošću UV-zračenju.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P49.2;12;12;BIO-43-005;BIO-24;Povezuje uzgoj goveda s emisijama i učinkom staklenika.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P49.3;12;12;BIO-43-005;BIO-24;Povezuje vodenu paru u atmosferi s učinkom staklenika.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P50.1;13;13;BIO-40-006;BIO-07;Razvrstava izgradnju produkta gušterače prema vrsti metabolizma.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P50.2;13;13;BIO-17-011;BIO-15;Povezuje izlučivanje hormona gušterače s regulacijom glukoze.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P50.3;13;13;BIO-40-006;BIO-07;Prepoznaje aerobni proces koji opskrbljuje gušteraču energijom.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P51.1;14;14;BIO-43-005;BIO-24;Na shemi dušikova ciklusa prepoznaje denitrifikaciju.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P51.2;14;14;BIO-43-005;BIO-24;Identificira prikazane dušikove ione koje biljke mogu asimilirati.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P51.3;14;15;BIO-43-005;BIO-24;Povezuje dostupnost dušika sa sintezom bioloških polimera.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P52.1;15;15;BIO-47-002;BIO-26;Povezuje načelo laboratorijskog razdvajanja s frakcijama krvi.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P52.2;15;15;BIO-13-003;BIO-01;Povezuje građu i podrijetlo trombocita s nazivom krvna tjelešca.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P52.3;15;15;BIO-47-002;BIO-26;Prepoznaje ulogu postupka pripreme krvnog preparata.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P53.1;16;16;BIO-40-006;BIO-07;Iz sheme prepoznaje aerobne metaboličke pretvorbe i njihove produkte.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P53.2;16;16;BIO-40-006;BIO-07;Prepoznaje metabolički proces označen na shemi.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P53.3;16;17;BIO-40-001;BIO-08;Povezuje aerobni metabolizam s raznolikošću i rasprostranjenjem organizama.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P53.4;16;17;BIO-41-002;BIO-21;Povezuje anaerobni metabolizam pekarskoga kvasca s primjerom hrane.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;3;Potvrđeno
+BIO-2023-II-K2-P54.1;18;18;BIO-29-005;BIO-20;Iz krvne grupe djeteta izvodi genotipove roditelja za ABO i Rh.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;4;Potvrđeno
+BIO-2023-II-K2-P54.2;18;18;BIO-29-005;BIO-20;Iz AB0 i Rh genotipa majke određuje moguće gamete.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;4;Potvrđeno
+BIO-2023-II-K2-P54.3;18;18;BIO-29-005;BIO-20;Računa vjerojatnost krvne grupe potomka.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;4;Potvrđeno
+BIO-2023-II-K2-P54.4;18;18;BIO-29-005;BIO-20;Prepoznaje kodominantni odnos alela krvnih grupa A i B.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;4;Potvrđeno

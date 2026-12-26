@@ -1,0 +1,45 @@
+A 2 0 171 12 Razlikovati što se govorniku najviše svidjelo na putu do škole od pojedinosti o odjeći i spomena učitelja.
+A 2 26 197 12 Povezati pojedinosti kojih se govornik još živo sjeća s dojmom koji je ponio iz škole.
+A 2 59 230 12 Prepoznati što govornici donosi olakšanje nakon neizvjesnosti na početku dana.
+A 2 91 262 12 Razlikovati prvi dojam o zgradi od trenutka zbog kojeg se govornik osjećao važnim.
+A 2 130 301 12 Pratiti kada se mijenja govornikovo raspoloženje i odvojiti taj trenutak od ranijih ugodnih pojedinosti.
+A 4 0 32 13 Razlučiti što bi govornik rado radio kad bi imao više vremena od primjera koji ga ne privlače.
+A 4 61 100 14 Iz načina na koji majka preispituje podatke o sinovoj odsutnosti zaključiti što želi postići u razgovoru.
+A 4 136 172 13 Razlikovati novu preporuku liječnika od pohvale zbog uvedenih navika i komentara o preparatima.
+A 4 206 241 12 Razlučiti koji oblik tumačenja govornica smatra vrijednim od tvrdnji koje odbacuje.
+A 4 270 301 13 Razlikovati tehničku mjeru poslodavca od moguće zabrane radnicima i od spomena osobnih uređaja.
+A 4 329 359 13 Razlikovati radno vrijeme recepcije od vremena kućnog mira i dostupnosti zaštitarske službe.
+A 4 386 421 13 Razlučiti brigu koju govornik ističe od drugih promjena koje ga čekaju na studiju.
+A 4 454 496 13 Odvojiti kada je projekt nastao od načina na koji se sada privlači pozornost javnosti.
+A 6 0 175 13 Usporediti kada i zašto roditelji mogu ući u svaki kamp te razlikovati obilazak na dolasku od posebno predviđenog dana.
+A 6 32 207 13 Razlikovati ponudu sportova od drugih organiziranih sadržaja te provjeriti održava li se dio programa izvan kampa.
+A 6 55 230 13 Odvojiti pravila o zajedničkim aktivnostima i smještaju od uvjeta prijave prema spolu.
+A 6 79 254 13 Razlikovati dnevni izlet od kratkog odlaska u nabavu i aktivnosti koje ostaju unutar kampa.
+A 6 110 285 13 Razlikovati školsku poduku od prilika za razgovor na stranom jeziku i učenje praktičnih vještina.
+A 6 132 307 13 Razlikovati zabranu vlastitih uređaja od ograničenja interneta i pravila o posuđivanju ili pohrani uređaja.
+A 8 0 177 13 Odvojiti neposredni motiv prvog odlaska u Meksiko od prestanka posla i obiteljskih okolnosti.
+A 8 35 212 13 Razlikovati što je promijenila nakon prvog putovanja od doživljaja i odredišta kasnijih putovanja.
+A 8 66 243 13 Razlučiti što bi govornica radila pri ponovnom odlasku od onoga što joj se svidjelo i što su joj drugi predlagali.
+A 8 102 279 13 Razlikovati razdoblje u kojem se razvio interes za hranu od sjećanja na prehranu i kupnju u mladosti.
+A 8 123 300 13 Razlikovati osobnu motivaciju za kuharsku karijeru od cijene jela i spomena kuharica.
+A 8 150 327 13 Povezati izbor smještaja s načinom na koji govornica istražuje lokalnu hranu i razlikovati ga od komentara o cijeni.
+B 2 0 58 5 Prepoznati svrhu poruke iz odnosa između vremenske najave i upute sugovorniku.
+B 2 12 70 5 Razlučiti zašto se govornik javlja nakon dulje stanke i što želi saznati.
+B 2 20 78 5 Odvojiti okolnosti poziva na zabavu od onoga što govornik želi poručiti pozvanoj osobi.
+B 2 32 90 5 Odrediti što govornik poručuje osobi koja se pribojava posljedica svoje pogreške.
+B 2 43 101 5 Razlikovati razlog za promjenu dogovora od zahtjeva koji govornik zapravo iznosi.
+B 4 0 29 7 ?Provjeriti samoglasnik po kojem se razlikuju zapisi prezimena. Lokalni ASR u oba prolaza nepotpuno bilježi slovkanje.
+B 4 55 87 7 Razlikovati najbolju ocjenu od najdražeg predmeta i ocjena koje su bile očekivane.
+B 4 118 146 7 Odvojiti ono što sugovornici moraju obaviti prije izlaska od mjesta na koja planiraju otići poslije.
+B 4 171 202 7 Razlikovati razlog odlaska u grad od naknadne kupnje i slučajnog susreta.
+B 4 230 261 7 Razlučiti obvezan korak prije dolaska od preporučene usluge i podatka o cijeni ulaska.
+B 6 0 115 7 Razlikovati razlog zbog kojeg je govornica odabrala posao od razloga za izbor zemlje i briga prije odlaska.
+B 6 20 135 7 Utvrditi s kim je govornica živjela i razlikovati članove kućanstva od rodbine koja je dolazila u posjet.
+B 6 42 157 7 Razlikovati cijeli slobodan dan od slobodnih poslijepodneva pa iz toga zaključiti koliko je dana radila.
+B 6 62 177 8 Iz opisa obveza i odnosa domaćina zaključiti kako se osjećala u kućanstvu, zasebno od dojma o vlastitoj sobi.
+B 6 84 199 7 Razlikovati korist koju govornica veže uz buduće zaposlenje od drugih dojmova i rezultata boravka.
+B 8 0 89 7 Povezati srijedu s odgovarajućim rasponom dana i razlikovati vrijeme zatvaranja od vremena otvaranja.
+B 8 16 105 7 Razlučiti koji program odgovara početnicima od programa koji traže iskustvo ili su nastavak osnovnog tečaja.
+B 8 31 120 7 Razlikovati skupinu koja ima nižu cijenu od osoba kojima je ulaz na sat besplatan.
+B 8 51 140 7 Razlikovati ponudu sportskog kafića od sadržaja koji se nalazi u zasebnom prostoru.
+B 8 60 149 7 Odvojiti oblik pomoći koji se traži od poduzeća od namjene prikupljenog novca i pogodnosti za donatore.

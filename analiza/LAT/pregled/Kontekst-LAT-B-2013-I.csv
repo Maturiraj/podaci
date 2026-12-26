@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2013-I-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na riječ s dva suglasnika c.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-2;4;4;LAT-B-33-005;LATB-02;Preoblikuje imenicu u nominativ množine.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-3;4;4;LAT-B-33-003;LATB-04;Pretvara rimsku znamenku u arapski broj.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-4;4;4;LAT-B-33-005;LATB-04;Preoblikuje zamjenicu u dativ jednine.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-5;5;5;LAT-B-33-005;LATB-06;Preoblikuje prezent pomoćnoga glagola u perfekt.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-7;6;6;LAT-B-33-005;LATB-02;Svodi imenicu u množini na nominativ jednine.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-8;6;6;LAT-B-33-005;LATB-03;Tvori superlativ pridjeva u istom obliku.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-9;7;7;LAT-B-33-006;LATB-04;Upisuje posvojnu zamjenicu usklađenu s imenicom.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-10;7;7;LAT-B-33-006;LATB-02;Upisuje imenicu pete deklinacije u vremenskoj odredbi.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik glagola.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-12;8;8;LAT-B-33-008;LATB-01;Navodi značenje imenice.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-13;8;8;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje glagola iz rečenice.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-14;8;8;LAT-B-33-008;LATB-01;Navodi sinonim imenice.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-15;9;9;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskim glagolom.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-16;10;10;LAT-B-35-008;LATB-14;Odabire izreku o vjernom prenošenju tuđih riječi.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-17;10;10;LAT-B-35-001;LATB-16;Određuje srodstvo mitoloških likova.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-18;10;10;LAT-B-35-008;LATB-14;Tumači značenje ustaljenoga latinskog izraza.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-19;10;10;LAT-B-35-005;LATB-15;Navodi antičko ime hrvatskoga grada.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-20;11;11;LAT-B-35-009;LATB-14;Djelomično. Katalog ne navodi izričito romanske jezike, a zadatak traži razlikovanje nasljednika latinskoga.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-21;12;14;LAT-B-34-004;LATB-13;Odgovara na latinskom kamo se odvodi brodovlje.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-22;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice svrhu slanja glasnika.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-23;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice što je glasnik učinio.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-24;12;15;LAT-B-34-005;LATB-13;Odabire prijevod dijela rečenice s infinitivom.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-25;12;15;LAT-B-34-004;LATB-13;Odgovara na latinskom kamo je glasnik odveden.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-26;12;15;LAT-B-34-004;LATB-13;Utvrđuje tko se povukao.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-27;12;16;LAT-B-34-005;LATB-12;Procjenjuje koji prijevod ablativa apsolutnog nije moguć.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-28;12;16;LAT-B-34-004;LATB-13;Zaključuje iz rečenice što je kralj našao u pismu.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-29;12;17;LAT-B-34-004;LATB-13;Zaključuje iz rečenice kako je kralj reagirao.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-30;12;17;LAT-B-34-004;LATB-13;Izdvaja iz teksta što je kralj odmah poduzeo.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-31;12;17;LAT-B-34-004;LATB-13;Utvrđuje čiji je brod napadnut.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-32;12;18;LAT-B-34-004;LATB-13;Zaključuje iz rečenice zašto je kralj pobjegao.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-33;12;18;LAT-B-34-005;LATB-13;Prevodi imenicu u ablativu sredstva.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-34;12;19;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi odnosna zamjenica.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-35;12;19;LAT-B-34-004;LATB-13;Odgovara na latinskom gdje je bila smještena posada.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-36;12;19;LAT-B-34-001;LATB-09;Određuje službu riječi u rečenici.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-37;12;19;LAT-B-34-003;LATB-11;Određuje vrstu zavisne rečenice.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-38;12;20;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-39;12;20;LAT-B-33-005;LATB-04;Preoblikuje neodređenu zamjenicu u ablativ.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-40;12;20;LAT-B-33-005;LATB-05;Preoblikuje indikativ imperfekta u konjunktiv.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-41;20;20;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik glagola.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-42;20;20;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskom imenicom.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-43;21;21;LAT-B-33-008;LATB-01;Navodi antonim imenice.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-44;21;21;LAT-B-35-008;LATB-14;Navodi izreku o neposrednoj opasnosti.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-45;21;21;LAT-B-35-001;LATB-15;Navodi rimski naziv za protivnički narod.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-46;21;21;LAT-B-35-008;LATB-14;Razrješava kraticu osobnoga imena.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-47;21;21;LAT-B-35-001;LATB-15;Imenuje vojskovođu prema nadimku.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-48;22;22;LAT-B-35-005;LATB-15;Smješta antičko kraljevstvo na kartu.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-49;22;22;LAT-B-35-001;LATB-15;Imenuje bitku u kojoj je poražen protivnički vojskovođa.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno
+LAT-B-2013-I-50;22;22;LAT-B-35-001;LATB-15;Imenuje državnika koji je tražio obračun s protivnikom.;2761275f20c7d6c5ef40eb50dbecd726e1a15f9bf4f365371c0c74fc8454acd4;1;Potvrđeno

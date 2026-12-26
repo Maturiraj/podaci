@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+PIG-2026-II-P1;6;6;PIG-09-004;PIG-04;Izravno odlučivanje građana o pojedinom pitanju razlikuje od posrednog predstavničkog odlučivanja.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P2;6;6;PIG-09-005;PIG-05;Među javnim mjerama prepoznaje onu koja izravno podupire obitelji s djecom.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P3;6;6;PIG-09-008;PIG-03;Nadzor privatnog i javnog života koristi za razlikovanje tipova političkog poretka.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P4;6;6;PIG-09-008;PIG-03;Prepoznaje obilježje demokracije prema odnosu vlasti i političkih prava.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P5;7;7;PIG-09-009;PIG-06;Identificira instituciju zakonodavne grane demokratske vlasti.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P6;7;7;PIG-09-010;PIG-06;Donošenje zakona o useljavanju razlikuje od predlaganja i provedbe zakona.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P7;7;7;PIG-09-010;PIG-06;Političku ostavku razlikuje od postupka određivanja pravne odgovornosti.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P8;7;7;PIG-09-014;PIG-16;Opisane postupke gradnje ispituje prema jednakim i obvezujućim pravilima.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P9;8;8;PIG-10-002;PIG-09;Iz odluke o isključivo domaćem tržištu prepoznaje komu je proizvod namijenjen.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P10;8;8;PIG-10-001;PIG-09;Strojeve u proizvodnji razlikuje od prirodnih resursa i ljudskog rada.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P11;8;8;PIG-10-007;PIG-10;Izgubljeni izvor sirovine povezuje s ograničenjem ponude drvnih proizvoda.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P12;8;8;PIG-10-005;PIG-09;Pravni oblik poduzeća određuje prema različitoj imovinskoj odgovornosti članova.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P13;9;9;PIG-10-009;PIG-14;Državne obveznice prepoznaje kao instrument tržišnog financiranja javnih potreba.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P14;9;9;PIG-10-013;PIG-15;Promjenu globalnog proizvoda u jednoj državi povezuje s utjecajem lokalnih kulturnih uvjeta.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P15;9;9;PIG-11-001;PIG-13;Među ponuđenima odabrati smjer i vrstu politike kojom se ograničava zaduživanje.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P16;9;9;PIG-11-002;PIG-21;Iz opisa javnih mjera razlikuje način institucionalne zaštite socijalnih prava.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P17;10;10;PIG-11-004;PIG-16;Pravo na rad svrstava među skupine prava prema njihovu sadržaju.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P18;10;10;PIG-11-009;PIG-17;Prepoznaje nejednako postupanje zbog spola, uz usporedbu konkretnih ishoda.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P19;10;10;PIG-11-012;PIG-19;Medijsko isticanje skandala tumači kao preusmjeravanje pozornosti s planiranih reformi.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P20;10;10;PIG-11-011;PIG-18;Zahtjev građana za prometnom sigurnošću povezuje s djelovanjem u lokalnoj zajednici.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P21;11;11;PIG-12-003;PIG-07;Imenovanje diplomatskih predstavnika povezuje s ustavnom suradnjom, prijedlogom i supotpisom.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P22;11;11;PIG-12-003;PIG-07;Iz ponuđenih poslova prepoznaje ustavnu ovlast Hrvatskoga sabora.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P23;11;11;PIG-12-006;PIG-15;Razlikuje državne subjekte oblikovanja gospodarskog poretka od tržišnih sudionika.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P24;11;11;PIG-10-011;PIG-15;Uspoređuje gospodarske sektore prema doprinosu hrvatskom BDP-u.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P25;12;12;PIG-12-003;PIG-07;Donošenje uredbe o potpori razlikuje od zakonodavne i sudbene funkcije.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P26;13;13;PIG-09-003;PIG-04;Prepoznaje subjekt koji okuplja birače i sudjeluje u izbornoj utakmici za mandate.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P27;13;13;PIG-09-004;PIG-04;Privremen predizborni sporazum dviju stranaka razlikuje od trajnog spajanja stranaka.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P28;13;13;PIG-09-011;PIG-06;Odvajanje zakonodavne, izvršne i sudbene vlasti povezuje s načelom ograničenja vlasti.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P29;13;13;PIG-09-007;PIG-03;Na primjeru Nizozemske razdvaja simbolički položaj kralja od političke vlasti vlade.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P30;14;14;PIG-09-007;PIG-03;Suživot politički različitih predsjednika i premijera povezuje s obilježjem polupredsjedničkog sustava.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P31;14;14;PIG-09-013;PIG-02;Imenovati vrstu većine u prvom izbornom krugu, uz nespretnu formulaciju o dvama kandidatima.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P32;14;14;PIG-09-014;PIG-16;Poštivanje i primjenu zakona povezuje s temeljnim načelom pravne države.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P33;14;14;PIG-10-007;PIG-10;Promjenu potražnje za margarinom pri rastu cijene maslaca tumači njihovim tržišnim odnosom.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P34;14;14;PIG-10-001;PIG-09;U proizvodnji razlikuje ljudski rad i vještine od drugih proizvodnih čimbenika.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P35;15;15;PIG-10-008;PIG-11;Kombiniranje instrumenata prodaje i tržišnog nastupa povezuje s poslovnom funkcijom.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P36;15;15;PIG-10-009;PIG-14;Javne rashode i poreze povezuje s određenom vrstom ekonomske politike.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P37;15;15;PIG-11-001;PIG-13;Obveznice razvrstava prema javnom izdavatelju i načinu plasmana građanima.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P38;15;15;PIG-10-003;PIG-10;Iz porasta dohotka prepoznati makroekonomski cilj prema školskom gradivu.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;1;Potvrđeno
+PIG-2026-II-P39;15;15;PIG-09-012;PIG-07;Opis stalnog tijela vodi na odgovor iz ključa, a ovlast proglašenja u opisanim izborima zakon daje drugom tijelu.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Otvoreno
+PIG-2026-II-P40;16;16;PIG-12-002;PIG-06;Nositelje pojedinih državnih resora povezuje s članstvom u Vladi.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Potvrđeno
+PIG-2026-II-P41;16;16;PIG-12-003;PIG-07;Raspisivanje parlamentarnih izbora i sazivanje Sabora veže uz njihova ustavnog nositelja.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Potvrđeno
+PIG-2026-II-P42;16;16;PIG-12-004;PIG-06;Donošenje državnoga proračuna razlikuje od izvršne ovlasti njegova predlaganja i provedbe.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Potvrđeno
+PIG-2026-II-P43;16;16;PIG-09-013;PIG-02;Razlikuje potpisni prag za raspisivanje referenduma od potrebne većine među biračima koji su glasovali.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Potvrđeno
+PIG-2026-II-P44;16;16;PIG-12-003;PIG-07;Ocjenu sukladnosti zakona s Ustavom veže uz instituciju ustavnog nadzora.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Potvrđeno
+PIG-2026-II-P45;17;17;PIG-09-004;PIG-04;Jednoglasno usvajanje proračuna povezuje s oblikom dogovornog odlučivanja.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Potvrđeno
+PIG-2026-II-P46;17;17;PIG-12-003;PIG-07;Usmjeravanje javnih službi i odluke o plaćama povezuje s odgovarajućom izvršnom institucijom.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Potvrđeno
+PIG-2026-II-P47;17;17;PIG-10-009;PIG-14;Veću poreznu stopu pri višem dohotku povezuje s načinom ostvarivanja redistribucije.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Potvrđeno
+PIG-2026-II-P48;18;19;PIG-09-012;PIG-07;Razlikuje zakonodavca od ustavnog nadzora i objašnjava važnost predvidljivih izbornih pravila i jednake težine glasa.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Potvrđeno
+PIG-2026-II-P49;20;21;PIG-10-007;PIG-10;Povezuje tržište staklene ambalaže s troškovima vinara te opisuje učinke na cijenu i ponudu vina.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;2;Potvrđeno
+PIG-2026-II-P50;22;23;PIG-11-010;PIG-18;Iz primjera rasprave o stadionu prepoznaje građansko samoorganiziranje i obrazlaže njegovu ulogu u javnom odlučivanju.;bfe639fadbcdb1d65a31e99b60b51354097efbc24a97b25b660d66a3ab45056f;3;Potvrđeno

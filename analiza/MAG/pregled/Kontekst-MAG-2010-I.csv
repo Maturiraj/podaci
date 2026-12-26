@@ -1,0 +1,54 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAG-2010-I-1;4;4;MAG-18-006;MAG-04;Određuje žanrovsku podvrstu Shakespeareove drame.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-2;4;4;MAG-14-008;MAG-04;Određuje tip čovjeka koji utjelovljuje naslovni lik drame.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-3;4;4;MAG-14-001;MAG-04;Prepoznaje obiteljske veze među likovima drame.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-4;4;4;MAG-14-001;MAG-04;Prisjeća se sadržaja predstave unutar drame.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-5;5;5;MAG-14-008;MAG-04;Karakterizira jednog od glavnih likova prema njegovoj najizraženijoj osobini.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-6;5;5;MAG-14-008;MAG-04;Procjenjuje vremenski raspon dramske radnje.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-7;5;5;MAG-14-008;MAG-04;Tumači smisao citiranih stihova iz perspektive junakove zadaće.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-8;5;5;MAG-14-008;MAG-04;Objašnjava glavni razlog junakova oklijevanja.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-9;5;5;MAG-14-001;MAG-04;Prisjeća se tko na kraju drame nasljeđuje prijestolje.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-10;6;6;MAG-20-004;MAG-04;Imenuje najpoznatijeg mađarskog prevoditelja djela.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-11;7;7;MAG-20-003;MAG-05;Objašnjava zašto se pjesniku pridaje određeni epitet.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-12;7;7;MAG-20-003;MAG-05;Navodi životopisni podatak o pjesnikovoj muzi.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-13;7;7;MAG-20-004;MAG-05;Određuje kojem ciklusu pripada pjesma.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-14;7;7;MAG-14-009;MAG-05;Prepoznaje raspored povezivanja strofa u kompoziciji pjesme.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-15;8;8;MAG-14-004;MAG-05;Tumači što utjelovljuje apostrofirani pojam u pjesmi.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-16;8;8;MAG-19-003;MAG-05;Određuje stilski pravac kojem pripada slikovlje jedne strofe.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-17;8;8;MAG-14-008;MAG-05;Prepoznaje životni osjećaj izražen u završnoj strofi.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-18;8;8;MAG-14-005;MAG-05;Prosuđuje odnos zvučnosti pjesme i njezina misaonog sadržaja.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-19;8;8;MAG-18-006;MAG-05;Određuje miješani žanr pjesme.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-20;9;9;MAG-18-008;MAG-02;Prepoznaje vrstu rime u pjesmi.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-21;10;10;MAG-20-003;MAG-07;Imenuje uzor po kojem je autor slagao pjesme u cikluse.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-22;10;10;MAG-20-003;MAG-07;Određuje autorov položaj u književnom časopisu.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-23;10;10;MAG-14-004;MAG-07;Tumači preneseno značenje naslova pjesme.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-24;10;10;MAG-14-008;MAG-07;Svrstava pjesmu u tematsku skupinu autorova pjesništva.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-25;11;11;MAG-14-008;MAG-07;Prati kako se odnos lirskog ja prema narodu mijenja kroz pjesmu.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-26;11;11;MAG-19-011;MAG-07;Prepoznaje biblijsku aluziju u stihovima.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-27;11;11;MAG-18-007;MAG-02;Ključ kao prevladavajuću figuru navodi onu koja u pjesmi nije izražena, dok je druga ponuđena figura očito dominantna.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Otvoreno
+MAG-2010-I-28;11;11;MAG-18-008;MAG-02;Određuje rimovnu shemu pjesme.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-29;11;11;MAG-19-010|MAG-19-011;MAG-08;Povezuje pjesmu s drugim djelom mađarske književnosti po sličnosti i suprotnosti.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-30;12;12;MAG-20-003;MAG-07;Navodi kako je suvremena kritika primila autora.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-31;13;13;MAG-20-004;MAG-07;Navodi mjesto i povod nastanka pjesme.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-32;13;13;MAG-14-006;MAG-07;Karakterizira ugođaj početka pjesme.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-33;13;13;MAG-18-006;MAG-01;Povezuje ton jednog dijela pjesme s lirskim žanrom.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-34;13;13;MAG-18-007;MAG-02;Prepoznaje stilsku figuru u sintagmi.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-35;14;14;MAG-18-007;MAG-02;Prepoznaje izražajno sredstvo na koje upućuje ponavljani veznik.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-36;14;14;MAG-19-003;MAG-07;Povezuje slikovlje jednog dijela pjesme sa stilskim pravcem.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-37;14;14;MAG-19-011|MAG-20-005;MAG-08;Prepoznaje izvor citatne aluzije u pjesmi.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-38;14;14;MAG-18-009;MAG-02;Opisuje promjenu ritma u završnom dijelu pjesme.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-39;14;14;MAG-14-008;MAG-07;Tumači sadržaj završnog dijela pjesme.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-40;15;15;MAG-20-005;MAG-08;Prepoznaje djelo tematski najbliže pjesmi.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-41;16;16;MAG-19-004|MAG-18-007;MAG-01|MAG-02;Povezuje književne pojmove s njihovim definicijama.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-42;17;17;MAG-15-013;MAG-11;Određuje morfemski sastav riječi s nastavcima.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-43;18;18;MAG-16-002;MAG-14;Bira pravilan zapis duljine samoglasnika.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-44;18;18;MAG-16-002;MAG-14;Bira pravilan zapis duljine samoglasnika.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-45;18;18;MAG-16-002;MAG-14;Bira pravilan zapis duljine samoglasnika u broju.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-46;18;18;MAG-16-002;MAG-14;Bira pravilan zapis duljine samoglasnika.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-47;18;18;MAG-16-002;MAG-14;Bira pravilan zapis duljine samoglasnika.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-48;18;18;MAG-16-002;MAG-14;Bira pravilan zapis duljine samoglasnika.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-49;18;18;MAG-16-002;MAG-14;Bira pravilan zapis duljine samoglasnika.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-50;18;18;MAG-16-002;MAG-14;Bira pravilan zapis duljine samoglasnika.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-51;18;18;MAG-16-002;MAG-14;Bira pravilan zapis duljine samoglasnika.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-52;18;18;MAG-16-002;MAG-14;Bira pravilan zapis duljine samoglasnika.;033c935832361893b63ba6e92ee730c41de50c0ba65fbe12011e9a700b69fbd5;1;Potvrđeno
+MAG-2010-I-E;4;8;MAG-19-008|MAG-18-004;MAG-19;Piše interpretativni i problemski esej, a paket ne sadrži kriterije bodovanja.;;;Pisanje

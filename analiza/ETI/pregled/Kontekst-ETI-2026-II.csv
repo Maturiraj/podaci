@@ -1,0 +1,27 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+ETI-2026-II-P1;10;10;ETI-09-004;ETI-01;Prepoznaje vrhovnu etičku vrijednost.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P2;10;10;ETI-14-002;ETI-02;Razlikuje moralni sud od opisnih iskaza.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P3;10;10;ETI-09-006;ETI-01;Razlikuje moralne vrijednosti od drugih vrsta vrijednosti.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P4;11;11;ETI-09-007;ETI-09;Na primjeru prepoznaje vrstu ljubavi.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P5;11;11;ETI-13-005;ETI-01;Iz teksta o različitim običajima prepoznaje etičko stajalište.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P6;11;11;ETI-11-005;ETI-10;Na primjeru prepoznaje mjere za izjednačavanje mogućnosti žena.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P7;12;12;ETI-09-007;ETI-09;Iz rečenice prepoznaje vrijednost uvažavanja tuđega mišljenja.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P8;12;12;ETI-11-008;ETI-11;Izraz o poslovanju dopušta i povredu vlasničkoga interesa pa odgovor nije jednoznačan bez navoda javnoga sektora.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Otvoreno
+ETI-2026-II-P9;12;12;ETI-11-002;ETI-08;Razlikuje obilježja ljudskih prava od onih koja im ne pripadaju.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P10;12;12;ETI-11-005;ETI-08;Na primjeru određuje vrstu povrijeđenoga prava.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P11;13;13;ETI-12-004;ETI-13;Prepoznaje glavni etički problem reproduktivnoga kloniranja.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P12;13;13;ETI-12-003;ETI-15;Prepoznaje stajalište koje je glavni predmet bioetičke kritike.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P13;13;13;ETI-09-007;ETI-10;Na primjeru imenuje nesebično davanje drugima.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P14;13;13;ETI-13-005;ETI-06;Svrstava Kantovo učenje u vrstu etičkih teorija.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P15;14;14;ETI-13-006;ETI-07;Na primjeru raspodjele prepoznaje etičku teoriju.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P16;14;14;ETI-13-004;ETI-05;Imenuje teoriju kojoj je svrha djelovanja užitak.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P17;14;14;ETI-13-004;ETI-05;Prepoznaje Aristotelov pojam najvišega dobra.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P18;15;15;ETI-09-005;ETI-01;Imenuje skup nepisanih pravila djelovanja u zajednici.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P19;15;15;ETI-13-005;ETI-01;Imenuje učenje o različitim moralnim pravilima kulturnih zajednica.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P20;15;15;ETI-09-004;ETI-07;Imenuje stajalište o isključivom promicanju vlastitoga interesa.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P21;15;15;ETI-11-006;ETI-11;Na primjeru prepoznaje sukob javnoga i privatnoga interesa.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P22;16;16;ETI-12-006;ETI-15;Imenuje stajalište koje iskorištavanje opravdava pripadnošću vrsti.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P23;16;16;ETI-10-006;ETI-09;Na primjeru imenuje vrstu migracije.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P24;17;17;ETI-09-009;ETI-03;Objašnjava dvije sposobnosti potrebne moralnom subjektu.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-P25;18;18;ETI-11-012;ETI-10;Na primjeru dviju tvrtki analizira odnos dobiti i etičnosti.;aad12af1e8705c6cc3225ded606a9934502d742c3a70eb4c206dfe634b58cd9d;1;Potvrđeno
+ETI-2026-II-E1;19;21;ETI-14-007|ETI-14-011;ETI-15|ETI-19;Piše esej o patnji životinja i granicama moralne obzirnosti uz vlastito obrazloženje, a kriteriji bodovanja nisu u paketu.;;;Pisanje

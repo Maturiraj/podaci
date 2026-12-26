@@ -15,6 +15,33 @@ Godina označuje završnu godinu ciklusa. Paket 2027 sadrži kataloge i podatke 
 
 Izvornici u `objekti/ab/abcdef…` nose ime kontrolnog zbroja radi uklanjanja duplikata. `indeks/<ID>.json` povezuje naziv svake datoteke s izvornim paketom. Obnova vraća sadržaj, bez izvornog ZIP omota. Dvije inačice teksta ili datoteke s istim nazivom nemaju zajednički identifikator osim kad su im bajtovi jednaki. Glazbeni primjeri nisu dio paketa za obnovu. Zaštićene snimke traže se u ovlaštenoj zbirci.
 
+## Obnova u čistom okruženju
+
+Sigurnosna kopija ni privatni ključ nisu potrebni za provjeru tablica. Naredbe se izvode iz korijena repozitorija:
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 alati/predmemorija.py                 # službeni PDF-ovi i katalozi u ../izvori-skripti
+git clone https://github.com/Maturiraj/skripte ../skripte
+git -C ../skripte fetch origin pull/15/head && git -C ../skripte checkout FETCH_HEAD
+python3 alati/obnovi_pregled.py
+```
+
+Provjereno 26. 12. 2026. Svih 2.190 paketa dostupnih na ncvvo.hr ima isti otisak kao u [popisu](podaci/Paketi.csv), svih 9.771 PDF-ova i 40 datoteka za 2027. je obnovljeno, a obnova daje iste tablice kao u repozitoriju.
+
+| Alat | Što traži izvan repozitorija | Kako do toga |
+|---|---|---|
+| `provjeri_analizu`, `provjeri_faze`, `napredak` | ništa | radi odmah |
+| `prosudbe` i ostali koraci obnove s ključevima | `../izvori-skripti/objekti` | `predmemorija.py` |
+| `liu_eseji` | `../izvori-skripti/katalozi` | `predmemorija.py` |
+| `hrv_izvoz`, `hrv_primjeri_pisanja` | `../skripte` na commitu iz PR-a 15 | naredbe gore |
+| `provjeri_snimke`, `eng_vremena`, `eng_ponavljanje` | snimke slušanja | `predmemorija.py --zvuk ENG-A ENG-B` |
+| `obnovi` | privatni ključ vlasnika | samo za sigurnosnu kopiju |
+
+## Pregled čestica
+
+`python3 alati/pregled_radni.py pripremi KEM` izrađuje radne listove s knjižicom, ključem i katalogom u `../rad-pregled`. Stranice bez tekstnoga sloja prepoznaje Tesseract. Kratki retci pregleda provjeravaju se naredbom `provjeri KEM`, a `spremi KEM` ih pretvara u tablice konteksta. Zatim pokreni `prosudbe.py`, `napredak.py` i `pregled_sazetak.py`. Radni listovi sadrže tekst ispita i ostaju izvan repozitorija.
+
 ## Ponovni dohvat iz javnih izvora
 
 ```bash

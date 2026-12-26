@@ -1,0 +1,20 @@
+B 0 89 150 5 Prepoznati što govornik traži da se pripremi za cjelodnevni izlet i odvojiti to od njegova ohrabrenja.
+B 0 99 160 5 Razlikovati što govornik sam namjerava učiniti nakon vijesti o kašnjenju i što poručuje slušatelju.
+B 0 112 173 5 Izdvojiti glavnu svrhu kratke poruke uoči putovanja i razlikovati je od usputne želje vezane uz vrijeme.
+B 0 123 184 5 Razlikovati što govornik donosi od onoga što traži da učine ljudi kojima se javlja.
+B 0 135 196 8 Iz savjeta o tome što uzeti za svaki slučaj zaključiti koju promjenu vremena govornik smatra mogućom.
+B 0 273 297 7 Slušati slova kojima sugovornik potvrđuje prezime i razlikovati ih od prvoga dojma o izgovoru.
+B 0 319 352 8 Pratiti promjenu broja gostiju i razlučiti konačnu cijenu smještaja od prvotnog iznosa i predujma.
+B 0 383 413 8 Razlikovati prijedloge za usputna zaustavljanja od odredišta na koje sugovornici odluče ići nakon dogovora o plaćanju.
+B 0 440 475 8 Odvojiti Jackov stvarni razlog izostanka od poteškoće s pozivom koja se odmah razjasni i izgovora koji predlaže na kraju.
+B 0 508 542 7 Razlikovati ispravu koju moraju donijeti od obuće koju trebaju nositi, a mogu je unajmiti na licu mjesta.
+B 0 641 740 7 Odvojiti ono što je Toby napravio dok je čekao u kinu od ranijega plana i kasnijeg susreta.
+B 0 664 763 8 Iz Tobyjeve reakcije u trenutku susreta zaključiti kako se osjeća nakon ranijeg straha.
+B 0 678 777 7 Izdvojiti što je djevojka razumjela kao mjesto sastanka i razlikovati to od kasnije odluke da nešto kupi.
+B 0 697 796 7 Pratiti što Toby kupuje za sebe dok ona kupuje druge stvari.
+B 0 714 813 7 Odvojiti gdje su na kraju pogledali film te večeri od kina i plana za sljedeću večer.
+B 0 914 1011 7 Povezati navedeni raspon dana redovnog rada s ponuđenim danima.
+B 0 920 1017 7 Odvojiti uvjet redovnog ulaza od cijene posebnog obilaska s vodičem.
+B 0 938 1035 7 Razlikovati raspon večernjeg programa, krajnji ulaz i neobvezan savjet o dolasku zbog reda.
+B 0 965 1062 7 Razlikovati izričitu zabranu jedne radnje od uvjetnog dopuštenja da se unesu osobne stvari.
+B 0 979 1076 7 Razlikovati mjesto gdje posjetitelji mogu jesti od mjesta bez ugostiteljske ponude i od udaljenog restorana.

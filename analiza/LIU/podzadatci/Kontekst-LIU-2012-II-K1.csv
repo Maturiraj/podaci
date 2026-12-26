@@ -1,0 +1,21 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2012-II-K1-P11.1;12;12;LIU-10-001;LIU-04;Razvrstava uspravni figuralni prikaz prema vrsti slike i obliku plohe.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P11.2;12;12;LIU-10-001;LIU-04;Razvrstava višefiguralni prizor prema vrsti slikarskoga djela.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P11.3;12;12;LIU-10-001;LIU-04;Razvrstava portret u kružnom formatu prema nazivu slikarskoga tipa.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P11.4;12;12;LIU-10-001;LIU-04;Razvrstava usku figuralnu kompoziciju prema odnosu slike i nosača.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P12.1;13;13;LIU-10-003;LIU-08;Prepoznaje pravac prve apstraktne slike prema rasporedu teksturiranih tragova.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P12.2;13;13;LIU-10-003;LIU-08;Prepoznaje pravac slike sa zaobljenim poljima, kontrastima i pokrenutim oblicima.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P12.3;13;13;LIU-10-003;LIU-08;Prepoznaje pravac slike prema ritmu raznobojnih vertikala.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P12.4;13;13;LIU-10-003;LIU-08;Prepoznaje pravac slike prema pročišćenim geometrijskim oblicima na tamnoj podlozi.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P13.1;14;14;LIU-11-002;LIU-10;Locira arhitrav u fotografski prikazanom sklopu greda i stupova.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P13.2;14;14;LIU-11-002;LIU-10;Locira friz među vodoravnim elementima iznad niza stupova.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P13.3;14;14;LIU-11-002;LIU-10;Locira kanelire prema oblikovanju vanjske plohe stupa.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P13.4;14;14;LIU-11-002;LIU-10;Locira stilobat prema položaju stupa naspram stepenastog podnožja.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P14.1;15;15;LIU-11-002;LIU-10;Povezuje slijepu arkadu s označenim elementom koji ne otvara zid u prolaz.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P14.2;15;15;LIU-11-002;LIU-10;Locira sporednu apsidu prema odnosu zaobljenih volumena na vanjštini.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P14.3;15;15;LIU-11-002;LIU-10;Locira tambur prema vezi središnjeg prostora i krova.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P14.4;15;15;LIU-11-002;LIU-10;Locira zarez na zidu pročelja prema raščlambi površine.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P15.1;16;16;LIU-11-002;LIU-10;Locira gotičku triforu prema obliku i rasporedu otvora.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P15.2;16;16;LIU-11-002;LIU-10;Locira gotički monoforni otvor prema raščlambi zida.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P15.3;16;16;LIU-11-002;LIU-10;Locira renesansnu arkadu prema konstruktivnom odnosu luka i nosača.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno
+LIU-2012-II-K1-P15.4;16;16;LIU-11-002;LIU-10;Locira terasu prema vezi otvorenoga gornjeg prostora i ostatka građevine.;30650f9c1ea6aa5f20eb083395da0e3a14f3f4fb1193defc5f412358e714ba79;1;Potvrđeno

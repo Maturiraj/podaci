@@ -1,0 +1,60 @@
+FIL-2022-I-K1-P19.1 FIL-13-001 FIL-12 P Povezuje stoički mir s prosudbom onoga što ovisi o nama i životom prema razumu.
+FIL-2022-I-K1-P19.2 FIL-13-001 FIL-12 P Razlikuje epikurejsku razboritost pri izboru ugoda od neograničenog zadovoljavanja želja.
+FIL-2022-I-K1-P19.3 FIL-13-001 FIL-12 P Objašnjava zašto skeptik mir povezuje sa suzdržavanjem od suda o nedokazanom.
+FIL-2022-I-K1-P20.1 FIL-14-006 FIL-19 P Raščlanjuje odnos radnika prema proizvodu i vlastitoj djelatnosti u Marxovoj kritici rada.
+FIL-2022-I-K1-P20.2 FIL-14-006 FIL-19 P Razlikuje prevladavanje društvenih uvjeta otuđenja od samog osjećaja zadovoljstva poslom.
+FIL-2022-I-K1-P20.3 FIL-14-006 FIL-20 P Povezuje praksu s preobrazbom društvenih odnosa i samoga djelatnika.
+FIL-2022-II-K1-P19.1 FIL-13-001 FIL-13 P Razlikuje subjektivno načelo vlastitog postupanja od moralnog zakona koji vrijedi za sve.
+FIL-2022-II-K1-P19.2 FIL-13-001 FIL-13 O Formulacija u ključu preko posljedica ne razgraničuje uvjetovanu zapovijed od vrednovanja posljedica. Provjeriti odnos odabranog cilja i nužnog sredstva.
+FIL-2022-II-K1-P19.3 FIL-13-001 FIL-13 P Objašnjava bezuvjetnost moralnog zahtjeva neovisno o trenutačnoj koristi ili cilju.
+FIL-2022-II-K1-P20.1 FIL-14-006 FIL-19 P Povezuje Platonovu pravednost u državi s odgojem i podjelom društvenih uloga.
+FIL-2022-II-K1-P20.2 FIL-14-006 FIL-18 P Objašnjava Hobbesovo opravdanje zajedničke vlasti u odnosu na nesigurnost.
+FIL-2022-II-K1-P20.3 FIL-14-006 FIL-20 P Tumači Lockeovo ograničenje političke vlasti polazeći od prava pojedinca.
+FIL-2023-I-K1-P19.1 FIL-13-001 FIL-12 P Razlikuje prosudbu karaktera i trajnih dispozicija od procjene izdvojenog učinka.
+FIL-2023-I-K1-P19.2 FIL-13-001 FIL-13 P Obrazlaže zašto se obvezatnost postupka prosuđuje prema dužnosti, neovisno o povoljnom ishodu.
+FIL-2023-I-K1-P19.3 FIL-13-001 FIL-14 P Razlikuje procjenjivanje djelovanja prema učincima od prosudbe karaktera i namjere.
+FIL-2023-I-K1-P20.1 FIL-14-006 FIL-18 P Provjerava jedno obrazloženo obilježje liberalne demokracije. Npr. podjela ovlasti ograničava koncentraciju moći. Redoslijed je slobodan.
+FIL-2023-I-K1-P20.2 FIL-14-006 FIL-18 P Traži drugo različito obilježje uz objašnjenje, primjerice zašto izbori omogućuju smjenu predstavnika. Primjeri se mogu zamijeniti.
+FIL-2023-I-K1-P20.3 FIL-14-006 FIL-18 P Provjerava treći samostalan razlog, primjerice kako vladavina prava ograničava vlast. Ponavljanje iste značajke ne proširuje odgovor.
+FIL-2023-II-K1-P19.1 FIL-13-001 FIL-12 P Objašnjava kako se vrline karaktera stječu uvježbavanjem i usmjeravaju izbor u konkretnoj situaciji.
+FIL-2023-II-K1-P19.2 FIL-13-001 FIL-12 P Razmatra ulogu poučavanja i iskustva pri razvoju vrlina mišljenja.
+FIL-2023-II-K1-P19.3 FIL-13-001 FIL-12 P Razlikuje Aristotelovo razumijevanje uspjelog života kao djelatnosti u skladu s vrlinom od prolaznog osjećaja.
+FIL-2023-II-K1-P20.1 FIL-14-006 FIL-17 P Objašnjava kako odsutnost zajedničke sile utječe na sigurnost u Hobbesovu modelu.
+FIL-2023-II-K1-P20.2 FIL-14-006 FIL-17 P Razlikuje uzajamni sporazum pojedinaca od zamišljenog sporazuma svakoga s vladarom.
+FIL-2023-II-K1-P20.3 FIL-14-006 FIL-18 P Povezuje ovlasti suverena s održavanjem mira i provedbom dogovorenih pravila.
+FIL-2024-I-K1-P19.1 FIL-13-001 FIL-12 P Razlikuje prosudbu karaktera i trajnih dispozicija od procjene izdvojenog učinka.
+FIL-2024-I-K1-P19.2 FIL-13-001 FIL-13 P Obrazlaže zašto se obvezatnost postupka prosuđuje prema dužnosti, neovisno o povoljnom ishodu.
+FIL-2024-I-K1-P19.3 FIL-13-001 FIL-14 P Razlikuje procjenjivanje djelovanja prema učincima od prosudbe karaktera i namjere.
+FIL-2024-I-K1-P20.1 FIL-14-003 FIL-17 P Određuje pretpolitičko stanje kao teorijsko polazište bez zajedničke državne vlasti. Nije u svim teorijama jednako ratu.
+FIL-2024-I-K1-P20.2 FIL-14-006 FIL-17 P Povezuje Rousseauov ugovor sa zajedničkim odlučivanjem i općom voljom.
+FIL-2024-I-K1-P20.3 FIL-14-006 FIL-17 P Razjašnjava ulogu ovlašćivanja suverena u Hobbesovu izlasku iz nesigurnosti.
+FIL-2024-II-K1-P19.1 FIL-13-001 FIL-13 P Prepoznaje čije je načelo djelovanja maksima i po čemu se razlikuje od univerzalne zapovijedi.
+FIL-2024-II-K1-P19.2 FIL-13-001 FIL-13 P Odvaja izvanjsku sukladnost postupka s dužnošću od razloga zbog kojega osoba postupa.
+FIL-2024-II-K1-P19.3 FIL-13-001 FIL-13 P Ispituje motiv postupanja iz dužnosti kao uvjet moralne vrijednosti prema Kantu.
+FIL-2024-II-K1-P20.1 FIL-14-006 FIL-20 P Povezuje zaštitu slobode pojedinca s ograničenjem političke vlasti.
+FIL-2024-II-K1-P20.2 FIL-14-006 FIL-18 P Obrazlaže zašto očuvanje naslijeđenih ustanova utječe na vrednovanje političkih promjena.
+FIL-2024-II-K1-P20.3 FIL-14-006 FIL-18 P Razlikuje kritiku prisilne hijerarhije od odbacivanja svakog oblika zajedničkog organiziranja.
+FIL-2025-I-P19.1 FIL-13-001 FIL-12 P Razlikuje prosudbu karaktera i trajnih dispozicija od procjene izdvojenog učinka.
+FIL-2025-I-P19.2 FIL-13-001 FIL-13 P Obrazlaže zašto se obvezatnost postupka prosuđuje prema dužnosti, neovisno o povoljnom ishodu.
+FIL-2025-I-P19.3 FIL-13-001 FIL-14 P Objašnjava specifično utilitarističko mjerilo ukupne dobrobiti svih pogođenih postupkom.
+FIL-2025-I-P20.1 FIL-14-006 FIL-17 P Povezuje jednakost u ranjivosti i uzajamno nepovjerenje s Hobbesovim poimanjem nesigurnosti.
+FIL-2025-I-P20.2 FIL-14-006 FIL-17 P Razlikuje Lockeovu prirodnu slobodu pod prirodnim zakonom od samovolje ili stanja rata.
+FIL-2025-I-P20.3 FIL-14-006 FIL-17 P Objašnjava ulogu samoodržanja i suosjećanja u Rousseauovu prikazu čovjeka prije društvenih nejednakosti.
+FIL-2025-II-P19.1 FIL-13-001 FIL-14 P Razlikuje procjenjivanje djelovanja prema učincima od prosudbe karaktera i namjere.
+FIL-2025-II-P19.2 FIL-13-001 FIL-13 P Obrazlaže zašto se obvezatnost postupka prosuđuje prema dužnosti, neovisno o povoljnom ishodu.
+FIL-2025-II-P19.3 FIL-13-001 FIL-12 P Razlikuje prosudbu karaktera i trajnih dispozicija od procjene izdvojenog učinka.
+FIL-2025-II-P20.1 FIL-14-006 FIL-18 P Razlikuje kritiku prisilne hijerarhije od odbacivanja svakog oblika zajedničkog organiziranja.
+FIL-2025-II-P20.2 FIL-14-006 FIL-20 P Povezuje zaštitu slobode pojedinca s ograničenjem političke vlasti.
+FIL-2025-II-P20.3 FIL-14-006 FIL-18 P Obrazlaže zašto očuvanje naslijeđenih ustanova utječe na vrednovanje političkih promjena.
+FIL-2026-I-P19.1 FIL-12-008 FIL-11 P Određuje razinu na kojoj se opravdavaju mjerila ispravnog postupanja.
+FIL-2026-I-P19.2 FIL-12-008 FIL-11 P Razlikuje opis stvarno prihvaćenih moralnih pravila od propisivanja postupaka.
+FIL-2026-I-P19.3 FIL-12-008 FIL-11 P Prepoznaje pomak s pojedinačne prosudbe na istraživanje značenja i opravdivosti moralnih sudova.
+FIL-2026-I-P20.1 FIL-09-005 FIL-04 P Razdvaja tvar predmeta od već opisanog oblika. Raspored prati primjer u ključu, a ne jedini dopušteni red.
+FIL-2026-I-P20.2 FIL-09-005 FIL-04 P Izdvaja djelatni izvor nastanka predmeta i razlikuje ga od materijala. Prihvatiti i drukčiji raspored uzroka.
+FIL-2026-I-P20.3 FIL-09-005 FIL-04 P Objašnjava čemu izrađeni predmet služi i razlikuje svrhu od načina izrade. Provjeriti tri različita uzroka bez uvjetovanja redoslijeda.
+FIL-2026-II-P19.1 FIL-13-001 FIL-12 P Objašnjava kako se vrline karaktera stječu uvježbavanjem i usmjeravaju izbor u konkretnoj situaciji.
+FIL-2026-II-P19.2 FIL-13-001 FIL-12 P Razmatra ulogu poučavanja i iskustva pri razvoju vrlina mišljenja.
+FIL-2026-II-P19.3 FIL-13-001 FIL-12 P Razlikuje Aristotelovo razumijevanje uspjelog života kao djelatnosti u skladu s vrlinom od prolaznog osjećaja.
+FIL-2026-II-P20.1 FIL-09-005 FIL-05 P Povezuje Sartreovo shvaćanje čovjeka kao projekta s odgovornošću za izbor.
+FIL-2026-II-P20.2 FIL-09-005 FIL-05 P Tumači prvenstvo ljudskog postojanja pred unaprijed zadanom biti.
+FIL-2026-II-P20.3 FIL-09-005 FIL-05 P Objašnjava oblikovanje ljudskog određenja djelovanjem nasuprot pretpostavci gotove naravi.

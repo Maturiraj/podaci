@@ -1,0 +1,41 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2014-II-K1-P1;4;4;KEM-13-004;KEM-12;Djelomično. Bira otopinu s izbjeljujućim djelovanjem.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P2;4;4;KEM-10-003;KEM-09;Predlaže postupak uklanjanja vode iz smjese s alkoholom.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P3;4;4;KEM-12-001;KEM-41;Određuje svojstvo ionskih spojeva prema vrsti veze.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P4;4;4;KEM-12-006;KEM-09;Uspoređuje tlak pare otopine i čistoga otapala.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P5;5;5;KEM-19-007;KEM-09;Iz grafova bira ovisnost topljivosti za endotermno otapanje.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P6;5;5;KEM-10-002;KEM-09;Prepoznaje sustav koji raspršuje svjetlost kao koloid.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P7;5;5;KEM-12-006;KEM-09;Uspoređuje osmotske tlakove otopina prema broju čestica.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P8;5;5;KEM-16-007;KEM-15;Određuje ione koji ostaju u otopini nakon taloženja.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P9;6;6;KEM-10-005;KEM-04;Uspoređuje energije ionizacije atoma i iona istoga elementa.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P10;6;6;KEM-14-008;KEM-03;Opisuje prijelaz atoma u pobuđeno stanje.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P11;6;6;KEM-14-005;KEM-02;Objašnjava po čemu različite jedinke pripadaju istom elementu.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P12;6;6;KEM-11-001;KEM-05;Iz elektronegativnosti određuje vrstu i polarnost veze.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P13;6;6;KEM-15-001;KEM-29;Prepoznaje konstitucijski izomer alkana.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P14;7;7;KEM-15-002;KEM-41;Određuje dominantnu međumolekulsku interakciju diamina.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P15;7;7;KEM-15-001;KEM-29;Određuje broj stereoizomera spoja s dva asimetrična atoma.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P16;7;7;KEM-15-001;KEM-29;Djelomično. Prepoznaje zadanu apsolutnu konfiguraciju iz klinastih formula.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P17;7;7;KEM-12-005;KEM-09;Računa gustoću iz mase i volumena.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P18;8;8;KEM-11-007;KEM-09;Računa molalnost otopine.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P19;8;8;KEM-12-005;KEM-09;Djelomično. Iz gustoće i brida ćelije računa broj atoma u jediničnoj ćeliji.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P20;8;8;KEM-19-003;KEM-44;Određuje fazni prijelaz s negativnom promjenom entalpije.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P21;8;8;KEM-16-003;KEM-10;Računa preostalu množinu reaktanta u suvišku.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P22;9;9;KEM-19-002;KEM-43;Predviđa promjenu temperature pri endotermnom otapanju.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P23;9;9;KEM-17-006;KEM-27;Bira reagens za dokazivanje dvostruke veze.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P24;9;9;KEM-19-004;KEM-43;Računa reakcijsku entalpiju neutralizacije iz kalorimetrijskih podataka.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P25;10;10;KEM-17-003;KEM-31;Određuje produkt esterifikacije.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P26;10;10;KEM-17-005;KEM-33;Određuje vrstu reakcije nastanka cikličkoga oblika šećera.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P27;10;10;KEM-17-005;KEM-28;Prepoznaje elektrofilnu supstituciju.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P28;10;10;KEM-16-002;KEM-07;Računa množinu ugljikovodika iz množine nastale vode.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P29;11;11;KEM-17-010;KEM-42;Iz grafova bira utjecaj temperature na nastajanje produkta.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P30;11;11;KEM-18-004;KEM-18;Određuje ravnotežu kojoj povećanje tlaka povećava udio produkta.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P31;11;11;KEM-18-004;KEM-19;Procjenjuje promjenu koncentracija iona vode nakon dodatka kiseline.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P32;12;12;KEM-18-002;KEM-17;Računa tlačnu konstantu ravnoteže.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P33;12;12;KEM-12-010;KEM-19;Određuje stupanj razrjeđenja kiseline iz promjene pH.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P34;12;12;KEM-12-011;KEM-19;Prepoznaje kiselinu čija sol daje lužnatu otopinu.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P35;12;12;KEM-12-009;KEM-13;Određuje Brønsted-Lowryjeve kiseline u ravnoteži.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P36;13;13;KEM-12-009;KEM-14;Prepoznaje amfoterni hidroksid.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P37;13;13;KEM-20-004;KEM-26;Tumači elektrodne reakcije pri elektrolizi vode.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P38;13;13;KEM-16-009;KEM-23;Prepoznaje redoks reakciju.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P39;13;13;KEM-16-009;KEM-22;Određuje produkt redukcije halogena.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno
+KEM-2014-II-K1-P40;14;14;KEM-16-009;KEM-22;Određuje oksidacijski broj ugljika u organskoj molekuli.;97a7319226ed33af1e2d7d348de8455d6f431a19fabdd41c470ce8848cba0420;1;Potvrđeno

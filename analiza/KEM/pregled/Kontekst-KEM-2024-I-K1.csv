@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2024-I-K1-P1;6;6;KEM-10-003;KEM-09;Bira postupak izdvajanja joda iz smjese sa soli.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P2;6;6;KEM-10-005;KEM-04;Poreda atome i ione prema polumjeru.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P3;6;6;KEM-11-001;KEM-05;Iz razlike elektronegativnosti procjenjuje vrstu veze.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P4;6;6;KEM-11-002;KEM-45;Razlikuje ekstenzivno od intenzivnih svojstava.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P5;7;7;KEM-11-006;KEM-08;Računa množinu plina u smjesi iz ukupnog tlaka.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P6;7;7;KEM-11-007;KEM-09;Računa molalnost otopine soli.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P7;7;7;KEM-11-008;KEM-09;Računa volumen vode za razrjeđivanje koncentrirane kiseline.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P8;7;7;KEM-12-009;KEM-13;Prepoznaje Brønsted-Lowryjeve kiseline u jednadžbi.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P9;8;8;KEM-12-011;KEM-19;Predviđa koja otopina soli ima najnižu pH-vrijednost.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P10;8;8;KEM-13-002;KEM-21;Bira kiselinu koja s lužinom daje pufer.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P11;8;8;KEM-13-009;KEM-45;Prepoznaje znak opasnosti za zapaljive tvari.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P12;9;9;KEM-13-010;KEM-45;Imenuje laboratorijsko posuđe sa slike.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P13;9;9;KEM-13-015;KEM-30;Imenuje halogenirani keton prema strukturnoj formuli.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P14;9;9;KEM-14-005;KEM-02;Prepoznaje izobarne vrste.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P15;10;10;KEM-15-004;KEM-04;Iz rasporeda elektrona određuje skupinu elementa.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P16;10;10;KEM-14-012;KEM-03;Računa valnu duljinu iz energije fotona.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P17;10;10;KEM-14-014;KEM-05;Prepoznaje par molekula linearne građe.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P18;10;10;KEM-15-002;KEM-41;Određuje dominantne međumolekulske interakcije spoja iz formule.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P19;11;11;KEM-15-003;KEM-03;Prepoznaje elektronsku konfiguraciju prijelaznog metala.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P20;11;11;KEM-15-005;KEM-41;Prepoznaje spoj čije se molekule povezuju vodikovim vezama.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P21;12;12;KEM-16-001;KEM-07;Iz grafa koncentracija određuje jednadžbu reakcije.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P22;12;12;KEM-16-003;KEM-10;Računa množinu reaktanta u suvišku.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P23;13;13;KEM-16-004;KEM-11;Računa iskorištenje reakcije uz mjerodavni reaktant.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P24;13;13;KEM-16-009;KEM-22;Određuje oksidacijski broj kisika u peroksidu.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P25;13;13;KEM-17-007;KEM-33;Bira reagens za dokazivanje polisaharida.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P26;14;14;KEM-17-008;KEM-42;Iz izraza za brzinu određuje jednadžbu reakcije.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P27;14;14;KEM-17-010;KEM-42;Prepoznaje čimbenik koji ubrzava heterogenu reakciju.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P28;14;14;KEM-18-005;KEM-20;Računa pH čiste vode iz ionskog produkta.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P29;15;15;KEM-18-006;KEM-20;Računa volumen kiseline za neutralizaciju lužine iz pH.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P30;15;15;KEM-18-008;KEM-20;Uspoređuje jakost kiselina prema pKa.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P31;15;15;KEM-19-001;KEM-43;Određuje predznake topline i rada sustava.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P32;16;16;KEM-19-002;KEM-43;Prepoznaje egzotermnu promjenu agregacijskog stanja.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P33;16;16;KEM-19-001;KEM-43;Određuje smjer izmjene energije između sustava i okoline.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P34;16;16;KEM-20-003;KEM-25;Računa napon galvanskog članka iz standardnih potencijala.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno
+KEM-2024-I-K1-P35;16;16;KEM-20-005;KEM-24;Bira metal za zaštitu željeza od korozije.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;1;Potvrđeno

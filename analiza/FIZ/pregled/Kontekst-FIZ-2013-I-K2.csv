@@ -1,0 +1,12 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2013-I-K2-P25;4;4;FIZ-D23-008;FIZ-09;Opseg kružne staze i obodna brzina određuju broj okreta u jedinici vremena.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K2-P26;4;4;FIZ-D23-009;FIZ-10;Iz gravitacijskog ubrzanja i mase Zemlje dobiva se udaljenost od središta pa visina.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K2-P27;5;5;FIZ-D23-015;FIZ-13|FIZ-14;Početna duljina nalazi se inverznom primjenom linearnog toplinskog rastezanja.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;1;Potvrđeno
+FIZ-2013-I-K2-P28;5;5;FIZ-D25-007|FIZ-D25-008;FIZ-21;Kružna frekvencija i vršni napon čitaju se iz jednadžbe, a struja omogućuje račun induktiviteta.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;2;Potvrđeno
+FIZ-2013-I-K2-P29;6;6;FIZ-D26-002;FIZ-25;Položaji i žarišne daljine leća određuju slijed nastanka slike u dvama optičkim elementima.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;2;Potvrđeno
+FIZ-2013-I-K2-P30;7;7;FIZ-D26-011;FIZ-29;Zadani raspadnuti udio određuje broj proteklih vremena poluraspada.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;2;Potvrđeno
+FIZ-2013-I-K2-P31;7;7;FIZ-D23-012|FIZ-D23-013|FIZ-D22-013;FIZ-11|FIZ-06;Nakon potapanja kamen ima suprotne doprinose težine i uzgona prema zadanom modelu.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;2;Potvrđeno
+FIZ-2013-I-K2-P32;8;8;FIZ-D24-015|FIZ-D24-014;FIZ-18|FIZ-19;Napon izvora treba raspodijeliti na tri jednaka otpornika prema serijskoj i paralelnoj vezi prikazanoj na shemi.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;3;Potvrđeno
+FIZ-2013-I-K2-P33;8;8;FIZ-D24-003|FIZ-D24-006|FIZ-D22-006;FIZ-15|FIZ-02;Rad plina između stanja sa slike računa se iz p,V grafa i povezuje s predanom toplinom.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;3;Potvrđeno
+FIZ-2013-I-K2-P34;9;9;FIZ-D26-003;FIZ-24;Gustoća pukotina daje konstantu rešetke. Uvjet maksimuma provjerava može li postojati svijetla pruga petog reda.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;3;Potvrđeno
+FIZ-2013-I-K2-P35;9;9;FIZ-D26-005;FIZ-21|FIZ-23;Djelomično. Intenzitet Sunčeva zračenja na poznatoj udaljenosti daje ukupnu snagu. Račun polumjera dodatno traži Stefan-Boltzmannov zakon.;37b76689b9d3c311604d1af179ae734822103fdae44ce4c994c49f5ea590eba5;3;Potvrđeno

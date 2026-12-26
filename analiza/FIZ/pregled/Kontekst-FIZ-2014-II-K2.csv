@@ -1,0 +1,12 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2014-II-K2-P25;4;4;FIZ-D22-012|FIZ-D22-013;FIZ-06;Sile zadanih iznosa zbrajaju se u smjerovima sa skice i rezultanta se dijeli masom.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;1;Potvrđeno
+FIZ-2014-II-K2-P26;5;5;FIZ-D23-002;FIZ-06|FIZ-07;Impuls potreban za zaustavljanje jednak je promjeni količine gibanja tijela.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;1;Potvrđeno
+FIZ-2014-II-K2-P27;5;5;FIZ-D23-015;FIZ-13|FIZ-14;Dopušteno produljenje željezničke šine određuje spoj između početnog razmaka i temperaturne promjene.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;1;Potvrđeno
+FIZ-2014-II-K2-P28;6;6;FIZ-D25-002;FIZ-20;Umetanje željezne jezgre povezuje relativnu permeabilnost s promjenom indukcije pri istoj struji.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;1;Potvrđeno
+FIZ-2014-II-K2-P29;6;6;FIZ-D26-002;FIZ-25;Omjer sinusâ upadnog kuta i kuta loma u staklu daje indeks loma.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;2;Potvrđeno
+FIZ-2014-II-K2-P30;7;7;FIZ-D26-013;FIZ-26;Svojstvena duljina broda pretvara se u uzdužnu duljinu izmjerenu iz sustava Zemlje.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;2;Potvrđeno
+FIZ-2014-II-K2-P31;7;7;FIZ-D23-004|FIZ-D23-005;FIZ-08;Uspon zadane visine određuje rad trenja, koji se pri povratku po istoj kosini uključuje u novi energijski račun.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;2;Potvrđeno
+FIZ-2014-II-K2-P32;8;8;FIZ-D24-001;FIZ-13|FIZ-14;Jednadžba stanja daje množinu plina koja se pomoću molarne mase pretvara u masu.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;2;Potvrđeno
+FIZ-2014-II-K2-P33;8;8;FIZ-D25-008|FIZ-D25-011;FIZ-21|FIZ-22;Frekvencija izvora očitana s grafa daje uvjet za minimalnu impedanciju serijskog LC spoja.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;2;Potvrđeno
+FIZ-2014-II-K2-P34;9;9;FIZ-D25-009|FIZ-D22-007;FIZ-22|FIZ-02;Iz grafa elongacije očitavaju se amplituda, period i početna faza potrebni za jednadžbu.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;3;Potvrđeno
+FIZ-2014-II-K2-P35;9;9;FIZ-D26-007;FIZ-27;Zadana kinetička energija daje količinu gibanja za de Brogliejevu formulu.;62677da268e529db902bdc95dbbac77264c14d8ba41986a0a1a465b8ce793500;3;Potvrđeno

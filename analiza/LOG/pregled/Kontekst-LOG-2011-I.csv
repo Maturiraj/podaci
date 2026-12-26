@@ -1,0 +1,52 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2011-I-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Nijekanje univerzalnog suda uz zasebno nijekanje oba načina stjecanja.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Procjena istog egzistencijalnog sadržaja s drukčijim poretkom izričaja.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjera nijekanja disjunkcije u okviru egzistencijalnog suda.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P2.1;5;5;LOG-09-004;LOG-06;Dvije usmjerene relacije kao iskaz uzajamnog poštovanja.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P2.2;5;5;LOG-09-004;LOG-06;Refleksivna primjena dvaju predikata u pogodbi.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P2.3;5;5;LOG-09-004;LOG-06;Opseg konjunkcije i disjunkcije uz poštovanje i iznevjeravanje.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P3.1;6;6;LOG-09-004;LOG-06;Provjera izbora kvantifikatora u suda da nitko ne poštuje Cezara.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P3.2;6;6;LOG-09-004;LOG-06;Domet kvantifikatora nad složenim egzistencijalnim primjerom.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P3.3;6;6;LOG-09-004;LOG-06;Opseg nijekanja i položaj argumenata dvomjesnih predikata.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P4.1;7;7;LOG-12-008;LOG-18;Određivanje uloge tvrdnje o onome tko razumije dobro.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P4.2;7;7;LOG-12-008;LOG-18;Određivanje uloge tvrdnje o vrijednosti razumijevanja.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P4.3;7;7;LOG-12-008;LOG-18;Provjera potpunosti dvaju postupaka s istom konkluzijom.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P5.1;8;8;LOG-11-005;LOG-17;Izvod pojedine sastavnice iz tvrdnje o uzajamnom poštovanju.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P5.2;8;8;LOG-11-005;LOG-17;Procjena može li se iz nijekanja ili uvjeta zaključiti o Brutovu samopoštovanju.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P5.3;8;8;LOG-11-005;LOG-17;Primjena općeg suda na dvije osobe s istim traženim obilježjem.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P5.4;8;8;LOG-11-005;LOG-17;Ocjena slijeda uz nužan uvjet za izdvojene vrste.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P6.1;9;9;LOG-12-004;LOG-18;Prijelaz od egzistencijalnog slučaja prema zanijekanom univerzalnom sudu.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P6.2;9;9;LOG-12-004;LOG-18;Provjera je li u premisama svjedok koji djelo nije počinio.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P6.3;9;9;LOG-12-004;LOG-18;Provjera zajedničkog svjedoka za počinjenje i izostanak osude.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P7.1;10;10;LOG-10-010;LOG-09;Razlikovanje opisa vjerojatnosti i definicije u izvornom tekstu.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P7.2;10;10;LOG-10-007;LOG-07;Uloga opažanja koje daje protuprimjer općem sudu.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P7.3;10;10;LOG-11-002;LOG-15;Utvrđivanje istovrijednosti općih sudova preko bikondicionala.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P7.4;10;10;LOG-10-007|LOG-11-002;LOG-07|LOG-15;Primjena načela prijenosa potvrde na istovrijedan zakon.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P8.1;11;11;LOG-10-010;LOG-09;Utvrđivanje postoji li u ulomku formalna definicija analogije.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P8.2;11;11;LOG-10-009;LOG-09;Odvajanje govora o analogiji od primjera analognog zaključivanja.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P9.1;12;12;LOG-09-006|LOG-10-011;LOG-08;Čitanje odnosa A i B iz označenog dijagrama.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P9.2;12;12;LOG-09-006|LOG-10-011;LOG-08;Čitanje odnosa komplementa A prema B iz istoga dijagrama.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P10;13;13;LOG-09-007|LOG-10-011;LOG-08;Prikaz odnosa zaključka prema deduktivnim i induktivnim vrstama te smještaj disjunktivnog silogizma.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;1;Potvrđeno
+LOG-2011-I-P11.1;14;14;LOG-11-002;LOG-15;Provjera odnosa opće tvrdnje o autorskim pričama i egzistencijalne tvrdnje o neautorskoj priči.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P11.2;14;14;LOG-11-002;LOG-15;Razlikovanje općeg i posebnog suda uz obrat uloge dvaju pojmova.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P11.3;14;14;LOG-11-002;LOG-15;Provjera odnosa opće zabrane i egzistencijalne tvrdnje uz pretpostavku postojanja.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P12.1;15;15;LOG-10-003;LOG-12;Odredivost A prema prvom nijekanom iskazu.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P12.2;15;15;LOG-10-003;LOG-12;Odredivost B iz disjunkcije nakon povezivanja s prvim sudom.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P12.3;15;15;LOG-10-003;LOG-12;Odredivost C iz pogodbe nakon utvrđivanja njezina uvjeta.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P12.4;15;15;LOG-10-003;LOG-12;Odredivost D iz strukture prve nijekane disjunkcije.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P13.1;16;16;LOG-11-003;LOG-15;Prepoznavanje pravila kojim se iz konjunkcije izdvaja sastavnica.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P13.2;16;16;LOG-11-003;LOG-15;Odabir pravila kojim se proširuje na disjunkciju.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P13.3;16;16;LOG-11-003;LOG-15;Odabir pravila koje uvodi pogodbu pri zatvaranju poddokaza.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P14.1;17;17;LOG-10-001;LOG-16;Ocjena prve premise o tome mogu li pojmovi biti istiniti ili neistiniti.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P14.2;17;17;LOG-10-001;LOG-16;Ocjena druge premise o ulozi pojmova u mišljenju svojstva.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P14.3;17;17;LOG-11-005;LOG-17;Provjera dopušta li egzistencijalna premisa univerzalni zaključak o svim svojstvima.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P15.1;18;18;LOG-09-006;LOG-08;Smještaj svjedoka A izvan C.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P15.2;18;18;LOG-09-006;LOG-08;Ucrtavanje uključenja B u C nakon uklanjanja vanjskog nijekanja.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P15.3;18;18;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Čitanje odnosa A i B prema položaju svjedoka. Ključ taj odnos pokazuje na popunjenom dijagramu.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P16;19;19;LOG-09-003|LOG-09-004|LOG-11-002;LOG-04|LOG-06|LOG-15;Nijekanje pogodbe o Gödelu uz protuprimjer u posljedičnom univerzalnom sudu, kao zadatak o obliku.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P17.1;20;20;LOG-10-010;LOG-09;Identifikacija cjeline diobe u ulomku o klasifikaciji organizama.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P17.2;20;20;LOG-10-010;LOG-09;Utvrđivanje kriterija znanstvene razdiobe iz teksta.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P18.1;21;21;LOG-10-010;LOG-09;Izdvajanje pojma pažnje iz definicije.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P18.2;21;21;LOG-10-010;LOG-09;Identifikacija najbližeg roda u definiciji pažnje.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Vrednovanje formule s konjunkcijom i disjunkcijom te formule s nijekanom varijablom.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno
+LOG-2011-I-P20;22;23;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Pretvaranje teksta o liječenju i posljedici u jednu iskaznu formulu pomoću zadanih oznaka.;6ac8ff4086b2e4a6b4ce44c3fb8360383a328076dee738d79a08fccaf14d9475;2;Potvrđeno

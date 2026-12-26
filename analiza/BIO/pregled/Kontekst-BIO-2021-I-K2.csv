@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2021-I-K2-P41.1;4;4;BIO-47-003;BIO-27;Uspoređuje veličine prema zadanim brojčanim jedinicama.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P41.2;4;4;BIO-47-003;BIO-27;Iz stvarne i prividne veličine računa ukupno povećanje mikroskopa.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P42.1;5;5;BIO-29-005;BIO-20;Određuje fenotip prema redoslijedu dominacije višestrukih alela.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P42.2;5;5;BIO-29-005;BIO-20;Iz fenotipa potomaka određuje moguće očinstvo prema hijerarhiji alela.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P43.1;6;6;BIO-24-002;BIO-19;Povezuje osjetljivo razdoblje trudnoće s razvojem organa.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P43.2;6;6;BIO-28-002;BIO-18;Povezuje tri zametna listića s odgovarajućim stadijem razvoja.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P44.1;7;7;BIO-43-001;BIO-24;Povezuje ulaz energije u ekosustav s porastom biomase proizvođača.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P44.2;7;7;BIO-43-003;BIO-24;Prepoznaje člana lanca kojim počinje sekundarna proizvodnja.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P45.1;8;8;BIO-11-006;BIO-04;Prepoznaje vrstu nestaničnoga uzročnika ospica.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P45.2;8;8;BIO-48-002;BIO-27;Iz prikaza vremenskog niza određuje razmake između epidemija.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P45.3;8;8;BIO-19-002;BIO-13;Tumači zašto se i nakon uvođenja cijepljenja mogu pojaviti slučajevi ospica.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P46.1;9;9;BIO-12-002;BIO-18;Određuje autosome i spolne kromosome u označenim stadijima gametogeneze.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P46.2;9;9;BIO-27-004;BIO-19;Povezuje prikazani nastanak gameta s pripadnim organom.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P46.3;9;9;BIO-30-003;BIO-21;Određuje kromosomski sastav zigote iz neobične ploidnosti gamete.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P47.1;10;10;BIO-15-002;BIO-05;Reda prikazane biljne skupine prema njihovoj evolucijskoj starosti.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P47.2;10;10;BIO-24-005;BIO-19;Uspoređuje razvijenost gametofita dviju biljnih vrsta.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P47.3;10;10;BIO-12-005;BIO-09;Povezuje građu kore hrasta s otpornošću na niske temperature.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P48.1;11;11;BIO-38-004;BIO-03;Prepoznaje vrstu pasivnog membranskog prijenosa uz transportni protein.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P48.2;11;11;BIO-38-004;BIO-03;U shemi pokazuje smjer i put membranskog prijenosa ugljikova dioksida.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P48.3;11;11;BIO-38-004;BIO-03;Predviđa prijenos otapala nakon promjene koncentracijskog odnosa.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;2;Potvrđeno
+BIO-2021-I-K2-P49.1;12;12;BIO-22-003;BIO-25;Prepoznaje najvišu kategoriju zaštite prikazanih područja.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P49.2;12;12;BIO-22-003;BIO-25;Prepoznaje nacionalni park prema karakterističnim sedrenim barijerama.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P49.3;12;13;BIO-22-003;BIO-25;Na karti prepoznaje zaštićeno područje prema prirodnim obilježjima.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P50.1;13;13;BIO-17-011;BIO-15;Povezuje prve dane na visini s promjenom kisika u krvi.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P50.2;13;13;BIO-17-011;BIO-15;Predviđa promjenu krvnih stanica nakon boravka na velikoj visini.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P50.3;13;13;BIO-17-011;BIO-15;Povezuje eritropoetin s tkivom na koje djeluje.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P51.1;14;14;BIO-47-004;BIO-27;Iz tabličnih rezultata crta linijski dijagram s označenim osima.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P51.2;14;14;BIO-46-004;BIO-26;Izdvaja kontroliranu varijablu u opisanom pokusu.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P51.3;14;15;BIO-48-003;BIO-27;Formulira zaključak na temelju prikazanih pokusnih podataka.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P52.1;16;16;BIO-12-005;BIO-09;Iz prikaza prepoznaje biljku prilagođenu maloj dostupnosti vode.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P52.2;16;16;BIO-22-002;BIO-25;Povezuje duboko oranje s promjenom uvjeta za biljke i tlo.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P52.3;16;16;BIO-43-005;BIO-24;Povezuje uzgoj graha uz kukuruz s kruženjem dušika.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P53.1;17;17;BIO-12-002;BIO-18;Prepoznaje mejotičku fazu prema stanju prikazanih kromosoma.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P53.2;17;17;BIO-24-006;BIO-18;Određuje slijed alela na kromatidi nakon mejotičke rekombinacije.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P53.3;17;17;BIO-24-006;BIO-18;Povezuje udaljenost gena s vjerojatnošću rekombinacije.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P53.4;17;17;BIO-11-004;BIO-04;Povezuje dijelove kromosoma sa zaštitom i stabilnošću nasljednog materijala.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P54.1;18;18;BIO-14-002;BIO-05;Prepoznaje taksonomsku kategoriju iz hijerarhijskog prikaza.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P54.2;18;18;BIO-12-003;BIO-05;Povezuje biološki proces s održavanjem genetske raznolikosti unutar skupine.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P54.3;18;18;BIO-14-004;BIO-05;Razvrstava organizme tundre u carstva.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno
+BIO-2021-I-K2-P54.4;18;19;BIO-24-001;BIO-19;Povezuje nespolno razmnožavanje pionirskih vrsta s raspoloživom energijom.;f7824935eee5ef9ef71dfdea34b82c74e54209aeb460d0d3625bac57fe464a1c;3;Potvrđeno

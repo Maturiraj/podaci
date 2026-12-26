@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2022-I-K1-P1;4;4;BIO-11-003;BIO-04;Razlikuje eukariotsku stanicu od arheja i bakterija.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P2;4;4;BIO-20-003;BIO-14;Povezuje zajednički tip receptora gujavice i sipe s vrstom podražaja.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P3;4;4;BIO-11-002;BIO-02;Iz tablice razvrstava biomolekule prema njihovu sastavu.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P4;5;5;BIO-27-001;BIO-17;Djelomično. Određuje komplementarni slijed uz orijentaciju lanaca DNA.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P5;5;5;BIO-18-005;BIO-13;Povezuje autoimuni napad na štitnjaču s promijenjenim djelovanjem hormona.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P6;6;6;BIO-16-005;BIO-10;Povezuje razlike u građi dječjih kostiju s nedostatkom hranjive tvari.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P7;6;6;BIO-38-004;BIO-03;Povezuje vanjsku otopinu s aktivnošću stezljivih mjehurića papučice.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P8;7;7;BIO-16-002;BIO-09;Povezuje vodni okoliš s otvorenošću puči i transpiracijom.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P9;7;7;BIO-18-001;BIO-13;Povezuje probiotičku hranu s mjestom djelovanja u ljudskom tijelu.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P10;7;7;BIO-18-005;BIO-13;Povezuje prebolijevanje s oblikom stečene imunosti.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P11;7;7;BIO-20-003;BIO-14;Povezuje čunjiće s njihovom ulogom u vidu.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P12;8;8;BIO-20-004;BIO-14;Iz grafa povezuje promjenu membranskoga potencijala s procesom prijenosa iona.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P13;8;8;BIO-12-005;BIO-16;Povezuje obilježja skuše s uvjetima njezina staništa.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P14;8;8;BIO-12-005;BIO-09;Povezuje smještaj i otvorenost puči kaktusa sa štednjom vode.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P15;9;9;BIO-21-006;BIO-25;Povezuje raznolikost izvornih pasmina s vrijednošću bioraznolikosti.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P16;9;9;BIO-34-002;BIO-23;Iz karte povezuje biljne zajednice s područjem Hrvatske i okolišnim uvjetima.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P17;10;10;BIO-24-001;BIO-19;Prepoznaje prikazani biljni način razmnožavanja.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P18;10;10;BIO-21-002;BIO-14;Prepoznaje taksiju izazvanu svjetlosnim podražajem.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P19;10;10;BIO-24-001;BIO-19;Razlikuje spolno i nespolno razmnožavanje životinja.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P20;11;11;BIO-25-006;BIO-19;Povezuje oralnu kontracepciju s regulacijom reproduktivnog ciklusa.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P21;11;11;BIO-27-002;BIO-17;Razlikuje ulogu prikazane strukture u sintezi proteina.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P22;12;12;BIO-26-006;BIO-18;Iz mikroskopskih rezultata tumači zastupljenost faza staničnoga ciklusa.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P23;12;12;BIO-12-002;BIO-18;Iz diploidnoga broja kromosoma određuje broj molekula DNA nakon mejoze I.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P24;12;12;BIO-12-003;BIO-05;Povezuje svojstva mitohondrijske DNA s utvrđivanjem srodnosti.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P25;13;13;BIO-29-001;BIO-21;Povezuje kontrolirano križanje s održavanjem obilježja pasmine.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P26;13;13;BIO-29-005;BIO-20;Povezuje vrijeme cvatnje graška s odnosom višestrukih alela.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P27;14;14;BIO-30-004;BIO-21;Iz prikaza križanja i kromosomskog sastava objašnjava razlike među biljnim hibridima.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P28;14;14;BIO-30-003;BIO-21;Povezuje Turnerov sindrom s promjenom broja kromosoma.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P29;15;15;BIO-32-005;BIO-22;Razlikuje uzajamnu evolucijsku prilagodbu od drugih odnosa.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P30;15;15;BIO-32-004;BIO-22;Uspoređuje evolucijske promjene u dvjema populacijama.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P31;15;15;BIO-32-006;BIO-22;Povezuje masovno izumiranje s promjenama bioraznolikosti u narednom razdoblju.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P32;16;16;BIO-43-003;BIO-24;Iz prikaza prehrane dviju sova razlikuje trofičke odnose.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P33;16;16;BIO-34-002;BIO-23;Povezuje sezonsko zagrijavanje jezera s gustoćom vode i topljivošću kisika.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P34;17;17;BIO-21-006;BIO-25;Povezuje bioraznolikost sa stabilnošću i očuvanjem sustava.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P35;17;17;BIO-41-006;BIO-06;Iz sheme tumači povratnu regulaciju enzima pri sintezi aminokiseline.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P36;18;18;BIO-40-008;BIO-15;Povezuje porast inzulina s promjenom korištenja hranjivih tvari.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P37;18;18;BIO-40-006;BIO-07;Smješta glikolizu u odgovarajući dio stanice.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P38;18;18;BIO-40-006;BIO-07;Povezuje nastanak mliječne kiseline s odgovarajućim procesom.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P39;18;18;BIO-45-004;BIO-26;Povezuje znanstvenike s istraživanjem kemijske evolucije.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno
+BIO-2022-I-K1-P40;19;19;BIO-22-002;BIO-25;Povezuje promjenu u prirodi s globalnim zatopljenjem.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;1;Potvrđeno

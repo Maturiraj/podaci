@@ -1,0 +1,45 @@
+A 2 0 181 12 Samostalnost govornika razlikovati od usputnih prednosti zanimanja.
+A 2 37 215 14 Zaključak proizlazi iz uvjeta bez kojega svi ostali prioriteti gube smisao.
+A 2 76 256 12 Usporediti spominjanje prijatelja i završnu izjavu o pripadanju.
+A 2 104 285 12 Razlučiti zahvalnost roditeljima od vlastitog profesionalnog prioriteta.
+A 2 142 322 14 Iz savjeta o odabiru poznanstava zaključiti što govornik cijeni.
+A 4 0 32 14 Razlikovati početni motiv od usputnih koristi hodanja.
+A 4 61 91 14 Slijed promjena plana treba pratiti do posljednjeg poziva.
+A 4 118 154 13 Odvojiti prigovor od pozitivnih komentara o uređaju.
+A 4 187 221 12 Odvojiti glavnu temu rasprave od sporednih skupina birača.
+A 4 251 280 14 Pojedinačni pozitivan dojam ne određuje konačan stav prema odmoru.
+A 4 307 340 13 Razlikovati prvotni razlog prihvaćanja posla i naknadne pogodnosti.
+A 4 370 400 14 Iz ponašanja na sastanku izvesti koju osobinu sugovornica vrednuje.
+A 4 429 455 13 Razdvojiti nedostatak koji isključuje stan od ostalih primjedbi.
+A 6 0 192 13 Razlučiti početnu definiciju teme od primjera preuzetih iz drugog zadatka.
+A 6 44 236 13 Razlikovati logičan slijed i pojedinačnu pogrešku u izboru riječi.
+A 6 73 265 13 Razlikovati pohvalu izvornosti od pohvale drugih svojstava.
+A 6 98 290 13 Usporediti dosljednost citiranja u različitim dijelovima rada.
+A 6 124 316 13 Tehnička kvaliteta fotografije i tematska prikladnost zasebni su kriteriji.
+A 6 149 341 14 Zaključiti kako konkretni primjeri djelovanja mogu utjecati na publiku.
+A 8 0 167 13 Odvojiti ranije zanimanje za sport od trenutka izbora igre.
+A 8 25 193 13 ?Razlikovati povijesnu predodžbu o igri i ciljanu skupinu. Namjera izumitelja nije nedvosmislena u radnom prijepisu.
+A 8 58 225 13 Razlikovati glavni razlog širenja igre od jednostavnosti učenja.
+A 8 85 252 13 Pratiti posljedice natjecateljskih obveza za privatni život.
+A 8 117 285 13 Odvojiti ranije poduzete mjere od novih prijedloga.
+A 8 144 312 13 Odvojiti neposredan plan od dugoročnih želja.
+B 2 0 76 5 Utvrditi što se traži od primatelja poruke o putovanju.
+B 2 13 90 5 Odvojiti trenutačnu zauzetost od namjere dolaska.
+B 2 26 104 5 Razlučiti razlog službenog poziva od prethodnih pokušaja kontakta.
+B 2 42 120 5 Prepoznati namjeru upozorenja o roku.
+B 2 57 135 5 Utvrditi smisao završnog poticaja nakon obavijesti o neuspjehu.
+B 4 0 43 7 ?Provjeriti slovkanje izravno u zvuku jer automatski prijepis može ispraviti vlastito ime.
+B 4 82 114 8 Razlikovati osjećaje učenika i reakciju nastavnice.
+B 4 143 176 6 Odvojiti svrhu odlaska na more od usputnih aktivnosti.
+B 4 205 244 7 ?Provjeriti nazivnik i brojke u govoru jer se uspoređuje nekoliko postotaka.
+B 4 278 314 7 Razlikovati opis više biljaka i izričaj osobne sklonosti.
+B 6 0 133 7 Razlučiti okolnost koja je omogućila otvaranje restorana od prethodnog zanimanja.
+B 6 22 155 7 Razlikovati većinu gostiju od ostalih posjetitelja.
+B 6 42 175 7 Razlikovati najveći izazov od ostalih zahtjeva posla.
+B 6 76 209 7 Izdvojiti trajnu teškoću u svakodnevnom upravljanju.
+B 6 104 236 8 Odvojiti prijedloge obitelji i konačan stav vlasnice.
+B 8 0 124 7 ?Uvjeriti se da je riječ o prvoj lekciji aplikacije, a ne savjetima prije početka učenja.
+B 8 21 145 6 Razlikovati popis mogućnosti i opću preporuku početnicima.
+B 8 49 173 7 Odvojiti spomenuta trajanja i preporučenu dnevnu vježbu.
+B 8 73 197 7 Usporediti ponuđene aktivnosti prema istaknutoj prednosti aplikacije.
+B 8 98 222 8 ?Provjeriti razlikuje li snimka pamćenje i ponavljanje riječi od izrade popisa.

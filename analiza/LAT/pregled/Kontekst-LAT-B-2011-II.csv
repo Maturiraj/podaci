@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2011-II-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje tradicionalni izgovor na složen suglasnički niz.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-2;4;4;LAT-B-33-005;LATB-02;Preoblikuje genitiv množine imenice pete deklinacije u jedninu.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-3;4;4;LAT-B-33-003;LATB-04;Pretvara rimski broj u arapski.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-4;4;4;LAT-B-33-003;LATB-08;Prepoznaje vrstu participa na primjeru.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-5;5;5;LAT-B-33-007;LATB-12;Imenuje konstrukciju u dijelu rečenice.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;1;Potvrđeno
+LAT-B-2011-II-7;6;6;LAT-B-33-003;LATB-02;Određuje padež i broj imeničke sintagme.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;1;Potvrđeno
+LAT-B-2011-II-8;6;6;LAT-B-33-003;LATB-03;Određuje stupanj pridjeva.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;1;Potvrđeno
+LAT-B-2011-II-9;6;6;LAT-B-33-005;LATB-05;Mijenja broj imperativa.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;1;Potvrđeno
+LAT-B-2011-II-10;7;7;LAT-B-33-006;LATB-03;Upisuje pridjev u obliku koji se slaže s imenicom.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;2;Potvrđeno
+LAT-B-2011-II-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik imenice.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;3;Potvrđeno
+LAT-B-2011-II-12;8;8;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje zamjenice.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;3;Potvrđeno
+LAT-B-2011-II-13;8;8;LAT-B-33-008;LATB-01;Navodi antonim pridjeva.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;3;Potvrđeno
+LAT-B-2011-II-14;8;8;LAT-B-33-008;LATB-01;Navodi latinski sinonim za more.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;3;Potvrđeno
+LAT-B-2011-II-15;9;9;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskom riječi.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;4;Potvrđeno
+LAT-B-2011-II-16;10;10;LAT-B-35-002;LATB-15;Imenuje popis članova senata.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-17;10;10;LAT-B-35-008;LATB-14;Prepoznaje izreku prema njezinoj poruci.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-18;10;10;LAT-B-35-003;LATB-15;Djelomično. Katalog ne navodi izričito novac, a zadatak traži naziv rimske zlatne kovanice.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-19;10;10;LAT-B-35-002;LATB-16;Utvrđuje tko je cara pozdravljao poznatim pozdravom.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-20;11;11;LAT-B-35-004;LATB-15;Povezuje rimsku građevinu s namjenom.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-21;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz teksta dob vojskovođe.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;5;Potvrđeno
+LAT-B-2011-II-22;12;14;LAT-B-34-004;LATB-13;Utvrđuje iz dijela rečenice što je vojskovođa učinio.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-23;12;14;LAT-B-34-002;LATB-03;Određuje s kojom se imenicom slaže pridjev.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-24;12;15;LAT-B-34-002;LATB-04;Određuje na što se odnose brojevne i zamjeničke riječi.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-25;12;15;LAT-B-34-004;LATB-13;Odgovara na latinskom pitanje o bratu vojskovođe.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;6;Potvrđeno
+LAT-B-2011-II-26;12;15;LAT-B-34-005;LATB-06;Prevodi perfektni glagolski oblik.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-27;12;16;LAT-B-34-005;LATB-13;Odabire prijevod dijela rečenice.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-28;12;16;LAT-B-34-004;LATB-13;Tumači smisao dijela rečenice o protivnicima.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-29;12;16;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-30;12;16;LAT-B-34-004;LATB-13;Izdvaja iz teksta što razdvaja dvije zemlje.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;7;Potvrđeno
+LAT-B-2011-II-31;12;17;LAT-B-34-004;LATB-13;Utvrđuje iz rečenice tko je ranije prešao planine.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-32;12;17;LAT-B-34-002;LATB-04;Određuje na koju se riječ odnosi zamjenica.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-33;12;18;LAT-B-34-004;LATB-13;Utvrđuje iz teksta što su planinci pokušali.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-34;12;18;LAT-B-34-002;LATB-03;Određuje s kojom se riječi slaže pridjev.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-35;12;18;LAT-B-34-004;LATB-13;Određuje vršitelja radnje u tekstu.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;8;Potvrđeno
+LAT-B-2011-II-36;12;19;LAT-B-33-005;LATB-06;Mijenja način perfektnoga glagolskog oblika.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;9;Potvrđeno
+LAT-B-2011-II-37;12;19;LAT-B-33-005;LATB-03;Tvori superlativ od nepravilnoga komparativa.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;9;Potvrđeno
+LAT-B-2011-II-38;12;19;LAT-B-34-001;LATB-09;Određuje službu imenice u akuzativu.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;9;Potvrđeno
+LAT-B-2011-II-39;12;19;LAT-B-33-005;LATB-10;Mijenja broj prijedložne sintagme.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;9;Potvrđeno
+LAT-B-2011-II-40;12;19;LAT-B-33-005;LATB-07;Preoblikuje aktivni glagolski oblik u pasivni.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;9;Potvrđeno
+LAT-B-2011-II-41;12;20;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik i značenje glagola.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;10;Potvrđeno
+LAT-B-2011-II-42;12;20;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskom imenicom.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;10;Potvrđeno
+LAT-B-2011-II-43;12;20;LAT-B-33-008;LATB-01;Navodi složenicu glagola sa zadanim značenjem.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;10;Potvrđeno
+LAT-B-2011-II-44;20;20;LAT-B-35-008;LATB-14;Dopunjava poznatu latinsku izreku.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;10;Potvrđeno
+LAT-B-2011-II-45;20;20;LAT-B-35-001;LATB-16;Imenuje mitsku kraljicu Kartage.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;10;Potvrđeno
+LAT-B-2011-II-46;21;21;LAT-B-35-008;LATB-14;Navodi kraticu latinske titule.;b5a3a4ddb3dcfa7b6a0686811ead276657069ccdba547b0356cc9179191563e8;11;Potvrđeno
+LAT-B-2011-II-47;21;21;LAT-B-35-005;LATB-15;Smješta antički grad na kontinent.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-48;21;21;LAT-B-35-001;LATB-15;Navodi broj ratova Rima s Kartagom.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-49;21;21;LAT-B-35-001;LATB-16;Utvrđuje ishodište mitskoga junaka.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno
+LAT-B-2011-II-50;21;21;LAT-B-35-001;LATB-16;Prepoznaje mitskoga junaka po atributu.;2c4e9c740b7b5275c67cee0a90bdd0e0be02b31b1c403df21e6ca96751d51182;1;Potvrđeno

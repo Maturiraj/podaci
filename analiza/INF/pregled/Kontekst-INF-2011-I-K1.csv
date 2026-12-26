@@ -1,0 +1,33 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2011-I-K1-P1;4;4;INF-09-002;INF-03;Povezuje nastavak datoteke s vrstom videozapisa.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P2;4;4;INF-09-010;INF-20;Djelomično. Razlikuje valjan prikaz adrese prema zadanom mrežnom standardu.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P3;4;4;INF-09-010;INF-20;Prepoznaje namjenu programa za udaljeni rad na računalu.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P4;5;5;INF-09-009;INF-18;Određuje postupak sortiranja tablice po dvama kriterijima različitoga smjera.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P5;6;6;INF-09-009;INF-18;Prati kako se formule i reference mijenjaju pri kopiranju između dviju ćelija.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P6;6;6;INF-09-009;INF-18;Tumači prikazanu tablicu i određuje rezultat upisane formule.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P7;7;7;INF-09-010;INF-20;Djelomično. Razlikuje brzinu slanja od brzine preuzimanja u ponudi internetske veze.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P8;8;8;INF-09-009;INF-18;Uspoređuje tablične vrijednosti i grafikone te prepoznaje graf koji ih prikazuje.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P9;9;9;INF-09-007;INF-09;Djelomično. Prepoznaje strojni jezik prema binarnom zapisu instrukcija koje procesor izvršava.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P10;9;9;INF-09-001;INF-01;Razvrstava računalne uređaje prema ulaznoj, izlaznoj ili drugoj ulozi.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P11;9;9;INF-09-004;INF-05;Povezuje bistabil s jednim bitom digitalne pohrane.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P12;9;9;INF-09-004;INF-05;Tumači sadržaj registra zadane širine prema navedenom načinu prikaza.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P13;9;9;INF-09-004;INF-04;Pretvara oktalni broj u heksadekadski zapis.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P14;10;10;INF-09-004;INF-04;Pretvara binarni broj u oktalni zapis prema skupinama bitova.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P15;10;10;INF-09-004;INF-04;Određuje sljedeću heksadekadsku vrijednost s prijenosom između mjesta.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P16;10;10;INF-09-004;INF-05;Primjenjuje tablicu kodiranja znakova pri pretvorbi između teksta i brojčanog prikaza. Za pretvorbu se koristi ASCII tablica iz pomoćne knjižice.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P17;10;10;INF-09-005;INF-06;Pojednostavnjuje zadanu logičku formulu uz očuvanje istoga izlaza.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P18;11;11;INF-09-005;INF-06;Iz vrsta i veza logičkih vrata izvodi pripadajući izraz.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P19;11;11;INF-09-005;INF-06;Prepoznaje pojednostavnjeni logički izraz koji opisuje sklop.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P20;12;12;INF-09-007;INF-09;Razlikuje zaokruživanje od odsijecanja razlomljenoga dijela pri vrednovanju izraza.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P21;12;12;INF-09-007;INF-09;Prepoznaje naredbu u pseudokodu za zadani matematički izraz.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P22;12;12;INF-09-007;INF-09;Prati vrijednost varijable kroz zadani slijed izraza i pridruživanja.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P23;13;13;INF-09-007;INF-09;Računa rezultat zadanih naredbi uz redoslijed izračuna u pseudokodu.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P24;13;13;INF-09-008;INF-10;Određuje koji će se ispis odabrati nakon izvršenja zadanih uvjeta.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P25;14;14;INF-09-005;INF-06;Vrednuje složeni logički izraz iz usporedbi i negacija za početne vrijednosti.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P26;14;14;INF-09-008;INF-13;Prati uvjetna ažuriranja ispisa pri prolasku kroz znamenke u petlji.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P27;15;15;INF-09-008;INF-10;Prati uvjetne zamjene vrijednosti prema usporedbi znamenaka.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P28;15;15;INF-09-004;INF-05;Iz broja bistabila u registru izvodi broj različitih kodnih vrijednosti.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P29;15;15;INF-09-004;INF-05;Iz veličine tekstualne datoteke i broja kodiranih znakova na stranici izvodi broj stranica.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P30;16;16;INF-09-005;INF-06;Pojednostavnjuje logički izraz tako da zadrži iste istinitosne vrijednosti.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P31;16;16;INF-09-004;INF-04;Pretvara heksadekadski broj u oktalni i prebrojava tražene znamenke.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno
+INF-2011-I-K1-P32;17;17;INF-09-005;INF-06;Popunjava tablicu istinitosti na temelju logičkih vrata i veza prikazanoga sklopa.;0d78b6c7d20dc33913eb773a4f23b04867b71e7f349366510cf19316b19ad317;1;Potvrđeno

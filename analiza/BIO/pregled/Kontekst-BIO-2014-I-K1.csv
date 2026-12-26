@@ -1,0 +1,45 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2014-I-K1-P1;4;4;BIO-14-004;BIO-05;Iz staničnih obilježja prepoznaje carstvo organizma.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P2;4;4;BIO-10-001;BIO-02;Djelomično. Povezuje toplinska svojstva vode s blažim sezonskim promjenama na obali.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P3;4;4;BIO-27-002;BIO-17;Povezuje strukturu prikazane RNA s prijenosom aminokiseline.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P4;5;5;BIO-27-007;BIO-04;Uspoređuje mjesto događaja sinteze proteina u dvama tipovima stanica.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P5;5;5;BIO-27-002;BIO-17;Primjenjuje sparivanje baza u translaciji.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P6;5;5;BIO-31-003;BIO-22;Prepoznaje organel s ribosomima bakterijskoga tipa.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P7;5;5;BIO-11-001;BIO-02;Prepoznaje obilježje građe i funkcije kloroplasta.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P8;5;5;BIO-40-006;BIO-07;Povezuje mitohondrij s odgovarajućim stadijem staničnoga disanja.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P9;6;6;BIO-40-006;BIO-07;Tumači rezultat reakcije razgradnje u stanici.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P10;6;6;BIO-11-006;BIO-04;Povezuje prirodnu infekciju s vrstom imunološke stanice domaćina.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P11;6;6;BIO-24-003;BIO-19;Povezuje strukturu bakterijske stanice s preživljavanjem nepovoljnih uvjeta.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P12;6;6;BIO-34-002;BIO-23;Povezuje klijanje sjemenki orhideje sa simbiozom gljive.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P13;6;6;BIO-24-001;BIO-19;Povezuje konjugaciju papučice s razmjenom nasljednoga materijala.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P14;7;7;BIO-38-004;BIO-03;Iz prikaza prepoznaje osmotsku posljedicu izlaganja koncentriranoj otopini.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P15;7;7;BIO-32-003;BIO-22;Povezuje obilježje žiroglavaca s evolucijskim srodstvom svitkovaca.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P16;7;7;BIO-13-003;BIO-01;Razvrstava krv prema vrsti tkiva.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P17;8;8;BIO-18-005;BIO-13;Prepoznaje postupak kojim osoba pasivno stječe imunost.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P18;8;8;BIO-12-004;BIO-11;Iz sheme prepoznaje promjene tijekom udisaja ili izdisaja.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P19;9;9;BIO-17-011;BIO-12;Prepoznaje označeni dio mokraćnog sustava.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P20;9;9;BIO-12-004;BIO-16;Prepoznaje plosnatu kost prema obliku.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P21;9;9;BIO-12-006;BIO-16;Djelomično. Razlikuje čimbenike koji utječu na snagu mišićne kontrakcije.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P22;10;10;BIO-23-007;BIO-19;Povezuje hormon s proizvodnjom testosterona.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P23;10;10;BIO-20-009;BIO-14;Povezuje promjenu koncentracije hormona s povratnim djelovanjem na hipofizu.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P24;10;10;BIO-20-004;BIO-14;Povezuje acetilkolin s prijenosom signala u prikazanoj sinapsi.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P25;11;11;BIO-20-003;BIO-14;Povezuje dio uha s funkcijom na prikazanoj slici.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P26;11;11;BIO-29-005;BIO-20;Iz krvnih grupa djece zaključuje o roditeljskim genotipovima.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P27;11;11;BIO-29-005;BIO-20;Primjenjuje Mendelovo nasljeđivanje na prikazano križanje graška.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P28;12;12;BIO-28-005;BIO-18;Povezuje kloniranje životinje s vrstom stanice primateljice jezgre.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;1;Potvrđeno
+BIO-2014-I-K1-P29;12;12;BIO-45-004;BIO-26;Povezuje pokus kemijske evolucije s njegovim izvođačima.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P30;12;12;BIO-32-005;BIO-22;Prepoznaje tvrdnju u skladu s Darwinovim mehanizmom selekcije.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P31;12;12;BIO-32-003;BIO-22;Povezuje suvremeni znanstveni postupak s dokazivanjem srodstva.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P32;13;13;BIO-12-005;BIO-16;Povezuje obilježje prikazane lisice s izvornim staništem.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P33;13;13;BIO-34-002;BIO-23;Razlikuje biotički od abiotičkoga čimbenika u okolišu.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P34;14;14;BIO-43-003;BIO-24;Iz hranidbenog lanca određuje člana u kojemu se najviše nakuplja onečišćivalo.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P35;14;14;BIO-47-002;BIO-26;Povezuje terenski postupak s mjerenjem biomase tratinčice.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P36;14;14;BIO-43-005;BIO-24;Povezuje navedeni proces s ciklusom dušika.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P37;15;15;BIO-12-002;BIO-18;Povezuje faze diobe s brojem kromosoma i molekula DNA.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P38;15;15;BIO-41-002;BIO-21;Povezuje uporabu bakterija s njihovom ulogom u primijenjenom procesu.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P39;16;16;BIO-15-001;BIO-05;Povezuje opis steljke s protističkom skupinom.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P40;16;16;BIO-24-001;BIO-19;Povezati pojmove o rasporedu spolova s opisima, pri čemu je treći par određen isključivanjem.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P41;17;17;BIO-20-003;BIO-14;Povezuje ustroj živčanog sustava s vrstom beskralježnjaka.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P42;17;17;BIO-18-005;BIO-13;Djelomično. Razlikuje aglutinaciju, hemolizu i sedimentaciju prema promjeni eritrocita.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P43;18;18;BIO-12-001;BIO-17;Povezuje nositelje gena s njihovim opisima.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;2;Potvrđeno
+BIO-2014-I-K1-P44;19;19;BIO-43-003;BIO-24;Iz prikaza povezuje članove mreže s trofičkim ulogama.;759f690479724a8fb994f21ec537d1b5dbdd0dea671cc04476f1d10e5eede163;3;Potvrđeno

@@ -1,0 +1,44 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2015-I-1;4;4;MAT-B-09-001|MAT-B-09-006;MAT-B P01;Provjerava se pripadnost zadanoga broja ponuđenim intervalima.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-2;4;4;MAT-B-09-001;MAT-B P01;Uspoređuju se ponuđene tvrdnje o brojevnim vrijednostima.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-3;5;5;MAT-B-09-001|MAT-B-09-005;MAT-B P01|MAT-B P04;Zadane se racionalne vrijednosti uvrštavaju u izraz i računa se kvocijent.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-4;5;5;MAT-B-09-001|MAT-B-09-007;MAT-B P01|MAT-B P02;Uspoređuju se trajanja ispita nakon svođenja sati i minuta na istu mjeru.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-5;5;5;MAT-B-10-010;MAT-B P11;Djelomično. Udaljenost se određuje iz koordinatnih razlika kao duljina spojnice.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-6;6;6;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Nultočka se određuje iz uvjeta da je vrijednost linearne funkcije nula.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-7;6;6;MAT-B-09-008;MAT-B P05;Provjerava se ekvivalentnost linearne nejednadžbe uz promjenu predznaka pri dijeljenju.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-8;6;6;MAT-B-09-007;MAT-B P02;Poznati dio i omjer sastojaka daju ukupnu količinu smjese.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-9;6;6;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Zadani se nagib uspoređuje s koeficijentima ponuđenih pravaca.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-10;6;6;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Eksponencijalna se jednadžba rješava zajedničkom bazom, bez modeliranja.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-11;7;7;MAT-B-10-003;MAT-B P09;Zadana količina uvrštava se u kvadratni model dobiti.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-12;7;7;MAT-B-10-014;MAT-B P14;Djelomično. Na skici se prepoznaje visina piramide potrebna za primjenu formule volumena.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-13;8;8;MAT-B-09-007|MAT-B-10-001;MAT-B P02|MAT-B P08;Sustav se tumači sjecištem dvaju pravaca na potvrđenoj grafičkoj varijanti.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-14;9;9;MAT-B-09-007|MAT-B-09-005;MAT-B P02|MAT-B P04;Zadane jednadžbe povezuju se algebarskim identitetom kako bi se dobila razlika nepoznanica.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-15;9;9;MAT-B-09-007;MAT-B P02;Dva postotna smanjenja dimenzija primjenjuju se na površinu pravokutnika.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-16;10;10;MAT-B-10-015;MAT-B P16;S centilnih grafova očitavaju se veličine za usporedbu rasta.;f7688b30e3afdc2deb6fae99b79c08e8f86172bc05a581b4be77d6188cee01fd;1;Potvrđeno
+MAT-B-2015-I-17;11;11;MAT-B-09-001;MAT-B P01;Računa se umnožak dvaju decimalnih brojeva.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-18;11;11;MAT-B-09-001|MAT-B-09-003;MAT-B P01|MAT-B P03;Vrijednost korijena računa se i zaokružuje na zadani broj decimala.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-19;11;11;MAT-B-09-001;MAT-B P01;Ponuđene se vrijednosti razvrstavaju s obzirom na cjelobrojnost.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-20;11;11;MAT-B-09-007;MAT-B P02;Jedinična cijena iz poznate količine određuje cijenu druge količine.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-21;12;12;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Broj učenika po skupinama određuje se primjenom postotaka i razlomaka na odgovarajuće osnovice.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-22;12;12;MAT-B-09-005;MAT-B P04;Primjenjuju se kvadrat binoma i svođenje na zajednički nazivnik.;;;Skupina
+MAT-B-2015-I-22.1;12;12;MAT-B-09-005;MAT-B P04;Kvadrat binoma razvija se i reduciraju se slični članovi.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-22.2;12;12;MAT-B-09-005;MAT-B P04;Zbroj se svodi na jedan razlomak s istim izvornim uvjetom definiranosti.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-23;12;12;MAT-B-09-007;MAT-B P02;Zajednički podatci o obitelji upotrebljavaju se u dvama računima dobi.;;;Skupina
+MAT-B-2015-I-23.1;12;12;MAT-B-09-007;MAT-B P02;Odnosi dobi iz zajedničkoga opisa daju dob majke pri rođenju sina.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-23.2;12;12;MAT-B-09-007;MAT-B P02;Iz zadanih vremenskih razmaka i odnosa dobi računa se sadašnja dob kćeri.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-24;13;13;MAT-B-10-008|MAT-B-09-007;MAT-B P13|MAT-B P02;Opsezi kotača određuju razliku opsega i omjer broja okretaja.;;;Skupina
+MAT-B-2015-I-24.1;13;13;MAT-B-10-008;MAT-B P13;Iz mjera kotača dobiva se razlika njihovih opsega.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-24.2;13;13;MAT-B-10-008|MAT-B-09-007;MAT-B P13|MAT-B P02;Jednaki prijeđeni put povezuje opsege i brojeve okretaja obaju kotača.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-25;13;13;MAT-B-10-004|MAT-B-10-003;MAT-B P08|MAT-B P09|MAT-B P10;Sjecište s ordinatom i maksimum iščitavaju se iz pravila parabole.;;;Skupina
+MAT-B-2015-I-25.1;13;13;MAT-B-10-004|MAT-B-10-003;MAT-B P08|MAT-B P09|MAT-B P10;Presjek s ordinatnom osi određuje se iz vrijednosti parabole u nuli.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-25.2;13;13;MAT-B-10-003;MAT-B P09;Maksimum kvadratne funkcije čita se kao ordinata tjemena.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-26;14;14;MAT-B-10-012;MAT-B P12;Sa skice četverokuta zasebno se određuju površina i opseg.;;;Skupina
+MAT-B-2015-I-26.1;14;14;;;Površina pravokutnog trapeza određuje se iz nacrtanih duljina. Samostalan račun površine tog ravninskog lika nije obuhvaćen ishodima kataloga.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Povijesna iznimka
+MAT-B-2015-I-26.2;14;14;MAT-B-10-012;MAT-B P12;Djelomično. Nedostajuća stranica četverokuta nalazi se Pitagorinim poučkom na pravokutnom trokutu prije računanja opsega.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-27;15;15;MAT-B-09-007|MAT-B-09-005|MAT-B-10-003;MAT-B P02|MAT-B P04|MAT-B P09;Rješava se linearna jednadžba, preuređuje formula i crta parabola.;;;Skupina
+MAT-B-2015-I-27.1;15;15;MAT-B-09-007;MAT-B P02;Linearni se članovi grupiraju nakon otvaranja zagrada.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-27.2;15;15;MAT-B-09-005;MAT-B P04;Zadana se formula preuređuje radi izdvajanja tražene veličine.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-27.3;15;15;MAT-B-10-003;MAT-B P09;Iz tjemena, smjera otvaranja i karakterističnih točaka crta se parabola. Ključ je grafički.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-28;16;16;MAT-B-09-007|MAT-B-10-014;MAT-B P02|MAT-B P14;Model punjenja bazena primjenjuje se na dotok vode i potrebnu masu klora.;;;Skupina
+MAT-B-2015-I-28.1;16;16;MAT-B-09-007|MAT-B-10-014;MAT-B P02|MAT-B P14;Iz mjera bazena računa se obujam, preračunava u litre i povezuje s protokom da bi se našlo vrijeme punjenja.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno
+MAT-B-2015-I-28.2;16;16;MAT-B-09-007;MAT-B P02;Volumenu punoga bazena pridružuje se masa klora prema koncentraciji i pretvorbi jedinica.;923d78950c81d92849d04007b8dcd12c152a18fbe90c161558e12b7d3de387de;1;Potvrđeno

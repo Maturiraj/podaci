@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2023-II-K2-P25;4;4;FIZ-D23-008;FIZ-09;Broj punih krugova u zadanom vremenu daje frekvenciju za račun obodne brzine muhe.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;1;Potvrđeno
+FIZ-2023-II-K2-P26;5;5;FIZ-D26-007;FIZ-27;Omjer valnih duljina proizlazi iz omjera masa i brzina preko količine gibanja.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;2;Potvrđeno
+FIZ-2023-II-K2-P27;6;6;FIZ-D25-003|FIZ-D25-004;FIZ-20;Lorentzova sila na proton koji ulazi okomito u polje određuje centripetalno ubrzanje.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;2;Potvrđeno
+FIZ-2023-II-K2-P28;7;7;FIZ-D24-014|FIZ-D24-015;FIZ-18|FIZ-19;Za serijski spoj zajednička struja povezuje radne napone žaruljica i pad napona na promjenjivom otporniku.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;2;Potvrđeno
+FIZ-2023-II-K2-P29;8;8;FIZ-D26-011;FIZ-29;Iz vremena poluraspada i proteklog vremena dobiva se razlika početnog i preostalog broja neraspadnutih jezgara.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;2;Potvrđeno
+FIZ-2023-II-K2-P30.1;9;9;FIZ-D26-002;FIZ-25;Među skicama treba odabrati putanju kroz polukružnu ploču prema upadu na ravnu i zakrivljenu granicu.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;2;Potvrđeno
+FIZ-2023-II-K2-P30.2;10;10;FIZ-D26-002|FIZ-D30-006;FIZ-25|FIZ-32;Kut sa zajedničke slike pokusa na str. 9 ulazi u primjenu zakona loma za određivanje indeksa stakla.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;2;Potvrđeno
+FIZ-2023-II-K2-P31;11;11;FIZ-D22-014|FIZ-D22-013;FIZ-05|FIZ-06;Iz vremena pada i dometa nalazi se brzina na rubu, a iz nje i duljine stola usporenje zbog trenja.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;2;Potvrđeno
+FIZ-2023-II-K2-P32;12;12;FIZ-D23-014;FIZ-12;U istoj cijevi veća brzina u suženju povezuje se s manjim površinskim presjekom i promjerom.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;2;Potvrđeno
+FIZ-2023-II-K2-P33;13;13;FIZ-D24-001|FIZ-D24-003|FIZ-D22-006;FIZ-13|FIZ-14|FIZ-15|FIZ-02;Izobara, izohora i izoterma na grafu povezuju poznati rad i promjene stanja jednoatomnog plina.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;3;Potvrđeno
+FIZ-2023-II-K2-P34;14;14;FIZ-D25-003;FIZ-20;Sile dvaju paralelnih vodiča zbrajaju se prema njihovim udaljenostima i orijentacijama struja.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;3;Potvrđeno
+FIZ-2023-II-K2-P35;15;15;FIZ-D25-015;FIZ-23;Navesti da izvor u obje sredine emitira istu snagu.;5181b8d6af958f95f6667bca5d2ffe3b95f51b6db7bbfc1caab3f6c3574adf32;3;Potvrđeno

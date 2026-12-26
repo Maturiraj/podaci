@@ -1,0 +1,37 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2013-II-P1;4;4;INF-09-002;INF-03;Razlikuje nastavke datoteka web-stranica od drugih formata.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P2;4;4;INF-09-010;INF-20;Djelomično. Prepoznaje obilježja paketnoga prijenosa podataka.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P3;4;4;INF-09-009;INF-18;Prepoznaje naredbu za prikaz ili skrivanje oznaka iz usporedbe dvaju prikaza dokumenta.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P4;5;5;INF-09-009;INF-18;Tumači postavke uvlake i povezuje ih s položajem oznaka na ravnalu.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P5;5;5;INF-09-009;INF-18;Prepoznaje filtriranje kao tablični postupak za izdvajanje redaka prema uvjetu.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P6;6;6;INF-09-009;INF-18;Prepoznaje formulu koja daje isti rezultat kao prikazana tablična formula.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P7;6;6;INF-09-010;INF-20;Djelomično. Povezuje brzinu prijenosa podataka s odgovarajućom mjernom jedinicom.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P8;6;6;INF-09-009;INF-18;Djelomično. Prepoznaje tehnologiju kojom se tekst iz skeniranog dokumenta pretvara u uređiv sadržaj.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P9;6;6;INF-09-004;INF-04;Pretvara zadani heksadekadski broj u oktalni.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P10;7;7;INF-09-004;INF-04;Pretvara binarni broj s razlomljenim dijelom u heksadekadski.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P11;7;7;INF-09-004;INF-05;Tumači zapis predznačenoga broja u registru zadane širine.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P12;7;7;INF-09-004;INF-05;Zbraja vrijednosti iz registara čiji su sadržaji zapisani u dvojnom komplementu.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P13;7;7;INF-09-005;INF-06;Pojednostavnjuje logički izraz primjenom Booleovih zakona.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P14;8;8;INF-09-005;INF-06;Iz tablice istinitosti prepoznaje pripadajući logički izraz.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P15;8;8;INF-09-005;INF-06;Iz prikazanoga sklopa izvodi pojednostavnjeni izraz.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P16;9;9;INF-09-005;INF-06;Preoblikuje pripadnost jednomu od dvaju intervala u logički izraz.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P17;9;9;INF-09-007;INF-09;Određuje traženu vrijednost iz slijeda aritmetičkih izraza i pridruživanja.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P18;10;10;INF-09-008;INF-10;Prati promjene vrijednosti i učinak uvjeta na završni izračun.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P19;10;10;INF-09-008;INF-12;Bira petlju s traženim načinom promjene i ispravnim uvjetom prekida.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P20;11;11;INF-09-008;INF-12;Bira algoritam koji izdvaja binarne znamenke i računa vrijednost u dekadskom sustavu.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P21;12;12;INF-09-004;INF-05;Iz standarda IP adrese određuje širinu digitalnoga zapisa u bitovima.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P22;12;12;INF-09-009;INF-18;Piše formulu koja uspoređuje vrijednosti zadanih ćelija.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P23;12;12;INF-09-005;INF-06;Pojednostavnjuje izraz uz očuvanje zadane logičke funkcije.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P24;12;12;INF-09-004;INF-04;Pretvara oktalni broj s razlomljenim dijelom u binarni.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P25;13;13;INF-09-004;INF-04;Pretvara binarni broj s razlomljenim dijelom u dekadski.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P26;13;13;INF-09-004;INF-05;Iz broja stranica, znakova i širine kodiranja računa potrebnu veličinu tekstualne datoteke.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P27;13;13;INF-09-004;INF-05;Uspoređuje kako različite metode predstavljanja brojeva s predznakom tumače isti binarni sadržaj.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P28;13;13;INF-09-004;INF-05;Djelomično. Zapisuje realni broj heksadekadski prema standardu IEEE 754.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P29;14;14;INF-09-005;INF-06;Iz više usporedbi zadanih vrijednosti računa rezultat složenog logičkog izraza.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P30;14;14;INF-09-007;INF-09;Prati aritmetičke funkcije i redoslijed izračuna do tražene vrijednosti.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P31;14;14;INF-09-008;INF-10;Određuje koja se grana i koji ispis biraju nakon obrade znamenaka.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P32;15;15;INF-09-008;INF-16;Prati izbor najmanje znamenke brojčanih kandidata i traženu završnu vrijednost.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P33;15;15;INF-09-008;INF-13;Prati ugniježđene petlje i ažuriranja pri obradi znamenaka više učitanih brojeva.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;1;Potvrđeno
+INF-2013-II-P34;16;16;INF-09-005;INF-06;Iz veza logičkih vrata izvodi izlazni stupac tablice istinitosti.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;2;Potvrđeno
+INF-2013-II-P35;17;17;INF-09-008;INF-10;Piše program koji grananjem razvrstava broj mogućih porcija prema raspoloživim sastojcima.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;2;Potvrđeno
+INF-2013-II-P36;18;18;INF-09-008;INF-16;Piše program koji tijekom učitavanja učeničkih visina održava najveću dosadašnju vrijednost.;6cd2a71a7984cc1d54e1948b01ae7118395e6c8ab7b92c4ef3337fe0872f1df9;2;Potvrđeno

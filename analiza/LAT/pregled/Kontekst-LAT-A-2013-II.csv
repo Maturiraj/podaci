@@ -1,0 +1,61 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2013-II-1;4;4;LAT-A-10-002;LATA-01;Određuje mjesto naglaska u ponuđenim riječima.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-2;4;4;LAT-A-11-001;LATA-08;Određuje rečeničnu službu imenice.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-3;4;4;LAT-A-10-004;LATA-05;Određuje oblik nepravilnoga glagola u zabrani.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-4;4;4;LAT-A-10-005;LATA-02;Tvori genitiv zamjeničkoga pridjeva.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-5;5;5;LAT-A-10-004;LATA-01;Određuje padež i broj imenice u izrazu.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-6;6;6;LAT-A-10-005;LATA-03;Tvori komparativ pridjeva u zadanome padežu.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-7;6;6;LAT-A-10-005;LATA-02;Broj zadan riječju zapisuje rimskim znamenkama.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-8;6;6;LAT-A-10-005;LATA-05;Preoblikuje imperfekt složenice pomoćnoga glagola u prezent.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-9;7;7;LAT-A-10-006;LATA-02;Upisuje oblik superlativa uz imenicu.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-10;7;7;LAT-A-10-006;LATA-01;Upisuje ablativ imenice treće deklinacije.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-11;8;8;LAT-A-10-013;LATA-17;Razlikuje nazive doba dana od ostalih vremenskih naziva.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-12;8;8;LAT-A-12-002;LATA-20;Povezuje ovlast s rimskom službom.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-13;8;8;LAT-A-12-004;LATA-20;Imenuje rimski odjevni predmet.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-14;8;8;LAT-A-12-008;LATA-17;Povezuje latinsku izreku sa značenjem.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-15;9;9;LAT-A-12-006;LATA-17;Prepoznaje riječ latinskoga podrijetla.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-16;10;10;LAT-A-12-003;LATA-20;Imenuje carsku tjelesnu stražu.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-17;10;10;LAT-A-12-002;LATA-19;Poznaje trajanje najviše republikanske službe.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-18;10;10;LAT-A-10-012;LATA-17;Navodi antonim glagola u rječničkome obliku.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-19;10;10;LAT-A-10-012;LATA-17;Navodi imenicu iz koje je izvedena suvremena riječ.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-20;11;11;LAT-A-10-012;LATA-17;Navodi glagol iz kojega je izvedena suvremena riječ.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-21;12;14;LAT-A-11-005;LATA-18;Pronalazi u tekstu vremenski izraz.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-22;14;14;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje vojskovođin postupak.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-23;14;14;LAT-A-11-004;LATA-18;Tumači raspored postrojbi opisan u rečenici.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-24;15;15;LAT-A-11-004;LATA-18;Iz rečenice utvrđuje čija je konjica na krilu.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-25;15;15;LAT-A-11-005;LATA-06;Pronalazi glagolski oblik prema hrvatskome prijevodu.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-26;15;15;LAT-A-11-004;LATA-18;Prepoznaje tvrdnju o naoružanju koja ne proizlazi iz rečenice.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-27;16;16;LAT-A-11-002;LATA-08;Određuje s kojom je riječi povezana imenica.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-28;16;16;LAT-A-11-005;LATA-08;Odabire prijevod ablativa obzira s pridjevom.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-29;12;16;LAT-A-11-004;LATA-18;Iz teksta utvrđuje čime je odjeća opšivena.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-30;12;17;LAT-A-11-004;LATA-18;Iz teksta utvrđuje broj pješaka.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-31;17;17;LAT-A-10-009;LATA-13;Određuje vrstu zavisne rečenice.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-32;17;17;LAT-A-10-005;LATA-01;Mijenja broj sintagme s prijedlogom.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-33;17;17;LAT-A-10-005;LATA-02;Tvori jedninu pokazne zamjenice.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-34;17;17;LAT-A-10-005;LATA-04;Navodi drugi oblik trećega lica množine perfekta.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-35;18;18;LAT-A-11-015;LATA-22;Svrstava historiografa u književno razdoblje.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-36;18;18;LAT-A-11-015;LATA-22;Imenuje pisca čije se djelo nadovezuje na starije.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-37;18;18;LAT-A-11-024;LATA-22;Poznaje naziv za obilježje autorova jezika.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-38;18;18;LAT-A-11-016;LATA-22;Svrstava autorovo djelo u književnu vrstu.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-39;12;18;LAT-A-11-012;LATA-19;Povezuje opisani događaj s punskim ratom.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-40;19;19;LAT-A-12-008;LATA-17;Navodi izreku povezanu s punskim ratovima.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-41;20;22;LAT-A-11-004;LATA-18;Iz teksta utvrđuje o kojoj je božici riječ.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-42;22;22;LAT-A-11-004;LATA-18;Iz stihova utvrđuje tko je obuzet ljubavlju.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-43;22;22;LAT-A-11-005;LATA-18;Odabire prijevod stiha.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-44;23;23;LAT-A-11-004;LATA-18;Iz stiha utvrđuje sredstvo kojim je lik svladan.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-45;23;23;LAT-A-11-002;LATA-08;Određuje imenicu uz koju stoji broj.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-46;23;23;LAT-A-11-002;LATA-18;Određuje na koga se odnosi osobna zamjenica.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-47;24;24;LAT-A-11-002;LATA-08;Određuje imenicu uz koju se slaže pridjev.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-48;24;24;LAT-A-11-005;LATA-18;Odabire prijevod rečenice.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-49;24;24;LAT-A-11-004;LATA-18;Izdvaja pridjev kojim se opisuje narod.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-50;25;25;LAT-A-11-004;LATA-18;Iz stihova utvrđuje što se daje kao miraz.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-51;25;25;LAT-A-11-001;LATA-08;Određuje rečeničnu službu glagolskog oblika.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;1;Potvrđeno
+LAT-A-2013-II-52;25;25;LAT-A-10-005;LATA-05;Prezent nepravilnoga glagola preoblikuje u futur.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;2;Potvrđeno
+LAT-A-2013-II-53;25;25;LAT-A-10-005;LATA-02;Tvori ablativ množine glavnoga broja.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;2;Potvrđeno
+LAT-A-2013-II-54;25;25;LAT-A-10-007;LATA-09;Prepoznaje infinitivnu konstrukciju u stihovima.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;2;Potvrđeno
+LAT-A-2013-II-55;26;26;LAT-A-10-011;LATA-16;Prepoznaje pravilno obilježene iktuse heksametra.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;2;Potvrđeno
+LAT-A-2013-II-56;26;26;LAT-A-11-017|LAT-A-12-001;LATA-22;Poznaje sadržaj pjevanja o silasku u podzemlje.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;2;Potvrđeno
+LAT-A-2013-II-57;26;26;LAT-A-11-015;LATA-22;Razlikuje autore prema vremenu djelovanja.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;2;Potvrđeno
+LAT-A-2013-II-58;26;26;LAT-A-11-025;LATA-16;Prepoznaje stilsku figuru zamjene imena.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;2;Potvrđeno
+LAT-A-2013-II-59;26;26;LAT-A-11-017;LATA-22;Poznaje podrijetlo lika iz epa.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;2;Potvrđeno
+LAT-A-2013-II-60;27;27;LAT-A-12-001;LATA-21;Imenuje božicu zaštitnicu grada.;e329300389e5fe8129330fdc96c8a2334d2bce82c2be696dcc396ea06d874320;2;Potvrđeno

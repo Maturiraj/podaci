@@ -1,0 +1,25 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2013-II-K1-P1;4;4;FIZ-D22-012|FIZ-D23-008|FIZ-D25-010;FIZ-06|FIZ-09|FIZ-22;Napetost niti u označenim položajima njihala ovisi o radijalnoj komponenti težine i brzini.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P2;4;4;FIZ-D22-012|FIZ-D22-013;FIZ-06;Podignuta greda bez trenja djeluje kao kosina pa ukupnu silu određuje komponenta težine uz gredu.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P3;5;5;FIZ-D22-014;FIZ-05;Položaj tijela nakon zadanog vremena dobiva se odvajanjem vodoravnog i okomitog gibanja.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P4;5;5;FIZ-D23-009|FIZ-D23-010;FIZ-10;Prva svemirska brzina uspoređuje se prema omjeru mase i polumjera planeta.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P5;5;5;FIZ-D23-014;FIZ-12;Zadani volumen po vremenu daje protok koji se dijeli presjekom cijevi.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P6;5;5;FIZ-D24-001;FIZ-13|FIZ-14;Porast tlaka u krutoj boci povezuje prema izohornom zakonu apsolutne temperature.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P7;6;6;FIZ-D24-006;FIZ-15;Predana toplina i rad koji plin obavi imaju suprotne doprinose promjeni unutarnje energije.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P8;6;6;FIZ-D24-007|FIZ-D28-026;FIZ-16|FIZ-03;Smjer rezultantne sile u trokutu dobiva se zbrajanjem privlačnog i odbojnog doprinosa.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P9;6;6;FIZ-D24-014|FIZ-D24-015;FIZ-18|FIZ-19;Struje kroz jednake žarulje uspoređuju se prema prikazanim krugovima i izvorima.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P10;7;7;FIZ-D24-007;FIZ-16;Uzemljenje vodiča uz pozitivan štap omogućuje preraspodjelu naboja i određuje ispravnu skicu.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P11;7;7;FIZ-D25-003|FIZ-D25-004;FIZ-20;Ulazak elektrona paralelno silnicama daje nultu magnetsku silu i pravocrtnu putanju.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P12;8;8;FIZ-D24-010;FIZ-16;Odspajanje kondenzatora zadržava naboj kad se promijene uvjeti između njegovih ploča.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P13;8;8;FIZ-D25-009;FIZ-22;U harmonijskom modelu ista masa i opruga zadržavaju period pri promjeni amplitude.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P14;9;9;FIZ-D25-009|FIZ-D28-006;FIZ-22|FIZ-32;Za ispitivanje utjecaja mase utega treba kontrolirati ostale čimbenike perioda.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P15;9;9;FIZ-D25-013;FIZ-23;Vremenski i prostorni članovi zadane jednadžbe određuju svojstva vala.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P16;9;9;FIZ-D26-001;FIZ-25;Odabir točke na reflektiranoj zraci temelji se na jednakim kutovima prema normali.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P17;10;10;FIZ-D25-015;FIZ-23;Širenje zvuka razlikuje lokalno titranje čestica sredstva od prijenosa vala.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P18;10;10;FIZ-D26-013;FIZ-26;Trajanje promatrano u brodu i na Zemlji uspoređuje se preko dilatacije vremena.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P19;10;10;FIZ-D26-009;FIZ-29;Izotopi dijele protonski broj i mogu imati različit broj neutrona.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P20;10;10;FIZ-D26-007;FIZ-27;Planckova hipoteza povezuje kvantizaciju energije s objašnjenjem spektra crnog tijela.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P21;10;10;FIZ-D26-009;FIZ-29;Protonski broj jezgre kisika očitava se iz nuklidne oznake.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P22;11;11;FIZ-D23-012|FIZ-D23-013;FIZ-11;Jednaki volumeni dviju uronjenih kugala daju jednake uzgone, a mase utječu na napetosti niti.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P23;11;11;FIZ-D24-003|FIZ-D24-006|FIZ-D22-006;FIZ-15|FIZ-02;Odvod topline u p,V ciklusu prepoznaje se iz rada i promjene stanja na označenim dionicama.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K1-P24;11;11;FIZ-D26-006|FIZ-D22-006;FIZ-27|FIZ-02;Crteži fotoefekta povezuju pragove frekvencije s izlaznim radovima triju metala.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno

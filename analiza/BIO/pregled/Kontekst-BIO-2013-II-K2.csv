@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2013-II-K2-P45.1;4;4;BIO-38-004;BIO-03;Povezuje hipertoničnu otopinu s plazmolizom luka u opisanom pokusu.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;1;Potvrđeno
+BIO-2013-II-K2-P45.2;4;4;BIO-38-004;BIO-03;Iz opisa pokusa prepoznaje povratnu promjenu nakon plazmolize.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;1;Potvrđeno
+BIO-2013-II-K2-P45.3;4;4;BIO-11-001;BIO-02;Povezuje pigment lukova tkiva s vakuolom.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;1;Potvrđeno
+BIO-2013-II-K2-P45.4;4;4;BIO-11-001;BIO-03;Povezuje strukturu biljne stanice s ograničavanjem pretjeranog bubrenja.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;1;Potvrđeno
+BIO-2013-II-K2-P46.1;5;5;BIO-11-001;BIO-02;Identificira označenu tvorbu eukariotske stanice.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;1;Potvrđeno
+BIO-2013-II-K2-P46.2;5;5;BIO-11-001;BIO-02;Povezuje označeni organel s jednom od njegovih funkcija.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;1;Potvrđeno
+BIO-2013-II-K2-P46.3;5;5;BIO-31-003;BIO-22;Prepoznaje organel s nasljednom tvari bakterijskoga tipa.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;1;Potvrđeno
+BIO-2013-II-K2-P46.4;5;5;BIO-11-001;BIO-02;Povezuje tvorbu sekrecijskih mjehurića s njihovom ulogom.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;1;Potvrđeno
+BIO-2013-II-K2-P47.1;6;6;BIO-34-002;BIO-23;Razvrstava odnos crijevne bakterije s čovjekom izvan uobičajenog staništa.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;2;Potvrđeno
+BIO-2013-II-K2-P47.2;6;6;BIO-41-004;BIO-10;Povezuje prirodni probavni metabolizam bakterije sa supstratom u crijevu.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;2;Potvrđeno
+BIO-2013-II-K2-P47.3;6;6;BIO-18-005;BIO-13;Razlikuje antibakterijsko liječenje od terapije drugih vrsta infekcija.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;2;Potvrđeno
+BIO-2013-II-K2-P47.4;6;6;BIO-50-002;BIO-28;Povezuje svojstvo modelnog organizma s uporabom u biološkom istraživanju.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;2;Potvrđeno
+BIO-2013-II-K2-P48.1;7;7;BIO-23-007;BIO-19;Prepoznaje označenu tvorbu na prikazu cvijeta.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;2;Potvrđeno
+BIO-2013-II-K2-P48.2;7;7;BIO-23-007;BIO-19;Tumači ulogu označene reproduktivne tvorbe.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;2;Potvrđeno
+BIO-2013-II-K2-P48.3;7;7;BIO-23-007;BIO-19;Prepoznaje njušku tučka na prikazu.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;2;Potvrđeno
+BIO-2013-II-K2-P48.4;7;7;BIO-24-002;BIO-19;Povezuje dvostruku oplodnju s odgovarajućom skupinom biljaka.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;2;Potvrđeno
+BIO-2013-II-K2-P49.1;8;8;BIO-24-002;BIO-19;Prepoznaje tip preobrazbe leptira.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;3;Potvrđeno
+BIO-2013-II-K2-P49.2;8;8;BIO-24-002;BIO-19;Prepoznaje pripadni naziv ličinačkog stadija leptira.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;3;Potvrđeno
+BIO-2013-II-K2-P49.3;8;8;BIO-41-004;BIO-10;Razvrstava leptire prema načinu prehrane.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;3;Potvrđeno
+BIO-2013-II-K2-P49.4;8;8;BIO-12-004;BIO-10;Povezuje tip usnih organa s prehranom odrasloga leptira.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;3;Potvrđeno
+BIO-2013-II-K2-P50.1;9;9;BIO-13-003;BIO-01;Iz prikaza prepoznaje krvnu stanicu bez jezgre.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;3;Potvrđeno
+BIO-2013-II-K2-P50.2;9;9;BIO-18-005;BIO-13;Iz prikaza prepoznaje krvnu stanicu s fagocitnom ulogom.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;3;Potvrđeno
+BIO-2013-II-K2-P50.3;9;9;BIO-13-003;BIO-01;Razlikuje krvna tjelešca od cjelovitih stanica.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;3;Potvrđeno
+BIO-2013-II-K2-P50.4;9;9;BIO-18-005;BIO-13;Povezuje promjenu brojnosti krvnih sastavnica s nalazom infekcije.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;3;Potvrđeno
+BIO-2013-II-K2-P51.1;10;10;BIO-12-004;BIO-11;Prepoznaje smještaj glasnica u dišnom sustavu.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
+BIO-2013-II-K2-P51.2;10;10;BIO-12-004;BIO-11;Objasniti ulogu hrskavičnih potpornja u dišnim putovima, uz napomenu da ih bronhioli nemaju.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
+BIO-2013-II-K2-P51.3;10;10;BIO-12-004;BIO-11;Povezuje položaj ošita s udisajem.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
+BIO-2013-II-K2-P51.4;10;10;BIO-12-004;BIO-11;Povezuje pleuralnu tekućinu s pokretima pluća.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
+BIO-2013-II-K2-P52.1;11;11;BIO-29-005;BIO-20;Iz opisa nasljeđivanja izvodi genotipove roditelja za dva svojstva.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
+BIO-2013-II-K2-P52.2;11;11;BIO-29-005;BIO-20;Iz roditeljskih genotipova izvodi moguće gamete.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
+BIO-2013-II-K2-P52.3;11;11;BIO-29-005;BIO-20;Prikazuje kombinacije alela i genotipove potomaka.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
+BIO-2013-II-K2-P52.4;11;11;BIO-29-006;BIO-20;Računa vjerojatnost dvaju obilježja u sina uz spolno vezano nasljeđivanje.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;4;Potvrđeno
+BIO-2013-II-K2-P53.1;12;12;BIO-32-003;BIO-22;Ključ životinji sa širokim područjem rasprostranjenosti pripisuje kategoriju dokaza koja pretpostavlja ograničeno područje.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Otvoreno
+BIO-2013-II-K2-P53.2;12;12;BIO-32-003;BIO-22;Objašnjava zašto se za određene živuće vrste rabi naziv živi fosil.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Potvrđeno
+BIO-2013-II-K2-P53.3;12;12;BIO-32-003;BIO-22;Navodi primjer homologije prednjih udova sisavaca.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Potvrđeno
+BIO-2013-II-K2-P53.4;12;12;BIO-32-003;BIO-22;Prepoznaje tip evolucijskog dokaza iz rijetke pojave obilježja predaka.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Potvrđeno
+BIO-2013-II-K2-P54.1;13;13;BIO-48-002;BIO-27;Iz vremenskoga prikaza očitava početak smanjene uporabe označenih proizvoda.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Potvrđeno
+BIO-2013-II-K2-P54.2;13;13;BIO-51-002;BIO-25;Povezuje emisiju CFC-a s UV-izlaganjem i rizikom melanoma.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Potvrđeno
+BIO-2013-II-K2-P54.3;13;13;BIO-51-002;BIO-25;Povezuje porast atmosferskoga ugljikova dioksida s klimatskim problemom.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Potvrđeno
+BIO-2013-II-K2-P54.4;13;13;BIO-43-005;BIO-24;Predviđa posljedicu porasta ugljikova dioksida za morski ekosustav.;82d27bbf40889a3bd8dd5e219263e0ec20f0180d4fdabe798f03286b5780bbf9;5;Potvrđeno

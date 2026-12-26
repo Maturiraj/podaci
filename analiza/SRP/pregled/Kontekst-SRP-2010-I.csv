@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2010-I-1;4;4;SRP-23-012;SRP-01;Određuje slavensku jezičnu skupinu kojoj pripada zadani niz jezika.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-2;4;4;SRP-21-009;SRP-02;Prepoznaje riječ u kojoj sonant tvori slog.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-3;4;4;SRP-21-007;SRP-01;Bira pravopisno točno napisanu kraticu.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-4;4;4;SRP-22-003;SRP-03;Prepoznaje rečenicu s glagolom u traženom prošlom vremenu.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-5;5;5;SRP-22-003;SRP-03;Određuje padež istaknute imenice u rečenici.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-6;5;5;SRP-22-005;SRP-04;Među ponuđenim riječima bira onu nastalu slaganjem (prefiksalna tvorba prema školskoj podjeli).;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-7;5;5;SRP-22-012;SRP-04;Određuje značenjski odnos dvaju pridjevskih priloga.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-8;5;5;SRP-16-013;SRP-08;Prepoznaje prenositelje usmene književnosti.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-9;5;5;SRP-15-003;SRP-07;Određuje učinak digresije na tijek radnje.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-10;6;6;SRP-16-017;SRP-08;Prepoznaje epsku pjesmu prema opisu njezine teme.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-11;6;6;SRP-17-004;SRP-09;Priseća se crkvene službe koju je prvi obnašao sveti Sava.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-12;6;6;;;Traži pojam za književnu krađu, koji današnji katalog ne navodi.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Povijesna iznimka
+SRP-2010-I-13;6;6;SRP-15-009;SRP-07;Prepoznaje najstarije dramske vrste.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-14;6;6;SRP-17-001;SRP-09;Imenuje srednjovjekovni žanr prema njegovu opisu.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-15;7;7;SRP-17-007;SRP-09;Prepoznaje čije riječi donosi ulomak srednjovjekovnog žitija.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-16;7;7;SRP-17-004;SRP-09;Priseća se autorice izvezene pohvale knezu.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-17;7;7;SRP-17-004;SRP-09;Povezuje djelo o slavenskim pismenima s autorom.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-18;7;7;SRP-17-004;SRP-09;Prepoznaje naslov pjesničke poslanice zadanog autora.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-19;7;7;SRP-18-005;SRP-10;Povezuje pjesmu iz 18. stoljeća s autorom.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-20;8;8;SRP-17-012;SRP-10;Smješta prosvjetiteljstvo u odgovarajuće stoljeće.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-21;8;8;SRP-17-015;SRP-10;Određuje za koji se jezik zalaže prosvjetiteljsko programsko pismo.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-22;8;8;SRP-17-014;SRP-10;Priseća se glavnog lika popisane komedije.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-23;8;8;;;Traži vrstu komedije koja nije na današnjem popisu djela.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Povijesna iznimka
+SRP-2010-I-24;8;8;SRP-18-005;SRP-10;Povezuje popisano životopisno djelo s autorom.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-25;9;9;SRP-18-005;SRP-10;Priseća se kome je posvećen popisani spjev.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-26;9;9;SRP-19-003;SRP-11;Prepoznaje naslov programskoga članka srpskog realizma.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-27;9;9;SRP-19-001;SRP-11;Među ponuđenim djelima određuje prvi realistički roman.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-28;9;9;SRP-19-008;SRP-11;Prepoznaje roman prema imenu glavnog lika.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-29;10;10;SRP-19-008;SRP-11;Prepoznaje popisanu pjesmu prema navedenim stihovima.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-30;10;10;SRP-20-002;SRP-12;Prepoznaje autora popisane pjesme prema stihovima.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-31;10;11;SRP-15-004;SRP-07;Imenuje stilsku figuru kojom stihovi zvukovno dočaravaju šum.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-32;11;11;;;Traži oblik Andrićeva teksta koji nije na današnjem popisu.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Povijesna iznimka
+SRP-2010-I-33;11;11;SRP-21-001;SRP-14;Tumači simbol u ciklusu iz popisane zbirke (tumačenje je udžbeničko i nije posve jednoznačno).;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-34;11;11;SRP-20-015;SRP-14;Povezuje pjesmu iz popisane zbirke s autorom.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-35;11;11;SRP-20-015;SRP-14;Povezuje popisanu zbirku s autorom.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-36;12;12;;;Traži autora romana koji nije na današnjem popisu.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Povijesna iznimka
+SRP-2010-I-37;12;12;SRP-21-005;SRP-14;Prema ulomku prepoznaje autora popisanog romana.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Potvrđeno
+SRP-2010-I-38;12;12;SRP-21-003;SRP-14;Označeni odgovor o godišnjem dobu ne slaže se s vremenskom odrednicom s početka romana (noć uoči blagdana u svibnju).;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;1;Otvoreno
+SRP-2010-I-39;13;13;SRP-23-010;SRP-01;Upisuje naziv najstarijeg slavenskog pisma.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-40;13;13;SRP-24-001;SRP-01;Imenuje filologa koji je znanstveno obrazložio jezičnu reformu.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-41;13;13;SRP-21-009;SRP-02;Određuje vrstu sloga prema završnom glasu.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-42;13;13;SRP-21-011;SRP-02;Imenuje glasovnu promjenu na zadanim primjerima.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-43;14;14;SRP-22-003;SRP-03;Tvori komparativ zadanog pridjeva.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-44;14;14;SRP-22-002;SRP-03;Određuje vrstu imenica prema zadanim primjerima.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-45;14;14;SRP-22-003;SRP-03;Uz imenicu muškog roda pravilna su i druga brojevna rješenja osim jedinoga u ključu, jer zadatak ne kaže da je skupina mješovita.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Otvoreno
+SRP-2010-I-46;14;14;SRP-15-003;SRP-07;Određuje kojoj vrsti teksta pripada navedeni skup sastavnica.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-47;14;14;SRP-16-013;SRP-08;Priseća se Vukova naziva za narodne lirske pjesme.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-48;15;15;SRP-18-012;SRP-10;Imenuje temeljni motiv popisanog spjeva.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-49;15;15;SRP-19-010;SRP-12;Imenuje književno razdoblje koje slijedi nakon realizma i naturalizma.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-50;15;15;SRP-19-012;SRP-12;Priseća se naslova popisane drame prema glavnom liku.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-51;15;15;SRP-20-002;SRP-12;Prepoznaje popisani roman prema opisu sadržaja.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-52;15;15;SRP-20-002;SRP-12;Prepoznaje popisanu satiričnu dramu prema opisu.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-53;16;16;SRP-21-005;SRP-14;Prema ulomku određuje o čijoj je prozi riječ.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-54;16;16;SRP-20-015;SRP-14;Priseća se zanimanja glavnog lika popisanog romana.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-55;16;16;;;Traži naslov ratne proze koja nije na današnjem popisu.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Povijesna iznimka
+SRP-2010-I-56;16;16;SRP-20-015;SRP-14;Priseća se mjesta radnje popisanog romana.;1a61547df50d927d56f69242b00845db102854123cb8378bba259c51084c32c6;1;Potvrđeno
+SRP-2010-I-57;17;17;SRP-22-002;SRP-03;Razvrstava nepromjenljive riječi u vrste.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;2;Potvrđeno
+SRP-2010-I-58;17;17;SRP-19-012;SRP-12;Povezuje popisane pjesme moderne s autorima.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;2;Potvrđeno
+SRP-2010-I-59;18;18;;;Povezuje likove s djelima od kojih većina nije na današnjem popisu.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;2;Povijesna iznimka
+SRP-2010-I-60;18;18;SRP-20-015;SRP-14;Djelomično. Povezuje likove s romanima, pri čemu jedan roman nije na današnjem popisu.;64542021a7790d355b92e43e9ff82304d92d4a237ab561d87c83c6e3c9fa6f56;2;Potvrđeno
+SRP-2010-I-E;4;7;SRP-24-004|SRP-24-007;SRP-18;Interpretativni esej o usmenoj baladi prema zadanim smjernicama, a paket ne sadrži kriterije vrednovanja.;;;Pisanje

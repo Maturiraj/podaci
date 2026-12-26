@@ -1,0 +1,45 @@
+A 2 1 158 12 Usporediti dojam o jelovniku s razlogom zbog kojega posjetitelji žele stol uz prozor.
+A 2 31 188 13 Razlikovati prigovore o prostoru i okolici od pozitivne procjene postupanja osoblja.
+A 2 66 223 12 Iz nabrajanja sadržaja izdvojiti što govornik smatra posebnom prednošću, uz razlikovanje kritike posluživanja.
+A 2 103 260 13 Razlučiti pohvalu završnim jelima od primjedbi na mesna jela i vinsku kartu.
+A 2 125 282 14 Iz opisa osvjetljenja i atmosfere izvesti najbolje obilježje, uz razlikovanje procjene hrane i cijene.
+A 4 2 31 13 Odvojiti preporučeni način suočavanja sa zimskim neraspoloženjem od navika koje pripisuje drugim ljudima.
+A 4 57 92 13 Razlikovati događaj o kojem su slušatelji dojavili od voditeljeva nagađanja o poslu prometnog policajca.
+A 4 123 157 13 Izdvojiti predloženu promjenu perspektive iz uvodne usporedbe davanja savjeta drugima i primanja savjeta.
+A 4 185 217 14 Zaključiti koju funkciju čitanje ima za govornicu iz opisa svakodnevice i upravljanja stresom.
+A 4 246 282 13 Odvojiti razlog vezan uz buduću samostalnost od sugovornikovih pretpostavki o sposobnosti i željama roditelja.
+A 4 315 343 13 Razlikovati govornikov postupak od iznenađenja kupača i naknadne primjedbe o neugodnosti.
+A 4 366 396 14 Pratiti promjenu plana i razlikovati mjesto na kojem je provela glavninu vremena od mjesta na koje je poslije stigla.
+A 4 420 459 14 Iz završnog odgovora izvesti razlog selidbe i razlikovati ga od novih troškova i ranijeg održavanja stana.
+A 6 15 187 13 Pratiti vezu između dviju organizacija i razlikovati pripremanje hrane od nabave i dostave.
+A 6 38 210 13 Razlikovati izričit profesionalni motiv od osobnog razvoja i koristi za druge.
+A 6 57 229 13 Povezati medijski poticaj s pravim govornikom. Razlikovati dokumentarac od obiteljskog biltena i istraživanja za školski list.
+A 6 82 254 13 ?Odvojiti stvarno sudjelovanje u bolničkom programu od razmišljanja o prijavi i izbjegavanja bolnica. Radni prijepis ne označuje govornike.
+A 6 104 276 14 Razlikovati sudjelovanje u izbornoj kampanji u sklopu nastave od pozitivnog stava prema političkom uključivanju.
+A 6 138 310 13 ?Razlikovati stvarnu suradnju s ljudima iz više zemalja od projekta tek namijenjenog predstavljanju. Potvrditi govornika nakon promjene replike.
+A 8 5 158 13 Razlikovati izjavu o prikladnosti nastave za samu govornicu od tvrdnji o drugim učenicima i sporedne opaske o tempu.
+A 8 27 180 13 Usporediti raspon vrsta zadaća uz razlikovanje pojedinog nastavnog predmeta od načina rada.
+A 8 52 205 13 Pratiti smjene opisanih dnevnih aktivnosti i razlikovati prilagodljivost rasporeda od pitanja dosade.
+A 8 75 228 13 Odvojiti raniju uporabu računala od programa i vještina koje je stekla tijekom nastave.
+A 8 98 251 13 Razlikovati društvenu prepreku pri suradnji od tehničkog sredstva koje joj je pomoglo riješiti teškoću.
+A 8 122 275 13 Izdvojiti učinak za škole i razlikovati ga od kvalitete nastavnika i zahtjevnosti domaćega rada.
+B 2 1 63 5 Iz promjene stava o kutiji i njezinu sadržaju prepoznati glavnu namjeru glasovne poruke.
+B 2 14 76 5 Iz napomene o odlasku u kupnju i nevoljkosti da ide sama prepoznati što govornica očekuje.
+B 2 26 88 5 Povezati savjete o brzini i stankama sa svrhom poruke prije putovanja.
+B 2 30 92 5 Prepoznati traženu radnju na putu kući i odvojiti je od razloga vezanog uz večernji plan.
+B 2 38 100 5 Iz prigovora zbog glavobolje i buke izvesti koju promjenu govornik traži od susjeda.
+B 4 3 33 7 ?Izravno provjeriti slovkanje naziva lokala. Izgovoreni naziv i ponuđeni zapisi razlikuju se tek u nekoliko slova.
+B 4 57 81 7 Odvojiti rok predaje od sata kad razgovaraju i vremena koje mogu odjednom raditi.
+B 4 101 134 8 Iz odabira i mogućnosti isprobavanja odjeće izvesti mjesto razgovora. Knjiga i plivačko natjecanje pripadaju drugim okolnostima.
+B 4 162 202 8 ?Razlikovati poslije uočene učinke klime od obavijesti o novom poslu i spominjanja partnera. Razlog preseljenja nije izrečen izravno.
+B 4 236 272 7 Izdvojiti pozitivnu ocjenu jednog elementa filma, uz razlikovanje primjedbi o glumi i humoru.
+B 6 0 111 7 Razlikovati mjesto rođenja od podrijetla roditelja i naziva američke regije.
+B 6 13 124 7 Odvojiti okolnost koja je potaknula izum od kasnijih situacija u kojima se pokazao korisnim.
+B 6 45 156 7 Razlikovati dob pri izradi pomagala i dob pri prijavi patenta od podatka o dnevnom broju prodanih komada.
+B 6 62 173 7 Odvojiti početni obiteljski posao od naknadnog rada u lokalnoj zajednici i tvornica za druge proizvode.
+B 6 84 195 7 Razlikovati stvarni izum od promidžbene uporabe jednoga predmeta i poboljšanja drugoga.
+B 8 3 113 7 Razlikovati tehničku zaštitu pristupa od vrste poslužitelja i jednokratne naknade.
+B 8 22 132 8 Povezati završetak tehničkih prilagodbi i sljedeće jutro, uz razlikovanje ranijeg dana testiranja.
+B 8 40 150 7 Razlikovati osobu kojoj se treba obratiti od tehničara i obližnjeg ureda administratora.
+B 8 52 162 7 Odvojiti materijale koji se dodaju ili objavljuju od onoga što se uklanja.
+B 8 73 183 7 Razlikovati dnevni broj preuzimanja od broja prijenosa i kasnije mogućnosti povećanja kvote.

@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+PIG-2023-II-P1;4;4;PIG-09-011;PIG-06;Prepoznaje legitimnost poretka prema društvenom prihvaćanju.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P2;4;4;PIG-09-002;PIG-01;Razlikuje političku kulturu prema svijesti o institucijama i osjećaju utjecaja.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P3;4;4;PIG-09-004;PIG-04;Prepoznaje oblik neposrednog demokratskog odlučivanja.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P4;5;5;PIG-09-007;PIG-03;Tumači odnos izvršne i zakonodavne grane u predsjedničkom modelu.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P5;5;5;PIG-09-002;PIG-01;Razlikuje političku moć prema mogućnosti nametanja volje.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P6;5;5;PIG-09-013;PIG-02;Prepoznaje sustav izbora hrvatskoga predsjednika.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P7;5;5;PIG-09-014;PIG-16;Prepoznaje pravno valjan postupak donošenja zakona.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P8;6;6;PIG-09-014;PIG-16;Povezuje pretpostavku nevinosti s pravnom zaštitom okrivljenika.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P9;6;6;PIG-10-001;PIG-09;Djelomično. Klasificira temeljne potrebe prema Maslowu, što je uvod u odnos potreba i resursa.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P10;6;6;PIG-10-005;PIG-09;Razlikuje oblik društva prema imovinskoj odgovornosti članova.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P11;6;6;PIG-10-009;PIG-14;Prepoznaje stabilizacijsku ulogu države u gospodarstvu.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P12;7;7;PIG-10-009;PIG-14;Iz potrošnje i poreznih promjena određuje smjer fiskalne politike.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P13;7;7;PIG-10-005;PIG-09;Povezuje preraspodjelu sredstava sa sukobom ciljeva zaposlenih i poslodavca.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P14;7;7;PIG-10-013;PIG-15;Povezuje razvojnu pomoć s posljedicama globalne gospodarske krize.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P15;7;7;PIG-10-013;PIG-15;Povezuje vlasničko preuzimanje s povezivanjem poduzeća preko granica.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P16;8;8;PIG-10-013;PIG-15;Razlikuje ciljeve i instrumente zajedničke trgovinske politike EU-a.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P17;8;8;PIG-11-005;PIG-16;Klasificira prava treće generacije prema njihovim nositeljima i ciljevima.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P18;8;8;PIG-11-007|PIG-11-003;PIG-16|PIG-22;Povezuje europsko uređivanje punjača s pravima i okolišnim učinkom.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P19;8;8;PIG-11-010;PIG-18;Prepoznaje samoorganizirani doprinos građana javnoj infrastrukturi.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P20;9;9;PIG-12-004;PIG-06;Razlikuje nadležnosti zakonodavne i sudbene vlasti.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P21;9;9;PIG-12-005;PIG-06;Razlikuje političku odgovornost Vlade u parlamentarnom sustavu.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P22;9;9;PIG-11-007;PIG-16;Povezuje zaštitu prava s pravnim sredstvom protiv pravomoćne sudske odluke.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P23;9;9;PIG-12-009;PIG-15;Prepoznaje promjenu gospodarskog sustava kao dio hrvatske tranzicije.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P24;10;10;PIG-10-011;PIG-15;Povezuje potpore uzgoju s odgovarajućom djelatnošću i područjem.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P25;10;10;PIG-11-011;PIG-18;Povezuje pravno dopuštene građanske inicijative s utjecajem na lokalnu odluku.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P26;11;11;PIG-09-001;PIG-01;Prepoznaje političku djelatnost prema upravljanju zajednicom radi općega dobra.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P27;11;11;PIG-09-003;PIG-04;Razlikuje tip stranke prema teritoriju političkog djelovanja.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P28;11;11;PIG-09-008;PIG-03;Prepoznaje poredak prema teroru i odsutnosti autonomnog društva.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P29;11;11;PIG-09-007;PIG-03;Prepoznaje suživot predsjednika i vlade iz suparničkih stranaka u polupredsjedničkom sustavu.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P30;12;12;PIG-12-003;PIG-07;Djelomično. Prepoznaje regionalnu nadležnost prema opsegu nepogode. Važeći propis upotrebljava naziv prirodna nepogoda.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P31;12;12;PIG-09-013;PIG-02;Prepoznaje osobni izbor kandidata uz listu.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P32;12;12;PIG-09-014;PIG-16;Povezuje najviši pravni akt s uspostavom poretka.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P33;12;12;PIG-10-007;PIG-10;Razlikuje supstitute prema preusmjeravanju potražnje nakon poskupljenja.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P34;12;12;PIG-10-003;PIG-10;Razlikuje nematerijalni rezultat proizvodne djelatnosti.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P35;13;13;PIG-11-001;PIG-13;Povezuje upravljanje ponudom novca s politikom središnje banke.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P36;13;13;PIG-10-009;PIG-14;Povezuje porezne stope s preraspodjelom dohotka.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P37;13;13;PIG-10-003;PIG-10;Djelomično. Klasificira inflaciju prema stopi, pri čemu brojčane granice takvih kategorija nisu univerzalne.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;1;Potvrđeno
+PIG-2023-II-P38;13;13;PIG-10-009|PIG-11-003;PIG-14|PIG-22;Povezuje poreznu stopu s poticanjem okolišno prihvatljivih ulaganja.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P39;13;13;PIG-11-009;PIG-17;Prepoznaje prepreku ravnopravnom pristupu bankarskoj usluzi.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P40;14;14;PIG-12-002;PIG-06;Povezuje brigu za gospodarski razvoj s ustavnom ulogom tijela vlasti.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P41;14;14;PIG-12-002;PIG-06;Razlikuje ustavno izuzimanje čelne osobe iz stranačkog djelovanja.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P42;14;14;PIG-12-003;PIG-07;Prepoznaje ustavni uvjet parlamentarne inicijative za promjenu Ustava.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P43;14;14;PIG-12-003|PIG-10-013;PIG-07|PIG-15;Djelomično. Povezuje pristupne pregovore s ustavnom nadležnošću izvršne vlasti i smješta ih u tadašnju fazu hrvatskoga pristupanja OECD-u.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P44;14;14;PIG-12-003;PIG-07;Djelomično. Prepoznaje ustavnu ovlast potvrđivanja ugovora koji traže izmjene zakona. Uvod o odluci institucije EU-a ne znači da je ta odluka međunarodni ugovor.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P45;15;15;PIG-10-004;PIG-09;Prepoznaje gospodarski sustav prema zajedničkom djelovanju tržišta i državnih poticaja.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P46;15;15;PIG-11-001;PIG-13;Djelomično. Objašnjava ulogu povijesne tečajne faze prije uvođenja eura.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P47;15;15;PIG-12-003;PIG-07;Djelomično. Prepoznaje prekršajnu sudsku nadležnost. Samostalni prekršajni sudovi u pravilu su integrirani u općinske sudove od 2019., uz posebne ustrojbene iznimke.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P48;16;17;PIG-09-015;PIG-16;Iz izvora izdvaja probleme pravila lobiranja i načine zaštite javnoga interesa.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;2;Potvrđeno
+PIG-2023-II-P49;18;19;PIG-10-009|PIG-10-011;PIG-14|PIG-15;Predlaže fiskalne mjere nakon analize neiskorištenih potencijala hrvatske poljoprivrede.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;3;Potvrđeno
+PIG-2023-II-P50;20;21;PIG-11-011|PIG-11-007;PIG-18|PIG-16;Povezuje pravo na okupljanje s demokratskim djelovanjem u lokalnoj zajednici.;f1b10e11afe36a576dafcc45b93a3aaa7a4b3906ae9fb1186b3e51b32638b7f7;3;Potvrđeno

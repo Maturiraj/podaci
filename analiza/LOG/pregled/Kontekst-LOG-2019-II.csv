@@ -1,0 +1,55 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2019-II-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikovanje potvrđujućeg primjera od protuprimjera sudu.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Spajanje spremnosti na ulaganje i nijekanja brige u jednoj osobi.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Doseg izraza nije stalo i u odnosu prema općem sudu.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P2.1;5;5;LOG-09-004;LOG-06;Smjer žudnje i obrnuti smjer slušanja pod nijekanjem.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P2.2;5;5;LOG-09-004;LOG-06;Prepoznavanje zajedničkog antecedenta i nijekane posljedice.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P2.3;5;5;LOG-09-004;LOG-06;Sastav obiju disjunktivnih alternativa s dvjema osobama.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P3.1;6;6;LOG-09-004;LOG-06;Smjer pogodbe između slušanja i primjećivanja.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P3.2;6;6;LOG-09-004;LOG-06;Provjera obrata argumenata pri primjećivanju osobe koja žudi.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P3.3;6;6;LOG-09-004;LOG-06;Provjera referencije Narcisa kao subjekta slušanja.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P4.1;7;7;LOG-12-008;LOG-18;Prepoznavanje prešućenog pravila o sklonosti prijateljstvu.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P4.2;7;7;LOG-12-008;LOG-18;Određivanje je li sud o provođenju dana premisa ili zaključak.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P4.3;7;7;LOG-12-003;LOG-18;Dosljednost dodatnog slučaja ugodnosti bez mogućnosti druženja.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P5.1;8;8;LOG-11-005;LOG-17;Kontrapozicija općeg uvjeta o znanstvenoj paradigmi.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P5.2;8;8;LOG-11-005;LOG-17;Veže li jedan svjedok mutaciju i posljedicu.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P5.3;8;8;LOG-11-005;LOG-17;Izvod iz nužnog uvjeta o pustolovinama i egzistencijalne premise.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P5.4;8;8;LOG-11-005;LOG-17;Provjera mogu li odvojeni egzistencijalni iskazi imati različite liječnike.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P6.1;9;9;LOG-12-004;LOG-18;Izdvajanje djeteta i roditelja na koje se odnose dvije premise.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P6.2;9;9;LOG-12-004;LOG-18;Provjera može li isti zloglasni kriminalac imati djecu bez zamjerke.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P6.3;9;9;LOG-12-004;LOG-18;Prenošenje zamjerke s dobrog roditelja na opis dobar.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P7.1;10;10;LOG-12-004;LOG-18;Odnos slobode i tereta kraljevanja u ulomku.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P7.2;10;10;LOG-12-004;LOG-18;Razlika između redovite smjene i uvjeta sposobnosti kralja.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P7.3;10;10;LOG-12-004;LOG-18;Uloga dvorske etikete kao mjere ograničenja.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P7.4;10;10;LOG-12-004;LOG-18;Razlikovanje autorova stava o promjeni od ocjene hirovitosti.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P8.1;11;11;LOG-10-012;LOG-10;Razlikovanje hipoteze od uvjetne podjele zakona.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P8.2;11;11;LOG-10-010;LOG-09;Prepoznavanje pojmovnog određenja iz ulomka o zakonima.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P9.1;12;12;LOG-10-011;LOG-08;Odnos prvog opisnog izraza prema nazivu endoplazmatske mrežice.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P9.2;12;12;LOG-10-011;LOG-08;Odnos naziva mrežice i šireg pojma sustava membrana.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P10.1;13;13;LOG-09-004|LOG-10-011;LOG-06|LOG-08;Djelomično. Procjena simetrije ili asimetrije odnosa podređenosti prema zadanoj definiciji.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P10.2;13;13;LOG-09-004|LOG-10-011;LOG-06|LOG-08;Djelomično. Provjera ponašanja jednakovrijednosti pri obratu argumenata prema zadanoj definiciji.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P10.3;13;13;LOG-09-004|LOG-10-011;LOG-06|LOG-08;Djelomično. Provjera obrata dvaju argumenata u odnosu protuslovlja prema zadanom kriteriju.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P10.4;13;13;LOG-09-004|LOG-10-011;LOG-06|LOG-08;Djelomično. Procjena simetrije odnosa suprotnosti prema zadanom kriteriju.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P11.1;14;14;LOG-11-002;LOG-15;Odnos pogodbe o moralnom razvoju i konjunkcije o brigama.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P11.2;14;14;LOG-11-002;LOG-15;Provjera kontrapozicije pogodbe uz obrat i nijekanje uvjeta.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P11.3;14;14;LOG-11-002;LOG-15;Odnos kontrapozicije i konjunkcije s obrnutom vrijednošću razvoja.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P12.1;15;15;LOG-10-003;LOG-12;Određivanje utjecaja sastavnica premisa na A.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P12.2;15;15;LOG-10-003;LOG-12;Određivanje proizlazi li nužna vrijednost za B.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P12.3;15;15;LOG-10-003;LOG-12;Određivanje posljedica uvjeta koji sadržavaju C.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P12.4;15;15;LOG-10-003;LOG-12;Određivanje posljedica dvaju uvjeta koji sadržavaju D.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P13.1;16;16;LOG-11-003;LOG-15;Dopuna formule na početku pomoćnog poddokaza.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P13.2;16;16;LOG-11-003;LOG-15;Dopuna međuretka s nijekanjem složene formule.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;1;Potvrđeno
+LOG-2019-II-P13.3;16;16;LOG-11-003;LOG-15;Dopuna disjunkcije određene završetkom poddokaza.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P14.1;17;17;LOG-11-002;LOG-15;Istinitost premise o odnosu aristotelovskih sudova uz egzistencijalni uvjet.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P14.2;17;17;LOG-11-002;LOG-15;Istinitost konkluzije o srodnom logičkom odnosu.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P14.3;17;17;LOG-11-005;LOG-17;Provjera formalnog slijeda od zadanih premisa do konkluzije.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P15.1;18;18;LOG-09-006;LOG-08;Prikaz svjedoka u presjeku A i B nakon tumačenja komplementa.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P15.2;18;18;LOG-09-006;LOG-08;Označavanje praznine presjeka B i C.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P15.3;18;18;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Prenošenje egzistencijalne tvrdnje na odnos A prema C.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P16;19;19;LOG-09-003|LOG-09-004|LOG-11-002;LOG-04|LOG-06|LOG-15;Nijekanje pogodbe o uspješnosti prosvjeda i univerzalnoj tvrdnji o zadovoljstvu.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P17.1;20;20;LOG-10-010;LOG-09;Određivanje cjeline prve razdiobe Aristotelova ulomka.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P17.2;20;20;LOG-10-010;LOG-09;Navođenje članova zadnje razdiobe o vrstama užitaka.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P18.1;21;21;LOG-10-010;LOG-09;Izdvajanje pojma odgovornosti kao definienduma.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P18.2;21;21;LOG-10-010;LOG-09;Pronalaženje najbližeg roda prema načinu određenja odgovornosti.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Vrednovanje konjunkcije i bikondicionala s konjunktivnim dijelovima u zadanim redcima.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno
+LOG-2019-II-P20;22;23;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Izražavanje lanca premisa i konkluzije o dobrom govorniku i razložnom upravljanju kao jednoga suda.;aa779b516a28abea36ce763c897a7a46f06b403cf157508e60caa06d89203952;2;Potvrđeno

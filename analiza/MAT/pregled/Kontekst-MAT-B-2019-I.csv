@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2019-I-1;4;4;MAT-B-09-001;MAT-B P01;Provjerava se decimalno zaokruživanje na različit broj decimalnih mjesta.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-2;4;4;MAT-B-09-006|MAT-B-09-001;MAT-B P01;S obzirom na otvorenost rubova broje se cijeli brojevi u ponuđenim intervalima.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-3;4;4;MAT-B-09-002;MAT-B P03;Razlikuje se predznak baze od predznaka ispred potencije i primjenjuje negativan eksponent.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-4;5;5;MAT-B-09-009;MAT-B P06;O mogućim realnim rješenjima zaključuje se iz nenegativnosti kvadrata.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-5;5;5;MAT-B-10-010;MAT-B P11;Djelomično. Udaljenost se računa iz koordinatnih razlika kao duljina spojnice.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-6;5;5;MAT-B-09-005;MAT-B P04;Zadana se formula preuređuje tako da se izdvoji tražena veličina.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-7;6;6;MAT-B-10-014|MAT-B-09-007;MAT-B P14|MAT-B P02;Bridovi kvadra prevode se u istu jedinicu i množe za izračun volumena.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-8;6;6;MAT-B-10-014;MAT-B P14;Djelomično. Prebrojavaju se osnovni i bočni bridovi trostrane piramide, kao sastavnica prostornog tijela.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-9;6;6;MAT-B-10-008;MAT-B P13;Unutarnji dodir i položaj središta određuju odnos polumjera za račun opsega manjeg kruga.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-10;6;6;MAT-B-09-007;MAT-B P02;Iz udjela tereta dobiva se početna masa, a nakon istovara ponovno se izračunava udio u ukupnoj masi.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-11;7;7;MAT-B-10-002|MAT-B-09-007;MAT-B P08|MAT-B P02;Dvije fiksne naknade i cijene montaže daju linearne modele troškova za usporedbu.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-12;7;7;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Nultočka se određuje iz uvjeta da pravilo funkcije daje vrijednost nula.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-13;7;7;MAT-B-10-003;MAT-B P09;Zadane točke parabole određuju pravilo kvadratne funkcije radi računa vrijednosti u novoj točki.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-14;8;8;MAT-B-10-005;MAT-B P17;Djelomično. Izmjenične količine grupiraju se u jednake parove i broji se eventualni preostali član.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-15;8;8;MAT-B-09-007;MAT-B P02;Dimenzije poda i ploča svode se na iste jedinice radi računanja potrebne količine ploča.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-16;8;8;MAT-B-09-007;MAT-B P02;Iz dvaju kumulativnih udjela određuju se veličine dviju skupina i njihov omjer.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-17;9;9;MAT-B-09-001;MAT-B P01;Izračunava se zadani brojevni izraz uz pravilan redoslijed računskih operacija.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-18;9;9;MAT-B-09-007;MAT-B P02;Zadani linearni sustav svodi se eliminacijom na jednadžbu s jednom nepoznanicom.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-19;10;10;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Zasebno se računaju prosječna plaća i promjena vrijednosti kupljene količine.;;;Skupina
+MAT-B-2019-I-19.1;10;10;MAT-B-10-015;MAT-B P16;Iz prva tri tablična podatka računa se prosječna mjesečna plaća.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-19.2;10;10;MAT-B-09-007;MAT-B P02;Početna jedinična vrijednost i postotna promjena određuju vrijednost ukupne količine.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-20;10;10;MAT-B-09-005;MAT-B P04;Odvojeno se sređuju polinomski i razlomljeni izrazi.;;;Skupina
+MAT-B-2019-I-20.1;10;10;MAT-B-09-005;MAT-B P04;Otvaraju se zagrade i reduciraju slični članovi.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-20.2;10;10;MAT-B-09-005;MAT-B P04;Dovršava se račun s algebarskim razlomcima, uključujući rastavljanje i kraćenje u zadanoj domeni.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-21;11;11;MAT-B-09-001|MAT-B-09-008;MAT-B P01|MAT-B P05;Zasebno se vrednuje izraz i određuje najveća moguća razlika.;;;Skupina
+MAT-B-2019-I-21.1;11;11;MAT-B-09-001;MAT-B P01;Brojevne vrijednosti uvrštavaju se u izraz i računaju prema prioritetu operacija.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-21.2;11;11;MAT-B-09-008|MAT-B-09-001;MAT-B P05|MAT-B P01;Najveća razlika dobiva se odabirom najvećeg umanjenika i najmanjeg umanjitelja.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-22;11;11;MAT-B-09-007|MAT-B-09-008;MAT-B P02|MAT-B P05;Zasebno se rješavaju linearna jednadžba s parametrom i nejednadžba.;;;Skupina
+MAT-B-2019-I-22.1;11;11;MAT-B-09-007;MAT-B P02;Linearni se parametarski zapis sređuje uz zadano ograničenje parametra.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-22.2;11;11;MAT-B-09-008;MAT-B P05;Otvaraju se zagrade i poništavaju kvadratni članovi radi rješavanja linearne nejednadžbe.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-23;12;12;MAT-B-09-009|MAT-B-09-011;MAT-B P06|MAT-B P10;Odvojeno se rješavaju kvadratna i eksponencijalna jednadžba.;;;Skupina
+MAT-B-2019-I-23.1;12;12;MAT-B-09-009;MAT-B P06;Jednadžba u faktorskom zapisu prevodi se u standardni kvadratni oblik i rješava.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-23.2;12;12;MAT-B-09-011;MAT-B P10;Djelomično. Eksponencijalna se jednadžba svodi na jednakost s jedinicom i rješava bez konteksta modeliranja.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-24;12;12;MAT-B-10-001|MAT-B-10-002;MAT-B P08;U dvama kontekstima primjenjuje se pravilo linearne funkcije.;;;Skupina
+MAT-B-2019-I-24.1;12;12;MAT-B-10-001|MAT-B-10-002;MAT-B P08;Iz početne vrijednosti funkcije i zadanoga povećanja određuje se pripadni argument.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-24.2;12;12;MAT-B-10-002;MAT-B P08;Kumulativni linearni model vrednuje se u dva različita tjedna radi količine sakupljene samo u petom i šestom tjednu.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-25;13;13;MAT-B-10-012|MAT-B-09-009|MAT-B-10-015|MAT-B-09-007;MAT-B P12|MAT-B P06|MAT-B P16|MAT-B P02;Zasebno se računa duljina u pravokutniku i kut kružnog dijagrama.;;;Skupina
+MAT-B-2019-I-25.1;13;13;MAT-B-10-012|MAT-B-09-009;MAT-B P12|MAT-B P06;Djelomično. Pravokutnost se koristi za jednadžbu o duljinama, uz odabir rješenja prema položaju točke.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-25.2;13;13;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Udio posjetitelja daje pripadni udio punoga kuta u kružnom dijagramu.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-26;14;14;MAT-B-10-014;MAT-B P14;Zasebno se računa površina četverokuta i uspoređuju volumeni tijela.;;;Skupina
+MAT-B-2019-I-26.1;14;14;;;Površina četverokuta računa se rastavljanjem prikazane skice na ravninske likove. Takav postupak nije obuhvaćen ishodima.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Povijesna iznimka
+MAT-B-2019-I-26.2;14;14;MAT-B-10-014;MAT-B P14;Iz jednakih baza i volumena uspoređuju se formule za visinu stošca i valjka.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-27;15;15;MAT-B-10-003|MAT-B-10-001|MAT-B-10-011|MAT-B-10-004;MAT-B P09|MAT-B P08|MAT-B P10;Isti grafovi daju tjeme parabole, nagib pravca i apscise sjecišta.;;;Skupina
+MAT-B-2019-I-27.1;15;15;MAT-B-10-003;MAT-B P09;Tjeme parabole očitava se iz zajedničke koordinatne skice.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-27.2;15;15;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Nagib pravca određuje se iz dviju točaka očitanih s mreže.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-27.3;15;15;MAT-B-10-003|MAT-B-10-004;MAT-B P09|MAT-B P08|MAT-B P10;Rješenja jednakosti očitavaju se kao apscise sjecišta dvaju grafova.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-28;16;16;MAT-B-10-015|MAT-B-09-007|MAT-B-10-002|MAT-B-10-001;MAT-B P16|MAT-B P02|MAT-B P08;Isti model goriva daje kapacitet, potrošnju i linearno pravilo.;;;Skupina
+MAT-B-2019-I-28.1;16;16;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Iz tablice se uzima početna količina goriva i pretvara u puni kapacitet prema zadanom udjelu.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-28.2;16;16;MAT-B-10-002;MAT-B P08;Očitana promjena goriva razmjerno se prevodi na zadanu prijeđenu udaljenost.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno
+MAT-B-2019-I-28.3;16;16;MAT-B-10-002|MAT-B-10-001;MAT-B P08;Početna količina i stalna potrošnja određuju formulu linearnoga modela goriva.;2b94aea2ab5e7e25edc430e6a90490612007910e62ca537d343bcf0e033481e0;1;Potvrđeno

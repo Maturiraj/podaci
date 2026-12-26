@@ -1,0 +1,46 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2025-II-1;6;6;MAT-B-09-001;MAT-B P01;Razlikuje se racionalan broj od iracionalne vrijednosti ponuđenoga korijena.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-2;6;6;MAT-B-09-001;MAT-B P01;Uvjet djeljivosti sa šest prevodi se u parnost i djeljivost zbroja znamenaka s tri.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-3;6;6;MAT-B-09-002;MAT-B P03;Zbroj dviju jednakih potencija zapisuje se izlučivanjem zajedničkoga faktora.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-4;7;7;MAT-B-09-004;MAT-B P03;Potencija s negativnim racionalnim eksponentom prevodi se u recipročni izraz s trećim korijenom.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-5;7;7;MAT-B-09-005;MAT-B P04;Članovi s nazivnikom i bez njega preuređuju se na jedan algebarski razlomak.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-6;7;7;MAT-B-09-007;MAT-B P02;Početna se cijena računa iz konačne cijene i preostalog postotnog udjela.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-7;8;8;MAT-B-09-007;MAT-B P02;Vrijeme punjenja i broj istovrsnih cijevi povezuju se obrnutom proporcionalnošću.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-8;8;8;MAT-B-09-008|MAT-B-09-006;MAT-B P05|MAT-B P01;Presijecaju se uvjeti dviju linearnih nejednadžbi i rezultat zapisuje intervalom.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-9;8;8;MAT-B-09-011;MAT-B P10;Djelomično. Zapis logaritamske jednakosti povezuje se s ekvivalentnim eksponencijalnim zapisom, bez modeliranja.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-10;8;8;MAT-B-10-001;MAT-B P08;U formulama linearnih funkcija provjeravaju se predznaci nagiba i nultočke.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-11;9;9;MAT-B-10-003;MAT-B P09;S grafa se očitava tjeme i smjer otvaranja parabole radi izbora odgovarajućega tjemenog oblika.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-12;9;9;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Prepoznaje se grafičko obilježje parnosti funkcije prema odgovarajućoj simetriji.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-13;10;10;MAT-B-10-005;MAT-B P17;Omjer uzastopnih članova geometrijskog niza omogućuje računanje prethodnoga člana.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-14;10;10;MAT-B-10-007;MAT-B N1;Omjer poznatih najkraćih stranica određuje mjerilo i time opseg sličnog trokuta.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-15;10;10;MAT-B-10-008;MAT-B P13;Prijeđeni put dijeli se opsegom kotača i broje se samo potpuni okretaji.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-16;10;10;MAT-B-10-014;MAT-B P14;Djelomično. Prepoznaje se sastav mreže pravilne piramide, što je predvještina računanja oplošja.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-17;11;11;MAT-B-10-009;MAT-B N2;Na skici kocke razlikuje se pravac paralelan ravnini od onih koji ju sijeku ili joj pripadaju.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-18;12;12;MAT-B-10-010;MAT-B P11;Zbrojene komponente dvaju vektora uspoređuju se s ponuđenim strelicama na mreži.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-19;13;13;MAT-B-10-015;MAT-B P16;Mod se očitava prema najčešćoj kombinaciji stabla i lista.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-20;13;13;MAT-B-10-016;MAT-B N3;Prebrojavaju se jednako vjerojatni slijedovi bacanja s traženom kombinacijom ishoda.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-21;14;14;MAT-B-09-001;MAT-B P01;Izračunava se složeni brojevni razlomak po prioritetu operacija s racionalnim brojevima.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-22;14;14;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Udio osvojenih bodova računa se kao postotak i povezuje s razredom iz tablice ocjena.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-23;14;14;MAT-B-09-002|MAT-B-09-005;MAT-B P03|MAT-B P04;Potencije iste baze pojednostavnjuju se, a zatim zbrajaju pripadni algebarski članovi.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-24;15;15;MAT-B-09-009;MAT-B P06;Iz nepotpune kvadratne jednadžbe prepoznaje se simetričnost njezinih korijena.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-25;15;15;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Iz pravila linearne funkcije određuju se točke za crtanje pravca. Ključ je grafički.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-26;15;15;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Iz prirodne domene racionalne funkcije izuzima se nultočka nazivnika.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-27;16;16;MAT-B-10-005;MAT-B P17;Zbroj aritmetičkoga niza dobiva se iz prvoga člana, razlike i zadanoga broja članova.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-28;16;16;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Ishodište i druga točka određuju nagib i jednadžbu pravca.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-29;16;16;MAT-B-10-006;MAT-B N1;Duljina težišnice dijeli se u omjeru koji određuje položaj težišta prema vrhu.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-30;16;16;MAT-B-10-012;MAT-B P12;Visina raspolavlja vršni kut i u nastalom pravokutnom trokutu dobiva se iz kraka i kosinusa.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-31;17;17;MAT-B-09-002;MAT-B P03;Zajednički znanstveno zapisani brojevi služe za standardizaciju zapisa i račun omjera.;;;Skupina
+MAT-B-2025-II-31.1;17;17;MAT-B-09-002;MAT-B P03;Pomakom decimalne točke vrijednost se prevodi u standardizirani znanstveni zapis.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-31.2;17;17;MAT-B-09-002;MAT-B P03;Omjer znanstvenih zapisa računa se dijeljenjem faktora i potencija desetice.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-32;18;18;MAT-B-10-013|MAT-B-10-007;MAT-B P12|MAT-B N1;Na zajedničkoj skici traže se dvije duljine, jedna iz poučka o kosinusu, a druga iz sličnosti trokuta.;;;Skupina
+MAT-B-2025-II-32.1;18;18;MAT-B-10-013;MAT-B P12;Poznate duljine dviju stranica i kut između njih daju traženu stranicu po poučku o kosinusu.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-32.2;18;18;MAT-B-10-007;MAT-B N1;Iz istog mjerila sličnosti i poznate odgovarajuće stranice računa se druga duljina.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-33;19;19;MAT-B-10-012|MAT-B-10-014;MAT-B P12|MAT-B P14;Zajednički pravokutni trokut služi za račun kuta i kao baza za volumen prizme.;;;Skupina
+MAT-B-2025-II-33.1;19;19;MAT-B-10-012;MAT-B P12;Manji kut pravokutnoga trokuta određuje se tangensom iz omjera kateta.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-33.2;19;19;MAT-B-10-014;MAT-B P14;Iz duljina kateta dobiva se površina baze, a iz visine volumen uspravne prizme.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-34;19;19;MAT-B-10-002|MAT-B-10-001;MAT-B P08;Zajednička taksi tarifa služi za račun dosega putovanja i zapisa formule cijene.;;;Skupina
+MAT-B-2025-II-34.1;19;19;MAT-B-10-002;MAT-B P08;Iz tarife se obrnutim računom računa krajnja udaljenost za zadani iznos.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-34.2;19;19;MAT-B-10-002|MAT-B-10-001;MAT-B P08;Za naplatno područje nakon početne udaljenosti postavlja se linearna formula broja započetih kilometara.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-35;20;21;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Dva zajednička kružna dijagrama služe za usporedbu promjena udjela i izračun ukupnog broja noćenja.;;;Skupina
+MAT-B-2025-II-35.1;21;21;MAT-B-10-015;MAT-B P16;Uspoređuju se promjene udjela po županijama između dva kružna dijagrama.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno
+MAT-B-2025-II-35.2;21;21;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Iz dijagrama se očitava postotak i prema poznatome broju noćenja izračunava ukupni broj.;3432b609d317f1f13b5706ca66f5c127daf28195298c6b9e64e48222263a1223;1;Potvrđeno

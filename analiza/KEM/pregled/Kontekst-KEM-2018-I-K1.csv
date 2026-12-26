@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2018-I-K1-P1;4;4;KEM-10-001;KEM-09;Razlikuje elementarnu tvar od spojeva među ponuđenim primjerima.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P2;4;4;KEM-10-002;KEM-09;Određuje vrstu koloidnoga sustava prema raspršenoj fazi i sredstvu.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P3;4;4;KEM-12-002;KEM-41;Uspoređuje topljivost tvari u vodi na temelju njihove građe.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P4;4;4;KEM-12-003;KEM-41;Uspoređuje agregacijska stanja elementarnih tvari pri sobnim uvjetima.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P5;5;5;KEM-13-011;KEM-41;Djelomično. Iz crteža jediničnih ćelija određuje broj atoma, a kristalne ćelije katalog izrijekom ne spominje.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P6;5;5;KEM-14-005;KEM-02;Prepoznaje izoelektronsku atomsku vrstu.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P7;6;6;KEM-13-004;KEM-35;Prikazan je hem, a ponuđena uloga iz ključa stručno je sporna jer hem prvenstveno veže kisik, dok se prijenos ugljikova dioksida odvija uglavnom na globinu i u plazmi.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Otvoreno
+KEM-2018-I-K1-P8;6;6;KEM-17-006;KEM-28;Prepoznaje boju plamena u pokusu dokazivanja halogena u organskome spoju.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P9;7;7;KEM-16-001;KEM-07;Iz dijagrama koncentracija određuje stehiometrijsku jednadžbu reakcije.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P10;7;7;KEM-12-003;KEM-41;Objašnjava utjecaj tlaka na temperaturu vrenja u zatvorenoj posudi.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P11;7;7;KEM-16-002;KEM-07;Računa broj molekula vodika potrebnih za potpuno hidrogeniranje zadane množine spoja.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P12;8;8;KEM-17-002;KEM-30;Predviđa produkt unutarmolekulske reakcije hidroksi-aldehida u kiselim uvjetima.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P13;8;8;KEM-17-002;KEM-28;Predviđa produkt adicije vode na alken.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P14;8;8;KEM-17-006;KEM-33;Ključ pretpostavlja pozitivnu Fehlingovu reakciju aromatskoga aldehida, a benzaldehid je u pravilu ne daje.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Otvoreno
+KEM-2018-I-K1-P15;8;8;KEM-16-009;KEM-22;Uspoređuje oksidacijske brojeve dušika u zadanim spojevima.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P16;9;9;KEM-16-009;KEM-22;Prepoznaje promjenu u kojoj dolazi do oksidacije.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P17;9;9;KEM-16-005;KEM-04;Na temelju reaktivnosti halogena određuje reakciju istiskivanja uz promjenu boje organskoga sloja.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P18;9;9;KEM-19-002;KEM-43;Razlikuje egzotermnu promjenu od endotermnih.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P19;9;9;KEM-17-002;KEM-28;Prepoznaje ugljikovodik koji s halogenovodikom daje adicijski produkt.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P20;10;10;KEM-11-006;KEM-08;Djelomično. Zaključuje kako zagrijavanje plina u zatvorenoj posudi utječe na gibanje molekula.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P21;10;10;KEM-16-002;KEM-07;Računa množinu lužine potrebne za neutralizaciju zadane otopine kiseline.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P22;10;10;KEM-15-005;KEM-41;Prepoznaje molekulu koja s vodom ne ostvaruje vodikove veze.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P23;11;11;KEM-17-003;KEM-31;Odabire jednadžbu ravnotežne hidrolize estera.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P24;11;11;KEM-14-013;KEM-05;Određuje vrstu veze između atoma u molekuli vode.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P25;11;11;KEM-19-004;KEM-43;Računa reakcijsku entalpiju obrnute reakcije s prepolovljenim koeficijentima.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P26;12;12;KEM-20-004;KEM-26;Odabire jednadžbe reakcija na elektrodama pri elektrolizi vodene otopine soli.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P27;12;12;KEM-16-006;KEM-23;Procjenjuje uvjete u kojima je korozija željeza najbrža.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P28;12;12;KEM-20-005;KEM-24;Pomoću Voltina niza odabire metal koji istiskuje željezo iz otopine.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P29;12;12;KEM-20-007;KEM-26;Računa trajanje elektrolize potrebno za izlučivanje zadane mase bakra.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P30;12;12;KEM-20-001;KEM-25;Djelomično. Prepoznaje galvanski članak među svakodnevnim proizvodima.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P31;13;13;KEM-17-010;KEM-42;Na temelju dijagrama parcijalnoga tlaka reaktanta procjenjuje promjenu brzine reakcije s vremenom.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P32;14;14;KEM-17-011;KEM-42;Prepoznaje djelovanje inhibitora na brzinu reakcije.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P33;14;14;KEM-17-011;KEM-42;Djelomično. Prepoznaje katalitičko djelovanje enzima preko energije aktivacije.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P34;14;14;KEM-17-009;KEM-42;Pitanje se odnosi na dušikov(II) oksid, a ponuđeni odgovori označavaju dušikov(IV) oksid (tiskarska pogreška).;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Otvoreno
+KEM-2018-I-K1-P35;14;14;KEM-17-008;KEM-42;Odabire izraz za prosječnu brzinu reakcije prema stehiometrijskim koeficijentima.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P36;15;15;KEM-18-001;KEM-17;Iz izraza za tlačnu konstantu ravnoteže određuje pripadnu jednadžbu reakcije.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P37;15;15;KEM-13-011;KEM-19;Djelomično. Iz titracijske krivulje prepoznaje o kojoj je titraciji riječ.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P38;16;16;KEM-19-007;KEM-43;Predviđa utjecaj porasta temperature na zasićenu otopinu soli koja se endotermno otapa.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P39;16;16;KEM-13-011;KEM-09;Iz dijagrama topljivosti plina zaključuje o uvjetima najvećega oslobađanja plina.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P40;17;17;KEM-11-010;KEM-09;Preračunava množinsku koncentraciju zasićene otopine u maseni udio.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P41;17;17;KEM-13-003;KEM-21;Prepoznaje jednadžbu koja ne prikazuje ravnotežu u puferskoj otopini.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P42;17;17;KEM-12-009;KEM-35;Djelomično. Iz protoniranoga oblika aminokiseline zaključuje o kiselosti otopine.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P43;18;18;KEM-11-002;KEM-45;Razlikuje ekstenzivno svojstvo od intenzivnih.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno
+KEM-2018-I-K1-P44;18;18;;;Određuje broj značajnih znamenaka, što današnji katalog ne obuhvaća.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Povijesna iznimka
+KEM-2018-I-K1-P45;18;18;KEM-13-011;KEM-45;Očitava temperaturu s crteža termometra.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;1;Potvrđeno

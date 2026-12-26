@@ -1,0 +1,35 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2023-I-K2-P1.1;4;4;KEM-13-014;KEM-27;Crta strukturnu formulu cikličkog alkena prema nazivu.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;2;Potvrđeno
+KEM-2023-I-K2-P1.2;4;4;KEM-13-012;KEM-16;Imenuje anorgansku sol prema formuli.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;2;Potvrđeno
+KEM-2023-I-K2-P2.1;5;5;KEM-16-008;KEM-15;Piše jednadžbu otapanja soli s agregacijskim stanjima.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;2;Potvrđeno
+KEM-2023-I-K2-P2.2;5;5;KEM-12-007;KEM-09;Računa masu soli potrebnu za zadano sniženje ledišta.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;2;Potvrđeno
+KEM-2023-I-K2-P3;6;6;KEM-20-007;KEM-26;Računa masu metala istaloženog elektrolizom.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;2;Potvrđeno
+KEM-2023-I-K2-P4.1;7;7;KEM-11-009;KEM-09;Računa masu soli topljive u zadanoj masi vode iz sastava zasićene otopine.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;2;Potvrđeno
+KEM-2023-I-K2-P4.2;7;7;KEM-11-011;KEM-09;Procjenjuje je li pripremljena otopina zasićena.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P5.1;8;8;KEM-11-005;KEM-06;Računa broj atoma vodika u zadanoj masi spoja.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P5.2;8;8;KEM-14-002;KEM-29;Iz broja asimetričnih ugljikovih atoma određuje broj stereoizomera.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P6.1;9;9;KEM-16-007;KEM-13;Predviđa produkt reakcije metala s koncentriranom kiselinom.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P6.2;9;9;KEM-19-007;KEM-43;Povezuje utjecaj zagrijavanja na topljivost s odnosom entalpija otapanja.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P6.3;9;9;KEM-12-012;KEM-19;Jednadžbom hidrolize objašnjava kiselost otopine soli.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P7.1;10;10;KEM-18-002;KEM-17;Računa tlačnu konstantu ravnoteže iz grafa.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P7.2;10;10;KEM-18-003;KEM-17;Iz grafa određuje vrijeme uspostave ravnoteže.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P7.3;10;10;KEM-17-009;KEM-42;Računa prosječnu brzinu reakcije iz promjene parcijalnog tlaka.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P8.1;11;11;KEM-20-003;KEM-25;Iz napona članka određuje nepoznati metal.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P8.2;11;11;KEM-20-001;KEM-25;Shematski prikazuje galvanski članak.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P8.3;11;11;KEM-20-004;KEM-25;Piše ukupnu jednadžbu reakcije u članku.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;3;Potvrđeno
+KEM-2023-I-K2-P9.1;12;12;KEM-19-004;KEM-43;Računa reakcijsku entalpiju iz oslobođene topline i mase.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;4;Potvrđeno
+KEM-2023-I-K2-P9.2;12;12;KEM-19-006;KEM-44;Crta entalpijski dijagram egzotermne reakcije.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;4;Potvrđeno
+KEM-2023-I-K2-P9.3;12;13;KEM-13-004;KEM-33;Svrstava šećer u skupinu biomolekula.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;4;Potvrđeno
+KEM-2023-I-K2-P9.4;12;13;KEM-17-004;KEM-33;Piše jednadžbu alkoholnog vrenja.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;4;Potvrđeno
+KEM-2023-I-K2-P10.1;14;14;KEM-12-010;KEM-19;Računa pH iz koncentracije oksonijevih iona.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;4;Potvrđeno
+KEM-2023-I-K2-P10.2;14;14;KEM-18-007;KEM-20;Računa stupanj ionizacije slabe kiseline iz konstante.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;4;Potvrđeno
+KEM-2023-I-K2-P10.3;14;15;KEM-18-007;KEM-20;Prosuđuje vrijednost konstante ionizacije nakon razrjeđivanja.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;4;Potvrđeno
+KEM-2023-I-K2-P10.4;15;15;KEM-14-003;KEM-05;Crta Lewisovu strukturu iona.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;4;Potvrđeno
+KEM-2023-I-K2-P11.1;16;16;KEM-16-009;KEM-22;Određuje redukcijsko sredstvo u reakciji.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;4;Potvrđeno
+KEM-2023-I-K2-P11.2;16;16;KEM-16-003;KEM-10;Određuje mjerodavni reaktant iz množina i broja čestica.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;4;Potvrđeno
+KEM-2023-I-K2-P11.3;16;17;KEM-16-004;KEM-11;Računa iskorištenje reakcije.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;5;Potvrđeno
+KEM-2023-I-K2-P11.4;16;17;KEM-15-003;KEM-03;Piše elektronsku konfiguraciju iona prijelaznog metala.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;5;Potvrđeno
+KEM-2023-I-K2-P12.1;18;18;KEM-17-002;KEM-31;Predviđa produkt lužnate hidrolize estera.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;5;Potvrđeno
+KEM-2023-I-K2-P12.2;18;18;KEM-17-002;KEM-31;Predviđa produkt kisele hidrolize estera.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;5;Potvrđeno
+KEM-2023-I-K2-P12.3;18;18;KEM-17-005;KEM-31;Određuje vrstu reakcije nastajanja estera.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;5;Potvrđeno
+KEM-2023-I-K2-P12.4;18;19;KEM-16-009;KEM-22;Određuje oksidacijski broj ugljika u karbonilnoj skupini.;3651abedcd28a16ece62782fa6ad0874d6022a21d8050fcb1d7f135601a8860a;5;Potvrđeno

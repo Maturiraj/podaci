@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2018-I-K2-P26;4;4;FIZ-D23-008|FIZ-D23-010;FIZ-09|FIZ-10;Broj orbitalnih okreta Mjeseca u zadanom vremenu pretvara se u kutnu brzinu.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;1;Potvrđeno
+FIZ-2018-I-K2-P27;5;5;FIZ-D24-005;FIZ-15;Dodati da je riječ o idealnom (Carnotovu) stroju.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;1;Potvrđeno
+FIZ-2018-I-K2-P28;6;6;FIZ-D25-008;FIZ-21;U serijskom RLC spoju se najprije određuje razlika kapacitivnog i induktivnog otpora pa ukupna impedancija.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;1;Potvrđeno
+FIZ-2018-I-K2-P29;7;7;FIZ-D25-010;FIZ-22;Iz perioda matematičkog njihala određuje se duljina niti prema modelu malih otklona.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;1;Potvrđeno
+FIZ-2018-I-K2-P30;8;8;FIZ-D26-009;FIZ-29;Jednadžba beta minus raspada određuje protonski broj i broj neutrona jezgre potomka.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;2;Potvrđeno
+FIZ-2018-I-K2-P31;9;9;FIZ-D23-014;FIZ-12;Brzine u užem i širem dijelu cijevi povezuju se kontinuitetom. Bernoullijeva jednadžba zatim daje statički tlak.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;2;Potvrđeno
+FIZ-2018-I-K2-P32;10;10;FIZ-D24-004|FIZ-D23-006;FIZ-15|FIZ-08;Voda je već na vrelištu pa energija isparavanja u zadanom vremenu određuje snagu grijača.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;2;Potvrđeno
+FIZ-2018-I-K2-P33;11;11;FIZ-D24-007|FIZ-D22-012;FIZ-16|FIZ-06;Pri lebdenju kuglice odbojna električna sila između dviju kuglica uravnotežuje težinu.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;2;Potvrđeno
+FIZ-2018-I-K2-P34;12;12;FIZ-D23-005|FIZ-D23-007;FIZ-08;Promjena kinetičke energije povezuje se s radom stalne sile otpora na danoj dionici.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;2;Potvrđeno
+FIZ-2018-I-K2-P35;13;13;FIZ-D25-006|FIZ-D24-012|FIZ-D24-014;FIZ-21|FIZ-18|FIZ-19;Promjena magnetskog toka stvara inducirani napon, a otpor obruča određuje ukupni preneseni naboj.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;2;Potvrđeno
+FIZ-2018-I-K2-P36;14;14;FIZ-D26-001;FIZ-25;Djelomično. Povećanje i razmak predmeta i slike povezuju se jednadžbom konkavnog zrcala. Kataloška razrada izričito navodi ravno zrcalo.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;3;Potvrđeno
+FIZ-2018-I-K2-P37;15;15;FIZ-D26-011;FIZ-29;Maseni udio radioizotopa i molarna masa daju broj jezgara za račun aktivnosti iz vremena poluraspada.;b2b3262e8f01fee15bb41b96fd63b760c9c2c893ab7d1211c3fd8a9ea02de2ae;3;Potvrđeno

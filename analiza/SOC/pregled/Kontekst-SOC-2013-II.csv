@@ -1,0 +1,61 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2013-II-P1;4;4;SOC-09-001;S01;Djelomično. Prepoznaje se srodna znanost prema proučavanju moći i vlasti.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P2;4;4;SOC-09-011;S08;Djelomično. Imenuje se stajalište koje društvo objašnjava polazeći od pojedinačnih djelovanja.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P3;4;4;SOC-11-013;S24;Uloga se određuje kao očekivano ponašanje u situaciji.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P4;4;4;SOC-09-013;S08;Rani teorijski pristup prepoznaje se prema traženju zakonitosti razvoja.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P5;5;5;SOC-09-013;S08;Autor se prepoznaje prema racionalizaciji kao opisu modernoga društva.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P6;5;5;SOC-11-014;S06;Imenuju se dva elementa koja Giddens povezuje teorijom strukturacije.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P7;5;5;SOC-10-007;S13;Vrsta jednakosti razlikuje se prema jednakom ishodu unatoč različitim okolnostima.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P8;5;5;SOC-09-003;S03;Metoda se identificira prema sudjelovanju istraživača u svakodnevnom životu navijačke grupe.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P9;5;5;SOC-11-012;S24;Djelomično. Formalna se organizacija razvrstava prema vrsti poticaja članovima.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P10;6;6;SOC-11-007;S22;Djelomično. Pokret se svrstava u posebnoj tipologiji prema cilju zaštite postojećih obrazaca.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P11;6;6;SOC-11-006;S22;Gomila se razvrstava prema prijelazu u namjerno nasilje.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P12;6;6;SOC-10-009;S14;Otvoreni se sustav razlikuje prema mogućnosti promjene društvenog položaja.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P13;6;6;SOC-10-010;S15;Primjer se identificira prema smjeru kretanja kroz društvenu hijerarhiju.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P14;6;6;SOC-11-002;S09;Vrsta norma identificira se prema ozbiljnosti sankcije.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P15;7;7;SOC-10-001;S09;Gradska se baština razvrstava prema vrsti kulturnog sadržaja.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P16;7;7;SOC-11-008;S23;Imenovanje procesa temelji se na izgradnji identiteta i prijenosu kulturnih obrazaca.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P17;7;7;SOC-11-010;S23;Identificira se čimbenik koji djeluje i u ranijem i u kasnijem učenju društvenih obrazaca.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P18;7;7;SOC-10-012;S16;Refleksivnost se povezuje sa svjesnim oblikovanjem i preispitivanjem identiteta.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P19;7;7;SOC-10-002;S10;Djelomično. Ritual se klasificira prema funkciji jačanja društvene povezanosti.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P20;8;8;SOC-10-018;S19;Suvremeni brak identificira se prema promjeni očekivanja o partnerstvu.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P21;8;8;SOC-10-008;S14;Perspektiva se prepoznaje prema tumačenju škole kao mehanizma održavanja nejednakosti.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P22;8;8;SOC-09-008;S05;Djelomično. Identificira se obilježje određenoga modela serijske industrijske proizvodnje.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P23;8;8;SOC-09-008;S05;Djelomično. Suvremena faza kapitalizma prepoznaje se prema načinu korporativnog vlasništva.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P24;8;8;SOC-11-015;S25;Djelomično. Iz opcija se prepoznaje javno organiziranje koje pripada civilnom društvu.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P25;9;9;SOC-11-007;S22;Feministički se pokret razvrstava prema području i cilju djelovanja.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P26;9;9;SOC-09-013;S08;Durkheimovo se objašnjenje religije prepoznaje prema učinku štovanja svetoga.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P27;9;9;SOC-11-020;S25;Iz ponuđenih se značajki odabire ona koja pokazuje slabljenje institucionalnog utjecaja religije.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P28;9;9;SOC-11-020;S25;Imenuje se pomak religije iz javne u osobnu sferu.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P29;9;9;SOC-11-021;S26;Društveno djelovanje prepoznaje se prema postupcima zaštite okoliša.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P30;10;10;;;Traži se autorstvo posebnog koncepta urbane sociologije, bez tumačenja promjena u društvu.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Povijesna iznimka
+SOC-2013-II-P31;11;11;SOC-09-001|SOC-09-011;S01|S08;Razlikuju se sociološka i politološka pitanja te se imenuje odgovarajuće stajalište.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P32;11;11;SOC-09-007|SOC-09-011;S06|S08;Razina svakodnevnih interakcija povezuje se s teorijom koja ih proučava.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P33;11;11;SOC-09-013;S08;Navode se dvije funkcije rituala u Durkheimovu tumačenju religije.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P34;11;11;SOC-10-008|SOC-11-015;S14|S25;Povezuju se funkcionalističko opravdanje stratifikacije i institucija koja osposobljava za uloge.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P35;12;12;SOC-11-004|SOC-10-005;S21|S12;Razlikuje se svrha organizirane grupe i grupa u kojoj se uči devijantno ponašanje.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P36;12;12;SOC-09-013;S08;Weberov proces nastanka birokracije povezuje se s njezinim konkretnim obilježjem.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P37;12;12;SOC-10-007;S13;Razlikuju se hijerarhijska nejednakost i razlikovanje među pojedincima bez rangiranja.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P38;12;12;SOC-11-017|SOC-10-010;S24|S15;Razlikuju se način zauzimanja položaja i vrsta kretanja u slojevitom društvu.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P39;12;12;SOC-11-008|SOC-11-002;S23|S09;Usvajanje norma povezuje se s ponašanjem koje ne zahtijeva izravnu kontrolu.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;1;Potvrđeno
+SOC-2013-II-P40;13;13;SOC-10-001|SOC-11-023;S09|S26;Promjenjivost kulture povezuje se sa sastavnicom kojom se znanje pohranjuje i prenosi.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P41;13;13;SOC-09-010;S09;Djelomično. Prema mjerilu prosudbe identificira se stav prema tuđim normama.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P42;13;13;SOC-11-009|SOC-10-019;S23|S19;U dvama situacijskim primjerima razlikuje se učenje očekivanja u rodnim i obiteljskim ulogama.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P43;13;13;SOC-10-011;S16;Djelomično. Osobni identitet primjenjiv je dio pitanja, dok identifikacija političke ideologije izlazi iz užeg ishoda.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P44;13;13;SOC-10-017|SOC-10-020;S17|S19;Funkcije obitelji povezuju se s prijenosom dijela zadaća drugim ustanovama.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P45;14;14;SOC-10-008|SOC-10-007;S14|S13;Razlikuju se škola kao ideološko sredstvo i posebno konfliktno tumačenje svrhe kvalifikacija.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P46;14;14;SOC-09-013;S07;Djelomično. Prenosiva je veza klasičnoga autora i materijalističke analize društva, uz zaseban naziv ideologije.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P47;14;14;SOC-09-013|SOC-11-015;S08|S25;Uspoređuju se temelji legitimne vlasti i njihova kombinacija u zadanom primjeru.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P48;14;14;;;Traže se poseban oblik religioznosti i naziv pokreta prema njegovu odnosu prema vjeri, bez objašnjenja društvenog procesa.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Povijesna iznimka
+SOC-2013-II-P49;14;14;;;Traže se nazivi tipova religijskih organizacija prema odnosu prema dominantnim društvenim vrijednostima.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Povijesna iznimka
+SOC-2013-II-P50;15;15;SOC-11-021;S26;Povezuju se autorstvo pojma suvremenih rizika i obilježje njihova dosega.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P51;16;16;SOC-09-011|SOC-10-008;S08|S14;Razlikuju se makroperspektive i objašnjava se funkcionalistička uloga stratifikacije.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P52;16;16;SOC-09-003;S03;Navode se kvalitativne metode i njihova uporaba kod Goffmana.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P53;17;17;SOC-10-008;S14;Uspoređuje se Marxov kriterij sredstava za proizvodnju s Weberovim dodatnim dimenzijama.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;2;Potvrđeno
+SOC-2013-II-P54;17;17;SOC-10-005;S12;Identificira se mikroperspektiva i objašnjava način na koji tumači devijantnost.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;3;Potvrđeno
+SOC-2013-II-P55;18;18;SOC-11-023;S26;Djelomično. Imenovati vrstu kulturne promjene, opisati difuziju i imenovati lokalno prilagođavanje globalnih dobara.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;3;Potvrđeno
+SOC-2013-II-P56;18;18;SOC-10-011|SOC-10-001;S16|S09;Razlikuju se vrste identiteta i daju primjeri nematerijalne kulture koji ih oblikuju.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;3;Potvrđeno
+SOC-2013-II-P57;19;19;SOC-10-008|SOC-10-007;S14|S13;Objašnjava se održavanje stratifikacije kroz obrazovanje i mehanizam nejednakoga uspjeha.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;3;Potvrđeno
+SOC-2013-II-P58;19;19;SOC-09-008|SOC-11-024;S05|S27;Castellsovi nazivi društva i poretka povezuju se s učinkom suvremene tehnologije.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;3;Potvrđeno
+SOC-2013-II-P59;20;20;SOC-09-013;S08;Uspoređuju se Marxovo i Weberovo tumačenje religije i njezine veze s društvenim promjenama.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;3;Potvrđeno
+SOC-2013-II-P60;20;20;SOC-11-021|SOC-11-024;S26|S27;Globalno se povezivanje identificira i objašnjava prema tehnološkom čimbeniku.;8b393995188c4587f288c59df094626cda7751a77b69274d69443b3baadb82c2;3;Potvrđeno

@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2014-II-K2-P45.1;4;4;BIO-38-002;BIO-07;Povezuje označeni dio energetske molekule s pohranom kemijske energije.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P45.2;4;4;BIO-11-002;BIO-02;Prepoznaje polimer koji nastaje od prikazanoga monomera.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P45.3;4;4;BIO-11-002;BIO-02;Razlikuje tri sastavna dijela prikazanog nukleotida.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P45.4;4;4;BIO-38-002;BIO-07;Prepoznaje puni naziv označene energetske molekule.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P46.1;5;5;BIO-12-002;BIO-18;Prepoznaje homologne kromosome u bivalentu.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P46.2;5;5;BIO-12-002;BIO-18;Određuje broj molekula DNA u bivalentu.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P46.3;5;5;BIO-12-002;BIO-18;Prepoznaje haploidnu stanicu na prikazu.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P46.4;5;5;BIO-45-004;BIO-26;Povezuje istraživače s otkrićem strukture DNA.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P47.1;6;6;BIO-11-006;BIO-04;Prepoznaje prikazani stadij prirodnoga ciklusa bakteriofaga.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P47.2;6;6;BIO-11-006;BIO-04;Prepoznaje označene sastavnice bakteriofaga na shemi.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P47.3;6;6;BIO-11-006;BIO-04;Razvrstava bakteriofag prema vrsti nasljedne molekule.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P47.4;6;6;BIO-19-003;BIO-18;Povezuje prirodnu virusnu infekciju s rizikom nekontrolirane diobe ljudskih stanica.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P48.1;7;7;BIO-13-003;BIO-01;Identificira označene dijelove stabljike u presjeku.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P48.2;7;7;BIO-15-001;BIO-05;Iz rasporeda tkiva prepoznaje tip biljke.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P48.3;7;7;BIO-13-003;BIO-01;Prepoznaje označeno biljno tkivo u presjeku.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P48.4;7;7;BIO-12-004;BIO-09;Povezuje građu stabljike jednosupnica s ograničenim sekundarnim rastom.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P49.1;8;8;BIO-24-005;BIO-19;Prepoznaje spolno zrelu generaciju klobuka na prikazu.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P49.2;8;8;BIO-24-001;BIO-19;Povezuje polip s njegovim nespolnim načinima razmnožavanja.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P49.3;8;8;BIO-20-003;BIO-14;Prepoznaje tip živčanoga sustava žarnjaka.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P49.4;8;8;BIO-15-001;BIO-05;Prepoznaje skupinu žarnjaka prema izgledu i zadružnoj organizaciji.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P50.1;9;9;BIO-48-002;BIO-27;Očitava maksimum krivulje sekundarnoga imunosnog odgovora.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P50.2;9;9;BIO-48-002;BIO-27;Na vremenskoj osi određuje dan vršne koncentracije protutijela.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P50.3;9;9;BIO-18-005;BIO-13;Povezuje prikazanu krivulju protutijela s prethodnom izloženošću antigenu.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P50.4;9;9;BIO-18-005;BIO-13;Povezuje zaštitu od rubeole s preventivnom imunizacijom.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P51.1;10;10;BIO-13-003;BIO-01;Uspoređuje mikrostrukturirana obilježja zdravoga i promijenjenoga koštanog tkiva.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P51.2;10;10;BIO-18-001;BIO-13;Prepoznaje patološko stanje kostiju iz prikaza.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P51.3;10;10;BIO-16-005;BIO-10;Povezuje nedostatak vitamina s patološkim stanjem kostiju.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P51.4;10;10;BIO-13-003;BIO-01;Povezuje crvenu koštanu moždinu sa stvaranjem krvnih stanica.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P52.1;11;11;BIO-29-006;BIO-20;Određuje genotip nositeljice alela za hemofiliju.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P52.2;11;11;BIO-29-006;BIO-20;Određuje genotip sina s hemofilijom.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P52.3;11;11;BIO-29-006;BIO-20;Iz spolno vezanoga križanja određuje genotip označenog potomka.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P52.4;11;11;BIO-29-006;BIO-20;Iz rodoslovlja odrediti može li par dobiti oboljelu kćer i prikazati križanje, koje se jednoznačno izvodi iako dodatak ključu nije u arhivu.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P53.1;12;12;BIO-15-002;BIO-05;Povezuje pojavu obilježja s evolucijskim razvojem skupine kralježnjaka.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P53.2;12;12;BIO-32-003;BIO-22;Imenuje evolucijski proces koji dovodi do sličnosti nesrodnih skupina.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P53.3;12;12;BIO-32-003;BIO-22;Prepoznaje razvojnu disciplinu koja pridonosi evolucijskim dokazima.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P53.4;12;12;BIO-32-003;BIO-22;Povezuje obilježje punoglavca s evolucijskim srodstvom riba i vodozemaca.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P54.1;13;13;BIO-48-003;BIO-27;Iz analize uzorka prepoznaje moguća metalna onečišćivala.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P54.2;13;13;BIO-43-003;BIO-24;Sastavlja tročlani hranidbeni lanac od prikazanih organizama.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P54.3;13;13;BIO-43-003;BIO-24;Povezuje položaj u lancu s nakupljanjem metala u tijelima organizama.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno
+BIO-2014-II-K2-P54.4;13;13;BIO-35-001;BIO-23;Povezuje prisutnost organizama s pokazateljima kvalitete vodnog staništa.;5edaa815faea11b4e6005f59ca5da34d5f1cbbf018ac97546e4e4e6885291e61;2;Potvrđeno

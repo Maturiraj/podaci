@@ -1,0 +1,45 @@
+A 2 0 156 12 Razlučiti govornikov zaključak o odlukama od prisjećanja na ponašanje u djetinjstvu.
+A 2 31 187 12 Prepoznati kako osobni cilj utječe na spremnost govornika da promijeni navike.
+A 2 62 218 14 Zaključiti zašto govornik dovodi u pitanje čekanje određenog datuma za promjenu.
+A 2 93 249 12 Odvojiti opis obiteljske prakse od njezina učinka na ustrajnost.
+A 2 119 275 12 Razlikovati stav o važnosti datuma od općenitog savjeta o promjeni mišljenja.
+A 4 4 34 14 Protumačiti preneseno značenje izraza o prihvaćanju tuđih briga i očekivanja prijatelja.
+A 4 58 98 13 Razlučiti kako čitateljica bira knjige od načina na koji njezini prijatelji dobivaju preporuke.
+A 4 133 167 14 Odrediti razlog preseljenja iz opisa svakodnevice i odvojiti ga od mišljenja roditelja.
+A 4 196 228 11 Razlikovati svrhu obraćanja kolegama od najave budućeg izvještavanja.
+A 4 255 289 13 Prepoznati koji se volonteri trenutačno traže i za koje su poslove mjesta popunjena.
+A 4 318 359 13 Razlikovati vrijeme gubitka predmeta, trajanje potrage i datum stare fotografije.
+A 4 394 432 14 Povezati procjenu vještine posjetitelja s ponašanjem lokalnih sportaša.
+A 4 466 505 12 Razlučiti promjenu stanovanja studenata od pojedinosti o režijama i ugovoru.
+A 6 8 175 13 Usporediti cijene triju nekretnina prema neizravnim opisima troška.
+A 6 27 194 13 Razlikovati način oglašavanja kuće od naknadnog slanja fotografija vlasnika.
+A 6 63 230 14 Pratiti na koju se kuću odnosi usporedba stanja prozora i pročelja.
+A 6 84 251 13 Usporediti stupnjeve opremljenosti kuća i mogućnost unošenja opreme za vježbanje.
+A 6 109 276 13 Razlučiti stvarnu prometnu vezu od želje za postajom u blizini.
+A 6 138 305 13 Razlikovati parkiralište uz kuću od garaže koja pripada roditeljima.
+A 8 7 186 13 Razlučiti prve skupljene predmete od ranog dojma na tržnici i kasnijeg rođendanskog dara.
+A 8 37 216 13 Prepoznati koji kriterij odabira vrijedi i nakon promjene financijskih i prostornih uvjeta.
+A 8 63 242 13 Odvojiti neposredan povod za izdvajanje novina iz zbirke od posljedica za obitelj.
+A 8 95 274 12 Usporediti dugoročnu promjenu interesa s nedavnim kupnjama i budućim planovima.
+A 8 122 301 13 Pratiti vremenske oznake pri promjeni načina nabave predmeta.
+A 8 150 329 14 Iz osobnog opisa navika zaključiti motiv i odvojiti ga od tuđih tumačenja.
+B 2 0 63 6 Prepoznati što govornik obećava nakon promjene dogovora.
+B 2 11 74 6 Razlikovati predmet koji je pronađen od dogovora o susretu.
+B 2 23 86 6 Razlučiti traženu radnju od informacije o izletu u slučaju lošeg vremena.
+B 2 35 98 6 Povezati izraz za promjenu sportskog rasporeda s molbom upućenom sugovornici.
+B 2 46 109 6 Odrediti što primatelj treba učiniti nakon već dogovorenog susreta.
+B 4 1 32 7 ?Preslušati slovkanje prezimena jer se prolazi razlikuju u bilježenju dvostrukog suglasnika.
+B 4 61 88 7 Odvojiti plaćeni iznos od prvotne cijene i najvećeg prihvatljivog troška.
+B 4 111 143 8 Razlikovati osjećaje govornika i njegova brata tijekom projekcije.
+B 4 170 215 7 Usporediti troškove po zemljama i izostaviti ukupni prosjek.
+B 4 255 287 8 Prepoznati povod sadašnjeg okupljanja za razliku od prošlog slavlja i moguće objave.
+B 6 12 129 7 Razlikovati razlog redovitih putovanja od osobne ambicije i oklade.
+B 6 31 148 7 Utvrditi životno razdoblje prvog putovanja prema školovanju i mogućnosti financiranja.
+B 6 49 166 7 Razlučiti što agencija nudi od usluga koje izričito isključuje.
+B 6 76 193 7 Razlikovati sadašnji kanal informiranja od prijašnjih oglasa.
+B 6 102 219 7 Usporediti preporučeno razdoblje posjeta s mjesecima vrućine i kiše.
+B 8 0 105 7 Razlučiti sadašnji kapacitet parka od najavljenog povećanja i budućeg ukupnog broja.
+B 8 16 121 7 Utvrditi koja atrakcija prestaje raditi za kiše i za koju postoji zaštita.
+B 8 37 142 7 Usporediti donju i gornju granicu visine s iznimkom od ograničenja.
+B 8 59 164 7 Odvojiti pravilo o osobnim stvarima u ovom parku od preporuka drugdje.
+B 8 77 182 7 Razlikovati usluge uključene u ulaznicu od aktivnosti s dodatnom naknadom.

@@ -1,0 +1,37 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2020-II-P1;4;4;INF-09-002;INF-03;Objašnjava što se događa s datotekom pri premještanju u koš.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P2;4;4;INF-09-012;INF-21;Djelomično. Prepoznaje zašto autor koristi licencu Creative Commons pri dijeljenju sadržaja.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P3;4;4;INF-09-010;INF-20;Povezuje mrežnu kraticu sa slanjem elektroničke pošte.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P4;4;4;INF-09-010;INF-20;Razlikuje web-preglednike od druge vrste mrežnoga programa.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P5;5;5;INF-09-009;INF-18;Određuje kako označiti apsolutnu referencu na ćeliju u formuli.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P6;5;5;INF-09-001;INF-01;Provjerava pripadaju li svi uređaji skupine izlaznim jedinicama.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P7;5;5;INF-09-001;INF-01;Djelomično. Povezuje osnovne spremnike boja sa svojstvom tintnoga pisača.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P8;5;5;INF-09-001;INF-01;Djelomično. Prepoznaje materijal povezan s izradom računalnih sklopova. Čestica je o tehnologiji izrade.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P9;5;5;INF-09-004;INF-04;Pretvara ili neposredno uspoređuje zapise prema broju jedinica u binarnom prikazu.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P10;6;6;INF-09-004;INF-04;Povezuje dvostruku vrijednost s pomicanjem znamenaka binarnog zapisa.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P11;6;6;INF-09-004;INF-05;Iz širine proširenoga ASCII koda izvodi broj mogućih kodnih vrijednosti.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P12;6;6;INF-09-005;INF-06;Prepoznaje logičku jednadžbu koja odgovara vezama i elementima prikazanoga sklopa.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P13;7;7;INF-09-005;INF-06;Povezuje zbrajanje dvaju bitova s ponašanjem izlaza i prijenosa sklopa.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P14;7;7;INF-09-004;INF-05;Iz zadane veličine bitmape i promjene dubine boje računa novu veličinu slike.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P15;8;8;INF-09-007;INF-09;Djelomično. Prepoznaje pravila sintakse programskoga jezika. Veza s aktualnim ishodom jest valjan zapis izraza.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P16;8;8;INF-09-007;INF-09;Odabire ekvivalentan programski izraz praćenjem zagrada i prioriteta operatora.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P17;9;9;INF-09-008;INF-13;Bira algoritam koji izdvaja znamenke i broji samo neparne.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P18;10;10;INF-09-008;INF-12;Dopunjuje uvjet petlje koja zbraja dopuštene dvoznamenkaste brojeve.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P19;11;11;INF-09-009;INF-18;Piše tabličnu formulu koja na raspon cijena primjenjuje funkciju minimuma.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P20;11;11;INF-09-010;INF-20;Djelomično. Iz veličine datoteke i trajanja internetskog prijenosa računa brzinu preuzimanja.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P21;12;12;INF-09-004;INF-04;Zapisuje prethodnika broja u heksadekadskome sustavu.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P22;12;12;INF-09-004;INF-05;Iz kapaciteta medija i veličine postojećih datoteka računa preostali prostor.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P23;12;12;INF-09-005;INF-06;Pojednostavnjuje zadani izraz na najmanji broj logičkih operacija.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P24;13;13;INF-09-008;INF-11;Određuje ispis praćenjem ažuriranja rezultata kroz brojačku petlju.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P25;13;13;INF-09-008;INF-13;Prati učinak uvjeta na ažuriranje rezultata unutar brojačke petlje.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P26;14;14;INF-09-008;INF-10;Prati ugniježđene uvjete i dodjelu vrijednosti za zadane ulaze.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P27;15;15;INF-09-008;INF-12;Prati kretanje varijabli i izračune dok uvjet ponavljanja ostaje ispunjen.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P28;16;16;INF-09-008;INF-13;Prati uvjet u brojačkoj petlji i pojedinačna ažuriranja traženih rezultata.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P29;17;17;INF-09-008;INF-10;Prati logičke uvjete i promjene rezultata kroz grane programa.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P30;18;18;INF-09-004;INF-04;Pretvara dekadski broj s razlomljenim dijelom u binarni i heksadekadski zapis.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P31;18;18;INF-09-004;INF-05;Računa s binarnim sadržajem 8-bitovnih registara i tumači tražene zapise s predznakom.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P32;19;19;INF-09-004;INF-05;Uspoređuje kapacitete memorije nakon usklađivanja jedinica.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P33;19;19;INF-09-005;INF-06;Čita veze logičkih vrata i povezuje funkciju sklopa s traženim izlazom.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P34;20;20;INF-09-009;INF-18;Raspoređuje podatke o izletima u tablicu i piše formule za izračune i prebrojavanje. Ključ je raspoređen na prvoj i drugoj stranici.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;1;Potvrđeno
+INF-2020-II-P35;21;21;INF-09-008;INF-15;Piše program koji tijekom učitavanja broji ispite određene kategorije.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;2;Potvrđeno
+INF-2020-II-P36;22;22;INF-09-008;INF-15;Piše program koji akumulira putnike do prelaska praga i broji dotad obrađene zrakoplove.;75c17f3fd8c2484c59a5775674d3e4de0a89ef098dc5b7c1067b2800dab3b024;2;Potvrđeno

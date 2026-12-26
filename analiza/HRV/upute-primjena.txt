@@ -1,0 +1,53 @@
+H01-E1|Poveži poginuloga, starca koji dolazi po njegovo tijelo i ratnika kojem se obraća. Objasni zašto starac u molbu uvodi i ratnikova oca.
+H01-E2|Zapitaj se što o postelji može znati tek netko tko poznaje njezinu izradu. Usporedi koliko takva pojedinost dokazuje, a koliko može dokazati izgled.
+H01-E3|Najprije prepoznaj junaka prema onome koga spašava. Zatim uz svakoga od dvojice putnika zapiši odakle polazi, kamo ide i što ga ondje čeka.
+H01-E4|Usporedi postupak svakog prolaznika. Pri tumačenju pitanja o bližnjem odvagni što pripovijest otkriva izborom osobe koja se zaustavlja.
+H01-uvod|Izdvoji jednu obvezu koju liku nameće vladar i jednu koju prepoznaje sama. Objasni kako odluka među njima pokreće sukob.
+H02-E5|Usporedi što svaki ratnik želi sačuvati odlukom o rogu. Zatim poveži trenutak poziva s posljedicama za ljude kojima zapovijedaju.
+H02-E6|Prati tko zna za ranjivo mjesto, tko traži da se ono označi i komu oznaka postaje korisna. Razdvoji namjeru osobe koja označuje mjesto od učinka oznake.
+H02-uvod|Zamisli isti natpis prepisan u knjigu, s drukčijim prijelomom redaka. Koja bi ti obilježja i dalje pomogla odrediti njegovu vrstu?
+H03-E7|Najprije iz prizora izdvoji sukob koji prepoznaješ iz predloška. Zatim odaberi dvije provjerljive značajke načina na koji je priča oblikovana u hrvatskom epu.
+H03-uvod|Napravi dva kratka popisa. Zapiši što o pomlađivanju zna publika, a što zna Stanac. Zatim odaberi jedan trenutak u kojem razlika mijenja smisao prizora.
+H04-E8|Usporedi uspon i pad iz uvodne misli sa sudbinom vladara. Potraži konkretnu sliku koja može prikazati oba smjera te navedi obilježje razdoblja.
+H04-uvod|Promijeni samo vremenske oznake u primjeru. Zatim usporedi osjećaj brzine i značenje prijelaza između dviju slika u objema verzijama.
+H05-uvod|Odvojeno zapiši što učitelj tvrdi i što ljudi doživljavaju nakon žetve. Objasni kako ponavljanje iste tvrdnje mijenja čitateljev odnos prema njoj.
+H06-uvod|Podcrtaj riječ koja označuje govornika i glagol koji opisuje što grana čini. Usporedi taj odnos s prvim iskazom o vjetru.
+H07-uvod|Složi događaje redom od prve prijetnje do prodaje knjige. Potraži okolnost koja nudi drugo objašnjenje iste odluke.
+H08-uvod|Izdvoji o čemu Gregor najprije brine. Usporedi njegov redoslijed briga s onim što bi čitatelj mogao očekivati od osobe u takvoj situaciji.
+H09-uvod|Napravi dva stupca. U prvi zapiši događaj zbog kojeg se Meursaultu sudi, a u drugi ponašanje kojim tužitelj pokušava prikazati njegov karakter.
+H10-uvod|Zamisli da urednik nudi samo jedan završetak. Koju provjeru moraš obaviti kad se pojavi i drugi? Objasni kako na tvoju odluku utječe izgubljeni list.
+H11-uvod|Prati isti iznos iz perspektive obojice. Koji je bio očev plan, a za što sin koristi novac? Poveži razliku s očevim dolaskom u Rim.
+H12-uvod|Na vremenskoj crti odvoji završetak rukopisa od objave knjige. Izračunaj razmak i razmisli što bi bilo pogrešno tvrditi o tom razdoblju.
+H13-uvod|Usporedi tko bi trebao odlučivati prema običaju i što utječe na odluku sudaca. Čiji je interes ugrožen osim interesa zaljubljenih?
+H14-uvod|Razdvoji dva čitateljska pitanja. Koje je riješeno već naslovom, a na koje možeš odgovoriti tek kad povežeš Agovanje, Harač i Kob?
+H15-uvod|Započni čitanje tek od Lovrine životne priče. Potom se vrati uvodnoj raspravi i izdvoji tvrdnju koju pripovjedač iskušava tim primjerom.
+H16-uvod|Za jednu optužbu odredi tko govori, što može izravno znati i oko čega se s njime ne slaže drugi lik. Kako to utječe na pouzdanost iskaza?
+H17-uvod|Označi što se u obama stihovima nalazi na istome mjestu. Zatim naglas pročitaj stihove i opiši kako taj raspored utječe na dojam o govorniku.
+H18-uvod|Pročitaj samo završne riječi četiriju stihova i istim slovom označi one koje se rimuju. Zatim provjeri završava li započeta misao na kraju trećeg stiha.
+H19-uvod|Poravnaj polazni i množinski oblik pa označi glas koji se mijenja i glas koji slijedi. Potom izgovori rečenicu kojom bi se izravno obratio toj osobi.
+H20-uvod|Odredi govori li se o jednome predmetu ili o više njih. Potom pročitaj imenicu s prijedlogom i postavi pitanje na koje taj izraz odgovara uz glagol.
+H21-uvod|Označi predikat glavne surečenice. Od njega postavi pitanje kojim ćeš obuhvatiti cijeli izdvojeni dio pa prema tom odnosu odredi njegovu službu.
+H22-uvod|Najprije prepričaj osnovnu tvrdnju bez slikovite riječi. Zatim usporedi izvornu i svoju rečenicu te opiši što čitatelj u tvojoj verziji više ne može zamisliti.
+H23-uvod|Potraži u uvodu godinu za svaki od triju naslova i zapiši ih od najranijega. Zatim zamisli što bi u svakom od tih djela mogao pronaći čitatelj.
+H24-uvod|Preoblikuj cijelo pitanje i provjeri obraćaš li se istoj osobi u istome vremenu. U izvorniku potraži dva jezična traga koja podupiru izbor narječja.
+H25-uvod|Odredi gdje počinje i završava službeno ime. Unutar njega potraži vlastito ime, a zatim provjeri ima li izraz o školama istu ulogu.
+H26-uvod|Najprije izdvoji izravno obraćanje pa pronađi predikate. Utvrdi koji dio iskazuje vrijeme, gdje mu je granica i kako završava cijeli iskaz.
+H27-uvod|Prisjeti se što Hamlet zna prije predstave i što opaža tijekom nje. Za svaki korak argumentacije poveži njegov postupak ili opažanje s polaznim pitanjem.
+H28-uvod|Odvojeno zapiši što je zabilježeno, što autorica predlaže i koje se okolnosti još spominju. Usporedi koliko su te tvrdnje sigurne s tvrdnjom u zadatku.
+H29-uvod|U svakoj noveli odaberi prizor koji neposredno prethodi raspletu. Usporedi što pokreće završetak i koliki utjecaj na ishod imaju pojedini likovi.
+H30-uvod|U svojem izdanju odaberi jedan prijelom stiha i iskušaj čitanje s njim i bez njega. Poslušaj što se događa s naglaskom pa ga poveži s mišlju pjesme.
+H31-B1|Pogledaj naslov i završnu rečenicu pisma. U zahtjevu odvoji što učenica želi zadržati od onoga što želi iskušati.
+H31-B2|Za prvi podatak pronađi presjek mjeseca i polaska. Za postotnu promjenu usporedi ukupne prosjeke i razliku podijeli početnom vrijednošću.
+H31-B3|Pokušaj za svaku tvrdnju pronaći dokaz u tablici. Ako nedostaje mjerilo prema kojem bi se tvrdnja mogla provjeriti, navedi što bi trebalo odrediti.
+H31-B4|Pročitaj pitanje kao da si član vijeća, a završnu izjavu kao da si putnik. Usporedi kakvu reakciju učenica želi izazvati i što prijevoznik najavljuje.
+H31-B5|Zamisli da prvo vidiš brojke pa tek onda pročitaš prve dvije rečenice pisma. Navedi što ti svaki početak odmah govori o problemu.
+H31-B6|U bilješci podcrtaj što se broji, što se ne bilježi i što se promijenilo u prosincu. Predloži prikupljanje podataka koje bi pomoglo razlučiti te okolnosti.
+H31-B7|Potraži u prvoj rečenici bilješke kada je provedeno brojanje. Usporedi te uvjete s danom o kojem vijeće treba odlučiti.
+H31-uvod|Za porast utvrdi s kojim početnim brojem uspoređuješ promjenu. Za udio odredi odgovarajuću cjelinu, a za zaključak provjeri što se uopće brojilo.
+H32-B1|Označi tko govori u prvom licu. Odvoji ono što je pripovjedačica pročitala u poruci od onoga što je dodala iz vlastitog sjećanja.
+H32-B2|Pronađi vremenske oznake i nacrtaj crtu stvarnog redoslijeda. Zatim provjeri na kojem se mjestu pripovijedanje odvaja od prizora s majstorom.
+H32-B3|Usporedi što zna majstor u trenutku pitanja i što o sestrama čitatelj dozna prije odgovora. Kako to mijenja ono na što se izraz može odnositi?
+H32-B4|Zamijeni „joj” u svakoj rečenici punom imenicom. Provjeri komu se nešto može reći i čemu se mogu dodati riječi u opisanim prizorima.
+H32-B5|Usporedi prvu i završnu poruku. Što se njima očekuje od iste osobe? Odvoji ono što pripovjedačica učini od onoga što čitatelj tek može očekivati.
+H32-B6|U svakom ulomku izdvoji predmet iz omotnice i postupak osobe koja ga šalje. Iz tih postupaka izvedi što predmet omogućuje primatelju i što govori o odnosu.
+H32-uvod|Podijeli podatke na ono što djevojka očekuje i što se doista događa. Zatim provjeri što pojedinosti podupiru, a što bi o ocu morao pretpostaviti.

@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIL-2011-I-K1-P1.1;4;4;FIL-11-001|FIL-09-004;FIL-01|FIL-06;Apercepcija se prepoznaje kao tema svijesti i spoznaje.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P1.2;4;4;FIL-09-004|FIL-09-002;FIL-01|FIL-02;Apsolut pripada pitanjima konačnog temelja i zbilje.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P1.3;4;4;FIL-12-006|FIL-12-010;FIL-11|FIL-13;Savjest se povezuje s vrednovanjem moralnih odluka.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P1.4;4;4;FIL-09-004|FIL-09-002;FIL-01;Djelomično. Ukus se razvrstava u estetiku, koja nema zaseban odgovarajući aktualni ishod.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P2.1;5;5;FIL-11-003|FIL-10-001;FIL-03|FIL-07;Berkeley tumači geometrijske i osjetilne kakvoće kao ideje opažača.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P2.2;5;5;FIL-11-003|FIL-12-001;FIL-08|FIL-10;Kantova se granica iskustva tumači razlikovanjem pojave i stvari po sebi.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P2.3;5;5;FIL-11-003|FIL-11-004;FIL-07;Lockeovo se iskustveno polazište razlikuje od teorije urođenih ideja.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P2.4;5;5;FIL-11-003|FIL-11-004;FIL-07|FIL-08;Descartesovo se racionalističko uporište povezuje s urođenim idejama.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P3.1;5;5;FIL-11-003|FIL-11-005;FIL-07|FIL-08;Hume se razlikuje prema polazištu u dojmovima i iskustvu.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P3.2;5;5;FIL-11-003|FIL-12-001;FIL-08|FIL-10;Husserlov se pristup prepoznaje prema opisu fenomena danih svijesti.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P3.3;5;5;FIL-11-003|FIL-11-006;FIL-07|FIL-08;Kantova se metoda razlikuje prema ispitivanju uvjeta i granica znanja.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno
+FIL-2011-I-K1-P3.4;5;5;FIL-11-003|FIL-11-005;FIL-07|FIL-08;Descartes se razlikuje prema prvenstvu sigurnog umskog uvida.;9ffffa3d0b7b0b2b1a943817f8e16e9c891ffc62a371759b03005a3802f87ddc;1;Potvrđeno

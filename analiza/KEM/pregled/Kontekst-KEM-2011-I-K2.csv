@@ -1,0 +1,54 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2011-I-K2-P1.1;4;4;KEM-16-007;KEM-12;Razvrstava oksid prema kiselo-baznim svojstvima.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;1;Potvrđeno
+KEM-2011-I-K2-P1.2;4;4;KEM-16-007;KEM-12;Razvrstava oksid prema kiselo-baznim svojstvima.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;1;Potvrđeno
+KEM-2011-I-K2-P1.3;4;4;KEM-16-007;KEM-12;Razvrstava oksid prema kiselo-baznim svojstvima.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;1;Potvrđeno
+KEM-2011-I-K2-P2.1;4;4;KEM-10-002;KEM-09;Pridružuje primjer zadanoj vrsti koloida.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;1;Potvrđeno
+KEM-2011-I-K2-P2.2;4;4;KEM-10-002;KEM-09;Pridružuje primjer zadanoj vrsti koloida.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;1;Potvrđeno
+KEM-2011-I-K2-P2.3;4;4;KEM-10-002;KEM-09;Pridružuje primjer zadanoj vrsti koloida.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;1;Potvrđeno
+KEM-2011-I-K2-P3.1;5;5;KEM-14-013;KEM-05;Prosuđuje tvrdnju o građi trostruke veze.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;2;Potvrđeno
+KEM-2011-I-K2-P3.2;5;5;KEM-14-009;KEM-03;Prosuđuje tvrdnju o vrsti spektra bijele svjetlosti.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;2;Potvrđeno
+KEM-2011-I-K2-P3.3;5;5;KEM-13-001;KEM-19;Prosuđuje tvrdnju o kiselosti indikatora.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;2;Potvrđeno
+KEM-2011-I-K2-P4.1;5;5;KEM-13-012;KEM-16;Provjerava ispravnost formula i ispravlja pogrešnu.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;2;Potvrđeno
+KEM-2011-I-K2-P4.2;5;5;KEM-13-012;KEM-16;Provjerava ispravnost niza formula.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;2;Potvrđeno
+KEM-2011-I-K2-P4.3;5;5;KEM-13-012;KEM-16;Provjerava ispravnost formula i ispravlja pogrešnu.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;2;Potvrđeno
+KEM-2011-I-K2-P5.1;6;6;KEM-13-001;KEM-19;Prepoznaje otopinu prema boji indikatora.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;3;Potvrđeno
+KEM-2011-I-K2-P5.2;6;6;KEM-16-008;KEM-15;Piše jednadžbu neutralizacije s agregacijskim stanjima.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;3;Potvrđeno
+KEM-2011-I-K2-P5.3;6;6;KEM-20-004;KEM-26;Opisuje opažanja na elektrodama pri elektrolizi.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;3;Potvrđeno
+KEM-2011-I-K2-P5.4;6;6;KEM-20-004;KEM-26;Piše katodnu i anodnu reakciju pri elektrolizi.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;3;Potvrđeno
+KEM-2011-I-K2-P6.1;7;7;KEM-19-001;KEM-43;Određuje vrstu termodinamičkoga sustava.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;4;Potvrđeno
+KEM-2011-I-K2-P6.2;7;7;KEM-18-004;KEM-18;Procjenjuje utjecaj zagrijavanja na ravnotežu.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;4;Potvrđeno
+KEM-2011-I-K2-P6.3;7;7;KEM-19-002;KEM-43;Određuje je li dimerizacija egzotermna ili endotermna.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;4;Potvrđeno
+KEM-2011-I-K2-P6.4;7;7;KEM-18-001;KEM-17;Piše tlačni izraz za konstantu ravnoteže.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;4;Potvrđeno
+KEM-2011-I-K2-P6.5;7;7;KEM-18-004;KEM-18;Objašnjava utjecaj tlaka na ravnotežu.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;4;Potvrđeno
+KEM-2011-I-K2-P7.1;8;8;KEM-12-010;KEM-19;Računa pH smjese jakih baza i kiseline.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;5;Potvrđeno
+KEM-2011-I-K2-P7.2;9;9;KEM-13-001;KEM-19;Izračunana pH-vrijednost je ispod područja promjene indikatora pa je kandidat odgovora o boji sporan.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;6;Otvoreno
+KEM-2011-I-K2-P7.3;9;9;KEM-16-008;KEM-14;Piše jednadžbu reakcije aluminija s lužinom.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;6;Potvrđeno
+KEM-2011-I-K2-P8.1;10;10;KEM-11-005;KEM-06;Kandidat odgovora ima pogrešan red veličine duljine lanca atoma.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;7;Otvoreno
+KEM-2011-I-K2-P8.2;10;10;KEM-12-005;KEM-09;Djelomično. Računa broj atoma u elementarnoj ćeliji iz gustoće.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;7;Potvrđeno
+KEM-2011-I-K2-P8.3;11;11;;;Traži vrstu kubične elementarne ćelije, što katalog ne obuhvaća.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;8;Povijesna iznimka
+KEM-2011-I-K2-P8.4;11;11;KEM-11-003;KEM-06;Računa masu metala iz mase minerala.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;8;Potvrđeno
+KEM-2011-I-K2-P8.5;11;11;KEM-16-007;KEM-15;Objašnjava ulogu baze u smjesi sa soli bakra.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;8;Potvrđeno
+KEM-2011-I-K2-P9.1;12;12;KEM-20-005;KEM-24;Određuje najjače redukcijsko sredstvo iz potencijala.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;9;Potvrđeno
+KEM-2011-I-K2-P9.2;12;12;KEM-20-001;KEM-25;Piše shemu članka s najvećim naponom.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;9;Potvrđeno
+KEM-2011-I-K2-P9.3;12;12;KEM-20-004;KEM-25;Piše katodnu reakciju galvanskoga članka.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;9;Potvrđeno
+KEM-2011-I-K2-P9.4;13;13;KEM-20-005;KEM-26;Predviđa hoće li metal reagirati s otopinom soli.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;10;Potvrđeno
+KEM-2011-I-K2-P9.5;13;13;KEM-20-005;KEM-26;Bira metal za zaštitnu prevlaku prema potencijalima.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;10;Potvrđeno
+KEM-2011-I-K2-P9.6;13;13;;;Traži opis eloksiranja, što katalog ne obuhvaća.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;10;Povijesna iznimka
+KEM-2011-I-K2-P10.1;14;14;KEM-16-001;KEM-42;Crta graf ovisnosti koncentracije produkta o vremenu.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;11;Potvrđeno
+KEM-2011-I-K2-P10.2;15;15;KEM-17-009;KEM-42;Računa prosječnu brzinu nastajanja produkta iz grafa.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;12;Potvrđeno
+KEM-2011-I-K2-P10.3;15;15;KEM-17-005;KEM-28;Određuje vrstu organske reakcije.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;12;Potvrđeno
+KEM-2011-I-K2-P10.4;15;15;KEM-17-002;KEM-30;Određuje vrstu produkta oksidacije sekundarnoga alkohola.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;12;Potvrđeno
+KEM-2011-I-K2-P10.5;15;15;KEM-17-002;KEM-30;Predviđa produkt redukcije ketona.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;12;Potvrđeno
+KEM-2011-I-K2-P10.6;15;15;KEM-13-014;KEM-27;Crta strukturnu formulu produkta oksidacije.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;12;Potvrđeno
+KEM-2011-I-K2-P11.1;16;16;KEM-17-003;KEM-32;Piše jednadžbu hidrogenacije nitrospoja.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;13;Potvrđeno
+KEM-2011-I-K2-P11.2;16;16;KEM-17-003|KEM-12-012;KEM-32;Piše jednadžbu reakcije amina s vodom.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;13;Potvrđeno
+KEM-2011-I-K2-P11.3;16;16;KEM-18-007;KEM-20;Računa ravnotežne koncentracije u otopini slabe baze.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;13;Potvrđeno
+KEM-2011-I-K2-P11.4;17;17;KEM-18-007;KEM-20;Računa konstantu baze iz ravnotežnoga sastava.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;14;Potvrđeno
+KEM-2011-I-K2-P11.5;17;17;KEM-18-003;KEM-20;Procjenjuje položaj ravnoteže iz konstante baze.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;14;Potvrđeno
+KEM-2011-I-K2-P11.6;17;17;KEM-13-004;KEM-32;Kandidat odgovora stručno je sporan jer se anilin na zraku ponajprije oksidira.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;14;Otvoreno
+KEM-2011-I-K2-P12.1;18;18;KEM-11-004;KEM-06;Određuje molekulsku formulu iz masenih udjela.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;15;Potvrđeno
+KEM-2011-I-K2-P12.2;18;18;KEM-13-014;KEM-30;Crta formulu sekundarnoga alkohola.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;15;Potvrđeno
+KEM-2011-I-K2-P12.3;18;18;KEM-15-001;KEM-29;Kandidat odgovora navodi samo alkoholne izomere, a ne i etere iste molekulske formule.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;15;Otvoreno
+KEM-2011-I-K2-P12.4;18;18;KEM-17-003;KEM-30;Prosuđuje oksidaciju tercijarnoga alkohola.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;15;Potvrđeno
+KEM-2011-I-K2-P12.5;18;18;KEM-17-003;KEM-31;Prikazuje esterifikaciju strukturnim formulama.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;15;Potvrđeno
+KEM-2011-I-K2-P12.6;18;18;KEM-13-015;KEM-31;Imenuje nastali ester.;3bc3866be940d84c42b0e18b8c4f434b9d33c3d2e1accca7f4cf7dd198c85ba1;15;Potvrđeno

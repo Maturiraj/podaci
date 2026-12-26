@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2018-II-1;4;4;MAT-B-09-001;MAT-B P01;Ponuđene se vrijednosti uspoređuju s dvama zadanim razlomcima.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-2;4;4;MAT-B-09-001;MAT-B P01;Provjeravaju se ponuđene tvrdnje o brojevnim vrijednostima i odnosima.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-3;5;5;MAT-B-09-007;MAT-B P02;Iz poznatog faktora pretvorbe u litre dobiva se recipročni faktor u pinte.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-4;5;5;MAT-B-09-007;MAT-B P02;Masa jednakih olovaka razmjerna je njihovu broju.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-5;5;5;MAT-B-10-012;MAT-B P12;Djelomično. Polovica osnovice i visina daju krak Pitagorinim poučkom.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-6;5;5;MAT-B-10-014;MAT-B P14;Površina pravokutne baze i visina određuju volumen trostrane piramide.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-7;6;6;MAT-B-09-005;MAT-B P04;Zadana se formula preuređuje radi izdvajanja tražene veličine.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-8;6;6;MAT-B-09-009;MAT-B P06;Od ponuđenih zapisa bira se korijen kvadratne jednadžbe.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-9;7;7;MAT-B-09-008;MAT-B P05;Sređivanjem članova provjerava se ekvivalentna linearna nejednadžba.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-10;7;7;MAT-B-10-011;MAT-B P08;Provjeravaju se zadani nagib i izostanak ponuđene točke s pravca.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-11;7;7;MAT-B-10-001;MAT-B P08;Iz ponuđenih pravila izdvaja se pravilo prvoga stupnja.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-12;8;8;MAT-B-10-003;MAT-B P09;Iz dvaju tabličnih parova određuju se koeficijenti kvadratnoga pravila.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-13;8;8;MAT-B-09-007;MAT-B P02;Dvije kombinacije kupljenih proizvoda daju linearni sustav za cijene.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-14;8;8;MAT-B-10-015;MAT-B P16;Aritmetička sredina pet visina povezuje se s ponuđenim tvrdnjama.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-15;9;9;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Stupci omogućuju usporedbu broja stanovnika i zaposlenih u pojedinim gradovima.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Potvrđeno
+MAT-B-2018-II-16;10;10;;;Površina se određuje iz nacrtanih i izrezanih ravninskih dijelova papira. Izravan ishod nije u katalogu.;9a7f1bc7533eb192903b3c10c9515501476ddbd6cee92c671b81375781a697bf;1;Povijesna iznimka
+MAT-B-2018-II-17;11;11;MAT-B-09-001;MAT-B P01;Računa se zadani brojevni izraz s racionalnim vrijednostima.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-18;11;11;MAT-B-09-007;MAT-B P02;Zadani postotak primjenjuje se kao udio u osnovici.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-19;11;11;MAT-B-09-001|MAT-B-09-002;MAT-B P01|MAT-B P03;Zasebno se računaju dani i preuređuje decimalna potencija.;;;Skupina
+MAT-B-2018-II-19.1;11;11;MAT-B-09-001;MAT-B P01;Broj dana jedne neprijestupne godine množi se brojem godina.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-19.2;11;11;MAT-B-09-002;MAT-B P03;Pri promjeni eksponenta desetice razmjerno se mijenja brojčani faktor.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-20;12;12;MAT-B-09-001;MAT-B P01;Odvojeno se određuje zajednički višekratnik i pogreška zaokruživanja.;;;Skupina
+MAT-B-2018-II-20.1;12;12;MAT-B-09-001;MAT-B P01;Traži se najmanji zajednički višekratnik triju prirodnih brojeva.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-20.2;12;12;MAT-B-09-001;MAT-B P01;Rezultat dijeljenja zaokružuje se pa se pogreška mjeri nakon obrnutoga množenja.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-21;12;12;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Odvojeno se rješava linearna jednadžba i računa apsolutna vrijednost.;;;Skupina
+MAT-B-2018-II-21.1;12;12;MAT-B-09-007;MAT-B P02;Linearna se jednadžba sređuje otvaranjem zagrada i grupiranjem članova.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-21.2;12;12;MAT-B-09-001;MAT-B P01;Predznak izraza unutar apsolutnih vrijednosti određuje se usporedbom s brojem pi.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-22;13;13;MAT-B-09-005;MAT-B P04;Odvojeno se sređuju polinomski i razlomljeni izrazi.;;;Skupina
+MAT-B-2018-II-22.1;13;13;MAT-B-09-005;MAT-B P04;Razlika kvadrata i kvadrat binoma razvijaju se i zajedno sređuju.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-22.2;13;13;MAT-B-09-005;MAT-B P04;Operacije s algebarskim razlomcima svode se na jedan skraćeni razlomak.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-23;13;13;;;Zasebno se raspoznaje četverokut i računa kut uz paralelne pravce.;;;Skupina
+MAT-B-2018-II-23.1;13;13;;;Vrsta četverokuta određuje se iz svojstava njegovih dijagonala. Izravan ishod nije u katalogu.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Povijesna iznimka
+MAT-B-2018-II-23.2;13;13;;;Traženi kut izvodi se iz zadanih kutova uz paralelne pravce. Izravan ishod nije u katalogu.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Povijesna iznimka
+MAT-B-2018-II-24;14;14;MAT-B-10-010;MAT-B P11;Isti koordinatni podatci služe za duljinu spojnice i površinu trokuta.;;;Skupina
+MAT-B-2018-II-24.1;14;14;MAT-B-10-010;MAT-B P11;Djelomično. Udaljenost se određuje iz koordinatnih razlika kao duljina spojnice.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-24.2;14;14;;;Površina koordinatno zadanog trokuta računa se iz njegovih vrhova. Izravan ishod nije u katalogu.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Povijesna iznimka
+MAT-B-2018-II-25;15;15;MAT-B-10-008|MAT-B-09-007|MAT-B-10-015;MAT-B P13|MAT-B P02|MAT-B P16;Zasebno se računa put vrha kazaljke i broj pristupnika iz udjela.;;;Skupina
+MAT-B-2018-II-25.1;15;15;MAT-B-10-008;MAT-B P13;Duljina opsega putanje vrha kazaljke množi se brojem punih okreta.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-25.2;15;15;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Iz kumulativnih postotaka izračunava se pripadajući udio i broj pristupnika.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-26;15;15;MAT-B-10-003|MAT-B-10-004|MAT-B-09-009;MAT-B P09|MAT-B P08|MAT-B P10|MAT-B P06;Isti model putanje lopte služi za očitanje visine i određivanje vremena.;;;Skupina
+MAT-B-2018-II-26.1;15;15;MAT-B-10-003|MAT-B-10-004;MAT-B P09|MAT-B P08|MAT-B P10;Model putanje lopte vrednuje se za zadano proteklo vrijeme.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-26.2;15;15;MAT-B-10-003|MAT-B-09-009;MAT-B P09|MAT-B P06;Zadana visina uvrštava se u model putanje i rješava kvadratni uvjet za vrijeme.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-27;16;17;MAT-B-10-001|MAT-B-10-004|MAT-B-10-003|MAT-B-09-010;MAT-B P08|MAT-B P09|MAT-B P10|MAT-B P06;Zasebno se čitaju vrijednosti pravaca te određuje i crta kvadratna funkcija.;;;Skupina
+MAT-B-2018-II-27.1;16;16;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Očitavanja s dvaju grafova i linearnost omogućuju poredak funkcijskih vrijednosti.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-27.2;16;16;MAT-B-10-003;MAT-B P09;Iz vodećega koeficijenta i tjemena izvodi se pravilo kvadratne funkcije.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-27.3;17;17;MAT-B-10-003|MAT-B-09-010;MAT-B P09|MAT-B P06;Crta se primjer parabole bez presjeka s apscisom i s pozitivnim odsječkom. Ključ je grafički.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-28;18;18;MAT-B-09-007|MAT-B-09-005|MAT-B-09-011|MAT-B-09-002;MAT-B P02|MAT-B P04|MAT-B P10|MAT-B P03;Zasebno se rješavaju razlomljena jednadžba, sustav i eksponencijalna jednadžba.;;;Skupina
+MAT-B-2018-II-28.1;18;18;MAT-B-09-007|MAT-B-09-005;MAT-B P02|MAT-B P04;Razlomljena se jednadžba sređuje uz izvorni uvjet na nazivnik.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-28.2;18;18;MAT-B-09-007;MAT-B P02;Iz zadanoga sustava određuju se obje nepoznanice uklanjanjem nazivnika i eliminacijom.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno
+MAT-B-2018-II-28.3;18;18;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Potencije se prevode na bazu deset i rješava se eksponencijalna jednadžba, bez modeliranja.;7d73507f955d3e177e8ccc2bc21632f9a1186255c717ee22c174baea7c17bf07;1;Potvrđeno

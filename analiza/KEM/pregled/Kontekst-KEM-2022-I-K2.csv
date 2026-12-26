@@ -1,0 +1,31 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2022-I-K2-P1.1;4;4;KEM-13-014;KEM-27;Crta strukturnu formulu halogenalkana prema nazivu.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;2;Potvrđeno
+KEM-2022-I-K2-P1.2;4;4;KEM-13-012;KEM-16;Piše formulu kristalohidrata prema nazivu.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;2;Potvrđeno
+KEM-2022-I-K2-P2;5;5;KEM-11-004;KEM-06;Iz masenih udjela i relativne molekulske mase određuje molekulsku formulu.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;2;Potvrđeno
+KEM-2022-I-K2-P3.1;6;6;KEM-14-002;KEM-29;Označava asimetrično supstituirani ugljikov atom.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;2;Potvrđeno
+KEM-2022-I-K2-P3.2;6;6;KEM-15-001;KEM-29;Crta ketonski izomer zadanoga aldehida.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;2;Potvrđeno
+KEM-2022-I-K2-P4.1;7;7;KEM-19-007;KEM-43;Iz ovisnosti topljivosti o temperaturi predviđa promjenu temperature pri otapanju.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;2;Potvrđeno
+KEM-2022-I-K2-P4.2;7;7;KEM-11-011;KEM-09;Računom procjenjuje zasićenost otopine.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;2;Potvrđeno
+KEM-2022-I-K2-P5.1;8;8;KEM-17-008;KEM-42;Piše izraz za prosječnu brzinu reakcije.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;2;Potvrđeno
+KEM-2022-I-K2-P5.2;8;8;KEM-17-009;KEM-42;Iz brzine reakcije računa brzinu nastajanja produkta.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;3;Potvrđeno
+KEM-2022-I-K2-P6.1;9;9;KEM-12-010;KEM-19;Računa pH razrijeđene otopine jake kiseline.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;3;Potvrđeno
+KEM-2022-I-K2-P6.2;9;9;KEM-13-001;KEM-19;Pri izračunanome pH otopina je u području prijelaza metiloranža (narančasta), pa boja iz ključa nije pouzdana.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;3;Otvoreno
+KEM-2022-I-K2-P6.3;9;9;KEM-12-009;KEM-13;Određuje konjugiranu bazu jake kiseline.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;3;Potvrđeno
+KEM-2022-I-K2-P7.1;10;10;KEM-20-001;KEM-26;Crta elektrolizni članak.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;3;Potvrđeno
+KEM-2022-I-K2-P7.2;10;10;KEM-20-004;KEM-26;Djelomično. Opisuje vidljivu promjenu na anodi pri elektrolizi.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;3;Potvrđeno
+KEM-2022-I-K2-P7.3;10;10;KEM-20-007;KEM-26;Računa volumen plina izlučenoga elektrolizom.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;3;Potvrđeno
+KEM-2022-I-K2-P8;11;11;KEM-16-004|KEM-16-003;KEM-11;Određuje mjerodavni reaktant i računa iskorištenje.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;4;Potvrđeno
+KEM-2022-I-K2-P9.1;12;12;KEM-17-003;KEM-31;Piše jednadžbu esterifikacije strukturnim formulama.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;4;Potvrđeno
+KEM-2022-I-K2-P9.2;12;12;KEM-17-005;KEM-31;Određuje vrstu reakcije nastajanja kiseline iz alkohola.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;4;Potvrđeno
+KEM-2022-I-K2-P9.3;12;12;KEM-17-002;KEM-31;Određuje vrstu spoja nastaloga reakcijom karboksilne kiseline s lužinom.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;4;Potvrđeno
+KEM-2022-I-K2-P9.4;12;12;KEM-16-009;KEM-22;Određuje oksidacijski broj ugljikova atoma u alkoholu.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;4;Potvrđeno
+KEM-2022-I-K2-P10.1;13;13;KEM-13-009;KEM-45;Prepoznaje značenje piktograma opasnosti.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;4;Potvrđeno
+KEM-2022-I-K2-P10.2;13;13;KEM-16-007;KEM-13;Određuje plin nastao reakcijom metala s razrijeđenom oksidirajućom kiselinom.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;4;Potvrđeno
+KEM-2022-I-K2-P10.3;13;13;KEM-16-008;KEM-13;Piše jednadžbu reakcije metala s koncentriranom oksidirajućom kiselinom.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;4;Potvrđeno
+KEM-2022-I-K2-P10.4;13;13;KEM-14-003;KEM-03;Crta Lewisovu formulu poliatomskoga aniona.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;5;Potvrđeno
+KEM-2022-I-K2-P11.1;14;14;KEM-12-009;KEM-13;Određuje konjugiranu bazu amfoternoga aniona.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;5;Potvrđeno
+KEM-2022-I-K2-P11.2;14;14;KEM-13-001;KEM-19;Iz boje indikatora zaključuje o kiselosti otopine soli.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;5;Potvrđeno
+KEM-2022-I-K2-P11.3;14;14;KEM-13-002;KEM-21;Prepoznaje puferske otopine prema svojstvu.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;5;Potvrđeno
+KEM-2022-I-K2-P11.4;14;14;KEM-13-003;KEM-21;Piše ravnotežnu reakciju pufera nakon dodatka kiseline.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;5;Potvrđeno
+KEM-2022-I-K2-P12.1;15;15;KEM-12-006;KEM-09;Određuje utjecaj otopljene soli na vrelište.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;5;Potvrđeno
+KEM-2022-I-K2-P12.2;15;15;KEM-12-007;KEM-09;Računa vrelište otopine elektrolita iz masenoga udjela.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;5;Potvrđeno

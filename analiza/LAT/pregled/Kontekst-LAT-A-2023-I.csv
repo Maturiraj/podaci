@@ -1,0 +1,71 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-A-2023-I-1;4;4;LAT-A-11-005;LATA-02;Prevodi zamjenicu s postponiranim prijedlogom.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-2;4;4;LAT-A-11-005;LATA-10;Prevodi nominalni ablativ apsolutni.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-3;4;4;LAT-A-11-005;LATA-15;Prevodi ustaljeni izraz zahvale.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-4;5;5;LAT-A-11-005;LATA-02;Prevodi brojevni podatak iz rečenice.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-5;5;5;LAT-A-11-015;LATA-22;Svrstava pjesnika prema književnoj vrsti.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-6;5;5;LAT-A-11-010;LATA-22;Razlikuje autorova djela od tuđih.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-7;5;5;LAT-A-11-021;LATA-23;Prepoznaje hrvatskoga latinista.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-8;6;6;LAT-A-11-025;LATA-16;Prepoznaje stilsku figuru.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-9;6;6;LAT-A-10-013;LATA-01;Bira ispravan dodatak rječničkoga oblika imenice.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-10;6;6;LAT-A-10-013;LATA-17;Bira glagol zadanoga značenja.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-11;6;6;LAT-A-10-013;LATA-17;Bira imenicu zadanoga značenja.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-12;7;7;LAT-A-10-013;LATA-17;Bira značenje imenice.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-13;7;7;LAT-A-12-006;LATA-17;Povezuje hrvatsku tuđicu sa značenjem latinskoga pridjeva.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-14;7;7;LAT-A-10-013;LATA-17;Bira sinonim nepravilnoga glagola.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-15;7;7;LAT-A-10-013;LATA-17;Bira antonim pridjeva.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-16;7;7;LAT-A-12-001;LATA-19;Imenuje prvoga rimskoga cara.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-17;8;8;LAT-A-12-003;LATA-19;Uspoređuje veličinu vojnih jedinica.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-18;8;8;LAT-A-12-004;LATA-20;Prepoznaje prostor rimske kuće.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-19;8;8;LAT-A-12-005;LATA-20;Povezuje građevine prema smještaju u Rimu.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-20;8;8;LAT-A-12-006;LATA-17;Prepoznaje riječ latinskoga podrijetla.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-21;8;8;LAT-A-12-001;LATA-21;Djelomično. Povezuje mit o Odiseju s hrvatskim otokom.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-22;9;9;LAT-A-12-008;LATA-17;Povezuje kraticu sa značenjem.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-23;12;12;LAT-A-11-001;LATA-15;Određuje sintaktičku službu glagola.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-24;12;12;LAT-A-11-004;LATA-15;Zaključuje o podrijetlu osobe iz rečenice.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-25;12;12;LAT-A-11-001;LATA-08;Određuje sintaktičku službu zamjenice.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-26;13;13;LAT-A-11-005;LATA-08;Prevodi prijedložni izraz uzroka.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-27;13;13;LAT-A-11-004;LATA-15;Zaključuje što ne proizlazi iz rečenice.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-28;13;13;LAT-A-11-002;LATA-15;Određuje imenicu s kojom se slaže redni broj.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-29;14;14;LAT-A-11-005;LATA-08;Prevodi prijedložni izraz s posvojnim genitivom.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-30;14;14;LAT-A-11-002;LATA-15;Određuje riječ s kojom se slaže pridjev.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-31;14;14;LAT-A-11-005;LATA-08;Prevodi prijedložni izraz usmjerenosti.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-32;15;15;LAT-A-11-002;LATA-15;Određuje riječ na koju se odnosi particip.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-33;15;15;LAT-A-11-005;LATA-03;Prevodi prilog.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-34;15;15;LAT-A-11-004;LATA-15;Zaključuje što ne proizlazi iz složene rečenice.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-35;16;16;LAT-A-11-005;LATA-14;Prevodi odnosnu rečenicu u pluskvamperfektu.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;1;Potvrđeno
+LAT-A-2023-I-36;10;16;LAT-A-11-004;LATA-15;Razumije tko prima obavijest u tekstu.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-37;16;16;LAT-A-11-010;LATA-22;Prepoznaje djelo izvan autorova korpusa.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-38;16;16;LAT-A-11-009;LATA-22;Prepoznaje autora koji nije suvremenik.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-39;17;17;LAT-A-10-005;LATA-02;Preoblikuje odnosnu zamjenicu u dativ množine.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-40;17;17;LAT-A-10-005;LATA-01;Preoblikuje sintagmu u jedninu.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-41;17;17;LAT-A-10-004;LATA-04;Određuje gramatički oblik glagola.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-42;18;18;LAT-A-10-007;LATA-09;Prepoznaje sintaktičku konstrukciju.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-43;18;18;LAT-A-12-001;LATA-19;Imenuje politički savez trojice državnika.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-44;18;18;LAT-A-12-006;LATA-17;Navodi značenje glagola od kojega potječe pojam.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-45;18;18;LAT-A-11-026;LATA-17;Navodi poznatu Cezarovu izreku.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-46;18;18;LAT-A-12-002;LATA-19;Imenuje magistrate zadužene za blagajnu.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-47;22;22;LAT-A-11-002;LATA-16;Određuje imenicu s kojom se slaže pridjev u stihu.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-48;22;22;LAT-A-11-001;LATA-08;Određuje sintaktičku službu imenice.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-49;23;23;LAT-A-11-004;LATA-18;Razumije što lik osjeća prema stihovima.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-50;23;23;LAT-A-11-004;LATA-18;Razumije što je opisano kao užareno.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-51;23;23;LAT-A-11-002;LATA-16;Određuje imenicu uz koju stoji posvojna zamjenica.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-52;24;24;LAT-A-11-004;LATA-18;Razumije čime je lik obavijen.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-53;24;24;LAT-A-11-004;LATA-18;Zaključuje o doživljaju lika.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-54;24;24;LAT-A-11-005;LATA-18;Prevodi stih s neizravnim pitanjem.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-55;25;25;LAT-A-11-004;LATA-18;Razumije tko upravlja kolima.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-56;25;25;LAT-A-11-005;LATA-08;Prevodi akuzativni prijedložni izraz.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-57;25;25;LAT-A-11-002;LATA-16;Određuje imenicu s kojom se slaže udaljeni pridjev.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-58;26;26;LAT-A-11-004;LATA-18;Razumije pojedinost o isušenome kraju.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-59;26;26;LAT-A-11-004;LATA-18;Razumije opis nimfa iz stihova.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-60;26;26;LAT-A-11-001;LATA-16;Određuje sintaktičku službu vlastite imenice.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-61;27;27;LAT-A-11-025;LATA-16;Imenuje stilsku figuru u stihovima.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-62;27;27;LAT-A-11-017;LATA-22;Prepoznaje obilježje koje djelo nema.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-63;28;28;LAT-A-10-005;LATA-04;Preoblikuje glagol u množinu.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-64;28;28;LAT-A-10-004;LATA-05;Određuje oblik infinitiva nepravilnoga glagola.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-65;28;28;LAT-A-10-007;LATA-10;Prepoznaje konstrukciju unutar stiha. Rečenica se nastavlja drugom konstrukcijom u idućem stihu.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-66;28;28;LAT-A-10-004;LATA-01;Određuje padež i broj imenice.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-67;29;29;LAT-A-12-001;LATA-21;Povezuje grčko i rimsko božanstvo Sunca.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-68;29;29;LAT-A-11-017;LATA-22;Navodi sadržajnu pojedinost s kraja epa.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-69;29;29;LAT-A-11-017;LATA-22;Navodi naziv razdoblja svijeta iz djela.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno
+LAT-A-2023-I-70;29;29;LAT-A-12-006;LATA-17;Navodi značenje latinske osnove hrvatske riječi.;d5965fe7cf552afc98fd959798f4033dada21d661fdba5af9b21690364212e83;2;Potvrđeno

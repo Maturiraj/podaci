@@ -1,0 +1,61 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+PIG-2020-I-P1;4;4;PIG-09-003;PIG-04;Prepoznaje političke organizacije prema cilju osvajanja vlasti.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P2;4;4;PIG-09-002;PIG-01;Razlikuje političku kulturu prema pasivnosti i odnosu građana prema vlasti.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P3;4;4;PIG-11-007;PIG-16;Prepoznaje europsku ustanovu prema članstvu Hrvatske i kriterijima zaštite prava.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P4;4;4;PIG-09-007;PIG-03;Povezuje parlamentarni sustav s odgovornošću vlade.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P5;5;5;PIG-09-013;PIG-02;Povezuje izborni prag s mogućnošću ulaska stranke u predstavničko tijelo.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P6;5;5;PIG-09-008;PIG-03;Razlikuje povijesni primjer nedemokratskog poretka prema opsegu kontrole.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P7;5;5;PIG-09-008;PIG-03;Razlikuje apsolutističku monarhiju prema koncentraciji vlasti.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P8;5;5;PIG-09-007;PIG-03;Prepoznaje oblik vladavine prema ograničenom krugu nositelja suverenosti.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P9;5;5;PIG-09-011;PIG-06;Prepoznaje izvor suverenosti u demokratskom republikanskom poretku.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P10;6;6;PIG-12-003;PIG-07;Povezuje zabranu političke stranke s nadležnošću nadležnoga suda.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P11;6;6;PIG-12-005;PIG-06;Povezuje prijenos ustavnih ovlasti međunarodnoj organizaciji s posebnim pravilom većine.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P12;6;6;PIG-12-003;PIG-07;Razlikuje pravo predsjedničke inicijative od ovlasti izvršne vlasti.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P13;7;7;PIG-12-005;PIG-06;Prepoznaje postupovni prag za pokretanje pitanja o radu Vlade.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P14;7;7;PIG-12-003;PIG-07;Djelomično. Razlikuje ustavni parlamentarni nadzor sigurnosnih službi od neposrednog građanskog nadzora koji provodi zakonsko vijeće.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P15;7;7;PIG-12-005;PIG-06;Razlikuje većinu za promjenu Ustava od većine za pokretanje postupka.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P16;7;7;PIG-12-003;PIG-07;Povezuje predlaganje izmjena proračuna s nadležnošću Vlade.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P17;8;8;PIG-11-007;PIG-16;Prepoznaje međunarodnu nevladinu zaštitu političkih zatvorenika prema načinu djelovanja.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P18;8;8;PIG-11-004;PIG-16;Prepoznaje praktično ostvarivanje slobode savjesti i vjere.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P19;8;8;PIG-10-003;PIG-10;Razlikuje uslugu od materijalnog i uskladištivog dobra.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P20;8;8;PIG-10-002;PIG-09;Iz dviju mogućnosti ulaganja određuje oportunitetni trošak.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P21;8;8;PIG-10-002;PIG-09;Povezuje izbor vrste proizvoda s temeljnim ekonomskim pitanjem.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P22;9;9;PIG-10-009;PIG-14;Prepoznaje proračunsku pomoć kao instrument državnog djelovanja.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P23;9;9;PIG-11-001;PIG-13;Povezuje monetarne instrumente s količinom novca i bankovnom likvidnošću.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P24;9;9;PIG-11-001;PIG-13;Razlikuje zadaće središnje i poslovne banke.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P25;9;9;PIG-10-007;PIG-10;Prepoznaje analogiju s monopolom prema jedinom pružatelju. Primjer se odnosi na javne vodne ovlasti, koje se razlikuju od tržišne prodaje usluga.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P26;9;9;PIG-10-005;PIG-09;Razlikuje poslovne priljeve prema njihovu računovodstvenom tretmanu.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P27;10;10;PIG-10-005;PIG-09;Prepoznaje izvještaj prema presjeku imovine i izvora financiranja na određeni dan.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P28;10;10;PIG-10-008;PIG-11;Razlikuje upravljanje poduzećem od vlasništva i rizika kapitala.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P29;10;10;PIG-10-008;PIG-11;Povezuje uporabu internetske prodaje s distribucijskom odlukom.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P30;10;10;PIG-12-009;PIG-15;Povezuje promjenu vlasničkoga i tržišnog poretka s hrvatskom tranzicijom.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P31;11;11;PIG-11-003;PIG-22;Povezuje klimatski sporazum s okolišnom javnom politikom.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P32;11;11;PIG-11-007;PIG-16;Prepoznaje međunarodnu humanitarnu organizaciju prema okolnostima osnutka.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P33;11;11;PIG-09-011;PIG-06;Prepoznaje obrazac legitimnosti prema odnosu sljedbenika prema vladaru.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P34;11;11;PIG-09-007;PIG-03;Razlikuje predsjednički model prema izboru čelnika i odgovornosti izvršne vlasti.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P35;12;12;PIG-09-014;PIG-16;Prepoznaje najviši pravni akt političkoga poretka.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P36;12;12;PIG-09-004;PIG-04;Povezuje predizbornu aktivnost stranke s njezinom političkom funkcijom.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P37;12;12;PIG-09-013;PIG-02;Prepoznaje skup građana koji ostvaruju izborno pravo na području općine.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P38;12;12;PIG-09-013;PIG-02;Povezuje D’Hondtovu metodu s tipom izbornoga sustava.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P39;12;12;PIG-09-004;PIG-04;Prepoznaje ideološko opredjeljenje prema sastavu i programu europskih stranaka.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P40;13;13;PIG-12-003;PIG-07;Povezuje provođenje ekonomske politike s nadležnošću izvršne vlasti.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P41;13;13;PIG-12-003;PIG-07;Povezuje imenovanje i razrješenje sudaca s neovisnim tijelom.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;1;Potvrđeno
+PIG-2020-I-P42;13;13;PIG-12-003;PIG-07;Razlikuje ustavne uloge pri sklapanju ugovora bez saborske potvrde.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P43;13;13;PIG-12-003;PIG-07;Povezuje kazneni progon s nadležnim pravosudnim tijelom.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P44;13;13;PIG-12-008;PIG-02;Prepoznaje ustavno ograničenje pristupanja određenim državnim savezima.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P45;14;14;PIG-12-003;PIG-07;Razlikuje ovlašteno tijelo za podnošenje prijedloga ustavne promjene.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P46;14;14;PIG-09-013;PIG-02;Prepoznaje vrstu izbora za izvršne dužnosnike samouprave.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P47;14;14;PIG-12-005;PIG-06;Prepoznaje ustavni rok za saborsko odlučivanje o povjerenju.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P48;14;14;PIG-11-012;PIG-19;Prepoznaje unutarnje suzdržavanje od objave pod pritiskom.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P49;14;14;PIG-10-003;PIG-10;Razlikuje makroekonomiju prema predmetu proučavanja.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P50;15;15;PIG-10-003;PIG-10;Prepoznaje učinak tržišta koji potiskuje neučinkovite subjekte.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P51;15;15;PIG-10-003;PIG-10;Razlikuje pad opće razine cijena od usporavanja rasta cijena.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P52;15;15;PIG-10-005;PIG-09;Povezuje raspodjelu ostvarene dobiti s imovinskim pravom dioničara.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P53;15;15;PIG-10-007;PIG-10;Razlikuje tržišnu strukturu prema broju dominantnih ponuđača.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P54;16;16;PIG-10-009;PIG-14;Povezuje godišnji plan javnih prihoda i rashoda s fiskalnim upravljanjem.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P55;16;16;PIG-11-001;PIG-13;Djelomično. Povezuje paritet i tečaj na povijesnom primjeru kune prema euru.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P56;16;16;PIG-10-014;PIG-15;Djelomično. Tumači slabljenje domaće valute na povijesnom primjeru kune.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P57;16;16;PIG-11-001;PIG-13;Djelomično. Razlikuje zadaće HNB-a u tadašnjem monetarnom režimu. Nakon uvođenja eura pravila o obveznim rezervama utvrđuje Eurosustav.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P58;16;16;PIG-10-005;PIG-09;Uspoređuje prihode i rashode kako bi odredio financijski ishod.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P59;17;17;PIG-10-005;PIG-09;Prepoznaje stil upravljanja prema savjetovanju prije odluke.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno
+PIG-2020-I-P60;17;17;PIG-10-013;PIG-15;Djelomično. Datira uvođenje eura kao obračunske valute u završnoj fazi monetarne unije. Institucionalni proces započeo je prije te godine.;a2600b95718ef4211a6799d926ad2055be8f9f2ec5818c05870a6f181fdf8b67;2;Potvrđeno

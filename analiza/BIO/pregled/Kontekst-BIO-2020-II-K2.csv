@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2020-II-K2-P41.1;4;4;BIO-47-003;BIO-27;Računa prividnu veličinu prema stvarnoj veličini i povećanju.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P41.2;4;4;BIO-47-002;BIO-26;Povezuje označeni dio mikroskopa s njegovom funkcijom.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P42.1;5;5;BIO-12-002;BIO-18;Iz podataka o sekvoji računa broj kromosoma tjelesnih stanica.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P42.2;5;5;BIO-32-005;BIO-22;Povezuje ploidnost sekvoje i srodnih vrsta s reproduktivnom izolacijom.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P43.1;5;5;BIO-19-003;BIO-18;Objašnjava zaštitnu ulogu gena supresora tumora.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P43.2;5;5;BIO-19-001;BIO-13;Povezuje razlike u pojavi karcinoma s čimbenicima rizika.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P44.1;6;6;BIO-46-002;BIO-26;Opisuje opažanja u dvjema epruvetama po završetku pokusa.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P44.2;6;6;BIO-43-005;BIO-24;Povezuje gustoću vodene biljke s promjenom ugljikovih spojeva i pH vode.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P45.1;7;7;BIO-12-004;BIO-16;Prepoznaje pokretni spoj kostiju nadlaktice i podlaktice.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P45.2;7;7;BIO-12-004;BIO-16;Povezuje zdjelični pojas sa zaštitom pripadnih organa.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P45.3;7;7;BIO-13-003;BIO-01;Povezuje tkivo plosnatih kostiju sa stvaranjem krvnih stanica.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P46.1;8;8;BIO-29-005;BIO-20;Određuje gamete jedinke heterozigotne za dva svojstva.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P46.2;8;8;BIO-29-005;BIO-20;Iz križanja zamoraca zaključuje o genotipovima i fenotipovima potomstva.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P46.3;8;8;BIO-29-005;BIO-20;Predlaže testno križanje za razlikovanje homozigotne i heterozigotne jedinke.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P47.1;8;9;BIO-15-002;BIO-05;Prepoznaje zajedničku skupinu kralježnjaka iz prikazanoga stabla.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P47.2;8;9;BIO-32-006;BIO-22;Povezuje masovno izumiranje s promjenom životnih uvjeta nakon mezozoika.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P47.3;8;9;BIO-15-002;BIO-05;Iz stabla određuje evolucijsku novinu prikazane skupine.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P48.1;10;10;BIO-39-005;BIO-08;Povezuje Calvinov ciklus s prikazanim staničnim organelom.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P48.2;10;10;BIO-31-003;BIO-22;Prepoznaje strukturu koja nosi nasljednu uputu organela.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P48.3;10;10;BIO-39-005;BIO-08;Prepoznaje anorganski proizvod reakcija na prikazanoj membrani.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P49.1;11;11;BIO-42-003;BIO-15;Uspoređuje tjelesne temperature dviju vrsta i njihovu prilagodbu.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P49.2;11;11;BIO-42-003;BIO-15;Povezuje način zagrijavanja tijela s abiotičkim uvjetima.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P49.3;11;11;BIO-17-011;BIO-15;Povezuje hlađenje s promjenom promjera površinskih krvnih žila.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;2;Potvrđeno
+BIO-2020-II-K2-P50.1;12;12;BIO-48-003;BIO-27;Iz promjene brojnosti na grafu određuje vrijeme premještanja populacija.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P50.2;12;12;BIO-34-002;BIO-23;Iz kretanja brojnosti prepoznaje biotički odnos dviju vrsta.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P50.3;12;13;BIO-34-002;BIO-23;Povezuje porast brojnosti jedne vrste s posljedicom za drugu.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P51.1;13;13;BIO-15-001;BIO-05;Prepoznaje parazitske organizme na slikovnom prikazu.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P51.2;13;13;BIO-12-005;BIO-10;Prepoznaje prilagodbu koja krvnom parazitu olakšava prehranu.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P51.3;13;13;BIO-12-004;BIO-10;Povezuje odsutnost probavila s načinom prehrane parazita.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P52.1;14;14;BIO-46-004;BIO-26;Izdvaja kontrolirani uvjet u usporedbi sorti.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P52.2;14;14;BIO-48-002;BIO-27;Sastavlja izraz za prosječnu potrošnju kisika po vremenu.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P52.3;14;14;BIO-48-003;BIO-27;Uspoređuje rezultate dviju sorti u zadanom uvjetu.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P53.1;15;15;BIO-12-002;BIO-18;Prepoznaje haploidnu fazu životnoga ciklusa.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P53.2;15;15;BIO-24-001;BIO-19;Prepoznaje način razmnožavanja iz sheme ciklusa.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P53.3;15;15;BIO-24-008;BIO-18;Povezuje vrstu diobe s ploidnošću nastaloga stadija.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P53.4;15;15;BIO-24-005;BIO-19;Prepoznaje oblik životnog ciklusa koji živi u zajednici.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P54.1;16;16;BIO-13-001;BIO-01;Povezuje označeni dio spužve s njegovom funkcijom.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P54.2;16;16;BIO-39-005;BIO-08;Povezuje dubinsku dostupnost svjetlosti s fotosintezom simbionta spužve.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P54.3;16;16;BIO-46-004;BIO-26;Procjenjuje istraživački postupak i uzorkovanje spužvi.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno
+BIO-2020-II-K2-P54.4;16;17;BIO-48-003;BIO-27;Tumači opaženi ishod istraživanja tropskih spužvi u Jadranu.;6b3b84f9f9f5f721d52f3a2aaddde948decb695118f31a19a7f071d7a04a4e28;3;Potvrđeno

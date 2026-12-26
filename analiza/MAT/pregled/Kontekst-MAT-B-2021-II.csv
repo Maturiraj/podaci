@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2021-II-1;4;4;MAT-B-09-007;MAT-B P02;Odnos petine prevodi se u ekvivalentnu tvrdnju o dvama brojevima.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-2;4;4;MAT-B-09-001|MAT-B-09-006;MAT-B P01;Ponuđene se vrijednosti provjeravaju prema dvama negativnim rubovima intervala.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-3;5;5;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Središnji kut kružnog isječka određuje udio koji se povezuje s ukupnim brojem vozila.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-4;6;6;MAT-B-10-003;MAT-B P09;Vrijednosti kvadratne funkcije za tablične argumente uspoređuju se s ponuđenim tablicama.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-5;7;7;MAT-B-09-005;MAT-B P04;Algebarski izraz vrednuje se za zadani negativan argument.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-6;7;7;MAT-B-09-007;MAT-B P02;Linearnim sustavom određuje se vrijednost jedne varijable.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-7;7;7;MAT-B-09-007;MAT-B P02;Vrijeme se rastavlja na dijelove prije i poslije ponoći te zbraja.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-8;8;8;MAT-B-10-015|MAT-B-09-001;MAT-B P16|MAT-B P01;Iz broja dešnjaka i ograničenja po skupinama određuje se donja granica.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-9;8;8;;;Traženi kut dobiva se iz kutova nekoliko pravilnih mnogokuta. U katalogu nema pripadnog ishoda za taj postupak.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Povijesna iznimka
+MAT-B-2021-II-10;8;8;MAT-B-10-012;MAT-B P12;Djelomično. Pitagorin poučak daje drugu stranicu za račun opsega pravokutnika.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-11;9;9;MAT-B-10-014;MAT-B P14;Iz dimenzija kvadra određuje se volumen piramide s polovinom zadanoga brida kao visinom.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-12;9;9;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Zajednički se prosjek računa ponderiranjem prema veličinama dviju skupina.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-13;10;10;MAT-B-09-007;MAT-B P02;Broj radnih dana i ukupan iznos određuju linearni sustav za raspodjelu smjena.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-14;10;10;MAT-B-09-007;MAT-B P02;Tražena se varijabla izdvaja iz linearne jednadžbe s parametrom.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-15;10;10;MAT-B-10-011;MAT-B P08;Iz nagiba i koordinatne razlike računa se nepoznata apscisa.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-16;11;11;MAT-B-10-003;MAT-B P09;Tjemeni oblik parabole služi utvrđivanju ponuđenog obilježja funkcije.;7dd42b9bbed3a10c6688a85f904db1efed44ba6dd15e8cecb17d62cb206f5134;1;Potvrđeno
+MAT-B-2021-II-17;12;12;MAT-B-10-011;MAT-B P08;Djelomično. Točka na ordinatnoj osi ima apscisu nula, a udaljenost određuje apsolutnu vrijednost ordinate.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-18;12;12;MAT-B-09-005;MAT-B P04;Tekstualno zadane operacije sa zbrojevima i razlikama prevode se u sređeni algebarski izraz.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-19;12;12;MAT-B-09-007|MAT-B-09-008;MAT-B P02|MAT-B P05;Sređivanjem se rješavaju linearna jednadžba i nejednadžba.;;;Skupina
+MAT-B-2021-II-19.1;12;12;MAT-B-09-007;MAT-B P02;Otvaranjem zagrada linearna se jednadžba svodi na standardni oblik i rješava.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-19.2;12;12;MAT-B-09-008;MAT-B P05;Linearna se nejednadžba s razlomcima rješava uklanjanjem nazivnika.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-20;13;13;MAT-B-09-001|MAT-B-09-003|MAT-B-09-005;MAT-B P01|MAT-B P03|MAT-B P04;Odvojeno se zaokružuje brojevni izraz i preuređuje formula.;;;Skupina
+MAT-B-2021-II-20.1;13;13;MAT-B-09-001|MAT-B-09-003;MAT-B P01|MAT-B P03;Brojevni izraz s korijenom vrednuje se i zaokružuje na cijeli broj.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-20.2;13;13;MAT-B-09-005;MAT-B P04;Članovi s traženom varijablom grupiraju se prije izdvajanja zajedničkog faktora.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-21;13;13;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Zasebno se računa ukupna cijena i provjerava razred ostataka.;;;Skupina
+MAT-B-2021-II-21.1;13;13;MAT-B-09-007;MAT-B P02;Izračunavaju se dvije jedinične cijene te ukupna cijena drugih količina.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-21.2;13;13;MAT-B-09-001;MAT-B P01;Spajaju se uvjet ostatka pri dijeljenju i djeljivosti te traži najmanji četveroznamenkasti primjer.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-22;14;14;MAT-B-09-007;MAT-B P02;Postotna promjena cijene i promjena omjera zasebne su primjene razmjernosti.;;;Skupina
+MAT-B-2021-II-22.1;14;14;MAT-B-09-007;MAT-B P02;Srpanjski popust primjenjuje se na cijenu nakon lipanjskoga popusta radi tražene razlike.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-22.2;14;14;MAT-B-09-007;MAT-B P02;Zajednički faktor početnog omjera određuje se iz novog omjera nakon povećanja.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-23;15;15;MAT-B-09-009|MAT-B-10-001|MAT-B-09-007;MAT-B P06|MAT-B P08|MAT-B P02;Zasebno se rješava kvadratna jednadžba i očitava grafičko rješenje sustava.;;;Skupina
+MAT-B-2021-II-23.1;15;15;MAT-B-09-009;MAT-B P06;Jednadžba se svodi na standardni kvadratni oblik prije određivanja dvaju korijena.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-23.2;15;15;MAT-B-10-001|MAT-B-09-007;MAT-B P08|MAT-B P02;Rješenje sustava predstavlja očitano sjecište zadanoga grafa i pravca.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-24;16;16;MAT-B-10-008|MAT-B-10-014;MAT-B P13|MAT-B P14;Zasebno se računaju površina između kružnica i plašt valjka.;;;Skupina
+MAT-B-2021-II-24.1;16;16;MAT-B-10-008;MAT-B P13;Unutarnji dodir i položaj središta određuju drugi polumjer pa razliku površina krugova.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-24.2;16;16;MAT-B-10-014;MAT-B P14;Plašt valjka dobiva se iz opsega baze i zadane visine.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-25;16;16;MAT-B-09-005;MAT-B P04;Odvojeno se sređuju polinomski i razlomljeni izrazi.;;;Skupina
+MAT-B-2021-II-25.1;16;16;MAT-B-09-005;MAT-B P04;Razvijaju se kvadrat binoma i umnožak pa se reduciraju slični članovi.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-25.2;16;16;MAT-B-09-005;MAT-B P04;Zbrajanjem i faktorizacijom razlomaka dolazi se do sređenog oblika uz početnu domenu.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-26;17;17;MAT-B-10-015;MAT-B P16;Isti grafikon izvoza služi za očitanje vrijednosti i usporedbu pada.;;;Skupina
+MAT-B-2021-II-26.1;17;17;MAT-B-10-015;MAT-B P16;S usporednih stupaca očitavaju se zemlje koje zadovoljavaju zadani prag.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-26.2;17;17;MAT-B-10-015;MAT-B P16;Očitana se smanjenja izvoza po zemljama uspoređuju sa zadanim pragom.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-27;18;18;MAT-B-10-015|MAT-B-10-002|MAT-B-10-001;MAT-B P16|MAT-B P08;Isti graf štednje služi za sjecište, početni iznos i model promijenjene uplate.;;;Skupina
+MAT-B-2021-II-27.1;18;18;MAT-B-10-015|MAT-B-10-002;MAT-B P16|MAT-B P08;Jednak iznos dobiva se očitavanjem ordinate sjecišta dvaju linearnih prikaza.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-27.2;18;18;MAT-B-10-001|MAT-B-10-002;MAT-B P08;Iz grafa se očitava početni iznos, a nagib daje tjednu uplatu.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-27.3;18;18;MAT-B-10-002;MAT-B P08;Zadržava se iznos do promjene tarife, a ostatak razdoblja računa se novom stalnom uplatom.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-28;19;19;MAT-B-10-015|MAT-B-10-004;MAT-B P16|MAT-B P08|MAT-B P09|MAT-B P10;Isti graf tržišnog udjela služi za očitanje udjela, početak rasta i promjenu udjela.;;;Skupina
+MAT-B-2021-II-28.1;19;19;MAT-B-10-015;MAT-B P16;Traženi tržišni udio očitava se na grafu za navedenu godinu.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-28.2;19;19;MAT-B-10-015|MAT-B-10-004;MAT-B P16|MAT-B P08|MAT-B P09|MAT-B P10;Na grafu se traži promjena iz pada u rast tržišnog udjela.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno
+MAT-B-2021-II-28.3;19;19;MAT-B-10-015;MAT-B P16;Očitavaju se početna i kasnija vrijednost tržišnog udjela radi računanja njihova pada.;ab00227b261a09bb2956eceef5be1e38edad6c584ee1d63454a3d77a1f6e8bf6;1;Potvrđeno

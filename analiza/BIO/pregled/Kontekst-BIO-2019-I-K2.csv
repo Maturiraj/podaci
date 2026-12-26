@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2019-I-K2-P41.1;4;4;BIO-13-003;BIO-01;Tumači odnos oblika eritrocita i omjera površine prema volumenu.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K2-P41.2;4;4;BIO-28-003;BIO-18|BIO-19;Različitu građu eritrocita ptica i sisavaca povezuje s njihovom ulogom.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K2-P42.1;5;5;BIO-26-006;BIO-18;Objašnjava ulogu označene stanične tvorbe u prikazanoj fazi mitoze.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K2-P42.2;5;5;BIO-26-007;BIO-18;Tumači doprinos prikazane faze pravilnoj podjeli nasljednog materijala.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;2;Potvrđeno
+BIO-2019-I-K2-P43.1;6;6;BIO-28-005;BIO-18;Fenotip potomka povezuje s podrijetlom jezgre u prikazu kloniranja.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P43.2;6;6;BIO-28-004;BIO-17;Tumači ulogu označenog koraka pri razdvajanju doprinosa izvornog i prenesenog genoma.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P44.1;7;7;BIO-43-002;BIO-24;Iz hranidbenih veza uspoređuje dostupnost energije zecu i sovi.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P44.2;7;7;BIO-38-001;BIO-24;Djelovanje gljive u sustavu povezuje s vraćanjem hranjivih tvari biljkama.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P45.1;8;8;BIO-39-005;BIO-08;Iz različite aktivnosti katalaze u uzorcima zaključuje koji je bio pri najpovoljnijoj temperaturi.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P45.2;8;8;BIO-47-002;BIO-26;Odabir temperaturnog raspona povezuje s uvjetima očuvanja enzimske aktivnosti.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P45.3;9;9;BIO-47-003;BIO-27;Predviđa aktivnost katalaze iznad optimuma i upisuje je kao stupac.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P46.1;10;10;BIO-29-005;BIO-20;Iz raspodjele obilježja u rodoslovlju razmatra razlikuje li se nasljeđivanje prema spolu.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P46.2;10;10;BIO-29-005;BIO-20;Iz položaja zdrave osobe u rodoslovlju izvodi moguće genotipove.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P46.3;10;10;BIO-32-004;BIO-22;Učestalost rijetkog obilježja u zatvorenoj zajednici povezuje s većom srodnošću roditelja.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P47.1;11;11;BIO-15-002;BIO-05;Na granama kladograma utvrđuje gdje se pojavljuje zajedničko izvedeno obilježje.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P47.2;11;11;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Dlakavost povezuje s toplinskom izolacijom i širinom rasprostranjenosti.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P47.3;11;11;BIO-24-001;BIO-19;Označeno obilježje u kladogramu povezuje s načinom razmnožavanja.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;3;Potvrđeno
+BIO-2019-I-K2-P48.1;12;12;BIO-39-005;BIO-08;Iz praćene promjene nakon dodavanja inhibitora zaključuje o učinku na metabolizam.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P48.2;12;12;BIO-38-002;BIO-07;Ometenu opskrbu energijom povezuje s mogućnošću stezanja mišićnih vlakana.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P48.3;13;13;BIO-11-001;BIO-02|BIO-03;Nabore unutarnje mitohondrijske membrane povezuje s raspoloživom površinom za sintezu ATP-a.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P49.1;14;14;BIO-19-002;BIO-13;Određuje mjeru prevencije prema označenoj karici epidemiološkog lanca.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P49.2;15;15;BIO-19-002;BIO-13;Objašnjava kada određena karika lanca sprječava širenje ospica.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P49.3;15;15;BIO-19-002;BIO-13;Razlikuje kratkotrajnu javnozdravstvenu mjeru od dugoročne zaštite od ospica.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P50.1;15;15;BIO-43-005;BIO-24;Povezuje otapanje vapnenca s promjenom kemijskog sastava tekuće vode.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P50.2;15;15;BIO-43-005;BIO-24;Objašnjava utjecaj prskanja i izmjene plinova na taloženje sedre.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P50.3;15;15;BIO-19-006;BIO-14;Zagrijavanje jezerske vode povezuje s uvjetima opstanka i sastavom zajednice.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P51.1;16;16;BIO-46-003;BIO-26;Među uvjetima i mjerenim rezultatima pokusa identificira zavisnu varijablu.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P51.2;17;17;BIO-46-004;BIO-26;Objašnjava ulogu uzorka s vodom kao kontrole u predlošku pokusa.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P51.3;17;17;BIO-48-003;BIO-27;Provjerava slažu li se svi rezultati prikaza s hipotezom o odnosu dviju varijabli.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P52.1;18;18;BIO-20-007;BIO-22|BIO-23;Visinu arktičkih biljaka tumači prema blizini tla i uvjetima staništa.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P52.2;18;18;BIO-21-002;BIO-14;Okretanje cvijeta prema Suncu povezuje s razvojem potomstva u arktičkim uvjetima.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P52.3;18;18;BIO-20-007;BIO-22|BIO-23;Zimzelenost uspoređuje s listopadnošću pri kratkoj arktičkoj vegetacijskoj sezoni.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P53.1;19;19;BIO-29-006;BIO-20;Genotip mužjaka za boju očiju iskazuje na odgovarajućem spolnom kromosomu.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P53.2;19;19;BIO-29-006;BIO-20;Iz fenotipa potomaka određuje koju vrstu spolnog kromosoma i alela nose gamete ženke.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;4;Potvrđeno
+BIO-2019-I-K2-P53.3;19;19;BIO-29-006;BIO-20;Odvojeno određuje genotip ženki i mužjaka crvenih očiju.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;5;Potvrđeno
+BIO-2019-I-K2-P53.4;19;19;BIO-29-006;BIO-20;Heterogametnost primjenjuje na vrste spolnih kromosoma u gametama mužjaka.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;5;Potvrđeno
+BIO-2019-I-K2-P54.1;20;20;BIO-14-003;BIO-05;Uspoređuje niz obilježja iz dihotomskog ključa sa životinjama na slici.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;5;Potvrđeno
+BIO-2019-I-K2-P54.2;20;20;BIO-12-004;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Za prikazane životinje prepoznaje organe izmjene plinova.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;5;Potvrđeno
+BIO-2019-I-K2-P54.3;20;20;BIO-12-005;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Povezuje pokrov, kretanje i oplodnju s načinom života prikazanih životinja.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;5;Potvrđeno
+BIO-2019-I-K2-P54.4;21;21;BIO-13-002;BIO-01|BIO-09|BIO-10|BIO-11|BIO-12|BIO-13|BIO-14|BIO-15|BIO-16;Uspoređuje vidljivu podjelu tijela na kolutiće kod prikazanih životinja.;ab066b95a9ae7f78e7422c112b9cc4da700d27b1169916b6fd3adddc06aec5b0;5;Potvrđeno

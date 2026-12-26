@@ -1,0 +1,21 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LIU-2010-II-K1-P11.1;12;12;LIU-11-001;LIU-11;Pronalazi završetak uzdužne osi.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P11.2;12;12;LIU-11-001;LIU-11;Prati pojas kretanja oko jezgre.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P11.3;12;12;LIU-11-001;LIU-11;Izdvaja predvorje iz obodnog pojasa.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P11.4;12;12;LIU-11-001;LIU-11;Razlučuje jezgru od ophoda.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P12.1;13;13;LIU-11-001;LIU-11;Prati završetak natkrivanja apside.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P12.2;13;13;LIU-11-001;LIU-11;Razlikuje vidljivu krovnu konstrukciju od svoda.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P12.3;13;13;LIU-11-001;LIU-11;Izdvaja samostalni nosač.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P12.4;13;13;LIU-11-001;LIU-11;Razlikuje niz lukova od pojedinačnog stupa.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P13.1;14;14;LIU-11-001;LIU-11;Razlikuje poprečni brod od uzdužnih.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P13.2;14;14;LIU-11-001;LIU-11;Pronalazi mjesto susreta osi.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P13.3;14;14;LIU-11-001;LIU-11;Razlučuje manje prostore uza svetište.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P13.4;14;14;LIU-11-001;LIU-11;Prati putanju iza svetišta.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P14.1;15;15;LIU-10-001;LIU-07;Traži divergentne rubove prikazanog predmeta.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P14.2;15;15;LIU-10-003;LIU-08;Prepoznaje detalj prema stupnju sličnosti s prirodom.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P14.3;15;15;LIU-10-001;LIU-07;Određuje povišeno motrište nad skupinom.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P14.4;15;15;LIU-12-002;LIU-16;Prepoznaje Bogorodicu prema ikonografskom kontekstu vrta.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P15.1;16;17;LIU-11-005;LIU-14;Utvrđuje gdje su smješteni promatrači unutar prikaza.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P15.2;16;17;LIU-10-001;LIU-02;Određuje put prirodnoga svjetla.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P15.3;16;17;LIU-10-001;LIU-07;Razlikuje privid dubine od izgrađenog prostora.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno
+LIU-2010-II-K1-P15.4;16;17;LIU-11-005;LIU-14;Pronalazi dio arhitektonskog okvira.;7bed2eb6488335859d42941c9c8dd5754ce826db423fae2062ba48641b20df8f;1;Potvrđeno

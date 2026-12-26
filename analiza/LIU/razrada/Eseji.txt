@@ -1,0 +1,50 @@
+2010-I 5 4-5
+4 Konvergencija bridova stola|4 Sjecište pravaca poda|4 Podjela kadra osima|4 Vertikale u prizoru|4 Granice detalja
+3 Slikarski postupak|1 Raspored figura u prizoru|1 Tok linije|1 Smjer poteza|5 Oblikovanje figura
+2 Paleta|2 Odnosi tonova|2 Način uporabe boje|7 Perspektivna konstrukcija|7 Usmjerenost dubine
+1 Kompozicijska cjelina|1 Dominantni elementi|25 Atribucija|25 Datacija|8 Pravac
+2010-II 6 5-8
+4 Os tlocrta|4 Unutrašnji početak kupole|4 Vanjski početak kupole|4 Razdjelnica trijema i interijera|4 Proporcijska podjela vrata
+11 Tijela koja grade volumen|11 Sklop volumena|11 Volumen u okolini|11 Vanjska raščlamba|11 Unutarnja ploha zida
+11 Omjeri prostora|11 Smjer prirodne rasvjete|11 Dubina raščlambe zida|11 Raspored kaseta|11 Prostorna organizacija trijema
+10 Usporedba s grčkim hramom|3 Građevni materijal|10 Razdoblje gradnje|25 Stoljeće gradnje|25 Grad u kojem je hram
+2011-I 7 1-3
+4 Silueta cjeline|4 Položaj detalja|4 Prodor prostora|4 Os Kristova tijela|4 Geometrijski okvir skulpture
+1 Vrsta kipa|16 Tema prizora|16 Identifikacija prikazanih osoba|1 Odnos likova|5 Razmjeri tijela
+3 Kiparski materijal|3 Obrada materijala|1 Masa i okolni prostor|1 Obris i prodor prostora|2 Površina u detalju
+1 Kompozicijski raspored|1 Scenski elementi|7 Motrišta|8 Stilsko razdoblje|25 Atribucija
+2011-II 8 1-4
+4 Obris građevine u tlocrtu|4 Pravokutnik zlatnoga reza|4 Jedinica mjere|4 Sferni konstruktivni dijelovi|4 Simetrija
+11 Natkrivanje ulaza|11 Svod središta|11 Svod iznad oltara|11 Obrada zida|11 Organizacija pročelja
+11 Podjela interijera|11 Ponavljanje modula|11 Dekoracija|11 Rasvjeta|11 Kompozicijski odnosi
+10 Tip građevine|10 Nasljeđe ranijega stila|25 Identifikacija građevine|25 Graditelj|10 Razdoblje
+2012-I 7 1-3
+4 Položaj bočnoga broda|4 Mjesto oltara|4 Križište u planu|4 Prepoznavanje apside|4 Položaj tornja
+11 Geometrija plana|11 Sastavnice tlocrta|11 Svod glavnoga broda|11 Natkrivanje transepta|11 Svod bočnoga broda
+11 Smještaj oltara|11 Ritam stubova|11 Doživljaj prostora|11 Površina interijera|11 Izvori svjetlosti
+14 Prožimanje umjetnosti|25 Atribucija|25 Identifikacija građevine|25 Datacija|10 Stilski okvir
+2012-II 6 1-3
+4 Položaj detalja|4 Os ključnog lika|4 Znakovi vlasti|4 Putanja ornamenta|4 Najplići dio reljefa
+1 Vrsta djela|3 Materijal reljefa|16 Tema|1 Organizacija gornje zone|16 Hijerarhija figura
+3 Obrada površine|5 Oblikovanje figura|15 Prvotna funkcija|2 Svjetlosni kontrasti|1 Odnos prostora i reljefa
+1 Kompozicijski raspored|7 Prostorni prikaz|8 Stilska pripadnost|25 Današnje mjesto čuvanja|25 Datacija
+2013-I 6 1-2
+4 Položaj Bogorodice|4 Mrtva priroda unutar prizora|4 Konvergencija rubova bazena|4 Granica dubinskih planova|4 Položaj uvećanog dijela
+1 Format i vrsta|16 Ikonografska tema|3 Postupak izvedbe|1 Vrste linija|1 Tretman oblika
+2 Paleta|2 Odnosi boja|7 Broj očišta|7 Dubinski planovi|2 Modelacija volumena
+1 Struktura kompozicije|16 Simbolika vrta|8 Stilska obilježja|25 Datacija|25 Naziv djela
+2013-II 6 1
+4 Razdjelnica stola i pozadine|4 Prednji rub stola|4 Skraćenje u interijeru|4 Vertikalna os|4 Vodoravna os simetrije
+2 Paleta|2 Vizualna dinamika|2 Suprotne boje|2 Zasićenost|3 Nanošenje boje
+1 Tok linija|7 Linearna perspektiva|7 Prostorni učinak boje|7 Plošnost interijera|1 Kompozicijski raspored
+1 Odnos oblika i motiva|3 Tehnika|8 Stilski pravac|25 Naziv slike|25 Atribucija
+2014-I 6 5
+4 Uzdužni glavni brod|4 Položaj bočnog broda|4 Ulazni prostor|4 Glavna apsida|4 Poprečni brod
+11 Oblik plana|11 Dijelovi građevine|11 Svod iznad srednjeg broda|11 Natkrivanje bočnih brodova|11 Oblik transepta
+11 Svetište|11 Bočne granice broda|11 Prostorna svojstva glavnog broda|11 Osvjetljenje|11 Smjerovi kretanja
+11 Kompozicija građevine|25 Identifikacija građevine|25 Lokacija|25 Stoljeće|10 Stilski okvir
+2014-II 6 4-5
+4 Okvir slike|4 Kompozicijsko žarište|4 Smjer tijela u prvom planu|4 Položaj glavne figure|4 Pejzažni detalj
+1 Format|16 Tema|7 Dubina|5 Stavovi tijela|5 Proporcijski odnosi
+2 Smjer svjetla|2 Modelacija|2 Paleta|2 Koloristički odnosi|1 Kompozicijska struktura
+25 Atribucija|25 Naziv slike|3 Tehnika|8 Stilski okvir|25 Datacija

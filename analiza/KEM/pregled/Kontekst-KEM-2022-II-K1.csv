@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2022-II-K1-P1;4;4;KEM-10-001;KEM-09;Prepoznaje čistu tvar među smjesama.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P2;4;4;KEM-10-005;KEM-04;Iz uzastopnih energija ionizacije određuje element.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P3;4;4;KEM-10-005;KEM-04;Uspoređuje polumjere izoelektronskih vrsta.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P4;5;5;KEM-11-006;KEM-08;Procjenjuje utjecaj temperature i tlaka na volumen plina.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P5;5;5;KEM-13-011|KEM-11-009;KEM-09;Iz dijagrama topljivosti računa masu tvari za zasićenu otopinu.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P6;6;6;KEM-12-002;KEM-41;Uspoređuje tlakove para alkohola prema međučestičnim djelovanjima.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P7;6;6;KEM-12-005;KEM-09;Djelomično. Uspoređuje gustoće poznatih tvari.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P8;6;6;KEM-12-011;KEM-19;Uspoređuje pH otopina različitih vrsta tvari.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P9;6;6;KEM-13-001;KEM-19;Otopina amonijeva klorida zadane koncentracije ima pH iznad područja prijelaza metiloranža, pa je i ona žuta i postoje dva obranjiva odgovora.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Otvoreno
+KEM-2022-II-K1-P10;7;7;KEM-10-004;KEM-04;Uspoređuje bazičnost oksida elemenata iste periode.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P11;7;7;KEM-10-002;KEM-34;Prepoznaje spoj koji u vodi tvori micele.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P12;7;7;KEM-13-009;KEM-45;Prepoznaje piktogram za oksidirajuće tvari.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P13;7;7;KEM-13-013;KEM-06;Računa broj atoma u zadanome broju molekula.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P14;8;8;KEM-14-001;KEM-31;Prepoznaje funkcijske skupine u molekuli i onu koja nedostaje.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P15;8;8;KEM-15-003;KEM-03;Prema elektronskoj konfiguraciji određuje kemijsku vrstu.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P16;8;8;KEM-14-004;KEM-16;Iz broja protona u molekuli određuje naziv klorida.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P17;8;8;KEM-15-002;KEM-41;Određuje prevladavajuće međumolekulsko djelovanje nepolarnih molekula.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P18;9;9;KEM-16-006;KEM-37;Određuje spoj nastao djelovanjem kiselih kiša na mramor.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P19;9;9;KEM-16-007;KEM-15;Određuje plin nastao toplinskim raspadom hidrogenkarbonata.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P20;9;9;KEM-16-008;KEM-13;Odabire jednadžbu reakcije koncentrirane kiseline sa soli.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P21;9;9;KEM-20-004;KEM-25;Određuje polureakciju na negativnome polu akumulatora.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P22;10;10;KEM-16-009;KEM-22;Imenuje promjenu u kojoj se oksidacijski broj smanjuje.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P23;10;10;KEM-17-004;KEM-33;Određuje produkte hidrolize disaharida.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P24;10;10;KEM-16-002;KEM-07;Određuje množinski omjer kiseline i lužine pri neutralizaciji.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P25;11;11;KEM-13-011;KEM-20;Iz dijagrama raspodjele oblika kiseline određuje pH za zadani omjer.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P26;11;11;KEM-18-005;KEM-20;Računa ionski produkt vode pri zadanoj temperaturi.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P27;12;12;KEM-18-007;KEM-20;Računa stupanj ionizacije slabe kiseline iz konstante.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P28;12;12;KEM-18-008;KEM-20;Uspoređuje jakost baza prema konstantama ionizacije.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P29;12;12;KEM-19-007;KEM-43;Iz promjene topljivosti pri zagrijavanju zaključuje o energiji otapanja.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P30;13;13;KEM-19-001;KEM-43;Opisuje izmjenu energije otvorenoga sustava pri sublimaciji.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P31;13;13;KEM-19-004;KEM-43;Iz toplinskoga kapaciteta računa reakcijsku entalpiju.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P32;13;13;KEM-19-004;KEM-43;Računa promjenu entalpije za zadanu masu reaktanta.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P33;14;14;KEM-20-001;KEM-25;Odabire shematski prikaz koji odgovara galvanskome članku.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P34;14;14;KEM-12-003;KEM-38;Procjenjuje utjecaj temperature na topljivost plina i gustoću vode.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno
+KEM-2022-II-K1-P35;14;14;KEM-14-010;KEM-40;Djelomično. Iz vremena poluraspada i omjera izotopa procjenjuje starost uzorka.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;1;Potvrđeno

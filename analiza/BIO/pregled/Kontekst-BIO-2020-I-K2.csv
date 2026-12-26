@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2020-I-K2-P41.1;4;4;BIO-48-003;BIO-27;Iz mjerenja razlikuje intenzitet metabolizma dviju vrsta zmija.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P41.2;4;4;BIO-48-003;BIO-27;Iz jednakih uvjeta promatranja i rezultata zaključuje o fiziologiji zmija.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P42.1;5;5;BIO-29-005;BIO-20;Povezuje nasljedno obilježje i krvnu grupu s mogućim genotipovima potomstva.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P42.2;5;5;BIO-29-005;BIO-20;Povezuje raspored vezanih alela na očevim kromosomima s ishodom nasljeđivanja.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P43.1;6;6;BIO-28-003;BIO-18;Povezuje neoblaste s mogućnošću diferencijacije u različita tkiva.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P43.2;6;6;BIO-28-002;BIO-18;Povezuje gubitak neoblasta s promijenjenom sposobnošću regeneracije virnjaka.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P44.1;7;7;BIO-46-002;BIO-26;Opisuje promjene na staklenom zvonu prema rezultatu pokusa.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P44.2;7;7;BIO-43-005;BIO-24;Prepoznaje cikluse dvaju biogenih elemenata iz pokusnog prikaza.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P45.1;8;8;BIO-11-002;BIO-02;Prepoznaje monomere označene membranske biomolekule.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P45.2;8;8;BIO-11-001;BIO-03;Povezuje kemijsko svojstvo dijela molekule s položajem u membrani.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P45.3;8;8;BIO-38-004;BIO-03;Na modelu označuje membranski put prijenosa iona kalija.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P46.1;9;9;BIO-29-005;BIO-20;Određuje gamete jedinke heterozigotne za dva svojstva.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P46.2;9;9;BIO-29-005;BIO-20;Iz zadanih fenotipova rekonstruira križanje za dva svojstva.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P46.3;9;9;BIO-29-005;BIO-20;Iz fenotipskog omjera izvodi genotip roditelja.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P47.1;10;10;BIO-15-002;BIO-05;Pridružuje evolucijska obilježja granama stabla kralježnjaka.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P47.2;10;10;BIO-15-002;BIO-05;Prepoznaje označenu skupinu sisavaca iz konteksta njezine evolucijske povijesti.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P47.3;10;11;BIO-15-002;BIO-05;Iz razvojnog stabla zaključuje o srodnosti krokodila i ptica.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P48.1;12;12;BIO-39-005;BIO-08;Prepoznaje označenu tvar iz sheme metaboličkoga procesa.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P48.2;12;12;BIO-39-002;BIO-08;Povezuje uvjete uzgoja alge s iskorištavanjem svjetlosti i primarnom proizvodnjom.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P48.3;12;13;BIO-39-005;BIO-08;Povezuje produljeni izostanak svjetlosti s fotosintetskom proizvodnjom biomase alge.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;2;Potvrđeno
+BIO-2020-I-K2-P49.1;14;14;BIO-42-003;BIO-15;Povezuje potrošnju kisika s termoregulacijom pri inkubaciji jaja.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P49.2;14;14;BIO-48-002;BIO-27;Iz podataka određuje učestalost drhtanja ženke pitona u zadanim uvjetima.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P49.3;14;14;BIO-42-003;BIO-15;Povezuje nižu temperaturu okoliša s metaboličkim odgovorom pri inkubaciji.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P50.1;15;15;BIO-48-003;BIO-27;Iz promjene brojnosti na grafu određuje vrijeme premještanja populacija.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P50.2;15;15;BIO-34-002;BIO-23;Iz kretanja brojnosti prepoznaje biotički odnos dviju vrsta.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P50.3;15;15;BIO-34-002;BIO-23;Predviđa posljedicu unošenja predatora za brojnost vrste.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P51.1;16;16;BIO-12-004;BIO-10;Prepoznaje vrstu zuba i povezuje njegovu građu s prehranom.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P51.2;16;16;BIO-43-003;BIO-24;Iz obilježja lubanje izvodi trofički položaj sisavca.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P51.3;16;16;BIO-12-004;BIO-10;Prepoznaje lubanju zvijeri prema građi zubala.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P52.1;17;17;BIO-46-003;BIO-26;Prepoznaje zavisnu varijablu pokusa s različitim sortama.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P52.2;17;17;BIO-48-002;BIO-27;Sastavlja izraz za prosječnu potrošnju kisika po vremenu.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P52.3;17;17;BIO-48-003;BIO-27;Iz rezultata zaključuje o metabolizmu sorte.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P53.1;18;18;BIO-12-005;BIO-16;Povezuje simetriju tijela s načinom života prikazanih životinja.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P53.2;18;18;BIO-12-004;BIO-16;Prepoznaje tvar čvrstoga potpornog sustava iz skupine organizama.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P53.3;18;18;BIO-12-005;BIO-16;Povezuje samoamputaciju s prilagodbom za preživljavanje.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P53.4;18;18;BIO-22-002;BIO-25;Povezuje uzgoj dagnji s promjenama jadranskih zajednica.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P54.1;19;19;BIO-24-005;BIO-19;Prepoznaje strukturu na prikazanom životnom ciklusu mahovine.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P54.2;19;19;BIO-24-005;BIO-19;Na slici mahovine određuje dio razvijen nakon oplodnje.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P54.3;19;19;BIO-24-005;BIO-19;Razlikuje samostalnu i ovisnu generaciju mahovine.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno
+BIO-2020-I-K2-P54.4;19;19;BIO-12-002;BIO-18;Iz ploidnosti spore izvodi broj kromosoma označene strukture.;de1276e7f1e952bec2b9a59a89a6ddca8c1ae2e814d0ad1e9b259a391632fdd4;3;Potvrđeno

@@ -1,0 +1,38 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2011-zimski-1;4;4;MAT-B-09-006;MAT-B P01;Stroga donja granica zapisuje se otvorenim intervalom do pozitivne beskonačnosti.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-2;4;4;MAT-B-09-007;MAT-B P02;Traženi postotak pretvara se u faktor koji se množi zadanom osnovicom.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-3;4;4;MAT-B-09-007;MAT-B P02;Omjer unce i grama primjenjuje se prije pretvaranja grama u dekagrame.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-4;5;5;MAT-B-09-001;MAT-B P01;Svako zaokruživanje provjerava se prema prvoj znamenki koja se izostavlja.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-5;5;5;MAT-B-09-007|MAT-B-09-005;MAT-B P02|MAT-B P04;Racionalna brojčana jednadžba svodi se na izdvajanje nepoznatog faktora.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-6;5;5;MAT-B-09-007;MAT-B P02;Omjer i zbroj dvaju brojeva određuju njihove vrijednosti i razliku.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-7;5;5;MAT-B-09-007;MAT-B P02;Iz zbroja dobi u prošlosti izvodi se sadašnja dob druge osobe i traženi vremenski razmak.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-8;5;5;MAT-B-10-012|MAT-B-09-003;MAT-B P12|MAT-B P03;Djelomično. Iz površine slijedi druga kateta, a iz dviju kateta Pitagorinim poučkom slijedi hipotenuza.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-9;6;6;MAT-B-10-014;MAT-B P14;Površina osnovice i visina množe se nakon usklađivanja prostornih jedinica.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-10;6;6;MAT-B-09-005;MAT-B P04;Ponuđene jednakosti provjeravaju se razvijanjem kvadrata binoma i umnožaka.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-11;6;6;MAT-B-09-005;MAT-B P04;Razlika razlomaka svodi se na zajednički nazivnik, zatim se dijeli drugim razlomkom.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-12;6;6;MAT-B-09-007;MAT-B P02;Iz dviju linearnih jednadžbi eliminira se druga nepoznanica kako bi se odredila tražena.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-13;7;7;MAT-B-09-008|MAT-B-09-006;MAT-B P05|MAT-B P01;Rješenje linearne nejednadžbe provjerava se među ponuđenim brojevima.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-14;7;7;MAT-B-09-007;MAT-B P02;Zadani udjeli oduzimaju se od cjeline, a poznati ostatak određuje veličinu grupe.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-15;8;8;MAT-B-09-002|MAT-B-09-007;MAT-B P03|MAT-B P02;Pretvorbe parseka i metara računaju se množenjem potencija broja deset.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-16;8;8;MAT-B-10-003;MAT-B P09;Nultočke i ordinata presjeka s osi određuju koje kvadratno pravilo odgovara.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-17;9;9;MAT-B-09-007|MAT-B-09-005;MAT-B P02|MAT-B P04;Tražena se varijabla izdvaja nakon uklanjanja nazivnika zadane jednadžbe.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-18;9;9;MAT-B-09-007;MAT-B P02;Popunjeni se kapacitet dobiva iz udjela preostalog prostora i ukupnog kapaciteta.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-19;9;9;MAT-B-09-001;MAT-B P01;Zadane se vrijednosti uvrštavaju u brojčani izraz i rezultat zapisuje na tri decimale.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-20;10;10;;;Površina trokuta izvodi se iz duljina sa skice u koordinatnoj mreži. Takav samostalan račun nema zaseban ishod.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Povijesna iznimka
+MAT-B-2011-zimski-21;10;10;MAT-B-10-004|MAT-B-09-004;MAT-B P08|MAT-B P09|MAT-B P10|MAT-B P03;Zadani argument uvrštava se u funkcijsko pravilo s potencijom pa se izračunava vrijednost.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-22;10;10;MAT-B-09-007;MAT-B P02;Postotni udio koristi se za račun mase svinjetine u smjesi i potrebne mase govedine za poznatu količinu svinjetine.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-23;11;11;MAT-B-10-002|MAT-B-09-007;MAT-B P08|MAT-B P02;Duljina podlaktice uvrštava se u linearni model i iz njega se izvodi visina.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-24;11;11;MAT-B-09-001|MAT-B-10-015;MAT-B P01|MAT-B P16;Tablica se popunjava razlikama ili zbrojevima vremena, uključujući prijelaz u sljedeći dan.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-25;12;12;MAT-B-09-007|MAT-B-09-009;MAT-B P02|MAT-B P06;Rješavaju se razlomačka linearna i kvadratna jednadžba.;;;Skupina
+MAT-B-2011-zimski-25.1;12;12;MAT-B-09-007;MAT-B P02;Razlomačka linearna jednadžba sređuje se uklanjanjem nazivnika.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-25.2;12;12;MAT-B-09-009;MAT-B P06;Iz kvadratne jednadžbe dobivaju se korijeni i odabire se negativan.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-26;12;12;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Pravac se crta iz zadanog pravila i zasebno određuje iz dviju zadanih točaka.;;;Skupina
+MAT-B-2011-zimski-26.1;12;12;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Pravac se crta iz odsječka i nagiba. Ključ je grafički.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-26.2;12;12;MAT-B-10-011;MAT-B P08;Iz koordinata dviju točaka računaju se koeficijenti jednadžbe pravca.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-27;13;13;MAT-B-10-015;MAT-B P16;Prikaz bodova daje frekvenciju rezultata, broj učenika i srednju vrijednost.;;;Skupina
+MAT-B-2011-zimski-27.1;13;13;MAT-B-10-015;MAT-B P16;Broj učenika s određenim brojem bodova očitava se iz prikaza rezultata.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-27.2;13;13;MAT-B-10-015;MAT-B P16;Frekvencije svih prikazanih rezultata zbrajaju se u ukupan broj učenika.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-27.3;13;13;MAT-B-10-015;MAT-B P16;Iz rezultata i brojeva učenika računa se ponderirana aritmetička sredina.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-28;14;14;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Cijene više pakiranja uspoređuju se za zadane količine praška.;;;Skupina
+MAT-B-2011-zimski-28.1;14;14;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Zbrojena cijena više manjih pakiranja uspoređuje se s cijenom jednoga velikog.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno
+MAT-B-2011-zimski-28.2;14;14;MAT-B-09-007;MAT-B P02;Cjelobrojne kombinacije pakiranja za zadanu masu uspoređuju se prema ukupnoj cijeni.;edd2296b4eeb17f2a94d91f147c66b99e2f082d64014bc9d2f125126d64f1948;1;Potvrđeno

@@ -1,0 +1,12 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+FIZ-2013-II-K2-P25;4;4;FIZ-D22-006|FIZ-D22-010;FIZ-02|FIZ-04;Iz površine ispod v,t grafa za prvih pet sekunda i trajanja slijedi srednja brzina.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K2-P26;4;4;FIZ-D23-005;FIZ-08;Pri pomaku uz zid rad određuje komponenta kose sile paralelna s pomakom.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K2-P27;5;5;FIZ-D23-015;FIZ-13|FIZ-14;Promjer otvora u željeznoj ploči mijenja se po istom koeficijentu kao linearne dimenzije ploče.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K2-P28;5;5;FIZ-D24-014|FIZ-D24-015;FIZ-18|FIZ-19;Mjerenja pri položajima sklopke služe računu priključnog napona i unutarnjeg otpora izvora.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K2-P29;6;6;FIZ-D26-003;FIZ-24;Iz kuta, valne duljine i reda maksimuma određuje se konstanta optičke rešetke.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K2-P30;6;6;FIZ-D26-013;FIZ-26;Duljina broda u odnosu na Zemlju proizlazi iz kontrakcije duljine u smjeru gibanja.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;1;Potvrđeno
+FIZ-2013-II-K2-P31;7;7;FIZ-D23-003;FIZ-06|FIZ-07;Smjerovi brzina dvaju vagona daju potpisanu početnu količinu gibanja za račun gibanja poslije sudara.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;2;Potvrđeno
+FIZ-2013-II-K2-P32;7;7;FIZ-D24-001|FIZ-D24-003;FIZ-13|FIZ-14|FIZ-15;Izobarnim zagrijavanjem raste obujam, a rad je umnožak tlaka i promjene obujma.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;2;Potvrđeno
+FIZ-2013-II-K2-P33;8;8;FIZ-D25-007|FIZ-D25-008|FIZ-D28-012;FIZ-21|FIZ-02;Očitana amplituda i period napona s grafa daju podatke za kapacitivni otpor i struju.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;2;Potvrđeno
+FIZ-2013-II-K2-P34;9;9;FIZ-D25-016|FIZ-D25-015;FIZ-23;Osnovni ton jednostrano zatvorene svirale određuje se četvrtinom valne duljine.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;2;Potvrđeno
+FIZ-2013-II-K2-P35;9;9;FIZ-D26-010;FIZ-29;Intenzitet na zadanoj udaljenosti proširuje se na cijelu sferu i ukupna emitirana energija pretvara u gubitak mase.;77a4609f6173bc9856808ec3db27974d177caf81500e644def07ae0bf43ee2f3;2;Potvrđeno

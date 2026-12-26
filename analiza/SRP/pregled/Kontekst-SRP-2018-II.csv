@@ -1,0 +1,62 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2018-II-1;4;4;SRP-19-003;SRP-11;Prisjeća se sredina koje Matavulj prikazuje u prozi.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-2;4;4;SRP-16-017;SRP-08;Prepoznaje narodnu pjesmu prema motivu povratka kući.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-3;4;4;SRP-15-007;SRP-07;Prepoznaje značenje pojma ekspozicija.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-4;4;4;SRP-18-005;SRP-10;Prisjeća se romantičarskog autora satiričkih pjesama.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-5;5;5;SRP-20-007;SRP-13;Određuje likove Seoba koji su oblikovani kao kontrast.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-6;5;5;SRP-18-005;SRP-10;Prepoznaje Dositejevo djelo koje je autobiografski roman.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-7;5;5;SRP-16-006;SRP-16;Tumači na koji se motiv odnose stihovi Disove pjesme.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-8;5;5;SRP-16-009;SRP-08;Određuje vrstu lirske narodne pjesme.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-9;6;6;SRP-16-006;SRP-16;Tumači simboliku motiva ptice u stihu Vojislava Ilića.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-10;6;6;SRP-23-011;SRP-09;Prepoznaje značenje pojma palimpsest.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-11;6;6;SRP-21-002;SRP-14;Prepoznaje tvrdnju koja ne vrijedi za Kišovo djelo.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-12;6;6;SRP-17-004;SRP-09;Povezuje Jefimiju s njezinim djelom.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-13;7;7;SRP-15-004;SRP-07;Prepoznaje stilsku figuru u stihovima epske pjesme.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-14;7;7;SRP-20-009;SRP-13;Određuje odnos lirskoga subjekta prema ratu u pjesmi Dušana Vasiljeva.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-15;7;7;SRP-18-010;SRP-10;Prisjeća se mjesta skupštine u Gorskom vijencu.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-16;7;7;SRP-18-005;SRP-10;Povezuje dva naslova iste Orfelinove pjesme.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-17;8;8;SRP-16-006;SRP-16;Tumači simboličko značenje stihova Popine pjesme.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-18;8;8;SRP-15-004|SRP-17-006;SRP-09;Prepoznaje oblikovno obilježje Slova ljubve, a svrstavanje ponuđenoga obilježja među figure konstrukcije nije precizno.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-19;8;8;SRP-20-002;SRP-12;Objašnjava uzrok čovjekomržnje lika iz Kočićeve pripovijetke.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-20;8;8;SRP-17-012;SRP-10;Prepoznaje književnu epohu prema njezinim načelima.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-21;9;9;SRP-18-011;SRP-10;Prepoznaje obilježje preuzeto iz narodne poezije u Radičevićevim stihovima.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-22;9;9;;;Traži poznavanje pripovijetke Veljka Petrovića koja nije na današnjem popisu.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Povijesna iznimka
+SRP-2018-II-23;9;9;SRP-16-006;SRP-16;Tumači funkciju ponavljanja zamjenica prvoga lica u Šantićevim stihovima.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-24;10;10;SRP-18-003;SRP-10;Razlikuje obilježje koje nije svojstveno romantizmu.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-25;10;10;SRP-19-008;SRP-11;Prepoznaje realističkoga pisca prema opisu prikazanoga lika.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-26;10;10;SRP-16-006;SRP-16;Tumači na što se odnosi naslov Bojićeve pjesme.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Potvrđeno
+SRP-2018-II-27;10;10;;;Traži poznavanje Tišmina romana koji nije na današnjem popisu.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;1;Povijesna iznimka
+SRP-2018-II-28;10;10;SRP-19-001;SRP-11;Prepoznaje književno razdoblje prema obilježjima.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-29;11;11;SRP-21-001;SRP-14;Prepoznaje lik Selimovićeva romana koji utjelovljuje izdaju.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-30;11;11;SRP-16-005;SRP-16;Zaključuje o prirodi ženskoga lika u Dučićevim stihovima.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-31;11;11;SRP-21-007;SRP-01;Prepoznaje riječ napisanu protivno pravopisnoj normi.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-32;11;11;SRP-21-011;SRP-02;Prepoznaje riječ u kojoj je pri tvorbi ispao suglasnik.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-33;12;12;SRP-22-002;SRP-03;Određuje gramatičku kategoriju zajedničku glagolima i zamjenicama.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-34;12;12;SRP-22-002;SRP-03;U ponuđenoj rečenici riječ iz ključa upravlja genitivom i ima ulogu prijedloga, pa nijedna mogućnost ne sadrži traženi prilog.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Otvoreno
+SRP-2018-II-35;12;12;SRP-22-010;SRP-05;Određuje vrstu zavisnosložene rečenice.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-36;12;12;SRP-22-012|SRP-22-013;SRP-04;Određuje značenjski odnos dvaju frazema.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-37;12;12;SRP-22-015;SRP-04;Svrstava riječ sa zastarjelim značenjem u leksički sloj.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-38;13;13;SRP-23-009;SRP-06;Određuje funkcionalni stil navedene rečenice.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-39;13;13;SRP-24-002;SRP-01;Prisjeća se autora gramatike iz sredine 19. stoljeća.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-40;13;13;SRP-23-014;SRP-01;Imenuje jezik srpske srednjovjekovne književnosti.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-41;14;14;SRP-18-011|SRP-16-014;SRP-08;Određuje vrstu stiha prema broju slogova.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-42;14;14;SRP-21-003;SRP-14;Određuje motiv koji povezuje priče Andrićeva romana.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-43;14;14;SRP-16-015;SRP-08;Prisjeća se kome junak epske pjesme oprašta izdaju.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-44;14;14;SRP-19-012;SRP-12;Povezuje Dučića i Šantića s književnim krugom.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-45;15;15;SRP-19-006;SRP-11;Prepoznaje porok koji u Lazarevićevoj pripovijetki ugrožava obitelj.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-46;15;15;SRP-20-006;SRP-13;Smješta dva pjesnika u književno razdoblje, pri čemu se Bojić u literaturi vezuje i uz modernu.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-47;15;15;;;Traži poznavanje Jakšićeve elegije koja nije na današnjem popisu.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Povijesna iznimka
+SRP-2018-II-48;15;15;SRP-17-004;SRP-09;Prisjeća se o kome govori Teodosijevo žitije.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-49;15;15;SRP-19-010;SRP-12;Smješta Dučićevo stvaralaštvo u književni smjer odnosno razdoblje.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-50;16;16;SRP-19-008;SRP-11;Prepoznaje realističko djelo prema likovima i radnji.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-51;16;16;SRP-20-002;SRP-13;Prepoznaje pjesmu Crnjanskoga prema središnjem motivu.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-52;16;16;SRP-17-001;SRP-09;Imenuje vrstu crkvene propovijedi prema opisu.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-53;16;16;SRP-21-005;SRP-14;Prepoznaje suvremeni roman prema opisu sadržaja.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-54;16;16;SRP-18-008;SRP-10;Prepoznaje Sterijinu komediju prema motivu.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-55;17;17;SRP-21-005;SRP-14;Prisjeća se naslova drugoga dijela Ćopićeve zbirke.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-56;17;17;SRP-21-011;SRP-02;Zadatak pogrešno navodi jednačenje po mjestu tvorbe, a neimenovana ostaje još jedna jednako točna promjena koju ključ ne priznaje.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Otvoreno
+SRP-2018-II-57;17;17;SRP-22-003;SRP-03;Prepoznaje riječ koja se uz pridjev može stupnjevati.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-58;17;17;SRP-22-003;SRP-03;Određuje padež zamjenice, koju zadatak neprecizno naziva upitnom.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;2;Potvrđeno
+SRP-2018-II-59;17;18;SRP-22-007;SRP-05;Određuje značenjsku vrstu priložne oznake.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;3;Potvrđeno
+SRP-2018-II-60;17;18;SRP-22-010;SRP-05;Određuje vrstu zavisnosložene rečenice.;16c38f10102d87cbb262b974e038d6a45473eb2882cf74b1eeb2252052f67e01;3;Potvrđeno
+SRP-2018-II-E;4;6;SRP-24-004;SRP-18;Interpretativni esej o ulomku Ćosićeva romana prema smjernicama, a paket ne sadrži kriterije bodovanja.;;;Pisanje

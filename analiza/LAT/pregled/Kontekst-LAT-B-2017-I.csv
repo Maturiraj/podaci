@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LAT-B-2017-I-1;4;4;LAT-B-33-001;LATB-01;Primjenjuje klasični izgovor na riječ sa slijedom ti.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-2;4;4;LAT-B-33-003;LATB-03;Određuje padež i broj pridjeva u rečenici.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-3;4;4;LAT-B-34-001;LATB-09;Određuje službu riječi u rečenici.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-4;4;4;LAT-B-33-005;LATB-04;Preoblikuje zamjenicu u množinu.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-5;5;5;LAT-B-33-005;LATB-06;Preoblikuje perfekt u konjunktiv perfekta.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-6;6;6;LAT-B-33-002;LATB-01;Određuje mjesto naglaska u riječi.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-7;6;6;LAT-B-33-005;LATB-04;Pretvara broj iz stiha u rimsku znamenku.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-8;6;6;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-9;7;7;LAT-B-33-006;LATB-10;Upisuje sintagmu u padežu koji traži prijedlog.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-10;7;7;LAT-B-33-006;LATB-02;Upisuje imenicu u genitivu množine.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-11;8;8;LAT-B-33-008;LATB-01;Dopunjava rječnički oblik glagola i navodi značenje.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-12;8;8;LAT-B-33-008;LATB-01;Navodi antonim pridjeva.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-13;8;8;LAT-B-33-010;LATB-14;Povezuje suvremenu riječ s latinskim glagolom.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-14;8;8;LAT-B-33-008;LATB-01;Navodi antonim nepravilnoga glagola.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-15;9;9;LAT-B-33-008;LATB-01;Svodi bezlični oblik na rječnički oblik i navodi značenje.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-16;10;10;LAT-B-35-006;LATB-15;Prepoznaje glavne ulice rimskoga tabora.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-17;10;10;LAT-B-35-001;LATB-16;Razlikuje božanstva od naziva društvene skupine.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-18;10;10;LAT-B-35-006;LATB-15;Razlikuje vojničku opremu od ostalih predmeta.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-19;10;10;LAT-B-35-008;LATB-14;Razrješava latinsku kraticu.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-20;11;11;LAT-B-35-001;LATB-16;Imenuje članicu kapitolijske trijade.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-21;12;14;LAT-B-34-004;LATB-13;Izdvaja iz teksta što je postignuto.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-22;12;14;LAT-B-34-004;LATB-13;Zaključuje smisao rečenice o ubrajanju među odvjetnike.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-23;12;14;LAT-B-34-002;LATB-08;Određuje s kojom se riječi slaže particip.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-24;12;15;LAT-B-34-005;LATB-12;Prevodi sintagmu s gerundom.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-25;12;15;LAT-B-34-004;LATB-13;Utvrđuje iz teksta komu je pisano.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-26;12;15;LAT-B-34-005;LATB-13;Prevodi upitni dio rečenice.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-27;12;16;LAT-B-34-005;LATB-13;Prevodi odnosnu rečenicu s perfektom.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-28;12;16;LAT-B-34-005;LATB-10;Prevodi ablativ obzira.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-29;12;17;LAT-B-34-002;LATB-04;Određuje na što se odnosi odnosna zamjenica.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-30;12;17;LAT-B-34-004;LATB-13;Utvrđuje iz teksta životnu dob uzora.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-31;12;17;LAT-B-34-005;LATB-10;Prevodi prijedložni izraz u naslovu.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-32;12;18;LAT-B-34-005;LATB-13;Prevodi izraz o doslovnom preuzimanju.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-33;12;18;LAT-B-34-005;LATB-12;Prevodi nominativ s infinitivom.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-34;12;19;LAT-B-34-004;LATB-13;Zaključuje o dojmu javnoga nastupa.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-35;12;19;LAT-B-34-004;LATB-13;Izdvaja iz rečenice što je ostavljeno.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-36;12;19;LAT-B-34-001;LATB-10;Određuje službu prijedložnoga izraza.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-37;12;19;LAT-B-33-004;LATB-08;Gramatički određuje infinitiv.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-38;12;20;LAT-B-33-005;LATB-07;Preoblikuje aktivni perfekt u pasivni.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;1;Potvrđeno
+LAT-B-2017-I-39;12;20;LAT-B-33-007;LATB-12;Imenuje konstrukciju u rečenici.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-40;12;20;LAT-B-33-005;LATB-04;Preoblikuje odnosnu zamjenicu u dativ jednine.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-41;12;20;LAT-B-33-008;LATB-01;Navodi rječnički oblik i značenje imenice iz rečenice.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-42;20;20;LAT-B-33-010;LATB-14;Povezuje suvremeni pojam s latinskim glagolom.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-43;21;21;LAT-B-33-008;LATB-01;Navodi značenje imenice.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-44;21;21;LAT-B-35-001;LATB-15;Imenuje osvojenu pokrajinu.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-45;21;21;LAT-B-35-008;LATB-14;Navodi kraticu osobnoga imena.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-46;21;21;LAT-B-35-001;LATB-15;Imenuje protivnika u građanskom ratu.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-47;21;21;LAT-B-35-008;LATB-14;Prepoznaje izreku povezanu s početkom građanskoga rata.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-48;22;22;LAT-B-35-003;LATB-16;Imenuje koban datum prema rimskom kalendaru.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-49;22;22;LAT-B-35-001;LATB-15;Imenuje reformu po kojoj je državnik poznat.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno
+LAT-B-2017-I-50;22;22;LAT-B-35-008;LATB-14;Povezuje poznate posljednje riječi s osobom.;89d6a1621af04446fe151967e06b85e26cf4772ec694639f5be9f50adda7bdf5;2;Potvrđeno

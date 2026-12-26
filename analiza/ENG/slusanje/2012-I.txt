@@ -1,0 +1,45 @@
+A 2 4 148 14 Odvoji prijateljev poziv i njegovo zadirkivanje od cilja koji govornik sam sebi postavlja na platformi.
+A 2 32 176 14 Razlikuj zašto se osoba nije htjela sastati nasamo i što ju je navelo da ipak prihvati susret.
+A 2 59 203 14 Poveži govornikovu raniju nelagodu i odluku pred odlazak. Odvoji njegov razlog od onoga što očekuju kolege.
+A 2 87 231 12 Utvrdi glavnu svrhu odlaska u Sienu odvojeno od smještaja, obilazaka i druženja na putovanju.
+A 2 119 263 12 Razlikuj što je govornika privuklo izložbi od razloga zbog kojega je morao povesti odraslu osobu.
+A 4 5 37 14 Odvoji podatak o verziji filma i komentar o efektima od zaključka koji proizlazi iz reakcije publike.
+A 4 67 97 13 Razlikuj čemu služi pravodobna priprema od zasebnoga savjeta o očekivanjima nakon ispita.
+A 4 123 158 13 Razlikuj preusmjeravanje pažnje u društvu od odnosa i promjene slike o sebi koji su uslijedili.
+A 4 191 224 11 Utvrdi koji početni problem otvara raspravu o alternativnim gorivima, obradivoj zemlji i rastu stanovništva.
+A 4 255 288 13 Razlikuj usputne prednosti ljetnoga posla od razloga zbog kojega mu se govornik vraća svake godine.
+A 4 319 350 14 Prati što sugovornici žele učiniti odmah i zaključi kamo pristaju otići. Odvoji to od razgovora o kupnji obuće i mjestima za sjedenje.
+A 4 379 414 13 Razdvoji stanje u trenutku odluke o prekidu od ozljede koja bi mogla nastati pri nastavku.
+A 4 446 475 13 Poredaj što su prijateljice planirale, što su doista učinile i što govornica naknadno smatra boljom mogućnošću.
+A 6 9 155 13 Razlikuj vijesti o svjetskim događajima od turističkih priloga o drugim zemljama.
+A 6 30 176 13 Razlikuj novine koje sugovornici povezuju s privatnim životima poznatih od onih koje spominju zbog horoskopa.
+A 6 59 205 13 Odvoji šaljivu napomenu o novcu i lutriji od informacije o tome koje novine prate tržište.
+A 6 78 224 13 Usporedi pisanje o programima vlasti i oporbe s člancima o privatnim životima političara.
+A 6 100 246 13 Pronađi koju novinu opisuju kao najprodavaniju. Razlikuj taj podatak od osobnih preferencija para.
+A 6 113 259 13 Usporedi doseg TV vodiča prema razdoblju koje obuhvaća i kanalima koje navodi.
+A 8 3 158 14 Odvoji što je Esmu potaknulo na prvi samostalni uspon od dojma s vrha i reakcije oca nakon uspona.
+A 8 28 183 14 Iz očevih pravila za penjanje i Esmina objašnjenja njihove svrhe izvedi kakav je odnos prema njoj pokazivao.
+A 8 51 206 13 Razlikuj Esmin razlog nelagode u razredu od dojma što su ga njezino ponašanje i ocjene ostavljali na nastavnike.
+A 8 75 230 14 ?Razlikuj vježbanje nakon bolesti i izričaj o strahu od onoga što Esma na kraju izdvaja kao učinak penjačke karijere. Ključ podupire šire tumačenje.
+A 8 102 257 13 Razlikuj izravni praktični razlog izostavljanja opreme od rizika i naknadnog interesa sponzora.
+A 8 128 283 13 Odvoji zašto je Esma prvotno izbivala s planine od razloga zbog kojega još odgađa povratak.
+B 2 4 74 5 Prepoznati svrhu telefonske poruke po načinu na koji govornik pokušava promijeniti sugovornikovu odluku.
+B 2 15 85 5 Razlučiti žaljenje zbog propuštenog susreta od poziva koji je glavna svrha poruke.
+B 2 28 98 5 Razlikovati preneseno značenje povrede u odnosu od tjelesne ozljede i izdvojiti svrhu poruke.
+B 2 43 113 5 Razlučiti što govornik odlučuje učiniti odmah od onoga što očekuje pri idućem susretu.
+B 2 57 127 5 Povezati pad, odlazak liječniku i čekanje pregleda s razlogom zbog kojeg osoba ne može doći.
+B 4 5 33 7 Pratiti izgovorena slova naziva poduzeća jer svi ponuđeni zapisi zvuče slično kada se čitaju kao riječ.
+B 4 57 89 8 Odvojiti cijenu pojedinačnog pakiranja od konačnog iznosa nakon primjene akcije na dva pakiranja.
+B 4 120 157 7 Razlikovati polazak prema odredištu, vrijeme okupljanja i polazak s odredišta na povratku.
+B 4 193 234 8 Razvrstati što prethodi prekidu veze i što je Alfie doznao ili učinio nakon njega.
+B 4 274 304 7 Prepoznati koji aspekt apartmana Amelia hvali i razlikovati ga od dva nedostatka s kojima se pomirila.
+B 6 10 96 8 Iz izraza o predaji odmah nakon vikenda izvesti dan u tjednu i odvojiti ga od dana razgovora.
+B 6 19 105 7 Razlikovati trenutačni napredak prema planu od toga što Zoe želi postići do vikenda.
+B 6 32 118 7 Razlikovati status teme koju je dobila od toga kako opisuje pisanje izvještaja općenito.
+B 6 47 133 7 Usporediti traženje podataka, rad s tablicama i grafovima te pisanje završnog teksta.
+B 6 62 148 7 Razlikovati više mogućnosti pomoći od dogovora koji njih dvoje prihvaćaju na kraju.
+B 8 3 104 8 Povezati vrijeme polaska s razlikom vremenskih zona i odvojiti lokalno vrijeme dolaska od trajanja leta.
+B 8 22 123 8 Razlikovati usluge uključene u paket od opreme koju putnik može zasebno unajmiti.
+B 8 36 137 7 Usporediti uvjete za tri aktivnosti i prepoznati u kojoj početnicima pomaže demonstracija.
+B 8 52 153 7 Odvojiti što se može nabaviti na otoku od onoga što je preporučljivo kupiti prije puta.
+B 8 71 172 7 Razlikovati obveznu zdravstvenu pripremu od preporuke i od uvjeta za jednu izbornu aktivnost.

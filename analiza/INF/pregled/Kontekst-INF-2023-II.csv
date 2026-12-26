@@ -1,0 +1,46 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2023-II-P1;4;4;INF-09-001;INF-01;Razvrstava vrste memorija prema poluvodičkoj tehnologiji izrade.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P2;4;4;INF-09-001;INF-01;Razlikuje sastavni dio procesora od ostalih dijelova računala.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P3;4;4;INF-09-001;INF-01;Prepoznaje priključak kojim se žičana tipkovnica povezuje s računalom.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P4;4;4;INF-09-002;INF-03;Razlikuje nastavke komprimiranih datoteka od drugoga formata.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P5;5;5;INF-09-004;INF-04;Povezuje broj različitih heksadekadskih znamenaka s najmanjom širinom binarnoga zapisa.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P6;5;5;INF-09-004;INF-05;Uspoređuje kapacitete nakon pretvorbe mjernih jedinica za podatke.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P7;6;6;INF-09-004;INF-05;Pretvara heksadekadske retke u binarni raster i uspoređuje ga s mogućim monokromatskim slikama.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P8;7;7;INF-09-005;INF-06;Preoblikuje uvjet broja sudionika i uvjet vezan uz termin izleta u složeni logički izraz.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P9;7;7;INF-09-002;INF-03;Prati prikazanu hijerarhiju mapa kako bi odredio potpunu putanju do programske datoteke.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P10;8;8;INF-09-007;INF-09;Prepoznaje programski izraz sa zagradama koje čuvaju redoslijed izračuna zadane formule.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P11;8;8;INF-09-008;INF-10;Prati aritmetička ažuriranja i uvjet koji određuje granu ispisa.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P12;9;9;INF-09-008;INF-13;Tumači ponovljena dijeljenja broja s dva i uvjetno brojanje određenih ostataka.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P13;10;11;INF-09-008;INF-16;Prepoznaje algoritam koji pri učitavanju održava dvije najmanje vrijednosti u ispravnom poretku.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P14;12;12;INF-09-008;INF-13;Dopunjuje provjeru parnosti znamenke unutar petlje.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P15;12;12;INF-09-008;INF-12;Bira ulaz za koji uvjet petlje vrijedi samo prije prvoga izvršavanja.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P16;13;13;INF-09-009;INF-18;Prepoznaje mogućnost lijepljenja teksta uz spajanje oblikovanja s odredišnim dokumentom.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P17;13;13;INF-09-010;INF-20;Prepoznaje koji program ne pripada web-preglednicima.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P18;14;14;INF-09-012;INF-21;Djelomično. Tumači zadanu licencu za fotografije s obzirom na dopuštene oblike ponovne uporabe.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P19;15;15;INF-09-004;INF-05;Iz raspoloživoga kapaciteta i širine kodiranja računa koliko se tekstualnih znakova može pohraniti.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P20;15;15;INF-09-005;INF-06;Računa izlaz složenoga logičkog izraza za sve trojke u tablici istinitosti.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P21;16;16;INF-09-002;INF-03;Prepoznaje naredbu koja otkriva nastavke datoteka u Eksploreru.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P22;16;16;INF-09-007;INF-09;Utvrđuje završne vrijednosti triju varijabli praćenjem uzastopnih naredbi za pridruživanje.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P23;17;17;INF-09-008;INF-10;Dopunjuje uvjet koji prepoznaje Pitagorinu trojku prema zadanoj jednakosti.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;1;Potvrđeno
+INF-2023-II-P24;17;17;INF-09-009;INF-18;Iz proznoga izvora izdvaja prinose pšenice i godine te ih organizira u tablicu za grafički prikaz.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P25;18;18;INF-09-010;INF-20;Djelomično. Iz veličine fotografije i trajanja slanja računa brzinu prijenosa.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P26.1;18;18;INF-09-004;INF-04;Pretvara zadani heksadekadski broj u dekadski zapis.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P26.2;18;18;INF-09-004;INF-04;Određuje prethodnika broja u heksadekadskome sustavu.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P27.1;19;19;INF-09-004;INF-04;Zbraja par binarnih brojeva prateći prijenose između mjesta.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P27.2;19;19;INF-09-004;INF-05;Određuje dekadsku vrijednost predznačenoga zapisa u dvojnom komplementu.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P28.1;19;19;INF-09-004;INF-05;Iz broja mogućih boja izvodi najmanji potreban broj bitova po pikselu.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P28.2;19;19;INF-09-004;INF-05;Računa veličinu slike iz dimenzija i dubine boje te je pretvara u KiB.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P29.1;20;20;INF-09-007;INF-09;Određuje prvu traženu vrijednost praćenjem aritmetike i pridruživanja.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P29.2;20;20;INF-09-007;INF-09;Određuje drugu traženu vrijednost uz prethodne promjene operanada.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P30.1;21;21;INF-09-008;INF-11;Prati prvu varijablu kroz zadani broj iteracija brojačke petlje.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P30.2;21;21;INF-09-008;INF-11;Prati drugu varijablu i njezino ažuriranje unutar brojačke petlje.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P31.1;22;22;INF-09-008;INF-12;Prati prvu varijablu kroz promjene koje određuju izlaz iz uvjetne petlje.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P31.2;22;22;INF-09-008;INF-12;Utvrđuje završnu vrijednost druge varijable simuliranjem uvjetne petlje.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P32.1;23;23;INF-09-008;INF-13;Prati varijablu koja se ažurira kada se obrađena znamenka podudara s trenutačnom potencijom.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P32.2;23;23;INF-09-008;INF-15;Prati promjene povezane s brojem podudaranja pri obradi znamenaka.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P33.1;24;24;INF-09-008;INF-17;Locira pogrešan logički uvjet koji određuje uključivanje učitane vrijednosti u zadani raspon.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P33.2;24;24;INF-09-008;INF-17;Ispravlja logički uvjet tako da obuhvaća obje zadane granice raspona.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;2;Potvrđeno
+INF-2023-II-P34.1;25;26;INF-09-008;INF-14;Djelomično. Iz položaja deltoida očitava krajnju vodoravnu koordinatu za planiranje crtanja.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;3;Potvrđeno
+INF-2023-II-P34.2;25;26;INF-09-008;INF-14;U C primjeru koristiti realno dijeljenje ili ograničiti duljinu na parne brojeve.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;3;Potvrđeno
+INF-2023-II-P35;27;27;INF-09-007;INF-09;Izračunava broj punih dana prehrane iz zalihe i broj obroka za preostalu količinu.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;3;Potvrđeno
+INF-2023-II-P36;28;28;INF-09-008;INF-13;Piše program koji izdvaja znamenke i uvjetno množi one tražene parnosti.;fd097c9b4b3c578ad8ffcd65dd56beece7b2b2c22f5c62f2e69b78157790891f;3;Potvrđeno

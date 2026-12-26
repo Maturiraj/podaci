@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2024-I-K2-P41.1;4;4;BIO-39-005;BIO-08;Prepoznaje molekule uključene u svjetlosne reakcije fotosinteze.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P41.2;4;4;BIO-40-006;BIO-07;Povezuje oksidativnu fosforilaciju s proizvodima staničnoga disanja.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P42.1;5;5;BIO-22-002;BIO-25;Povezuje podatke o gubitku šuma s ljudskim djelatnostima.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P42.2;5;5;BIO-21-006;BIO-25;Povezuje krčenje šuma s promjenom raznolikosti primarnih potrošača.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P43.1;6;6;BIO-14-003;BIO-05;Prenosi rezultate identifikacije dihotomskim ključem na filogenetsko stablo.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P43.2;6;6;BIO-15-002;BIO-05;Pridružuje morfološka obilježja granama filogenetskoga stabla.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P44.1;7;7;BIO-32-004;BIO-22;Prepoznaje evolucijski učinak opisanog događaja na populaciju.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P44.2;7;7;BIO-29-005;BIO-20;Računa ishode križanja uz ploidnost reproduktivnih članova kolonije pčela.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P45.1;8;8;BIO-15-001;BIO-05;Razvrstava dvije prikazane životinjske vrste u razrede kralježnjaka.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P45.2;8;8;BIO-12-004;BIO-11;Povezuje skupine prikazanih kralježnjaka s pripadajućim organima izmjene plinova.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P45.3;8;8;BIO-24-001;BIO-19;Iz slikovnoga prikaza prepoznaje vrste s unutrašnjom oplodnjom.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P46.1;9;9;BIO-11-003;BIO-04;Izdvaja zajedničke dijelove prokariotske i eukariotske stanice.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P46.2;9;9;BIO-11-003;BIO-04;Uspoređuje građu označenih struktura u prokariotskoj i eukariotskoj stanici.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;2;Potvrđeno
+BIO-2024-I-K2-P46.3;9;9;BIO-27-007;BIO-04;Prepoznaje prirodnu razmjenu nasljednog materijala među prokariotima.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P47.1;10;10;BIO-18-005;BIO-13;Povezuje unošenje antigena s preventivnim postupkom.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P47.2;10;10;BIO-18-005;BIO-13;Objašnjava jači sekundarni imunosni odgovor prema krivuljama antitijela.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P47.3;10;11;BIO-18-006;BIO-13;Iz krivulje i konteksta razlikuje alergijsku i infektivnu reakciju.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P48.1;11;11;BIO-36-001;BIO-25;Prepoznaje invazivnu algu povezanu s promjenama zajednica Jadranskoga mora.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P48.2;11;11;BIO-36-001;BIO-25;Povezuje ljudske aktivnosti s povijesnim širenjem ambrozije.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P48.3;11;11;BIO-34-002;BIO-23;Povezuje promjenu abiotičkoga čimbenika s pojavom riba toplijih područja u Jadranu.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P49.1;12;12;BIO-27-004;BIO-19;Povezuje prikazani tijek gametogeneze s pripadnim reproduktivnim organom.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P49.2;12;12;BIO-12-002;BIO-18;Uspoređuje broj kromosoma u stanicama nakon dvaju označenih koraka gametogeneze.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P49.3;12;13;BIO-24-006;BIO-18;Prepoznaje razvojni proces kojim se ponovno uspostavlja diploidnost.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P50.1;14;14;BIO-42-005;BIO-10;Tumači razlike u iskoristivosti ATP-a u pokusu sa stanicama kvasca.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P50.2;14;14;BIO-41-006;BIO-06;Tumači razliku oslobođenoga ugljikova dioksida između pokusnih epruveta.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P50.3;14;15;BIO-41-006;BIO-06;Povezuje sposobnosti kvasca s oslobađanjem ugljikova dioksida bez dodanog enzima.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P51.1;16;16;BIO-48-002;BIO-27;Iz grafikona očitava prosječne potrošnje energije prema spolu i dobi.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P51.2;16;16;BIO-38-002;BIO-07;Povezuje razlike u bazalnom metabolizmu s udjelom mišićnoga tkiva.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P51.3;16;16;BIO-42-003;BIO-15;Povezuje promjenu uvjeta s promjenom intenziteta bazalnog metabolizma.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P52.1;17;17;BIO-43-007;BIO-25;Povezuje promjenu ponašanja s manjom ovisnošću o fosilnoj energiji.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;3;Potvrđeno
+BIO-2024-I-K2-P52.2;17;17;BIO-47-005;BIO-26;Primjenjuje pravila navođenja izvora slike iz znanstvene publikacije.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;4;Potvrđeno
+BIO-2024-I-K2-P52.3;17;17;BIO-48-003;BIO-27;Iz prikazanih rezultata formulira održiv zaključak u granicama podataka.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;4;Potvrđeno
+BIO-2024-I-K2-P53.1;18;18;BIO-29-005;BIO-20;Iz genotipa izvodi fenotip za recesivno obilježje Pendredova sindroma.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;4;Potvrđeno
+BIO-2024-I-K2-P53.2;18;18;BIO-29-005;BIO-20;Povezuje položaje gena s uvjetima za neovisnu segregaciju.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;4;Potvrđeno
+BIO-2024-I-K2-P53.3;18;18;BIO-29-005;BIO-20;Određuje moguće gamete kada između vezanih lokusa izostane rekombinacija.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;4;Potvrđeno
+BIO-2024-I-K2-P53.4;18;19;BIO-30-003;BIO-21;Procjenjuje može li mutacija u stanici zametka biti dovoljna za recesivnu bolest.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;4;Potvrđeno
+BIO-2024-I-K2-P54.1;20;20;BIO-15-001;BIO-05;Iz prikazanih obilježja prepoznaje biljke mesožderke.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;4;Potvrđeno
+BIO-2024-I-K2-P54.2;20;20;BIO-41-004;BIO-10;Povezuje prehranu kukcima s dostupnošću mineralnoga hranjiva.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;4;Potvrđeno
+BIO-2024-I-K2-P54.3;20;20;BIO-41-004;BIO-10;Prepoznaje tip prehrane biljke prema obilježjima vidljivima na prikazu.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;4;Potvrđeno
+BIO-2024-I-K2-P54.4;20;21;BIO-41-004;BIO-10;Razlikuje izvore mineralnih tvari i glukoze prikazane biljke.;46e00d78cf218a826b6bfd5b93b89f1126a653bf426e86610f78ec1412acddc3;4;Potvrđeno

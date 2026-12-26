@@ -1,0 +1,37 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+INF-2016-I-P1;4;4;INF-09-013;INF-22;Razlikuje zlonamjerni računalni program od programa druge namjene.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P2;4;4;INF-09-009;INF-18;Prepoznaje prikazanu ikonu za povećanje veličine slova.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P3;4;4;INF-09-012;INF-21;Djelomično. Ublažiti formulaciju o besplatnosti programa otvorenog koda.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P4;4;4;INF-09-010;INF-20;Tumači sinkronizaciju promijenjenoga dokumenta između lokalne mape i mrežne pohrane.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P5;5;5;INF-09-009;INF-18;Prepoznaje tabličnu funkciju i raspon za prosjek zaključnih ocjena.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P6;5;5;INF-09-009;INF-18;Određuje tabličnu formulu za uvjetno brojanje pozitivnih rezultata.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P7;5;5;INF-09-001;INF-01;Povezuje mjeru izvedbe procesora s brojem instrukcija u jedinici vremena.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P8;5;5;INF-09-005;INF-06;Primjenjuje De Morganovo pravilo na negaciju konjunkcije.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P9;5;5;INF-09-004;INF-04;Zbraja binarne brojeve uključujući prijenos između mjesta.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P10;6;6;INF-09-004;INF-04;Pretvara binarni broj s razlomljenim dijelom u heksadekadski zapis.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P11;6;6;INF-09-004;INF-05;Iz broja mogućih vrijednosti izvodi najmanju potrebnu širinu binarnog zapisa.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P12;6;6;INF-09-004;INF-04;Uspoređuje vrijednosti brojeva izraženih u različitim bazama.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P13;6;6;INF-09-005;INF-06;Pojednostavnjuje složeni logički izraz uz zadržavanje istih izlaza.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P14;7;7;INF-09-005;INF-06;Povezuje prikazani raspored logičkih vrata s logičkim izrazom.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P15;7;7;INF-09-005;INF-06;Prepoznaje izraz prema rasporedu izlaznih vrijednosti u tablici istinitosti.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P16;8;8;INF-09-007;INF-09;Pretvara matematičku formulu u pseudokod uz očuvanje redoslijeda računanja.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P17;8;8;INF-09-005;INF-06;Određuje koji je od ponuđenih logičkih izraza istinit samo za zadanu vrijednost.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P18;8;8;INF-09-008;INF-10;Prati izračun međurezultata i uvjet kojim program određuje ispis.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P19;9;9;INF-09-008;INF-12;Uspoređuje uvjete i promjene varijabli kako bi pronašao zadani broj iteracija.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P20;9;9;INF-09-008;INF-15;Dopunjuje brojanje znamenaka koje se izdvajaju petljom.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P21;10;10;INF-09-004;INF-05;Povezuje naziv standarda za adresiranje sa širinom zapisa adrese.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P22;10;10;INF-09-003;INF-03;Uz oznaku MB navesti da se koristi binarno značenje.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P23;10;10;INF-09-004;INF-04;Pretvara dekadski broj s razlomljenim dijelom u binarni zapis.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P24;11;11;INF-09-004;INF-04;Pretvara heksadekadski broj u binarni zapis i broji pojave traženog uzorka.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P25;11;11;INF-09-005;INF-06;Pojednostavnjuje složenu kombinaciju logičkih operacija.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P26;11;11;INF-09-004;INF-05;Iz broja stranica, znakova i bitova po znaku računa potreban kapacitet.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P27;11;11;INF-09-004;INF-05;Tumači predznak i apsolutnu vrijednost broja te zapisuje izmijenjenu vrijednost u drugi registar.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P28;12;12;INF-09-004;INF-05;Djelomično. Prepoznaje širinu dijela binarnoga zapisa realnog broja u standardu IEEE 754.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P29;12;12;INF-09-007;INF-09;Računa aritmetičke dijelove izraza, uspoređuje vrijednosti i vrednuje logički spoj.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P30;12;12;INF-09-007;INF-09;Prati redoslijed operacija pri cjelobrojnom dijeljenju i računanju ostatka.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P31;13;13;INF-09-008;INF-10;Prati izdvajanje znamenaka ulaznog broja i višestruko grananje prema odnosu izračunanih vrijednosti.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P32;14;14;INF-09-008;INF-13;Prati uvjetno brojanje parnih znamenaka u petlji.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P33;15;15;INF-09-008;INF-13;Prati uvjet unutar brojačke petlje i zaključuje koji će rezultat biti ispisan.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P34;16;16;INF-09-005;INF-06;Popunjava tablicu istinitosti nakon praćenja logičkih vrata i veza zadanoga sklopa.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P35;17;17;INF-09-008;INF-10;Piše algoritam koji iz dvaju podataka određuje broj sudionika bez para.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;1;Potvrđeno
+INF-2016-I-P36;18;18;INF-09-008;INF-12;Uputa ne kaže ulazi li završna vrijednost u umnožak. Ključ je uključuje, a jednako je opravdano tumačiti je samo kao oznaku kraja.;3e673f35aba281b5e123b163e43ad81891baf170085c8dea34c6ab296fbd4994;2;Otvoreno

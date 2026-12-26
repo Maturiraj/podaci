@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2021-II-K1-P1;4;4;KEM-11-007;KEM-09;Određuje omjer volumena za otopinu zadanoga volumnog udjela.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P2;4;4;KEM-10-003;KEM-09;Odabire postupak kojim se iz otopine dobiva čista tvar.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P3;4;4;KEM-11-008;KEM-07;Računa masu tvari potrebnu za pripravu otopine.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P4;4;4;KEM-11-001;KEM-05;Iz elektronegativnosti procjenjuje vrstu i polarnost veze.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P5;5;5;KEM-14-014;KEM-05;Uspoređuje vezne kutove prema prostornoj građi molekula.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P6;5;5;KEM-14-001;KEM-30;Prepoznaje eter prema funkcijskoj skupini.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P7;6;6;KEM-15-001;KEM-29;Prepoznaje konstitucijski izomer zadanoga ketona.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P8;7;7;KEM-14-002;KEM-35;Određuje broj asimetričnih ugljikovih atoma.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P9;7;7;KEM-12-007;KEM-09;Iz sniženja tlaka para računa množinu otopljene tvari.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P10;8;8;KEM-11-012;KEM-41;Iz faznoga dijagrama i tablice određuje faznu promjenu.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P11;9;9;KEM-16-001;KEM-07;Iz dijagrama koncentracija određuje jednadžbu reakcije.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P12;10;10;KEM-16-002;KEM-07;Računa volumen plinovitoga produkta.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P13;10;10;KEM-16-002;KEM-07;Računa množinu lužine za neutralizaciju.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P14;10;10;KEM-16-004|KEM-16-003;KEM-11;Određuje mjerodavni reaktant i računa iskorištenje.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P15;10;10;KEM-10-004;KEM-04;Uspoređuje bazičnost oksida elemenata iste periode.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P16;11;11;KEM-16-005;KEM-04;Predviđa promjenu pri dodatku halogenida smjesi halogena.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P17;11;11;KEM-16-007;KEM-14;Odabire reakciju amfoternoga oksida s kiselinom iz octa.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P18;11;11;KEM-16-007;KEM-14;Prepoznaje reakciju neutralizacije.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P19;12;12;KEM-16-009;KEM-22;Tumači promjenu oksidacijskoga broja pri oksidaciji.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P20;12;12;KEM-16-009;KEM-22;Određuje redukcijsko sredstvo.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P21;13;13;KEM-17-003;KEM-27;Uz ponuđeni raspad na elemente i dehidrogeniranje etana u eten jednako je piroliza, pa postoje dva obranjiva odgovora.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Otvoreno
+KEM-2021-II-K1-P22;13;13;KEM-19-004;KEM-43;Iz toplinskoga kapaciteta računa reakcijsku entalpiju.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P23;14;14;KEM-20-004;KEM-25;Određuje polureakciju na negativnome polu akumulatora.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P24;14;14;KEM-20-007;KEM-26;Računa množinu plina nastaloga elektrolizom.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P25;14;14;KEM-17-011;KEM-42;Prepoznaje tvari koje ubrzavaju reakcije.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P26;15;15;KEM-18-001;KEM-17;Odabire izraz za tlačnu konstantu ravnoteže.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P27;15;15;KEM-18-004;KEM-18;Procjenjuje učinak smanjenja volumena na ravnotežu.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P28;16;16;KEM-12-010;KEM-19;Računa pH iz koncentracije hidroksidnih iona.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P29;16;16;KEM-12-009;KEM-35;Djelomično. Određuje oblik aminokiseline u izoelektričnoj točki.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P30;17;17;KEM-12-009;KEM-13;Određuje Brønsted-Lowryjeve kiseline u ravnoteži.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P31;17;17;KEM-13-002;KEM-21;Prepoznaje ulogu pufera u krvi.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P32;17;17;KEM-11-002;KEM-45;Prepoznaje ekstenzivno svojstvo.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P33;18;18;KEM-13-010;KEM-45;Imenuje laboratorijski pribor sa slike.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P34;18;18;KEM-12-002;KEM-41;Povezuje vrelišta alkana s molarnom masom.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno
+KEM-2021-II-K1-P35;19;19;KEM-13-009;KEM-45;Prepoznaje značenje piktograma opasnosti.;68cf33a78e98402b715a9d95425af276c0d16b3a7d5963241880312db49b057c;1;Potvrđeno

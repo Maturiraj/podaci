@@ -1,0 +1,57 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SRP-2020-I-1;4;4;SRP-17-002;SRP-09;Prepoznaje prevladavajuće teme srednjovjekovne književnosti.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-2;4;4;SRP-15-008;SRP-07;Određuje obilježje komedije karaktera.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-3;4;4;SRP-20-008;SRP-13;Određuje intonaciju Bojićeve pjesme, a školska tumačenja toj pjesmi pripisuju dva od ponuđenih tonova.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Otvoreno
+SRP-2020-I-4;4;4;SRP-19-003;SRP-11;Prepoznaje točnu tvrdnju o Matavuljevu stvaralaštvu.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-5;5;5;SRP-17-012;SRP-10;Prepoznaje obilježje barokne poetike.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-6;5;5;SRP-16-009;SRP-08;Određuje vrstu lirske narodne pjesme prema ulomku.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-7;5;5;SRP-18-004;SRP-10;Povezuje početak srpskoga romantizma s povijesnim događajima.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-8;6;6;SRP-15-004;SRP-07;Prepoznaje stilsku figuru u Dučićevim stihovima.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-9;6;6;SRP-20-009;SRP-14;Službeni ključ za ovaj broj ima samo crtice umjesto odgovora, vjerojatno jer je zadatak izuzet, što paket ne potvrđuje.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Otvoreno
+SRP-2020-I-10;6;6;SRP-20-007;SRP-13;Tumači u čemu lik Sekulićine pripovijetke nalazi smisao.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-11;6;6;SRP-17-013;SRP-10;Određuje filozofsko usmjerenje prosvjetiteljstva.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-12;7;7;SRP-19-003;SRP-11;Prisjeća se vrste stiha koju je Vojislav Ilić usavršio.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-13;7;7;SRP-21-005;SRP-14;Službeni ključ za ovaj broj ima samo crtice umjesto odgovora, vjerojatno jer je zadatak izuzet, što paket ne potvrđuje.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Otvoreno
+SRP-2020-I-14;7;7;SRP-16-006;SRP-16;Tumači simboliku motiva u Kostićevim stihovima.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-15;7;7;SRP-19-012;SRP-12;Svrstava Rakićevu pjesmu u tematski krug.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-16;8;8;SRP-19-001;SRP-11;Smješta realizam u stoljeće.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-17;8;8;SRP-19-003;SRP-11;Prisjeća se vrste pripovijetke koju uvodi Lazarević.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-18;8;8;SRP-17-005;SRP-09;Određuje koje dijelove života prikazuje Savino žitije.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-19;8;8;SRP-16-014;SRP-08;Prepoznaje vjerovanje opjevano u epskoj pjesmi.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-20;8;8;SRP-15-004;SRP-07;Prepoznaje definiciju ironije.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-21;9;9;SRP-16-006;SRP-16;Određuje motiv kojim se u Radičevićevoj poemi izražava rodoljublje.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-22;9;9;SRP-18-010;SRP-10;Određuje Dositejev stav prema čitanju crkvene literature.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-23;9;9;SRP-21-001;SRP-14;Službeni ključ za ovaj broj ima samo crtice umjesto odgovora, vjerojatno jer je zadatak izuzet, što paket ne potvrđuje.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Otvoreno
+SRP-2020-I-24;9;9;SRP-20-002;SRP-12;Prepoznaje Pandurovićevu pjesmu prema stihovima.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-25;10;10;SRP-15-003;SRP-07;Imenuje pojam za povezivanje sastavnica djela.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-26;10;10;SRP-15-004;SRP-07;Prepoznaje stilsku figuru u stihovima.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-27;10;10;SRP-16-006;SRP-16;Tumači kako lirski subjekt doživljava rođenje.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-28;11;11;SRP-20-006;SRP-13;Povezuje pojam s pjesnikom.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-29;11;11;SRP-21-005;SRP-14;Prepoznaje Ćopićevu zbirku prema opisu tematike.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-30;11;11;;;Pripovijetka nije na današnjem popisu, a službeni ključ za ovaj broj ima samo crtice.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Otvoreno
+SRP-2020-I-31;11;11;SRP-21-008;SRP-01;Prepoznaje pravopisno i gramatički ispravnu rečenicu.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-32;11;11;SRP-21-010;SRP-02;Prepoznaje riječ bez naglaska na prvom slogu.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-33;12;12;SRP-22-007;SRP-05;Prepoznaje rečenicu s posvojnim genitivom.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-34;12;12;SRP-22-005;SRP-04;Prepoznaje riječ nastalu slaganjem.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-35;12;12;SRP-22-007;SRP-05;Prepoznaje rečenicu u kojoj je imenica dio predikata.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-36;12;12;SRP-22-014;SRP-04;Prepoznaje frazem s traženim značenjem.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;1;Potvrđeno
+SRP-2020-I-37;12;12;SRP-15-004;SRP-07;Prepoznaje figuru suvišnoga gomilanja značenja.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-38;13;13;SRP-23-009;SRP-06;Određuje funkcionalni stil pravnoga teksta.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-39;13;13;SRP-23-010;SRP-01;Prepoznaje točnu tvrdnju o staroslavenskom jeziku.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-40;13;13;SRP-24-003;SRP-01;Prisjeća se jezika zastupljenih u Vukovu rječniku.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-41;14;14;SRP-19-012;SRP-12;Prisjeća se grada u kojem se odvija Stankovićev roman.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-42;14;14;SRP-21-005;SRP-14;Službeni ključ za ovaj broj ima samo crtice umjesto odgovora, vjerojatno jer je zadatak izuzet, što paket ne potvrđuje.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Otvoreno
+SRP-2020-I-43;14;14;SRP-18-008;SRP-10;Prepoznaje Jakšićevo djelo prema opisu.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-44;14;14;SRP-20-006;SRP-13;Prepoznaje pjesnika prema biografiji i temama.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-45;15;15;SRP-19-008;SRP-11;Prepoznaje Domanovićevu pripovijetku prema obliku radnje.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-46;15;15;SRP-15-003;SRP-07;Određuje vrstu rime u stihovima.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-47;15;15;SRP-21-005;SRP-14;Službeni ključ za ovaj broj ima samo crtice umjesto odgovora, vjerojatno jer je zadatak izuzet, što paket ne potvrđuje.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Otvoreno
+SRP-2020-I-48;15;15;SRP-23-011;SRP-09;Imenuje jezik srpske srednjovjekovne književnosti.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-49;16;16;SRP-16-010;SRP-08;Svrstava epsku pjesmu u ciklus.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-50;16;16;SRP-18-005;SRP-10;Prisjeća se glavnoga lika Sterijine komedije.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-51;16;16;SRP-19-003;SRP-11;Prisjeća se glavnoga lika Ignjatovićeva romana.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-52;16;16;SRP-20-011;SRP-13;Prepoznaje djelo Rastka Petrovića prema likovima.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-53;16;16;SRP-20-002;SRP-12;Prepoznaje Kočićevu satiru prema opisu.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-54;17;17;SRP-17-014;SRP-10;Prisjeća se jezika na kojem su pisane Venclovićeve besjede.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-55;17;17;SRP-18-010;SRP-10;Prepoznaje lik Gorskoga vijenca koji utjelovljuje mudrost.;d3081ef2f2afd3299a9c67213de14b5dc1f9ead8db402c3a12b2fa5a5f4f8752;2;Potvrđeno
+SRP-2020-I-E;4;6;SRP-24-004;SRP-18;Interpretativni esej o ulomcima Matavuljeve pripovijetke prema smjernicama, a paket ne sadrži kriterije bodovanja.;;;Pisanje

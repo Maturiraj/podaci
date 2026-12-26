@@ -1,0 +1,45 @@
+A 2 1 142 12 Razlikovati zadovoljstvo pripremom hrane za društvo od načina prehrane pojedinih prijatelja.
+A 2 27 168 13 Razlučiti prijašnje prehrambene navike od aktualnog ograničenja zbog zdravstvenog nalaza.
+A 2 56 197 13 Odvojiti govornikov vlastiti izbor hrane od odabira društva i šale o tome koliko jede.
+A 2 85 226 13 Razlikovati znanje o pravilnoj prehrani i hipotetsko zanimanje od stvarne navike nakon radnog dana.
+A 2 112 253 12 Izdvojiti uobičajenu sklonost novim okusima i razlikovati je od povremenog režima koji govornik usput opisuje.
+A 4 2 33 14 Usporediti razlog koji je Hannah navela roditeljima s prednošću stanovanja koju sama najviše vrednuje.
+A 4 62 91 14 Razlikovati korist posla za budućnost od zabave u slobodno vrijeme i prigovora zbog uvjeta rada.
+A 4 118 145 14 Iz opažanja o osobnoj urednosti zaključiti na što se odnosi negativan dojam. Odjeća pruža zaseban komentar.
+A 4 173 201 14 Razlučiti žanr prema čijem se životu prati i tvrdnji da se to doista dogodilo, uz razlikovanje usporedbe s kriminalističkom pričom.
+A 4 230 263 14 Iz reakcije na mogućnost mučnine izvesti raspoloženje. Predodžbu ugodnog boravka čitati kao pokušaj smirivanja.
+A 4 295 324 14 Povezati razgovor o izgledu i primjer ozljede lica s postupkom o kojem govornici iznose različite stavove.
+A 4 354 386 13 Razlikovati plan za ljeto od obveza koje počinju na jesen i povremenih odlazaka kući.
+A 4 417 437 14 Iz napomene o dugom razdoblju bez zajedničkog izlaska izvesti motiv. Odabir filma ostaje za poslije.
+A 6 18 156 13 Podatke o dugim tekstovima o politici i svjetskim događajima razlikovati od ironične opaske o sportu.
+A 6 35 173 13 Usporediti opseg sportskog dijela dvaju listova i izdvojiti prednost koju ističe čitatelj.
+A 6 53 192 13 Prepoznati opis lista čiji se sadržaj odnosi na događaje u okolici i lokalne najave.
+A 6 80 218 13 Povezati raznovrsnost rubrika s izravnom veličinskom usporedbom listova.
+A 6 93 231 13 Povezati primjere vijesti o poznatim osobama s listom na koji se upućuje u sljedećoj replici.
+A 6 111 249 14 Iz prijedloga za večeru i spomena rubrike o regionalnim jelima zaključiti gdje govornik očekuje korisnu ideju.
+A 8 8 164 13 Razlikovati prvi odlazak na jedrenje od sustavnog svladavanja osnova i kasnijeg školovanja.
+A 8 31 187 13 Odvojiti sadašnju tjelesnu pripremu od već provjerenog broda i gradiva koje će ponijeti.
+A 8 58 214 14 Iz završnog opisa otvorenog mora izvesti što putnika posebno privlači. Razlikovati to od aktivnosti kojima bi razbio dosadu.
+A 8 83 239 13 Razlikovati osnovu svakodnevnih obroka od početne dosjetke i dodatnih zaliha.
+A 8 106 262 13 Odvojiti plan od zanimljive mogućnosti koja mu je prva pala na pamet i od dugoročne profesionalne želje.
+A 8 129 285 12 Razlikovati savjet ljudima koji već žele jedriti od opće poruke upućene mladima.
+B 2 1 64 5 Razlučiti zahvalu na pozivu i želju za dolaskom od konačne informacije o drugoj obvezi.
+B 2 15 78 5 Iz nedovršene obveze i obećanja da će nazvati izvesti što se događa s dogovorenim vremenom.
+B 2 26 89 5 Prepoznati što govornik poručuje primatelju nakon što je već sam riješio problem.
+B 2 37 100 5 Razlikovati važnost dolaska radi zajedničkog fotografiranja od neobveznog poziva.
+B 2 49 112 5 Povezati dopuštenje domaćice sa svrhom poruke primatelju.
+B 4 1 41 7 Odvojiti konačni večernji dogovor od prijedloga koji mu prethodi i plana za sutra.
+B 4 77 105 7 Razlikovati iznos koji je stvarno plaćen od prvotne cijene i kasnije istaknute cijene na rasprodaji.
+B 4 132 160 7 Odvojiti novo dogovoreno mjesto susreta od prvotnog prijedloga za večeru i mjesta prethodne aktivnosti.
+B 4 188 226 7 Razlikovati kupljeni odjevni predmet od posuđenog predmeta i rođendanskog dara.
+B 4 258 286 7 ?Izravno provjeriti slovkanje prezimena. Radni ga prijepis zapisuje i izgovoreno i kao odvojena slova.
+B 6 6 103 7 Razlikovati rezultat stvarnog susreta od rezultata koji bi također bio dostatan za prolaz dalje.
+B 6 25 122 7 Razlučiti dobnu granicu za cijelu ligu od dobi većine igrača i dobi govornika.
+B 6 46 143 7 Iz opisa promjene mjesta treninga odvojiti sadašnju lokaciju od prijašnje dvorane i usputnog prostornog orijentira.
+B 6 61 158 7 Razlikovati dan sljedeće utakmice od dvaju termina treninga koji se u razgovoru dogovaraju.
+B 6 80 177 7 Razlikovati kraj treninga od početka i od sata kad prijateljica planira doći.
+B 8 1 85 8 ?Iz napomene da se putnici međusobno ne poznaju zaključiti o sastavu grupe. Spominjanje obitelji služi kao usporedba.
+B 8 14 98 7 Odvojiti izvornu svrhu gradnje kanala od njegova sadašnjeg položaja i nekadašnje trgovačke uporabe.
+B 8 33 117 7 Razlikovati glavni razlog dolaska u određeno doba dana od same nazočnosti zvjezdarnice i pogleda na more.
+B 8 47 131 7 Izdvojiti što gosti trebaju predati za organizirani obrok i odvojiti to od podatka o uključenoj cijeni.
+B 8 65 149 7 Razlikovati vrijeme polaska autobusa od početka i kraja ručka.
