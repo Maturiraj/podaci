@@ -61,3 +61,11 @@ python alati/napredak.py
 ~~~
 
 Skript provjerava SHA-256 upotrijebljenog dokumenta i čuva jednu statusnu odluku po ulaznom ID-u. Rezultati se mogu ponoviti iz istih PDF-ova. Ni ključ ni tekst zadatka ne ulaze u izlazne artefakte.
+
+## Kako čitati napredak
+
+[Pregled rokova](Pregled-rokova.csv) razvrstava svaki aktivni ID u jednu skupinu. Puna veza obuhvaća potvrđenu ili ispravljenu dodjelu zadatka. Pisanje je izdvojeno čak i kad zadatak samo djelomično odgovara današnjemu obliku eseja. Stupac s ljestvicom znači da je pronađen odgovarajući povijesni dokument. Za oznaku „Otvoren ključ” izvor ne omogućuje potvrdu jednoga odgovora. Takve zadatke ne uključivati u automatsko bodovanje.
+
+[Dokazi po ishodu](Ishodi-aplikacija.csv) odvajaju testne zadatke od uputa za pisanje. Jedan esej može imati više zahtjeva pa se brojke iz različitih redaka ne zbrajaju. Primjer ID vodi do obrazloženja i stranica u [pojedinačnim prosudbama](Provjerene-veze.csv). Broj nula ne dokazuje da zahtjev nema vježbu u skripti.
+
+Za skenirane ključeve pojedinačne datoteke u [pregledu](../../analiza/HRV/pregled/) imaju prednost pred rezultatima OCR-a. Pri obnovi se provjeravaju identifikator, otisak izvorne datoteke i raspon stranica. To su tehničke kontrole, a prosudba čitljivosti ostaje urednička.

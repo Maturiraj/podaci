@@ -59,6 +59,10 @@ def report():
     yield '[Revizija registra skripti po zahtjevu](rokovi-obradeni/Skripte/README.md) · [Ljestvice pisanja od 2016.](rokovi-obradeni/HRV/Ljestvice.csv)\n'
     missing=list(rows(prefix+'Zahtjevi-bez-veze.csv'))
     yield f"[Zahtjevi bez kandidata za vezu](rokovi-obradeni/Zahtjevi-bez-veze.csv) obuhvaćaju {sum(r['Vrsta']=='Kataloška stavka' for r in missing)} kataloških stavki te dodatne popise i priloge. To znači da u izvatku nema povezanoga starog pitanja. Za nova djela i druge zahtjeve bez primjera treba napisati vlastite vježbe. [Razlike u poglavljima](rokovi-obradeni/Razlike-poglavlja.csv) mogu značiti da pitanje pripada posebnoj lekciji dok plan upućuje na širi pregled.\n"
+    exams=list(rows(prefix+'HRV/Pregled-rokova.csv'))
+    pending=sum(int(e['Bez prosudbe']) for e in exams)
+    assert len(reviewed)+pending==len(counts['HRV'])
+    yield f"Hrvatski · [pregled svih {len(exams)} ispitnih inačica](rokovi-obradeni/HRV/Pregled-rokova.csv) · [dokazi prema zahtjevu](rokovi-obradeni/HRV/Ishodi-aplikacija.csv). Preostalo je {pending} aktivnih zapisa bez pojedinačne prosudbe. Broj uputa za pisanje odnosi se na povezanost s ishodom, bez ocjene učeničkoga teksta.\n"
     yield f"Hrvatski · [aktivne veze](rokovi-obradeni/HRV/Aktivne-veze.csv) · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za {len(reviewed)} zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija."
     yield '''
 

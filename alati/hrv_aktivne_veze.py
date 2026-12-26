@@ -1,7 +1,7 @@
 """Pregled za urednika. Prvenstvo imaju pojedinačne prosudbe, a ne radni prijedlozi."""
 import csv
 import json
-from collections import Counter
+from collections import Counter, defaultdict
 from hrv_kontekst import index,root,rows,visual_checks
 
 def route(chapter, code):
@@ -25,7 +25,8 @@ def generate():
         routes[code]=route(chapter,code)
     blank={r['Ispit'] for r in rows(out+'Prazni-obrasci.csv')}
     by_exam=Counter()
-    available=Counter()
+    evidence=defaultdict(list)
+    totals=defaultdict(Counter)
     items=[]
     for q in rows(hr+'Pitanja.csv'):
         item=q['ID']
@@ -55,8 +56,26 @@ def generate():
             status='Tekst postoji, u ključu crtice. Ne bodovati automatski.'
         links=' | '.join(routes[c] for c in code.split('|') if c)
         by_exam[edition,review]+=1
-        if new and review in ('Potvrđeno','Ispravak'):
-            available[code]+=1
+        if old:
+            counts=totals[edition]
+            counts['active']+=1
+            if new:
+                if q['Tip'] in ('Esej','Sažetak'):
+                    group='writing' if new['Ljestvica pisanja'] else 'missing_scale'
+                elif review in ('Potvrđeno','Ispravak'):
+                    group='linked'
+                elif review.startswith('Otvoreno'):
+                    group='open'
+                elif review.startswith('Samo vježba'):
+                    group='dash'
+                else:
+                    assert review=='Povijesna razlika · djelomično',review
+                    group='partial'
+                for outcome in code.split('|'):
+                    evidence[outcome,group].append(item)
+            else:
+                group='pending'
+            counts[group]+=1
         items.append([item,edition,q['Tip'],q['PDF stranica'],review,status,code,chapter,links])
     assert len(items)==len(keys)==5222 and len(matrix)==5206
     def write(file,header,data):
@@ -66,8 +85,15 @@ def generate():
             w.writerows(data)
     write('Aktivne-veze.csv',['ID','Ispit','Tip','Stranica','Pregled','Ključ ili kriterij','Ishod','Poglavlje pitanja','Srodna vježba u PR-u 15'],items)
     write('Stanje-po-ispitu.csv',['Ispit','Pregled','Broj'],[(*k,v) for k,v in sorted(by_exam.items())])
-    write('Ishodi-aplikacija.csv',['ID','Zahtjev','Poglavlje vježbe','Ruta PR 15','Pojedinačno pregledani primjeri iz zatvorenih zadataka','NCVVO'],
-          [[k,r['Zahtjev'],r['Dopuna'],routes[k],available[k],r['NCVVO']] for k,r in lessons.items()])
+    groups=['linked','partial','dash','open','writing','missing_scale','pending']
+    assert len(totals)==66
+    assert all(c['active']==sum(c[g] for g in groups) for c in totals.values())
+    write('Pregled-rokova.csv',['Ispit','Aktivno','Puna veza','Djelomična veza','Crtice','Otvoren ključ','Pisanje s ljestvicom','Pisanje bez ljestvice','Bez prosudbe'],
+          [[exam,c['active'],*(c[g] for g in groups)] for exam,c in sorted(totals.items())])
+    write('Ishodi-aplikacija.csv',['ID','Zahtjev','Poglavlje vježbe','Ruta PR 15','Puna veza s testnim zadatkom','Primjer ID','Djelomične veze s testom','Upute pisanja s ljestvicom','Primjer pisanja ID','Upute bez ljestvice','NCVVO'],
+          [[k,r['Zahtjev'],r['Dopuna'],routes[k],len(evidence[k,'linked']),max(evidence[k,'linked'],default=''),
+            len(evidence[k,'partial']),len(evidence[k,'writing']),max(evidence[k,'writing'],default=''),
+            len(evidence[k,'missing_scale']),r['NCVVO']] for k,r in lessons.items()])
     print(len(items),'zapisa,',len(decisions),'prosudbi,',len(routes),'odredišta')
 if __name__=='__main__':
     generate()
