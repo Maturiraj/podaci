@@ -1,0 +1,54 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2022-II-P1.1;4;4;LOG-09-004;LOG-06;Provjerava smjer pogodbe i doseg negacije u posljedičnom iskazu.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P1.2;4;4;LOG-09-004;LOG-06;Razlikuje nijekanje zajedničke konjunkcije od dvaju odvojenih nijeka.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P1.3;4;5;LOG-09-004;LOG-06;Provjerava razlikuje li ponuđeni prijevod dvopogodbu od jednosmjernog uvjeta.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P2.1;6;6;LOG-09-004;LOG-06;Provjerava odgovara li redoslijed argumenata smjeru usporedbe mudrosti.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P2.2;6;6;LOG-09-004;LOG-06;Razlikuje smjer pomaganja od smjera cijenjenja u općem uvjetu.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P2.3;6;6;LOG-09-004;LOG-06;Određuje ispravan doseg univerzalne negacije kod dvomjesne relacije.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P3.1;7;7;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava odgovara li koncesivna formulacija slučaju koji pobija pogodbu.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P3.2;7;7;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikuje nijek pogodbe od njezina obrata ili prijenosa negacije.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P3.3;7;7;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava mora li za pobijanje pogodbe njezin antecedens vrijediti ili ne vrijediti.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P4.1;8;8;LOG-12-004;LOG-18;Provjerava slijedi li opći iskaz o smislenosti igre iz odlomka.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P4.2;8;8;LOG-12-004;LOG-18;Razlikuje biološko obilježje životinjske igre od njezina svođenja na fiziologiju.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P4.3;8;8;LOG-12-004;LOG-18;Provjerava izneseni odnos bitnih obilježja ljudske i životinjske igre.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P5.1;9;9;LOG-11-005;LOG-17;Provjerava može li se nijek prve pretpostavke prenijeti preko lanca pogodbi.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P5.2;9;9;LOG-11-005;LOG-17;Procjenjuje izvod iz disjunkcije i uvjetne premise, uz sadržaj zadane konkluzije.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P5.3;9;9;LOG-11-005;LOG-17;Razlikuje izostanak dovoljnoga uvjeta od isključenja posljedice.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P5.4;9;9;LOG-11-005;LOG-17;Provjerava egzistencijalni zaključak o opasnim životinjama iz općih i posebnih premisa.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P6.1;10;10;LOG-12-003;LOG-18;Uspoređuje tvrdnju o tehnološkim promjenama s opisom njihova utjecaja u tekstu.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P6.2;10;10;LOG-12-003;LOG-18;Razlikuje mogućnost prijenosa znanja od pretpostavke njegova prevođenja u informaciju.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P6.3;10;10;LOG-12-003;LOG-18;Provjerava je li tvrdnja o prilagodbi obiju skupina spojiva s opisom promjena znanja.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P7.1;11;11;LOG-12-004;LOG-18;Razlikuje tvrdnju o skepticima od kvantificirane tvrdnje o svim drugim pravcima.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P7.2;11;11;LOG-12-004;LOG-18;Procjenjuje odnos samospoznaje i samoostvarenja u izloženom skepticizmu.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P7.3;11;11;LOG-12-004;LOG-18;Razlikuje prikaz uvjerenja jedne skupine od većinskoga stručnog stava.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P7.4;11;11;LOG-12-004;LOG-18;Provjerava pripisuje li tekst skepticima navedeni uvjet istinske slobode.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P8.1;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Razlikuje obogaćenje bez učenja jezika od stvarnog protuprimjera općem uvjetu.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P8.2;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Ispituje krši li osoba koja uči više jezika, ali ne stječe iskustvo, opći sud.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P8.3;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;U dvostrukom opisu prepoznaje koji pojedinac može dati protuprimjer.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P8.4;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Razlikuje slučaj koji podupire opći uvjet od njegova protuprimjera.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P9.1;14;15;LOG-10-011;LOG-08;Povezuje rod opažaja s odgovarajućom užom ili širom vrstom.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P9.2;14;15;LOG-10-011;LOG-08;Uspoređuje dvije vrste opažaja prema razlikovanju koje pruža ulomak.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P9.3;14;15;LOG-10-011;LOG-08;Procjenjuje opseg opažaja u odnosu na pojedinu osjetilnu vrstu.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P9.4;14;15;LOG-10-011;LOG-08;Provjerava odgovara li opis manje živahnih opažaja opsegu pojma misli.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;1;Potvrđeno
+LOG-2022-II-P10;16;16;LOG-12-005|LOG-12-006;LOG-19;Raspoređuje premise i međukonkluzije argumenta o valjanosti i istinitosti.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P11.1;17;17;LOG-10-003|LOG-10-006;LOG-12;Utvrđuje je li vrijednost prvoga iskaza određena zajedničkim uvjetima.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P11.2;17;17;LOG-10-003|LOG-10-006;LOG-12;Provjerava istinosnu vrijednost drugoga iskaza u dopuštenim tumačenjima.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P11.3;17;17;LOG-10-003|LOG-10-006;LOG-12;Procjenjuje jesu li informacije dovoljne za određivanje trećega iskaza.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P11.4;17;17;LOG-10-003|LOG-10-006;LOG-12;Provjerava ograničavaju li zadane formule četvrti iskaz na jednu vrijednost.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P12.1;18;18;LOG-11-003;LOG-15;Dopunjuje pozivanje na dopušteni iskaz iz vanjskoga retka.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P12.2;18;18;LOG-11-003;LOG-15;Prepoznaje zatvaranje poddokaza u kojemu je izvedeno protuslovlje.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P12.3;18;18;LOG-11-003;LOG-15;Određuje posljednji korak nakon izvođenja dvostruke negacije.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P13.1;19;19;LOG-09-006|LOG-09-007;LOG-08;Ucrtava uključenje područja C u područje A.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P13.2;19;19;LOG-09-006|LOG-09-007;LOG-08;Ucrtava neprazni presjek područja B i C.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P13.3;19;19;LOG-09-006|LOG-09-007;LOG-08;Djelomično. Provjerava odnos A i C. Ključ prihvaća i ponovno navođenje prve premise, pa čestica nužno ne provjerava izvođenje novog odnosa.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P14;20;20;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Negira posebni sud uz očuvanje ograničenja o tome čiji su planovi predmet tvrdnje.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P15;20;20;LOG-10-002|LOG-10-003;LOG-12;Za svako traženo tumačenje utvrđuje vrijednost dvaju složenih sudova.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;2;Potvrđeno
+LOG-2022-II-P16;21;21;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Gradi protumodel zaključku o presjeku uspješnih i talentiranih pjevača.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;3;Potvrđeno
+LOG-2022-II-P17.1;22;22;LOG-10-010;LOG-09;Razlikuje definirani izraz od teksta koji opisuje njegovo značenje.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;3;Potvrđeno
+LOG-2022-II-P17.2;22;22;LOG-10-010;LOG-09;Izdvaja najbliži rodni pojam, bez njegovih razlikovnih obilježja.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;3;Potvrđeno
+LOG-2022-II-P18;23;23;LOG-09-003;LOG-05;Pretvara niz pogodbenih tvrdnji o Zeusu u jedan iskaz koji povezuje premise i konkluziju.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;3;Potvrđeno
+LOG-2022-II-P19.1;24;24;LOG-09-004;LOG-06;Prevodi sud o osobi koja nije ni u jednoj traženoj relaciji.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;3;Potvrđeno
+LOG-2022-II-P19.2;24;24;LOG-09-004;LOG-06;Veže istu ciljnu osobu u dvjema relacijama, s negacijom jedne od njih.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;3;Potvrđeno
+LOG-2022-II-P19.3;24;24;LOG-09-004;LOG-06;Pretvara univerzalno ili egzistencijalno vezan relacijski izraz u prirodnu rečenicu prema prikazanoj formuli.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;3;Potvrđeno
+LOG-2022-II-P19.4;24;24;LOG-09-004;LOG-06;Prevodi simboličku vezu razumijevanja i vjerovanja uz očuvanje smjera relacija.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;3;Potvrđeno
+LOG-2022-II-P20;25;25;LOG-11-003;LOG-15;Dovršava dokaz tranzitivnosti kondicionala primjenom osnovnih pravila prirodne dedukcije.;671275697a90dced09266647ff356737a60facb66113a8dae9034e4bc7887127;3;Potvrđeno

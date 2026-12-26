@@ -1,0 +1,60 @@
+FIL-2017-I-K1-P27.1 FIL-13-001 FIL-15 P Objašnjava vezivanje moralnih prosudbi za pojedinca ili kulturni okvir i posljedice za univerzalna načela.
+FIL-2017-I-K1-P27.2 FIL-11-003 FIL-09 P Razlikuje ovisnost mjerila spoznaje o okviru od skepticizma koji dovodi u pitanje mogućnost opravdanog znanja.
+FIL-2017-I-K1-P27.3 FIL-11-003 FIL-08 P Objašnjava kako skeptik dovodi u pitanje doseg izvjesne spoznaje.
+FIL-2017-I-K1-P28.1 FIL-12-007 FIL-11 P Razlikuje kružno održavanje biološkog života od oblikovanja trajnih predmeta i političkoga djelovanja.
+FIL-2017-I-K1-P28.2 FIL-12-007 FIL-11 P Objašnjava kako proizvođenje stvara relativno trajan svijet stvari.
+FIL-2017-I-K1-P28.3 FIL-14-006 FIL-18 P Objašnjava djelovanje među ljudima prema ulozi pluralnosti i zajedničkog javnog prostora.
+FIL-2017-II-K1-P27.1 FIL-09-005 FIL-03 D Djelomično. Platonov opis umjetnosti prenosi razlikovanje vidljive pojavnosti i ideja na oponašanje.
+FIL-2017-II-K1-P27.2 FIL-13-001 FIL-11 D Djelomično. Nietzscheov prikaz umjetnosti povezuje stvaralaštvo s potvrđivanjem života i suprotstavljanjem pesimizmu.
+FIL-2017-II-K1-P27.3 FIL-09-005 FIL-03 D Djelomično. Heideggerovo razmatranje djela uključuje ontološki pojam istine kao neskrivenosti.
+FIL-2017-II-K1-P28.1 FIL-12-007 FIL-11 D Djelomično. Blochov pojam nade povezuje s praktičnom orijentacijom prema još neostvarenim mogućnostima.
+FIL-2017-II-K1-P28.2 FIL-09-005 FIL-05 D Djelomično. Blochovo fizikalno protjecanje i ponavljanje daje pozadinu za razlikovanje načina postojanja u vremenu.
+FIL-2017-II-K1-P28.3 FIL-09-005 FIL-05 D Djelomično. Povijesno vrijeme objašnjava nastankom novoga kroz ljudsko djelovanje u Blochovu sustavu.
+FIL-2018-I-K1-P27.1 FIL-12-007 FIL-11 P Održavanje bioloških potreba razlikuje od trajnog stvaranja i javnog djelovanja. Redoslijed polja nije zadan.
+FIL-2018-I-K1-P27.2 FIL-12-007 FIL-11 P Objašnjava oblikovanje trajnih ljudskih predmeta i njihove uloge u zajedničkom svijetu. Redoslijed polja nije zadan.
+FIL-2018-I-K1-P27.3 FIL-14-006 FIL-18 P Objašnjava djelovanje u odnosima s drugim ljudima, polazeći od njihove pluralnosti. Redoslijed polja nije zadan.
+FIL-2018-I-K1-P28.1 FIL-09-005 FIL-04 P Objašnjava kako Demokritova nepromjenjiva počela i njihovo gibanje tumače promjenjive pojedinačne stvari.
+FIL-2018-I-K1-P28.2 FIL-09-005 FIL-03 P Razlikuje Platonove nepromjenjive ideje od promjenjivih osjetilnih pojava.
+FIL-2018-I-K1-P28.3 FIL-10-001 FIL-03 O Ključ sve postojeće opisuje kao ono što je opaženo. Berkeleyjev kriterij opaženosti odnosi se na osjetilne stvari, dok duhovi opažaju i u sustavu se ne svode na opažene ideje.
+FIL-2018-II-K1-P27.1 FIL-09-005 FIL-03 D Djelomično. Platonov prikaz lijepoga primjenjuje njegov odnos pojedinačne osjetilne stvari prema ideji.
+FIL-2018-II-K1-P27.2 - - H Traži Kantovo estetičko određenje bezinteresnog sviđanja. Zadatak ne traži spoznajni ili moralni sud ni analizu drugog ishoda iz današnjeg kataloga.
+FIL-2018-II-K1-P27.3 FIL-09-005 FIL-03 D Djelomično. Hegelovo određenje umjetnički lijepoga tumači preko osjetilnog pojavljivanja ideje.
+FIL-2018-II-K1-P28.1 FIL-09-005 FIL-05 P Heraklitov logos povezuje s razumljivim redom promjene i napetošću suprotnosti.
+FIL-2018-II-K1-P28.2 FIL-09-005 FIL-05 P Stoički logos razmatra kao imanentni razum i zakon uređenoga kozmosa.
+FIL-2018-II-K1-P28.3 - - H Traži kršćansko poistovjećivanje Logosove utjelovljene Riječi sa Sinom u Ivanovu evanđelju. Zadatak ne ispituje filozofski model svijeta ili argument.
+FIL-2019-I-K1-P27.1 FIL-11-003 FIL-07 P Razlikuje Kantov prostor kao oblik vanjskoga zrenja od sadržaja dobivenog iskustvom.
+FIL-2019-I-K1-P27.2 FIL-11-003 FIL-07 P Razlikuje vrijeme kao oblik unutarnjeg zrenja od opaženog slijeda pojedinačnih događaja.
+FIL-2019-I-K1-P27.3 FIL-11-003 FIL-07 P Apriornost veže uz neovisnost opravdanja o pojedinačnom iskustvu i razlikuje je od vremenske ranijosti.
+FIL-2019-I-K1-P28.1 FIL-14-006 FIL-17 P Tumači Hobbesovo prirodno stanje pomoću nesigurnosti bez zajedničke vlasti i uzajamne ranjivosti.
+FIL-2019-I-K1-P28.2 FIL-14-006 FIL-17 P Razlikuje prirodna prava i obvezatnost prirodnog zakona od nesigurne provedbe bez nepristranog zajedničkog suca.
+FIL-2019-I-K1-P28.3 FIL-14-006 FIL-17 P Rousseauov hipotetički predcivilizacijski život razlikuje od društva u kojemu se javljaju uspoređivanje, ovisnost i nejednakost.
+FIL-2019-II-K1-P27.1 FIL-09-005 FIL-04 P Formalni uzrok objašnjava određenost i ustroj bića. Redoslijed triju odgovora nije zadan.
+FIL-2019-II-K1-P27.2 FIL-09-005 FIL-04 P Djelatni uzrok objašnjava izvor nastanka ili promjene. Redoslijed triju odgovora nije zadan.
+FIL-2019-II-K1-P27.3 FIL-09-005 FIL-04 P Svršni uzrok povezuje s onime radi čega nešto nastaje ili djeluje. Redoslijed triju odgovora nije zadan.
+FIL-2019-II-K1-P28.1 FIL-09-005 FIL-03 D Djelomično. Platonova kritika oponašanja osjetilnih stvari polazi od razlike između pojavnosti i istine.
+FIL-2019-II-K1-P28.2 FIL-09-005 FIL-03 D Djelomično. Schellingovo umjetničko stvaranje tumači preko jedinstva subjekta i objekta u apsolutu.
+FIL-2019-II-K1-P28.3 FIL-13-001 FIL-11 D Djelomično. Nietzscheov prikaz umjetnosti povezuje stvaranje s prihvaćanjem života i svladavanjem pesimizma.
+FIL-2020-I-K1-P27.1 FIL-09-005 FIL-04 P Boškovićeve osnovne točke razlikuje od makroskopski protežnih tijela kroz njihovu nedjeljivost i ulogu u odnosima sila.
+FIL-2020-I-K1-P27.2 FIL-09-005 FIL-04 P Kvalitetu i promjenu privlačnog djelovanja određuje prema području udaljenosti među točkama.
+FIL-2020-I-K1-P27.3 FIL-09-005 FIL-04 P Tumači zašto odbojno djelovanje jača u granici približavanja dviju neprotežnih točaka.
+FIL-2020-I-K1-P28.1 FIL-09-005 FIL-03 O Modeli u ključu navode pretpostojanje duše i prisjećanje ideja. Sama preegzistencija ili prisjećanje nisu dovoljan dokaz njezina opstanka poslije smrti.
+FIL-2020-I-K1-P28.2 FIL-11-003 FIL-08 O Ključ ispravno navodi postulat praktičkog uma, ali alternativni opis besmrtnosti koristi prikaz suprotnih argumenata nalik antinomiji umjesto kritike racionalne psihologije.
+FIL-2020-I-K1-P28.3 FIL-13-001 FIL-14 D Djelomično. Augustinov prikaz spasenja povezuje slobodnu volju i moralnu odgovornost s dodatnim teološkim pojmom milosti.
+FIL-2020-II-K1-P27.1 FIL-09-005 FIL-04 P Aristotelovu pojedinačnu supstanciju razmatra preko njezina odnosa prema materiji, formi i vrsti.
+FIL-2020-II-K1-P27.2 FIL-09-005 FIL-04 P Razlikuje Descartesovu beskonačnu supstanciju koja ne ovisi ni o čemu od konačnih koje ovise o Bogu.
+FIL-2020-II-K1-P27.3 FIL-09-005 FIL-04 P U Spinoze razlikuje jednu beskonačnu supstanciju od pojedinačnih modusa.
+FIL-2020-II-K1-P28.1 FIL-13-001 FIL-13 P Dobroću volje objašnjava prema načelu djelovanja neovisno o vrijednosti ishoda.
+FIL-2020-II-K1-P28.2 FIL-13-001 FIL-13 P Razdvaja djelovanje iz poštovanja prema zakonu od puke sukladnosti postupka nalogu.
+FIL-2020-II-K1-P28.3 FIL-13-001 FIL-13 P Bezuvjetnost imperativa povezuje s mogućnošću opravdanja maksime neovisno o odabranom cilju.
+FIL-2021-I-K1-P27.1 FIL-09-002 FIL-02 P Monizam određuje prema jednome ontološkom počelu iz kojega tumači mnoštvo.
+FIL-2021-I-K1-P27.2 FIL-09-002 FIL-02 P Dualizam razlikuje prema dvama međusobno nesvodivim ontološkim počelima.
+FIL-2021-I-K1-P27.3 FIL-09-002 FIL-02 P Pluralizam razlikuje prema više međusobno nesvodivih ontoloških počela.
+FIL-2021-I-K1-P28.1 FIL-09-005 FIL-04 P Spinozinu jedinu supstanciju objašnjava polazeći od samostalnosti postojanja i poimanja.
+FIL-2021-I-K1-P28.2 FIL-09-005 FIL-04 P Atribut veže uz ono što razum opaža kao bit supstancije, uz odvajanje od načina na koje se ona pojavljuje.
+FIL-2021-I-K1-P28.3 FIL-09-005 FIL-04 P Modus objašnjava kao stanje koje postoji u drugome i poima se preko njega.
+FIL-2021-II-K1-P27.1 FIL-11-003 FIL-09 P Istinitost suda određuje prema njegovoj podudarnosti sa stvarnošću o kojoj govori.
+FIL-2021-II-K1-P27.2 FIL-11-003 FIL-09 P Objašnjava mjerilo istine preko usklađenosti pojedinog suda s relevantnim sustavom drugih sudova.
+FIL-2021-II-K1-P27.3 FIL-11-003 FIL-09 P Praktične učinke i provjeru stajališta razlikuje od puke podudarnosti s predmetom ili formalne neproturječnosti.
+FIL-2021-II-K1-P28.1 FIL-09-005 FIL-04 P Na kući izdvaja tvar od koje je nastala. Redoslijed triju odgovora nije zadan.
+FIL-2021-II-K1-P28.2 FIL-09-005 FIL-04 P Na kući izdvaja ustroj koji njezine dijelove čini funkcionalnom cjelinom. Redoslijed triju odgovora nije zadan.
+FIL-2021-II-K1-P28.3 FIL-09-005 FIL-04 P Na kući izdvaja namjenu stanovanja kao svrhu gradnje. Redoslijed triju odgovora nije zadan.

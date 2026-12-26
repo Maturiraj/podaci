@@ -1,0 +1,52 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2019-I-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Egzistencijalni protuprimjer izveden iz razreda oslonjenih na tuđe mišljenje.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Uključivanje razumnosti i ljudskosti u isti protuprimjer.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Egzistencijalno nijekanje općeg suda istim redoslijedom svojstava.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P2.1;5;5;LOG-09-004;LOG-06;Suprotna istinosna vrijednost usporedbi trajanja i slave.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P2.2;5;5;LOG-09-004;LOG-06;Opseg složene pogodbe i poredak sudionika u usporedbama.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P2.3;5;5;LOG-09-004;LOG-06;Dva nijekanja i disjunkcija usporedbi raskoši.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P3.1;6;6;LOG-09-004;LOG-06;Kvantifikacija uz predikat gozbe i usporedbu s Kalijinom.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P3.2;6;6;LOG-09-004;LOG-06;Opseg nijekanja opće veze pristojnosti i slave.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P3.3;6;6;LOG-09-004;LOG-06;Smjer usporedbe raskoši i opseg nijekanja pristojnosti.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P4.1;7;7;LOG-12-004;LOG-18;Razlika općeg i ograničenog dosega tvrdnje o mržnji vladara.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P4.2;7;7;LOG-12-004;LOG-18;Provjera egzistencijalnog dosega tvrdnje o vladarima.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P4.3;7;7;LOG-12-004;LOG-18;Precizan poredak uvjeta o vojsci i nasilju nad narodom.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P5.1;8;8;LOG-11-005;LOG-17;Povezivanje dostatnih i nužnih uvjeta dobrote, mudrosti i pravednosti.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P5.2;8;8;LOG-11-005;LOG-17;Uloga iznimke u zaključku o rodbinskom odnosu.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P5.3;8;8;LOG-11-005;LOG-17;Relacija egzistencijalne premise i usporedbe trajanja.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P5.4;8;8;LOG-11-005;LOG-17;Povezivanje vjerovanja, klevete i pretpostavke o dobroti.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P6.1;9;9;LOG-12-003;LOG-18;Dosljednost dodanog preklapanja republike i monarhije.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P6.2;9;9;LOG-12-003;LOG-18;Dosljednost tvrdnje o novim skupinama monarhija.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P6.3;9;9;LOG-12-003;LOG-18;Provjera iscrpnosti podjele nakon uvođenja nove skupine.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P7.1;10;10;LOG-12-004;LOG-18;Provjera preklapanja konstruktivnog i načelnog tipa.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P7.2;10;10;LOG-12-004;LOG-18;Primjena opisanih prednosti na primjer kinetičke teorije.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P7.3;10;10;LOG-12-004;LOG-18;Razlikovanje prednosti dviju vrsta teorija.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P7.4;10;10;LOG-12-004;LOG-18;Svrstavanje konkretnog primjera u tip teorije.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P8.1;11;11;LOG-10-010;LOG-09;Razdvajanje definicije kuhinjske soli i činjeničnog opisa.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P8.2;11;11;LOG-10-010;LOG-09;Prepoznavanje logičke divizije soli prema odabranom kriteriju.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P9.1;12;12;LOG-10-011;LOG-08;Određivanje odnosa pojma netautologije prema zadanim klasama sudova.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P9.2;12;12;LOG-10-011;LOG-08;Određivanje pojmovnih odnosa valjanog zaključka prema primjerima oblika.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P10;13;13;LOG-09-007|LOG-10-011;LOG-08;Prijenos pravila i hijerarhije opsega o sreći i smirenosti u zadane strelice.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P11.1;14;14;LOG-11-002;LOG-15;Odnos univerzalne i posebne niječne tvrdnje o dobru i zlu.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P11.2;14;14;LOG-11-002;LOG-15;Odnos potvrđujućih sudova različitog opsega uz pretpostavku postojanja.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P11.3;14;14;LOG-11-002;LOG-15;Odnos dvaju niječnih sudova različitog opsega.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;1;Potvrđeno
+LOG-2019-I-P12.1;15;15;LOG-10-003;LOG-12;Izračun ograničenja za A iz nijekanja disjunkcije.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P12.2;15;15;LOG-10-003;LOG-12;Izvedba posljedica za B iz pogodbe i obvezne vrijednosti drugih varijabli.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P12.3;15;15;LOG-10-003;LOG-12;Izračun ograničenja za C iz nijekane disjunkcije.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P12.4;15;15;LOG-10-003;LOG-12;Provjera vrijednosti D iz međuovisnosti pogodbi.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P13.1;16;16;LOG-11-003;LOG-15;Prepoznavanje uloge pomoćne pretpostavke.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P13.2;16;16;LOG-11-003;LOG-15;Određivanje pravila koje daje traženu disjunkciju.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P13.3;16;16;LOG-11-003;LOG-15;Određivanje pravila za zaključivanje pogodbe nakon poddokaza.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P14.1;17;17;LOG-10-004;LOG-13;Provjera zadovoljivosti pogodbe s nijekanim antecedentom.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P14.2;17;17;LOG-10-004;LOG-13;Provjera jednakovrijednosti formule s nezadovoljivim sudom.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P14.3;17;17;LOG-11-005;LOG-17;Procjena formalnog slijeda, odvojeno od istinitosti pojedine premise.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P15.1;18;18;LOG-09-006;LOG-08;Prikaz postojanja člana u presjeku A i B.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P15.2;18;18;LOG-09-006;LOG-08;Prikaz cijelog B unutar C.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P15.3;18;18;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Prijenos egzistencijalnog svjedoka u presjek A i C.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P16;19;19;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Nijekanje egzistencijalne tvrdnje o ljudima bez ideala uz odmicanje nijekanja od početka rečenice.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P17.1;20;20;LOG-10-010;LOG-09;Prepoznavanje cjeline razdiobe načina razmatranja strukture fizičkih predmeta.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P17.2;20;20;LOG-10-010;LOG-09;Navođenje članova razdiobe koja razlikuje sastav i konstituciju.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P18.1;21;21;LOG-10-010;LOG-09;Izdvajanje zajedničkog roda za obje Humeove definicije.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P18.2;21;21;LOG-10-010;LOG-09;Razlikovanje dvaju pojmova koje ulomak definira.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;2;Potvrđeno
+LOG-2019-I-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Evaluacija dvaju složenih sudova s različitim rasporedom veznika po zadanim redcima.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;3;Potvrđeno
+LOG-2019-I-P20;22;23;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Sastavljanje jedne formule za argument o razlikama u ljudskoj snazi i zahtjevima za vlastitu korist.;a902ab0da9143e438e663365060cdca84898dc1fe6bcd3647b648e4f4a98312b;3;Potvrđeno

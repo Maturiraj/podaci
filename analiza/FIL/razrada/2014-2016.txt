@@ -1,0 +1,78 @@
+FIL-2014-I-K1-P4.1 FIL-14-006 FIL-20 D Razlikuje ontički status Platonova političkog modela od povijesnog poretka. Ključ preširoko tvrdi da se model ni na koji način ne oslanja na empirijske oblike države.
+FIL-2014-I-K1-P4.2 FIL-14-006 FIL-19 P Objašnjava zašto je ostvarenje pravednosti svrha Platonove političke zajednice.
+FIL-2014-I-K1-P4.3 FIL-14-006 FIL-19 P Povezuje stalešku organizaciju s podjelom zadaća i odnosom dijelova političke zajednice.
+FIL-2014-I-K1-P5.1 FIL-14-006 FIL-18 P Objašnjava Hobbesovo pretpolitičko stanje prema izvorima sukoba i nesigurnosti.
+FIL-2014-I-K1-P5.2 FIL-14-006 FIL-20 P Razlikuje Lockeovo prirodno stanje od građanske vlasti prema prirodnom zakonu i izostanku zajedničkoga suca.
+FIL-2014-I-K1-P5.3 FIL-14-006 FIL-20 P Objašnjava polazišno Rousseauovo stanje prema samodostatnosti i odnosu prema drugima.
+FIL-2014-I-K1-P6.1 FIL-11-003 FIL-08 P Objašnjava Kantov razum prema njegovoj ulozi u prosuđivanju i povezivanju opažaja.
+FIL-2014-I-K1-P6.2 FIL-11-003 FIL-08 P Razlikuje Kantov um od razuma prema dosegu i regulativnoj ulozi njegovih ideja.
+FIL-2014-I-K1-P6.3 FIL-11-003 FIL-08 D Razlikuje stvar po sebi od pojave. Ključ približava stvar po sebi i noumenon bez razrade Kantova razlikovanja smisla tih pojmova.
+FIL-2014-I-K1-P7.1 FIL-12-008 FIL-11 P Definira deskriptivnu etiku prema opisu postojećih moralnih normi i praksi.
+FIL-2014-I-K1-P7.2 FIL-12-008 FIL-11 P Definira normativnu etiku prema opravdavanju načela ispravnog djelovanja.
+FIL-2014-I-K1-P8.1 FIL-09-002 FIL-02 P Objašnjava kauzalitet kao odnos uzroka i posljedice.
+FIL-2014-I-K1-P8.2 FIL-09-002 FIL-02 P Objašnjava teleologiju prema ulozi svrhe u objašnjenju pojava.
+FIL-2014-II-K1-P4.1 FIL-09-005 FIL-04 P Obrazlaže prvi od tri različita odabrana Akvinčeva puta. Ključ ne propisuje pojedini put za ovo polje.
+FIL-2014-II-K1-P4.2 FIL-09-005 FIL-04 P Obrazlaže drugi od tri različita odabrana Akvinčeva puta, uz razlikovanje njegova polazišta.
+FIL-2014-II-K1-P4.3 FIL-09-005 FIL-04 P Obrazlaže treći od tri različita odabrana Akvinčeva puta, bez ponavljanja prethodnih argumenata.
+FIL-2014-II-K1-P5.1 FIL-09-005 FIL-05 P Povezuje Augustinovu slobodnu volju s moralnom odgovornošću za izbor.
+FIL-2014-II-K1-P5.2 FIL-09-005 FIL-04 D Objašnjava Schopenhauerovu volju kao metafizičko načelo. Ključ je povezuje sa sviješću na način koji zamagljuje njezino razlikovanje od intelekta i predodžbe.
+FIL-2014-II-K1-P5.3 FIL-09-005 FIL-05 P Razlikuje Nietzscheovu volju za moć od pukog održanja ili opstanka.
+FIL-2014-II-K1-P6.1 FIL-09-005 FIL-04 D Objašnjava protežnost kao atribut tjelesne supstancije. Ključ uključuje gibanje u opis, iako ono u Descartesovu sustavu pripada modusima.
+FIL-2014-II-K1-P6.2 FIL-09-005 FIL-04 P Povezuje protežnost s njezinim statusom atributa jedne supstancije u Spinozinu sustavu.
+FIL-2014-II-K1-P6.3 FIL-09-005 FIL-04 P Razlikuje protežnost složenih tijela od svojstava elementarnih točaka u Boškovićevoj teoriji.
+FIL-2014-II-K1-P7.1 FIL-10-001 FIL-03 P Razlikuje objektivni idealizam prema statusu idejne zbilje neovisne o pojedinačnoj svijesti.
+FIL-2014-II-K1-P7.2 FIL-10-001 FIL-03 P Razlikuje subjektivni idealizam prema ulozi subjekta i opažanja.
+FIL-2014-II-K1-P8.1 FIL-10-001 FIL-03 P Objašnjava metafizičko razlikovanje pojavnosti od njezina pretpostavljenog temelja.
+FIL-2014-II-K1-P8.2 FIL-11-004 FIL-08 P Objašnjava pozitivističko ograničenje spoznaje na iskustveno pristupačne činjenice. Sastavnica ključa nalazi se na fizičkoj stranici 3.
+FIL-2015-I-K1-P4.1 FIL-13-001 FIL-15 P Objašnjava vezu kreposti i znanja u Sokratovu moralnom učenju.
+FIL-2015-I-K1-P4.2 FIL-13-001 FIL-15 P Povezuje Platonovu vrlinu sa slaganjem funkcija različitih dijelova duše.
+FIL-2015-I-K1-P4.3 FIL-13-001 FIL-15 P Razlikuje Aristotelovo razumijevanje kreposti od mehaničke sredine te ga povezuje s odabirom.
+FIL-2015-I-K1-P5.1 FIL-09-005 FIL-04 D Objašnjava Berkeleyjevo odbacivanje materijalne supstancije neovisne o opažanju. Ključ ne razgraničuje dosljedno neovisnost o svakom duhu od neovisnosti o pojedinom opažatelju.
+FIL-2015-I-K1-P5.2 FIL-09-005 FIL-04 P Objašnjava ulogu opažanja u postojanju osjetilne stvari.
+FIL-2015-I-K1-P5.3 FIL-09-005 FIL-04 P Objašnjava argument iz odnosa tzv. primarnih i sekundarnih svojstava osjetilnih predmeta.
+FIL-2015-I-K1-P6.1 FIL-09-005 FIL-03 D Objašnjava početni moment tvrdnje u školskoj dijalektičkoj shemi. Ključ ga prikazuje kao univerzalan Hegelov postupak.
+FIL-2015-I-K1-P6.2 FIL-09-005 FIL-03 D Objašnjava mjesto negacije u školskoj dijalektičkoj shemi. Ključ sužava Hegelovu metodu na vanjsko suprotstavljanje tezi.
+FIL-2015-I-K1-P6.3 FIL-09-005 FIL-03 D Objašnjava prevladavanje i očuvanje suprotnosti u dijalektičkom razvoju, uz ograničenje trodijelnoga školskog prikaza.
+FIL-2015-I-K1-P7.1 FIL-10-001 FIL-03 P Razlikuje materijalističko tumačenje osnove prirode i položaja svijesti.
+FIL-2015-I-K1-P7.2 FIL-10-001 FIL-03 P Razlikuje idealističko tumačenje osnove prirode prema statusu materije i duha. Odgovor počinje na stranici 1 i nastavlja se na stranici 2 ključa.
+FIL-2015-I-K1-P8.1 FIL-09-005 FIL-04 P Objašnjava materijalno shvaćanje prapočela na primjeru miletskih filozofa.
+FIL-2015-I-K1-P8.2 FIL-09-005 FIL-04 P Razlikuje spekulativno određenje prapočela od njegova poistovjećivanja s pojedinom tvari.
+FIL-2015-II-K1-P4.1 FIL-09-005 FIL-04 P Objašnjava zašto Aristotelova prvotna supstancija označava pojedinačno biće.
+FIL-2015-II-K1-P4.2 FIL-09-005 FIL-04 P Razlikuje drugotnu supstanciju kao ono što se pripisuje konkretnom biću od samoga pojedinačnog nositelja.
+FIL-2015-II-K1-P4.3 FIL-09-005 FIL-04 D Tumači čistu formu prema neovisnosti o materiji. Govor o aktu stvaranja u ključu neprecizno sugerira da Aristotelovu nepokretnom pokretaču pripada stvaranje svijeta.
+FIL-2015-II-K1-P5.1 FIL-14-006 FIL-20 O Traži se Platonovo shvaćanje čovjekova prirodnog stanja, dok ključ vrednuje Platonovo shvaćanje umjetnosti. Nema podudarnog kriterija za zadano polje.
+FIL-2015-II-K1-P5.2 FIL-14-006 FIL-20 O Traži se Aristotelovo shvaćanje čovjekova prirodnog stanja, dok ključ vrednuje Aristotelovo shvaćanje umjetnosti. Nema podudarnog kriterija za zadano polje.
+FIL-2015-II-K1-P5.3 FIL-14-006 FIL-20 O Traži se Schellingovo shvaćanje čovjekova prirodnog stanja, dok ključ vrednuje njegovu estetiku. Nema podudarnog kriterija za zadano polje.
+FIL-2015-II-K1-P6.1 FIL-13-001 FIL-15 P Objašnjava stoički ideal razumnog života prema prirodi i odnos prema strastima.
+FIL-2015-II-K1-P6.2 FIL-13-001 FIL-14 P Objašnjava epikurejski ideal života prema razboritom izboru ugoda, miru i izostanku boli. Razrada je na fizičkoj stranici 2 ključa.
+FIL-2015-II-K1-P6.3 FIL-11-004 FIL-08 P Povezuje skeptičko suzdržavanje od suda s dosezanjem duševnoga mira. Razrada je na fizičkoj stranici 2 ključa.
+FIL-2015-II-K1-P7.1 FIL-11-003 FIL-08 D Razlikuje transcendentalno istraživanje uvjeta iskustva od iskustvene spoznaje. Ključ ga preširoko poistovjećuje sa svim apriornim.
+FIL-2015-II-K1-P7.2 FIL-11-003 FIL-08 P Objašnjava transcendentno prema odnosu prema granicama mogućeg iskustva.
+FIL-2015-II-K1-P8.1 FIL-11-004 FIL-08 P Razlikuje spoznajni relativizam prema ovisnosti prosudbe od usvojenog okvira.
+FIL-2015-II-K1-P8.2 FIL-13-001 FIL-15 P Objašnjava etički relativizam prema ovisnosti moralnih prosudbi o osobi ili kulturi.
+FIL-2016-I-K1-P4.1 FIL-14-006 FIL-20 P Objašnjava Hobbesovu slobodu prema odnosu kretanja i vanjskih zapreka.
+FIL-2016-I-K1-P4.2 FIL-14-006 FIL-20 P Povezuje Rousseauovu građansku slobodu sa sudjelovanjem u davanju zakona.
+FIL-2016-I-K1-P4.3 FIL-13-001 FIL-13 P Povezuje Kantovu slobodu s moralnom autonomijom i samodavanjem zakona.
+FIL-2016-I-K1-P5.1 FIL-14-006 FIL-19 P Objašnjava Platonovu svrhu države prema pravednosti njezina unutarnjeg ustroja.
+FIL-2016-I-K1-P5.2 FIL-14-006 FIL-18 P Objašnjava Hobbesovu svrhu države prema sigurnosti i održanju mira.
+FIL-2016-I-K1-P5.3 FIL-14-006 FIL-20 P Objašnjava Lockeovu svrhu države prema zaštiti dobara koja pripadaju pojedincu u širem vlasničkom smislu.
+FIL-2016-I-K1-P6.1 FIL-14-006 FIL-20 P Razlikuje Habermasovo instrumentalno djelovanje prema odabiru sredstava za cilj.
+FIL-2016-I-K1-P6.2 FIL-14-006 FIL-20 D Objašnjava komunikativno djelovanje prema uzajamnom razumijevanju. Prikaz komunikativnosti u ključu kao djelatnosti koja je sama sebi svrha zahtijeva preciziranje.
+FIL-2016-I-K1-P6.3 FIL-14-006 FIL-20 P Objašnjava poopćive interese prema njihovoj prihvatljivosti i drugima u zajednici.
+FIL-2016-I-K1-P7.1 FIL-09-005 FIL-04 P Razlikuje teleološko objašnjenje prema ulozi svrhe.
+FIL-2016-I-K1-P7.2 FIL-09-005 FIL-04 P Razlikuje mehanicističko objašnjenje prema spajanju uzroka i posljedica bez svršnoga uzroka.
+FIL-2016-I-K1-P8.1 FIL-11-003 FIL-08 P Definira analitički sud prema sadržanosti predikata u pojmu subjekta.
+FIL-2016-I-K1-P8.2 FIL-11-003 FIL-08 P Razlikuje sintetički sud prema dodavanju novog sadržaja pojmu subjekta.
+FIL-2016-II-K1-P4.1 FIL-09-005 FIL-04 P Objašnjava Spinozin uzrok sebe prema odnosu biti supstancije i postojanja.
+FIL-2016-II-K1-P4.2 FIL-09-005 FIL-04 P Objašnjava Plotinovo Jedno prema njegovoj ulozi jedinstvenoga prapočela.
+FIL-2016-II-K1-P4.3 FIL-09-005 FIL-04 P Povezuje Descartesov pojam Boga s beskonačnom supstancijom i njezinim odnosom prema konačnim bićima.
+FIL-2016-II-K1-P5.1 FIL-09-005 FIL-05 P Povezuje Kierkegaardovu tjeskobu s mogućnošću i slobodom izbora.
+FIL-2016-II-K1-P5.2 FIL-09-005 FIL-05 P Objašnjava Sartreovu tjeskobu prema odgovornosti slobodnoga izbora bez unaprijed danoga uporišta.
+FIL-2016-II-K1-P5.3 FIL-09-005 FIL-05 D Povezuje Heideggerovu tjeskobu s odnosom tubitka prema svijetu i ništavilu. Početak modela u ključu preusko je prikazuje kao ontičko određenje.
+FIL-2016-II-K1-P6.1 FIL-11-003 FIL-08 P Objašnjava Humeov empirizam prema iskustvenom polazištu zaključivanja o činjenicama.
+FIL-2016-II-K1-P6.2 FIL-11-003 FIL-08 O Traži se Humeov stav o dosegu metafizičke i religijske spoznaje. Ključ ga temelji na nemogućnosti stjecanja ideje uzroka i posljedice, što nije isto što i nedostatak dokazive nužne veze.
+FIL-2016-II-K1-P6.3 FIL-11-004 FIL-08 D Razlikuje Humeovo ograničenje nužne spoznaje činjenica od potpunog odbacivanja svakodnevnoga i znanstvenoga zaključivanja. Ključ obilježava širi skepticizam nego što pitanje traži.
+FIL-2016-II-K1-P7.1 FIL-09-002 FIL-02 P Prepoznaje svršnost kao osnovu teleološkoga objašnjenja.
+FIL-2016-II-K1-P7.2 FIL-09-002 FIL-02 P Objašnjava kauzalno tumačenje događanja prema vezi uzroka i učinka.
+FIL-2016-II-K1-P8.1 FIL-10-001 FIL-05 P Razlikuje unaprijed određenu sudbinu ili božansko predodređenje od kauzalne određenosti.
+FIL-2016-II-K1-P8.2 FIL-10-001 FIL-05 P Objašnjava determinizam kao vezu zbivanja s prethodnim stanjima i uzrocima.

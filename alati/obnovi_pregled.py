@@ -29,6 +29,7 @@ def main():
     run('kem_revizija')
     run('prijepisi')
     run('prosudbe')
+    run('log_protuprimjeri')
     run('povezivanje_podzadatci')
     run('fil_eseji')
     run('fil_sastavnice')

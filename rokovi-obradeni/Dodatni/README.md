@@ -6,14 +6,14 @@ Pregled je zaseban od [prvog povijesnog izvatka](../Izborni/README.md). Uključu
 
 | Predmet | Knjižice | Čestice | Strojni ishod | Samo poglavlje | Okvir eseja | Pisani trag slušanja | Bez prijedloga |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| LOG | 34 | 1.784 | 778 | 37 | 0 | 0 | 969 |
+| LOG | 34 | 1.768 | 778 | 37 | 0 | 0 | 953 |
 | FIL | 64 | 906 | 0 | 29 | 34 | 0 | 843 |
 | PIG | 34 | 1.940 | 322 | 58 | 0 | 0 | 1.560 |
 | VJE | 34 | 1.248 | 408 | 35 | 0 | 0 | 805 |
 | ETI | 64 | 914 | 27 | 9 | 34 | 0 | 844 |
 | LIU | 64 | 2.220 | 349 | 18 | 10 | 0 | 1.843 |
 | GLU | 60 | 1.518 | 38 | 23 | 0 | 900 | 557 |
-| **Ukupno** | 354 | 10.530 | 1.922 | 209 | 78 | 900 | 7.421 |
+| **Ukupno** | 354 | 10.514 | 1.922 | 209 | 78 | 900 | 7.405 |
 
 Obrađena su 234 roka s dostupnim knjižicama. Od 494 kataloške ili dodatne stavke za 191 postoje strojni kandidati, a za 303 ovaj izvadak još nema poveznicu. Dodatna skupina nije bila u ručnom pilotu.
 
@@ -45,3 +45,9 @@ U Filozofiji [328 podzadataka povezivanja](FIL-podzadatci.csv) pripada 82 skupin
 [Pregled eseja](../../analiza/FIL/Eseji.csv) odvaja razrađeno bodovanje drugog roka 2011. od 28 obrazaca bez potpunih opisivača i pet paketa bez priloga za esej (drugi rok 2012. i oba roka 2013. i 2014.). Oznaka Pisanje u pojedinačnim prosudbama potvrđuje pregled upute. Stupac Pisanje bez ljestvice u zbirnoj tablici uključuje i nepotpune obrasce.
 
 [Otvoreni zadatci](../../analiza/FIL/Otvoreni-zadatci.csv) imaju 284 numerirana polja u 102 zadatka i osam zajedničkih odgovora bez zasebno otisnutih podbrojeva. Za njih je provjerena struktura, a zasebnu sadržajnu prosudbu polja treba dovršiti. Za drugi rok 2015. P5 u prvoj knjižici (str. 6) traži prirodno stanje, dok ključ (str. 1) obrađuje umjetnost. Taj nesklad isključuje uporabu izvornog ključa za automatsko bodovanje tog zadatka do razrješenja.
+
+U Logici [16 skrivenih oznaka](../../analiza/LOG/Izuzeta-polja.csv) iz tekstnog sloja PDF-a nije vidljivo na prikazu četvrte stranice. U svakoj su od tih knjižica vidljive tri tvrdnje prvog zadatka. Oznaka 1.4 u donjem desnom dijelu obrasca izuzeta je iz ukupnog broja, veza i pregleda.
+
+U neovisnoj provjeri 20 knjižica Logike od 2010. do 2019. uspoređeno je 1.031 registriranih oznaka, uključujući 956 podbrojeva. Zadatak 19 ima dva nenumerirana stupca i zajedničku bodovnu skalu. To su dvije sastavnice za provjeru unutar jednog zadatka. U drugom roku 2010. jedina su dva zasebno numerirana dijela 20. zadatka u tom razdoblju. Primjer u uputama iz 2019. nije dodatni zadatak.
+
+[Provjera ponovnog dohvata](../../alati/provjeri_rokove.py) uspoređuje javno dostupne pakete s arhivskim otiscima. Broji se svaki ID paketa jednom. Podudaranje otiska potvrđuje da se sadržaj nije promijenio, ali ne jamči da su prilozi potpuni. Šest nedostupnih poveznica za Logiku odnosi se na pragove iz razdoblja 2010.–2015. U [popisu](../../analiza/LOG/Ponovni-dohvat.csv) su ponovno provjerene i HTTPS adrese.

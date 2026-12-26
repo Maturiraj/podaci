@@ -1,0 +1,52 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2020-II-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava nijek konjunkcije dviju općih tvrdnji o natjecateljima.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Prepoznaje kondicional koji može biti istovrijedan nijeku zadane konjunkcije.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Uspoređuje drukčiji kondicional s nijekanjem općega suda o pripremljenosti i očekivanjima.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P2.1;5;5;LOG-09-004;LOG-06;Provjerava broj i redoslijed argumenata u izrazu o dvama slikarima i slici.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P2.2;5;5;LOG-09-004;LOG-06;Provjerava redoslijed tročlanog predikata usporedbe i doseg negacije.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P2.3;5;5;LOG-09-004;LOG-06;Razlikuje koncesivnu vezu i dvije koordinirane negacije od ponuđenog kondicionala.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P3.1;6;6;LOG-09-004;LOG-06;Provjerava odnosi li se egzistencijalni kvantifikator na svojstvo slike i čin promatranja.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P3.2;6;6;LOG-09-004;LOG-06;Provjerava smjer univerzalnog kondicionala u prijevodu općeg niječnog suda.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P3.3;6;6;LOG-09-004;LOG-06;Djelomično. Provjerava rabi li univerzalni prijevod istu sliku i kao predmet usporedbe. Izraz više od ičega u uobičajenom čitanju izuzima isti predmet.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P4.1;7;7;LOG-12-004;LOG-18;Procjenjuje što iz odlomka slijedi kad se doda konkretna premisa o Petrarci.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P4.2;7;7;LOG-12-003;LOG-18;Provjerava dosljednost protuprimjera uz autorov opis budućnosti.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P4.3;7;7;LOG-12-003;LOG-18;Razlikuje protuslovne kondicionale od kondicionala koji mogu oba vrijediti.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P5.1;8;8;LOG-11-005;LOG-17;Provjerava može li se univerzalni zaključak o slugama izvesti iz relacijske dvopogodbe.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P5.2;8;8;LOG-11-005;LOG-17;Razlikuje nespojivost dvaju odnosa od iscrpnosti tih mogućnosti.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P5.3;8;8;LOG-11-005;LOG-17;Provjerava prijelaz od nužnoga uvjeta radnje do odnosa gospodara.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P5.4;8;8;LOG-11-005;LOG-17;Iz isključive disjunkcije provjerava dvije uvjetne formulacije.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P6.1;9;9;LOG-12-004;LOG-18;Provjerava slijedi li postojanje neuspješne tvrtke iz kvantificiranih tvrdnji o radnicima.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P6.2;9;9;LOG-12-004;LOG-18;Razlikuje dostatan zakonski uvjet od zaključka da je taj uvjet ostvaren.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P6.3;9;9;LOG-12-004;LOG-18;Provjerava omogućuje li polazište egzistencijalni zaključak o uspješnim tvrtkama.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P7.1;10;10;LOG-12-004;LOG-18;Razlikuje prigovor na natjecateljska pravila od prigovora na uvjete sudjelovanja.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P7.2;10;10;LOG-12-004;LOG-18;Provjerava izriče li savjet Egipćana sud o sastavu natjecatelja.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P7.3;10;10;LOG-12-004;LOG-18;Iz opisa sudačke pristranosti procjenjuje složenu tvrdnju o nepravednosti.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P7.4;10;10;LOG-12-004;LOG-18;Razlikuje izneseno opravdanje od pripisane tvrdnje o jednakim mogućnostima svih.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P8.1;11;11;LOG-10-007|LOG-10-012;LOG-07|LOG-10;Prepoznaje pretpostavku koja u tekstu povezuje okolinu i opaženi omjer dviju skupina.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P8.2;11;11;LOG-10-007|LOG-10-012;LOG-07|LOG-10;Razlikuje vremenski promjenjiv omjer kao činjenicu za objašnjenje od teorije koja ga objašnjava.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P9.1;12;12;LOG-10-011;LOG-08;Procjenjuje odnos opsega dvaju pojmova označenih u polaznom tekstu.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P9.2;12;12;LOG-10-011;LOG-08;Razlikuje drugi usmjereni odnos pojmova prema opisu u tekstu.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P10;13;13;LOG-09-006|LOG-09-007;LOG-08;Iz teksta identificira i crta odnose koordinacije između taksonomskih pojmova.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P11.1;14;14;LOG-11-002;LOG-15;Uspoređuje dva iskaza istoga općeg uvjeta izrečena različitim redoslijedom.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P11.2;14;14;LOG-11-002;LOG-15;Razlikuje frazu samo oni od obrata izvornog općeg uvjeta.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P11.3;14;14;LOG-11-002;LOG-15;Provjerava odnos kondicionala i kontrapozitivne formulacije.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;1;Potvrđeno
+LOG-2020-II-P12.1;15;15;LOG-10-004;LOG-13;Klasificira disjunkciju triju tumačenju osjetljivih konjunkcija.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P12.2;15;15;LOG-10-004;LOG-13;Provjerava zadovoljivost i valjanost kondicionala s disjunkcijama.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P12.3;15;15;LOG-10-004;LOG-13;Provjerava svojstva ugniježđenih pogodbi pod različitim tumačenjima.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P12.4;15;15;LOG-10-004;LOG-13;Klasificira disjunkciju prema tome može li biti neistinita.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P13.1;16;16;LOG-11-003;LOG-15;Dopunjuje osmi redak dedukcije prema raspoloživim pretpostavkama.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P13.2;16;16;LOG-11-003;LOG-15;Dopunjuje deveti redak dedukcije odgovarajućim iskazom.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P13.3;16;16;LOG-11-003;LOG-15;Dopunjuje deseti redak prema učinku pravila na prethodne retke.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P14.1;17;17;LOG-11-002;LOG-15;Provjerava dopušta li univerzalna kvantifikacija raspodjelu preko disjunkcije.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P14.2;17;17;LOG-11-002;LOG-15;Vrednuje tvrdnju o očuvanju protuslovlja pri zamjeni istovrijednih sudova.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P14.3;17;17;LOG-11-005;LOG-17;Razdvaja valjanost cijelog zaključka od istinitosti njegove prve premise.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P15.1;18;18;LOG-09-006|LOG-09-007;LOG-08;Ucrtava isključenje dvaju opsega prema prvom općem sudu.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P15.2;18;18;LOG-09-006|LOG-09-007;LOG-08;Ucrtava uključenje opsega koje traži drugi opći sud.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P15.3;18;18;LOG-09-006|LOG-09-007;LOG-08;Iz dijagrama izvodi odnos preostalih dvaju pojmova.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P16;19;19;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Negira složeni opći iskaz o umjetnosti i pojedinačnu tvrdnju o povijesti.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P17.1;20;20;LOG-10-010;LOG-09;Izdvaja pojam kojemu tekst dijeli opseg.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P17.2;20;20;LOG-10-010;LOG-09;Prepoznaje diobeni kriterij prema kojemu su opisane dvije podvrste.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P18.1;21;21;LOG-10-010;LOG-09;Izdvaja definirani izraz prve definicije.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P18.2;21;21;LOG-10-010;LOG-09;Razlikuje najbliži rodni pojam u drugoj definiciji od njezine razlikovne oznake.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Izračunava završne vrijednosti dviju pogodbi sa sastavljenim antecedensom i konsekvensom.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno
+LOG-2020-II-P20;22;23;LOG-09-003;LOG-05;Formalizira argument o neistovrijednosti dvaju kvantificiranih sudova prema ključu na sljedećoj stranici.;6d427bd68316e5f0a241fcc930dc15b524e4717e7eba3edadb6c0facf48bda6e;2;Potvrđeno

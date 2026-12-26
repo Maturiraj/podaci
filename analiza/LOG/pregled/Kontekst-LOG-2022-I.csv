@@ -1,0 +1,54 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2022-I-P1.1;4;4;LOG-09-004;LOG-06;Razlikuje uzajamnu konjunkciju radnji od disjunkcije dvaju smjerova relacije.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P1.2;4;4;LOG-09-004;LOG-06;Provjerava doseg kondicionala i smjer argumenta pri dvjema radnjama.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P1.3;4;4;LOG-09-004;LOG-06;Razlikuje nužni od dovoljnog uvjeta, uz nijekanje odgovarajućega relacijskog suda.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P2.1;5;5;LOG-09-004;LOG-06;Djelomično. Provjerava vezanje oba argumenta i oznaku različitosti. Ključ prihvaća formulu koja pod općim kvantifikatorom tvrdi da se svaki predmet razlikuje od izdvojenoga, čak i on sam.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Otvoreno
+LOG-2022-I-P2.2;5;5;LOG-09-004;LOG-06;Provjerava opće isključivanje jedne relacije kada vrijedi druga.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P2.3;5;5;LOG-09-004;LOG-06;Provjerava smjer relacije uz redoslijed univerzalnog i egzistencijalnog kvantifikatora.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P3.1;6;6;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikuje egzistencijalnu potvrdu od niječnog suda koji pobija opću tvrdnju.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P3.2;6;6;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Prepoznaje dosljedan nijek opće tvrdnje o postojanju osobe kojoj je netko odan.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P3.3;6;6;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava istovrijednost niječnog oblika s negacijom zadane kvantifikacije.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P4.1;7;7;LOG-12-004;LOG-18;Provjerava slijedi li egzistencijalni sud o članovima iz opisa skupštine.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P4.2;7;7;LOG-12-004;LOG-18;Razlikuje zahtjev opisan u tekstu od promijenjenoga uvjeta o dokazu zaposlenja.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P4.3;7;7;LOG-12-004;LOG-18;Provjerava zadržava li formulacija samo ako smjer uvjeta iz odlomka.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P5.1;8;8;LOG-11-005;LOG-17;Provjerava ostaje li zaključak valjan kada se u antecedens doda zahtjev.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P5.2;8;8;LOG-11-005;LOG-17;Povezuje disjunktivni uvjet s posljedicama iz svih relevantnih slučajeva.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P5.3;8;8;LOG-11-005;LOG-17;Provjerava može li se valjanost prikaza izvesti preko dostatnih uvjeta.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P5.4;8;8;LOG-11-005;LOG-17;Provjerava može li uzajamna odanost slijediti iz dvaju uvjeta koji se međusobno pretpostavljaju.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P6.1;9;9;LOG-12-003;LOG-18;Provjerava je li postojanje prelja izvan radionice spojivo s opisom.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P6.2;9;9;LOG-12-003;LOG-18;Provjerava može li tvrdnja o potpunom izostanku majstora stajati uz navedenu organizaciju rada.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P6.3;9;9;LOG-12-003;LOG-18;Propituje isključuje li tekst svako postojanje tkača izvan radionice.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P7.1;10;10;LOG-12-004;LOG-18;Iz gospodarskog opisa provjerava slijedi li pojedina vrsta proizvodnje.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P7.2;10;10;LOG-12-004;LOG-18;Razlikuje neizrečenu djelatnost od njezina nijekanja.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P7.3;10;10;LOG-12-004;LOG-18;Provjerava može li se iz podatka o nekim carevima izvesti opća tvrdnja o svima ostalima.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P7.4;10;10;LOG-12-004;LOG-18;Iz teksta provjerava zaključak o vanjskoj opasnosti.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P8.1;11;11;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Provjerava može li opisani pojedinac istodobno ispuniti uvjete i opovrgnuti opći sud.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P8.2;11;11;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Razlikuje opće ograničenje od situacije koja jamči postojanje protuprimjera.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P8.3;11;11;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Provjerava daje li opisani uvjet stvarni slučaj koji zadani sud isključuje.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P8.4;11;11;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Razlikuje disjunktivnu informaciju o Marku od određene kombinacije potrebne za protuprimjer.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P9.1;12;13;LOG-10-011;LOG-08;Razlikuje silogizam kao uži ili širi opseg u odnosu prema deduktivnom obliku.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P9.2;12;13;LOG-10-011;LOG-08;Procjenjuje opseg pojma gravitacije u odnosu prema opisu njegove deduktivne uloge.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P9.3;12;13;LOG-10-011;LOG-08;Razlikuje pojam zaključka od pojma pojedinoga suda u strukturi zaključivanja.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P9.4;12;13;LOG-10-011;LOG-08;Procjenjuje mogu li se zakonitost i opisani događaji prikazati u istom pojmovnom odnosu.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P10;14;14;LOG-12-005|LOG-12-006;LOG-19;Iz ulomka o harmoniji rekonstruira slijed premisa, međukonkluzije i konačnoga zaključka.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;1;Potvrđeno
+LOG-2022-I-P11.1;15;15;LOG-10-003|LOG-10-006;LOG-12;Provjerava je li vrijednost prvoga iskaza nužna uz sve zadane formule.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P11.2;15;15;LOG-10-003|LOG-10-006;LOG-12;Određuje vrijednost drugoga iskaza dosljednim zajedničkim tumačenjem.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P11.3;15;15;LOG-10-003|LOG-10-006;LOG-12;Određuje vrijednost trećega iskaza prema ograničenjima iz danih formula.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P11.4;15;15;LOG-10-003|LOG-10-006;LOG-12;Provjerava je li određena vrijednost četvrtoga iskaza nužna u svakom dopuštenom tumačenju.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P12.1;16;16;LOG-11-003;LOG-15;Prepoznaje oznaku otvaranja poddokaza u četvrtome retku.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P12.2;16;16;LOG-11-003;LOG-15;Određuje opravdanje zaključivanja u petome retku.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P12.3;16;16;LOG-11-003;LOG-15;Određuje na koje se retke i pravilo poziva završni korak.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P13.1;17;17;LOG-09-006|LOG-09-007;LOG-08;Ucrtava neprazni presjek područja B i C.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P13.2;17;17;LOG-09-006|LOG-09-007;LOG-08;Ucrtava uključenje cjelokupnoga područja B u područje A.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P13.3;17;17;LOG-09-006|LOG-09-007;LOG-08;Iz dijagrama izvodi odnos područja A i C.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P14;18;18;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Preoblikuje nijek općega suda o uzvraćanju nasilniku bez početne negacije.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P15;18;18;LOG-10-002|LOG-10-003;LOG-12;Ispunjava završne stupce istinosne tablice za zadana tumačenja dvaju složenih iskaza.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;2;Potvrđeno
+LOG-2022-I-P16;19;19;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Traži protumodel u kojem premise o dvjema skupinama vojnika vrijede, a tvrdnja o njihovu presjeku ne vrijedi.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;3;Potvrđeno
+LOG-2022-I-P17.1;20;20;LOG-10-010;LOG-09;Izdvaja izraz koji tekst definira.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;3;Potvrđeno
+LOG-2022-I-P17.2;20;20;LOG-10-010;LOG-09;Izdvaja cjelovit definiens, razlikujući ga od samih primjera pojave.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;3;Potvrđeno
+LOG-2022-I-P18;21;21;LOG-09-003;LOG-05;Formalizira cjelovit zaključak o Prometeju, uključujući vezu premisa i konkluzije.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;3;Potvrđeno
+LOG-2022-I-P19.1;22;22;LOG-09-004;LOG-06;Formalizira sud s ugniježđenim univerzalnim i egzistencijalnim dosegom.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;3;Potvrđeno
+LOG-2022-I-P19.2;22;22;LOG-09-004;LOG-06;Prevodi simboličku rečenicu čuvajući smjer obiju relacija.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;3;Potvrđeno
+LOG-2022-I-P19.3;22;22;LOG-09-004;LOG-06;Formalizira zabranu presjeka dviju relacija između istih osoba.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;3;Potvrđeno
+LOG-2022-I-P19.4;22;22;LOG-09-004;LOG-06;Prevodi niječni sud koji ponavlja istu varijablu na objema mjestima.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;3;Potvrđeno
+LOG-2022-I-P20;23;23;LOG-11-003;LOG-15;Izvodi traženu konjunkciju iz premisa prirodnom dedukcijom i navodi opravdanja redaka.;013b0a74545a278ae7798d34598d37fa0d4f055a88bffd3b68b604f23f0a758f;3;Potvrđeno

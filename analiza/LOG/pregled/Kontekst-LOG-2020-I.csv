@@ -1,0 +1,55 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2020-I-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Osigurava da negacija općeg niječnog suda tvrdi postojanje protuprimjera s istom relacijom.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikuje nijek niječnog suda od drugog načina relativiziranja općosti.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava može li zamjena relacije prema gospodaru samoodnosom iskazati istu negaciju.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P2.1;5;5;LOG-09-004;LOG-06;Razlikuje koncesivno povezivanje dviju tvrdnji od kondicionala.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P2.2;5;5;LOG-09-004;LOG-06;Određuje smjer nužnog uvjeta i redoslijed relacijskih argumenata.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P2.3;5;5;LOG-09-004;LOG-06;Uvjet sastavljen od dvije radnje provjerava prema položaju imenovanih likova.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P3.1;6;6;LOG-09-004;LOG-06;Djelomično. Provjerava vezanje obaju sudionika egzistencijalnim kvantifikatorima. Tiskana formula ostavlja jednu varijablu slobodnom, premda je ključ prihvaća.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Otvoreno
+LOG-2020-I-P3.2;6;6;LOG-09-004;LOG-06;Djelomično. Provjerava doseg negacije i izraz samo onoga. Prihvaćena formula iz neposluživanja izvodi prigovaranje, što zadani sud ne tvrdi.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Otvoreno
+LOG-2020-I-P3.3;6;6;LOG-09-004;LOG-06;Razlikuje oba smjera odnosa gospodara i sluge te povezuje dvije univerzalne tvrdnje.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P4.1;7;7;LOG-12-008;LOG-18;Djelomično. Prepoznaje opću premisu koja može poduprijeti zaključak o pojavama u zdravih osoba. Iz teksta ne slijedi da se autor oslanja upravo na tu neograničenu tvrdnju.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P4.2;7;7;LOG-12-003;LOG-18;Provjerava može li opis privremenog zaboravljanja supostojati s dodatnom medicinskom tvrdnjom.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P4.3;7;7;LOG-12-003;LOG-18;Provjerava bi li nužni organski uvjet isključio slučaj iz ulomka.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P5.1;8;8;LOG-11-005;LOG-17;Provjerava slijedi li i egzistencijalni i niječni dio zaključka iz relacijske dvopogodbe.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P5.2;8;8;LOG-11-005;LOG-17;Provjerava jamče li dvije dvopogodbe barem jedan odnos sluge.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P5.3;8;8;LOG-11-005;LOG-17;Razlikuje predikate gospodara i sluge u izvodljivosti konkluzije.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P5.4;8;8;LOG-11-005;LOG-17;Provjerava omogućuje li pripadnost jednoj skupini nijek svojstva izvan nje.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P6.1;9;9;LOG-12-004;LOG-18;Provjerava može li zajedničko pravo na naknadu dokazati preklapanje dviju skupina.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P6.2;9;9;LOG-12-004;LOG-18;Razlikuje uvjet dodjele naknade od uvjeta bez kojeg je naknada isključena.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P6.3;9;9;LOG-12-004;LOG-18;Provjerava izvod dijela tvrdnje o naknadi koji odgovara dovoljnom uvjetu iz polazišta.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P7.1;10;10;LOG-12-004;LOG-18;Provjerava slijedi li tvrdnja o nepogrešivosti čovjeka iz autorova stajališta.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P7.2;10;10;LOG-12-004;LOG-18;Razlikuje potpuni doseg vjerovanja od ograničene nepogrešivosti nekih iskustava.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P7.3;10;10;LOG-12-004;LOG-18;Povezuje simbolički iskazan slučaj s prikazom mogućih nepogrešivih vjerovanja.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P7.4;10;10;LOG-12-004;LOG-18;Razlikuje neispunjenje obećanja od pogrešivosti pri oblikovanju vjerovanja.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P8.1;11;11;LOG-10-010;LOG-09;Razlikuje spomenut pojam od pojma koji je u odlomku definiran.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P8.2;11;11;LOG-10-007|LOG-10-012;LOG-07|LOG-10;U odlomku prepoznaje pojavu koja se objašnjava, razlikujući je od objašnjenja.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P9.1;12;12;LOG-10-011;LOG-08;Uspoređuje dva opsega od kojih jedan sadrži dodatni uvjet.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P9.2;12;12;LOG-10-011;LOG-08;Uspoređuje pojmove koji se razlikuju oprečnim odnosom prema istoj aktivnosti.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P10.1;13;13;LOG-09-006|LOG-09-007;LOG-08;Iz Vennova dijagrama iščitava odnos područja A i B.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P10.2;13;13;LOG-09-006|LOG-09-007;LOG-08;Iz Vennova dijagrama iščitava odnos područja B i C.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P10.3;13;13;LOG-09-006|LOG-09-007;LOG-08;Iz označene nepraznosti prepoznaje odnos područja C i A.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P10.4;13;13;LOG-09-006|LOG-09-007;LOG-08;Iz Vennova dijagrama tumači odnos komplementarnih područja.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P11.1;14;14;LOG-11-002;LOG-15;Djelomično. Provjerava odnos opće zabrane i posebne mogućnosti. Ključ prihvaća i izostanak ponuđene veze i podrednost, ovisno o egzistencijalnoj pretpostavci.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P11.2;14;14;LOG-11-002;LOG-15;Uspoređuje opću zabranu i postojanje pojedinca koji bi je prekršio.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P11.3;14;14;LOG-11-002;LOG-15;Djelomično. Uspoređuje posebnu mogućnost s općim sudom o zapreci. Ključ prihvaća dva čitanja egzistencijalnog dosega.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;1;Potvrđeno
+LOG-2020-I-P12.1;15;15;LOG-10-004;LOG-13;Klasificira konjunkciju dvaju kondicionala prema ispunjivosti.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P12.2;15;15;LOG-10-004;LOG-13;Klasificira ugniježđene pogodbe prema valjanosti i ispunjivosti.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P12.3;15;15;LOG-10-004;LOG-13;Provjerava može li složena pogodba imati istinito tumačenje.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P12.4;15;15;LOG-10-004;LOG-13;Razlikuje zadovoljivost dvopogodbe od njezine istinitosti u svim tumačenjima.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P13.1;16;16;LOG-11-003;LOG-15;Prepoznaje ulogu pretpostavke u otvorenom poddokazu.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P13.2;16;16;LOG-11-003;LOG-15;Obrazlaže zatvaranje poddokaza s protuslovljem.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P13.3;16;16;LOG-11-003;LOG-15;Određuje pravilo uklanjanja dvostruke negacije.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P14.1;17;17;LOG-11-002;LOG-15;Provjerava jesu li zadani univerzalni kondicional i egzistencijalni slučaj protuslovni.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P14.2;17;17;LOG-11-002;LOG-15;Provjerava odnos protuslovlja prema istovrijednosti drugih oblika.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P14.3;17;17;LOG-11-002;LOG-15;Provjerava istinitost iznesene tvrdnje o istovrijednosti.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P15.1;18;18;LOG-09-006|LOG-09-007;LOG-08;Ucrtava ograničenje opsega koje zadaje prvi opći sud.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P15.2;18;18;LOG-09-006|LOG-09-007;LOG-08;Ucrtava ograničenje opsega koje zadaje drugi opći sud.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P15.3;18;18;LOG-09-006|LOG-09-007;LOG-08;Iz popunjenoga dijagrama izvodi odnos područja B i C.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P16;19;19;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Negira disjunkciju relacijskih tvrdnji uz promjenu dosega kvantifikacije.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P17.1;20;20;LOG-10-010;LOG-09;Određuje pojam koji se u odlomku dijeli.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P17.2;20;20;LOG-10-010;LOG-09;Iz teksta izdvaja dvije grane diobe socijalnih načela.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P18.1;21;21;LOG-10-010;LOG-09;Izdvaja izraz kojim se definira pojava.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P18.2;21;21;LOG-10-010;LOG-09;Djelomično. Razlikuje najbliži rodni pojam od posebnih obilježja u definiciji. Ključ prihvaća i izraz koji opisuje razlikovno svojstvo, a nije najbliži rod.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Otvoreno
+LOG-2020-I-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Izračunava završne vrijednosti dvaju složenih iskaza za šest zadanih tumačenja.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno
+LOG-2020-I-P20;22;23;LOG-09-003;LOG-05;Formalizira cjelovit argument o dosegu dvovrijednosne logike prema ključu na sljedećoj stranici.;188836454e9e6ccf83c6e518af966e66429586ea3adf67d149bf7f2f253c18c6;2;Potvrđeno

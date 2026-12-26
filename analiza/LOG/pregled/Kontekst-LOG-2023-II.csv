@@ -1,0 +1,54 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2023-II-P1.1;4;4;LOG-09-004;LOG-06;Provjerava redoslijed imenovanih argumenata u dvjema usporedbama.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P1.2;4;4;LOG-09-004;LOG-06;Razlikuje dva nijeka od nijekanja jedne konjunkcije.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P1.3;4;4;LOG-09-004;LOG-06;Provjerava koji je dio iskaza nužan uvjet te ostaje li smjer usporedbe ispravan.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P2.1;5;5;LOG-09-004;LOG-06;Provjerava doseg egzistencijalnog kvantifikatora i negacije svojstva.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P2.2;5;5;LOG-09-004;LOG-06;Provjerava uključuje li antecedens sva navedena svojstva sudaca.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P2.3;5;5;LOG-09-004;LOG-06;Razlikuje univerzalni uvjet od negacije njegova obrata.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P3.1;6;6;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava daje li uporabna rečenica egzistencijalni protuprimjer općem nijeku.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P3.2;6;6;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava ostaje li isti kralj cilj zamjeranja i korisnik djelovanja.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P3.3;6;6;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava utječe li drukčiji redoslijed iskaza na isto postojanje protuprimjera.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P4.1;7;7;LOG-12-004;LOG-18;Razlikuje nužni uvjet umjetnosti od pretpostavljene dostatnosti teme.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P4.2;7;7;LOG-12-004;LOG-18;Provjerava ispravnost smjera nužnog uvjeta na drugom primjeru.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P4.3;7;7;LOG-12-004;LOG-18;Procjenjuje kontrapozitivni zaključak o djelu koje ne ispunjava nužni uvjet.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P5.1;8;8;LOG-11-005;LOG-17;Provjerava može li se nijek pripadnosti užoj skupini prenijeti na širu.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P5.2;8;8;LOG-11-005;LOG-17;Ispituje pokriva li jedna niječna sastavnica složeni uvjet o Franji.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P5.3;8;8;LOG-11-005;LOG-17;Provjerava izvodi li se isti ishod iz obaju ogranaka disjunkcije.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P5.4;8;8;LOG-11-005;LOG-17;Prepoznaje odnos nijekanja protuprimjera i općega uvjeta unutar argumenta.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P6.1;9;9;LOG-12-003;LOG-18;Provjerava čini li pojedinačni primjer o Salomonu tekst nedosljednim.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P6.2;9;9;LOG-12-003;LOG-18;Uspoređuje dodanu tvrdnju sa stajalištem izvora o dosegu Solonovih zakona.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P6.3;9;9;LOG-12-003;LOG-18;Provjerava može li statičnost zakona biti spojiva s promjenjivim društvenim životom.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P7.1;10;10;LOG-12-004;LOG-18;Razlikuje promjenu opsega značenja od pretpostavljenog suženja.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P7.2;10;10;LOG-12-004;LOG-18;Provjerava smjer promjene značenja riječi prema primjeru iz teksta.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P7.3;10;10;LOG-12-004;LOG-18;Iz jezičnog primjera provjerava tvrdnju o mogućim suprotnim značenjima.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P7.4;10;10;LOG-12-004;LOG-18;Razlikuje uvođenje druge riječi od promjene značenja iste riječi.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P8.1;11;11;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Provjerava potvrđuje li pojedinačni slučaj opći sud umjesto da ga pobija.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P8.2;11;11;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Razlikuje postojanje dvaju primjera promjene od protuprimjera.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P8.3;11;11;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Provjerava isključuje li izrečeni slučaj svaku promjenu značenja neke riječi.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P8.4;11;11;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Razlikuje znak izvan domene riječi od predmeta koji bi mogao pobiti opći sud.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P9.1;12;13;LOG-10-011;LOG-08;Uspoređuje opseg nacionalnog jezika s određenom uporabom engleskoga.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P9.2;12;13;LOG-10-011;LOG-08;Uspoređuje povijesnu oznaku američkoga jezika s odnosnim pojmom iz teksta.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P9.3;12;13;LOG-10-011;LOG-08;Razlikuje pojmovne opsege dvaju jezika.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P9.4;12;13;LOG-10-011;LOG-08;Razlikuje skup jezičnih zajednica od jezične varijante i određuje mogući odnos.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P10;14;14;LOG-12-005|LOG-12-006;LOG-19;Rekonstruira više zaključaka o životinjama, njihovim svojstvima i međusobnim razlikama.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;1;Potvrđeno
+LOG-2023-II-P11.1;15;15;LOG-10-003|LOG-10-006;LOG-12;Provjerava istinosnu vrijednost prvoga iskaza u svim dopuštenim tumačenjima.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P11.2;15;15;LOG-10-003|LOG-10-006;LOG-12;Iz istodobnoga ispunjavanja formula određuje vrijednost drugoga iskaza.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P11.3;15;15;LOG-10-003|LOG-10-006;LOG-12;Provjerava je li vrijednost trećega iskaza nužno određena.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P11.4;15;15;LOG-10-003|LOG-10-006;LOG-12;Provjerava isključuju li zadane formule neistinitost četvrtoga iskaza.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P12.1;16;16;LOG-11-003;LOG-15;Dopunjuje četvrti redak poddokaza prema zadanom pravilu.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P12.2;16;16;LOG-11-003;LOG-15;Određuje iskaz izveden u šestome retku.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P12.3;16;16;LOG-11-003;LOG-15;Dopunjuje završni korak prema prethodnim pretpostavkama i pravilima.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P13.1;17;17;LOG-09-006|LOG-09-007;LOG-08;Ucrtava područje određeno općim sudom između C i B.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P13.2;17;17;LOG-09-006|LOG-09-007;LOG-08;Ucrtava međusobno isključenje područja A i B.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P13.3;17;17;LOG-09-006|LOG-09-007;LOG-08;Iz dovršenoga dijagrama izvodi odnos preostalih dvaju pojmova.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P14;18;18;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Negira univerzalnu tvrdnju s vremenskom sastavnicom uz ograničenje da odgovor ne počinje niječnim veznikom.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P15;18;18;LOG-10-002|LOG-10-003;LOG-12;Dovršava završne stupce tablice za dva zadana iskaza.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;2;Potvrđeno
+LOG-2023-II-P16;19;19;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Gradi protumodel u domeni dvaju pojedinaca prema zadanim svojstvima.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;3;Potvrđeno
+LOG-2023-II-P17.1;20;20;LOG-10-010;LOG-09;Određuje diobenu cjelinu u odlomku o opažanju jezičnih promjena.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;3;Potvrđeno
+LOG-2023-II-P17.2;20;20;LOG-10-010;LOG-09;Izdvaja članove diobe, razlikujući ih od primjera.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;3;Potvrđeno
+LOG-2023-II-P18;21;21;LOG-09-003;LOG-05;Iskazuje cijeli argument o cestama i dolasku na sastanak prema zadanom ključu.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;3;Potvrđeno
+LOG-2023-II-P19.1;22;22;LOG-09-004;LOG-06;Formalizira postojanje osobe prema kojoj nitko ne stoji u određenom odnosu.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;3;Potvrđeno
+LOG-2023-II-P19.2;22;22;LOG-09-004;LOG-06;Formalizira sud s dvama egzistencijalnim argumentima i razlikovanjem njihovih uloga.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;3;Potvrđeno
+LOG-2023-II-P19.3;22;22;LOG-09-004;LOG-06;Prevodi nijek egzistencijalnog relacijskog iskaza prema položaju imenovane osobe.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;3;Potvrđeno
+LOG-2023-II-P19.4;22;22;LOG-09-004;LOG-06;Prevodi simbolički sud uz očuvanje različitih uloga obaju sudionika.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;3;Potvrđeno
+LOG-2023-II-P20;23;23;LOG-11-003;LOG-15;Izvodi kondicional od zadane pretpostavke do traženog zaključka prirodnom dedukcijom.;3e471612f13f408310383ae8300024da9ef97993a325fa2f4ef49bbb751d6424;3;Potvrđeno

@@ -428,6 +428,16 @@ def extract_book(subject, objects, source, index):
             pages=pages,
         )
     markers = anchors_from_lines(lines)
+    if subject == "LOG":
+        # U starijim knjižicama četvrti red obrasca postoji u tekstnom sloju,
+        # ali je prekriven. Tri pitanja lijevo završavaju oznakom 1.3.
+        if any(a.page == 4 and a.number == 1 and a.sub == 3 and a.x < .25 for a in markers):
+            markers = [
+                a for a in markers
+                if not (a.page == 4 and a.number == 1 and a.sub == 4
+                        and a.x > .5 and lines[a.line].y > .75
+                        and lines[a.line].text == "1.4.")
+            ]
     chain = best_chain([a for a in markers if a.sub == 0], allow_noninitial=part == 2)
     if len(chain) < (5 if part == 2 else 13):
         raise ValueError("Premalo uzastopnih vidljivih oznaka za pouzdano izdvajanje")

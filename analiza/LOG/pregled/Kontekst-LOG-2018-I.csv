@@ -1,0 +1,52 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2018-I-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Opseg općeg nijekanja značenja pojedine riječi.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlika između protuprimjera i poricanja za sve riječi.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlika između neoznačavanja nečega i neoznačavanja ničega.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P2.1;5;5;LOG-09-004;LOG-06;Konjunkcija s nijekanjem i smjer pisanja pisama.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P2.2;5;5;LOG-09-004;LOG-06;Provjera disjunkcije u antecedentu uz posljedicu ljutnje.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P2.3;5;5;LOG-09-004;LOG-06;Odvojena provjera uzajamnosti svih triju relacija.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P3.1;6;6;LOG-09-004;LOG-06;Dispozicija nijekanja kod čitanja pisama osobe na koju se ljuti.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P3.2;6;6;LOG-09-004;LOG-06;Smjer izraza samo uz određenog čitatelja.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P3.3;6;6;LOG-09-004;LOG-06;Univerzalna veza ljubljenja i ljutnje prema istoj osobi.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P4.1;7;7;LOG-11-003|LOG-12-006;LOG-15|LOG-19;Izdvajanje dviju sastavnica numeriranog suda.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P4.2;7;7;LOG-11-003|LOG-12-006;LOG-15|LOG-19;Može li se zaključak o kupnji izvesti iz prvog suda.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P4.3;7;7;LOG-11-003|LOG-12-006;LOG-15|LOG-19;Spajanje dviju zasebnih tvrdnji radi završnog zaključka.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P5.1;8;8;LOG-11-005;LOG-17;Prijelaz od univerzalne zabrane pogreške na izuzimanje klase računala.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P5.2;8;8;LOG-11-005;LOG-17;Razlika između odvojenih i zajedničkog egzistencijalnog svjedoka.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P5.3;8;8;LOG-11-005;LOG-17;Lanac dvaju općih uvjeta o nastavnicima.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P5.4;8;8;LOG-11-005;LOG-17;Obrt relacije između sličnosti, simpatije i ljubljenja.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P6.1;9;9;LOG-12-004|LOG-11-005;LOG-18|LOG-17;Primjena općeg uvjeta iz ulomka na imenovane osobe.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P6.2;9;9;LOG-12-004|LOG-11-005;LOG-18|LOG-17;Uporaba kontrapozicije u lancu općih tvrdnji.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P6.3;9;9;LOG-12-004|LOG-11-005;LOG-18|LOG-17;Provjera može li se prijeći s opisa stanja na navedeno pravo.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P7.1;10;10;LOG-10-012;LOG-10;Razlikovanje opisanog rasta rijeke od hipoteze o njegovu uzroku.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P7.2;10;10;LOG-10-012;LOG-10;Razlikovanje usporednog opažanja od hipoteze.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P7.3;10;10;LOG-10-007|LOG-10-012;LOG-07|LOG-10;Uloga opažanja pri puhanju i izostanku vjetrova.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P7.4;10;10;LOG-10-007|LOG-10-012;LOG-07|LOG-10;Uloga usporedbe s drugim rijekama u opovrgavanju hipoteze.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P8.1;11;11;LOG-10-010;LOG-09;Sastav definicije autonomije s obzirom na Ausbau.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P8.2;11;11;LOG-10-010;LOG-09;Sastav definicije autonomije s obzirom na Abstand.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P9.1;12;12;LOG-10-011;LOG-08;Odnos proždrljivosti i podrugljivosti pod pretpostavkom iz ulomka.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P9.2;12;12;LOG-10-011;LOG-08;Odnos između progonitelja nimfi i lijenčine po istom postupku.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P10;13;13;LOG-09-007|LOG-10-011;LOG-08;Prijenos diobe čuvstava u dijagram i razlikovanje glavnih i užih skupina.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;1;Potvrđeno
+LOG-2018-I-P11.1;14;14;LOG-11-002;LOG-15;Provjera obaju smjerova univerzalnih sudova o palimpsestima.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P11.2;14;14;LOG-11-002;LOG-15;Prijelaz od univerzalne tvrdnje na egzistencijalnu uz zadani uvjet.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P11.3;14;14;LOG-11-002;LOG-15;Odnos univerzalnog i niječnog suda s istim rasponom pojmova.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P12.1;15;15;LOG-10-004;LOG-13;Klasifikacija disjunkcije konjunkcija koje pokrivaju različita tumačenja.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P12.2;15;15;LOG-10-004;LOG-13;Klasifikacija formule uz nespojive kombinacije podizraza.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P12.3;15;15;LOG-10-004;LOG-13;Klasifikacija formule s obzirom na različita tumačenja.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P12.4;15;15;LOG-10-004;LOG-13;Provjera posljednje formule prema kriteriju valjanosti i zadovoljivosti.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P13.1;16;16;LOG-11-003;LOG-15;Određivanje pravila za uvođenje disjunkcije.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P13.2;16;16;LOG-11-003;LOG-15;Određivanje pravila i redaka za eliminaciju implikacije.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P13.3;16;16;LOG-11-003;LOG-15;Određivanje pravila za zatvaranje poddokaza pogodbom.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P14.1;17;17;LOG-10-004;LOG-13;Istinitost općeg odnosa nezadovoljivosti i valjanosti.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P14.2;17;17;LOG-10-004;LOG-13;Istinitost konkluzije prema statusu tautološke disjunkcije.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P14.3;17;17;LOG-11-005;LOG-17;Mogućnost da su obje premise istinite uz neistinitu konkluziju.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P15.1;18;18;LOG-09-006;LOG-08;Prikaz uvjeta da je B sadržan u oba druga opsega.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P15.2;18;18;LOG-09-006;LOG-08;Označavanje postojanja jedinice C izvan A.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P15.3;18;18;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Izvođenje odnosa C i B iz položaja svjedoka.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;2;Potvrđeno
+LOG-2018-I-P16;19;19;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Nijekanje tvrdnje o umskoj spoznaji koja nije ni jedne navedene vrste.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;3;Potvrđeno
+LOG-2018-I-P17.1;20;20;LOG-10-010;LOG-09;Prva diobena cjelina u ulomku o najadama.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;3;Potvrđeno
+LOG-2018-I-P17.2;20;20;LOG-10-010;LOG-09;Kriterij zadnje razdiobe koja razlikuje najade prema obilježju iz teksta.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;3;Potvrđeno
+LOG-2018-I-P18.1;21;21;LOG-10-010;LOG-09;Izdvajanje zakonskog pojma definiranog u ulomku.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;3;Potvrđeno
+LOG-2018-I-P18.2;21;21;LOG-10-010;LOG-09;Izdvajanje najbližeg roda kao sastavnice pravne definicije.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;3;Potvrđeno
+LOG-2018-I-P19;21;21;LOG-10-002|LOG-10-003;LOG-12;Utvrđivanje vrijednosti pogodbe sa složenim antecedentom i druge složene formule na zadanim redcima.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;3;Potvrđeno
+LOG-2018-I-P20;22;23;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Združivanje premisa i konkluzije o razlozima državnog udruživanja i političkom sudjelovanju.;6699a48d15fd8cd4d6e62b4ae6dc297280de871fd71075147899a7f999cc2c8e;3;Potvrđeno

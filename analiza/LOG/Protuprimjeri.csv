@@ -1,0 +1,7 @@
+﻿ID,Ishod,Plan,Prva stranica,Zadnja stranica,Stranica ključa,NCVVO,Provjera uz navedene pretpostavke
+LOG-2024-II-P3.3,LOG-11-002,LOG-15,8,8,1,https://www.ncvvo.hr/wp-content/uploads/2024/08/LOG24drugi.zip,Za A → B oba poretka A ∧ ¬B i ¬B ∧ A daju isti nijek u sva četiri slučaja. Usporediti P3.2 i P3.3.
+LOG-2024-I-P6.2,LOG-12-002,LOG-18,11,11,1,https://www.ncvvo.hr/wp-content/uploads/2024/06/LOG24prvi.zip,Za A → B široki doseg ¬(¬B ∧ A) čuva istinitosne vrijednosti. Uski doseg B ∧ A ne čuva ih za A=0 i B=0. Razjasniti jezični doseg.
+LOG-2024-I-P6.1,LOG-12-004|LOG-11-003,LOG-18|LOG-15,11,11,1,https://www.ncvvo.hr/wp-content/uploads/2024/06/LOG24prvi.zip,"Ako (A ∧ B) → ¬C, tada uz C vrijedi ¬(A ∧ B). Za A=1, B=0, C=1 ne vrijedi ¬A ∧ ¬B."
+LOG-2024-I-P5.4,LOG-11-005,LOG-17,10,10,1,https://www.ncvvo.hr/wp-content/uploads/2024/06/LOG24prvi.zip,"Grane A ∧ B i C ∧ D. Uz A=B=D=E=1 i C=0 vrijedi isključivi izbor i E → D, ali ne vrijedi ¬B. Dodatna premisa E → C promijenila bi prosudbu."
+LOG-2022-I-P2.1,LOG-09-004,LOG-06,5,5,1,https://www.ncvvo.hr/wp-content/uploads/2022/06/LOG22ljeto.zip,"Za svaki odabrani x u domeni, postavljanje y=x pobija ∀y (y≠x ∧ R(x,y)). Provjeriti je li nejednakost trebala biti uvjet pogodbe."
+LOG-2023-I-P9.2,LOG-10-011,LOG-08,14,15,1,https://www.ncvvo.hr/wp-content/uploads/2023/06/LOG23ljeto.zip,"U domeni {1,2,3} skupovi {1} i {2} nemaju zajednički element. Treći element izvan oba pokazuje zašto treba provjeriti iscrpnost."

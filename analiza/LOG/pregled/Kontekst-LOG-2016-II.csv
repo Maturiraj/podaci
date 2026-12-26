@@ -1,0 +1,52 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2016-II-P1.1;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Nijekanje konjunkcije preko disjunkcije.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P1.2;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjera opsega uvjeta o pogrešci i oprostu.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P1.3;4;4;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Smjer pogodbe kao moguće negacije zadanog suda.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P2.1;5;5;LOG-09-004;LOG-06;Razlika naziva jedne opere i egzistencijalne tvrdnje.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P2.2;5;5;LOG-09-004;LOG-06;Odabir dvomjesnog predikata za skladanje.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P2.3;5;5;LOG-09-004;LOG-06;Vezivanje opisa baleta uz nijekanje skladateljstva.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P3.1;6;6;LOG-09-004;LOG-06;Redoslijed kvantifikatora za svaku operu i njezina skladatelja.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P3.2;6;6;LOG-09-004;LOG-06;Poredak argumenata predikata skladanja pod nijekanjem.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P3.3;6;6;LOG-09-004;LOG-06;Egzistencijalni uvjet za dodatno djelo različito od Orašara.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P4.1;7;7;LOG-12-008;LOG-18;Razlikovanje zaključka o razumu od tvrdnje o osjetilima.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P4.2;7;7;LOG-12-008;LOG-18;Provjera uloge tvrdnje o razumu u strukturi zaključka.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P4.3;7;7;LOG-12-008;LOG-18;Provjera prešućene poveznice između predmeta i njegovih vodiča.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P5.1;8;8;LOG-12-004|LOG-11-005;LOG-18|LOG-17;Izvod uznemirenosti iz navedenog vjerovanja.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P5.2;8;8;LOG-12-004|LOG-11-005;LOG-18|LOG-17;Provjera može li se pravilo o gubitku primijeniti na čast.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P5.3;8;8;LOG-12-004|LOG-11-005;LOG-18|LOG-17;Povezivanje izbjegavanja i vjerovanja uz uvjet određenosti.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P5.4;8;8;LOG-12-004|LOG-11-005;LOG-18|LOG-17;Provjera obrata veze između uznemirenosti i određenosti.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P6.1;9;9;LOG-12-004;LOG-18;Opseg zamjenica uz tvrdnju o mijenjanju duše.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P6.2;9;9;LOG-12-004;LOG-18;Uključuje li se nepromjenjiva duša u doseg općih izraza.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P6.3;9;9;LOG-12-004;LOG-18;Usklađivanje dvaju iskaza o tijelu i nepromjenjivosti duše.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P7.1;10;10;LOG-10-008|LOG-10-009;LOG-11|LOG-09;Razlikovanje analogije i generalizacije iz zapaženih slučajeva.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P7.2;10;10;LOG-10-008;LOG-11;Uloga suprotnog slučaja u provjeri Tobyjeva vjerovanja.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P7.3;10;10;LOG-12-004;LOG-18;Nužnost poznavanja uzroka u autorovu opisu znanja.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P7.4;10;10;LOG-12-004;LOG-18;Razdvajanje navedenih kriterija vjerovanja i znanja.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P8.1;11;11;LOG-10-012;LOG-10;Razlika hipoteze o pravilima procjene i vježbe njihove primjene.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P8.2;11;11;LOG-10-010;LOG-09;Prepoznavanje razdiobe u opisu slučajeva vjerovanja.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P9.1;13;13;LOG-10-011;LOG-08;Mogući odnosi A i B u skladu sa zadanim sudovima.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P9.2;13;13;LOG-10-011;LOG-08;Mogući odnosi A i C uz isti skup uvjeta.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;1;Potvrđeno
+LOG-2016-II-P10;14;15;LOG-09-007|LOG-10-011;LOG-08;Prikaz hijerarhije grana živoga svijeta, uključujući naknadno dodane skupine.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P11.1;16;16;LOG-11-002;LOG-15;Opći sud o dijeti prema drukčijoj egzistencijalnoj tvrdnji.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P11.2;16;16;LOG-11-002;LOG-15;Odnos općih sudova s obrnutim subjektom i predikatom.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P11.3;16;16;LOG-11-002;LOG-15;Odnos dvaju egzistencijalnih sudova o navici prehrane.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P12.1;17;17;LOG-10-003;LOG-12;Posljedice zadane vrijednosti A po ostale elemente.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P12.2;17;17;LOG-10-003;LOG-12;Posljedice zadane vrijednosti B po ostale elemente.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P12.3;17;17;LOG-10-003;LOG-12;Posljedice zadane vrijednosti C po ostale elemente.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P12.4;17;17;LOG-10-003;LOG-12;Posljedice zadane vrijednosti D po ostale elemente.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P13.1;18;18;LOG-11-003;LOG-15;Izbor pravila koje uvodi disjunkciju i njegova izvora.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P13.2;18;18;LOG-11-003;LOG-15;Izbor pravila koje primjenjuje pogodbu i redaka na koje se oslanja.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P13.3;18;18;LOG-11-003;LOG-15;Izbor pravila kojim se izdvaja sastavnica konjunkcije.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P14.1;19;19;LOG-11-005;LOG-17;Istinitost tvrdnje da svaki pouzdan zaključak jest valjan.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P14.2;19;19;LOG-11-005;LOG-17;Istinitost tvrdnje o premisama pouzdanog zaključka.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P14.3;19;19;LOG-11-005;LOG-17;Djelomično. Ključ primjenjuje formalno čitanje pojmova o zaključku, a semantičko čitanje valjanosti povezuje istinitost premisa s istinitošću konkluzije.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;2;Potvrđeno
+LOG-2016-II-P15.1;20;20;LOG-09-006;LOG-08;Prikaz uključivanja A u C prema prvom sudu.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;3;Potvrđeno
+LOG-2016-II-P15.2;20;20;LOG-09-006;LOG-08;Prikaz B i C bez presjeka prema drugom sudu.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;3;Potvrđeno
+LOG-2016-II-P15.3;20;20;LOG-09-006|LOG-11-003;LOG-08|LOG-15;Oblik suda o A i B kao posljedica praznih područja.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;3;Potvrđeno
+LOG-2016-II-P16;21;21;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Egzistencijalno nijekanje općeg suda o Čajkovskijevim djelima uz nijekanje disjunkcije.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;3;Potvrđeno
+LOG-2016-II-P17.1;22;22;LOG-10-010;LOG-09;Određivanje cjeline druge Aristotelove diobe o pretjeranostima.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;3;Potvrđeno
+LOG-2016-II-P17.2;22;22;LOG-10-010;LOG-09;Navođenje članova upravo druge, uže diobe.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;3;Potvrđeno
+LOG-2016-II-P18.1;23;23;LOG-10-010;LOG-09;Izdvajanje definicijskog izraza u odlomku o imenima i padežima.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;3;Potvrđeno
+LOG-2016-II-P18.2;23;23;LOG-10-010;LOG-09;Prepoznavanje pojma koji opis označuje.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;3;Potvrđeno
+LOG-2016-II-P19;23;23;LOG-10-002|LOG-10-003;LOG-12;Vrednovanje složene pogodbe i pogodbe s ugniježđenim dijelovima u zadanim redcima.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;3;Potvrđeno
+LOG-2016-II-P20;24;25;LOG-09-003|LOG-11-004;LOG-03|LOG-04|LOG-05|LOG-15;Združivanje premisa i konkluzije o ravnodnevnici, Sunčevoj svjetlosti i atmosferi u iskaz logike sudova.;021350802216b68a59afa57176e10a44dd2ca06accfc0d041bb635082320856f;4;Potvrđeno

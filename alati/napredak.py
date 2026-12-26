@@ -127,6 +127,12 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
         a=archive[k]
         packaged=a['Dohvaćeni s prilogom']+'/'+a['Evidentirani paketi']
         cells=[p['Predmet'], link(packaged,'analiza/'+k+'/Ulazi.csv'),link(p['Poglavlja'],'predmeti/'+k+'.md')]
+        retry='analiza/'+k+'/Ponovni-dohvat.csv'
+        if (root/retry).is_file():
+            observed=list(rows(retry))
+            assert len(observed)==len({r['Paket'] for r in observed})==int(a['Evidentirani paketi']),k
+            same=sum(r['Status']=='Isti otisak' for r in observed)
+            cells[1]+=' · '+link(f'{same} istih otisaka',retry)
         inventory=prefix+'Skripte/'+k+'.csv'
         availability=next(rows(inventory))['Dostupnost']
         if k in sources:
@@ -149,6 +155,10 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                          'LAT':'Provjeriti inačicu teksta i prijevod',
                          'GRK':'Provjeriti grčko pismo i prijevod'}
                 default='Povezati slušanje i ključeve' if '/Jezici/' in sources[k] else 'Usporediti povijesne razine i pisanje'
+                if k=='LOG':
+                    cells[3]+=' · '+link('16 izuzetih oznaka','analiza/LOG/Izuzeta-polja.csv')
+                    cells[4]+=' · '+link('6 provjera','analiza/LOG/Protuprimjeri.csv')
+                    cells.extend([link('5 nacrta vježbi','analiza/LOG/Provjera-zakljucaka.md'),link(availability,inventory),'—','—','Provjeriti formule i tablice. Izraditi lekcije prema planu.'])
                 if k in ('VJE','FIL'):
                     subs=f'rokovi-obradeni/Dodatni/{k}-podzadatci.csv'
                     parts=list(rows(subs))
@@ -157,13 +167,17 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                     cells[3]+=' · '+link(f'{covered}/{len(parts)} podzadataka povezivanja ({groups} skupine)',subs)
                 if k=='FIL':
                     cells[4]+=' · '+link(f'{len(no_scale)} eseja bez pune ljestvice','analiza/FIL/Eseji.csv')
-                    cells[3]+=' · '+link('284 polja i 8 zajedničkih odgovora','analiza/FIL/Otvoreni-zadatci.csv')
+                    ref='analiza/FIL/Otvoreni-zadatci.csv'
+                    responses=list(rows(ref))
+                    reviewed_count=sum(r['Status']!='Za pregled' for r in responses)
+                    cells[3]+=' · '+link(f'{reviewed_count}/{len(responses)} polja ili zajednička odgovora',ref)
                 if k=='NJEM-B':
                     default='Potražiti dijelove 1–4 za 2014-II'
                 elif k=='SPA-A':
                     default='Izostaviti englesku snimku iz 2025-II i provjeriti redoslijed'
                 action='Dodati predmet u registar' if availability.startswith('Nema') else 'Izraditi lekcije prema planu'
-                cells.extend([link(availability,inventory),'—','—','—',tasks.get(k.split('-')[0],default)+'. '+action+'.'])
+                if k!='LOG':
+                    cells.extend([link(availability,inventory),'—','—','—',tasks.get(k.split('-')[0],default)+'. '+action+'.'])
             else:
                 review='pilot/skripte' + ('' if k[:3] in ('MAT','ENG','SOC','KEM') else '-ostali')+'.md'
                 pending={'MAT':'Provjeriti potpitanja i bodovanje','ENG':'Provjeriti slušanje i ključeve'}.get(k[:3],f"Otvoreno {by_status['Otvoreno']}, djelomično {by_status['Djelomična veza']}, bez pregleda {automatic+without}")

@@ -1,0 +1,54 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+LOG-2023-I-P1.1;4;4;LOG-09-004;LOG-06;Provjerava ostaje li isti smjer relacije dragovoljnog odlaska prema danom ključu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P1.2;4;4;LOG-09-004;LOG-06;Djelomično. Provjerava konjunkciju dviju tvrdnji o Menelaju. Ključ prihvaća formulu u kojoj je zadani dvomjesni predikat rata upotrijebljen s jednim argumentom.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Otvoreno
+LOG-2023-I-P1.3;4;4;LOG-09-004;LOG-06;Provjerava doseg pogodbe i oblik relacijskog suda o ratu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P2.1;5;5;LOG-09-004;LOG-06;Razlikuje mjesto osobe koja otima od mjesta osobe prema kojoj je radnja usmjerena.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P2.2;5;5;LOG-09-004;LOG-06;Provjerava smjer obiju relacija unutar univerzalno vezane pogodbe.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P2.3;5;5;LOG-09-004;LOG-06;Provjerava veže li ista osoba dva relacijska izraza s različitim položajem argumenata.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P3.1;6;6;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikuje univerzalno nijekanje od negacije egzistencijalnog suda o protuprimjeru.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P3.2;6;6;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Provjerava odgovara li opća formulacija ispravnom dosegu negacije.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P3.3;6;6;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Razlikuje jedan afirmativni slučaj od tvrdnje koja u cijelosti pobija zadani sud.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P4.1;7;7;LOG-12-004;LOG-18;Provjerava slijedi li postojanje prava čija važnost ne prestaje u ratu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P4.2;7;7;LOG-12-004;LOG-18;Tumači uvjetno pravilo o opravdanom započinjanju rata.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P4.3;7;7;LOG-12-004;LOG-18;Provjerava podržava li izvor neograničen opći sud o svakom započetom ratu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P5.1;8;8;LOG-11-005;LOG-17;Provjerava omogućuje li zajednička pripadnost trećoj skupini zaključak o presjeku dviju skupina.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P5.2;8;8;LOG-11-005;LOG-17;Vrednuje zaključak izveden povezivanjem dviju općih premisa s oprečnim svojstvima.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P5.3;8;8;LOG-11-005;LOG-17;Provjerava zaključak o gnjevu kada jedan nužni opis radnje za Franju ne vrijedi.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P5.4;8;8;LOG-11-005;LOG-17;Razlikuje negaciju konjunkcije od uvjeta koji zadržava jednu njezinu sastavnicu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P6.1;9;9;LOG-12-003;LOG-18;Provjerava proturječi li dodatni slučaj granici zlouporabe opisanoj u tekstu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P6.2;9;9;LOG-12-003;LOG-18;Razlikuje nužnost suprotnog učinka od mogućnosti nesavjesnog postupanja.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P6.3;9;9;LOG-12-003;LOG-18;Provjerava jesu li dvije formulacije univerzalne mogućnosti zlouporabe međusobno spojive.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P7.1;10;11;LOG-12-004;LOG-18;Uspoređuje izneseno obilježje pčelinje tehnike s mogućnošću promjene ponašanja.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P7.2;10;11;LOG-12-004;LOG-18;Provjerava razliku između nepromjenjivoga ponašanja vrste i ljudske tehnike.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P7.3;10;11;LOG-12-004;LOG-18;Procjenjuje pripisuje li odlomak životinjskoj tehnici buduće stečeno znanje.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P7.4;10;11;LOG-12-004;LOG-18;Provjerava pripisuje li tekst ljudskoj tehnici isti organski status kao ponašanju vrste.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P8.1;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Razlikuje smjer laganja od smjera vjerovanja pri konstrukciji protuprimjera.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P8.2;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Provjerava daje li nepovjerenje prema osobi koja laže stvarno pobijanje općega suda.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P8.3;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Procjenjuje slučaj u kojem nema laganja, ali nema ni vjerovanja.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P8.4;12;12;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Prepoznaje presjek uzajamnoga laganja i vjerovanja kao slučaj koji provjerava opći sud.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P9.1;14;15;LOG-10-011;LOG-08;Povezuje konkretnu vrlinu sa širim pojmom vrline prema definicijskom tekstu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P9.2;14;15;LOG-10-011;LOG-08;Djelomično. Iz opisa vrline i mane može se utvrditi njihova razdvojenost. Ključ prihvaća i protuslovlje, iako izvor ne kaže da ti pojmovi iscrpljuju sve mogućnosti.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Otvoreno
+LOG-2023-I-P9.3;14;15;LOG-10-011;LOG-08;Procjenjuje odnos dviju vrsta vrline iz iste okvirne diobe.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P9.4;14;15;LOG-10-011;LOG-08;Procjenjuje odgovara li naziv posebne vrline opisu iz teksta.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;1;Potvrđeno
+LOG-2023-I-P10;16;16;LOG-12-005|LOG-12-006;LOG-19;Rekonstruira lanac zaključivanja o odnosu opažanja i teorije.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P11.1;17;17;LOG-10-003|LOG-10-006;LOG-12;Provjerava vrijednost prvoga iskaza u tumačenjima koja ispunjavaju polazišta.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P11.2;17;17;LOG-10-003|LOG-10-006;LOG-12;Određuje koju vrijednost drugog iskaza nameću zadani uvjeti.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P11.3;17;17;LOG-10-003|LOG-10-006;LOG-12;Provjerava može li treći iskaz imati obje vrijednosti bez kršenja zadanih uvjeta.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P11.4;17;17;LOG-10-003|LOG-10-006;LOG-12;Provjerava je li vrijednost četvrtoga iskaza jednoznačno određena.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P12.1;18;18;LOG-11-003;LOG-15;Razabire ulogu početnoga iskaza u poddokazu.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P12.2;18;18;LOG-11-003;LOG-15;Povezuje dobiveni iskaz s obrascem eliminacije kondicionala.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P12.3;18;18;LOG-11-003;LOG-15;Određuje koji se poddokaz zatvara kad se uvodi kondicional.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P13.1;19;19;LOG-09-006|LOG-09-007;LOG-08;Ucrtava nepraznu zajedničku regiju područja B i A.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P13.2;19;19;LOG-09-006|LOG-09-007;LOG-08;Ucrtava razdvojenost područja C i B.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P13.3;19;19;LOG-09-006|LOG-09-007;LOG-08;Iz popunjenoga dijagrama izvodi odnos područja A i C.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P14;20;20;LOG-09-004|LOG-11-002;LOG-06|LOG-15;Negira egzistencijalni sud s više svojih uvjeta bez početne negacije.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P15;20;20;LOG-10-002|LOG-10-003;LOG-12;Primjenjuje veznike na zadana tumačenja i upisuje samo završne vrijednosti.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;2;Potvrđeno
+LOG-2023-I-P16;21;21;LOG-11-008|LOG-10-005;LOG-17|LOG-06;Gradi protuprimjer zaključku o vrijednosti prijateljstva prema ponuđenim slovima.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;3;Potvrđeno
+LOG-2023-I-P17.1;22;22;LOG-10-010;LOG-09;Razlikuje rodni dio definicije od njezina posebnog sadržaja.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;3;Potvrđeno
+LOG-2023-I-P17.2;22;22;LOG-10-010;LOG-09;Izdvaja pojam kojemu tekst daje definiciju.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;3;Potvrđeno
+LOG-2023-I-P18;23;23;LOG-09-003;LOG-05;Pretvara niz premisa o Perunu i Velesu u jednu pogodbu s konkluzijom.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;3;Potvrđeno
+LOG-2023-I-P19.1;24;24;LOG-09-004;LOG-06;Prevodi nijek postojanja osobe u određenom odnosu s danom konstantom.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;3;Potvrđeno
+LOG-2023-I-P19.2;24;24;LOG-09-004;LOG-06;Formalizira univerzalni sud uz pravilan smjer relacije razumijevanja.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;3;Potvrđeno
+LOG-2023-I-P19.3;24;24;LOG-09-004;LOG-06;Prevodi univerzalni relacijski izraz prema ulozi konstante i varijable.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;3;Potvrđeno
+LOG-2023-I-P19.4;24;24;LOG-09-004;LOG-06;Pretvara formulu u rečenicu u kojoj je cilj prve relacije nositelj druge.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;3;Potvrđeno
+LOG-2023-I-P20;25;25;LOG-11-003;LOG-15;Izvodi traženi zaključak prirodnom dedukcijom i obrazlaže svaki korak odgovarajućim pravilom.;76418e9a22f08225446091e59a7d13879399766dbfbaa42cc9c3718b7f5b6d13;3;Potvrđeno
