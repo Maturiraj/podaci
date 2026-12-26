@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2021-II-K2-P41.1;4;4;BIO-42-003;BIO-15;Povezuje masu kolibrića s intenzitetom bazalnoga metabolizma.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P41.2;4;4;BIO-42-003;BIO-15;Uspoređuje gubitak topline u triju vrsta kolibrića.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P42.1;5;5;BIO-29-005;BIO-20;Objašnjava pojavu fenotipa preko potreba za funkcionalnim alelima dvaju gena.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P42.2;5;5;BIO-29-005;BIO-20;Prikazuje križanje s komplementarnim učinkom alela na sluh.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P43.1;6;6;BIO-19-003;BIO-18;Prepoznaje unutarstanični mehanizam koji smanjuje rizik razvoja tumora.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P43.2;6;6;BIO-19-003;BIO-18;Povezuje osjetljivost tkiva na zračenje s intenzitetom diobe.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P44.1;6;7;BIO-43-006;BIO-24;Iz sheme prepoznaje trofičku razinu s najvećom dostupnom energijom.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P44.2;6;7;BIO-42-003;BIO-15;Povezuje prikazane organizme s održavanjem tjelesne temperature.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P45.1;7;7;BIO-27-001;BIO-17;Djelomično. Određuje komplementarni slijed uz oznake krajeva DNA.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P45.2;7;7;BIO-11-002;BIO-02;Razlikuje ulogu okosnice DNA od uloge slijeda baza.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P45.3;7;7;BIO-11-002;BIO-02;Povezuje sastav baza DNA sa stabilnošću molekule u prirodnom okolišu.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P46.1;8;8;BIO-29-005;BIO-20;Iz rodoslovlja određuje dominantni ili recesivni obrazac.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P46.2;8;8;BIO-29-005;BIO-20;Iz rodoslovlja izvodi moguće genotipove označene osobe.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P46.3;8;8;BIO-29-006;BIO-20;Povezuje mali broj nasljednih poremećaja vezanih uz Y s obilježjem kromosoma.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P47.1;9;9;BIO-32-005;BIO-22;Povezuje srodnost dviju podvrsta s mogućnošću hibridizacije.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P47.2;9;9;BIO-24-002;BIO-19;Povezuje spolni dimorfizam sa svojstvima razmnožavanja.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P47.3;9;9;BIO-32-004;BIO-22;Povezuje izolaciju i malu gensku raznolikost s ograničenim prilagodbama.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P48.1;10;10;BIO-39-005;BIO-08;Tumači prirodni odgovor fotosintetskih pigmenata na promijenjeno osvjetljenje.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P48.2;10;10;BIO-39-005;BIO-08;Povezuje fotosintetski pigment s iskorištavanjem dostupne svjetlosti.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P48.3;10;10;BIO-34-002;BIO-23;Povezuje špiljsku rasvjetu s prisutnošću fotosintetskih organizama.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;2;Potvrđeno
+BIO-2021-II-K2-P49.1;11;11;BIO-18-001;BIO-13;Povezuje prikazanu promjenu koštanoga tkiva s bolešću.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P49.2;11;11;BIO-17-011;BIO-15;Povezuje koštane zalihe s održavanjem izvanstaničnog kalcija.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P49.3;11;11;BIO-16-005;BIO-10;Povezuje slabiju apsorpciju vitamina D s posljedicama za kosti.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P50.1;12;12;BIO-48-003;BIO-27;Iz pokusa utvrđuje tlo s najmanjom vodopropusnošću.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P50.2;12;12;BIO-12-005;BIO-09;Povezuje građu sukulentnih biljaka s obilježjima pjeskovita tla.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P50.3;12;12;BIO-48-003;BIO-27;Iz rezultata pokusa predlaže promjenu propusnosti tla.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P51.1;13;13;BIO-12-005;BIO-16;Povezuje građu planktonskog organizma s brzinom tonjenja.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P51.2;13;13;BIO-12-005;BIO-16;Povezuje stanične nastavke s hidrodinamičkim otporom.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P51.3;13;13;BIO-12-005;BIO-16;Povezuje prozirnost fitoplanktona s odnosima u vodenom staništu.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P52.1;14;14;BIO-50-002;BIO-28;Tumači označeni dio prikazane biotehnološke primjene bez izvođenja postupka.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P52.2;14;14;BIO-50-002;BIO-28;Prepoznaje ciljanu nasljednu uputu iz sheme proizvodnje ljudskog terapijskog proteina.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P52.3;14;14;BIO-50-002;BIO-28;Djelomično. Tumači ulogu oznake za razlikovanje stanica u prikazanom postupku.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P53.1;15;15;BIO-24-001;BIO-19;Uspoređuje nastanak spora plijesni i gljive lističarke.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P53.2;15;15;BIO-18-001;BIO-13;Povezuje toplinsku obradu mlijeka sa sigurnošću hrane.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P53.3;15;15;BIO-24-005;BIO-19;Povezuje uočeni način razmnožavanja s poznavanjem ciklusa gljiva.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P53.4;15;15;BIO-41-004;BIO-10;Uspoređuje prehrambene odnose tartufa i pečurke pri uzgoju.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P54.1;16;16;BIO-26-006;BIO-18;Reda prikazane faze mitoze prema vremenskom slijedu.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P54.2;16;16;BIO-26-006;BIO-18;Prepoznaje fazu pripreme stanice za umnažanje DNA.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P54.3;16;16;BIO-12-002;BIO-18;Iz broja kromosoma računa broj molekula DNA u zadanoj fazi.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno
+BIO-2021-II-K2-P54.4;16;16;BIO-26-006;BIO-18;Povezuje mirovanje hepatocita s mogućnošću povratka u stanični ciklus.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;3;Potvrđeno

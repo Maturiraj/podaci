@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2023-II-K1-P1;4;4;BIO-16-005;BIO-10;Razlikuje mikroelemente od elemenata potrebnih u većim količinama.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P2;4;4;BIO-11-005;BIO-03;Uspoređuje stanične strukture jednostaničnih organizama s funkcijama organa.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P3;5;5;BIO-13-003;BIO-01;Prepoznaje tip ljudskoga tkiva na mikroskopskom prikazu.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P4;5;5;BIO-14-002;BIO-05;Iz tablice tumači brojnost i hijerarhiju sistematskih kategorija.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P5;6;6;BIO-12-004;BIO-11;Prepoznaje žilu kojom deoksigenirana krv ulazi u srce.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P6;6;6;BIO-39-005;BIO-08;Očitava razlikovanje fotosintetskih odgovora biljaka pri zadanim uvjetima.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P7;6;6;BIO-17-011;BIO-15;Prepoznaje primjer fiziološke pozitivne povratne sprege.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P8;7;7;BIO-17-011;BIO-12;Povezuje rad bubrega s ispravljanjem alkaloze.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P9;7;7;BIO-18-001;BIO-13;Povezuje preporuku o sastavu hrane s prevencijom zdravstvenih posljedica.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P10;7;7;BIO-19-002;BIO-13;Povezuje opisanu situaciju s karikom epidemiološkoga lanca.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P11;8;8;BIO-12-004;BIO-11;Reda put krvi kroz srčane šupljine i optok prema zadanom početku.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P12;8;8;BIO-20-003;BIO-14;Povezuje tip podražaja s aktivacijom stanica okusnih pupoljaka.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P13;8;8;BIO-20-003;BIO-14;Povezuje regulaciju zjenice s dijelom središnjeg živčanog sustava.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P14;8;8;BIO-12-005;BIO-09;Povezuje mjesto i otvorenost puči kaktusa sa sušnim okolišem.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P15;9;9;BIO-12-005;BIO-10;Razlikuje prilagodbe unutrašnjih i vanjskih parazita.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P16;9;9;BIO-32-003;BIO-22;Prepoznaje par homolognih organa prema njihovu podrijetlu.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P17;9;9;BIO-24-001;BIO-19;Razlikuje obilježja životinja s unutrašnjom oplodnjom.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P18;9;9;BIO-13-002;BIO-01;Iz tablice tumači razlike između označenih skupina.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P19;10;10;BIO-24-005;BIO-19;Prepoznaje procese na shemi razmnožavanja prikazanog organizma.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P20;10;10;BIO-25-006;BIO-19;Povezuje vrstu uzročnika spolno prenosive bolesti s djelovanjem antibiotika.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P21;11;11;BIO-25-005;BIO-19;Očitava prikaz koncentracija hormona tijekom ciklusa.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P22;11;11;BIO-24-005;BIO-19;Prepoznaje slijed i trajanje generacija u ciklusu mahovine.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P23;12;12;BIO-12-002;BIO-18;Iz slike određuje fazu mejoze prema položaju kromosoma.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P24;12;12;BIO-27-007;BIO-04;Djelomično. Primjenjuje matematički model diobe stanica na zadani primjer.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P25;13;13;BIO-29-006;BIO-20;Primjenjuje spolno vezano nasljeđivanje kod ptičjih spolnih kromosoma.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P26;13;13;BIO-29-005;BIO-20;Iz rasporeda alela na kromosomima zaključuje o njihovu nasljeđivanju.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P27;14;14;BIO-30-003;BIO-21;Iz usporedbe kodirajućih sljedova prepoznaje vrstu mutacije.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P28;14;14;BIO-19-001;BIO-13;Povezuje okolišni čimbenik s rizikom tumora u određenom organu.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P29;14;14;BIO-32-003;BIO-22;Prepoznaje primjer konvergentne evolucije.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P30;15;15;BIO-32-003;BIO-22;Uspoređuje prikazana načina nastanka fosila.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P31;15;15;BIO-32-003;BIO-22;Razvrstava obilježje ljudskog zametka kao vrstu evolucijskog dokaza.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P32;15;15;BIO-41-004;BIO-10;Povezuje način prehrane bijele imele s poluparazitizmom.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P33;16;16;BIO-48-003;BIO-27;Iz tablice zaključuje o utjecaju čimbenika na klijavost.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P34;16;16;BIO-34-002;BIO-23;Prepoznaje vrstu biotičkog odnosa kaktusa i moljca.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P35;16;16;BIO-12-005;BIO-16;Povezuje obilježje životinje sa špiljskim životom.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P36;17;17;BIO-38-004;BIO-03;Prepoznaje prijenos aminokiselina kroz membranu bez utroška energije.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P37;17;17;BIO-40-006;BIO-07;Razlikuje procese prema ravnoteži utrošene i oslobođene energije.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P38;18;18;BIO-42-003;BIO-15;Iz grafa tumači odnos temperature okoliša i tijela kralježnjaka.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P39;19;19;BIO-46-003;BIO-26;Provjerava koje su varijable i uvjeti relevantni pri ispitivanju utjecaja vode na rast graha.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno
+BIO-2023-II-K1-P40;19;19;BIO-43-007;BIO-25;Prepoznaje materijal pogodan za višekratno recikliranje.;bcbdf371e7313e6ac847543c9804815cee88f008cff2d15d614c8cb873a94ea6;1;Potvrđeno

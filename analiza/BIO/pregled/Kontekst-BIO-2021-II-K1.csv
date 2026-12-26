@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2021-II-K1-P1;4;4;BIO-38-004;BIO-03;Prepoznaje česticu koja za pasivan prijenos zahtijeva membranski protein.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P2;4;4;BIO-11-002;BIO-02;Iz udjela baza u tablici zaključuje o građi nukleinske kiseline.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P3;5;5;BIO-24-002;BIO-19;Povezuje dio ploda trešnje s odgovarajućim razvojnim dijelom cvijeta.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P4;5;5;BIO-19-006;BIO-14;Povezuje sušu s nastankom i širinom goda unutar vegetacijske sezone.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P5;5;5;BIO-20-003;BIO-14;Povezuje čunjiće mrežnice s njihovom ulogom u vidu.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P6;6;6;BIO-19-002;BIO-13;Djelomično. Prepoznaje epidemiološki put prijenosa biljne bolesti.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P7;6;6;BIO-24-001;BIO-19;Razlikuje načine razmnožavanja prema uključenosti spolnog sustava.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P8;6;6;BIO-29-006;BIO-20;Prepoznaje ishod X-vezanoga recesivnog nasljeđivanja u ljudi.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P9;7;7;BIO-27-002;BIO-17;Iz tablice genskog koda zaključuje o kodonu, antikodonu i aminokiselini.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P10;8;8;BIO-24-005;BIO-19;Tumači označeni stadij izmjene generacija paprati.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P11;9;9;BIO-12-002;BIO-18;Iz sheme ljudskoga razmnožavanja određuje kromosomsko obilježje stadija.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P12;10;10;BIO-34-001;BIO-22;Tumači razliku kromosomskoga sastava čovjeka i čovjekolikih majmuna.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P13;10;10;BIO-32-003;BIO-22;Povezuje obilježje kljunaša s evolucijskim položajem među sisavcima.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P14;10;10;BIO-41-006;BIO-06;Prepoznaje oksidacijsku reakciju kao izvor energije u kemosintezi.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P15;11;11;BIO-15-002;BIO-05;Tumači grananje i položaje skupina na filogenetskom stablu.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P16;12;12;BIO-39-005;BIO-08;Povezuje intenzitet fotosinteze s temperaturom i osvjetljenjem.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P17;12;12;BIO-39-005;BIO-08;Povezuje označenu strukturu kloroplasta s funkcijom u fotosintezi.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P18;13;13;BIO-38-004;BIO-03;Razlikuje oblike vezikularnog prijenosa prema veličini čestica.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P19;13;13;BIO-41-001;BIO-07;Povezuje broj i funkciju mitohondrija s iskorištavanjem energije u starijim mišićima.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P20;13;13;BIO-34-002;BIO-23;Povezuje mikorizu s preživljavanjem masline u krškom staništu.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P21;13;13;BIO-12-004;BIO-11;Povezuje smjer difuzije ugljikova dioksida s gradijentom između krvi i tkiva.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P22;13;13;BIO-20-009;BIO-14;Povezuje promjene sastava krvi s regulacijom disanja.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P23;14;14;BIO-12-004;BIO-11;Tumači označene putove krvi u malom i velikom optoku.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P24;14;14;BIO-16-005;BIO-10;Povezuje minerale s čvrstoćom i građom kosti.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P25;15;15;BIO-18-005;BIO-13;Djelomično. Iz prikaza aglutinacije tumači određivanje krvne grupe.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P26;15;15;BIO-16-002;BIO-09;Povezuje osmotski tlak u floemu s prijenosom asimilata.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P27;16;16;BIO-18-005;BIO-13;Povezuje autoimunu bolest s oštećenjem štitnjače i njezinom funkcijom.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P28;16;16;BIO-25-006;BIO-19;Povezuje uzročnika spolne bolesti s odgovarajućom vrstom lijeka.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P29;16;16;BIO-34-003;BIO-23;Uspoređuje toleranciju organizama prema promjenama dostupnog kisika.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P30;16;16;BIO-34-003;BIO-23;Povezuje uzak areal špiljskih endema s njihovom tolerancijom na temperaturu.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P31;17;17;BIO-48-003;BIO-27;Iz istraživanja tumači utjecaj zvjezdače na raznolikost zajednice.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P32;18;18;BIO-43-003;BIO-24;Određuje hranidbene veze u shemi umjerene šume.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P33;18;18;BIO-36-001;BIO-25;Prepoznaje unesenu biljku i povijesni razlog njezina širenja.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P34;19;19;BIO-22-002;BIO-25;Povezuje način gospodarenja s promjenama travnjačke zajednice.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P35;19;19;BIO-39-005;BIO-08;Povezuje raspored zelenih algi s odgovorom na svjetlost.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P36;19;19;BIO-12-005;BIO-09;Povezuje bodlju kaktusa s biljnim organom i njegovom preobrazbom.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P37;19;19;BIO-41-001;BIO-07;Povezuje obilježja prsnih mišića dviju populacija goluba s energetskim zahtjevima.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P38;20;20;BIO-12-004;BIO-11;Iz grafa tumači zasićenost hemoglobina kisikom.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P39;20;20;BIO-13-002;BIO-01;Uspoređuje građu i životne značajke metilja i trakavice.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno
+BIO-2021-II-K1-P40;21;21;BIO-50-002;BIO-28;Prepoznaje terapijsku primjenu promjene nasljedne upute.;aea543a80a5eaed0ec05a41b8af8fd5d5cf7344fcab715e2a973b51256359c2d;1;Potvrđeno

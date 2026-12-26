@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2022-I-K2-P41.1;4;4;BIO-17-011;BIO-12;Reda korake nastanka mokraće prema označenim strukturama nefrona.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P41.2;4;4;BIO-17-011;BIO-12;Povezuje duljinu dijela nefrona sa sposobnošću zadržavanja vode.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P42.1;5;5;BIO-32-001;BIO-22;Povezuje prirodnu promjenu gena za popravak DNA s pojavom nasljedne varijabilnosti.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P42.2;5;5;BIO-48-003;BIO-27;Uspoređuje neovisna opažanja različitih populacija pri jednakim uvjetima.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P43.1;6;6;BIO-24-001;BIO-19;Povezuje način razmnožavanja mramornoga raka s rastom njegove populacije.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P43.2;6;6;BIO-36-001;BIO-25;Povezuje unos mramornoga raka s promjenom izvornog ekosustava.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P44.1;7;7;BIO-48-002;BIO-27;Iz prikaza reda vrste prema stopi potrošnje energije ili kisika.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P44.2;7;7;BIO-42-003;BIO-15;Iz podataka i obilježja skupina prepoznaje homeotermne vrste.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P45.1;8;8;BIO-31-003;BIO-22;Uspoređuje cijanobakterijsku stanicu i kloroplast prema zajedničkim strukturama.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P45.2;8;8;BIO-39-005;BIO-08;Prepoznaje označene strukture u kojima se zbivaju svjetlosne reakcije.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P45.3;8;8;BIO-43-005;BIO-24;Povezuje prirodnu ulogu cijanobakterija s kruženjem dušika.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P46.1;9;9;BIO-48-003;BIO-27;Iz krivulja prepoznaje ukupno zasićenje jegulje kisikom.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P46.2;9;9;BIO-48-002;BIO-27;Iz vremenske osi određuje trenutak promjene okolišnog uvjeta.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P46.3;9;9;BIO-12-005;BIO-11;Povezuje prokrvljenost ribljega mjehura s preživljavanjem izvan vode.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P47.1;10;11;BIO-14-003;BIO-05;Određuje prikazane biljne vrste dihotomskim ključem.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P47.2;10;11;BIO-14-002;BIO-05;Svrstava biljke u taksonomske kategorije ispod carstva.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P47.3;10;11;BIO-24-001;BIO-19;Prepoznaje biljke s prikazanim vegetativnim načinom širenja.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P48.1;12;12;BIO-18-006;BIO-13;Povezuje vrijeme alergijskih simptoma s peludnim kalendarom.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P48.2;12;12;BIO-18-006;BIO-13;Povezuje sezonsku zastupljenost peluda ambrozije s pojavom alergije.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P48.3;12;13;BIO-18-006;BIO-13;Povezuje simptome peludne alergije s imunosnom reakcijom.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P49.1;14;14;BIO-12-005;BIO-11;Razlikuje prikazane životinje prema prilagodbi kopnu.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P49.2;14;14;BIO-12-005;BIO-16;Povezuje upozoravajuću obojenost s porukom potencijalnim predatorima.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P49.3;14;14;BIO-42-003;BIO-15;Povezuje ponašanje označene životinje s povećanjem temperature tijela.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;2;Potvrđeno
+BIO-2022-I-K2-P50.1;15;15;BIO-40-007;BIO-10;Iz tablice sastava hrane određuje doprinos hranjive tvari energijskoj vrijednosti.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P50.2;15;15;BIO-41-004;BIO-10;Povezuje manjak laktaze sa sadržajem laktoze u hrani.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P50.3;15;15;BIO-41-004;BIO-10;Povezuje aktivnost laktaze novorođenčeta s probavom ugljikohidrata u mlijeku.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P51.1;16;16;BIO-41-006;BIO-06;Prepoznaje pokusnu kombinaciju u kojoj će fermentacija početi prije.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P51.2;16;16;BIO-41-006;BIO-06;Povezuje metabolički proces kvasca s rastom tijesta.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P51.3;16;16;BIO-41-002;BIO-21;Povezuje aktivnost kvasca s količinom ostatka šećera u proizvodu.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P52.1;17;17;BIO-46-003;BIO-26;Razlikuje zavisnu varijablu u opisanom istraživanju.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P52.2;17;17;BIO-46-004;BIO-26;Povezuje usporedivost istraživačkih skupina s njihovim spolnim sastavom.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P52.3;17;17;BIO-19-002;BIO-13;Povezuje udio osjetljivih pojedinaca s populacijskim širenjem zaraze.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P53.1;18;18;BIO-43-003;BIO-24;Prepoznaje tip shematskoga prikaza hranidbenih odnosa.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P53.2;18;18;BIO-43-003;BIO-24;Iz sheme identificira organizme s dvama neposrednim izvorima hrane.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P53.3;18;18;BIO-43-006;BIO-24;Povezuje pad primarne proizvodnje s raspoloživom energijom u hranidbenoj mreži.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P53.4;18;19;BIO-43-002;BIO-24;Prepoznaje funkcionalnu skupinu koja zatvara kruženje tvari u ekosustavu.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P54.1;20;20;BIO-29-005;BIO-20;Iz kombinacije fenotipa određuje moguće genotipove kukuruza.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P54.2;20;20;BIO-29-005;BIO-20;Iz gameta izvodi fenotip nastaloga potomka.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P54.3;20;20;BIO-29-005;BIO-20;Iz rezultata testnoga križanja zaključuje o nasljeđivanju dvaju obilježja.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
+BIO-2022-I-K2-P54.4;20;20;BIO-12-002;BIO-18;Računa kromosomski broj heksaploidnog hibrida iz osnovnog broja.;9daa24433bc38d48602803c8bbf131a3fb9700e6a82a0e62d3da28e352471891;3;Potvrđeno
