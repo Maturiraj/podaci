@@ -62,7 +62,7 @@ def report():
     yield "[Odluke o bodovanju](rokovi-obradeni/Odluke-bodovanje.csv) · [podzadatci povezivanja](rokovi-obradeni/Povezivanje.csv) · [ograničenja i primjeri](rokovi-obradeni/Iznimke.md) · [knjižice polaznih tekstova Hrvatskoga](rokovi-obradeni/HRV/Polazni-tekstovi.csv)\n"
     trial=list(rows('provjera/Probni-2022.csv'))
     assert {r['ID'] for r in trial} == {r['ID'] for r in rows('podaci/Paketi.csv') if r['Vrsta ili signal']=='Probni'}
-    yield f"[Probni ispiti 2021./2022.](provjera/Probni-2022.csv) · na službenoj objavi potvrđene su poveznice za {len(trial)} paketa. Pri provjeri početka ZIP-a HTTP 503 vratilo je {sum(r['GET prvih 32 bajta']=='503' for r in trial)} poveznica. Ti se paketi prate odvojeno od redovitih rokova.\n"
+    yield f"[Probni ispiti 2021./2022.](provjera/Probni-2022.csv) · na službenoj objavi potvrđene su poveznice za sve evidentirane pakete. Pri provjeri početka ZIP-a zabilježen je HTTP 503 za {sum(r['GET prvih 32 bajta']=='503' for r in trial)} od {len(trial)} paketa. Ti se paketi prate odvojeno od redovitih rokova.\n"
     audio=list(rows(prefix+'Snimke.csv'))
     yield f"[Snimke stranih jezika](rokovi-obradeni/Snimke.csv) · dekodirano {sum(r['Provjera']=='Dekodirano' for r in audio)} od {len(audio)}. Sadržaj snimke treba upariti s pitanjima. [Kandidati za ključeve](rokovi-obradeni/Kandidati-kljuceva.csv) temelje se na nazivu i paketu.\n"
     schedule=list(rows(prefix+'Raspored-snimki.csv'))

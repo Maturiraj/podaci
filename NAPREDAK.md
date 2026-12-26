@@ -8,7 +8,7 @@ U 35 planova izdvojeno je 62.764 zapisa. Uključeni su podzadatci i oznake skupi
 
 [Odluke o bodovanju](rokovi-obradeni/Odluke-bodovanje.csv) · [podzadatci povezivanja](rokovi-obradeni/Povezivanje.csv) · [ograničenja i primjeri](rokovi-obradeni/Iznimke.md) · [knjižice polaznih tekstova Hrvatskoga](rokovi-obradeni/HRV/Polazni-tekstovi.csv)
 
-[Probni ispiti 2021./2022.](provjera/Probni-2022.csv) · na službenoj objavi potvrđene su poveznice za 4 paketa. Pri provjeri početka ZIP-a HTTP 503 vratilo je 4 poveznica. Ti se paketi prate odvojeno od redovitih rokova.
+[Probni ispiti 2021./2022.](provjera/Probni-2022.csv) · na službenoj objavi potvrđene su poveznice za sve evidentirane pakete. Pri provjeri početka ZIP-a zabilježen je HTTP 503 za 4 od 4 paketa. Ti se paketi prate odvojeno od redovitih rokova.
 
 [Snimke stranih jezika](rokovi-obradeni/Snimke.csv) · dekodirano 1986 od 1986. Sadržaj snimke treba upariti s pitanjima. [Kandidati za ključeve](rokovi-obradeni/Kandidati-kljuceva.csv) temelje se na nazivu i paketu.
 
