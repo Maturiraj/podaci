@@ -312,6 +312,8 @@ def run(k):
         )
     mod = importlib.import_module(name)
     report(k, *mod.run(k, data(k), pdftext, write, root / k))
+    if hasattr(mod, "after_report"):
+        mod.after_report()
 
 
 if __name__ == "__main__":

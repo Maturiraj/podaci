@@ -24,26 +24,51 @@ Iz [odabranih dokumenata](Izbor.csv) za 37 rokova od 2010. do 2026. obrađeno je
 
 Povezivanje i zadatak 58 broje se po pojedinačnim odgovorima. Kod eseja je naveden prvi tekst ili tema. Jedinice nisu bodovi. Od 2023. svaka knjižica ima 57 pojedinačnih zadataka i pet čestica 58. zadatka. U [pregledu godina](Po-godinama.csv) starija razdoblja imaju više rokova i razina.
 
-Prvi prolaz daje 5.894 [veze](Veze.csv). Oznake HRV su interne reference na stranice i retke kataloga. Nijedna automatska dodjela nije službena odluka NCVVO-a.
+## Rezultat pregleda
 
-- **Provjeriti** pokriva 1.841 slabije određenu jedinicu, uključujući stare parove i alternativni izbor. Poglavlje i ishod su privremeni.
-- **Prijedlog** pokriva 3.039 dodjela prema pojmovima, položaju i radnji pitanja. Za pogrešne klasifikacije provjeriti i ponuđene odgovore.
-- **Tematski pregled** obuhvaća 240 jezičnih i neknjiževnih čestica od 2023. Potrebna je potvrda ishoda u kontekstu.
-- **Okvir pisanja** povezuje 86 tema sa svih devet zahtjeva odgovarajuće današnje rubrike za vježbu. To ne potvrđuje svaki kriterij u staroj inačici ispita.
+[Radna zbirka s rješenjima](Zbirka.md) · [Pokrivenost po zahtjevu](Pokrivenost.csv) · [Prvotnih 15 zahtjeva](Provjera-15.csv) · [Pregled 1.841 čestice](Provjera-1841.csv) · [Vježbe za uvoz](Vjezbe.csv)
 
-U 2.569 redaka izdvojeno je slovo odgovora, a u 32 crtice u ključu za 2020. Zadatci prvoga roka s crticama imaju sadržaj i ostaju u tematskom pregledu. Prazno polje znači da odgovor nije izdvojen. Za bodovanje treba provjeriti izvorni ključ. U [popisu ispita](Ispiti.csv) provjeravaju se brojevi po obliku zadatka.
+Svih 65 ispitnih zahtjeva ima autorsku vježbu, odgovor ili kriterij i vezu na poglavlje plana. To je 100 % pokrivenosti **vježbama u ovom repozitoriju**. Nije potvrda da su sve lekcije u aplikaciji potpune, da je NCVVO potvrdio dodjele ili da se svaki zahtjev već pojavio na ispitu.
 
-## Petnaest zahtjeva za ciljanu provjeru
+| Vrsta dokaza | Zahtjevi |
+|---|---:|
+| Testna čestica s pregledanom traženom radnjom | 42 |
+| Zadaci pisanja povezani s današnjim kriterijima za sažetak i esej | 18 |
+| Samo autorska vježba | 5 |
+| Ukupno | 65 |
 
-50 od 65 ispitnih zahtjeva ima predloženu vezu, uključujući okvir pisanja. [Popis bez primjera](Bez-primjera.csv) sadrži i 88 dodatnih zapisa koje ovaj prolaz ne povezuje izravno s pitanjima. Za 15 redaka vrste „Kataloška stavka” najprije pregledati nerazvrstane zadatke. Ako primjera nema, ugraditi sljedeće vježbe.
+Za sažetak i esej kriteriji su skupne veze. Primjerice, 2026-I-S1 traži temu, namjenu, stav, osnovne misli i pojedinosti te pisanje svojim riječima (str. 8–9 PDF-a). Za 2026-I-E1 smjernice na str. 2 traže tezu, argumentaciju, vezu ulomka s djelom, kontekst i povezane odlomke. Iz jednog rada ne treba zaključiti da je u svakome povijesnom roku svaki današnji kriterij bio zasebno vrednovan.
 
-| Oznake nakon HRV- | Vježba |
+### Kako su pregledane čestice
+
+Polazište je svih 1.841 redaka sa statusom „Provjeriti” iz [verzije 293bf9b](https://github.com/Maturiraj/podaci/tree/293bf9b/analiza/HRV). Oznaka „Pregledano” znači da je Codex pregledao zahtjev pitanja za svrhu razvrstavanja. Korišteni su izdvojeni i skraćeni upiti, uputa i pojedini član povezivanja, parovi zapisa te kod nejasnih slučajeva odgovori i dijelovi polaznih tekstova. Puna čestica ponovno je izdvojena Python postupkom i provjerena prema sažetku SHA256. To potvrđuje istovjetnost zapisa. Nije provedena neovisna ljudska recenzija ni ponovno rješavanje svakog pitanja sa svim prilozima.
+
+U odnosu na početno stanje 1.056 čestica promijenilo je ishod, a 356 poglavlje plana. Skupine se preklapaju. Usporedi stupce Ishod i Plan s posljednjim dvama stupcima u Provjera-1841.csv. Dodatno su pregledani 2022-IA-22, 2022-IB-22, 2022-IIB-24 i 2025-II-26. Nema preostalih zapisa s oznakom „Provjeriti”. [Red za daljnji pregled](Za-pregled.csv) obuhvaća zasebne skupine od 3.036 prijedloga, 239 tematskih pregleda i 86 okvira pisanja. Oni nisu bili u prioritetnoj skupini.
+
+U 2.569 redaka programski je izdvojeno slovo odgovora, a u 32 crtice u ključu za 2020. Prazno polje znači da odgovor nije izdvojen. Za bodovanje treba provjeriti izvorni ključ. Oznake HRV su interne reference na stranice i retke kataloga. [Veze](Veze.csv) sadrže 5.894 veze među pitanjima i zahtjevima. Autorski zadatci ne ulaze u te brojke.
+
+### Što je s prvotnih 15 zahtjeva?
+
+Za 11 zahtjeva pronađen je primjer iz ispita. Primjerice, zadatak 2022-IIB-24 izričito traži da se razlikuje podatak od stava, a 2022-IIB-22 traži da se iz ograničenja putovanja zaključi što bi se dogodilo u drukčijim okolnostima. Za preostala četiri zahtjeva potreban je autorski primjer. Pronađena je još jedna pogrešna veza izvan te skupine. U 2022-IA-22 autor opisuje fotografiju, a pitanje traži podatak iz njegova teksta. Zbog toga je maknuta veza s grafičkim prikazima.
+
+| Zahtjev bez sigurnog ispitnog primjera | Vježba u zbirci |
 |---|---|
-| 15-002, 15-011, 16-003 | Izdvojiti izrečenu temu, imenovati obrazac organizacije i objasniti kako izmjena redoslijeda mijenja smisao ulomka. |
-| 17-007, 17-008, 17-011 | Izvesti prešućeni uzrok, sažeti glavnu ideju i vratiti zamjenicu na njezin referent. |
-| 17-014, 17-015 | Odvojiti činjenicu od stava i označiti dokaz kojim autor podupire tvrdnju. |
-| 17-018, 17-019, 17-020 | Usporediti dva prikaza iste teme po učinku stila, strukturi i vjerodostojnosti izvora. |
-| 18-004 | Iz obilježja nepoznatog ulomka zaključiti kojem razdoblju pripada i obrazložiti odgovor. |
-| 19-003, 19-004, 19-006 | Razvrstati primjere prema pravilu, izvesti pravilo iz novih primjera i upotrijebiti izraz u kontekstu. |
+| HRV-15-002 | Izdvojiti izrečenu temu, svrhu i ideju pisma P. |
+| HRV-17-012 | Iz tablice T izračunati udio posjeta i razlikovati posjete od broja osoba. |
+| HRV-17-018 | Procijeniti primjerenost retoričkog pitanja u službenom zapisniku. |
+| HRV-17-019 | Obrazložiti učinak izostavljanja podatka o natjecanjima na uvjerljivost prijedloga. |
+| HRV-17-020 | Provjeriti tvrdnju o svim učenicima prema uzorku, interesu autora i drugome izvoru. |
 
-Ova analiza ne mijenja aplikaciju. Uredničke odluke spremati u [Revizije.csv](Revizije.csv) prema zajedničkom postupku.
+[Bez-primjera.csv](Bez-primjera.csv) prati samo povijesne veze. Tu je i 88 dodatnih zapisa kojima su dodijeljene zasebne autorske aktivnosti. To su 40 kurikulumskih ishoda, 21 zapis za čitanje, 21 zapis šireg izbora za esej i šest zapisa godišnjeg izbora. Ista se djela ponavljaju u različitim ulogama. Riječ je o vježbama i nacrtima za skripte, a ne o cjelovitim poglavljima.
+
+### Obnova
+
+Iz korijena repozitorija pokreni sljedeće naredbe uz lokalnu arhivu i susjedni repozitorij skripti. Za provjeru već objavljenih tablica dovoljna je zadnja naredba.
+
+~~~sh
+python alati/hrv_revizija.py
+python alati/analiza.py HRV
+python alati/provjeri_analizu.py
+~~~
+
+[Odluke.csv](Odluke.csv) čuva oznaku za svaku od 1.841 čestice i prvotne veze. [Python postupak](../../alati/hrv_revizija.py) primjenjuje te oznake i čuva revizije s drugim potpisom. [Generator vježbi](../../alati/hrv_vjezbe.py) odbija promijenjen katalog dok se sadržaj ne pregleda. Tablice za uvoz, zbirka i matrica obnavljaju se zajedno. Aplikacija nije promijenjena.

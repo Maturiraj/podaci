@@ -786,3 +786,9 @@ def audit(folder, write):
             ]
         )
     return app, fixes
+
+
+def after_report():
+    from hrv_vjezbe import generate
+
+    generate()

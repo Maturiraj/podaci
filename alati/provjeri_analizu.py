@@ -38,6 +38,36 @@ def check(k):
     }
     if k == "HRV":
         assert len(rows) == 5222 and len(read(f / "Skripte.csv")) == 28
+        by_id = {r[0]: r for r in rows}
+        decisions = {r[0]: r[1:] for r in read(f / "Odluke.csv")}
+        audit = read(f / "Provjera-1841.csv")
+        assert len(audit) == len(decisions) == 1841 and {r[0] for r in audit} == set(
+            decisions
+        )
+        for id, page, size, c, topic, out, ch, app, h, old_out, old_plan in audit:
+            r = by_id[id]
+            assert (
+                decisions[id] == [h, c, old_out, old_plan]
+                and int(size) > 0
+                and page == r[15]
+            ), id
+            assert r[4:9] == [topic, out, ch, app, "Pregledano"], id
+        exercises = read(f / "Vjezbe.csv")
+        matrix = read(f / "Pokrivenost.csv")
+        assert len(exercises) == len(matrix) == len(targets) == 153
+        assert {r[1] for r in exercises} == {r[0] for r in matrix} == set(targets)
+        assert sum(r[2] == "Kataloška stavka" for r in exercises) == 65
+        book = (f / "Zbirka.md").read_text(encoding="utf-8")
+        reviewed = Counter(x for id, x, *rest in edges if by_id[id][8] == "Pregledano")
+        for v, m in zip(exercises, matrix, strict=True):
+            x = m[0]
+            assert v[1] == x and v[0] == m[7] == "V-" + x
+            assert v[6] and v[7] and v[6] in book and v[7] in book
+            assert v[8] == "Autorska vježba" and v[-1] == m[-1] == targets[x][-1]
+            assert int(m[4]) == counts[x] and int(m[5]) == reviewed[x]
+            assert not counts[x] or x in by_id[m[6]][5].split("|")
+        first = read(f / "Provjera-15.csv")
+        assert len(first) == 15 and first == [m for m in matrix if m[8]]
         for e, role, pack, h, n in read(f / "Izbor.csv"):
             assert (pack, n, h) in pages
         assert sum(r[8] == "Izuzeto" for r in rows) == 16
