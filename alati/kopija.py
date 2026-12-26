@@ -6,7 +6,7 @@ run('gpg','--batch','--import','podaci/javni-kljuc.asc')
 def upload(file):
  enc=str(file)+'.gpg'
  run('gpg','--batch','--yes','--trust-model','always','-r','649284762C6B1F0BAB29B358C3119A5776D538DD','-o',enc,'--encrypt',str(file))
- run('gh','release','upload','matura-2027-v1',enc,'--clobber')
+ run('gh','release','upload','matura-2027-v1',enc)
  p.Path(enc).unlink()
 def read(title):return list(csv.reader(open('podaci/'+title+'.csv',encoding='utf-8-sig')))[1:]
 def pieces(paths):

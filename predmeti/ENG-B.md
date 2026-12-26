@@ -74,3 +74,7 @@ NCVVO snimke i knjižice za format, Cambridge Dictionary za kolokacije i uporabu
 ## Povezani rokovi
 
 [Popis izvornih poveznica za ovaj plan](../rokovi/ENG-B.csv) · 120 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+
+## Radni list za provjeru
+
+[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/ENG-B.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.

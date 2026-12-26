@@ -82,3 +82,7 @@ Narodne novine za važeće propise, HNB i DZS za pokazatelje, EUR-Lex za pravne 
 ## Povezani rokovi
 
 [Popis izvornih poveznica za ovaj plan](../rokovi/PIG.csv) · 75 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+
+## Radni list za provjeru
+
+[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/PIG.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.

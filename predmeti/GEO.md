@@ -90,3 +90,7 @@ DHMZ za klimu, DZS za stanovništvo i DGU za karte. Bilježiti mjernu postaju, g
 ## Povezani rokovi
 
 [Popis izvornih poveznica za ovaj plan](../rokovi/GEO.csv) · 52 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+
+## Radni list za provjeru
+
+[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/GEO.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.

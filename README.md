@@ -66,3 +66,12 @@ Za S15 otvori [sociologiju](predmeti/SOC.md), provjeri [katalog na stranici 10](
 | [Podjela po predmetu](podaci/Po-predmetu.csv) | Uparivanje prema izvornoj oznaci predmeta i razine. Neoznačene poveznice ostaju u cjelovitom registru. |
 | [Urednički plan](podaci/plan.json) | Podloga za generiranje pojedinačnih planova. |
 | [Obnova i lokalna pretraga](Obnova.md) | Šifrirani dijelovi na [GitHub Releases](https://github.com/Maturiraj/podaci/releases/tag/matura-2027-v1), provjera, izdvajanje i izrada SQLite baze. |
+
+
+## Od poglavlja do ispitne knjižice
+
+[Radni list sa svih 809 poglavlja](podaci/Recenzija.csv) spaja do tri stranice kataloga i tri različita roka po poglavlju. Svaki pojedini plan ima svoj manji list u [mapi za recenziju](recenzija). Uz ishod upiši točnu stranicu, oznaku zadatka i ime recenzenta tek nakon provjere izvornika.
+
+U [indeksu hrvatskog, matematike i engleskog za 2026.](podaci/Zadaci-2026.csv) zabilježena su 514 orijentira za dva roka. Stranica može označavati početak skupine pitanja. Za druge predmete ne postoji potpuna ručna veza pojedinačnih zadataka s lekcijama.
+
+Python je pronašao [moguće stranice ispita](podaci/Tragovi-ispita.csv) za 422 poglavlja. Riječ iz naslova može se pojaviti u nepovezanom kontekstu ili u prijevodu. Za skenove, slike i snimke nužan je dodatni pregled.

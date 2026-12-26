@@ -94,3 +94,7 @@ Kataloški likovni primjeri i muzejski zapisi uz autora, datum, tehniku, inventa
 ## Povezani rokovi
 
 [Popis izvornih poveznica za ovaj plan](../rokovi/LIU.csv) · 63 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+
+## Radni list za provjeru
+
+[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/LIU.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.

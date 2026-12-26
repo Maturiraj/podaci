@@ -28,6 +28,10 @@ python3 alati/pdf_indeks.py
 python3 alati/izvori.py
 python3 alati/planovi.py
 python3 alati/predmeti.py
+python3 alati/tragovi.py
+python3 alati/recenzija.py
+python3 alati/pregled.py
+python3 alati/provjera.py
 python3 alati/baza.py
 ```
 

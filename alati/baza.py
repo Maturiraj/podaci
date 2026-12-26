@@ -21,6 +21,8 @@ load('datoteke','Datoteke','id,naziv,bajtovi INTEGER,sha256')
 load('dokumenti','PDF','id,naziv,stranice INTEGER,znakovi INTEGER,tip,sha256')
 load('rokovi','Po-predmetu','plan,godina INTEGER,rok,naziv,vrsta,napomena,id,status,url,izvor')
 load('tragovi','Tragovi-kataloga','plan,oznaka,naslov,rijeci,url,status')
+load("tragovi_ispita","Tragovi-ispita","plan,oznaka,naslov,godina INTEGER,rok,id,datoteka,stranica INTEGER,rijeci,broj INTEGER,url")
+load("zadaci_2026","Zadaci-2026","rok,predmet,razina,dio,broj,orijentir,datoteka,stranica INTEGER,url")
 db.execute('CREATE TABLE poglavlja(plan,redni_broj INTEGER,oznaka,blok,naslov,odluka,napomena,PRIMARY KEY(plan,redni_broj))')
 for plan in json.load(open('podaci/plan.json')):
  for i,rec in enumerate(plan['a'],1):

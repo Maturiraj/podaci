@@ -74,3 +74,7 @@ Naslovi su radni prijevodi. Jezični recenzent treba provjeriti izvorni katalog 
 ## Povezani rokovi
 
 [Popis izvornih poveznica za ovaj plan](../rokovi/SRP.csv) · 35 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+
+## Radni list za provjeru
+
+[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/SRP.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.

@@ -74,3 +74,7 @@ Kataloška literatura, izvorno izdanje i Perseus za tekst i leksičke potvrde.
 ## Povezani rokovi
 
 [Popis izvornih poveznica za ovaj plan](../rokovi/GRK.csv) · 20 različitih preuzetih paketa. Broj uključuje prijevode i priloge. Usporedi oznaku razine i jezik na naslovnici prije upotrebe.
+
+## Radni list za provjeru
+
+[Pregledaj sva poglavlja, moguće stranice kataloga i zadatke iz prethodnih rokova](../recenzija/GRK.csv). Kandidati su pronađeni po riječima iz naslova. Prazno polje znači da pretraga nije dala trag. Provjeri sadržaj prije potvrde ishoda.

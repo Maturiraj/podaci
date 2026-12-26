@@ -1,7 +1,5 @@
 name: Sigurnosna kopija NCVVO
 on:
-  push:
-    paths: ['.github/workflows/arhiva.yml']
   workflow_dispatch:
 permissions:
   contents: write
