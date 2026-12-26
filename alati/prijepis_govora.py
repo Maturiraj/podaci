@@ -49,11 +49,36 @@ def speech(pcm):
                 yield max(0,begin-2)*step,min(n,last+4)*step
             begin=last=None
 
+def unique(pcm):
+    """Utišaj drugi prolaz: prozori od 10 s čija se ovojnica podudara s ranijim zvukom."""
+    step=RATE//20
+    n=len(pcm)//step
+    envelope=np.log(np.sqrt((pcm[:n*step].reshape(n,step)**2).mean(1))+1e-3)
+    width,hop=200,20
+    size=1<<int(np.ceil(np.log2(n+width)))
+    spectrum=np.fft.rfft(envelope,size)
+    total=np.concatenate([[0],np.cumsum(envelope)])
+    square=np.concatenate([[0],np.cumsum(envelope**2)])
+    spread=np.sqrt(np.maximum(1e-6,(square[width:]-square[:-width])/width-((total[width:]-total[:-width])/width)**2))
+    drop=np.zeros(n,bool)
+    for i in range(width,n-width,hop):
+        window=envelope[i:i+width]
+        deviation=window.std()
+        if deviation<0.3:
+            continue
+        match=np.fft.irfft(spectrum*np.conj(np.fft.rfft((window-window.mean())/deviation,size)),size)[:i-width+1]
+        if (match/width/spread[:i-width+1]).max()>0.93:
+            drop[i:i+width]=True
+    result=pcm.copy()
+    result[:n*step][np.repeat(drop,step)]=0
+    return result
+
 def transcribe(job):
     exam,part,digest=job
     source=root.parent/'izvori-skripti'/'objekti'/digest[:2]/digest
     pcm=np.frombuffer(subprocess.check_output(['ffmpeg','-loglevel','error','-i',str(source),'-f','f32le','-ac','1','-ar',str(RATE),'-']),dtype='<f4')
     result=[]
+    pcm=unique(pcm)
     for a,b in speech(pcm):
         stream=model.create_stream()
         stream.accept_waveform(RATE,pcm[a:b])

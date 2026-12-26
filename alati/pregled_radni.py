@@ -5,14 +5,19 @@ python alati/pregled_radni.py slika SHA256 STR  prikaz stranice za skenove, form
 python alati/pregled_radni.py provjeri KEM      provjeri kratke retke bez zapisa
 python alati/pregled_radni.py spremi KEM        provjeri kratke retke pregleda i zapiši analiza/<predmet>/pregled
 
+Za slušanje se uz stranicu dodaje mjesto u snimci: 7@3:45 = dio 3, 45. sekunda, ili 7@p2 = 2. stranica
+službenoga prijepisa.
+
 Kratki redak: ID;stranice;ishod;poglavlje;ključ;status;obrazloženje
 stranice: prazno za stranicu iz popisa ili 4-5 · ključ: k1.2 = kandidat 1, stranica 2 · više oznaka odvaja |
 """
 from collections import defaultdict,Counter
 from concurrent.futures import ThreadPoolExecutor
 import csv
+import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 import pymupdf as fitz
@@ -95,10 +100,34 @@ def ocr(plan):
         list(pool.map(recognize,jobs))
     print(plan,'OCR stranica',len(jobs))
 
+def recordings():
+    result=defaultdict(list)
+    for r in rows('rokovi-obradeni/Raspored-snimki.csv'):
+        if not r['Status'].startswith(('Isključiti','Zasebna')):
+            result[r['Ispit']].append((int(r['Broj dijela'] or 0),r['Snimka SHA256']))
+    return {k:sorted(v) for k,v in result.items()}
+
+def heard(parts):
+    """Strojni prijepis po dijelovima; ponovljeni odsječci zapisuju se samo jednom."""
+    seen=[]
+    for part,digest in parts:
+        source=work/'zvuk'/(digest+'.json')
+        if not source.is_file():
+            yield f'-- dio {part}: NEMA STROJNOG PRIJEPISA'
+            continue
+        lines=[]
+        for begin,_,said in json.loads(source.read_text()):
+            tokens=set(re.findall(r'\w{3,}',said.lower()))
+            again=len(tokens)>5 and any(len(tokens&x)/len(tokens)>0.85 for x in seen)
+            if not again:
+                lines.append(f'{part}:{begin:.0f} {said}')
+                seen.append(tokens)
+        yield f'-- dio {part}\n'+'\n'.join(lines)
+
 def prepare(plan):
     folder=work/plan
     (folder/'out').mkdir(parents=True,exist_ok=True)
-    data,available=items(plan),keys()
+    data,available,sound=items(plan),keys(),recordings()
     exams=defaultdict(list)
     for k,v in data.items():
         exams[v[0]].append((k,*v[1:]))
@@ -118,6 +147,8 @@ def prepare(plan):
                     continue
                 for page,body in text(h):
                     print(f'-- k{n}.{page}\n{body}',file=f)
+            if any(part=='Slušanje' for _,part,*_ in questions) and not any('PRIJEPIS' in x[2] for x in available[exam]):
+                print('--- STROJNI PRIJEPIS (dio:sekunda, ponavljanja izostavljena)',*heard(sound.get(exam,[])),sep='\n',file=f)
             books=defaultdict(lambda:defaultdict(list))
             for k,part,page,h,_ in questions:
                 books[h][page].append(k+(f' ({part})' if part in ('Pisanje','esej','Slušanje') else ''))
@@ -132,7 +163,8 @@ def prepare(plan):
 
 def save(plan,write=True):
     subject=plan.split('-')[0]
-    data,available=items(plan),keys()
+    data,available,sound=items(plan),keys(),recordings()
+    transcripts={r['Ispit']:r['Prijepis SHA256'] for r in rows('rokovi-obradeni/Prijepisi.csv')}
     catalog={r['ID'] for r in rows(f'analiza/{plan}/Katalog.csv')}
     chapters={r['Poglavlje'] for r in rows(f'analiza/{plan}/Plan.csv')}
     expected=defaultdict(dict)
@@ -160,6 +192,23 @@ def save(plan,write=True):
                 problems.append('Nepoznat ili ponovljen ID '+k)
                 continue
             part,page,sha=expected[exam][k][1:4]
+            span,_,place=span.partition('@')
+            transcript=['','','','']
+            if part=='Slušanje':
+                official=transcripts.get(exam)
+                try:
+                    if official:
+                        assert place.startswith('p')
+                        a,_,b=place[1:].partition('-')
+                        transcript=[official,int(a),int(b or a),'Službeni prijepis']
+                    elif place:
+                        number,_,second=place.partition(':')
+                        digests=dict(sound[exam])
+                        transcript=[digests[int(number)],int(second),int(second),'Strojni prijepis']
+                    else:
+                        assert status=='Otvoreno'
+                except (ValueError,KeyError,AssertionError):
+                    problems.append(k+' mjesto u snimci '+place)
             first,_,last=(span or str(page)).partition('-')
             last=last or first
             if not (first.isdigit() and last.isdigit() and int(first)<=int(last)):
@@ -192,7 +241,7 @@ def save(plan,write=True):
                 problems.append(k+' sastavnica pisanja')
             if len(reason)<15:
                 problems.append(k+' obrazloženje')
-            result[k]=[k,first,last,codes,chapter,reason,digest,key_page,status]
+            result[k]=[k,first,last,codes,chapter,reason,digest,key_page,status,*transcript]
         missing=set(expected[exam])-set(result)
         if missing:
             problems.append(f'Nedostaje {len(missing)}: '+', '.join(sorted(missing)[:8]))
@@ -201,10 +250,15 @@ def save(plan,write=True):
             print(exam,'NIJE SPREMLJENO',*problems[:12],sep='\n  ')
             continue
         if write:
-            with (destination/f'Kontekst-{exam}.csv').open('w',encoding='utf-8-sig',newline='') as f:
-                w=csv.writer(f,delimiter=';')
-                w.writerow(HEAD)
-                w.writerows(result[k] for k in expected[exam])
+            for kind in ('Kontekst','Slusanje'):
+                selected=[result[k] for k in expected[exam] if (expected[exam][k][1]=='Slušanje')==(kind=='Slusanje')]
+                if not selected:
+                    continue
+                extra=['Zvuk SHA256','Mjesto od','Mjesto do','Dokaz slušanja'] if kind=='Slusanje' else []
+                with (destination/f'{kind}-{exam}.csv').open('w',encoding='utf-8-sig',newline='') as f:
+                    w=csv.writer(f,delimiter=';')
+                    w.writerow(HEAD+extra)
+                    w.writerows(r[:len(HEAD)+len(extra)] for r in selected)
         total.update('Djelomično' if r[8]=='Potvrđeno' and r[5].startswith('Djelomično.') else r[8] for r in result.values())
     print(plan,dict(total),'neispravnih datoteka',faults)
     return faults

@@ -103,6 +103,8 @@ def generate():
     credit={r['ID ili kandidat']:r for r in rows(dest/'Odluke-bodovanje.csv')
             if r['Provjera']=='Provjerena odluka i knjižica' and r['Opseg odluke'].startswith('Bod svima')}
     transcripts={(r['Ispit'],r['Knjižica SHA256']):r['Prijepis SHA256'] for r in rows(dest/'Prijepisi.csv')}
+    recordings={(r['Ispit'],r['Snimka SHA256']) for r in rows(dest/'Raspored-snimki.csv')}
+    durations={r['SHA256']:float(r['Završno vrijeme u sekundama']) for r in rows(dest/'Snimke.csv') if r['Provjera']=='Dekodirano'}
     result={}
     for subject in sorted({subject_of(v[1]) for v in data.values()}):
         folder=root/'analiza'/subject/'pregled'
@@ -116,7 +118,15 @@ def generate():
                     assert e==edition and subject_of(plan)==subject and k not in result,k
                     assert (pack,sha) in packets and 1<=int(r['Od stranice'])<=int(r['Do stranice'])<=pages(sha),k
                     assert (part=='Slušanje')==(kind=='Slusanje'),k
-                    if part=='Slušanje':
+                    if part=='Slušanje' and 'Dokaz slušanja' in r:
+                        source,proof=r['Zvuk SHA256'],r['Dokaz slušanja']
+                        if proof=='Službeni prijepis':
+                            assert transcripts[e,sha]==source and 1<=int(r['Mjesto od'])<=int(r['Mjesto do'])<=pages(source),k
+                        elif proof=='Strojni prijepis':
+                            assert (e,source) in recordings and int(r['Mjesto od'])<=durations[source],k
+                        else:
+                            assert r['Status']=='Otvoreno',k
+                    elif part=='Slušanje':
                         tr=r['Prijepis SHA256']
                         assert transcripts[e,sha]==tr and (pack,tr) in packets,k
                         assert 1<=int(r['Prijepis od'])<=int(r['Prijepis do'])<=pages(tr),k

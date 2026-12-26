@@ -235,5 +235,80 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
         writer.writerow(['Plan','Zapisa',*fields,'Samo programski prijedlog','Bez prijedloga i pregleda'])
         writer.writerows(evidence)
 
+MARK={'Spojen':'✓','Otvoren':'otvoren','Nerazriješen':'?'}
+
+def pulls(subject,repo,data):
+    found=[r for r in data if r['Repozitorij']==repo and subject in r['Predmeti'].split('|')]
+    if not found:
+        return '—'
+    merged=[r for r in found if r['Stanje']=='Spojen']
+    rest=[r for r in found if r['Stanje']!='Spojen']
+    parts=[]
+    if len(merged)>3:
+        parts.append(link(f'{len(merged)} spojenih','rokovi-obradeni/PR-ovi.csv'))
+    else:
+        parts+=[f"[#{r['PR']}]({r['Poveznica']}) ✓" for r in merged]
+    parts+=[f"[#{r['PR']}]({r['Poveznica']}) {MARK[r['Stanje']]}" for r in rest]
+    return ' · '.join(parts)
+
+def short():
+    """Jedan redak po planu za čitanje na mobitelu; brojevi dolaze iz Dokazi-veza.csv."""
+    archive={r['Plan']:r for r in rows('rokovi-obradeni/Arhiva.csv')}
+    data=list(rows('rokovi-obradeni/PR-ovi.csv'))
+    evidence={r['Plan']:r for r in rows('rokovi-obradeni/Dokazi-veza.csv')}
+    names={p['Plan']:p for p in rows('analiza/Predmeti.csv')}
+    number=lambda r,*k:sum(int(r[x]) for x in k)
+    todo=lambda r:number(r,'Samo programski prijedlog','Bez prijedloga i pregleda')
+    ready=[k for k,r in evidence.items() if not todo(r)]
+    total=sum(int(r['Zapisa']) for r in evidence.values())
+    left=sum(todo(r) for r in evidence.values())
+    yield '# Maturiraj · napredak za maturu 2027.\n'
+    yield f'**Faze 1–4:** pojedinačno je pregledano {total-left:,} od {total:,} zapisa. Bez preostalih zapisa je {len(ready)} od {len(evidence)} planova.\n'.replace(',','.')
+    yield 'Pregled su izradili modeli prema službenoj knjižici, ključu i katalogu. Nije zamjena za potvrdu predmetnoga stručnjaka.\n'
+    yield '| Plan | 1–3 Izvori i zadatci | 4 Veze s ishodom | Iznimke | 5–6 Skripte | 7 Ispiti | 8 Aplikacija | Dalje |'
+    yield '|---|---|---|---|---|---|---|---|'
+    for k,r in evidence.items():
+        subject=k.split('-')[0]
+        a=archive[k]
+        notes=f'analiza/{subject}/pregled/README.md'
+        if not (root/notes).is_file():
+            notes='rokovi-obradeni/Status-sastavnica.csv'
+        pending=todo(r)
+        done=int(r['Zapisa'])-pending
+        sources=link(a['Dohvaćeni s prilogom']+'/'+a['Evidentirani paketi']+' paketa','analiza/'+k+'/Ulazi.csv')
+        sources+=' · '+link(f"{done}/{r['Zapisa']}"+('' if pending else ' ✓'),notes)
+        links=f"{r['Potvrđeno']} punih · {r['Djelomična veza']} djelom."
+        exceptions=number(r,'Otvoreno','Crtice')
+        script,exam,app=(pulls(subject,x,data) for x in ('skripte','ispiti','app'))
+        if pending:
+            step=f'Pregledati još {pending} zapisa'
+        elif script=='—':
+            step='Izraditi skriptu prema [planu]('+f'predmeti/{k}.md)'
+        elif 'otvoren' in script:
+            step='Pregledati otvoreni PR skripte'
+        elif app=='—':
+            step='Uvrstiti skriptu u izdanje aplikacije'
+        else:
+            step='Provjeriti izdanje u pregledniku'
+        yield '| '+' | '.join([f"[{names[k]['Predmet']}](predmeti/{k}.md)",sources,links,link(exceptions,'rokovi-obradeni/Otvorene-stavke.csv') if exceptions else '0',script,exam,app,step])+' |'
+    yield '''
+**Kako čitati.** Paketi: dohvaćeni / evidentirani na ncvvo.hr (razlika su uglavnom nedostupni pragovi). Pune veze: ključ, ishod i poglavlje se slažu. Djelomične: današnji ishod pokriva samo dio zadatka. Iznimke: sporan ili neobjavljen ključ, svaka s razlogom, ne bodovati automatski. PR: ✓ spojen, „otvoren” čeka pregled, „?” zatvoren ili ima sukob. Crtica: nema PR-a po predmetu.
+
+[Sve pojedinosti po fazama](Napredak-pojedinosti.md) · [Otvorene stavke](rokovi-obradeni/Otvorene-stavke.csv) · [Prosudbe](rokovi-obradeni/Prosudbe.csv) · [PR-ovi](rokovi-obradeni/PR-ovi.csv) · [Raspodjela veza](rokovi-obradeni/Dokazi-veza.csv) · [Katalozi i vremenici](rokovi-obradeni/Katalozi/README.md) · [Obnova](Obnova.md)'''
+
+def exceptions():
+    """Popis svih otvorenih stavki s vrstom iznimke; vrste su u analiza/Vrste-iznimki.csv."""
+    kinds={r['ID']:r['Vrsta'] for r in rows('analiza/Vrste-iznimki.csv')}
+    result=[[plan_of(r['ID']),r['ID'],kinds.get(r['ID'],'Nerazvrstano'),r['Obrazloženje'],r['Od stranice'],r['Stranica ključa'],r['NCVVO']] for r in rows('rokovi-obradeni/Prosudbe.csv') if r['Status']=='Otvoreno']
+    for r in rows('rokovi-obradeni/HRV/Provjerene-veze.csv'):
+        if r['Odluka'].startswith('Otvoreno') or 'crtice' in r['Odluka']:
+            result.append(['HRV',r['ID'],'Ključ nije objavljen',r['Odluka'],r.get('PDF stranica',''),'',r.get('NCVVO','')])
+    with (root/'rokovi-obradeni/Otvorene-stavke.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        w=csv.writer(f)
+        w.writerow(['Plan','ID','Vrsta iznimke','Razlog','Stranica knjižice','Stranica ključa','NCVVO'])
+        w.writerows(sorted(result))
+
 if __name__=='__main__':
-    (root/'NAPREDAK.md').write_text('\n'.join(report())+'\n',encoding='utf-8')
+    (root/'Napredak-pojedinosti.md').write_text('[Kratka tablica](NAPREDAK.md)\n\n'+'\n'.join(report())+'\n',encoding='utf-8')
+    exceptions()
+    (root/'NAPREDAK.md').write_text('\n'.join(short())+'\n',encoding='utf-8')
