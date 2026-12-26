@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2020-I-1;4;4;MAT-B-09-001|MAT-B-09-006;MAT-B P01;Provjerava se pripadnost ponuđenih brojeva otvorenom intervalu.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-2;4;4;MAT-B-09-001;MAT-B P01;Ostatak se dobiva cjelobrojnim dijeljenjem zadanih brojeva.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-3;4;4;MAT-B-09-007;MAT-B P02;Udio osjenčane površine iz skice prikazuje se postotkom cjeline.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-4;5;5;MAT-B-09-007;MAT-B P02;Udio jedne vrste grožđa dopunjuje se do cjeline i zapisuje kao omjer vrsta.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-5;5;5;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Prosjek i poznate učestalosti zadaju jednadžbu za nedostajući broj obitelji.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-6;5;5;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Rješava se linearna jednadžba i zaokružuje rješenje na zadani broj decimala.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-7;6;6;MAT-B-10-014;MAT-B P14;Djelomično. Prepoznaje se mreža piramide prema bazi i pobočkama, što prethodi računanju oplošja.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-8;7;7;MAT-B-10-011;MAT-B P08;Uspoređuju se nagibi i odsječci triju pravaca prema zadanim jednadžbama.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-9;7;7;;;Smještaju se jednaki krugovi unutar pravokutnika. Problem pakiranja nije obuhvaćen izravnim ishodom kataloga.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Povijesna iznimka
+MAT-B-2020-I-10;7;7;MAT-B-10-014;MAT-B P14;Iz jednakostranične baze i bočnog brida izračunava se volumen prizme.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-11;8;8;MAT-B-10-001|MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Svojstvo pada linearne funkcije omogućuje usporedbu vrijednosti za ponuđene argumente.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-12;8;8;MAT-B-09-001|MAT-B-09-002;MAT-B P01|MAT-B P03;Verbalni postupak prevodi se u brojčani račun s razlomkom i kvadratom.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-13;9;9;MAT-B-09-007;MAT-B P02;Razlika duljina koraka povezuje se s danim relativnim smanjenjem radi računanja duljine.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-14;9;9;MAT-B-09-007;MAT-B P02;Jednostavnija jednadžba daje prvu varijablu potrebnu za traženo rješenje sustava.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-15;10;10;MAT-B-10-003;MAT-B P09;Iz tjemena i označenih točaka prepoznaje se pravilo kvadratne funkcije.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-16;10;10;MAT-B-09-007|MAT-B-10-002;MAT-B P02|MAT-B P08;Promjena prodajne cijene prenosi se na jediničnu zaradu i ukupnu zaradu za novu količinu.;424016c56d380cb4da14448e32fb5dbd223f00c059faa663017b1a34e6c8b6a6;1;Potvrđeno
+MAT-B-2020-I-17;11;11;MAT-B-09-001;MAT-B P01;Aritmetička sredina označava se polovištem dužine na brojevnom pravcu. Ključ je grafički.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-18;11;11;MAT-B-09-003|MAT-B-09-001;MAT-B P03|MAT-B P01;Izračunava se zadani brojevni izraz s korijenom i razlomkom.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-19;12;12;MAT-B-09-009|MAT-B-09-008;MAT-B P06|MAT-B P05;Zasebno se rješavaju kvadratna jednadžba i linearna nejednadžba.;;;Skupina
+MAT-B-2020-I-19.1;12;12;MAT-B-09-009;MAT-B P06;Izlučivanjem zajedničkoga faktora dobivaju se oba korijena nepotpune kvadratne jednadžbe.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-19.2;12;12;MAT-B-09-008;MAT-B P05;Linearna se nejednadžba sređuje skupljanjem članova s nepoznanicom.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-20;12;12;MAT-B-09-005;MAT-B P04;Odvojeno se vrednuje binomni izraz i određuje koeficijent nakon množenja.;;;Skupina
+MAT-B-2020-I-20.1;12;12;MAT-B-09-005;MAT-B P04;Uvrštavaju se vrijednosti u binomni izraz i računa se kvadrat.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-20.2;12;12;MAT-B-09-005;MAT-B P04;Nakon množenja algebarskih faktora očitava se koeficijent tražene potencije.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-21;13;13;MAT-B-09-005;MAT-B P04;Zasebno se preuređuje formula i sređuje algebarski razlomak.;;;Skupina
+MAT-B-2020-I-21.1;13;13;MAT-B-09-005;MAT-B P04;Preuređivanjem formule izdvaja se nepoznanica iz zagrade.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-21.2;13;13;MAT-B-09-005;MAT-B P04;Članovi se svode na zajednički nazivnik i sređuju u jedan algebarski razlomak.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-22;13;13;MAT-B-10-012;MAT-B P12;Odvojeno se računaju duljina stranice pravokutnika i kut uz paralelne pravce.;;;Skupina
+MAT-B-2020-I-22.1;13;13;MAT-B-10-012;MAT-B P12;Djelomično. Druga stranica pravokutnika izvodi se Pitagorinim poučkom iz jedne stranice i dijagonale.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-22.2;13;13;;;Tražena mjera dobiva se iz kutova uz paralelne polupravce, što nije zaseban ishod sadašnjega kataloga.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Povijesna iznimka
+MAT-B-2020-I-23;14;14;MAT-B-10-001|MAT-B-10-011|MAT-B-09-007;MAT-B P08|MAT-B P02;Zasebno se crta linearni graf i određuje argument iz vrijednosti funkcije.;;;Skupina
+MAT-B-2020-I-23.1;14;14;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Graf pravca crta se prema dvama zadanim uređenim parovima. Ključ je grafički.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-23.2;14;14;MAT-B-10-001|MAT-B-09-007;MAT-B P08|MAT-B P02;Zadana vrijednost linearne funkcije daje jednadžbu za argument.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-24;15;15;MAT-B-09-001|MAT-B-09-002;MAT-B P01|MAT-B P03;Zasebno se uspoređuju razlomci i sređuje izraz s potencijama desetice.;;;Skupina
+MAT-B-2020-I-24.1;15;15;MAT-B-09-001;MAT-B P01;Dva razlomka određuju stroge granice za prirodni brojnik pri zadanom nazivniku.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-24.2;15;15;MAT-B-09-002;MAT-B P03;Izlučivanjem potencije desetice pojednostavnjuje se brojevni izraz.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-25;15;15;MAT-B-09-009|MAT-B-09-010|MAT-B-09-002|MAT-B-09-011;MAT-B P06|MAT-B P03|MAT-B P10;Zasebno se sastavlja primjer kvadratne jednadžbe i računa linearni parametar.;;;Skupina
+MAT-B-2020-I-25.1;15;15;MAT-B-09-009|MAT-B-09-010;MAT-B P06;Bira se primjer para korijena u zadanom omjeru i sastavlja odgovarajuća jednadžba.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-25.2;15;15;MAT-B-09-002|MAT-B-09-011;MAT-B P03|MAT-B P10;Djelomično. Poznata potencija broja deset daje linearni uvjet na eksponent, bez konteksta modeliranja.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-26;16;16;MAT-B-09-009|MAT-B-09-007|MAT-B-10-003;MAT-B P06|MAT-B P02|MAT-B P09;Geometrijski i poslovni model povezuju se s kvadratnim računanjem.;;;Skupina
+MAT-B-2020-I-26.1;16;16;MAT-B-09-009|MAT-B-09-007;MAT-B P06|MAT-B P02;Iz gustoće sadnje dobiva se površina, a odnos stranica daje kvadratnu jednadžbu za dimenzije.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-26.2;16;16;MAT-B-10-003;MAT-B P09;Najveća dobit iz kvadratnog modela nalazi se u tjemenu parabole.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-27;17;17;MAT-B-10-015|MAT-B-09-007|MAT-B-10-002;MAT-B P16|MAT-B P02|MAT-B P08;Ista prehrambena tablica služi za energetsku vrijednost, sastav napitka i pretvorbu jedinica.;;;Skupina
+MAT-B-2020-I-27.1;17;17;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Tablična energetska vrijednost porcije razmjerno se prenosi na traženu količinu.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-27.2;17;17;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Tablični sastavi pojedinih sastojaka skaliraju se prema masama pa zbrajaju.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-27.3;17;17;MAT-B-10-002|MAT-B-09-007;MAT-B P08|MAT-B P02;Zadana pretvorba energije zapisuje se kao linearno pravilo s faktorom pretvorbe.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-28;18;19;MAT-B-10-010|MAT-B-09-009|MAT-B-10-012;MAT-B P11|MAT-B P06|MAT-B P12;Zasebno se računaju ravninska površina, koordinatna udaljenost i najkraći put u trokutu.;;;Skupina
+MAT-B-2020-I-28.1;18;18;;;Površina upisanog četverokuta određuje se rastavljanjem kvadrata na skici. Izravan ishod nije u katalogu.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Povijesna iznimka
+MAT-B-2020-I-28.2;18;18;MAT-B-10-010|MAT-B-09-009;MAT-B P11|MAT-B P06;Djelomično. Koordinatna udaljenost daje dvije apscise, a dopušteni kvadrant određuje predznak.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno
+MAT-B-2020-I-28.3;19;19;MAT-B-09-009|MAT-B-10-012;MAT-B P06|MAT-B P12;Površina pravokutnog trokuta i ukupna duljina rute daju uvjete za nepoznate duljine.;476a1730e6f99d99def568c6de1178af166269441f51a1e5cf3a9dba2d506d78;1;Potvrđeno

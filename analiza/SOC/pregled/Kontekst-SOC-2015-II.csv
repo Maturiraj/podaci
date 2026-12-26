@@ -1,0 +1,61 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2015-II-P1;4;4;SOC-09-011;S08;Teorija se razvrstava prema obuhvatu analize na razini cijeloga društva.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P2;4;4;SOC-11-014;S06;Giddensova se teorija prepoznaje po uzajamnom utjecaju djelovanja i strukture.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P3;4;4;SOC-09-013;S08;Autor se utvrđuje prema objašnjenju društvenog razvoja evolucijom.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P4;4;4;SOC-09-012;S08;Predstavnik se razvrstava u interakcionističku perspektivu.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P5;5;5;SOC-09-003;S03;Metoda se prepoznaje prema podacima s pomoću kojih je Weber povezao religiju i gospodarstvo.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P6;5;5;SOC-10-008;S14;Perspektiva se prepoznaje po tumačenju skrivenoga školskog programa kao mehanizma nejednakosti.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P7;5;5;SOC-11-004;S21;Primarna grupa prepoznaje se po stalnoj interakciji i emocionalnim vezama među malobrojnim članovima.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P8;5;5;SOC-11-012;S24;Djelomično. Organizacija se prema Etzioniju razvrstava po vrsti poticaja za sudjelovanje.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P9;5;5;SOC-09-006;S05;Ponuđeno se obilježje razvrstava prema razlikovanju tradicionalnog i modernog društva.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P10;6;6;SOC-10-010;S15;Međugeneracijska se pokretljivost prepoznaje prema usporedbi položaja roditelja i djece.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P11;6;6;SOC-10-009;S14;Stratifikacijski se sustav određuje prema gotovo potpunoj zatvorenosti položaja.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P12;6;6;SOC-10-005;S12;Teorija se prepoznaje prema razlikovanju devijantnosti prije i nakon društvenog označavanja.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P13;6;6;SOC-11-006;S22;Moda i glasine razvrstavaju se prema raspršenom obliku kolektivnog ponašanja.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P14;6;6;SOC-10-001;S09;Kulturna sastavnica prepoznaje se po propisivanju pravilnoga ponašanja u situaciji.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P15;7;7;SOC-10-002;S10;Djelomično. Obred se prepoznaje prema prelasku pojedinca u novi društveni položaj.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P16;7;7;SOC-11-023;S26;Promjena kulture razlikuje se prema djelomičnom prihvaćanju obrazaca druge skupine.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P17;7;7;SOC-10-001;S09;Baština se razvrstava prema vrsti kulture kojoj pripada.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P18;7;7;SOC-11-009;S23;Resocijalizacija se razlikuje prema izmjeni prethodno naučenih obrazaca.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P19;7;7;SOC-10-011;S16;Vrsta identiteta identificira se prema mogućnosti da bude rano zadana ili naknadno stečena.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P20;8;8;SOC-10-016;S17;Obitelj se razlikuje prema liniji nasljeđivanja i računanja srodstva.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P21;8;8;SOC-11-015;S25;Djelomično. Razlikuje se vrsta obrazovanja unutar jedne temeljne društvene institucije.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P22;8;8;SOC-10-022;S18;Uspoređuju se formalni oblik braka i neformalni zajednički život.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P23;8;8;;;Traži se naziv ideologije prema odnosu prema privatnom vlasništvu, bez obrazloženja društvene nejednakosti.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Povijesna iznimka
+SOC-2015-II-P24;8;8;SOC-11-015;S25;Djelomično. Prepoznaje se organizacija civilnog društva kao primjer sudjelovanja u javnim institucijama.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P25;9;9;SOC-09-008;S05;Povijesni tip društva određuje se prema kapitalizmu i urbanizaciji.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P26;9;9;SOC-11-015;S25;Djelomično. Određuje se politički poredak prema tome koju ulogu daje civilnom društvu.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P27;9;9;;;Traži se naziv posebne religijske organizacije kroz veličinu i ustroj, bez usporedbe temeljnih institucija.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Povijesna iznimka
+SOC-2015-II-P28;9;9;SOC-09-008;S05;Djelomično. Provjerava se jedno obilježje konkretnoga modela industrijske proizvodnje.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P29;9;9;;;Traži se naziv demografske razlike između doseljenih i odseljenih, bez rada s podatcima.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Povijesna iznimka
+SOC-2015-II-P30;10;10;SOC-11-021;S26;Načelo održivoga razvoja primjenjuje se na gospodarsko djelovanje.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P31;11;11;SOC-09-003;S03;Navode se metode koje se mogu koristiti u dvjema društvenim znanostima.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P32;11;11;SOC-09-011|SOC-09-012;S08|S08;Razlikuju se teorijska perspektiva Thomasova teorema i autor koji razlikuje društvene funkcije.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P33;11;11;SOC-11-012|SOC-09-011;S24|S08;Objašnjava se društvena struktura te identificira perspektiva usmjerena na mikrorazinu.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P34;11;11;SOC-09-013;S08;Razlikuju se dva klasična autora prema objašnjenju kapitalizma i ulozi religije ili društvene strukture.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P35;12;12;SOC-09-013;S08;Navode se dvije sastavnice Weberova idealnog tipa formalne organizacije.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P36;12;12;SOC-10-005;S12;Djelomično. Traži se autorstvo funkcionalnih tumačenja devijantnosti, bez objašnjenja teorije.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;1;Potvrđeno
+SOC-2015-II-P37;12;12;SOC-11-015|SOC-10-017;S25|S17;Objašnjava se uloga institucija u cjelini i specificira obitelj prema društvenim funkcijama.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P38;12;12;SOC-10-008;S14;Razlikuju se kritika stratifikacije i kriterij funkcionalističkog raspoređivanja položaja.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P39;12;12;SOC-10-005;S12;Povezuju se temeljni pojam dvaju autora i perspektiva interakcije u tumačenju devijantnosti.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P40;13;13;SOC-10-002;S10;Djelomično. Navode se dvije vrste rituala prema ulozi u integraciji, bez usporedbe među društvima.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P41;13;13;SOC-10-005;S12;Imenuju se dva mikrosociološka objašnjenja povezanosti devijantnosti i pripadnosti skupini.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P42;13;13;SOC-11-023;S26;Razlikuju se dva procesa kulturne promjene prema opsegu izmjene prethodnih obrazaca.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P43;13;13;SOC-11-010;S23;Prepoznaju se najvažniji čimbenik primarne i formalni čimbenik sekundarne socijalizacije.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P44;13;13;SOC-10-016;S17;Obitelji se razlikuju prema podjeli moći.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P45;14;14;SOC-10-023|SOC-10-022;S18|S18;Razlikuju se bračno pravilo vezano uz srodstvo i alternativa formalnomu braku.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P46;14;14;;;Traže se poseban oblik religioznosti i ideologija prema stavu o toleriranju vjera. Ne traži se analiza temeljnih društvenih institucija ni kulturne promjene.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Povijesna iznimka
+SOC-2015-II-P47;14;14;SOC-11-007;S22;Navode se primjeri starih i novih pokreta prema području i cilju njihova djelovanja.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P48;14;14;SOC-09-013;S08;Prepoznaju se posebni elementi Weberova tumačenja države i moći.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P49;14;14;SOC-10-008;S14;Dvije klasne skupine povezuju se s Marxovim objašnjenjem načina proizvodnje.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P50;15;15;SOC-11-021;S26;Djelomično. Provjerava se autorstvo pojma suvremenoga rizika, bez njegova opisa.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P51;16;16;SOC-09-013;S07;Određuju se područja Comteova istraživanja i Weberov postupak te objašnjava razvitak klasne svijesti prema Marxu.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P52;16;16;SOC-09-008|SOC-09-013;S05|S08;Treba imenovati tip društva, opisati Castellsov informacijski model i povezati poseban povijesni pojam s autorom.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P53;17;17;SOC-11-004|SOC-11-012;S21|S24;Razvrstava se društvena organizacija i objašnjavaju pojmovi koji tumače birokratski ustroj.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;2;Potvrđeno
+SOC-2015-II-P54;17;17;SOC-11-007;S22;Treba objasniti kolektivno djelovanje, navesti posebnu tipologiju i imenovati pokret prema predmetu kritike.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;3;Potvrđeno
+SOC-2015-II-P55;18;18;SOC-11-008|SOC-10-011|SOC-09-013;S23|S16|S08;Povezuju se rana socijalizacija, primjer osobnoga identiteta i vrsta društvene solidarnosti.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;3;Potvrđeno
+SOC-2015-II-P56;18;18;SOC-11-008|SOC-11-009|SOC-09-012;S23|S23|S08;Objašnjava se društvena uloga socijalizacije i prepoznaju autor te proces važni za totalne institucije.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;3;Potvrđeno
+SOC-2015-II-P57;19;19;SOC-10-008|SOC-10-007;S14|S13;Različita teorijska tumačenja obrazovanja povezuju se s društvenim položajem i nejednakošću.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;3;Potvrđeno
+SOC-2015-II-P58;19;19;;;Traže se političke ideologije i njihove funkcije. Ne uspoređuju se sociološka objašnjenja društvenih odnosa.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;3;Povijesna iznimka
+SOC-2015-II-P59;20;20;SOC-09-008;S05;Djelomično. Provjeravaju se naziv posebne faze kapitalizma i obilježja organizacije proizvodnje u toj fazi.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;3;Potvrđeno
+SOC-2015-II-P60;20;20;SOC-09-003;S03;Navode se terenske metode i objašnjava vremenski ustroj longitudinalnog istraživanja.;83655101d625ce6c8eeb9a08967a623c341fd35e19cf595307fe16a09504e124;4;Potvrđeno

@@ -1,0 +1,63 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-A-2019-II-1;4;4;MAT-A-11-001;MAT-A P01;Uspoređuju se ponuđene tvrdnje o brojevnim vrijednostima i odnosima.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-2;4;4;MAT-A-11-007;MAT-A P03;Preuređivanjem formule i uklanjanjem nazivnika izdvaja se tražena veličina.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-3;5;5;MAT-A-11-011|MAT-A-11-008;MAT-A P04|MAT-A P07|MAT-A P01;Nultočke i orijentacija kvadratnog izraza određuju skup pozitivnosti.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-4;5;5;MAT-A-12-012;MAT-A P14;Traži se niz sa stalnom razlikom uzastopnih članova.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-5;5;5;MAT-A-13-011;MAT-A N3;Dva prosjeka ponderiraju se brojem utakmica u pripadnim razdobljima.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-6;6;6;MAT-A-11-007;MAT-A P03;Algebarski se izraz najprije sređuje, zatim vrednuje prema zadanoj uputi.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-7;6;6;MAT-A-11-012|MAT-A-12-003;MAT-A P04|MAT-A P07;Jedna nultočka kvadratne funkcije daje uvjet nulte diskriminante.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-8;6;6;MAT-A-13-009|MAT-A-13-008;MAT-A P09;Podatci sa skice povezuju se s trigonometrijskim računom nedostajuće stranice.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-9;7;7;MAT-A-13-004|MAT-A-13-008;MAT-A N2|MAT-A P09;Kut ravnine baze i pobočke određuje se u okomitom ravninskom presjeku piramide.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-10;7;7;MAT-A-11-013|MAT-A-12-006;MAT-A P08;Logaritamske jednakosti preuređuju se u eksponencijalni uvjet za nepoznatu bazu.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-11;7;7;MAT-A-13-005;MAT-A P12;Skalarni se umnožak s razlikom rastavlja, a kut i moduli daju međusobni skalarni umnožak.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-12;8;8;MAT-A-12-005;MAT-A P06;Ordinatne vrijednosti s grafa uspoređuju se prema ponuđenim nejednakostima.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-13;8;8;MAT-A-12-015;MAT-A P17;Djelomično. Okomiti pomak funkcije za konstantu povezuje se s nepromijenjenom derivacijom.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-14;9;9;MAT-A-13-002;MAT-A N1;Skica presavijanja povezuje slične trokute i razmjere između početnoga trokuta i završnog pravokutnika.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-15;9;9;MAT-A-11-009;MAT-A P04;Pretvorba jedinice brzine i zajednička udaljenost daju vremena putovanja potrebna za usporedbu.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-16;10;10;MAT-A-11-009;MAT-A P04;Dvije podčestice ispituju raspodjelu u omjeru i račun udjela.;;;Skupina
+MAT-A-2019-II-16.1;10;10;MAT-A-11-009;MAT-A P04;Ukupni iznos raspodjeljuje se prema zbroju omjernih dijelova.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-16.2;10;10;MAT-A-11-009;MAT-A P04;Iz postotka se dobiva broj finišera, a zadana podskupina izražava se u odnosu na taj broj.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-17;10;10;MAT-A-11-010|MAT-A-11-011|MAT-A-11-009;MAT-A P04|MAT-A P07;Zasebno se rješavaju jedna nejednadžba i sustav jednadžbi.;;;Skupina
+MAT-A-2019-II-17.1;10;10;MAT-A-11-010;MAT-A P04;Otvaraju se zagrade i poništavaju kvadratni članovi radi rješavanja linearne nejednadžbe.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-17.2;10;10;MAT-A-11-011|MAT-A-11-009;MAT-A P04|MAT-A P07;Zamjenom između jednadžbi sustav se svodi na uvjet za traženu vrijednost.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-18;11;11;MAT-A-11-001|MAT-A-11-008|MAT-A-12-012;MAT-A P01|MAT-A P14;Zasebno se broje cijeli brojevi i određuje član geometrijskoga niza.;;;Skupina
+MAT-A-2019-II-18.1;11;11;MAT-A-11-001|MAT-A-11-008;MAT-A P01;Uvjet zadane nejednakosti određuje raspon u kojem se broje cijeli brojevi.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-18.2;11;11;MAT-A-12-012;MAT-A P14;Prvi i četvrti član određuju kvocijent, koji se primjenjuje na drugi član.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-19;11;11;MAT-A-11-001|MAT-A-11-009;MAT-A P01|MAT-A P04;Zasebno se određuje zajednički višekratnik i modelira prelijevanje ulja.;;;Skupina
+MAT-A-2019-II-19.1;11;11;MAT-A-11-001;MAT-A P01;Najmanji zajednički višekratnik određuje prvi istodoban primitak svih triju nagrada.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-19.2;11;11;MAT-A-11-009;MAT-A P04;Jednakost količina nakon prelijevanja i ukupni volumen daju linearni sustav.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-20;12;12;MAT-A-12-001|MAT-A-13-006;MAT-A P06|MAT-A P10;Zasebno se upotpunjuje tablica linearne funkcije i nalazi okomit pravac.;;;Skupina
+MAT-A-2019-II-20.1;12;12;MAT-A-12-001;MAT-A P06;Dva poznata tablična para određuju pravilo i nedostajući argument.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-20.2;12;12;MAT-A-13-006;MAT-A P10;Uvjet okomitosti određuje nagib, a prolazak ishodištem daje odsječak.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-21;12;12;MAT-A-13-007|MAT-A-12-015|MAT-A-13-006;MAT-A P10|MAT-A P17;Zasebno se određuje polumjer kružnice i jednadžba tangente parabole.;;;Skupina
+MAT-A-2019-II-21.1;12;12;MAT-A-13-007;MAT-A P10;Dovršavanjem kvadrata u jednadžbi kružnice određuje se njezin polumjer.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-21.2;12;12;MAT-A-12-015|MAT-A-13-006;MAT-A P17|MAT-A P10;Prepoznaje se grana parabole prema predznaku ordinate, određuje se nagib i zapisuje jednadžba tangente.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-22;13;13;MAT-A-12-004|MAT-A-11-008|MAT-A-11-013;MAT-A P06|MAT-A P01|MAT-A P08;Odvojeno se određuje domena i rješava eksponencijalna jednadžba.;;;Skupina
+MAT-A-2019-II-22.1;13;13;MAT-A-12-004|MAT-A-11-008;MAT-A P06|MAT-A P01;Zajedno se provjeravaju korijenski i nazivnički uvjeti domene.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-22.2;13;13;MAT-A-11-013;MAT-A P08;Eksponencijalni se faktori preuređuju u jednakost potencije i zadane konstante.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-23;13;13;MAT-A-12-009;MAT-A P09;Zasebno se računaju period tangensa i crta graf kosinusa.;;;Skupina
+MAT-A-2019-II-23.1;13;13;MAT-A-12-009;MAT-A P09;Faktor argumenta određuje temeljni period tangensne funkcije.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-23.2;13;13;MAT-A-12-009;MAT-A P09;Amplituda i karakteristične točke omogućuju crtež kosinusne funkcije na intervalu. Ključ je grafički.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-24;14;14;MAT-A-13-008|MAT-A-13-005;MAT-A P09|MAT-A P12;Zasebno se primjenjuju trigonometrijski omjer i linearna kombinacija vektora.;;;Skupina
+MAT-A-2019-II-24.1;14;14;MAT-A-13-008;MAT-A P09;Iz katete i nasuprotnog kuta računa se hipotenuza pomoću sinusa.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-24.2;14;14;MAT-A-13-005;MAT-A P12;Zadani omjer na dijagonali i pravilo zbrajanja vektora daju traženu linearnu kombinaciju.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-25;15;16;MAT-A-13-003|MAT-A-13-009|MAT-A-13-010;MAT-A P13|MAT-A P09|MAT-A P11;U skupini su kružni kut, stranica trokuta i pobočje prizme.;;;Skupina
+MAT-A-2019-II-25.1;15;15;MAT-A-13-003;MAT-A P13;Položaj tangenti i polumjera u diralištima određuje traženi kut u skici četverokuta.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-25.2;15;15;MAT-A-13-009;MAT-A P09;Podatci sa skice određuju trokutne omjere potrebne za duljinu stranice.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-25.3;16;16;MAT-A-13-010;MAT-A P11;Opseg trokutne baze i visina daju površinu pobočja uspravne prizme.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-26;16;16;MAT-A-12-006|MAT-A-12-004|MAT-A-12-005|MAT-A-12-011;MAT-A P08|MAT-A P06;Ista logaritamska funkcija služi za domenu, presjek s osi i kompoziciju.;;;Skupina
+MAT-A-2019-II-26.1;16;16;MAT-A-12-006|MAT-A-12-004;MAT-A P08|MAT-A P06;Domena se određuje iz dopuštenosti argumenta zadane logaritamske funkcije.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-26.2;16;16;MAT-A-12-006|MAT-A-12-005;MAT-A P08|MAT-A P06;Presjek s ordinatnom osi dobiva se vrednovanjem pravila u nuli.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-26.3;16;16;MAT-A-12-006|MAT-A-12-011;MAT-A P08|MAT-A P06;U sastavu se poništavaju eksponencijalna i logaritamska operacija s usklađenim bazama.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-27;17;17;MAT-A-12-015|MAT-A-12-006|MAT-A-11-010|MAT-A-12-005|MAT-A-12-004;MAT-A P17|MAT-A P08|MAT-A P04|MAT-A P06;U skupini se povezuju derivacija, rast eksponencijalne funkcije i parnost.;;;Skupina
+MAT-A-2019-II-27.1;17;17;MAT-A-12-015;MAT-A P17;Djelomično. Derivira se potencija sinusa kao predvještina veze derivacije s tangentom ili brzinom.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-27.2;17;17;MAT-A-12-006|MAT-A-11-010;MAT-A P08|MAT-A P04;Rast eksponencijalne funkcije postavlja uvjet na njezinu bazu i parametar.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-27.3;17;17;MAT-A-12-005|MAT-A-12-004;MAT-A P06;Prema domeni i simetriji nacrtanih grafova provjeravaju se parnost i neparnost svake funkcije.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-28;18;18;MAT-A-11-009;MAT-A P04;Jednadžba se uređuje prema koeficijentu nepoznanice i zasebno razmatra rubni parametar.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-29;19;23;MAT-A-13-013|MAT-A-11-007|MAT-A-13-008|MAT-A-13-003|MAT-A-11-003|MAT-A-11-013|MAT-A-12-006;MAT-A P15|MAT-A P03|MAT-A P09|MAT-A P13|MAT-A P01|MAT-A P08;U skupini su faktorijel, pravilni mnogokut, kompleksna ravnina, eksponencijalni račun i konika.;;;Skupina
+MAT-A-2019-II-29.1;19;19;MAT-A-13-013|MAT-A-11-007;MAT-A P15|MAT-A P03;Djelomično. Faktorijeli se rastavljaju na uzastopne faktore radi kraćenja, bez konteksta prebrojavanja.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-29.2;20;20;MAT-A-13-008|MAT-A-13-003;MAT-A P09|MAT-A P13;Sedmerokut se dijeli na sukladne središnje trokute i veličina stranice izvodi se iz površine.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-29.3;21;21;MAT-A-11-003|MAT-A-13-003;MAT-A P01|MAT-A P13;Uvjet na modul određuje disk, a uvjet na predznake realnog i imaginarnog dijela njegove kvadrante i površinu.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-29.4;22;22;MAT-A-11-013|MAT-A-12-006;MAT-A P08;Potencije se svode na usporedive baze, a povezana logaritamska veza daje drugu nepoznanicu.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno
+MAT-A-2019-II-29.5;23;23;;;Jednadžba se izvodi iz fokusa i direktrise konike s ekscentricitetom većim od jedan. Taj opis nije obuhvaćen ishodima.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Povijesna iznimka
+MAT-A-2019-II-30;24;25;MAT-A-12-017|MAT-A-12-005;MAT-A P17|MAT-A P06;Iz zadanoga minimuma i grafa određuju se parametri racionalne funkcije. Druga stacionarna vrijednost daje koordinate maksimuma.;3c19106df281afbb5d7e448addcf5b87673cdc458c7ee6f6747cd0abc9ef415b;1;Potvrđeno

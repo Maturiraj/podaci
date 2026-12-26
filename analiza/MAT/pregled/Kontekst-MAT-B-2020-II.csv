@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2020-II-1;4;4;MAT-B-09-001;MAT-B P01;Razvrstavaju se ponuđene vrijednosti prema cjelobrojnosti.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-2;4;4;MAT-B-09-006;MAT-B P01;Disjunkcija dviju nejednakosti zapisuje se kao unija intervala.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-3;5;5;MAT-B-09-007;MAT-B P02;Linearna jednadžba rješava se nakon svođenja razlomaka na zajednički nazivnik.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-4;5;5;MAT-B-09-002|MAT-B-09-007;MAT-B P03|MAT-B P02;Pretvorba nanometara u metre računa se množenjem odgovarajućom potencijom desetice.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-5;6;6;MAT-B-10-010;MAT-B P11;Djelomično. Udaljenost se računa iz koordinatnih razlika kao duljina spojnice.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-6;6;6;MAT-B-09-008;MAT-B P05;Nejednadžba se sređuje otvaranjem zagrada i uspoređuje s ponuđenim ekvivalentnim oblicima.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-7;6;6;MAT-B-09-007;MAT-B P02;Prije i nakon promjene pakiranja uspoređuju se jedinične cijene.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-8;6;6;MAT-B-10-008;MAT-B P13;Zadani omjer površina krugova vodi do omjera njihovih polumjera i opsega.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-9;7;7;;;Kut se određuje iz kutova uz paralelne dužine. Poseban ishod nije u katalogu.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Povijesna iznimka
+MAT-B-2020-II-10;8;8;MAT-B-10-007;MAT-B N1;Djelomično. Iz skice i dimenzija bira se sukladan trokut kao slučaj sličnosti s mjerilom jedan.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-11;9;9;MAT-B-10-001;MAT-B P08;Dva zadana funkcijska podatka određuju nagib i odsječak linearne funkcije.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-12;9;9;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;S grafa se očitava predznak ordinate pri svakom ponuđenom argumentu.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-13;10;10;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Eksponencijalna se jednadžba rješava pretvorbom u zajedničku bazu, bez modeliranja.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-14;10;10;MAT-B-09-005;MAT-B P04;Opisani umnožak dvaju algebarskih izraza prevodi se simbolički.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-15;10;10;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Poznati udjeli popunjavaju cjelinu i povezuju se s brojem učenika u radionicama.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-16;11;11;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Iz ukupnog ponderiranog prosjeka i prosjeka jedne podskupine izvodi se prosjek preostale skupine.;92d75de489dc1b024d48321b5fd6891742c5b27945509b5c2ed2a9fa5058f0c5;1;Potvrđeno
+MAT-B-2020-II-17;12;12;MAT-B-09-001;MAT-B P01;Brojevi različitih zapisa prevode se u usporedivi oblik i poredaju.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-18;12;12;MAT-B-09-007;MAT-B P02;Razlomak se izražava kao udio u stotini.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-19;13;13;MAT-B-09-001|MAT-B-09-002;MAT-B P01|MAT-B P03;Zasebno se računaju racionalni brojevni izraz i izraz s korijenom.;;;Skupina
+MAT-B-2020-II-19.1;13;13;MAT-B-09-001;MAT-B P01;Brojevni se izraz računa prema prioritetu operacija s razlomcima.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-19.2;13;13;MAT-B-09-002|MAT-B-09-001;MAT-B P03|MAT-B P01;Zadana decimalna vrijednost uvrštava se u eksponent prije računanja potencije.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-20;13;13;MAT-B-09-007|MAT-B-10-015|MAT-B-10-002;MAT-B P02|MAT-B P16|MAT-B P08;Zasebno se pretvaraju jedinice volumena i određuje trošak usluge.;;;Skupina
+MAT-B-2020-II-20.1;13;13;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Iz usporednih tabličnih podataka određuju se faktori za pretvorbu volumena.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-20.2;13;13;MAT-B-10-002;MAT-B P08;Cijena se modelira zbrojem jednokratnoga troška i linearne mjesečne naknade.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-21;14;14;MAT-B-09-007|MAT-B-09-005|MAT-B-09-009;MAT-B P02|MAT-B P04|MAT-B P06;Zasebno se rješavaju razlomljena i nepotpuna kvadratna jednadžba.;;;Skupina
+MAT-B-2020-II-21.1;14;14;MAT-B-09-007|MAT-B-09-005;MAT-B P02|MAT-B P04;Linearna se razlomljena jednadžba rješava uz izvornu domenu.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-21.2;14;14;MAT-B-09-009;MAT-B P06;Izlučuje se zajednički faktor i primjenjuje uvjet da je umnožak nula.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-22;14;14;MAT-B-09-005;MAT-B P04;Zasebno se izlučuje faktor i zbrajaju algebarski razlomci.;;;Skupina
+MAT-B-2020-II-22.1;14;14;MAT-B-09-005;MAT-B P04;Iz polinoma se izlučuje najveći zajednički monomni faktor.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-22.2;14;14;MAT-B-09-005;MAT-B P04;Zbroj razlomaka prevodi se na zajednički nazivnik uz uvjete izvornoga izraza.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-23;15;15;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Zasebno se crta pravac i određuje jednadžba pravca paralelnog apscisi.;;;Skupina
+MAT-B-2020-II-23.1;15;15;MAT-B-10-001|MAT-B-10-011;MAT-B P08;Nagib i odsječak omogućuju crtanje pravca. Ključ je grafički.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-23.2;15;15;MAT-B-10-011;MAT-B P08;Pravac paralelan apscisi određen je stalnom ordinatom zadane točke.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-24;16;16;MAT-B-10-004|MAT-B-09-007|MAT-B-09-009;MAT-B P08|MAT-B P09|MAT-B P10|MAT-B P02|MAT-B P06;Zasebno se izračunava funkcijska vrijednost i rješava sustav.;;;Skupina
+MAT-B-2020-II-24.1;16;16;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Za zadani argument izračunava se vrijednost razlomljenog pravila uz provjeru nazivnika.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-24.2;16;16;MAT-B-09-007|MAT-B-09-009;MAT-B P02|MAT-B P06;U sustavu se eliminira jedna varijabla prije računa tražene vrijednosti.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-25;16;16;MAT-B-09-010|MAT-B-10-003|MAT-B-09-009;MAT-B P06|MAT-B P09;Zasebno se ispituju nultočke parabole i kvadratni model zaustavnoga puta.;;;Skupina
+MAT-B-2020-II-25.1;16;16;MAT-B-09-010|MAT-B-10-003;MAT-B P06|MAT-B P09;Za dva sjecišta s apscisom istodobno se traže nenulti vodeći koeficijent i pozitivna diskriminanta.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-25.2;16;16;MAT-B-10-003|MAT-B-09-009;MAT-B P09|MAT-B P06;U kvadratni model zaustavnoga puta uvrštava se put i bira fizički dopuštena brzina.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-26;17;17;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Zasebno se rabi linearni sustav i traži broj prema uvjetu na ostatak.;;;Skupina
+MAT-B-2020-II-26.1;17;17;MAT-B-09-007;MAT-B P02;Broj zadataka i ukupni bodovi daju sustav za broj zadataka obiju vrsta.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-26.2;17;17;MAT-B-09-001;MAT-B P01;Uvjet na ostatak svodi se na zajednički višekratnik djelitelja. Ključ razmatra samo pozitivne količnike, dok zadatak dopušta i količnik nula.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Otvoreno
+MAT-B-2020-II-27;18;19;MAT-B-10-012|MAT-B-10-014;MAT-B P12|MAT-B P14;Skice se koriste za opseg i visinu, a zadani podatci za volumen prizme.;;;Skupina
+MAT-B-2020-II-27.1;18;18;;;Opseg mrežnog lika računa se prebrojavanjem vodoravnih i okomitih rubnih odsječaka. Izravan ishod nije u katalogu.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Povijesna iznimka
+MAT-B-2020-II-27.2;19;19;MAT-B-10-012;MAT-B P12;Visina krova izvodi se iz nacrtanog trokuta pa se dodaje visini pročelja.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-27.3;19;19;MAT-B-10-014;MAT-B P14;Kvadratna pobočka određuje duljinu brida jednakostranične baze i visinu prizme za volumen.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-28;20;21;MAT-B-10-015|MAT-B-09-007|MAT-B-10-002;MAT-B P16|MAT-B P02|MAT-B P08;Isti dijagram gibanja služi za očitanje jednakih udaljenosti, prosječnu brzinu i novu potrebnu brzinu.;;;Skupina
+MAT-B-2020-II-28.1;20;20;MAT-B-10-015;MAT-B P16;S vremenskog dijagrama očitava se drugo vrijeme s istom udaljenošću.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-28.2;20;20;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Trajanje odmaranja odvaja se od vremena gibanja radi računanja prosječne brzine.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno
+MAT-B-2020-II-28.3;21;21;MAT-B-10-002|MAT-B-10-015;MAT-B P08|MAT-B P16;Iz očitane udaljenosti i zadanoga roka izračunava se potrebna promjena brzine.;9c18e7636ca92c2b99fafee7699645ed23d61f07aa493d104c12f6465a82b93a;1;Potvrđeno

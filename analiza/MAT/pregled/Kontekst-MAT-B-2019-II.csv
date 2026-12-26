@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2019-II-1;4;4;MAT-B-09-006|MAT-B-09-001;MAT-B P01;Na nacrtanom intervalu provjerava se pripadnost ponuđenih brojeva i uključivanje rubova.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-2;4;4;MAT-B-09-001|MAT-B-09-003;MAT-B P01|MAT-B P03;Uvrštava se zadani izraz s korijenom i primjenjuje definicija apsolutne vrijednosti.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-3;5;5;MAT-B-09-007;MAT-B P02;Tročlana razmjera iz poznatog omjera određuje nepoznati broj.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-4;5;5;MAT-B-09-001;MAT-B P01;Uspoređuju se ponuđene tvrdnje o brojevnim vrijednostima i odnosima.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-5;5;5;MAT-B-09-005;MAT-B P04;Linearna formula preuređuje se radi izdvajanja tražene varijable uz nenulti djelitelj.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-6;6;6;MAT-B-10-012;MAT-B P12;Djelomično. Pitagorin poučak daje drugu katetu, koja se zaokružuje prema uputi.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-7;6;6;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Ponuđene jednadžbe svode se na oblik prikladan za usporedbu nagiba.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-8;6;6;MAT-B-09-007;MAT-B P02;Linearna se jednadžba s parametrom sređuje i rješava po traženoj varijabli.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-9;7;7;MAT-B-09-010;MAT-B P06;Umnožak dvaju korijena izvodi se iz koeficijenata nepotpune kvadratne jednadžbe.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-10;7;7;MAT-B-09-007;MAT-B P02;Ukupan broj ulaznica i ukupni prihod daju linearni sustav prema dvjema cijenama.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-11;8;8;MAT-B-09-007|MAT-B-10-015;MAT-B P02|MAT-B P16;Stopa u promilima povezuje se s ukupnim stanovništvom i brojem rođenih.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-12;8;8;MAT-B-09-010|MAT-B-10-003;MAT-B P06|MAT-B P09;Jedna nultočka kvadratne funkcije daje uvjet nulte diskriminante.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-13;9;9;MAT-B-10-004;MAT-B P08|MAT-B P09|MAT-B P10;Ordinatne vrijednosti s grafa uspoređuju se prema ponuđenim nejednakostima.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-14;9;9;MAT-B-09-007;MAT-B P02;Brzina se pretvara iz čvorova, a vrijeme se računa iz duljine puta.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-15;10;10;MAT-B-10-014;MAT-B P14;Zadani volumen i visina stošca daju površinu baze i njezin polumjer.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-16;10;10;MAT-B-10-014;MAT-B P14;Od površine plašta kvadra oduzima se površina otvora radi računa potrebnog materijala.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-17;11;11;MAT-B-09-001;MAT-B P01;Razlika i dijeljenje racionalnih brojeva izvršavaju se po prioritetu računa pa zapisuju decimalno.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-18;11;11;MAT-B-09-001;MAT-B P01;Broj se rekonstruira iz djelitelja, količnika i ostatka.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-19;11;11;MAT-B-09-007|MAT-B-09-005|MAT-B-09-008;MAT-B P02|MAT-B P04|MAT-B P05;Zasebno se rješavaju razlomljena jednadžba i linearna nejednadžba.;;;Skupina
+MAT-B-2019-II-19.1;11;11;MAT-B-09-007|MAT-B-09-005;MAT-B P02|MAT-B P04;Razlomljena se jednadžba sređuje uz provjeru nenultog nazivnika.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-19.2;11;11;MAT-B-09-008;MAT-B P05;Otvaraju se zagrade i poništavaju kvadratni članovi radi rješavanja linearne nejednadžbe.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-20;12;12;MAT-B-09-002|MAT-B-09-007|MAT-B-10-002;MAT-B P03|MAT-B P02|MAT-B P08;Zasebno se pretvara energija i izvodi trajanje iz tarifnoga modela.;;;Skupina
+MAT-B-2019-II-20.1;12;12;MAT-B-09-002|MAT-B-09-007;MAT-B P03|MAT-B P02;Zadani se faktor pretvorbe primjenjuje na znanstveni zapis energije.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-20.2;12;12;MAT-B-10-002|MAT-B-09-007;MAT-B P08|MAT-B P02;Ukupna se naknada rastavlja na fiksni dio i broj naplaćenih započetih sati.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-21;12;12;MAT-B-09-005;MAT-B P04;Zasebno se razvija kvadrat binoma i provodi račun s razlomcima.;;;Skupina
+MAT-B-2019-II-21.1;12;12;MAT-B-09-005;MAT-B P04;Kvadrat binoma razvija se i svodi na zbroj monoma.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-21.2;12;12;MAT-B-09-005;MAT-B P04;Razlomci se svode na zajednički nazivnik uz očuvanje izvornog ograničenja.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-22;13;13;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Zasebno se računa udio finišera i određuje zajednički višekratnik.;;;Skupina
+MAT-B-2019-II-22.1;13;13;MAT-B-09-007;MAT-B P02;Iz postotka se dobiva broj finišera, a zadana podskupina izražava se u odnosu na taj broj.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-22.2;13;13;MAT-B-09-001;MAT-B P01;Najmanji zajednički višekratnik određuje prvi istodoban primitak svih triju nagrada.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-23;13;13;MAT-B-09-009|MAT-B-09-007;MAT-B P06|MAT-B P02;U dvama kontekstima određuju se nepoznanice iz sustava ili jednadžbe.;;;Skupina
+MAT-B-2019-II-23.1;13;13;MAT-B-09-009|MAT-B-09-007;MAT-B P06|MAT-B P02;Zamjenom između jednadžbi sustav se svodi na uvjet za traženu vrijednost.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-23.2;13;13;MAT-B-09-007;MAT-B P02;Jednakost količina nakon prelijevanja i ukupni volumen daju linearni sustav.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-24;14;14;MAT-B-10-001|MAT-B-10-003;MAT-B P08|MAT-B P09;Zasebno se dopunjuje tablica pravca i crta kvadratna funkcija.;;;Skupina
+MAT-B-2019-II-24.1;14;14;MAT-B-10-001;MAT-B P08;Dva poznata tablična para određuju pravilo i nedostajući argument.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-24.2;14;14;MAT-B-10-003;MAT-B P09;Tjeme, nultočke i orijentacija određuju skicu parabole. Ključ je grafički.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-25;15;15;MAT-B-09-001;MAT-B P01;Odvojeno se računa ravninska površina i uređuje poredak brojeva.;;;Skupina
+MAT-B-2019-II-25.1;15;15;;;Površina zadanog četverokuta računa se iz skice. Izravan ishod za tu ravninsku konstrukciju nije u katalogu.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Povijesna iznimka
+MAT-B-2019-II-25.2;15;15;MAT-B-09-001;MAT-B P01;Ponuđeni se brojevi prevode u usporedivi zapis i poredaju.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-26;16;16;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Odvojeno se vrednuje eksponencijalna funkcija i rješava eksponencijalna jednadžba.;;;Skupina
+MAT-B-2019-II-26.1;16;16;MAT-B-09-011;MAT-B P10;Djelomično. Eksponencijalno se pravilo vrednuje za zadani argument, bez modeliranja.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-26.2;16;16;MAT-B-09-011|MAT-B-09-002;MAT-B P10|MAT-B P03;Djelomično. Eksponencijalna se jednadžba sređuje i rješava svođenjem na istu bazu, bez modeliranja.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-27;16;17;MAT-B-10-008|MAT-B-10-007;MAT-B P13|MAT-B N1;U skupini se određuju kut pravilnog mnogokuta, tangentna duljina i duljina na skici presavijanja.;;;Skupina
+MAT-B-2019-II-27.1;16;16;;;Kut s nacrtanoga pravilnog peterokuta određuje se iz svojstava pravilnog mnogokuta. Izravan ishod nije u katalogu.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Povijesna iznimka
+MAT-B-2019-II-27.2;17;17;MAT-B-10-008;MAT-B P13;Jednaki tangentni odsječci iz pojedinih vrhova daju nedostajuće duljine stranica.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-27.3;17;17;MAT-B-10-007;MAT-B N1;Skica presavijanja povezuje slične trokute i razmjere između početnoga trokuta i završnog pravokutnika.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-28;18;19;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Isti prikaz vremena online daje usporedni udio, prosjek i trajanje slobodnog vremena.;;;Skupina
+MAT-B-2019-II-28.1;18;18;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Iz prikazanih podataka uspoređuju se udjeli vremena provedenog online po skupinama.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-28.2;19;19;MAT-B-10-015;MAT-B P16;Zbog jednakih skupina prosjek se računa iz jednakopravnih očitanih trajanja.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno
+MAT-B-2019-II-28.3;19;19;MAT-B-10-015|MAT-B-09-007;MAT-B P16|MAT-B P02;Iz vremena online i poznatoga postotka izvodi se ukupno slobodno vrijeme.;f47f96e69790d89ed1697c1c2415c5fe30075728a589ca56c0360cd69cd94d35;1;Potvrđeno

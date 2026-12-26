@@ -1,0 +1,63 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-A-2020-II-1;4;4;MAT-A-11-001;MAT-A P01;Provjeravaju se ponuđene tvrdnje o brojevnim vrijednostima i odnosima.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-2;4;4;MAT-A-11-007;MAT-A P03;Formula se preuređuje tako da se izdvoji tražena varijabla.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-3;4;4;MAT-A-11-010;MAT-A P04;Nejednadžba se sređuje otvaranjem zagrada i uspoređuje s ponuđenim ekvivalentnim oblicima.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-4;5;5;MAT-A-11-009;MAT-A P04;Prije i nakon promjene pakiranja uspoređuju se jedinične cijene.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-5;5;5;MAT-A-13-011;MAT-A N3;Iz ukupnog ponderiranog prosjeka i prosjeka jedne podskupine izvodi se prosjek preostale skupine.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-6;5;5;MAT-A-12-012;MAT-A P14;Dijeljenjem poznatoga člana odgovarajućom potencijom kvocijenta određuje se raniji član.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-7;5;5;MAT-A-11-004|MAT-A-11-006;MAT-A P02;Dvije potencije svode se na istu bazu radi računa povezane vrijednosti.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-8;6;6;MAT-A-13-009;MAT-A P09;Dvije stranice i uključeni kut određuju treću stranicu poučkom o kosinusu.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-9;6;6;MAT-A-13-002;MAT-A N1;Djelomično. Iz skice i dimenzija bira se sukladan trokut kao slučaj sličnosti s mjerilom jedan.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-10;7;7;MAT-A-13-006;MAT-A P10;Usporedne jednadžbe s jednakim nagibom koriste se za izračun okomite udaljenosti pravaca.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-11;7;7;MAT-A-12-005;MAT-A P06;S grafa se izdvajaju intervali na kojima su ordinate iznad apscise.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-12;8;8;MAT-A-12-008;MAT-A P09;Periodičnost i formule pomaka svode zbroj trigonometrijskih izraza na jednostavan oblik.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-13;8;8;MAT-A-13-013;MAT-A P15;Simetrija binomnih koeficijenata daje ekvivalentan zapis s komplementarnim indeksom.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-14;9;9;;;Knjižica označuje česticu kao izuzetu i ne donosi tekst zadatka.;;;Izuzeto u knjižici
+MAT-A-2020-II-15;9;9;MAT-A-13-003|MAT-A-13-008;MAT-A P13|MAT-A P09;Dodiri kružnice sa zidom, podom i kvadratom daju ravninske uvjete za duljinu stranice kvadrata.;be58636ffcd0098fd9e5b30b93cf4c0789ecfc763167287785e4e27eaf65b660;1;Potvrđeno
+MAT-A-2020-II-16;10;10;MAT-A-11-009|MAT-A-12-002;MAT-A P04|MAT-A P06;Odvojeno se računa postotak i modelira linearna naknada.;;;Skupina
+MAT-A-2020-II-16.1;10;10;MAT-A-11-009;MAT-A P04;Razlomak se izražava kao udio u stotini.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-16.2;10;10;MAT-A-12-002;MAT-A P06;Cijena se modelira zbrojem jednokratnoga troška i linearne mjesečne naknade.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-17;10;10;MAT-A-11-007|MAT-A-11-009|MAT-A-11-011;MAT-A P03|MAT-A P04|MAT-A P07;Zasebno se sređuju razlomci i rješava sustav.;;;Skupina
+MAT-A-2020-II-17.1;10;10;MAT-A-11-007;MAT-A P03;Zbroj razlomaka prevodi se na zajednički nazivnik uz uvjete izvornoga izraza.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-17.2;10;10;MAT-A-11-009|MAT-A-11-011;MAT-A P04|MAT-A P07;U sustavu se eliminira jedna varijabla prije računa tražene vrijednosti.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-18;11;11;MAT-A-11-012|MAT-A-11-011;MAT-A P04|MAT-A P07;Zasebno se računa umnožak korijena i provodi bikvadratna zamjena.;;;Skupina
+MAT-A-2020-II-18.1;11;11;MAT-A-11-012;MAT-A P04|MAT-A P07;Umnožak korijena određuje se iz vodećeg i slobodnog koeficijenta.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-18.2;11;11;MAT-A-11-011;MAT-A P04|MAT-A P07;Zamjena kvadratom binoma svodi jednadžbu na kvadratnu uz provjeru nenegativnosti zamjene.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-19;11;11;MAT-A-11-004|MAT-A-11-002;MAT-A P02|MAT-A P05;Potencije se primjenjuju na realne i kompleksne brojeve u zasebnim zadatcima.;;;Skupina
+MAT-A-2020-II-19.1;11;11;MAT-A-11-004;MAT-A P02;Račun s nultim i negativnim eksponentom rabi pravila množenja istih baza.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-19.2;11;11;MAT-A-11-002|MAT-A-11-004;MAT-A P05|MAT-A P02;Cikličnost potencija imaginarne jedinice svodi izraz na realni i imaginarni dio.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-20;12;12;MAT-A-13-002;MAT-A N1;Zasebno se primjenjuje sličnost i crta trapez prema zadanim uvjetima.;;;Skupina
+MAT-A-2020-II-20.1;12;12;MAT-A-13-002;MAT-A N1;Omjer površina sličnih trokuta korjenuje se radi određivanja omjera odgovarajućih visina.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-20.2;12;12;;;Na zadanoj se mreži konstruira trapez s poznatim krakom. Zadatak o općem trapezu nema izravan ishod u katalogu.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Povijesna iznimka
+MAT-A-2020-II-21;12;12;;;Obje podčestice ove skupine izuzete su u knjižici.;;;Skupina
+MAT-A-2020-II-21.1;12;12;;;Knjižica označuje česticu kao izuzetu i ne donosi tekst zadatka.;;;Izuzeto u knjižici
+MAT-A-2020-II-21.2;12;12;;;Knjižica označuje česticu kao izuzetu i ne donosi tekst zadatka.;;;Izuzeto u knjižici
+MAT-A-2020-II-22;13;13;MAT-A-12-001;MAT-A P06;Prva podčestica traži primjer linearne funkcije, a druga je izuzeta.;;;Skupina
+MAT-A-2020-II-22.1;13;13;MAT-A-12-001;MAT-A P06;Primjer linearne funkcije treba imati negativan nagib i nul-odsječak.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-22.2;13;13;;;Knjižica označuje česticu kao izuzetu i ne donosi tekst zadatka.;;;Izuzeto u knjižici
+MAT-A-2020-II-23;13;13;MAT-A-12-006|MAT-A-11-014;MAT-A P08|MAT-A P09;Odvojeno se spajaju logaritmi i rješava tangensna jednadžba.;;;Skupina
+MAT-A-2020-II-23.1;13;13;MAT-A-12-006;MAT-A P08;Logaritamski se izrazi spajaju primjenom potenciranja, umnoška i kvocijenta.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-23.2;13;13;MAT-A-11-014;MAT-A P09;Negativan argument i period tangensa povezuju se s općim rješenjem.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-24;14;14;MAT-A-12-004;MAT-A P06;Prva podčestica traži sliku funkcije, a druga je izuzeta.;;;Skupina
+MAT-A-2020-II-24.1;14;14;MAT-A-12-004;MAT-A P06;Polinom parnoga stupnja s okomitim pomakom daje donju granicu slike.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-24.2;14;14;;;Knjižica označuje česticu kao izuzetu i ne donosi tekst zadatka.;;;Izuzeto u knjižici
+MAT-A-2020-II-25;14;14;MAT-A-13-005|MAT-A-13-007|MAT-A-12-015|MAT-A-13-006;MAT-A P12|MAT-A P10|MAT-A P17;Zasebno se određuju krajnja točka, jednadžba kružnice i tangenta.;;;Skupina
+MAT-A-2020-II-25.1;14;14;MAT-A-13-005;MAT-A P12;Koordinate krajnje točke dobivaju se preuređivanjem koordinatnih sredina.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-25.2;14;14;MAT-A-13-007;MAT-A P10;Iz zadane se jednadžbe dobiva zajedničko središte pa se upisuje novi polumjer.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-25.3;14;14;MAT-A-12-015|MAT-A-13-006;MAT-A P17|MAT-A P10;Na zadanoj grani parabole određuje se točka, derivacijom nagib i zatim jednadžba tangente.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-26;15;15;MAT-A-11-009|MAT-A-11-001|MAT-A-12-007|MAT-A-11-013;MAT-A P04|MAT-A P01|MAT-A P08;Zasebno se primjenjuju linearni sustav, djeljivost i eksponencijalni model.;;;Skupina
+MAT-A-2020-II-26.1;15;15;MAT-A-11-009;MAT-A P04;Broj zadataka i ukupni bodovi daju sustav za broj zadataka obiju vrsta.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-26.2;15;15;MAT-A-11-001;MAT-A P01;Uvjet na ostatak svodi se na zajednički višekratnik djelitelja. Ključ razmatra samo pozitivne količnike, dok zadatak dopušta i količnik nula.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Otvoreno
+MAT-A-2020-II-26.3;15;15;MAT-A-12-007|MAT-A-11-013;MAT-A P08;Uzastopne godišnje promjene cijene modeliraju se eksponencijalnim rastom i primjenjuju na zadanu vrijednost.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-27;16;16;MAT-A-11-001|MAT-A-11-010|MAT-A-11-012|MAT-A-12-003;MAT-A P01|MAT-A P04|MAT-A P07;Prva podčestica je izuzeta, a preostale ispituju apsolutnu vrijednost i nultočke.;;;Skupina
+MAT-A-2020-II-27.1;16;16;;;Knjižica označuje česticu kao izuzetu i ne donosi tekst zadatka.;;;Izuzeto u knjižici
+MAT-A-2020-II-27.2;16;16;MAT-A-11-001|MAT-A-11-010;MAT-A P01|MAT-A P04;Na zadanoj domeni ispituje se predznak obaju linearnih izraza pri uklanjanju apsolutnih vrijednosti.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-27.3;16;16;MAT-A-11-012|MAT-A-12-003;MAT-A P04|MAT-A P07;Dva sjecišta s apscisom zahtijevaju nenulti vodeći koeficijent i pozitivnu diskriminantu.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-28;16;16;MAT-A-13-009;MAT-A P09;Poučkom o sinusima određuju se oba moguća kuta uz provjeru zbroja unutarnjih kutova.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;1;Potvrđeno
+MAT-A-2020-II-29;17;21;MAT-A-12-003|MAT-A-13-005|MAT-A-13-004|MAT-A-13-008|MAT-A-13-010|MAT-A-12-012;MAT-A P07|MAT-A P12|MAT-A N2|MAT-A P09|MAT-A P11|MAT-A P14;Skupina povezuje parametre parabole, vektorski kut, elipsu, geometriju tijela i niz.;;;Skupina
+MAT-A-2020-II-29.1;17;17;MAT-A-12-003;MAT-A P07;Tjemeni oblik kvadratne funkcije određuje se iz tjemena i još jedne točke.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;2;Potvrđeno
+MAT-A-2020-II-29.2;18;18;MAT-A-13-005;MAT-A P12;Izračunava se zbroj vektora, a zatim kut skalarnim umnoškom i modulima.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;2;Potvrđeno
+MAT-A-2020-II-29.3;19;19;;;Visina poluelipse određuje se iz njezinih žarišta i poluosi. Elipsa nije obuhvaćena ishodima.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;2;Povijesna iznimka
+MAT-A-2020-II-29.4;20;20;MAT-A-13-004|MAT-A-13-008|MAT-A-13-010;MAT-A N2|MAT-A P09|MAT-A P11;Prostorna dijagonala određuje visinu i drugu dimenziju baze, što služi volumenu piramide.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;2;Potvrđeno
+MAT-A-2020-II-29.5;21;21;MAT-A-12-012;MAT-A P14;Iz razlika uzastopnih djelomičnih zbrojeva dobivaju se članovi pa se zbraja podniz neparnih mjesta.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;2;Potvrđeno
+MAT-A-2020-II-30;22;23;MAT-A-11-008|MAT-A-11-013|MAT-A-11-011;MAT-A P01|MAT-A P08|MAT-A P04|MAT-A P07;Sustav logaritamske i korijenske nejednadžbe svodi se na presjek dopuštenih skupova.;d9a3aa8a76a51918e4b58220a7692dd500c2551d212b1facbab6265cd00f6ebf;2;Potvrđeno
