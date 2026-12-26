@@ -2,7 +2,7 @@
 import csv
 import json
 from collections import Counter
-from hrv_kontekst import index,root,rows
+from hrv_kontekst import index,root,rows,visual_checks
 
 def route(chapter, code):
     slug=chapter.lower()
@@ -13,7 +13,7 @@ def generate():
     out='rokovi-obradeni/HRV/'
     matrix=index(hr+'Radna-matrica.csv')
     keys=index(out+'Provjera-ključeva.csv')
-    scans=index(hr+'pregled/Kljucevi-2023.csv')
+    scans=visual_checks(keys)
     decisions=index(out+'Provjerene-veze.csv')
     lessons=index(hr+'skripta/Matrica.csv')
     app=json.loads((root.parent/'skripte/app/skripte/data/hrv-components/vjezbe2027.json').read_text())
@@ -37,6 +37,8 @@ def generate():
             status='Prazan list odgovora · nedostaje ključ'
         if item in scans and scans[item]['Status']=='Potvrđeno':
             status='Vizualna provjera skena'
+        elif item in scans and edition not in blank:
+            status='Vizualna provjera nije potvrdila odgovor'
         if q['Status']=='Izuzeto':
             assert not old and not new
             review='Izuzeto u knjižici'

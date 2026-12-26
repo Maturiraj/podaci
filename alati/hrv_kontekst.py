@@ -9,6 +9,31 @@ def index(path):
     assert len(keyed)==len(data)
     return keyed
 
+def visual_checks(keys):
+    from hashlib import sha256
+    import fitz
+    pages={}
+    scans={}
+    blank={r['Ispit'] for r in rows('rokovi-obradeni/HRV/Prazni-obrasci.csv')}
+    for file in sorted((root/'analiza/HRV/pregled').glob('Kljucevi-*.csv')):
+        prefix=file.stem.removeprefix('Kljucevi-')+'-'
+        for q, record in index(file).items():
+            k=keys[q]
+            assert q.startswith(prefix) and q not in scans and k['Tip'] not in ('Esej','Sažetak'),q
+            assert record['Status'] in ('Potvrđeno','Otvoreno'),q
+            if k['Ispit'] in blank:
+                assert record['Status']=='Otvoreno',q
+            sha=k['SHA-256']
+            if sha not in pages:
+                assert len(sha)==64,q
+                path=root.parent/'izvori-skripti'/'objekti'/sha[:2]/sha
+                assert sha256(path.read_bytes()).hexdigest()==sha,q
+                with fitz.open(path) as pdf:
+                    pages[sha]=len(pdf)
+            assert 1<=int(record['Stranica'])<=pages[sha],q
+            scans[q]=record
+    return scans
+
 def decisions(path):
     for file in sorted(path.glob('Kontekst*.csv')):
         with file.open(encoding='utf-8-sig', newline='') as f:
@@ -27,7 +52,7 @@ def main():
     seen=set()
     result=[]
     scales={(r['Matura'],r['Poglavlje'],r['Razina']):r for r in rows(out+'Ljestvice.csv')}
-    scans=index(hr+'pregled/Kljucevi-2023.csv')
+    scans=visual_checks(keys)
     for record in decisions(root/hr/'pregled'):
         q=record['ID']
         assert q not in seen and record['Obrazloženje']
@@ -45,9 +70,7 @@ def main():
             assert k['Nalaz']=='Vrednuje se ljestvicom'
             assert all(chapter==outcomes[c]['Plan'] for c in codes)
         elif q in scans:
-            assert q.startswith('2023-') and scans[q]['Status']=='Potvrđeno' and k['SHA-256']
             keypage=scans[q]['Stranica']
-            assert keypage in ('1','2','3')
         elif k['Nalaz']=='Arhivski ključ označava izuzimanje ili crtice':
             assert q.startswith(('2020-IA-', '2020-IB-')) and source['Tip']=='Izbor' and k['SHA-256'] in source['Izvor ključa'],(q,k['Nalaz'])
         elif k['Nalaz']=='Izdvojeno iz arhivskog ključa':
@@ -64,6 +87,8 @@ def main():
             change='Povijesna razlika · djelomično'
         if 'crtice' in k['Nalaz']:
             change='Samo vježba · crtice u ključu'
+        if q in scans and scans[q]['Status']=='Otvoreno':
+            change='Otvoreno · nepotvrđen ključ'
         result.append([q,*previous,code,chapter,change,record['Obrazloženje'],'|'.join(lessons[c]['Mjesto'] for c in codes),
                        source['SHA256'],record['Od stranice'],record['Do stranice'],k['SHA-256'],keypage,source['URL paketa'],scale['NCVVO'] if scale else ''])
     for edition in {questions[q]['Ispit'] for q in seen}:
