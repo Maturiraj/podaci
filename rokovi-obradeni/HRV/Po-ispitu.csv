@@ -133,7 +133,7 @@
 2019-IB,Postojao zapis,Podudara se s postojećim zapisom,80
 2019-IB,Prazno,Vrednuje se ljestvicom,1
 2019-IIA,Postojao zapis,Podudara se s postojećim zapisom,21
-2019-IIA,Prazno,Nesklad u arhivskom dokumentu,59
+2019-IIA,Prazno,Izdvojeno iz arhivskog ključa,59
 2019-IIA,Prazno,Vrednuje se ljestvicom,1
 2019-IIB,Postojao zapis,Podudara se s postojećim zapisom,80
 2019-IIB,Prazno,Vrednuje se ljestvicom,1
@@ -169,8 +169,7 @@
 2023-I,Prazno,Nije pouzdano izdvojeno,3
 2023-I,Prazno,Očitano iz skena za provjeru,29
 2023-I,Prazno,Vrednuje se ljestvicom,2
-2023-II,Postojao zapis,Nesklad u arhivskom dokumentu,1
-2023-II,Postojao zapis,Podudara se s postojećim zapisom,23
+2023-II,Postojao zapis,Podudara se s postojećim zapisom,24
 2023-II,Prazno,Nije pouzdano izdvojeno,3
 2023-II,Prazno,Očitano iz skena za provjeru,35
 2023-II,Prazno,Vrednuje se ljestvicom,2

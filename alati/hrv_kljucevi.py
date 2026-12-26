@@ -298,11 +298,32 @@ def inspect(job):
         raise ValueError(f"Oštećen arhivski PDF {digest}")
     results = defaultdict(list)
     with fitz.open(stream=raw, filetype="pdf") as doc:
+        # The second, untitled table is an exact duplicate of the summer exam.
+        autumn = edition == '2019-IIA' and digest == '64a8645de8ac263aaabeac70b226c0704a7e126bda8bd9fa9a9050054aec2995'
+        if autumn:
+            summer_digest = '00b0d177885b64224ea41135fa71b061109e32e7bac2b5a30144e13aab52945b'
+            other = (archive / summer_digest[:2] / summer_digest).read_bytes()
+            if hashlib.sha256(other).hexdigest() != summer_digest:
+                raise ValueError('Provjeri izvor ljetnoga ključa')
+            with fitz.open(stream=other, filetype='pdf') as summer:
+                reference = digital_page(summer[0], expected, False)
+                duplicate = digital_page(doc[1], expected, False)
+                target = digital_page(doc[0], expected, False)
+                if (len(reference)!=80 or len(target)!=80 or duplicate!=reference
+                    or any(len(v)!=1 for v in [*target.values(), *reference.values()])
+                    or sum(target[n]!=reference[n] for n in reference)!=59
+                    or 'JESENSKOM' not in doc[0].get_text() or 'LJETNOM' not in summer[0].get_text()):
+                    raise ValueError('Ponovno provjeri tablice za 2019.')
         for index, page in enumerate(doc):
+            if autumn and index != 0:
+                continue
             scanned = edition.startswith("2023-")
             is_text_key = kind == "Ključ za odgovore" and int(edition[:4]) >= 2016
             if is_text_key:
                 found = digital_page(page, expected, scanned)
+                # Page 3 has 49–58.5. The OCR layer split the first subquestion into two tokens.
+                if digest == '0ab1a94c3a156f06c7df8b7e41f639331f9171f4d80dbbacb5bf62ba242585d2' and index == 2:
+                    found = {n: v for n, v in found.items() if int(n.split('.')[0]) >= 49}
                 for label, values in found.items():
                     results[label].extend(Hit(value, index + 1, "Tekstni sloj skena" if scanned else "Položaj u tablici ključa") for value in sorted(values))
                 if scanned and use_ocr and index < 3:

@@ -1,8 +1,7 @@
 ﻿Prvotni status ključa,Tip,Nalaz,Broj
 Postojao zapis,Dopunjavanje,Podudara se s postojećim zapisom,31
 Postojao zapis,Izbor,Arhivski ključ označava izuzimanje ili crtice,16
-Postojao zapis,Izbor,Nesklad u arhivskom dokumentu,1
-Postojao zapis,Izbor,Podudara se s postojećim zapisom,2537
+Postojao zapis,Izbor,Podudara se s postojećim zapisom,2538
 Postojao zapis,Izuzeto,Arhivski ključ označava izuzimanje ili crtice,16
 Prazno,Alternativni izbor,List bez pouzdano očitane oznake,20
 Prazno,Alternativni izbor,Nije pouzdano izdvojeno,6
@@ -10,9 +9,8 @@ Prazno,Alternativni izbor,Očitano iz skena za provjeru,94
 Prazno,Dopunjavanje,Nije pouzdano izdvojeno,1
 Prazno,Dopunjavanje,Očitano iz skena za provjeru,8
 Prazno,Esej,Vrednuje se ljestvicom,78
-Prazno,Izbor,Izdvojeno iz arhivskog ključa,6
+Prazno,Izbor,Izdvojeno iz arhivskog ključa,65
 Prazno,Izbor,List bez pouzdano očitane oznake,128
-Prazno,Izbor,Nesklad u arhivskom dokumentu,59
 Prazno,Izbor,Nije pouzdano izdvojeno,170
 Prazno,Izbor,Očitana oznaka na arhivskom listu za provjeru,679
 Prazno,Izbor,Očitano iz skena za provjeru,1166
