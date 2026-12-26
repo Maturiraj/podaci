@@ -1,0 +1,21 @@
+name: Provjera šifrirane arhive
+on:
+  push:
+    paths: ['.github/workflows/arhiva.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  provjera:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Šifriraj popis i spremi u nacrt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gpg --batch --import podaci/javni-kljuc.asc
+          gpg --batch --trust-model always -r 'Arhiva Maturiraj 2027' -o popis.csv.gpg --encrypt podaci/Rokovi.csv
+          gh release upload matura-2027-v1 popis.csv.gpg --clobber
