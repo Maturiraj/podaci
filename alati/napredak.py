@@ -82,6 +82,7 @@ def report():
         mapped[plan].discard(row['ID'])
         if row['Status'] not in ('Otvoreno','Skupina','Izuzeto u knjižici','Povijesna iznimka') and row['Ishod'] and row['Poglavlje']:
             mapped[plan].add(row['ID'])
+    yield "[Ograničenja prema podzadatcima](rokovi-obradeni/Ogranicenja-skupina.csv) čuvaju polaznu i zbirnu procjenu. Kad je pojedini odgovor otvoren, i cijeli zadatak ostaje otvoren. Djelomične i povijesne veze ne ulaze u pune potvrde.\n"
     yield f"[Pregled po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je {sum(checked.values())} zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Za [slušanje prema službenim prijepisima](analiza/ENG/pregled/Slusanje.md) posebno se vodi provjera zvuka.\n"
     yield "[Lokalna provjera i objava app #54](provjera/Skripte-2027.md) · Hrvatski, Matematika, Engleski i Kemija.\n"
     yield "[Revizija Sociologije](analiza/SOC/Revizija.md) · početna provjera S01. [Usporedba svih 12 poglavlja kandidata](analiza/SOC/Provjera-PR27.md) · [19 prijava za simulatore](analiza/Uvoz/Prijave-ispiti.md).\n"
@@ -147,7 +148,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
             elif k not in pilots:
                 tasks = {'GLU':'Provjeriti knjižice za 2023. i 2024. te prava na zvuk',
                          'LIU':'Usporediti ponovljene oznake sa slikovnim prilozima',
-                         'FIL':'Potražiti opisivače bodovanja te razdvojiti sastavnice otvorenih zadataka',
+                         'FIL':'Potražiti opisivače bodovanja i provjeriti dvojbene odgovore prema primarnim tekstovima',
                          'ETI':'Odvojiti esej i kriterije procjene',
                          'LOG':'Provjeriti formule i tablice',
                          'PIG':'Označiti promjene propisa i izbornih sustava',

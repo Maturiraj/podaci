@@ -35,6 +35,46 @@ def inventory():
         initial=links.get(k,{})
         yield k,r['Rok'],r['Plan'],r['Sastavnica'],r['Paket'],r['SHA256'],r['NCVVO'],initial.get('Ishod',''),initial.get('Poglavlje','')
 
+def child_reviews():
+    # Čitaj izvorne uredničke odluke, ne izvedeni CSV prethodnog pokretanja.
+    from fil_sastavnice import assessments
+    for subject in ('FIL','VJE'):
+        for file in sorted((root/'analiza'/subject/'podzadatci').glob('Kontekst-*.csv')):
+            with file.open(encoding='utf-8-sig', newline='') as f:
+                for r in csv.DictReader(f,delimiter=';'):
+                    status=r['Status']
+                    if status=='Potvrđeno' and r['Obrazloženje'].startswith('Djelomično.'):
+                        status='Djelomična veza'
+                    yield r['ID'],status
+    for ident,(status,*_) in assessments().items():
+        yield ident,status
+
+def aggregate(result):
+    limits=defaultdict(list)
+    seen=set()
+    for ident,state in child_reviews():
+        parent=ident.split('.')[0]
+        assert parent in result and ident not in seen,ident
+        seen.add(ident)
+        if state!='Potvrđeno':
+            limits[parent].append((ident,state))
+    changes=[]
+    for parent,flags in sorted(limits.items()):
+        row=result[parent]
+        previous=row[3]
+        if previous not in ('Potvrđeno','Djelomična veza','Otvoreno'):
+            continue
+        target='Otvoreno' if previous=='Otvoreno' or any(state=='Otvoreno' for _,state in flags) else 'Djelomična veza'
+        if previous!=target:
+            reason=', '.join(f'{ident} ({state})' for ident,state in flags)
+            row[3]=target
+            row[6]+=' Ograničenje prema zasebnom pregledu: '+reason+'.'
+            changes.append([parent,previous,target,reason])
+    with (dest/'Ogranicenja-skupina.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        w=csv.writer(f)
+        w.writerow(['Zadatak','Prva prosudba','Zbirna prosudba','Razlog'])
+        w.writerows(changes)
+
 def generate():
     data={}
     expected=defaultdict(set)
@@ -109,6 +149,7 @@ def generate():
                     result[k]=[k,e,part,status,codes,chapter,r['Obrazloženje'],old,prior,sha,r['Od stranice'],r['Do stranice'],key,page,url]
             sections={data[x][2] for x in seen}
             assert seen and seen=={k for k in expected[edition] if data[k][2] in sections},edition
+    aggregate(result)
     with (dest/'Prosudbe.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f)
         w.writerow(['ID','Ispit','Sastavnica','Status','Ishod','Poglavlje','Obrazloženje','Raniji ishod','Ranije poglavlje','Izvor SHA256','Od stranice','Do stranice','Ključ SHA256','Stranica ključa','NCVVO'])

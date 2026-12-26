@@ -40,6 +40,14 @@ def main():
     def read(rel):
         with (files/rel).open(encoding='utf-8-sig',newline='') as f:
             yield from csv.DictReader(f)
+    # Ni jedna naknadno utvrđena dvojba ne smije ostati puna veza u pregledu.
+    statuses={r['ID']:r['Status'] for r in read('Prosudbe.csv')}
+    for part in [*read('Dodatni/VJE-podzadatci.csv'),*read('Dodatni/FIL-podzadatci.csv'),*read('../analiza/FIL/Otvoreni-zadatci.csv')]:
+        k=part.get('Skupina') or part['Zadatak']
+        if part['Status']=='Otvoreno':
+            assert statuses[k]=='Otvoreno',k
+        if part['Status'] in ('Djelomična veza','Povijesna iznimka'):
+            assert statuses[k]!='Potvrđeno',k
     active={r['ID']:r for r in read('HRV/Aktivne-veze.csv')}
     assert len(active)==5222
     assert sum(r['Pregled']=='Izuzeto u knjižici' for r in active.values())==16

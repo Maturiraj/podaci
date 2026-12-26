@@ -13,6 +13,8 @@ shared = {
 # Broj polja u izvornom tekstu nije nužno redni broj primjera u ključu.
 # Upućujemo na puni relevantni raspon gdje redoslijed nije propisan.
 key_ranges = {
+    'FIL-2011-I-K1-P6': ('1','1','1–2'),
+    'FIL-2013-I-K1-P6': ('1–2','2','2'),
     'FIL-2014-II-K1-P8': ('2','3'),
     'FIL-2015-I-K1-P7': ('1','1–2'),
     'FIL-2015-II-K1-P6': ('1','2','2'),
