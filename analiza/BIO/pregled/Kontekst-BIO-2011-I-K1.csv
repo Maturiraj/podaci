@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2011-I-K1-P1;4;4;BIO-11-002;BIO-02;Prepoznaje sastavne dijelove fosfolipida.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P2;4;4;BIO-11-002;BIO-02;Povezuje adenin s komplementarnom bazom DNA.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P3;4;4;BIO-32-003;BIO-22;Iz sličnosti bjelančevina zaključuje o srodnosti organizama.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P4;4;4;BIO-11-001;BIO-02;Prepoznaje mitohondrij na elektronskom mikrografu.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P5;5;5;BIO-26-006;BIO-18;Povezuje strukturu stanice s nastankom diobenog vretena.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P6;5;5;BIO-27-001;BIO-17;Povezuje S-fazu s udvostručenjem DNA.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P7;5;5;BIO-24-002;BIO-19;Reda faze zametnog razvoja nakon oplodnje.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P8;5;5;BIO-38-004;BIO-03;Uspoređuje stanja eritrocita izloženih različitim otopinama.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P9;6;6;BIO-24-003;BIO-19;Povezuje oblik bakterijske stanice s dugotrajnim preživljavanjem u tlu.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P10;6;6;BIO-11-003;BIO-04;Prepoznaje prokariotskog predstavnika.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P11;6;6;BIO-41-004;BIO-10;Povezuje heterotrofnu bakteriju s odgovarajućim načinom prehrane.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P12;6;6;BIO-15-001;BIO-05;Prepoznaje dio tijela gljive prema slikovnom prikazu.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P13;7;7;BIO-15-001;BIO-05;Razvrstava autotrofne protiste prema obilježjima ljušture.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P14;7;7;BIO-39-005;BIO-08;Prepoznaje molekulu zajedničku fotosintezi i staničnom disanju.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P15;7;7;BIO-14-001;BIO-01;Određuje organizacijsku razinu jednoga stabla hrasta.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P16;7;7;BIO-42-003;BIO-15;Prepoznaje homeotermnu vrstu.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P17;7;7;BIO-13-002;BIO-01;Prepoznaje skupinu sa zrakastom simetrijom tijela.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P18;8;8;BIO-20-004;BIO-14;Razlikuje stečeni uvjetovani refleks od urođenih reakcija.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P19;8;8;BIO-40-008;BIO-15;Prepoznaje žlijezdu koja luči glukagon.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P20;8;8;BIO-20-009;BIO-14;Povezuje hiperventilaciju s promjenom sastava krvi i vrtoglavicom.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P21;8;8;BIO-18-005;BIO-13;Djelomično. Povezuje krvnu grupu B s protutijelima u krvnoj plazmi.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P22;8;8;BIO-16-005;BIO-10;Povezuje anemiju s nedostatkom odgovarajućeg minerala.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P23;9;9;BIO-12-004;BIO-11;Reda promjene u prsnome košu tijekom udisaja.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P24;9;9;BIO-30-003;BIO-21;Prepoznaje promjenu rasporeda gena u kromosomu.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P25;9;9;BIO-29-005;BIO-20;Iz ponuđenih križanja određuje ono koje daje tražene potomke.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P26;9;9;BIO-12-002;BIO-18;Određuje kombinaciju autosoma i spolnih kromosoma ljudske zigote.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P27;9;9;BIO-45-004;BIO-26;Razlikuje Lamarckovu teoriju od drugih evolucijskih objašnjenja.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P28;10;10;BIO-32-003;BIO-22;Prepoznaje organe koji imaju zajedničko evolucijsko podrijetlo.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P29;10;10;BIO-34-001;BIO-22;Povezuje pojavu čovjeka s geološkim razdobljem.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P30;10;10;BIO-34-002;BIO-23;Određuje pripada li organizam aktivno plivajućoj zajednici.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P31;10;10;BIO-14-001;BIO-01;Razlikuje populaciju od drugih organizacijskih razina.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P32;10;10;BIO-12-005;BIO-16;Povezuje gubitak pigmenta čovječje ribice sa špiljskim životom.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P33;11;11;BIO-11-001;BIO-02;Povezuje stanične tvorbe s njihovim funkcijama.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P34;11;11;BIO-41-006;BIO-06;Razlikuje bakterije prema prirodnim načinima prehrane.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P35;12;12;BIO-15-001;BIO-05;Povezuje osobine protista s odgovarajućim organizmima.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P36;12;12;BIO-15-001;BIO-05;Povezuje biljne skupine s njihovim obilježjima.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P37;13;13;BIO-15-001;BIO-05;Povezuje životinjske skupine s predstavnicima.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P38;13;13;BIO-20-003;BIO-14;Povezuje strukture živčanog sustava s njihovim svojstvima.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P39;14;14;BIO-32-003;BIO-22;Povezuje vrste evolucijskih dokaza s njihovim opisima.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno
+BIO-2011-I-K1-P40;14;14;BIO-22-002;BIO-25;Povezuje različite ljudske utjecaje s posljedicama za okoliš.;4c20774bb8d0592554dfa43e3f13c2bbf2ecbe6f242764a0e8d6211e3953ec57;1;Potvrđeno

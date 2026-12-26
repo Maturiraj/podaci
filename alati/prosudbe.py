@@ -80,7 +80,11 @@ def generate():
                         assert all((x.startswith(plan+' ') or x.startswith(plan+'-') or (plan=='SOC' and x.startswith('S') and x[1:].isdigit())) and x in chapters for x in chapter.split('|')),(k,chapter)
                     key,page=r['Ključ SHA256'],r['Stranica ključa']
                     if key:
-                        assert key!=sha and (pack,key) in packets and 1<=int(page)<=pages(key),(k,key)
+                        assert (pack,key) in packets and 1<=int(page)<=pages(key),(k,key)
+                        if key==sha:
+                            # Ljetna BIO 2010. sadrži rukopisna rješenja na istoj stranici skena.
+                            assert e=='BIO-2010-I-K2' and sha=='eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec',k
+                            assert int(r['Od stranice'])<=int(page)<=int(r['Do stranice']),k
                     else:
                         assert not page and status!='Potvrđeno',k
                     if status=='Potvrđeno' and r['Obrazloženje'].startswith('Djelomično.'):

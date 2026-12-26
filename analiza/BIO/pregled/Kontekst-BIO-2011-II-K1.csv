@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2011-II-K1-P1;4;4;BIO-47-002;BIO-26;Prepoznaje označeni dio mikroskopa.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P2;4;4;BIO-11-002;BIO-02;Razvrstava molekulu oklopa člankonošca prema kemijskoj građi.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P3;5;5;BIO-38-004;BIO-03;Tumači rezultat osmoze prema prikazu.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P4;5;5;BIO-11-001;BIO-02;Povezuje staničnu strukturu sa sposobnošću samoumnažanja.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P5;5;5;BIO-11-001;BIO-02;Razlikuje obilježja jezgrine ovojnice od drugih membrana.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P6;6;6;BIO-11-001;BIO-03;Iz rasporeda fosfolipida prepoznaje građu dvosloja.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P7;6;6;BIO-14-002;BIO-05;Reda kategorije sistematike prema njihovoj širini.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P8;6;6;BIO-24-002;BIO-19;Reda faze zametnog razvoja nakon oplodnje.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P9;6;6;BIO-21-006;BIO-25;Prepoznaje značenje biološke raznolikosti.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P10;6;6;BIO-18-005;BIO-13;Povezuje bakterijski uzrok bolesti s liječenjem antibioticima.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P11;7;7;BIO-27-007;BIO-04;Prepoznaje prirodnu konjugaciju kao tip genske razmjene.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P12;7;7;BIO-50-002;BIO-28;Povezuje osobinu organizma s medicinskom ili prehrambenom uporabom.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P13;7;7;BIO-11-002;BIO-02;Prepoznaje gradivnu biomolekulu gljivične stijenke.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P14;7;7;BIO-14-001;BIO-01;Prepoznaje organizacijsku razinu na primjeru jednog stabla.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P15;7;7;BIO-16-002;BIO-09;Razlikuje gutaciju od drugih procesa izlaska vode iz biljke.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P16;8;8;BIO-24-001;BIO-19;Razlikuje vrste riba prema načinu oplodnje.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P17;8;8;BIO-12-004;BIO-11;Povezuje životinjsku skupinu s četverodijelnim srcem.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P18;8;8;BIO-20-004;BIO-14;Povezuje hiperventilaciju s promjenom sastava krvi i vrtoglavicom.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P19;8;8;BIO-19-001;BIO-13;Povezuje melanin sa zaštitom kože od vrste zračenja.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P20;8;8;BIO-20-009;BIO-14;Prepoznaje mjesto središta za regulaciju disanja.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P21;9;9;BIO-12-004;BIO-11;Prepoznaje bjelančevinu važnu za koagulaciju krvi.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P22;9;9;BIO-40-006;BIO-07;Prepoznaje vodu koja nastaje staničnim metabolizmom.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P23;9;9;BIO-12-004;BIO-10;Povezuje funkciju debeloga crijeva s odgovarajućim procesom.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P24;9;9;BIO-12-002;BIO-18;Određuje broj autosoma i spolnih kromosoma ljudske zigote.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P25;9;9;BIO-30-003;BIO-21;Prepoznaje premještanje dijela kromosoma kao strukturnu mutaciju.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P26;10;10;BIO-29-005;BIO-20;Prepoznaje križanje koje daje traženo obilježje potomstva.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P27;10;10;BIO-50-002;BIO-28;Prepoznaje proizvod medicinske primjene rekombinantne tehnologije.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P28;10;10;BIO-45-004;BIO-26;Povezuje znanstvenika s povijesnim pokusom kemijske evolucije.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P29;10;10;BIO-32-002;BIO-22;Razlikuje predložena obilježja ranih oblika života.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P30;10;10;BIO-14-001;BIO-01;Prepoznaje naziv za biljni pokrov određenoga područja.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P31;11;11;BIO-12-005;BIO-16;Povezuje građu kopnenih kralježnjaka s uvjetima staništa.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P32;11;11;BIO-34-002;BIO-23;Povezuje iskorištavanje različitih izvora hrane s razdvajanjem ekoloških niša.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P33;12;12;BIO-11-001;BIO-02;Povezuje stanične tvorbe s njihovim funkcijama.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P34;12;12;BIO-14-004;BIO-05;Povezuje carstva s odgovarajućim predstavnicima.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P35;13;13;BIO-15-001;BIO-05;Razvrstava alge u pripadajuće skupine.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P36;13;13;BIO-15-001;BIO-05;Povezuje biljne vrste s odgovarajućim skupinama.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P37;14;14;BIO-15-001;BIO-05;Povezuje vrste s njihovim morfološkim obilježjima.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P38;14;14;BIO-20-003;BIO-14;Povezuje dijelove oka s obilježjima i funkcijama.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P39;15;15;BIO-32-003;BIO-22;Povezuje evolucijske dokaze s primjerima.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno
+BIO-2011-II-K1-P40;15;15;BIO-34-002;BIO-23;Povezuje interspecijske odnose s odgovarajućim primjerima.;44e99eaf2c2bf56b6d42b745ed8b918a708a409eb96ff044b01c83096f86629e;1;Potvrđeno

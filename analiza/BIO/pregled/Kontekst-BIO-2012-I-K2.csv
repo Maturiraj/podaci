@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2012-I-K2-P45.1;4;4;BIO-28-002;BIO-18;Prepoznaje označeni razvojni stadij nakon dioba zigote.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;1;Potvrđeno
+BIO-2012-I-K2-P45.2;4;4;BIO-28-002;BIO-18;Identificira označene zametne listiće.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;1;Potvrđeno
+BIO-2012-I-K2-P45.3;4;4;BIO-28-002;BIO-18;Povezuje zametni listić s nastankom kože i živčanoga sustava.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;1;Potvrđeno
+BIO-2012-I-K2-P45.4;4;4;BIO-28-002;BIO-18;Povezuje diferencijaciju stanica s nastankom specijaliziranih tkiva.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;1;Potvrđeno
+BIO-2012-I-K2-P46.1;5;5;BIO-26-006;BIO-18;Određuje fazu ciklusa u kojoj postaju uočljivi kromosomi.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;2;Potvrđeno
+BIO-2012-I-K2-P46.2;5;5;BIO-11-004;BIO-04;Povezuje namatanje DNA s pripadnim bjelančevinama.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;2;Potvrđeno
+BIO-2012-I-K2-P46.3;5;5;BIO-12-001;BIO-17;Definira gen i prepoznaje ga na prikazu.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;2;Potvrđeno
+BIO-2012-I-K2-P46.4;5;5;BIO-12-002;BIO-18;Određuje broj molekula DNA u kromosomu na početku mitoze.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;2;Potvrđeno
+BIO-2012-I-K2-P47.1;6;6;BIO-11-003;BIO-04;Prepoznaje označenu ovojnicu bakterijske stanice.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;3;Potvrđeno
+BIO-2012-I-K2-P47.2;6;6;BIO-11-003;BIO-04;Povezuje označeni nukleoid s nasljednom molekulom.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;3;Potvrđeno
+BIO-2012-I-K2-P47.3;6;6;BIO-11-003;BIO-04;Prepoznaje strukturu zajedničku prokariotskoj i eukariotskoj stanici.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;3;Potvrđeno
+BIO-2012-I-K2-P47.4;6;6;BIO-14-004;BIO-05;Povezuje stanični ustroj s razvrstavanjem cijanobakterija.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;3;Potvrđeno
+BIO-2012-I-K2-P48.1;7;7;BIO-20-002;BIO-14;Povezuje usmjereno gibanje izdanka s okolišnim podražajem.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;4;Potvrđeno
+BIO-2012-I-K2-P48.2;7;7;BIO-20-002;BIO-14;Prepoznaje abiotički čimbenik koji utječe na raspored lista.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;4;Potvrđeno
+BIO-2012-I-K2-P48.3;7;7;BIO-20-002;BIO-14;Povezuje usmjeren rast korijena s vrstom podražaja.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;4;Potvrđeno
+BIO-2012-I-K2-P48.4;7;7;BIO-20-002;BIO-14;Razlikuje odgovor cvijeta na promjenu temperature od drugih gibanja.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;4;Potvrđeno
+BIO-2012-I-K2-P49.1;8;8;BIO-12-004;BIO-16;Povezuje raspored mišića ribe s njezinim kretanjem.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;5;Potvrđeno
+BIO-2012-I-K2-P49.2;8;8;BIO-12-004;BIO-01;Prepoznaje unutrašnje organe ribe na shemi.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;5;Potvrđeno
+BIO-2012-I-K2-P49.3;8;8;BIO-12-004;BIO-10;Povezuje zavojiti zalistak s probavom i apsorpcijom.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;5;Potvrđeno
+BIO-2012-I-K2-P49.4;8;8;BIO-12-004;BIO-11;Povezuje prikazani plivaći mjehur s njegovom ulogom.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;5;Potvrđeno
+BIO-2012-I-K2-P50.1;9;9;BIO-20-004;BIO-14;Reda prijenos impulsa kroz označene neurone refleksnoga luka.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;6;Potvrđeno
+BIO-2012-I-K2-P50.2;9;9;BIO-20-004;BIO-14;Definira sinapsu i označuje je na shemi.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;6;Potvrđeno
+BIO-2012-I-K2-P50.3;9;9;BIO-20-004;BIO-14;Na prikazu razlikuje receptor od ostalih dijelova luka.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;6;Potvrđeno
+BIO-2012-I-K2-P50.4;9;9;BIO-20-004;BIO-14;Razlikuje označene živčane putove prema smjeru prijenosa.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;6;Potvrđeno
+BIO-2012-I-K2-P51.1;10;10;BIO-12-004;BIO-16;Povezuje označeni dio dječje kosti s rastom.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;7;Potvrđeno
+BIO-2012-I-K2-P51.2;10;10;BIO-13-003;BIO-01;Prepoznaje tip mišićnog tkiva koje pokreće kostur.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;7;Potvrđeno
+BIO-2012-I-K2-P51.3;10;10;BIO-12-004;BIO-16;Povezuje strukture u zglobu koljena s povezivanjem kostiju.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;7;Potvrđeno
+BIO-2012-I-K2-P51.4;10;10;BIO-16-005;BIO-10;Povezuje klinički opis promjena kosti s nedostatkom vitamina.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;7;Potvrđeno
+BIO-2012-I-K2-P52.1;11;11;BIO-29-005;BIO-20;Iz opisa obitelji izvodi genotipove roditelja za dva svojstva.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;8;Potvrđeno
+BIO-2012-I-K2-P52.2;11;11;BIO-29-005;BIO-20;Iz roditeljskih genotipova izvodi moguće gamete.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;8;Potvrđeno
+BIO-2012-I-K2-P52.3;11;11;BIO-29-005;BIO-20;Prikazuje kombinacije alela i genotipove potomaka.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;8;Potvrđeno
+BIO-2012-I-K2-P52.4;11;11;BIO-29-006;BIO-20;Računa vjerojatnost dvaju obilježja u sina uz spolno vezano nasljeđivanje.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;8;Potvrđeno
+BIO-2012-I-K2-P53.1;12;12;BIO-12-002;BIO-18;Povezuje morfologiju kromosoma s fazom mitoze.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;9;Potvrđeno
+BIO-2012-I-K2-P53.2;12;12;BIO-29-005;BIO-20;Iz kromosomskog prikaza prepoznaje gene koji se nasljeđuju vezano.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;9;Potvrđeno
+BIO-2012-I-K2-P53.3;12;12;BIO-29-005;BIO-20;Iz sheme razlikuje homozigotne i heterozigotne lokuse.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;9;Potvrđeno
+BIO-2012-I-K2-P53.4;12;12;BIO-29-005;BIO-20;Iz prikazanih genotipova i opisa alela predviđa fenotip.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;9;Potvrđeno
+BIO-2012-I-K2-P54.1;13;13;BIO-43-003;BIO-24;Iz mreže izdvaja lanac u kojem lisica ima zadani trofički položaj.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;10;Potvrđeno
+BIO-2012-I-K2-P54.2;13;13;BIO-43-003;BIO-24;Iz mreže zaključuje gdje se nalazi najveća biomasa i količina energije.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;10;Potvrđeno
+BIO-2012-I-K2-P54.3;13;13;BIO-22-002;BIO-25;Povezuje gradnju prometnica s fragmentacijom bukove šume.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;10;Potvrđeno
+BIO-2012-I-K2-P54.4;13;13;BIO-43-001;BIO-24;Uspoređuje primarnu proizvodnju kopnenih ekosustava.;98c0ba743eb0fc44d8eb1cdbe76d2ecc34d5c2eee50396b5b00794bad647c147;10;Potvrđeno

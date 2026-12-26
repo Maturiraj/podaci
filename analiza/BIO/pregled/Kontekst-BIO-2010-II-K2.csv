@@ -1,0 +1,65 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2010-II-K2-P41.1;4;4;BIO-38-004;BIO-03;Iz prikaza opisuje promjenu volumena stanice u vodi.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P41.2;4;4;BIO-38-004;BIO-03;Prepoznaje tip membranskog prijenosa prikazan na slici.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P41.3;4;4;BIO-38-004;BIO-03;Uspoređuje koncentracije sadržaja stanice i okolne otopine.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P41.4;4;4;BIO-38-004;BIO-03;Objašnjava prikazanu promjenu stanice osmotskim prijenosom.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P42.1;5;5;BIO-26-006;BIO-18;Prepoznaje fazu prema rasporedu mitotskih kromosoma.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P42.2;5;5;BIO-11-001;BIO-02;Prepoznaje označenu tvorbu na shemi stanice u diobi.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P42.3;5;5;BIO-12-002;BIO-18;Računa broj kromosoma stanice kćeri nakon mitoze.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P42.4;5;5;BIO-12-002;BIO-18;Uspoređuje građu metafaznih i anafaznih kromosoma.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P43.1;6;6;BIO-11-003;BIO-04;Uspoređuje osnovne razlike prokariotske i životinjske stanice.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P43.2;6;6;BIO-11-003;BIO-04;Prepoznaje strukture zajedničke dvama tipovima stanica.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P43.3;6;6;BIO-11-003;BIO-04;Prepoznaje molekulu koja nosi nasljednu uputu bakterijske stanice.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P43.4;6;6;BIO-31-003;BIO-22;Prepoznaje organel povezan s aerobnim endosimbiotskim pretkom.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P44.1;7;7;BIO-48-002;BIO-27;Iz krivulje očitava vrijeme početka učinka liječenja.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P44.2;7;7;BIO-19-001;BIO-13;Tumači ponovno povećanje broja bakterija u kliničkom primjeru.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P44.3;7;7;BIO-19-001;BIO-13;Povezuje prirodnoga crijevnog simbionta s opisanim kliničkim slučajem.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P44.4;7;7;BIO-45-004;BIO-26;Povezuje povijest terapije s prvim primijenjenim antibiotikom.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P45.1;8;8;BIO-15-001;BIO-05;Prepoznaje označene predstavnike algi.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P45.2;8;8;BIO-15-001;BIO-05;Svrstava prikazane alge u pripadajuću skupinu.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P45.3;8;8;BIO-32-002;BIO-22;Povezuje kolonijalni ustroj volvoksa s evolucijskim usložnjavanjem.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P45.4;8;8;BIO-43-001;BIO-24;Povezuje alge s funkcioniranjem vodenog ekosustava.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P46.1;9;9;BIO-24-005;BIO-19;Prepoznaje nespolnu generaciju paprati na shemi.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P46.2;9;9;BIO-24-005;BIO-19;Prepoznaje naziv gametofita paprati.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P46.3;9;9;BIO-12-002;BIO-18;Određuje ploidnost označene tvorbe paprati.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;1;Potvrđeno
+BIO-2010-II-K2-P46.4;9;9;BIO-24-005;BIO-19;Povezuje redukciju spolne generacije s kopnenim životom.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P47.1;10;10;BIO-18-005;BIO-13;Djelomično. Iz prikaza aglutinacije određuje krvnu grupu označenog uzorka.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P47.2;10;10;BIO-18-005;BIO-13;Djelomično. Povezuje ABO krvnu grupu s protutijelima.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P47.3;10;10;BIO-18-005;BIO-13;Djelomično. Prepoznaje krvnu grupu u pojednostavljenom modelu kompatibilnosti.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P47.4;10;10;BIO-11-002;BIO-02;Povezuje aglutinine i aglutinogene s vrstama biomolekula.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P48.1;11;11;BIO-25-005;BIO-19;Prepoznaje hormone hipofize u shemi menstrualnoga ciklusa.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P48.2;11;11;BIO-25-005;BIO-19;Prepoznaje hormone jajnika u shemi menstrualnoga ciklusa.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P48.3;11;11;BIO-25-005;BIO-19;Povezuje razvoj jajne stanice sa strukturom jajnika.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P48.4;11;11;BIO-25-005;BIO-19;Povezuje propadanje žutoga tijela s menstrualnim krvarenjem.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P49.1;12;12;BIO-12-004;BIO-10;Prepoznaje žučnu vrećicu i tumači djelovanje žuči.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P49.2;12;12;BIO-12-004;BIO-10;Povezuje lučenje probavnih enzima u dvanaesnik s organom.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P49.3;12;12;BIO-12-004;BIO-10;Povezuje resice s površinom crijevne apsorpcije.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P49.4;12;12;BIO-18-001;BIO-13;Povezuje životnu naviku s rizikom ciroze.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P50.1;13;13;BIO-23-007;BIO-19;Prepoznaje jajnik i njegove uloge.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P50.2;13;13;BIO-23-007;BIO-19;Povezuje označeni organ s mjestom oplodnje.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P50.3;13;13;BIO-23-007;BIO-19;Povezuje građu maternice s njezinom ulogom.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P50.4;13;13;BIO-25-006;BIO-19;Prepoznaje primjere spolno prenosivih zaraznih bolesti.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P51.1;14;14;BIO-11-002;BIO-02;Iz zadanih baza DNA izvodi komplementarni slijed.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P51.2;14;14;BIO-27-001;BIO-17;Povezuje replikaciju DNA s odgovarajućim enzimom.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P51.3;14;14;BIO-27-001;BIO-17;Povezuje replikaciju DNA s pripadnim dijelom interfaze.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P51.4;14;14;BIO-27-002;BIO-17;Iz zadanog lanca DNA izvodi niz baza mRNA.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P52.1;15;15;BIO-12-002;BIO-18;Objašnjava homologiju kromosoma.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P52.2;15;15;BIO-29-005;BIO-20;Zapisuje genotip za dva prikazana svojstva prije replikacije.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P52.3;15;15;BIO-24-006;BIO-18;Iz rekombinacije izvodi moguće gamete.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P52.4;15;15;BIO-29-005;BIO-20;Iz genotipa određuje pripadna obilježja potomka.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P53.1;16;16;BIO-29-005;BIO-20;Iz obiteljskog opisa zapisuje genotipove roditelja.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P53.2;16;16;BIO-29-005;BIO-20;Iz roditeljskih genotipova izvodi moguće gamete.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P53.3;16;16;BIO-29-005;BIO-20;Prikazuje kombinacije alela u potomstva.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;2;Potvrđeno
+BIO-2010-II-K2-P53.4;16;16;BIO-29-006;BIO-20;Računa vjerojatnost dvaju obilježja uz spolno vezano nasljeđivanje.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P54.1;17;17;BIO-32-003;BIO-22;Razlikuje analogne od homolognih organa.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P54.2;17;17;BIO-32-003;BIO-22;Povezuje podrijetlo krila kukaca s njihovom građom.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P54.3;17;17;BIO-32-003;BIO-22;Povezuje evolucijsko podrijetlo ptica i sisavaca s odgovarajućim pretkom.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P54.4;17;17;BIO-32-003;BIO-22;Povezuje osobine praptice s evolucijskim razlikama prema današnjim pticama.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P55.1;18;18;BIO-12-005;BIO-16;Povezuje prikazane vrste pingvina s odgovarajućim područjem.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P55.2;18;18;BIO-12-005;BIO-16;Obrazlaže geografski raspored pingvina pomoću vidljivih prilagodba.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P55.3;18;18;BIO-12-005;BIO-16;Prepoznaje ekološko pravilo koje povezuje veličinu tijela s temperaturom.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P55.4;18;18;BIO-15-001;BIO-05;Razvrstava pingvine prema obilježju skupine ptica.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P56.1;19;19;BIO-43-003;BIO-24;Razlikuje biljojede i mesojede u prikazanom lancu.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P56.2;19;19;BIO-43-003;BIO-24;Povezuje biomasu zooplanktona s biomasom riba i liganja.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P56.3;19;19;BIO-43-001;BIO-24;Povezuje sezonske uvjete s biomasom fitoplanktona.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno
+BIO-2010-II-K2-P56.4;19;19;BIO-43-001;BIO-24;Razlikuje primarnu i sekundarnu organsku proizvodnju.;82fc8ded9a296edaad93ab080872b5d93ea33595e3960320c02673ef62a3190a;3;Potvrđeno

@@ -1,0 +1,65 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2011-I-K2-P41.1;4;4;BIO-38-002;BIO-07;Povezuje prikazani ATP s prijenosom energije u stanici.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;1;Potvrđeno
+BIO-2011-I-K2-P41.2;4;4;BIO-38-002;BIO-07;Povezuje energetski prijenos s odgovarajućim dijelom ATP-a.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;1;Potvrđeno
+BIO-2011-I-K2-P41.3;4;4;BIO-40-006;BIO-07;Navodi stanični proces u kojem nastaje ATP.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;1;Potvrđeno
+BIO-2011-I-K2-P41.4;4;4;BIO-40-006;BIO-07;Povezuje glavno mjesto sinteze ATP-a sa staničnim organelom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;1;Potvrđeno
+BIO-2011-I-K2-P42.1;5;5;BIO-11-003;BIO-04;Razlikuje strukturu životinjske stanice od struktura biljne stanice.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;2;Potvrđeno
+BIO-2011-I-K2-P42.2;5;5;BIO-11-001;BIO-02;Prepoznaje označeni organel s vlastitom DNA.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;2;Potvrđeno
+BIO-2011-I-K2-P42.3;5;5;BIO-11-001;BIO-02;Povezuje sekrecijsku funkciju stanice gušterače s odgovarajućim organelom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;2;Potvrđeno
+BIO-2011-I-K2-P42.4;5;5;BIO-11-001;BIO-02;Povezuje nastanak lizosoma s odgovarajućim organelom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;2;Potvrđeno
+BIO-2011-I-K2-P43.1;6;7;BIO-24-006;BIO-18;Povezuje razdvajanje homolognih kromosoma s fazom mejoze.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;3;Potvrđeno
+BIO-2011-I-K2-P43.2;6;7;BIO-26-006;BIO-18;Prepoznaje metafazu II prema shemi mejotičke diobe.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;3;Potvrđeno
+BIO-2011-I-K2-P43.3;6;7;BIO-27-004;BIO-19;Povezuje mušku gametogenezu i mjesto mejoze.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;3;Potvrđeno
+BIO-2011-I-K2-P43.4;6;7;BIO-24-006;BIO-18;Povezuje događaj u profazi I s genskom raznolikošću.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;3;Potvrđeno
+BIO-2011-I-K2-P44.1;8;8;BIO-11-006;BIO-04;Razvrstava označeni nestanični entitet na shemi.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;4;Potvrđeno
+BIO-2011-I-K2-P44.2;8;8;BIO-11-006;BIO-04;Povezuje označene prikaze s prirodnim fazama odnosa virusa i stanice domaćina.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;4;Potvrđeno
+BIO-2011-I-K2-P44.3;8;8;BIO-19-002;BIO-13;Povezuje preventivnu mjeru sa sprječavanjem virusnih bolesti.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;4;Potvrđeno
+BIO-2011-I-K2-P44.4;8;8;BIO-11-006;BIO-04;Razlikuje nestanične uzročnike prema vrsti zarazne čestice.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;4;Potvrđeno
+BIO-2011-I-K2-P45.1;9;9;BIO-15-001;BIO-05;Svrstava papučicu u odgovarajuću skupinu protista.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;5;Potvrđeno
+BIO-2011-I-K2-P45.2;9;9;BIO-11-005;BIO-03;Povezuje označenu tvorbu papučice s osmoregulacijom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;5;Potvrđeno
+BIO-2011-I-K2-P45.3;9;9;BIO-11-001;BIO-02;Povezuje strukturu stanice papučice s oblikom i zaštitom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;5;Potvrđeno
+BIO-2011-I-K2-P45.4;9;9;BIO-45-004;BIO-26;Povezuje rana mikroskopska promatranja sa znanstvenikom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;5;Potvrđeno
+BIO-2011-I-K2-P46.1;10;10;BIO-23-007;BIO-19;Prepoznaje označeni dio cvijeta.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;6;Potvrđeno
+BIO-2011-I-K2-P46.2;10;10;BIO-23-007;BIO-19;Povezuje dio tučka s mjestom oplodnje.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;6;Potvrđeno
+BIO-2011-I-K2-P46.3;10;10;BIO-24-001;BIO-19;Prepoznaje dvospolni cvijet prema reproduktivnim strukturama.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;6;Potvrđeno
+BIO-2011-I-K2-P46.4;10;10;BIO-12-004;BIO-09;Povezuje dijelove cvijeta s preobrazbom biljnih organa.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;6;Potvrđeno
+BIO-2011-I-K2-P47.1;11;11;BIO-15-001;BIO-05;Razvrstava ptice prema građi prsne kosti.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;7;Potvrđeno
+BIO-2011-I-K2-P47.2;11;11;BIO-12-005;BIO-16;Povezuje kostur ptica s građevnom prilagodbom za let.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;7;Potvrđeno
+BIO-2011-I-K2-P47.3;11;11;BIO-12-004;BIO-16;Prepoznaje označenu bedrenu kost na shemi.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;7;Potvrđeno
+BIO-2011-I-K2-P47.4;11;11;BIO-32-003;BIO-22;Razlikuje zajednička obilježja ptica i gmazova.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;7;Potvrđeno
+BIO-2011-I-K2-P48.1;12;12;BIO-25-005;BIO-19;Iz prikaza prepoznaje traženu razinu menstrualne hormonske regulacije.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;8;Potvrđeno
+BIO-2011-I-K2-P48.2;12;12;BIO-25-005;BIO-19;Iz prikaza povezuje hormone s pripadajućim ciljnim dijelom reproduktivnog sustava.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;8;Potvrđeno
+BIO-2011-I-K2-P48.3;12;12;BIO-25-005;BIO-19;Povezuje sazrijevanje jajne stanice s tvorbom u jajniku.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;8;Potvrđeno
+BIO-2011-I-K2-P48.4;12;12;BIO-25-005;BIO-19;Povezuje propadanje žutoga tijela s pojavom krvarenja.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;8;Potvrđeno
+BIO-2011-I-K2-P49.1;13;13;BIO-17-011;BIO-12;Prepoznaje glomerul na prikazu i povezuje ga s filtracijom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;9;Potvrđeno
+BIO-2011-I-K2-P49.2;13;13;BIO-17-011;BIO-12;Povezuje unos soli s regulacijom koncentracije mokraće.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;9;Potvrđeno
+BIO-2011-I-K2-P49.3;13;13;BIO-17-011;BIO-12;Povezuje nastanak ureje s odgovarajućim dušikovim prekursorom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;9;Potvrđeno
+BIO-2011-I-K2-P49.4;13;13;BIO-17-011;BIO-12;Prepoznaje naziv poremećaja koncentracije ureje u krvi.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;9;Potvrđeno
+BIO-2011-I-K2-P50.1;14;14;BIO-20-009;BIO-14;Povezuje poremećaj rasta s odgovarajućom endokrinom žlijezdom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;10;Potvrđeno
+BIO-2011-I-K2-P50.2;14;14;BIO-20-009;BIO-14;Identificira hormon povezan s poremećajem rasta.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;10;Potvrđeno
+BIO-2011-I-K2-P50.3;14;14;BIO-20-009;BIO-14;Povezuje povišeno izlučivanje hormona rasta s poremećajem.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;10;Potvrđeno
+BIO-2011-I-K2-P50.4;14;14;BIO-13-003;BIO-01;Razlikuje načine izlučivanja egzokrinih i endokrinih žlijezda.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;10;Potvrđeno
+BIO-2011-I-K2-P51.1;15;15;BIO-12-002;BIO-18;Na shemi prepoznaje haploidnu fazu čovjekova ciklusa.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;11;Potvrđeno
+BIO-2011-I-K2-P51.2;15;15;BIO-24-006;BIO-18;U životnom ciklusu označuje mejozu i oplodnju.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;11;Potvrđeno
+BIO-2011-I-K2-P51.3;15;15;BIO-28-002;BIO-18;Povezuje nastanak blastociste s nizom dioba.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;11;Potvrđeno
+BIO-2011-I-K2-P51.4;15;15;BIO-28-002;BIO-18;Razlikuje zametne listiće gastrule.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;11;Potvrđeno
+BIO-2011-I-K2-P52.1;16;16;BIO-29-006;BIO-20;Iz kariograma određuje spol prema spolnim kromosomima.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;12;Potvrđeno
+BIO-2011-I-K2-P52.2;16;16;BIO-26-006;BIO-18;Povezuje izgled kondenziranih kromosoma s prikladnom fazom mitoze.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;12;Potvrđeno
+BIO-2011-I-K2-P52.3;16;16;BIO-11-004;BIO-04;Razlikuje makromolekule koje izgrađuju kromosom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;12;Potvrđeno
+BIO-2011-I-K2-P52.4;16;16;BIO-12-002;BIO-18;Određuje broj autosoma i spolnih kromosoma ljudske gamete.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;12;Potvrđeno
+BIO-2011-I-K2-P53.1;17;17;BIO-29-005;BIO-20;Iz opisa vinske mušice izvodi genotip mužjaka.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;13;Potvrđeno
+BIO-2011-I-K2-P53.2;17;17;BIO-29-005;BIO-20;Zapisuje genotip heterozigotne ženke za dva obilježja.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;13;Potvrđeno
+BIO-2011-I-K2-P53.3;17;17;BIO-29-005;BIO-20;Iz genotipa mušice određuje fenotip.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;13;Potvrđeno
+BIO-2011-I-K2-P53.4;17;17;BIO-45-004;BIO-26;Povezuje vinsku mušicu s povijesnim istraživanjem nasljeđivanja.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;13;Potvrđeno
+BIO-2011-I-K2-P54.1;18;18;BIO-45-004;BIO-26;Prepoznaje označene elemente povijesnog Miller-Ureyjeva pokusa.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;14;Potvrđeno
+BIO-2011-I-K2-P54.2;18;18;BIO-32-002;BIO-22;Prepoznaje primjer molekule u modelu praatmosfere.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;14;Potvrđeno
+BIO-2011-I-K2-P54.3;18;18;BIO-32-002;BIO-22;Objašnjava osnovno značenje kemijske evolucije.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;14;Potvrđeno
+BIO-2011-I-K2-P54.4;18;18;BIO-32-002;BIO-22;Smješta nastanak Zemlje u vremenski okvir.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;14;Potvrđeno
+BIO-2011-I-K2-P55.1;19;19;BIO-48-002;BIO-27;Iz grafa očitava temperaturu s najviše ličinki.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;15;Potvrđeno
+BIO-2011-I-K2-P55.2;19;19;BIO-48-002;BIO-27;Očitava donju granicu temperature za razvoj ličinki.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;15;Potvrđeno
+BIO-2011-I-K2-P55.3;19;19;BIO-48-002;BIO-27;Iz prikaza očitava broj ličinki pri zadanoj temperaturi.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;15;Potvrđeno
+BIO-2011-I-K2-P55.4;19;19;BIO-12-005;BIO-09;Povezuje građu cvijeta s oprašivanjem pčelama.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;15;Potvrđeno
+BIO-2011-I-K2-P56.1;20;20;BIO-16-002;BIO-09;Povezuje oslobađanje vode biljkom s transpiracijom.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;16;Potvrđeno
+BIO-2011-I-K2-P56.2;20;20;BIO-43-005;BIO-24;Povezuje isparavanje s prijelazom površinske vode u atmosferu.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;16;Potvrđeno
+BIO-2011-I-K2-P56.3;20;20;BIO-12-005;BIO-09;Povezuje obilježje četinjača sa štednjom vode.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;16;Potvrđeno
+BIO-2011-I-K2-P56.4;20;20;BIO-43-005;BIO-24;Prepoznaje naziv elemenata važnih za kruženje tvari u prirodi.;2e2500395b587b9d6b9e6b61282a7e19841badac1463fc6d6403a273f51da71d;16;Potvrđeno

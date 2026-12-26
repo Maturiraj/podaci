@@ -1,0 +1,45 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2012-I-K1-P1;4;4;BIO-45-004;BIO-26;Povezuje Pasteurov rad s razvojem stanične teorije.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P2;4;4;BIO-11-002;BIO-02;Prepoznaje gradivne dijelove fosfolipida.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P3;4;4;BIO-38-004;BIO-03;Prepoznaje membranski prijenos ugljikova dioksida.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P4;4;4;BIO-14-001;BIO-01;Reda organizacijske razine prema složenosti.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P5;5;5;BIO-40-006;BIO-07;Smješta fazu staničnoga disanja s najvećim prinosom ATP-a.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P6;5;5;BIO-11-001;BIO-02;Povezuje ksantofile s odgovarajućim organelima.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P7;5;5;BIO-27-002;BIO-17;Povezuje izlazak mRNA iz jezgre s odgovarajućim staničnim putem.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P8;5;5;BIO-26-006;BIO-18;Povezuje položaj dvostrukih kromosoma s fazom mitoze.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P9;5;5;BIO-24-006;BIO-18;Prepoznaje životni proces koji uključuje mejozu.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P10;6;6;BIO-11-006;BIO-04;Povezuje građu kapside s vrstom biomolekule.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P11;6;6;BIO-41-002;BIO-21;Povezuje nastanak kiseloga proizvoda s metaboličkom ulogom mikroorganizama.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P12;6;6;BIO-11-003;BIO-04;Prepoznaje prokariotsku stanicu u ponuđenim primjerima.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P13;7;7;BIO-14-004;BIO-05;Svrstava navedene organizme u carstvo.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P14;7;7;BIO-34-002;BIO-23;Povezuje prehranu orhideje bez klorofila s odnosom simbioze.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P15;7;7;BIO-15-001;BIO-05;Prepoznaje biljnu skupinu karakterističnu po plodu.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P16;7;7;BIO-13-003;BIO-01;Povezuje glatko mišićno tkivo s dijelom organskog sustava.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P17;7;7;BIO-12-004;BIO-11;Povezuje boju krvi s molekulom u krvnim stanicama.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P18;8;8;BIO-12-004;BIO-11;Prepoznaje dio krvotoka s najnižim krvnim tlakom.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P19;8;8;BIO-12-004;BIO-10;Povezuje razgradnju alkohola s odgovarajućim organom.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P20;8;8;BIO-13-003;BIO-01;Povezuje loj s ulogom zaštite površine kože.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P21;8;8;BIO-20-009;BIO-14;Povezuje hiperventilaciju s promjenama plinova u krvi i vrtoglavicom.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P22;8;8;BIO-25-005;BIO-19;Povezuje smanjenje koncentracija estrogena i progesterona s posljedicom za zdravlje.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P23;9;9;BIO-27-004;BIO-19;Povezuje spermatogenezu s anatomskim dijelom reproduktivnog sustava.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P24;9;9;BIO-20-003;BIO-14;Povezuje izduženu očnu jabučicu s poremećajem vida.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P25;9;9;BIO-20-004;BIO-14;Prepoznaje dio neurona koji otpušta neurotransmitere.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P26;9;9;BIO-29-005;BIO-20;Primjenjuje nepotpunu dominaciju u križanju za boju cvijeta.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P27;9;9;BIO-29-005;BIO-20;Prepoznaje krvnu grupu koja odgovara dvama različitim ABO alelima.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P28;10;10;BIO-29-005;BIO-20;Prepoznaje križanje koje daje jednake potomke.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P29;10;10;BIO-32-002;BIO-22;Smješta pojavu označene skupine u geološku povijest.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P30;10;10;BIO-32-003;BIO-22;Prepoznaje pojavu koja predstavlja atavizam.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P31;10;10;BIO-15-001;BIO-05;Razvrstava pripadnika čovjekolikih majmuna.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P32;10;10;BIO-34-003;BIO-23;Povezuje široku toleranciju većine čimbenika s ekološkom kategorijom.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P33;11;11;BIO-22-002;BIO-25;Povezuje cvjetanje vode s promjenama u jezerskom ekosustavu.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P34;11;11;BIO-48-003;BIO-27;Iz dugogodišnjih opažanja tumači promjenu jezerskog ekosustava.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P35;11;11;BIO-48-003;BIO-27;Iz podataka određuje utjecaj temperature vode na razvoj pastrve.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P36;11;11;BIO-22-003;BIO-25;Prepoznaje nacionalni park među zaštićenim područjima.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P37;12;12;BIO-40-006;BIO-07;Povezuje životne procese s metaboličkim produktima.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P38;12;12;BIO-41-006;BIO-06;Povezuje primjere prokariota s različitim načinima dobivanja energije.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P39;13;13;BIO-15-001;BIO-05;Razvrstava protističke predstavnike prema pripadnim skupinama.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P40;13;13;BIO-13-003;BIO-01;Povezuje biljna tkiva s njihovom građom i funkcijom.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P41;14;14;BIO-12-004;BIO-11;Povezuje tip srca sa skupinom kojoj pripada.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P42;14;14;BIO-12-004;BIO-10;Povezuje probavne enzime i mjesto njihova djelovanja.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P43;15;15;BIO-32-003;BIO-22;Povezuje prijelazne oblike sa skupinama čija obilježja objedinjuju.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno
+BIO-2012-I-K1-P44;15;15;BIO-34-002;BIO-23;Povezuje organizme s pripadajućim biomima.;c2da249c598a3d983674144cf0b22898038b034a37df368c037a1413539a1ba3;1;Potvrđeno

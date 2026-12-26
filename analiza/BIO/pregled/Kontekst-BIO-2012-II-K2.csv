@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2012-II-K2-P45.1;4;4;BIO-38-004;BIO-03;Prepoznaje membranski prijenos u prikazanom pokusu.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;1;Potvrđeno
+BIO-2012-II-K2-P45.2;4;4;BIO-38-004;BIO-03;Uspoređuje koncentracije otopina odvojenih membranom.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;1;Potvrđeno
+BIO-2012-II-K2-P45.3;4;4;BIO-38-004;BIO-03;Predviđa osmotsku promjenu volumena vrećice.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;1;Potvrđeno
+BIO-2012-II-K2-P45.4;4;4;BIO-38-004;BIO-03;Povezuje osmotski prijenos s promjenom turgora.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;1;Potvrđeno
+BIO-2012-II-K2-P46.1;5;5;BIO-41-006;BIO-06;Prepoznaje kompleks enzima i supstrata na shemi.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;2;Potvrđeno
+BIO-2012-II-K2-P46.2;5;5;BIO-41-006;BIO-06;Prepoznaje čimbenik koji utječe na brzinu enzimske reakcije.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;2;Potvrđeno
+BIO-2012-II-K2-P46.3;5;5;BIO-41-006;BIO-06;Povezuje želučani okoliš s aktivacijom pepsina.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;2;Potvrđeno
+BIO-2012-II-K2-P46.4;5;5;BIO-27-001;BIO-17;Povezuje DNA-polimerazu s replikacijom.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;2;Potvrđeno
+BIO-2012-II-K2-P47.1;6;6;BIO-14-004;BIO-05;Prepoznaje jednostanične protiste među prikazanim organizmima.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;3;Potvrđeno
+BIO-2012-II-K2-P47.2;6;6;BIO-19-001;BIO-13;Povezuje prikazanoga parazitskog protista sa zdravstvenom posljedicom.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;3;Potvrđeno
+BIO-2012-II-K2-P47.3;6;6;BIO-15-001;BIO-05;Prepoznaje fotosintetske predstavnike na prikazu.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;3;Potvrđeno
+BIO-2012-II-K2-P47.4;6;6;BIO-34-002;BIO-23;Prepoznaje pripadnika morskoga bentosa.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;3;Potvrđeno
+BIO-2012-II-K2-P48.1;7;7;BIO-24-002;BIO-19;Prepoznaje označene dijelove biljne sjemenke.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;4;Potvrđeno
+BIO-2012-II-K2-P48.2;7;7;BIO-24-002;BIO-19;Povezuje oplodnju jajne stanice s nastankom dijela sjemenke.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;4;Potvrđeno
+BIO-2012-II-K2-P48.3;7;7;BIO-12-002;BIO-18;Iz diploidnoga broja kromosoma izvodi broj kromosoma endosperma.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;4;Potvrđeno
+BIO-2012-II-K2-P48.4;7;7;BIO-16-002;BIO-09;Povezuje biljni hormon s klijanjem.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;4;Potvrđeno
+BIO-2012-II-K2-P49.1;8;8;BIO-15-001;BIO-05;Razvrstava prikazane beskralježnjake u sistematske skupine.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;5;Potvrđeno
+BIO-2012-II-K2-P49.2;8;8;BIO-13-002;BIO-01;Prepoznaje prikazanu životinju prema zrakastoj simetriji.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;5;Potvrđeno
+BIO-2012-II-K2-P49.3;8;8;BIO-24-001;BIO-19;Prepoznaje prikazanu životinju s vanjskom oplodnjom.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;5;Potvrđeno
+BIO-2012-II-K2-P49.4;8;8;BIO-15-001;BIO-05;Prepoznaje skupinu životinje prema plaštu i stopalu.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;5;Potvrđeno
+BIO-2012-II-K2-P50.1;9;9;BIO-12-004;BIO-16;Prepoznaje označenu površinu kosti.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;6;Potvrđeno
+BIO-2012-II-K2-P50.2;9;9;BIO-13-003;BIO-01;Povezuje elastičnost kosti s njezinom organskom sastavnicom.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;6;Potvrđeno
+BIO-2012-II-K2-P50.3;9;9;BIO-16-005;BIO-10;Prepoznaje mineral važan za rast kosti.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;6;Potvrđeno
+BIO-2012-II-K2-P50.4;9;9;BIO-18-001;BIO-13;Povezuje dobni gubitak čvrstoće kosti s povećanom sklonošću prijelomu.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;6;Potvrđeno
+BIO-2012-II-K2-P51.1;10;10;BIO-12-002;BIO-18;Popunjava prikaz reproduktivnog ciklusa brojem autosoma i spolnim kromosomima.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;7;Potvrđeno
+BIO-2012-II-K2-P51.2;10;10;BIO-29-006;BIO-20;Računa vjerojatnost spola potomka neovisno o prethodnoj djeci.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;7;Potvrđeno
+BIO-2012-II-K2-P51.3;10;10;BIO-27-004;BIO-19;Povezuje mjesto spermatogeneze s muškim spolnim organom.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;7;Potvrđeno
+BIO-2012-II-K2-P51.4;10;10;BIO-23-007;BIO-19;Povezuje hormone adenohipofize sa spermatogenezom.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;7;Potvrđeno
+BIO-2012-II-K2-P52.1;11;11;BIO-29-005;BIO-20;Iz opisa obitelji izvodi genotipove roditelja za dva svojstva.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;8;Potvrđeno
+BIO-2012-II-K2-P52.2;11;11;BIO-29-005;BIO-20;Iz roditeljskih genotipova izvodi moguće gamete.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;8;Potvrđeno
+BIO-2012-II-K2-P52.3;11;11;BIO-29-005;BIO-20;Prikazuje kombinacije alela i genotipove potomaka.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;8;Potvrđeno
+BIO-2012-II-K2-P52.4;11;11;BIO-29-006;BIO-20;Računa vjerojatnost dvaju obilježja u sina uz spolno vezano nasljeđivanje.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;8;Potvrđeno
+BIO-2012-II-K2-P53.1;12;12;BIO-32-002;BIO-22;Povezuje građu ranih kopnenih biljaka s evolucijskim prilagodbama.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;9;Potvrđeno
+BIO-2012-II-K2-P53.2;12;12;BIO-15-002;BIO-05;Povezuje rane kopnene biljke s daljnjim grananjem biljnog stabla.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;9;Potvrđeno
+BIO-2012-II-K2-P53.3;12;12;BIO-15-001;BIO-05;Svrstava cikas i ginko u odgovarajuću skupinu biljaka.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;9;Potvrđeno
+BIO-2012-II-K2-P53.4;12;12;BIO-32-003;BIO-22;Povezuje obilježje ginka s evolucijskim nasljeđem papratnjača.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;9;Potvrđeno
+BIO-2012-II-K2-P54.1;13;13;BIO-43-005;BIO-24;Povezuje prirodnu ulogu simbionata mahunarke s kruženjem dušika.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;10;Potvrđeno
+BIO-2012-II-K2-P54.2;13;13;BIO-12-005;BIO-09;Povezuje građu bijele imele s iskorištavanjem domaćina.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;10;Potvrđeno
+BIO-2012-II-K2-P54.3;13;13;BIO-34-002;BIO-23;Prepoznaje uloge lisice i zeca u predatorstvu.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;10;Potvrđeno
+BIO-2012-II-K2-P54.4;13;13;BIO-34-002;BIO-23;Tumači tip biotičkoga odnosa prikazan na slici.;54d30db3ec50d8c1b36f8bf6477bfb5612c2a62387e0b1100ebb31c9bb1d51d5;10;Potvrđeno

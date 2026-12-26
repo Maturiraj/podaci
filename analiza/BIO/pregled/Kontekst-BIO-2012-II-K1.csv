@@ -1,0 +1,45 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2012-II-K1-P1;4;4;BIO-11-001;BIO-02;Prepoznaje označeni organel na shemi stanice.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P2;4;4;BIO-11-002;BIO-02;Prepoznaje gradivne dijelove fosfolipida.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P3;5;5;BIO-14-001;BIO-01;Reda organizacijske razine biološkog sustava.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P4;5;5;BIO-11-003;BIO-04;Povezuje bakterijski kromosom s nasljednom molekulom.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P5;5;5;BIO-41-006;BIO-06;Povezuje proteaze s vrstom supstrata.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P6;6;6;BIO-26-006;BIO-18;Prepoznaje fazu mitoze prema prikazu kromosoma.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P7;6;6;BIO-26-006;BIO-18;Reda faze staničnoga ciklusa.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P8;6;6;BIO-28-002;BIO-18;Povezuje zametni listić s razvojem pripadnoga organa.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P9;7;7;BIO-45-004;BIO-26;Povezuje rad Milislava Demereca s poviješću bakteriologije.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P10;7;7;BIO-11-006;BIO-04;Povezuje građu kapside s vrstom biomolekule.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P11;7;7;BIO-27-007;BIO-04;Prepoznaje prirodnu gensku razmjenu između bakterijskih stanica.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P12;7;7;BIO-41-006;BIO-06;Povezuje način dobivanja energije s oksidacijom anorganskih spojeva.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P13;7;7;BIO-15-001;BIO-05;Povezuje jadranski bračić s karakterističnim tipom plastida.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P14;8;8;BIO-11-003;BIO-04;Prepoznaje prokariotski organizam među navedenim vrstama.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P15;8;8;BIO-13-002;BIO-09;Uspoređuje cvjetove dviju biljaka prema fenotipskom obilježju.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P16;8;8;BIO-12-004;BIO-11;Razvrstava životinje prema građi srca.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P17;8;8;BIO-18-005;BIO-13;Djelomično. Povezuje aglutinacijski test s prisutnošću Rh antigena.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P18;9;9;BIO-12-004;BIO-11;Prepoznaje dio krvotoka s najvišim krvnim tlakom.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P19;9;9;BIO-13-003;BIO-01;Povezuje mjesto nastanka eritrocita s građom krvotvornog tkiva.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P20;9;9;BIO-20-009;BIO-14;Prepoznaje mjesto središta koje regulira disanje.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P21;9;9;BIO-12-004;BIO-10;Povezuje produkte probave s prijenosom u limfu.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P22;9;9;BIO-17-011;BIO-12;Povezuje gubitak vode i elektrolita s homeostatskim poremećajem.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P23;10;10;BIO-42-003;BIO-15;Povezuje znojenje s termoregulacijom.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P24;10;10;BIO-20-009;BIO-14;Povezuje hiperventilaciju s promjenama plinova u krvi i vrtoglavicom.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P25;10;10;BIO-12-004;BIO-16;Povezuje pucanje ligamenta s vrstom veze u sustavu za kretanje.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P26;10;10;BIO-29-005;BIO-20;Primjenjuje nepotpunu dominaciju u križanju za boju cvijeta.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P27;10;10;BIO-29-005;BIO-20;Određuje heterozigotni genotip za krvnu grupu B.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P28;11;11;BIO-32-001;BIO-22;Povezuje nasljedne promjene s varijabilnošću živih bića.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P29;11;11;BIO-32-004;BIO-22;Prepoznaje evolucijski učinak u maloj zatvorenoj populaciji.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P30;11;11;BIO-21-001;BIO-23;Razlikuje opću prilagodbu kopnenom okolišu od druge prilagodbe.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P31;11;11;BIO-32-002;BIO-22;Smješta pojavu skupine u odgovarajuće geološko razdoblje.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P32;11;11;BIO-14-001;BIO-01;Razlikuje zajednicu živih organizama od njihova ekosustava.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P33;12;12;BIO-43-001;BIO-24;Identificira osnovnu kariku hranidbenoga lanca pri slaboj osvijetljenosti.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P34;12;12;BIO-22-003;BIO-25;Prepoznaje kategoriju zaštite imenovanih područja Hrvatske.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P35;12;12;BIO-36-001;BIO-25;Povezuje namjerni unos strane vrste s ekološkim posljedicama.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P36;12;12;BIO-21-006;BIO-25;Razlikuje značenja bioraznolikosti na različitim razinama.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P37;13;13;BIO-11-003;BIO-04;Razlikuje tipove stanica prema njihovim obilježjima.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P38;13;13;BIO-14-004;BIO-05;Povezuje carstva s pripadajućim svojstvima.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P39;14;14;BIO-15-001;BIO-05;Povezuje navedene organizme s njihovim životnim obilježjima.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P40;14;14;BIO-15-001;BIO-05;Povezuje biljne vrste s odgovarajućim skupinama.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P41;15;15;BIO-15-001;BIO-05;Razvrstava životinjske parazite u sistematske skupine.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P42;15;15;BIO-18-005;BIO-13;Povezuje dijelove imunosnog sustava s njihovim ulogama.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P43;16;16;BIO-32-002;BIO-22;Razvrstava predstavnike prema geološkom razdoblju pojave.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno
+BIO-2012-II-K1-P44;16;16;BIO-14-001;BIO-01;Razlikuje ekološke pojmove prema njihovu obuhvatu.;8eeb352b9ab26d4491789899226742845e34f95c9d3494d47c183057eeeab917;1;Potvrđeno

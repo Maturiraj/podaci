@@ -1,0 +1,65 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+BIO-2011-II-K2-P41.1;4;4;BIO-11-002;BIO-02;Prepoznaje prikazanu molekulu nukleinske kiseline.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;1;Potvrđeno
+BIO-2011-II-K2-P41.2;4;4;BIO-11-002;BIO-02;Prepoznaje označeni šećer u sastavu nukleotida.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;1;Potvrđeno
+BIO-2011-II-K2-P41.3;4;4;BIO-11-002;BIO-02;Razlikuje kovalentno povezane dijelove okosnice nukleinske kiseline.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;1;Potvrđeno
+BIO-2011-II-K2-P41.4;4;4;BIO-45-004;BIO-26;Povezuje znanstvenika s opisom strukture DNA.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;1;Potvrđeno
+BIO-2011-II-K2-P42.1;5;5;BIO-11-003;BIO-04;Prepoznaje strukturu koja razlikuje biljnu od životinjske stanice.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;2;Potvrđeno
+BIO-2011-II-K2-P42.2;5;5;BIO-11-001;BIO-02;Identificira označenu tvorbu na prikazu stanice.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;2;Potvrđeno
+BIO-2011-II-K2-P42.3;5;5;BIO-11-001;BIO-02;Povezuje označeni organel s njegovom funkcijom.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;2;Potvrđeno
+BIO-2011-II-K2-P42.4;5;5;BIO-41-004;BIO-10;Prepoznaje način prehrane viline kose.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;2;Potvrđeno
+BIO-2011-II-K2-P43.1;6;6;BIO-24-006;BIO-18;Povezuje sparivanje homolognih kromosoma s fazom mejoze.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;3;Potvrđeno
+BIO-2011-II-K2-P43.2;6;6;BIO-12-002;BIO-18;Određuje broj kromosoma nakon druge mejotičke diobe.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;3;Potvrđeno
+BIO-2011-II-K2-P43.3;6;6;BIO-27-004;BIO-19;Povezuje žensku gametogenezu i mjesto mejoze.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;3;Potvrđeno
+BIO-2011-II-K2-P43.4;6;6;BIO-24-006;BIO-18;Povezuje mejozu s pripadnim stanicama u biljnom ciklusu.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;3;Potvrđeno
+BIO-2011-II-K2-P44.1;7;7;BIO-11-003;BIO-04;Prepoznaje označeni oblik bakterijske stanice.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;4;Potvrđeno
+BIO-2011-II-K2-P44.2;7;7;BIO-27-007;BIO-04;Djelomično. Primjenjuje matematički model uzastopnih staničnih dioba u zadanom primjeru.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;4;Potvrđeno
+BIO-2011-II-K2-P44.3;7;7;BIO-47-002;BIO-26;Prepoznaje metodu interpretacije osjetljivosti bakterija u kliničkom kontekstu.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;4;Potvrđeno
+BIO-2011-II-K2-P44.4;7;7;BIO-19-002;BIO-13;Prepoznaje metodu zaštite od prijenosa infekcije medicinskim priborom.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;4;Potvrđeno
+BIO-2011-II-K2-P45.1;8;8;BIO-24-005;BIO-19;Razlikuje tipove gametofita u životnom ciklusu morske salate.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;5;Potvrđeno
+BIO-2011-II-K2-P45.2;8;8;BIO-11-001;BIO-02;Prepoznaje plastide tipične za morsku salatu.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;5;Potvrđeno
+BIO-2011-II-K2-P45.3;8;8;BIO-36-001;BIO-25;Prepoznaje invazivnu algu koja smanjuje raznolikost Jadrana.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;5;Potvrđeno
+BIO-2011-II-K2-P45.4;8;8;BIO-34-002;BIO-23;Povezuje brojnost morske salate s uvjetima obalnih voda.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;5;Potvrđeno
+BIO-2011-II-K2-P46.1;9;9;BIO-11-001;BIO-02;Prepoznaje označeni dio kloroplasta.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;6;Potvrđeno
+BIO-2011-II-K2-P46.2;9;9;BIO-39-005;BIO-08;Povezuje razgradnju vode s fotosintetskim reakcijama.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;6;Potvrđeno
+BIO-2011-II-K2-P46.3;9;9;BIO-39-005;BIO-08;Povezuje sintezu glukoze s fazom fotosinteze.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;6;Potvrđeno
+BIO-2011-II-K2-P46.4;9;9;BIO-39-005;BIO-08;Povezuje koncentraciju ugljikova dioksida s intenzitetom fotosinteze.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;6;Potvrđeno
+BIO-2011-II-K2-P47.1;10;10;BIO-15-001;BIO-05;Prepoznaje osnovne dijelove tijela kukca.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;7;Potvrđeno
+BIO-2011-II-K2-P47.2;10;10;BIO-12-004;BIO-11;Povezuje traheje s izmjenom plinova u kukaca.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;7;Potvrđeno
+BIO-2011-II-K2-P47.3;10;10;BIO-12-005;BIO-16;Povezuje prilagodbu kukaca s uvjetima kopnenoga okoliša.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;7;Potvrđeno
+BIO-2011-II-K2-P47.4;10;10;BIO-24-002;BIO-19;Razlikuje stadije nepotpune i potpune preobrazbe.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;7;Potvrđeno
+BIO-2011-II-K2-P48.1;11;11;BIO-25-005;BIO-19;Iz prikaza prepoznaje traženu razinu menstrualne hormonske regulacije.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;8;Potvrđeno
+BIO-2011-II-K2-P48.2;11;11;BIO-25-005;BIO-19;Iz prikaza povezuje hormone s pripadajućim ciljnim dijelom reproduktivnog sustava.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;8;Potvrđeno
+BIO-2011-II-K2-P48.3;11;11;BIO-25-005;BIO-19;Povezuje sazrijevanje jajne stanice s tvorbom u jajniku.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;8;Potvrđeno
+BIO-2011-II-K2-P48.4;11;11;BIO-25-005;BIO-19;Povezuje propadanje žutoga tijela s pojavom krvarenja.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;8;Potvrđeno
+BIO-2011-II-K2-P49.1;12;12;BIO-20-004;BIO-14;Na prikazu razlikuje sastavnice neurona.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;9;Potvrđeno
+BIO-2011-II-K2-P49.2;12;12;BIO-20-004;BIO-14;Prepoznaje spoj dviju živčanih stanica na shemi.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;9;Potvrđeno
+BIO-2011-II-K2-P49.3;12;12;BIO-20-004;BIO-14;Povezuje podražaj neurona s prijenosom iona kroz membranu.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;9;Potvrđeno
+BIO-2011-II-K2-P49.4;12;12;BIO-20-004;BIO-14;Navodi primjer kemijskog prijenosnika živčanog signala.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;9;Potvrđeno
+BIO-2011-II-K2-P50.1;13;13;BIO-17-011;BIO-12;Prepoznaje organ u kojemu se nalaze nefroni.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;10;Potvrđeno
+BIO-2011-II-K2-P50.2;13;13;BIO-17-011;BIO-12;Povezuje dio nefrona s označenim procesom stvaranja mokraće.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;10;Potvrđeno
+BIO-2011-II-K2-P50.3;13;13;BIO-17-011;BIO-12;Razlikuje sastav krvi i bubrežnoga filtrata.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;10;Potvrđeno
+BIO-2011-II-K2-P50.4;13;13;BIO-17-011;BIO-12;Prepoznaje uobičajenu sastavnicu zdrave mokraće.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;10;Potvrđeno
+BIO-2011-II-K2-P51.1;14;14;BIO-20-009;BIO-14;Identificira hipofizu na prikazu endokrinih žlijezda.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;11;Potvrđeno
+BIO-2011-II-K2-P51.2;14;14;BIO-18-005;BIO-13;Povezuje endokrinu žlijezdu s razvojem imunosnoga sustava.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;11;Potvrđeno
+BIO-2011-II-K2-P51.3;14;14;BIO-13-003;BIO-01;Povezuje dvojnu ulogu žlijezde s vrstama izlučivanja.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;11;Potvrđeno
+BIO-2011-II-K2-P51.4;14;14;BIO-20-009;BIO-14;Povezuje promjenu tiroksina s povratnom regulacijom.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;11;Potvrđeno
+BIO-2011-II-K2-P52.1;15;15;BIO-27-002;BIO-17;Iz slijeda mRNA izvodi odgovarajući DNA slijed.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;12;Potvrđeno
+BIO-2011-II-K2-P52.2;15;15;BIO-27-002;BIO-17;Povezuje ribosome s odgovarajućim dijelom sinteze proteina.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;12;Potvrđeno
+BIO-2011-II-K2-P52.3;15;15;BIO-27-002;BIO-17;Povezuje STOP kodon sa završetkom translacije.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;12;Potvrđeno
+BIO-2011-II-K2-P52.4;15;15;BIO-27-002;BIO-17;Iz broja nukleotida bez stop-kodona računa broj aminokiselina.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;12;Potvrđeno
+BIO-2011-II-K2-P53.1;16;16;BIO-29-005;BIO-20;Iz zadane kombinacije obilježja izvodi genotip mužjaka.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;13;Potvrđeno
+BIO-2011-II-K2-P53.2;16;16;BIO-29-005;BIO-20;Određuje fenotip ženke iz kombinacije alela.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;13;Potvrđeno
+BIO-2011-II-K2-P53.3;16;16;BIO-29-005;BIO-20;Iz genotipa mužjaka određuje moguće gamete.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;13;Potvrđeno
+BIO-2011-II-K2-P53.4;16;16;BIO-29-005;BIO-20;Prepoznaje tip križanja u kojem se prate dva svojstva.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;13;Potvrđeno
+BIO-2011-II-K2-P54.1;17;17;BIO-32-003;BIO-22;Povezuje označene kosti s homologijom udova.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;14;Potvrđeno
+BIO-2011-II-K2-P54.2;17;17;BIO-32-003;BIO-22;Definira homologiju prema podrijetlu i funkciji.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;14;Potvrđeno
+BIO-2011-II-K2-P54.3;17;17;BIO-32-003;BIO-22;Povezuje morfološko svojstvo praptice s podrijetlom ptica.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;14;Potvrđeno
+BIO-2011-II-K2-P54.4;17;17;BIO-32-002;BIO-22;Prepoznaje pionirsku skupinu kopnenih kralježnjaka.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;14;Potvrđeno
+BIO-2011-II-K2-P55.1;18;18;BIO-48-002;BIO-27;Iz grafa očitava temperaturni optimum pastrve.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;15;Potvrđeno
+BIO-2011-II-K2-P55.2;18;18;BIO-48-002;BIO-27;Očitava brojnost pastrve pri zadanoj temperaturi.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;15;Potvrđeno
+BIO-2011-II-K2-P55.3;18;18;BIO-34-003;BIO-23;Prepoznaje naziv za gornju granicu tolerancije.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;15;Potvrđeno
+BIO-2011-II-K2-P55.4;18;18;BIO-43-003;BIO-24;Povezuje pastrvu s trofičkom ulogom.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;15;Potvrđeno
+BIO-2011-II-K2-P56.1;19;19;BIO-43-005;BIO-24;Povezuje izgaranje fosilnih goriva s atmosferskim stakleničkim plinom.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;16;Potvrđeno
+BIO-2011-II-K2-P56.2;19;19;BIO-51-002;BIO-25;Povezuje kisele kiše s posljedicom za biljke.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;16;Potvrđeno
+BIO-2011-II-K2-P56.3;19;19;BIO-51-002;BIO-25;Povezuje nastanak atmosferskog ozona s kisikom.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;16;Potvrđeno
+BIO-2011-II-K2-P56.4;19;19;BIO-51-002;BIO-25;Povezuje povećano zračenje u okolišu s posljedicom za živa bića.;a81bff1b5066207f699d58447413f833bfd46816eeb669b3dcda347938029c28;16;Potvrđeno
