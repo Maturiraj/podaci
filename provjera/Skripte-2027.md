@@ -15,7 +15,7 @@ Na reviziju 17 primijenjene su razlike 16 i 18 prema c57b9b5. Revizija 16 uklju�
 
 - [Hrvatski](../alati/hrv_preglednik.cjs) obuhvaća 206 vježbi i 65 zahtjeva. [Pisanje](../alati/hrv_eseji_preglednik.cjs) obuhvaća šest eseja s provjerama. [Kemija](../alati/kem_preglednik.cjs) obuhvaća pet poglavlja, 12 primjera i 15 pitanja. Sve su tri provjere ponovljene nakon usklađivanja s PR-om 19.
 - [Matematika i Engleski](../alati/upute_preglednik.cjs) ponovno su provjereni uz reviziju 16 960b9ae. Na objema širinama provjereni su trajanje, broj zadataka i ukupni bodovi A i B, zbroj 60/60 na A, A P00A, P18–P20 s otvaranjem kviza i povratnom informacijom nakon odgovora te B P02 i P16. Za Engleski provjereni su A10, A14 te svih pet odgovora u B11 uz simuliranu nedostupnost sinteze govora.
-- Nije provjerena kvaliteta stvarnoga glasa, prijavljen korisnik, sinkronizacija s oblakom ni fizički mobitel. Ovo je lokalna provjera u razvojnome načinu. Objava i provjera produkcije čekaju odobrenje odgovarajućega izdanja.
+- Nije provjerena kvaliteta stvarnoga glasa, prijavljen korisnik, sinkronizacija s oblakom ni fizički mobitel. Ovo je lokalna provjera u razvojnome načinu. Rezultati naknadne provjere izdanja 54 navedeni su na kraju.
 
 ## Stanje nakon spajanja u modulu
 
@@ -34,3 +34,11 @@ f=../kurikulum27/app/skripte/data/hrv-components/vjezbe2027.json
 python alati/hrv_kurikulum.py --provjeri "$f"
 PORT=3340 node alati/hrv_preglednik.cjs "$f"
 ```
+
+## Produkcijska provjera izdanja 54
+
+[App #54](https://github.com/Maturiraj/app/pull/54) spojen je nakon odobrenja u [8872ca3](https://github.com/Maturiraj/app/commit/8872ca32851832953863bf200b3b1e1c427adc0a). [Provjera maina](https://github.com/Maturiraj/app/actions/runs/51913710287) je prošla. Zaključani modul skripti je `00288b01bacfe01af4d2b8ba6da42774b2e4d9a8`. Zasebno odobreni PR 22 je u [mainu modula](https://github.com/Maturiraj/skripte/commit/0e821ac20b7164032225894dbdec3614968f7f09). Njegovih 88 dodatnih uputa čeka zasebno izdanje aplikacije.
+
+Vercel je za produkcijsku objavu `dpl_8namtmoaL1mZ5QxitNwb7aoNMQ4Y` vratio puni SHA izdanja 54 i stanje READY. Nakon promocije provjerena je veza javne domene s tom objavom. Anonimni dohvat na [maturiraj.vercel.app](https://maturiraj.vercel.app/skripte?sub=hrv) i izravna adresa objave vraćaju isti identifikator izgradnje `Pnx2pPdZFysy3ddQELjHZ`. Za četiri upita sub=hrv, mat, eng i kem dobiven je HTTP 200. Za maturiraj.hr nije potvrđena povezanost s ovim projektom.
+
+U Chromiumu su za obje širine, 375 i 1280 px, na javnom izdanju ponovljene četiri gornje provjere. Otvoreno je svih 206 vježbi Hrvatskog, provjereno 65 uputa, čuvanje unosa nakon osvježavanja i šest oglednih eseja. Prošli su navedeni primjeri Matematike i Engleskog te pet poglavlja Kemije bez vodoravnog preljeva. To ne potvrđuje cijeli katalog ni reprodukciju glasom na uređaju koji ima instaliran glas.

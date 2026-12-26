@@ -77,7 +77,7 @@ def report():
         if row['Status'] not in ('Otvoreno','Skupina','Izuzeto u knjižici','Povijesna iznimka') and row['Ishod'] and row['Poglavlje']:
             mapped[plan].add(row['ID'])
     yield f"[Pregled po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je {sum(checked.values())} zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Za [slušanje prema službenim prijepisima](analiza/ENG/pregled/Slusanje.md) posebno se vodi provjera zvuka.\n"
-    yield "[Zajednička lokalna provjera skripti](provjera/Skripte-2027.md) · Hrvatski, Matematika, Engleski i Kemija.\n"
+    yield "[Lokalna provjera i objava app #54](provjera/Skripte-2027.md) · Hrvatski, Matematika, Engleski i Kemija.\n"
     yield "[Revizija Sociologije](analiza/SOC/Revizija.md) · 60 kataloških stavki, 57 različitih formulacija i jedno dostupno poglavlje.\n"
     exams=list(rows(prefix+'HRV/Pregled-rokova.csv'))
     pending=sum(int(e['Bez prosudbe']) for e in exams)

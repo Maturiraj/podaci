@@ -1,0 +1,41 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+GEO-2016-II-K1-P1;4;4;;;Razvrstava grane geografije u fizičku i društvenu geografiju. Nema izravnog ishoda o toj podjeli.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Povijesna iznimka
+GEO-2016-II-K1-P2;4;4;GEO-21-003;GEO-01;Objašnjava stalnu vidljivost iste strane Mjeseca odnosom vrtnje i obilaska.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P3;4;4;;;Traži poznavanje vremenskih zona država. Aktualni katalog nema izravan zahtjev za to.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Povijesna iznimka
+GEO-2016-II-K1-P4;4;4;GEO-14-013;GEO-09;Razlikuje morsku zonu prema batimetrijskom položaju.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P5;5;5;GEO-16-008|GEO-16-009;GEO-12;Iz grafičkog prikaza izdvaja prirodnu od migracijske sastavnice općega kretanja.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P6;5;5;GEO-18-008;GEO-15;Djelomično. Traži primjer visoke urbane primarnosti bez izračuna ili usporednih podataka.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P7;6;6;GEO-16-012;GEO-13|GEO-03;Djelomično. Povezuje službeni jezik s državom bez tumačenja jezične strukture.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P8;6;6;GEO-19-014|GEO-20-001;GEO-19;Prepoznaje alpsko turističko središte prema tipu turističkoga prostora.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P9;6;6;GEO-19-005;GEO-20;Djelomično. Poznaje njemačku saveznu zemlju pri vrhu dohotka po stanovniku bez danih podataka.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P10;6;6;GEO-19-007|GEO-10-002;GEO-17|GEO-20;Razlikuje velike latinoameričke proizvođače nafte prema članstvu u organizaciji.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P11;6;6;GEO-10-002;GEO-20;Djelomično. Traži pojedino povijesno proširenje integracije bez objašnjenja njezine uloge.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P12;7;7;GEO-10-002;GEO-20;Djelomično. Poznaje sjedište regionalne organizacije bez objašnjenja njezina djelovanja.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P13;7;7;GEO-14-003;GEO-07;Veže lokalni obalni vjetar uz njegov smjer.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P14;7;7;GEO-22-006;GEO-24;Djelomično. Prepoznaje najmlađi park prirode prema stanju na dan ispita, bez usporedbe područja i kategorija.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P15;7;7;GEO-15-007;GEO-09;Razlikuje jezera prema dubini.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P16;7;7;GEO-16-012;GEO-13;Uspoređuje županije po udjelu jedne nacionalne skupine u zadanom popisu.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P17;8;8;GEO-21-003;GEO-01;Razlikuje prirodne satelite od drugih svemirskih tijela.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P18;8;8;GEO-13-003|GEO-12-001;GEO-05;Povezuje granice radiokarbonskog datiranja s odgovarajućim geološkim epohama.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P19;8;8;GEO-16-010|GEO-16-012;GEO-13;Djelomično. Poznaje državne primjere visokog omjera muškaraca i žena bez danih pokazatelja.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P20;8;8;GEO-19-007;GEO-17;Razlikuje države prema proizvodnji i izvozu sirove nafte u referentnom razdoblju.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P21;9;9;GEO-13-007;GEO-06;Djelomično. Prepoznaje vrhove određenoga planinskog lanca bez razmatranja reljefnog tipa.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P22;9;9;GEO-16-005|GEO-10-002;GEO-21|GEO-20;Razlikuje članstvo u EU-u od primjene schengenskog režima prema stanju iz 2015.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P23;9;9;GEO-18-009;GEO-15;Djelomično. Provjerava povijesno podrijetlo pojedinih gradova bez usporedbe kulturno-genetskih tipova.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P24;9;9;GEO-15-005|GEO-15-006;GEO-09;Povezuje rijeke s dinarskom podvrstom kišno-snježnog režima.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P25;10;10;GEO-13-009|GEO-13-011;GEO-07;Razlikuje toplinske pojaseve prema navedenim opisima.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P26;10;10;;;Povezuje kartografske znakove s vrstama objekata. Nema izravan ishod o tumačenju tih simbola.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Povijesna iznimka
+GEO-2016-II-K1-P27;11;11;GEO-18-008;GEO-15;Uspoređuje stupnjeve urbanizacije država u četiri razreda.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P28;11;11;GEO-25-001;GEO-16;Povezuje čaj, kakao, kavu i vino s vodećim državama proizvođačima.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P29;12;12;GEO-19-009|GEO-18-013;GEO-17|GEO-16;Djelomično. Traži položaj glavnih središta četiriju industrijskih regija bez usporedbe njihovih obilježja.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P30;12;12;GEO-10-001;GEO-20;Djelomično. Usklađuje kompanije sa sjedištima bez analize uloge u svjetskom gospodarstvu.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P31;13;13;GEO-13-006|GEO-13-007;GEO-06;Razvrstava hrvatske geomorfološke cjeline prema prepoznatljivim reljefnim tipovima.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P32;13;13;GEO-22-006;GEO-24;Povezuje četiri kategorije zaštite s konkretnim hrvatskim lokalitetima.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P33;14;14;;;Prepoznaje boju prometne infrastrukture u topografskoj karti. Nema izravan ishod o toj konvenciji.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Povijesna iznimka
+GEO-2016-II-K1-P34;14;14;GEO-13-005;GEO-05;Razlikuje vrstu postvulkanske pojave prema vrsti plina.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P35;14;14;GEO-16-012;GEO-13;Prepoznaje obrazovnu strukturu po pokazatelju opismenjenosti.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P36;15;15;GEO-23-012;GEO-23;Povezuje navodnjavanje sušnoga područja s degradacijom i nakupljanjem soli.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P37;15;15;GEO-16-004;GEO-21;Prepoznaje neriješeno granično pitanje po državama i dekolonizacijskom kontekstu.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P38;15;15;GEO-15-010|GEO-24-010;GEO-09|GEO-23;Povezuje intenzivno navodnjavanje u srednjoj Aziji s povlačenjem jezera.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P39;15;15;GEO-15-011|GEO-19-006;GEO-09|GEO-17;Djelomično. Traži županiju bez izgrađene hidroelektrane, bez podataka o učincima ili potencijalu.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
+GEO-2016-II-K1-P40;15;15;GEO-11-004|GEO-25-003;GEO-13|GEO-16;Povezuje starenje i depopulaciju s napuštanjem poljoprivrednih površina.;9c86f97d0f56ec3ef98fc7978f4732e3328699296e9a8fdf040581c9cda51717;1;Potvrđeno
