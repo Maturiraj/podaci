@@ -113,7 +113,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
         if k in sources:
             cells.extend([link(len(counts[k]),sources[k]),str(len(mapped[k]))])
             if k=='HRV':
-                cells.extend([link('65 primjera','analiza/HRV/revizija/Provjera-PR15.csv')+' · '+link('88 dopuna','analiza/HRV/revizija/Kurikulum.csv'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15) · [eseji PR 17](analiza/HRV/pisanje/README.md) · [PR 22](https://github.com/Maturiraj/skripte/pull/22)','—','CI i lokalno','Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze'])
+                cells.extend([link('65 primjera','analiza/HRV/revizija/Provjera-PR15.csv')+' · '+link('88 dopuna','analiza/HRV/revizija/Kurikulum.csv'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15) · [eseji PR 17](analiza/HRV/pisanje/README.md) · [PR 22](https://github.com/Maturiraj/skripte/pull/22)','—',link('Matrica i izdanja','analiza/HRV/revizija/Izdanja.md'),'Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze'])
             elif k not in pilots:
                 tasks = {'GLU':'Provjeriti knjižice za 2023. i 2024. te prava na zvuk',
                          'LIU':'Usporediti ponovljene oznake sa slikovnim prilozima',
