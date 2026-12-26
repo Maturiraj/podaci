@@ -1,0 +1,25 @@
+A 0 93 235 14 Razlikuj što je govornika potaknulo da promijeni navike od načina na koji je otkrio ples i prijateljstava stečenih poslije.
+A 0 122 264 12 Poveži obiteljsku tradiciju s početkom bavljenja plesom. Odvoji očekivanja okoline od kasnijih natjecateljskih uspjeha.
+A 0 149 291 14 Poveži govornikov odnos prema plesu i vlastitu nesigurnost s odlukom da potraži školu plesa. Odvoji to od uloge prijatelja.
+A 0 178 320 13 Razluči zašto je govornik prvi put pristao otići na ples od koristi koje je prepoznao tek poslije.
+A 0 205 347 12 Poveži udaljenost školskih prijatelja i želju za društvenim životom s razlogom pohađanja tečaja.
+A 0 448 478 14 Razlikuj Rubynu ocjenu izvedbe od reakcije publike i od njezine primjedbe o buci u dvorani.
+A 0 506 534 13 Odvoji lokaciju proslave od mjesta na kojem će Jack prespavati. Prati što je organizirano za njega, a što za ostale.
+A 0 559 589 13 Izdvoji osobine koje Chloe pripisuje Georgeu i poveži ih s primjerima njegova ponašanja u društvu.
+A 0 619 650 11 Utvrdi o kojem mediju govornici raspravljaju. Razlikuj ga od sredstva pristupa i političkog sadržaja koji se spominje.
+A 0 680 712 14 Razlikuj aktivnosti koje su Ellu privukle od odluke što će doista raditi. Iz njezina obrazloženja izvedi opis ponašanja na odmoru.
+A 0 739 770 13 Odvoji uvjet zbog kojega je Poppy počela učiti kuhati od nastavnikova ohrabrenja i druženja koje joj kuhanje poslije omogućuje.
+A 0 799 833 13 Razlikuj zašto Pete putuje idući tjedan od dugoročnoga razloga za preseljenje i planova za početak akademske godine.
+A 0 865 899 13 Odvoji broj prisutnih i njihovo ponašanje od toga čije je razočaranje izrečeno na početku.
+A 0 1100 1245 13 Pronađi koju tehniku sudionici još ne znaju koristiti i gdje će im je pokazati na izletu.
+A 0 1048 1193 13 Razlikuj tečaj koji moraju pohađati prije polaska od učenja tehnike koje je ponuđeno tijekom samog putovanja.
+A 0 1113 1258 13 Usporedi uvjete za polazak. Odvoji prethodno iskustvo i potvrde o vještini od obveznog cijepljenja.
+A 0 1063 1208 13 Razlikuj opremu koja je uključena, onu koja se može unajmiti i predmet koji bi par morao nabaviti.
+A 0 1088 1233 13 ?Razlikuj mogućnost susreta sa životinjom u njezinu prirodnom staništu od planiranog posjeta utočištu za životinje. Oba se prizora spominju u razgovoru.
+A 0 1043 1188 13 Odvoji potvrdu koja je preduvjet za sudjelovanje od potvrde koja se dodjeljuje na kraju dijela programa.
+A 0 1348 1500 14 Razlikuj Lindin osjećaj prije ulaska u studio od reakcije tijekom razgovora, kad stvari nisu išle prema njezinu planu.
+A 0 1369 1521 13 Razdvoji kriterije za poziv na razgovor od osobine koju je provjera tijekom razgovora trebala pokazati.
+A 0 1395 1547 13 Usporedi stalan format emisije s onime što Linda kaže o događajima koje voditelji ne mogu unaprijed predvidjeti.
+A 0 1421 1573 13 Razlikuj posljedicu kvara za Lindu od onoga što se dogodilo s opremom osobe koju je intervjuirala.
+A 0 1442 1594 13 Odvoji učestalost emitiranja emisije od rasporeda Lindine ekipe i putovanja na novu lokaciju.
+A 0 1463 1615 14 Odvoji ponos roditelja i neugodu kada je zaustavljaju od Lindine procjene što joj poznatost donosi.

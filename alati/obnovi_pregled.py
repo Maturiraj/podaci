@@ -36,6 +36,7 @@ def main():
     run('fil_sastavnice')
     run('usporedi_poglavlja')
     run('soc_revizija')
+    run('eng_sazetak_slusanja')
     run('napredak')
     files = ROOT/'rokovi-obradeni'
     def read(rel):

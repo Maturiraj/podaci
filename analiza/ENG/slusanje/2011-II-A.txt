@@ -1,0 +1,25 @@
+A 0 88 234 12 Odvojiti odluku donesenu nakon dolaska od razočaranja ponudom hrane i od uvjetne zamisli o ponovnom posjetu.
+A 0 116 262 12 Pratiti kako rad na školi mijenja govornikov odnos prema budućem poslu i gdje želi primijeniti svoje znanje.
+A 0 144 290 14 Povezati iskustvo u prašumi s uvjerenjem da se može nositi s izazovima u gradu. Opaska o bolesti odnosi se na skupinu.
+A 0 174 320 12 Razlikovati što govornik započinje raditi u Kini i nastavlja poslije od općenite poruke o otvorenosti na putovanju.
+A 0 206 352 12 Odvojiti tjelesnu reakciju i vrijeme provedeno u krevetu od onoga što govornik kaže o samopouzdanju polaznika.
+A 0 456 486 14 Razlikovati što je Evie stvarno dobila od obilaska od cijena koje su joj nudili i zamora koji je izbjegla stankama.
+A 0 512 541 13 Odvojiti razlog zbog kojega Charlie želi redovitu aktivnost od druženja i promjene samopouzdanja nakon početka.
+A 0 567 595 14 ?Razlikovati Mijinu nesigurnost u nekoliko odgovora od sigurnosti u ukupan ishod ispita. Ključ se oslanja na završnu procjenu.
+A 0 619 655 14 Razlikovati Billovu završnu procjenu zabave od gužve u kuhinji i straha domaćina da će glazba smetati susjedima.
+A 0 687 719 11 Pratiti raspravu o svrsi školskog sustava i razlikovati pitanje o obrazovanju od primjera vezanih uz tržište rada i poduzeća.
+A 0 747 775 14 Razlikovati što je Ava očekivala od raspleta od žanrovskih obilježja i dojma da se film mjestimice odužio.
+A 0 803 838 13 Odvojiti ocjenu cijena od zamjerki konobaru i kvaliteti hrane unatoč velikim porcijama.
+A 0 870 899 14 Odvojiti što je Emily doista radila od aktivnosti koje su bile moguće samo uz drugačije okolnosti.
+A 0 1041 1197 14 Iz komentara o rekonstrukciji vremena stvarnih događaja zaključiti u kojem je vremenu smještena radnja.
+A 0 1066 1222 13 Odvojiti stvarne događaje na kojima se priča temelji od opaske da drugi film djeluje uvjerljivo.
+A 0 1082 1238 13 Razlikovati film koji još nije došao pred publiku od novog naslova koji je već u distribuciji.
+A 0 1101 1257 14 Iz vedrog tona, zapleta i završetka prepoznati žanr te ga razlikovati od tragične ljubavne priče o kojoj su prije govorili.
+A 0 1009 1165 13 Razlikovati prikaz tjelesnog nasilja od toga što likovi u drugoj priči jedni druge emocionalno povređuju.
+A 0 1125 1281 14 Pratiti za koji disk postoji obveza povrata i razlikovati to od ponude da se poslije posudi neki drugi disk.
+A 0 1358 1531 13 Razlikovati prvi doticaj s gitarom, prve lekcije na kojima svira akorde i trenutak kad dobiva vlastiti instrument.
+A 0 1380 1553 13 Razlikovati tko mu je dao početne osnove od onoga uz što je poslije samostalno oblikovao stil.
+A 0 1405 1578 14 Razlučiti što mu je učestali rad u studiju pomogao razviti od prilagodljivosti i sklonosti improvizaciji koje je već imao.
+A 0 1435 1608 13 Odvojiti stvarnu veličinu prostora od dojma koji je nastao zbog slabe posjećenosti i od komentara o cijeni ulaznica.
+A 0 1462 1635 14 Razlikovati osobnu zdravstvenu posljedicu od zarade koju nisu zadržali i osjećaja koji su očekivali od turneja.
+A 0 1488 1661 14 Odvojiti žaljenje zbog pojedinih odluka od iznenađenja vlastitim ponašanjem kad se osvrne na to razdoblje.

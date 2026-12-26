@@ -87,7 +87,7 @@ def key_location(exam, book, key, n):
     return matches[0]
 
 
-def main():
+def build():
     locations = {r['Ispit']:r for r in rows('analiza/ENG/slusanje/Lokacije.csv')}
     audio = {}
     for r in rows('rokovi-obradeni/Raspored-snimki.csv'):
@@ -156,10 +156,20 @@ def main():
         expected = {'ENG-'+l+'-'+period:25 if l=='A' else 20 for l in (only or 'AB')}
         assert counts == expected, f
     assert len({r[0] for r in result}) == len(result), 'Dvostruka oznaka čestice'
-    with (directory/'Vremena.csv').open('w',encoding='utf-8-sig',newline='') as f:
+    return result
+
+
+def write_times(result, path):
+    with path.open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f)
         w.writerow(['ID','Dio','Prvi prolaz s','Ponavljanje s','Status','Prijedlog ishoda','Prijedlog poglavlja','Provjeriti','PDF stranica','Stranica ključa','Snimka SHA256','Knjižica SHA256','Ključ SHA256','Paket NCVVO'])
         w.writerows(result)
     print(len(result),Counter(r[4] for r in result))
+
+
+def main():
+    write_times(build(), directory/'Vremena.csv')
+
+
 if __name__=='__main__':
     main()
