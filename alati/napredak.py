@@ -54,6 +54,7 @@ def report():
     assert len(sources)==35
     yield '# Maturiraj · matura 2026./2027.\n'
     yield f"U {len(sources)} planova izdvojeno je {sum(map(len,counts.values())):,} zapisa. Uključeni su podzadatci i oznake skupina. Broj nije zbroj samostalnih ispitnih pitanja.\n".replace(',', '.')
+    yield '[Revizija registra skripti po zahtjevu](rokovi-obradeni/Skripte/README.md) · [Ljestvice pisanja od 2023.](rokovi-obradeni/HRV/Ljestvice.csv)\n'
     yield f"Hrvatski · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za {len(reviewed)} zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija."
     yield '''
 
@@ -77,6 +78,8 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
         a=archive[k]
         packaged=a['Dohvaćeni s prilogom']+'/'+a['Evidentirani paketi']
         cells=[p['Predmet'], link(packaged,'analiza/'+k+'/Ulazi.csv'),link(p['Poglavlja'],'predmeti/'+k+'.md')]
+        inventory=prefix+'Skripte/'+k+'.csv'
+        availability=next(rows(inventory))['Dostupnost']
         if k in sources:
             cells.extend([link(len(counts[k]),sources[k]),str(len(mapped[k]))])
             if k=='HRV':
@@ -92,13 +95,17 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                          'LAT':'Provjeriti inačicu teksta i prijevod',
                          'GRK':'Provjeriti grčko pismo i prijevod'}
                 default='Povezati slušanje i ključeve' if '/Jezici/' in sources[k] else 'Usporediti povijesne razine i pisanje'
-                cells.extend(['—']*4+[tasks.get(k.split('-')[0],default)+'. Pregledati skriptu.'])
+                action='Dodati predmet u registar' if availability.startswith('Nema') else 'Izraditi lekcije prema planu'
+                cells.extend([link(availability,inventory),'—','—','—',tasks.get(k.split('-')[0],default)+'. '+action+'.'])
             else:
                 review='pilot/skripte' + ('' if k[:3] in ('MAT','ENG','SOC','KEM') else '-ostali')+'.md'
                 pending={'MAT':'Provjeriti potpitanja i bodovanje','ENG':'Provjeriti slušanje i ključeve'}.get(k[:3],f'Provjeriti {len(counts[k]-mapped[k])} zapisa bez pune veze i ostale prijedloge')
                 trial=k[:3] in ('MAT','ENG')
                 edit='[PR 16](https://github.com/Maturiraj/skripte/pull/16)' if trial else '—'
-                cells.extend([link('pilot',review),edit,'—','CI i lokalno' if trial else '—',pending])
+                audit=link('pilot',review)
+                if availability=='Samo najava':
+                    audit+=' · '+link('najava',inventory)
+                cells.extend([audit,edit,'—','CI i lokalno' if trial else '—',pending])
         else:
             cells.extend(['—']*6+['Razvrstati knjižice i ključeve te izdvojiti zadatke'])
         yield '| '+' | '.join(cells)+' |'
