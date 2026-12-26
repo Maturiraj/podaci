@@ -1,0 +1,124 @@
+ID	status	gdje	sto_nedostaje
+KEM-10-001	DJELOMIČNO	K12	samo homogena/heterogena smjesa; nema usporedbe element/spoj/smjesa po sastavu i svojstvima, riješenog primjera ni zadatka
+KEM-10-002	NEMA	-	koloidi se ne obrađuju
+KEM-10-003	NEMA	K11 (samo spomen filtracije)	postupci odvajanja i odabir postupka, primjer, zadatak
+KEM-10-004	PUNO	K05, T	
+KEM-10-005	DJELOMIČNO	K05, T	afinitet prema elektronu samo u teoriji (T); nema riješenog primjera ni zadatka za afinitet
+KEM-11-001	PUNO	K06, T	
+KEM-11-002	NEMA	-	ekstenzivna/intenzivna svojstva
+KEM-11-003	PUNO	K09	
+KEM-11-004	DJELOMIČNO	K09	empirijska formula samo jedan redak; nema molekulske formule, postupka analize, riješenog primjera ni zadatka
+KEM-11-005	PUNO	K09	
+KEM-11-006	NEMA	-	Daltonov zakon i pV=nRT (postoji samo Vm pri STP)
+KEM-11-007	DJELOMIČNO	K12	volumni i množinski udio, masena koncentracija i molalnost nemaju objašnjenje/primjer/zadatak (molalnost samo u tablici)
+KEM-11-008	PUNO	K12	
+KEM-11-009	DJELOMIČNO	K12	nema računa najveće mase soli iz sastava zasićene otopine ni zadatka
+KEM-11-010	DJELOMIČNO	K12	nema preračuna topljivosti u w, masenu i množinsku koncentraciju, primjera ni zadatka
+KEM-11-011	DJELOMIČNO	K12	pojmovi definirani; nema računske procjene (ne)zasićena/prezasićena iz mase soli
+KEM-11-012	NEMA	-	fazni dijagram čistih tvari
+KEM-12-001	PUNO	K07, K08	
+KEM-12-002	PUNO	K08, K06	
+KEM-12-003	DJELOMIČNO	K08	utjecaj temperature i tlaka na svojstva i agregacijsko stanje nije objašnjen; nema primjera ni zadatka
+KEM-12-004	NEMA	-	stabilnost koloida
+KEM-12-005	NEMA	-	gustoća i računi m/V
+KEM-12-006	NEMA	-	koligativna svojstva (samo spomen antifriza)
+KEM-12-007	NEMA	-	računi promjene vrelišta/ledišta/osmotskog tlaka
+KEM-12-008	DJELOMIČNO	K13, K06	Lewisova teorija samo usputni spomen (BF3); razlika hidroksid/lužina nije razrađena
+KEM-12-009	DJELOMIČNO	K13	nema primjera ni zadatka za amfoternu jedinku (npr. HCO3-)
+KEM-12-010	PUNO	K14	
+KEM-12-011	DJELOMIČNO	K13, K14	soli: samo teorija i kratko pitanje; nema riješenog primjera predviđanja pH soli i oksida
+KEM-12-012	DJELOMIČNO	K13	jednadžbe hidrolize samo u teoriji; nema primjera ni zadatka s obrazloženjem jednadžbom
+KEM-13-001	PUNO	K13	
+KEM-13-002	PUNO	K13, K14	
+KEM-13-003	DJELOMIČNO	K14	nema jednadžbi ravnoteže u puferu ni reakcija s dodanom kiselinom/bazom (samo opis riječima i računi pH)
+KEM-13-004	DJELOMIČNO	K16-K20	amini, amidi i halogenalkani nisu obrađeni kao razredi spojeva
+KEM-13-005	DJELOMIČNO	K16, K17	samo benzen i metanol; nema primjera predviđanja ni zadataka za druge tvari
+KEM-13-006	NEMA	-	mjere sigurnosti pri radu s otrovnim, korozivnim i zapaljivim tvarima
+KEM-13-007	DJELOMIČNO	K16, K17	samo pojedinačni primjeri (benzen, metanol); nema analize štetnih tvari za okoliš
+KEM-13-008	NEMA	-	primjena i utjecaj koloida
+KEM-13-009	NEMA	-	piktogrami i znakovi upozorenja
+KEM-13-010	DJELOMIČNO	K12, K13	samo priprava otopine i titracija; nema pregleda postupaka i pribora ni zadatka o priboru
+KEM-13-011	DJELOMIČNO	K13, K14, K12	nema sustavnog očitavanja grafova/tablica/modela s riješenim primjerom i zadatkom
+KEM-13-012	DJELOMIČNO	K07	samo ionski spojevi; nema imenovanja kiselina, hidroksida, oksida nemetala, hidrogensoli i hidrata
+KEM-13-013	PUNO	K09, K07	
+KEM-13-014	PUNO	K16-K19	
+KEM-13-015	DJELOMIČNO	K16-K19	nema IUPAC imenovanja amina, amida i halogenalkana
+KEM-14-001	DJELOMIČNO	K17-K20	aminska, amidna i halogena skupina nisu obrađene primjerom i zadatkom
+KEM-14-002	NEMA	K20 (spomen kiralnosti glicina)	asimetrični C atom: objašnjenje, primjer, zadatak
+KEM-14-003	DJELOMIČNO	K06	nema Lewisovih simbola/struktura iona i riješenog primjera organske molekule
+KEM-14-004	PUNO	T, K01	
+KEM-14-005	PUNO	K01, T	
+KEM-14-006	PUNO	T, K09	
+KEM-14-007	PUNO	T, K04	
+KEM-14-008	PUNO	K02	
+KEM-14-009	DJELOMIČNO	K02	spektri pokriveni; nema veze s bojom plamena i bojom tvari
+KEM-14-010	NEMA	-	alfa i beta raspad
+KEM-14-011	NEMA	-	jednadžbe radioaktivnog raspada
+KEM-14-012	PUNO	K02	
+KEM-14-013	PUNO	K06, K07, T	
+KEM-14-014	DJELOMIČNO	K07	VSEPR samo za molekule; nema iona (NH4+, H3O+, SO4 2-, CO3 2-)
+KEM-15-001	PUNO	K16, K17	
+KEM-15-002	PUNO	K08	
+KEM-15-003	PUNO	K04, T	
+KEM-15-004	PUNO	K05, T	
+KEM-15-005	PUNO	K08, K06	
+KEM-15-006	NEMA	K08 (samo okvir o alotropima Fe)	amorfne tvari, kristali, polimorfi, alotropi: objašnjenje, primjer, zadatak
+KEM-16-001	NEMA	-	jednadžba reakcije iz grafa c(t) ili p(t) i obrnuto
+KEM-16-002	PUNO	K11	
+KEM-16-003	PUNO	K11	
+KEM-16-004	PUNO	K11	
+KEM-16-005	DJELOMIČNO	K05, T	nema riješenog primjera predviđanja reaktivnosti elemenata i njihovih spojeva (oksidi, hidridi)
+KEM-16-006	NEMA	-	reakcije u okolišu
+KEM-16-007	DJELOMIČNO	K10, K13, K15	nema sustavnih reakcija oksida, kiselina, baza i soli (oksid+voda, kiselina+metal/karbonat, taloženje)
+KEM-16-008	DJELOMIČNO	K10, K13, K15	samo opći tipovi i neutralizacija; nedostaju tipične reakcije po skupinama spojeva i ionske jednadžbe
+KEM-16-009	PUNO	K15	
+KEM-17-001	PUNO	K15	
+KEM-17-002	PUNO	K16-K19	
+KEM-17-003	PUNO	K16-K19	
+KEM-17-004	DJELOMIČNO	K19, K20	hidroliza saharoze i saponifikacija postoje; nema peptidne veze jednadžbom, hidrolize proteina/škroba ni zadatka
+KEM-17-005	DJELOMIČNO	K16-K19	nema usporednog pregleda vrsta (supstitucija, adicija, eliminacija, kondenzacija, polimerizacija) sa zadatkom razlikovanja eliminacije i kondenzacije
+KEM-17-006	PUNO	K16, K18	
+KEM-17-007	DJELOMIČNO	K20	samo Fehling za glukozu; nema biuret, jodne, ksantoproteinske reakcije i dokaza lipida
+KEM-17-008	NEMA	-	izraz za prosječnu brzinu
+KEM-17-009	NEMA	-	računi brzine
+KEM-17-010	NEMA	-	čimbenici brzine
+KEM-17-011	NEMA	-	katalizator/inhibitor i energija aktivacije (enzimi samo spomenuti)
+KEM-18-001	DJELOMIČNO	K19, K14	Kc samo kroz esterifikaciju i Ka/Kw; nema općeg izraza, objašnjenja ni obrnutog zadatka
+KEM-18-002	DJELOMIČNO	K19	jedan primjer (esterifikacija); nema općeg objašnjenja ni zadataka
+KEM-18-003	NEMA	-	analiza sastava i grafova u ravnoteži
+KEM-18-004	DJELOMIČNO	K19, K17	Le Chatelier samo za ester; nema utjecaja koncentracije, tlaka, temperature i katalizatora
+KEM-18-005	DJELOMIČNO	K14	tablica Kw(T); nema riješenog primjera ni zadatka iz pH čiste vode
+KEM-18-006	PUNO	K13	
+KEM-18-007	DJELOMIČNO	K14	pH slabe kiseline riješen; nema stupnja ionizacije, sastava ravnotežne smjese, slabe baze ni obrnutog računa
+KEM-18-008	PUNO	K14, K19	
+KEM-19-001	NEMA	-	sustav i okolina, toplina i rad (samo usputno uz egzo/endo u K10)
+KEM-19-002	DJELOMIČNO	K10	teorija i pitanje; nema riješenog primjera razlikovanja
+KEM-19-003	DJELOMIČNO	K10	nema energijskih promjena pri faznim prijelazima, primjera ni zadatka
+KEM-19-004	DJELOMIČNO	K17, K10	samo množenje zadanog ΔrH s n; nema ΔH iz entalpija stvaranja/Hessa
+KEM-19-005	NEMA	-	entalpije veza i reakcijske entalpije
+KEM-19-006	NEMA	-	entalpijski dijagram
+KEM-19-007	NEMA	K12 (samo ovisnost o T)	energetika otapanja i utjecaj temperature na topljivost
+KEM-20-001	DJELOMIČNO	K15	shematski zapis samo u napomeni; nema crtanja članka ni zadatka
+KEM-20-002	PUNO	K15	
+KEM-20-003	PUNO	K15	
+KEM-20-004	PUNO	K15	
+KEM-20-005	DJELOMIČNO	K15	niz objašnjen; nema riješenog primjera ni zadatka predviđanja reakcija metal/ion
+KEM-20-006	DJELOMIČNO	K15	nema primjera i zadatka pisanja jednadžbi prema Voltinu nizu
+KEM-20-007	DJELOMIČNO	K15	Faradayeva formula samo u okviru; nema primjera (masa/volumen plina) ni zadatka
+KEM-D22-001	NEMA	-	pokus razdvajanja smjese
+KEM-D25-001	NEMA	-	ekstrakcija i kromatografija
+KEM-D27-001	NEMA	-	određivanje gustoće metala
+KEM-D29-001	DJELOMIČNO	K12	tablica topljivosti; nema opisa pokusa, obrade mjerenja ni zadatka
+KEM-D32-001	PUNO	K12	
+KEM-D35-001	NEMA	K10/K11 (samo Fe+S)	pokus Cu + S
+KEM-D37-001	NEMA	K13/K14 (samo pH NH4Cl)	svojstva amonijeva klorida (sublimacija/raspad, otapanje, pH) kao pokus
+KEM-D39-001	NEMA	-	svojstva CO2
+KEM-D42-001	PUNO	K16	
+KEM-D44-001	PUNO	K20, K18	
+KEM-D46-001	NEMA	-	biuret reakcija
+KEM-D48-001	NEMA	-	utjecaj temperature na ravnotežu
+KEM-D50-001	DJELOMIČNO	K14	račun acetatnog pufera postoji; nema pokusa (priprema, dodatak kiseline/baze, opažanja)
+KEM-D52-001	NEMA	K15 (opća elektroliza)	elektroliza otopine Na2SO4
+KEM-D54-001	DJELOMIČNO	K15	niz objašnjen; nema pokusa s opažanjima i zadatka
+KEM-D58-001	NEMA	-	entalpija otapanja
+KEM-D61-001	NEMA	-	brzina reakcije o T i koncentraciji
