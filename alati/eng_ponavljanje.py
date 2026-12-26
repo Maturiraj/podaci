@@ -16,9 +16,9 @@ def samples(h):
         '-i',str(source(h)),'-ar',str(HZ),'-ac','1','-f','f32le','-'])
     return np.frombuffer(raw, np.float32).astype(np.float64)
 
-def align(x, start, repeat):
+def align(x, start, repeat, *, window=12):
     # Ne prijeći u ponavljanje niti uzimati tišinu kao dokaz.
-    size = min(12, repeat-start-1, len(x)//HZ-repeat)
+    size = min(window, repeat-start-1, len(x)//HZ-repeat)
     if size < 4:
         return None, 0
     a = x[start*HZ:(start+size)*HZ]

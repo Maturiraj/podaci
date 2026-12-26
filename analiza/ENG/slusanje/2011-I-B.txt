@@ -1,0 +1,20 @@
+B 0 93 151 5 Odvoji pitanje o večernjim planovima i detalj o prijevozu od glavne namjere poruke.
+B 0 103 161 5 Pronađi koju uputu govornik daje za dogovoreni susret i kako tu uputu povezuje s kišom.
+B 0 114 172 5 Razlikuj mjesto susreta i usputnu aktivnost od onoga što će govornik učiniti do dolaska druge osobe.
+B 0 126 184 5 Razlikuj tuđi poziv na zabavu od prijedloga koji govornica upućuje osobi kojoj ostavlja poruku.
+B 0 138 196 5 Odvoji razlog kašnjenja od konkretne molbe koju primatelj treba ispuniti na putu kući.
+B 0 272 308 7 ?Izravno provjeri slovkanje prezimena. Radni prijepis drukčije zapisuje izgovorenu riječ i pojedina slova.
+B 0 341 375 7 Razlikuj procjenu cijene odijela, cijenu dvaju kupljenih odjevnih predmeta i konačan iznos s košuljom i kravatom.
+B 0 408 438 8 Iz završnih uvjeta smještaja zaključi koji od početnih prijedloga prihvaćaju.
+B 0 466 491 8 Poveži što Alec dobiva u zamjenu za rad s onime što planira raditi tijekom slobodnog vremena.
+B 0 513 542 7 Odvoji zašto je bila zauzeta od trenutka kada se sjetila zadaće. Provjeri je li je prethodno uopće napisala.
+B 0 635 733 7 Razlikuj što su Holly omogućile ocjene i što su željeli roditelji od iskustva koje je promijenilo odluku o studiju.
+B 0 656 754 7 Prati u kojim je zemljama Holly radila. Razlikuj ih od zemlje u koju je željela putovati i onoga što tek planira.
+B 0 677 775 7 Uoči što je Holly spriječilo da obavlja posao u Indiji. Jezik je zaseban detalj u odgovoru.
+B 0 694 792 7 Razlikuj Hollyjin razlog za povratak od pitanja koje joj roditelji vjerojatno žele postaviti o budućnosti.
+B 0 711 809 7 Poredaj što Holly želi učiniti kasnije i što prvo mora završiti.
+B 0 892 981 7 Razlikuj komu je namijenjen program Aqua od skupina za koje bazen organizira posebne programe.
+B 0 915 1004 7 Odvoji pravilo koje vrijedi za svu djecu mlađu od osam godina od uvjeta koji ovise o sposobnosti plivanja.
+B 0 928 1017 7 Odvoji cijenu za odraslu osobu od dobne iznimke pri naplati dječje ulaznice.
+B 0 939 1028 7 Razlikuj radno vrijeme bazena od termina pojedinih sportova.
+B 0 953 1042 7 Usporedi ponudu pića, brzih zalogaja i pripremljenih obroka u trima mjestima za okrepu.
