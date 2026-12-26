@@ -92,3 +92,20 @@ Zajednički lokalni sastav aplikacije 996ac36 uključio je prijedloge skripti #2
 | [Krležijana, Drame](https://krlezijana.lzmk.hr/clanak/drame), [natuknica o drami](https://krlezijana.lzmk.hr/clanak/gospoda-glembajevi-drama-u-tri-cina-iz-zivota-jedne-agramerske-patricijske-obitelji) i [HNK Zagreb](https://www.hnk.hr/hr/drama/predstave/gospoda-glembajevi/) | Citatnik razdvaja 13 kratkih navoda od 27 prepričavanja i podataka. Osam izvoda istaknuto je i iznad popisa. |
 
 Lokalno je prošlo 355 testova skripti i sigurnosti te provjera zaštite ključeva. [Regresijski testovi](https://github.com/Maturiraj/skripte/blob/dab3138faf1b40aa591b55b2b0d56e14af80b769/__tests__/skripte/hrv-glembajevi.test.js) provjeravaju prepoznavanje likova, filtre po činu, obje vrste kopiranja, pretragu i favorite. [Chromium](../../../alati/hrv_glembajevi.cjs) na 375 i 1280 px provjerava i spremanje nakon ponovnog učitavanja. Za provjeru uz pokrenut lokalni sastav pozvati `PORT=3352 node alati/hrv_glembajevi.cjs`. Provjera se odnosi na prijedlog izmjena. Nakon odobrenja ponoviti je u sastavljenoj aplikaciji i na odobrenom izdanju.
+
+[Obje GitHub provjere za H16](https://github.com/Maturiraj/skripte/actions/runs/51930198027) prošle su.
+
+## H12–H15 · provjera prema izvornicima
+
+[PR skripti #38](https://github.com/Maturiraj/skripte/pull/38) · `281405d6eb6246954853ee7e974956ee8ca36418` · [testovi](https://github.com/Maturiraj/skripte/blob/281405d6eb6246954853ee7e974956ee8ca36418/__tests__/skripte/hrv-lektire.test.js)
+
+| Poglavlje | Provjerena mjesta |
+| --- | --- |
+| [H12 · Judita](H12.md) | Posveta, dvostruki i prijenosni srok, šest pjevanja, 40 ulomaka s brojevima stranica. |
+| [H13 · Dubravka](H13.md) | Raspored skazanja, govor o mitu, izvještaj o čudu, završna himna i stih. |
+| [H14 · Smrt Smail-age Čengića](H14.md) | Govornici, raspored događaja i granice zaključivanja o aginoj smrti. |
+| [H15 · Prijan Lovro](H15.md) | Okvir pripovijedanja, slijed događaja, likovi i razlika između navoda i tumačenja. |
+
+Na samom PR-u prošla su 352 lokalna testa i zaštita ispitnih ključeva. U pregledniku se na 375 px na osnovi f4535a4 pojavio povremeno prazan prikaz H15. U lokalnom sastavu s promjenom ChapterWrapper iz [#34](https://github.com/Maturiraj/skripte/pull/34) svih osam kombinacija poglavlja i širina 375 i 1280 px prošlo je [provjeru Chromiumom](../../../alati/hrv_lektire.cjs). Provjeravaju se otvaranje kartica, sadržaj pregleda radnje, 40 zapisa u dinamičkom citatniku, kopiranje u međuspremnik, pojmovnik, otvaranje kviza i horizontalno prelijevanje stranice. U H12 dodatno pretraga i filtar. Pokrenuti `PORT=3352 node alati/hrv_lektire.cjs` uz lokalni sastav. Provjera ne potvrđuje svaki pojedinačni navod izvan opisanih mjesta. Prije izdanja ponoviti s odobrenim verzijama modula.
+
+[Obje provjere za H12–H15 na GitHubu](https://github.com/Maturiraj/skripte/actions/runs/51932029438) prošle su.
