@@ -1,0 +1,810 @@
+﻿Plan,Oznaka,Naslov,Broj primarnih veza,Nalazi ili prvi prijedlog,Dodatni kandidati iz modela
+SOC,S01,Sociološka imaginacija,2,"SOC-09-001, SOC-09-002",
+SOC,S02,Znanstveni pristup i zdrav razum,1,SOC-09-004,
+SOC,S03,Metode istraživanja i uzorak,1,SOC-09-003,
+SOC,S04,Od istraživačkog pitanja do zaključka,1,SOC-09-005,
+SOC,S05,Tradicionalno i moderno društvo,3,"SOC-09-006, SOC-09-008, SOC-09-009",
+SOC,S06,"Mikrorazina, makrorazina i društvena promjena",3,"SOC-09-007, SOC-11-014, SOC-11-018",
+SOC,S07,"Marx, Durkheim i Weber",1,SOC-09-013,"SOC-09-011, SOC-09-012"
+SOC,S08,"Funkcionalizam, konfliktna i interakcionistička perspektiva",2,"SOC-09-011, SOC-09-012",SOC-09-013
+SOC,S09,"Kultura, norme i vrijednosti",4,"SOC-09-010, SOC-10-001, SOC-10-003, SOC-11-002",
+SOC,S10,"Simboli, rituali i supkulture",1,SOC-10-002,SOC-10-003
+SOC,S11,"Devijantnost, sankcije i društvena kontrola",2,"SOC-10-004, SOC-10-006",
+SOC,S12,Teorije devijantnosti i uloga institucija,1,SOC-10-005,
+SOC,S13,Nejednakost i povijesni sustavi stratifikacije,2,"SOC-10-007, SOC-10-009",
+SOC,S14,Teorije društvenog raslojavanja,1,SOC-10-008,SOC-10-009
+SOC,S15,Vrste društvene pokretljivosti,1,SOC-10-010,
+SOC,S16,Identiteti i društvene razlike,4,"SOC-10-011, SOC-10-012, SOC-10-013, SOC-10-014",
+SOC,S17,Oblici i funkcije obitelji,3,"SOC-10-015, SOC-10-016, SOC-10-017",
+SOC,S18,"Brak, obrazovanje i stratifikacija",3,"SOC-10-021, SOC-10-022, SOC-10-023",
+SOC,S19,Promjene obiteljskih uloga i stilova života,3,"SOC-10-018, SOC-10-019, SOC-10-020",SOC-10-023
+SOC,S20,Interakcija i mreže društvenih odnosa,2,"SOC-11-001, SOC-11-003",
+SOC,S21,Primarne i sekundarne grupe,1,SOC-11-004,
+SOC,S22,Kolektivno ponašanje i društveni pokreti,3,"SOC-11-005, SOC-11-006, SOC-11-007",
+SOC,S23,Vrste i čimbenici socijalizacije,4,"SOC-11-008, SOC-11-009, SOC-11-010, SOC-11-011",
+SOC,S24,"Položaji, uloge i društvena struktura",4,"SOC-11-012, SOC-11-013, SOC-11-016, SOC-11-017",
+SOC,S25,Institucije i njihove međusobne veze,3,"SOC-11-015, SOC-11-019, SOC-11-020",
+SOC,S26,Globalizacija i kulturne promjene,3,"SOC-11-021, SOC-11-022, SOC-11-023",
+SOC,S27,"Tehnologija, komunikacija i zdravlje",1,SOC-11-024,
+SOC,S28,Tumačenje grafikona i skupina zadataka uz tekst,0,,
+SOC,S29,Probni ispit i analiza pogrešaka,0,,
+HRV,H01,Antika,1,HRV-18-001,
+HRV,H02,Srednji vijek,0,,
+HRV,H03,Renesansa,0,,"HRV-18-003, HRV-18-004"
+HRV,H04,Barok i klasicizam,3,"HRV-18-003, HRV-18-004, HRV-18-005","HRV-18-001, HRV-18-002"
+HRV,H05,Prosvjetiteljstvo,0,,
+HRV,H06,Romantizam,0,,
+HRV,H07,Realizam,0,,
+HRV,H08,Moderna,0,,
+HRV,H09,Egzistencijalizam,1,HRV-18-002,
+HRV,H10,Postmoderna,0,,
+HRV,H11,Stari hrv. pisci,0,,
+HRV,H12,Marulić · Judita,0,,
+HRV,H13,Gundulić · Dubravka,0,,
+HRV,H14,Mažuranić · Smail-aga,0,,
+HRV,H15,Šenoa · Prijan Lovro,0,,
+HRV,H16,Krleža · Glembajevi,0,,
+HRV,H17,Stilske figure,0,,
+HRV,H18,Versifikacija,0,,
+HRV,H19,Fonetika i fonologija,0,,
+HRV,H20,Morfologija,0,,
+HRV,H21,Sintaksa,4,"HRV-19-001, HRV-19-003, HRV-19-004, HRV-19-007","HRV-19-005, HRV-19-006"
+HRV,H22,Leksikologija,2,"HRV-19-005, HRV-19-006","HRV-19-001, HRV-19-002, HRV-19-003, HRV-19-004, HRV-19-007"
+HRV,H23,Povijest jezika,1,HRV-19-002,HRV-19-008
+HRV,H24,Hrvatska narječja,1,HRV-19-008,
+HRV,H25,Pravopis,0,,
+HRV,H26,Interpunkcija,0,,
+HRV,H27,Školski esej,9,"HRV-21-001, HRV-21-002, HRV-21-003, HRV-21-004, HRV-21-005, HRV-21-006, HRV-21-007, HRV-21-008, HRV-21-009",
+HRV,H28,Sažetak,9,"HRV-20-001, HRV-20-002, HRV-20-003, HRV-20-004, HRV-20-005, HRV-20-006, HRV-20-007, HRV-20-008, HRV-20-009",
+HRV,H29,"Matoš • Camao, Cvijet sa raskršća i Kip domovine leta 188*",0,,
+HRV,H30,Šimić • izbor iz poezije,0,,
+HRV,H31,Čitanje neknjiževnih tekstova i grafičkih prikaza,20,"HRV-17-001, HRV-17-002, HRV-17-003, HRV-17-004, HRV-17-005, HRV-17-006, HRV-17-007, HRV-17-008, HRV-17-009, HRV-17-010, HRV-17-011, HRV-17-012, HRV-17-013, HRV-17-014, HRV-17-015, HRV-17-016, HRV-17-017, HRV-17-018, HRV-17-019, HRV-17-020",
+HRV,H32,Čitanje nepoznatog književnog ulomka,14,"HRV-15-001, HRV-15-002, HRV-15-003, HRV-15-004, HRV-15-005, HRV-15-006, HRV-15-007, HRV-15-008, HRV-15-009, HRV-15-010, HRV-15-011, HRV-16-001, HRV-16-002, HRV-16-003",HRV-18-005
+MAT-A,MAT-A P00A,Kako koristiti skripte,0,,
+MAT-A,MAT-A P00B,Što te čeka na maturi,0,,
+MAT-A,MAT-A P01,"Skupovi, brojevi i |x|",3,"MAT-A-11-001, MAT-A-11-003, MAT-A-11-008",
+MAT-A,MAT-A P02,Potencije i korijeni,3,"MAT-A-11-004, MAT-A-11-005, MAT-A-11-006",
+MAT-A,MAT-A P03,Algebarski izrazi,1,MAT-A-11-007,
+MAT-A,MAT-A P04,Jednadžbe i nejednadžbe,4,"MAT-A-11-009, MAT-A-11-010, MAT-A-11-011, MAT-A-11-012",
+MAT-A,MAT-A P05,Kompleksni brojevi,1,MAT-A-11-002,
+MAT-A,MAT-A P06,Funkcije — uvod,5,"MAT-A-12-001, MAT-A-12-002, MAT-A-12-004, MAT-A-12-005, MAT-A-12-011",
+MAT-A,MAT-A P07,Kvadratna funkcija,1,MAT-A-12-003,"MAT-A-11-011, MAT-A-11-012"
+MAT-A,MAT-A P08,Eksponencijalna i logaritamska funkcija,3,"MAT-A-11-013, MAT-A-12-006, MAT-A-12-007",
+MAT-A,MAT-A P09,Trigonometrija,6,"MAT-A-11-014, MAT-A-12-008, MAT-A-12-009, MAT-A-12-010, MAT-A-13-008, MAT-A-13-009",
+MAT-A,MAT-A P10,Analitička geometrija,2,"MAT-A-13-006, MAT-A-13-007",
+MAT-A,MAT-A P11,Geometrija prostora,1,MAT-A-13-010,
+MAT-A,MAT-A P12,Vektori,1,MAT-A-13-005,
+MAT-A,MAT-A P13,Planimetrija,1,MAT-A-13-003,
+MAT-A,MAT-A P14,Nizovi i redovi,2,"MAT-A-12-012, MAT-A-12-013",
+MAT-A,MAT-A P15,Kombinatorika,1,MAT-A-13-013,
+MAT-A,MAT-A P16,Granice funkcija,1,MAT-A-12-014,
+MAT-A,MAT-A P17,Derivacije,3,"MAT-A-12-015, MAT-A-12-016, MAT-A-12-017",
+MAT-A,MAT-A P18,Integrali,0,,
+MAT-A,MAT-A P19,Složeni maturalni zadaci,0,,
+MAT-A,MAT-A P20,Završna sistematizacija,0,,
+MAT-A,MAT-A P21,Vjerojatnost,2,"MAT-A-13-012, MAT-A-13-014",
+MAT-A,MAT-A N1,Sličnost i karakteristične točke trokuta,2,"MAT-A-13-001, MAT-A-13-002",
+MAT-A,MAT-A N2,Pravci i ravnine u prostoru,1,MAT-A-13-004,
+MAT-A,MAT-A N3,Statistički prikazi i tumačenje podataka,1,MAT-A-13-011,
+MAT-B,MAT-B P00A,Uvod u maturu,0,,
+MAT-B,MAT-B P00B,Kalkulator i alati,0,,
+MAT-B,MAT-B P01,Skupovi i brojevi,2,"MAT-B-09-001, MAT-B-09-006",
+MAT-B,MAT-B P02,Razlomci i postoci,1,MAT-B-09-007,
+MAT-B,MAT-B P03,Potencije i korijeni,3,"MAT-B-09-002, MAT-B-09-003, MAT-B-09-004",
+MAT-B,MAT-B P04,Algebarski izrazi,1,MAT-B-09-005,
+MAT-B,MAT-B P05,Linearne jednadžbe,1,MAT-B-09-008,
+MAT-B,MAT-B P06,Kvadratne jednadžbe,2,"MAT-B-09-009, MAT-B-09-010",
+MAT-B,MAT-B P07,Sustavi jednadžbi,0,,
+MAT-B,MAT-B P08,Linearna funkcija,3,"MAT-B-10-001, MAT-B-10-002, MAT-B-10-011",MAT-B-10-004
+MAT-B,MAT-B P09,Kvadratna funkcija,2,"MAT-B-10-003, MAT-B-10-004",
+MAT-B,MAT-B P10,Eksponencijalna i logaritamska funkcija,1,MAT-B-09-011,
+MAT-B,MAT-B P11,Vektori,1,MAT-B-10-010,
+MAT-B,MAT-B P12,Trigonometrija,2,"MAT-B-10-012, MAT-B-10-013",
+MAT-B,MAT-B P13,Geometrija ravnine,1,MAT-B-10-008,
+MAT-B,MAT-B P14,Geometrija prostora,1,MAT-B-10-014,
+MAT-B,MAT-B P15,Kombinatorika,0,,
+MAT-B,MAT-B P16,Statistika,1,MAT-B-10-015,
+MAT-B,MAT-B P17,Nizovi i redovi,1,MAT-B-10-005,
+MAT-B,MAT-B P18,Financijska matematika,0,,
+MAT-B,MAT-B P19,Tips & Tricks za maturu,0,,
+MAT-B,MAT-B N1,Sličnost i karakteristične točke trokuta,2,"MAT-B-10-006, MAT-B-10-007",
+MAT-B,MAT-B N2,Položaji u prostoru,1,MAT-B-10-009,
+MAT-B,MAT-B N3,Vjerojatnost na konkretnim događajima,1,MAT-B-10-016,
+ENG-A,ENG-A 01,Engleski na državnoj maturi,0,,
+ENG-A,ENG-A 02,Kako koristiti skriptu,0,,
+ENG-A,ENG-A 03,Vremena koja se miješaju,0,,
+ENG-A,ENG-A 04,Perfect vremena,0,,
+ENG-A,ENG-A 05,Conditionals,0,,
+ENG-A,ENG-A 06,Passive i Reported Speech,0,,
+ENG-A,ENG-A 07,"Modali, članovi, kvantifikatori",0,,
+ENG-A,ENG-A 08,"Prijedlozi, linkeri, relative clauses",0,,
+ENG-A,ENG-A 09,Word formation,0,,
+ENG-A,ENG-A 10,Open cloze,0,,
+ENG-A,ENG-A 11,Key word transformation,0,,
+ENG-A,ENG-A 12,Multiple choice cloze,0,,
+ENG-A,ENG-A 13,Esej — argumentacija,9,"ENG-A-11-001, ENG-A-11-002, ENG-A-11-003, ENG-A-11-004, ENG-A-11-005, ENG-A-11-007, ENG-A-11-008, ENG-A-11-009, ENG-A-11-010",ENG-A-11-006
+ENG-A,ENG-A 14,Esej — bodovanje i greške,1,ENG-A-11-006,"ENG-A-11-001, ENG-A-11-002, ENG-A-11-003, ENG-A-11-004, ENG-A-11-005, ENG-A-11-007, ENG-A-11-008, ENG-A-11-009, ENG-A-11-010"
+ENG-A,ENG-A 15,E-mail i formalno pismo,0,,
+ENG-A,ENG-A 16,Članak i recenzija,0,,
+ENG-A,ENG-A 17,Reading i listening — strategija,4,"ENG-A-09-001, ENG-A-10-002, ENG-A-10-004, ENG-A-10-006","ENG-A-09-002, ENG-A-09-003, ENG-A-09-004, ENG-A-09-005, ENG-A-09-006, ENG-A-10-001, ENG-A-10-003, ENG-A-10-005"
+ENG-A,ENG-A 18,Reading — tipovi pitanja,8,"ENG-A-09-002, ENG-A-09-003, ENG-A-09-004, ENG-A-09-005, ENG-A-09-006, ENG-A-10-001, ENG-A-10-003, ENG-A-10-005","ENG-A-09-001, ENG-A-10-002, ENG-A-10-004, ENG-A-10-006"
+ENG-A,ENG-A 19,Vokabular i frazalni glagoli,0,,
+ENG-A,ENG-A 20,Završna priprema,0,,
+ENG-A,ENG-A N1,Slušanje u četiri skupine i analiza pogrešaka,8,"ENG-A-10-007, ENG-A-10-008, ENG-A-10-009, ENG-A-10-010, ENG-A-10-011, ENG-A-10-012, ENG-A-10-013, ENG-A-10-014",
+ENG-B,ENG-B 01,Present Simple & Continuous,0,,
+ENG-B,ENG-B 02,Past Simple & Continuous,0,,
+ENG-B,ENG-B 03,Present Perfect,0,,
+ENG-B,ENG-B 04,Future: will & going to,0,,
+ENG-B,ENG-B 05,Modal glagoli,0,,
+ENG-B,ENG-B 06,"Conditionals 0, 1, 2",0,,
+ENG-B,ENG-B 07,Pasiv,0,,
+ENG-B,ENG-B 08,Vocabulary: Life,0,,
+ENG-B,ENG-B 09,Čitanje s razumijevanjem,10,"ENG-B-44-001, ENG-B-44-002, ENG-B-44-003, ENG-B-44-004, ENG-B-45-001, ENG-B-45-002, ENG-B-45-003, ENG-B-45-004, ENG-B-45-005, ENG-B-45-006",
+ENG-B,ENG-B 10,Pisanje — poruka,8,"ENG-B-45-007, ENG-B-45-008, ENG-B-45-009, ENG-B-45-010, ENG-B-45-011, ENG-B-45-012, ENG-B-45-013, ENG-B-45-014",
+ENG-B,ENG-B 11,Listening strategije,4,"ENG-B-46-001, ENG-B-46-002, ENG-B-46-004, ENG-B-46-006","ENG-B-46-003, ENG-B-46-005, ENG-B-46-007, ENG-B-46-008"
+ENG-B,ENG-B 12,Višestruki izbor — taktika,0,,
+ENG-B,ENG-B 13,Reported Speech,0,,
+ENG-B,ENG-B 14,Articles & Determiners,0,,
+ENG-B,ENG-B 15,Pridjevi & Question Tags,0,,
+ENG-B,ENG-B N1,Slušanje bez prijepisa i provjera nakon pokušaja,4,"ENG-B-46-003, ENG-B-46-005, ENG-B-46-007, ENG-B-46-008","ENG-B-46-001, ENG-B-46-002, ENG-B-46-004, ENG-B-46-006"
+KEM,KEM-01,Građa atoma,5,"KEM-10-005, KEM-11-001, KEM-11-003, KEM-14-008, KEM-14-009","KEM-14-004, KEM-14-006, KEM-14-007"
+KEM,KEM-02,Atomski i maseni broj i izotopi,5,"KEM-14-004, KEM-14-005, KEM-14-006, KEM-14-010, KEM-14-012","KEM-11-003, KEM-14-011"
+KEM,KEM-03,Elektronska konfiguracija,2,"KEM-14-007, KEM-15-003","KEM-10-002, KEM-10-005, KEM-14-012, KEM-14-013, KEM-14-014, KEM-15-001, KEM-15-004, KEM-15-005"
+KEM,KEM-04,Periodni sustav elemenata,2,"KEM-10-002, KEM-15-004","KEM-14-008, KEM-15-003"
+KEM,KEM-05,Kemijske veze,6,"KEM-14-013, KEM-14-014, KEM-15-001, KEM-15-002, KEM-15-005, KEM-15-006","KEM-10-003, KEM-10-004, KEM-11-001, KEM-11-004"
+KEM,KEM-06,Mol i molarna masa,6,"KEM-11-005, KEM-11-007, KEM-11-009, KEM-11-010, KEM-11-012, KEM-12-005",KEM-11-011
+KEM,KEM-07,Stehiometrija,5,"KEM-16-001, KEM-16-002, KEM-16-003, KEM-16-004, KEM-16-005","KEM-11-005, KEM-11-009, KEM-12-004, KEM-12-005, KEM-12-006, KEM-16-008, KEM-17-004"
+KEM,KEM-08,Idealni plinovi,1,KEM-11-006,
+KEM,KEM-09,Otopine i koncentracije,8,"KEM-10-003, KEM-10-004, KEM-11-004, KEM-11-011, KEM-12-001, KEM-12-002, KEM-12-003, KEM-12-006","KEM-11-002, KEM-11-007, KEM-11-008, KEM-11-010, KEM-11-012"
+KEM,KEM-10,Limitirajući reaktant,1,KEM-12-004,KEM-11-006
+KEM,KEM-11,Prinos i čistoća,1,KEM-11-008,"KEM-12-001, KEM-12-002, KEM-12-003"
+KEM,KEM-12,Oksidi,0,,"KEM-13-008, KEM-16-009"
+KEM,KEM-13,Kiseline,3,"KEM-12-008, KEM-13-002, KEM-13-010","KEM-16-006, KEM-17-007"
+KEM,KEM-14,Baze i amfoteri,1,KEM-12-009,"KEM-13-006, KEM-13-009"
+KEM,KEM-15,Soli,0,,
+KEM,KEM-16,Nomenklatura anorganskih spojeva,10,"KEM-13-012, KEM-13-013, KEM-13-014, KEM-14-001, KEM-14-002, KEM-14-003, KEM-16-008, KEM-17-003, KEM-17-004, KEM-17-007","KEM-10-001, KEM-12-008, KEM-12-009, KEM-13-002, KEM-16-005, KEM-16-007"
+KEM,KEM-17,Pojam kemijske ravnoteže,3,"KEM-18-001, KEM-18-003, KEM-18-004",KEM-18-002
+KEM,KEM-18,Le Chatelierov princip,1,KEM-18-006,
+KEM,KEM-19,pH skala i vodeni ioni,7,"KEM-12-010, KEM-12-011, KEM-12-012, KEM-13-001, KEM-18-005, KEM-18-007, KEM-18-008",
+KEM,KEM-20,Ka i Kb ravnoteže,1,KEM-18-002,"KEM-12-007, KEM-12-011, KEM-12-012, KEM-13-003, KEM-13-011, KEM-18-004, KEM-18-005, KEM-18-007, KEM-18-008"
+KEM,KEM-21,Puferi,8,"KEM-12-007, KEM-13-003, KEM-13-005, KEM-13-006, KEM-13-007, KEM-13-008, KEM-13-009, KEM-13-011","KEM-13-001, KEM-13-010, KEM-18-001, KEM-18-003, KEM-18-006"
+KEM,KEM-22,Oksidacijski broj,1,KEM-16-009,KEM-17-001
+KEM,KEM-23,Redoks reakcije,1,KEM-17-001,"KEM-16-001, KEM-16-003, KEM-16-004"
+KEM,KEM-24,Elektrokemijski niz napona,1,KEM-20-003,"KEM-20-002, KEM-20-004, KEM-20-005, KEM-20-006"
+KEM,KEM-25,Galvanski članak,0,,KEM-20-001
+KEM,KEM-26,Elektroliza,6,"KEM-20-001, KEM-20-002, KEM-20-004, KEM-20-005, KEM-20-006, KEM-20-007",KEM-20-003
+KEM,KEM-27,Ugljikovodici,0,,"KEM-12-010, KEM-13-004, KEM-17-002"
+KEM,KEM-28,Supstitucija i adicija,5,"KEM-16-006, KEM-16-007, KEM-17-002, KEM-17-005, KEM-17-006","KEM-13-012, KEM-16-002, KEM-17-003"
+KEM,KEM-29,Izomerija,1,KEM-13-004,"KEM-13-013, KEM-13-014, KEM-13-015, KEM-14-001, KEM-14-003, KEM-17-005, KEM-17-006"
+KEM,KEM-30,Alkoholi i eteri,0,,"KEM-13-005, KEM-13-007"
+KEM,KEM-31,Karboksilne kiseline i esteri,0,,
+KEM,KEM-32,Amini i amidi,1,KEM-13-015,KEM-14-002
+KEM,KEM-33,Ugljikohidrati,0,,
+KEM,KEM-34,Lipidi,0,,
+KEM,KEM-35,Proteini i aminokiseline,0,,
+KEM,KEM-36,Polimeri,0,,
+KEM,KEM-37,Atmosfera i onečišćenje zraka,0,,
+KEM,KEM-38,Kemija vode,0,,
+KEM,KEM-39,Haber-Boschov postupak,0,,
+KEM,KEM-40,Nuklearna kemija,1,KEM-14-011,"KEM-14-005, KEM-14-009, KEM-14-010"
+KEM,KEM-41,Međumolekulske sile i svojstva tvari,2,"KEM-10-001, KEM-11-002","KEM-15-002, KEM-15-006"
+KEM,KEM-42,Brzina reakcije i katalizatori,4,"KEM-17-008, KEM-17-009, KEM-17-010, KEM-17-011",
+KEM,KEM-43,Entalpija i toplinski učinci,2,"KEM-19-002, KEM-19-007","KEM-19-001, KEM-19-003, KEM-19-004, KEM-19-005, KEM-19-006"
+KEM,KEM-44,Energijski dijagrami i izračuni,5,"KEM-19-001, KEM-19-003, KEM-19-004, KEM-19-005, KEM-19-006","KEM-19-002, KEM-19-007"
+KEM,KEM-45,Od mjerenja do zaključka o pokusu,0,,
+FIZ,FIZ-01,Jedinice i znanstveni zapis,0,,
+FIZ,FIZ-02,"Grafovi, pogreške mjerenja i procjene",0,,
+FIZ,FIZ-03,Vektori i rastavljanje sila,0,,
+FIZ,FIZ-04,Pravocrtno gibanje,1,FIZ-09-001,
+FIZ,FIZ-05,Ubrzanje i slobodni pad,0,,
+FIZ,FIZ-06,Newtonovi zakoni i trenje,3,"FIZ-09-002, FIZ-09-003, FIZ-09-004",
+FIZ,FIZ-07,Količina gibanja i sudari,0,,
+FIZ,FIZ-08,"Rad, energija i snaga",1,FIZ-09-005,
+FIZ,FIZ-09,Kružno gibanje,1,FIZ-09-006,
+FIZ,FIZ-10,Gravitacija i orbite,1,FIZ-09-007,
+FIZ,FIZ-11,Tlak i uzgon,1,FIZ-09-008,
+FIZ,FIZ-12,Strujanje fluida,1,FIZ-09-009,
+FIZ,FIZ-13,Temperatura i toplina,0,,"FIZ-09-010, FIZ-09-011"
+FIZ,FIZ-14,Idealni plin i promjene stanja,2,"FIZ-09-010, FIZ-09-011",
+FIZ,FIZ-15,Prvi zakon termodinamike i toplinski strojevi,1,FIZ-09-012,
+FIZ,FIZ-16,Električni naboj i polje,2,"FIZ-09-013, FIZ-09-014",
+FIZ,FIZ-17,"Potencijal, napon i kapacitet",0,,
+FIZ,FIZ-18,Otpor i strujni krugovi,1,FIZ-09-015,
+FIZ,FIZ-19,Rad i snaga struje,0,,FIZ-09-015
+FIZ,FIZ-20,Magnetsko polje i sila,2,"FIZ-09-016, FIZ-09-017",
+FIZ,FIZ-21,Elektromagnetska indukcija,1,FIZ-09-018,FIZ-10-002
+FIZ,FIZ-22,Harmonijsko titranje,1,FIZ-09-019,
+FIZ,FIZ-23,Valovi i zvuk,3,"FIZ-09-020, FIZ-09-021, FIZ-10-002",
+FIZ,FIZ-24,Interferencija i ogib,1,FIZ-10-001,
+FIZ,FIZ-25,"Odbijanje, lom i leće",1,FIZ-09-022,
+FIZ,FIZ-26,Relativnost i granice klasičnog modela,1,FIZ-10-007,
+FIZ,FIZ-27,Fotoni i fotoelektrični učinak,1,FIZ-10-003,
+FIZ,FIZ-28,Atomski spektri i valovi materije,1,FIZ-10-004,
+FIZ,FIZ-29,"Jezgra, radioaktivnost i energija",2,"FIZ-10-005, FIZ-10-006",
+FIZ,FIZ-30,Nastanak i struktura svemira,1,FIZ-10-008,
+FIZ,FIZ-31,Odabir formule i prikaz postupka,0,,
+FIZ,FIZ-32,Analiza pokusa i probni ispit,0,,
+BIO,BIO-01,Biološke razine i svojstva života,8,"BIO-12-004, BIO-12-006, BIO-13-001, BIO-13-002, BIO-13-004, BIO-13-005, BIO-13-006, BIO-14-001",
+BIO,BIO-02,Biomolekule i organizacija stanice,8,"BIO-10-001, BIO-11-002, BIO-11-003, BIO-11-004, BIO-11-005, BIO-12-001, BIO-12-002, BIO-12-003","BIO-10-002, BIO-11-001, BIO-11-006"
+BIO,BIO-03,Membrane i prijenos tvari,13,"BIO-10-002, BIO-11-001, BIO-15-004, BIO-16-001, BIO-16-002, BIO-16-003, BIO-16-004, BIO-16-006, BIO-17-001, BIO-17-004, BIO-17-005, BIO-17-006, BIO-17-007","BIO-11-002, BIO-11-004, BIO-11-005, BIO-12-003"
+BIO,BIO-04,"Prokarioti, eukarioti i virusi",8,"BIO-11-006, BIO-23-002, BIO-27-003, BIO-27-004, BIO-27-006, BIO-27-007, BIO-27-008, BIO-27-009","BIO-11-003, BIO-12-001, BIO-12-002, BIO-22-004, BIO-27-005"
+BIO,BIO-05,Raznolikost i srodnost organizama,11,"BIO-14-002, BIO-14-003, BIO-14-004, BIO-15-001, BIO-15-002, BIO-15-003, BIO-21-004, BIO-21-005, BIO-21-007, BIO-21-008, BIO-23-006","BIO-21-006, BIO-22-001, BIO-22-002, BIO-22-003, BIO-23-001, BIO-23-003, BIO-23-004, BIO-23-005"
+BIO,BIO-06,Enzimi i brzina procesa,4,"BIO-38-001, BIO-38-003, BIO-38-004, BIO-39-001",BIO-38-002
+BIO,BIO-07,ATP i stanično disanje,12,"BIO-38-002, BIO-40-002, BIO-40-003, BIO-40-004, BIO-40-005, BIO-40-006, BIO-40-007, BIO-40-008, BIO-41-001, BIO-41-002, BIO-44-004, BIO-45-002","BIO-38-001, BIO-38-003, BIO-38-004, BIO-39-001, BIO-44-005, BIO-44-006, BIO-44-007, BIO-44-008, BIO-44-009"
+BIO,BIO-08,Fotosinteza i uvjeti rasta,10,"BIO-39-002, BIO-39-003, BIO-39-004, BIO-39-005, BIO-40-001, BIO-44-003, BIO-44-006, BIO-44-007, BIO-44-008, BIO-44-009","BIO-44-001, BIO-44-002, BIO-44-004, BIO-45-001, BIO-45-002"
+BIO,BIO-09,Prijenos tvari i energije u biljkama,8,"BIO-41-003, BIO-41-005, BIO-41-006, BIO-42-001, BIO-42-003, BIO-42-004, BIO-42-005, BIO-42-006","BIO-12-004, BIO-16-004, BIO-17-002, BIO-17-005, BIO-41-004, BIO-42-002"
+BIO,BIO-10,Prehrana i probava,3,"BIO-16-005, BIO-41-004, BIO-42-002","BIO-15-004, BIO-16-006, BIO-41-005, BIO-42-001, BIO-42-004, BIO-42-005"
+BIO,BIO-11,Izmjena plinova i krvotok,0,,"BIO-41-003, BIO-41-006, BIO-42-003, BIO-42-006"
+BIO,BIO-12,Izlučivanje i osmoregulacija,5,"BIO-17-003, BIO-17-008, BIO-17-010, BIO-18-003, BIO-19-004","BIO-13-001, BIO-16-001, BIO-17-001, BIO-17-007, BIO-17-009, BIO-19-003"
+BIO,BIO-13,Imunost i zdravlje,11,"BIO-17-009, BIO-18-001, BIO-18-002, BIO-18-005, BIO-19-001, BIO-19-002, BIO-19-005, BIO-51-003, BIO-52-001, BIO-52-002, BIO-52-003","BIO-12-005, BIO-16-005, BIO-19-004, BIO-51-001, BIO-51-002"
+BIO,BIO-14,Živčani sustav i osjetila,4,"BIO-12-005, BIO-20-002, BIO-20-003, BIO-20-004","BIO-12-006, BIO-13-002, BIO-13-003, BIO-17-003, BIO-17-008, BIO-17-011, BIO-18-001, BIO-18-002, BIO-18-003, BIO-18-004, BIO-18-006, BIO-19-005, BIO-19-006, BIO-19-007, BIO-20-001, BIO-20-009, BIO-21-002"
+BIO,BIO-15,Hormonska regulacija,9,"BIO-13-003, BIO-17-002, BIO-17-011, BIO-18-004, BIO-18-006, BIO-19-003, BIO-19-006, BIO-19-007, BIO-20-001","BIO-16-002, BIO-16-003, BIO-17-004, BIO-17-006, BIO-17-010, BIO-18-005, BIO-19-001, BIO-19-002, BIO-20-002, BIO-20-003, BIO-20-004"
+BIO,BIO-16,Potpora i kretanje,0,,
+BIO,BIO-17,DNA i sinteza proteina,6,"BIO-28-006, BIO-28-008, BIO-29-001, BIO-29-008, BIO-30-002, BIO-30-005","BIO-28-009, BIO-29-002, BIO-29-003, BIO-29-005, BIO-29-007, BIO-30-003, BIO-30-004"
+BIO,BIO-18,"Stanični ciklus, mitoza i mejoza",6,"BIO-26-005, BIO-26-006, BIO-26-007, BIO-27-001, BIO-27-002, BIO-27-005","BIO-23-007, BIO-24-001, BIO-24-002, BIO-24-003, BIO-24-004, BIO-24-005, BIO-24-006, BIO-24-007, BIO-24-008, BIO-25-001, BIO-25-002, BIO-27-003, BIO-27-004, BIO-27-006, BIO-27-007, BIO-27-008, BIO-27-009, BIO-28-001, BIO-28-002, BIO-28-003, BIO-28-004, BIO-28-005"
+BIO,BIO-19,Razmnožavanje i razvoj,24,"BIO-23-007, BIO-24-001, BIO-24-002, BIO-24-003, BIO-24-004, BIO-24-005, BIO-24-006, BIO-24-007, BIO-24-008, BIO-25-001, BIO-25-002, BIO-25-003, BIO-25-004, BIO-25-005, BIO-25-006, BIO-26-001, BIO-26-002, BIO-26-003, BIO-26-004, BIO-28-001, BIO-28-002, BIO-28-003, BIO-28-004, BIO-28-005",
+BIO,BIO-20,Križanja i zaključivanje iz rodoslovlja,1,BIO-29-003,"BIO-28-007, BIO-29-004, BIO-29-006, BIO-30-001"
+BIO,BIO-21,Mutacije i varijabilnost,16,"BIO-28-007, BIO-28-009, BIO-29-002, BIO-29-004, BIO-29-005, BIO-29-006, BIO-29-007, BIO-30-001, BIO-30-003, BIO-30-004, BIO-31-002, BIO-31-003, BIO-31-004, BIO-32-001, BIO-32-006, BIO-32-007","BIO-28-006, BIO-28-008, BIO-29-001, BIO-29-008, BIO-30-002, BIO-30-005, BIO-30-006, BIO-31-001, BIO-31-005, BIO-32-002, BIO-32-003, BIO-32-004, BIO-32-005"
+BIO,BIO-22,Evolucija i prirodna selekcija,17,"BIO-21-003, BIO-21-006, BIO-30-006, BIO-31-001, BIO-31-005, BIO-32-002, BIO-32-003, BIO-32-004, BIO-32-005, BIO-33-001, BIO-33-002, BIO-33-003, BIO-33-004, BIO-33-005, BIO-33-006, BIO-33-007, BIO-34-001","BIO-20-005, BIO-20-006, BIO-20-007, BIO-20-008, BIO-21-001, BIO-21-004, BIO-21-005, BIO-21-007, BIO-31-002, BIO-31-003, BIO-31-004, BIO-32-001, BIO-32-006, BIO-32-007"
+BIO,BIO-23,Populacije i odnosi među organizmima,27,"BIO-20-005, BIO-20-006, BIO-20-007, BIO-20-008, BIO-20-009, BIO-21-001, BIO-21-002, BIO-34-002, BIO-34-003, BIO-35-001, BIO-35-002, BIO-35-003, BIO-35-004, BIO-35-005, BIO-35-006, BIO-35-007, BIO-35-008, BIO-36-001, BIO-36-002, BIO-36-003, BIO-36-004, BIO-36-005, BIO-36-006, BIO-36-007, BIO-37-003, BIO-37-004, BIO-37-007","BIO-13-004, BIO-13-005, BIO-13-006, BIO-14-001, BIO-21-003, BIO-36-008, BIO-37-002, BIO-37-005, BIO-37-006"
+BIO,BIO-24,Hranidbene mreže i kruženje tvari,13,"BIO-37-001, BIO-43-001, BIO-43-002, BIO-43-003, BIO-43-004, BIO-43-005, BIO-43-006, BIO-43-007, BIO-43-008, BIO-44-001, BIO-44-002, BIO-44-005, BIO-45-001","BIO-34-002, BIO-34-003, BIO-35-001, BIO-35-002, BIO-35-003, BIO-35-004, BIO-35-005, BIO-35-006, BIO-35-007, BIO-35-008, BIO-36-006, BIO-44-003"
+BIO,BIO-25,Bioraznolikost i čovjek,12,"BIO-22-001, BIO-22-002, BIO-22-003, BIO-22-004, BIO-23-001, BIO-23-003, BIO-23-004, BIO-23-005, BIO-36-008, BIO-37-002, BIO-37-005, BIO-37-006","BIO-21-008, BIO-23-002, BIO-23-006, BIO-36-001, BIO-36-002, BIO-36-003, BIO-36-004, BIO-36-005, BIO-36-007, BIO-37-001, BIO-37-003, BIO-37-004, BIO-37-007"
+BIO,BIO-26,"Hipoteza, varijable i kontrole",4,"BIO-46-001, BIO-46-003, BIO-46-004, BIO-50-001","BIO-45-003, BIO-45-004, BIO-46-002, BIO-47-001, BIO-47-002, BIO-47-003, BIO-47-004, BIO-47-005, BIO-48-001, BIO-48-002, BIO-48-003, BIO-48-004, BIO-48-005, BIO-49-001, BIO-49-002, BIO-50-002"
+BIO,BIO-27,"Grafovi, mjerenja i zaključci",13,"BIO-45-003, BIO-45-004, BIO-46-002, BIO-47-001, BIO-47-002, BIO-47-003, BIO-47-004, BIO-47-005, BIO-48-001, BIO-48-002, BIO-48-003, BIO-48-004, BIO-48-005","BIO-46-001, BIO-46-003, BIO-46-004"
+BIO,BIO-28,Povezivanje procesa u ispitnoj knjižici,5,"BIO-49-001, BIO-49-002, BIO-50-002, BIO-51-001, BIO-51-002","BIO-50-001, BIO-51-003, BIO-52-001, BIO-52-002, BIO-52-003"
+FRA-A,FRAA-01,Slaganje participa,0,,
+FRA-A,FRAA-02,Vremena pripovijedanja,0,,
+FRA-A,FRAA-03,Futur i conditionnel,0,,
+FRA-A,FRAA-04,Subjonctif u kontekstu,1,FRA-A-11-014,
+FRA-A,FRAA-05,Zamjenice y i en,0,,
+FRA-A,FRAA-06,Odnosne zamjenice,0,,
+FRA-A,FRAA-07,Poredak zamjenica,0,,
+FRA-A,FRAA-08,Neupravni govor,0,,
+FRA-A,FRAA-09,"Uzrok, posljedica i dopusnost",0,,
+FRA-A,FRAA-10,Tvorba riječi i ustaljeni izrazi,0,,
+FRA-A,FRAA-11,Struktura članka,0,,"FRA-A-10-008, FRA-A-10-009"
+FRA-A,FRAA-12,Perspektiva i implicitno značenje,4,"FRA-A-10-002, FRA-A-10-004, FRA-A-10-005, FRA-A-10-007",
+FRA-A,FRAA-13,Povezivanje odlomaka,1,FRA-A-10-006,"FRA-A-10-001, FRA-A-10-003, FRA-A-10-004, FRA-A-10-005, FRA-A-10-007"
+FRA-A,FRAA-14,Dopunjavanje teksta,4,"FRA-A-10-001, FRA-A-10-003, FRA-A-10-008, FRA-A-10-009","FRA-A-10-002, FRA-A-10-006"
+FRA-A,FRAA-15,Glasovne veze i granice riječi,3,"FRA-A-10-010, FRA-A-10-011, FRA-A-11-004","FRA-A-11-001, FRA-A-11-002, FRA-A-11-003"
+FRA-A,FRAA-16,Intervju i namjera govornika,0,,FRA-A-10-010
+FRA-A,FRAA-17,Glavna misao i detalj reportaže,3,"FRA-A-11-001, FRA-A-11-002, FRA-A-11-003","FRA-A-10-011, FRA-A-11-004"
+FRA-A,FRAA-18,Organizacija teksta prema odrednicama,4,"FRA-A-11-008, FRA-A-11-011, FRA-A-11-012, FRA-A-11-013","FRA-A-11-005, FRA-A-11-006, FRA-A-11-007, FRA-A-11-009"
+FRA-A,FRAA-19,"Formalnost, argument i primjer",4,"FRA-A-11-005, FRA-A-11-006, FRA-A-11-007, FRA-A-11-009","FRA-A-11-010, FRA-A-11-011, FRA-A-11-012"
+FRA-A,FRAA-20,Uređivanje 150–180 riječi,1,FRA-A-11-010,"FRA-A-11-008, FRA-A-11-013, FRA-A-11-014"
+FRA-A,FRAA-21,Probni ispit A,0,,
+FRA-B,FRAB-01,Osobni podatci i uljudnost,0,,
+FRA-B,FRAB-02,"Sat, datum i raspored",0,,
+FRA-B,FRAB-03,"Grad, prijevoz i kupnja",0,,
+FRA-B,FRAB-04,Članovi i količine,0,,
+FRA-B,FRAB-05,"Rod, broj i slaganje",0,,
+FRA-B,FRAB-06,Prezent čestih glagola,0,,
+FRA-B,FRAB-07,Upitni i niječni oblici,0,,
+FRA-B,FRAB-08,Passé composé i imparfait,0,,
+FRA-B,FRAB-09,Futur proche i planovi,0,,
+FRA-B,FRAB-10,Objektne zamjenice,0,,
+FRA-B,FRAB-11,Obavijesti i dopisivanje,4,"FRA-B-34-001, FRA-B-34-003, FRA-B-34-005, FRA-B-34-006","FRA-B-34-002, FRA-B-34-004, FRA-B-34-007, FRA-B-34-008"
+FRA-B,FRAB-12,Izbor riječi iz konteksta,4,"FRA-B-34-002, FRA-B-34-004, FRA-B-34-007, FRA-B-34-008","FRA-B-34-001, FRA-B-34-003, FRA-B-34-005, FRA-B-34-006"
+FRA-B,FRAB-13,Slušanje brojeva i najava,4,"FRA-B-35-003, FRA-B-35-004, FRA-B-35-005, FRA-B-35-008","FRA-B-35-006, FRA-B-35-007"
+FRA-B,FRAB-14,Razgovor i promjena plana,2,"FRA-B-35-006, FRA-B-35-007","FRA-B-35-003, FRA-B-35-004, FRA-B-35-005, FRA-B-35-008"
+FRA-B,FRAB-15,Poruka od 60–80 riječi,5,"FRA-B-34-009, FRA-B-34-010, FRA-B-34-013, FRA-B-35-001, FRA-B-35-002","FRA-B-34-011, FRA-B-34-012, FRA-B-34-014"
+FRA-B,FRAB-16,Registar i kontrola odrednica,3,"FRA-B-34-011, FRA-B-34-012, FRA-B-34-014","FRA-B-34-009, FRA-B-34-010, FRA-B-34-013, FRA-B-35-001, FRA-B-35-002"
+FRA-B,FRAB-17,Probni ispit B,0,,
+LAT-A,LATA-01,Deklinacije i iznimke,2,"LAT-A-10-001, LAT-A-10-002","LAT-A-10-004, LAT-A-10-005"
+LAT-A,LATA-02,"Zamjenice, brojevi i pridjevi",6,"LAT-A-10-003, LAT-A-10-004, LAT-A-10-005, LAT-A-10-006, LAT-A-10-007, LAT-A-10-008",
+LAT-A,LATA-03,Komparacija i prilozi,0,,"LAT-A-10-007, LAT-A-10-008"
+LAT-A,LATA-04,Glagolske osnove i konjugacije,0,,
+LAT-A,LATA-05,"Pasiv, deponentni i nepravilni glagoli",0,,"LAT-A-10-003, LAT-A-10-006"
+LAT-A,LATA-06,Konjunktiv i uporaba načina,0,,
+LAT-A,LATA-07,"Participi, gerund i gerundiv",0,,
+LAT-A,LATA-08,Padežne funkcije,1,LAT-A-11-001,
+LAT-A,LATA-09,Akuzativ i nominativ s infinitivom,0,,
+LAT-A,LATA-10,Ablativ apsolutni i vezani particip,0,,
+LAT-A,LATA-11,Perifrastične konjugacije,0,,
+LAT-A,LATA-12,Slaganje vremena,0,,
+LAT-A,LATA-13,"Namjerne, posljedične i uzročne rečenice",2,"LAT-A-11-002, LAT-A-11-003",
+LAT-A,LATA-14,"Vremenske, pogodbene i odnosne rečenice",0,,"LAT-A-11-002, LAT-A-11-003"
+LAT-A,LATA-15,Vođena analiza proze,4,"LAT-A-10-009, LAT-A-10-010, LAT-A-11-004, LAT-A-11-005",LAT-A-11-001
+LAT-A,LATA-16,Red riječi i stilske figure u stihu,3,"LAT-A-10-011, LAT-A-11-024, LAT-A-11-025","LAT-A-10-009, LAT-A-10-010"
+LAT-A,LATA-17,Vokabular i etimologija,6,"LAT-A-10-012, LAT-A-10-013, LAT-A-11-026, LAT-A-12-006, LAT-A-12-007, LAT-A-12-008",
+LAT-A,LATA-18,Interpretacija u kontekstu,0,,"LAT-A-11-004, LAT-A-11-005"
+LAT-A,LATA-19,Republika i Carstvo,3,"LAT-A-12-002, LAT-A-12-003, LAT-A-12-005","LAT-A-11-006, LAT-A-11-007, LAT-A-11-009, LAT-A-11-010, LAT-A-11-011, LAT-A-11-012, LAT-A-11-013, LAT-A-11-015, LAT-A-11-016, LAT-A-11-017, LAT-A-11-018, LAT-A-11-019, LAT-A-11-021, LAT-A-11-022, LAT-A-11-023, LAT-A-12-001, LAT-A-12-004"
+LAT-A,LATA-20,Javni i privatni život,0,,LAT-A-12-002
+LAT-A,LATA-21,Religija i mitologija,2,"LAT-A-12-001, LAT-A-12-004","LAT-A-11-026, LAT-A-12-003, LAT-A-12-005"
+LAT-A,LATA-22,Književna razdoblja i autori,18,"LAT-A-11-006, LAT-A-11-007, LAT-A-11-008, LAT-A-11-009, LAT-A-11-010, LAT-A-11-011, LAT-A-11-012, LAT-A-11-013, LAT-A-11-014, LAT-A-11-015, LAT-A-11-016, LAT-A-11-017, LAT-A-11-018, LAT-A-11-019, LAT-A-11-020, LAT-A-11-021, LAT-A-11-022, LAT-A-11-023",
+LAT-A,LATA-23,Hrvatska latinska baština,0,,"LAT-A-11-008, LAT-A-11-014, LAT-A-11-020"
+LAT-A,LATA-24,Probni ispit na izvorima,0,,
+LAT-B,LATB-01,Čitanje i rječnički oblik,4,"LAT-B-33-001, LAT-B-33-002, LAT-B-33-008, LAT-B-33-009",LAT-B-33-010
+LAT-B,LATB-02,Imenice i padeži,3,"LAT-B-33-004, LAT-B-33-005, LAT-B-33-006",LAT-B-33-003
+LAT-B,LATB-03,Pridjevi i slaganje,0,,
+LAT-B,LATB-04,Zamjenice i brojevi,0,,"LAT-B-33-005, LAT-B-33-006, LAT-B-33-007"
+LAT-B,LATB-05,"Prezent, imperfekt i futur",0,,
+LAT-B,LATB-06,Perfektna osnova i glagolska vremena,0,,
+LAT-B,LATB-07,Pasiv i prepoznavanje oblika,2,"LAT-B-33-003, LAT-B-33-007",LAT-B-33-004
+LAT-B,LATB-08,Infinitiv i particip,0,,
+LAT-B,LATB-09,"Predikat, subjekt i objekt",0,,
+LAT-B,LATB-10,Prijedlozi i padežne veze,0,,"LAT-B-34-002, LAT-B-34-003"
+LAT-B,LATB-11,Složena rečenica,2,"LAT-B-34-002, LAT-B-34-003",LAT-B-34-001
+LAT-B,LATB-12,Prepoznavanje konstrukcija,1,LAT-B-34-001,
+LAT-B,LATB-13,Čitanje kraćeg ulomka,2,"LAT-B-34-004, LAT-B-34-005",
+LAT-B,LATB-14,Latinizmi i izvedenice,3,"LAT-B-33-010, LAT-B-35-008, LAT-B-35-009","LAT-B-33-008, LAT-B-33-009"
+LAT-B,LATB-15,Rimska povijest i ustanove,6,"LAT-B-35-001, LAT-B-35-002, LAT-B-35-003, LAT-B-35-004, LAT-B-35-006, LAT-B-35-007",LAT-B-35-005
+LAT-B,LATB-16,Mitologija i svakodnevica,0,,"LAT-B-35-001, LAT-B-35-003"
+LAT-B,LATB-17,"Autori, vrste i hrvatski latinizam",1,LAT-B-35-005,"LAT-B-35-002, LAT-B-35-004, LAT-B-35-006, LAT-B-35-007"
+LAT-B,LATB-18,Analiza teksta na osnovnoj razini,0,,
+LIU,LIU-01,Likovni elementi i kompozicija,2,"LIU-10-002, LIU-10-005","LIU-10-001, LIU-10-003, LIU-10-004, LIU-10-008"
+LIU,LIU-02,"Boja, svjetlost i volumen",0,,
+LIU,LIU-03,Tehnike i materijali,0,,
+LIU,LIU-04,"Označavanje, ucrtavanje i skica",1,LIU-10-008,LIU-10-005
+LIU,LIU-05,"Tijelo, proporcije i kanon",0,,
+LIU,LIU-06,Portret i identitet,0,,
+LIU,LIU-07,Perspektive i prikaz prostora,1,LIU-10-007,LIU-10-006
+LIU,LIU-08,"Figuracija, stilizacija i apstrakcija",4,"LIU-10-001, LIU-10-003, LIU-10-004, LIU-10-006","LIU-10-002, LIU-10-007"
+LIU,LIU-09,Pogled na svijet i ikonografija,0,,
+LIU,LIU-10,"Tlocrt, presjek i pročelje",2,"LIU-11-001, LIU-11-006","LIU-11-002, LIU-11-003, LIU-11-004, LIU-11-005, LIU-11-007"
+LIU,LIU-11,Konstruktivni sustavi,5,"LIU-11-002, LIU-11-003, LIU-11-004, LIU-11-005, LIU-11-007","LIU-11-001, LIU-11-006"
+LIU,LIU-12,Sakralni i svjetovni prostor,0,,
+LIU,LIU-13,"Urbanizam, javni prostor i krajolik",3,"LIU-11-008, LIU-11-009, LIU-11-012","LIU-11-010, LIU-11-011"
+LIU,LIU-14,Arhitektura i dizajn u svakodnevici,2,"LIU-11-010, LIU-11-011","LIU-11-008, LIU-11-009, LIU-11-012"
+LIU,LIU-15,Umjetnost i duhovnost,4,"LIU-12-001, LIU-12-003, LIU-12-004, LIU-12-005","LIU-12-002, LIU-12-006, LIU-12-007"
+LIU,LIU-16,Simboli i značenje,3,"LIU-12-002, LIU-12-006, LIU-12-007","LIU-12-001, LIU-12-003, LIU-12-004, LIU-12-005"
+LIU,LIU-17,"Znanost, tehnologija i novi mediji",4,"LIU-12-008, LIU-12-009, LIU-12-010, LIU-12-011","LIU-12-012, LIU-12-013"
+LIU,LIU-18,"Fotografija, film i promatrač",2,"LIU-12-012, LIU-12-013","LIU-12-008, LIU-12-009, LIU-12-010, LIU-12-011"
+LIU,LIU-19,"Naručitelj, vlast i reprezentacija",4,"LIU-13-002, LIU-13-007, LIU-13-009, LIU-13-010","LIU-13-001, LIU-13-003, LIU-13-004, LIU-13-005, LIU-13-006, LIU-13-008"
+LIU,LIU-20,Kritika društva i angažirana umjetnost,6,"LIU-13-001, LIU-13-003, LIU-13-004, LIU-13-005, LIU-13-006, LIU-13-008","LIU-13-002, LIU-13-007, LIU-13-009, LIU-13-010"
+LIU,LIU-21,Od ideje i skice do izvedbe,2,"LIU-14-001, LIU-14-002",LIU-14-003
+LIU,LIU-22,Antička i srednjovjekovna baština,0,,
+LIU,LIU-23,"Renesansa, barok i 19. stoljeće",0,,
+LIU,LIU-24,Moderna i suvremena umjetnost,1,LIU-14-003,"LIU-14-002, LIU-14-004"
+LIU,LIU-25,Hrvatski primjeri u europskom kontekstu,1,LIU-14-004,
+LIU,LIU-26,Usporedna analiza i pisani odgovor,0,,LIU-14-001
+NJEM-A,NJEMA-01,Deklinacija pridjeva,0,,
+NJEM-A,NJEMA-02,Glagolska rekcija,0,,
+NJEM-A,NJEMA-03,Prijedložne zamjenice,0,,
+NJEM-A,NJEMA-04,Prošla vremena u pripovijedanju,0,,
+NJEM-A,NJEMA-05,Pasiv i vršitelj radnje,0,,
+NJEM-A,NJEMA-06,Konjunktiv II i uvjet,0,,
+NJEM-A,NJEMA-07,Odnosne rečenice,0,,
+NJEM-A,NJEMA-08,Infinitivne konstrukcije,0,,
+NJEM-A,NJEMA-09,Red riječi i višestruko složene rečenice,0,,
+NJEM-A,NJEMA-10,"Složenice, tvorba i kolokacije",0,,
+NJEM-A,NJEMA-11,Stav autora i argumenti,2,"NJEM-A-10-002, NJEM-A-10-006",NJEM-A-10-005
+NJEM-A,NJEMA-12,Umetanje rečenica,3,"NJEM-A-11-004, NJEM-A-11-006, NJEM-A-11-007","NJEM-A-10-001, NJEM-A-10-003, NJEM-A-10-004, NJEM-A-11-002, NJEM-A-11-003, NJEM-A-11-005"
+NJEM-A,NJEMA-13,Leksičke i gramatičke praznine,1,NJEM-A-10-005,NJEM-A-11-001
+NJEM-A,NJEMA-14,Parafraza i zaključivanje,7,"NJEM-A-10-001, NJEM-A-10-003, NJEM-A-10-004, NJEM-A-11-001, NJEM-A-11-002, NJEM-A-11-003, NJEM-A-11-005","NJEM-A-10-002, NJEM-A-10-006, NJEM-A-11-004, NJEM-A-11-006, NJEM-A-11-007"
+NJEM-A,NJEMA-15,Kratke izjave i namjera,5,"NJEM-A-11-009, NJEM-A-11-011, NJEM-A-11-014, NJEM-A-11-015, NJEM-A-11-017","NJEM-A-11-008, NJEM-A-11-010, NJEM-A-11-012, NJEM-A-11-013, NJEM-A-11-016"
+NJEM-A,NJEMA-16,Intervju i razlike govornika,1,NJEM-A-11-012,NJEM-A-11-009
+NJEM-A,NJEMA-17,Bilježenje podataka iz duljeg izlaganja,4,"NJEM-A-11-008, NJEM-A-11-010, NJEM-A-11-013, NJEM-A-11-016","NJEM-A-11-011, NJEM-A-11-014, NJEM-A-11-015, NJEM-A-11-017"
+NJEM-A,NJEMA-18,Plan eseja i odrednice,6,"NJEM-A-12-001, NJEM-A-12-003, NJEM-A-12-007, NJEM-A-12-009, NJEM-A-12-015, NJEM-A-12-018","NJEM-A-12-004, NJEM-A-12-005, NJEM-A-12-006, NJEM-A-12-010, NJEM-A-12-012, NJEM-A-12-014, NJEM-A-12-016, NJEM-A-12-017, NJEM-A-13-001, NJEM-A-13-002"
+NJEM-A,NJEMA-19,Argumenti i suprotna stajališta,7,"NJEM-A-12-002, NJEM-A-12-005, NJEM-A-12-006, NJEM-A-12-010, NJEM-A-12-011, NJEM-A-12-012, NJEM-A-12-013","NJEM-A-12-001, NJEM-A-12-009, NJEM-A-12-015, NJEM-A-12-018"
+NJEM-A,NJEMA-20,Kohezija i neutralni stil,7,"NJEM-A-12-004, NJEM-A-12-008, NJEM-A-12-014, NJEM-A-12-016, NJEM-A-12-017, NJEM-A-13-001, NJEM-A-13-002","NJEM-A-12-002, NJEM-A-12-003, NJEM-A-12-007, NJEM-A-12-013, NJEM-A-13-003"
+NJEM-A,NJEMA-21,Revizija eseja od 200–250 riječi,1,NJEM-A-13-003,"NJEM-A-12-008, NJEM-A-12-011"
+NJEM-A,NJEMA-22,Probni ispit A,0,,
+NJEM-B,NJEMB-01,Predstavljanje i obitelj,0,,
+NJEM-B,NJEMB-02,"Vrijeme, brojevi i dogovori",0,,
+NJEM-B,NJEMB-03,"Škola, posao i slobodno vrijeme",0,,
+NJEM-B,NJEMB-04,Putovanja i snalaženje,0,,
+NJEM-B,NJEMB-05,Članovi i padeži,0,,
+NJEM-B,NJEMB-06,Prijedlozi mjesta i kretanja,0,,
+NJEM-B,NJEMB-07,Prezent i modalni glagoli,0,,
+NJEM-B,NJEMB-08,Perfekt i česti oblici preterita,0,,
+NJEM-B,NJEMB-09,Odvojivi glagoli i red riječi,0,,
+NJEM-B,NJEMB-10,Razlozi i zavisne rečenice,0,,
+NJEM-B,NJEMB-11,Oglasi i obavijesti,2,"NJEM-B-46-002, NJEM-B-46-004","NJEM-B-45-003, NJEM-B-45-005, NJEM-B-46-001, NJEM-B-46-003"
+NJEM-B,NJEMB-12,Poruke i povezivanje informacija,4,"NJEM-B-45-002, NJEM-B-45-004, NJEM-B-45-005, NJEM-B-46-003","NJEM-B-45-001, NJEM-B-46-002, NJEM-B-46-005, NJEM-B-46-006"
+NJEM-B,NJEMB-13,Dopunjavanje teksta,5,"NJEM-B-45-001, NJEM-B-45-003, NJEM-B-46-001, NJEM-B-46-005, NJEM-B-46-006","NJEM-B-45-002, NJEM-B-45-004, NJEM-B-46-004"
+NJEM-B,NJEMB-14,Slušanje najava i promjena termina,6,"NJEM-B-47-003, NJEM-B-47-004, NJEM-B-47-005, NJEM-B-47-008, NJEM-B-47-009, NJEM-B-47-011","NJEM-B-47-006, NJEM-B-47-007, NJEM-B-47-010"
+NJEM-B,NJEMB-15,Razgovori i namjera govornika,4,"NJEM-B-47-006, NJEM-B-47-007, NJEM-B-47-010, NJEM-B-47-012","NJEM-B-47-003, NJEM-B-47-004, NJEM-B-47-005, NJEM-B-47-008, NJEM-B-47-009, NJEM-B-47-011"
+NJEM-B,NJEMB-16,Odgovor na sve točke poruke,5,"NJEM-B-46-007, NJEM-B-46-008, NJEM-B-46-010, NJEM-B-46-011, NJEM-B-46-013","NJEM-B-46-009, NJEM-B-46-012, NJEM-B-46-014, NJEM-B-47-001, NJEM-B-47-002"
+NJEM-B,NJEMB-17,Uređivanje 80–100 riječi,5,"NJEM-B-46-009, NJEM-B-46-012, NJEM-B-46-014, NJEM-B-47-001, NJEM-B-47-002","NJEM-B-46-007, NJEM-B-46-008, NJEM-B-46-010, NJEM-B-46-011, NJEM-B-46-013"
+NJEM-B,NJEMB-18,Probni ispit B,0,,
+FIL,FIL-01,Filozofsko pitanje i pojam,13,"FIL-09-001, FIL-09-002, FIL-09-003, FIL-09-004, FIL-09-005, FIL-10-001, FIL-10-002, FIL-10-003, FIL-10-004, FIL-10-005, FIL-10-006, FIL-10-007, FIL-10-008",
+FIL,FIL-02,"Bitak, biće i postajanje",0,,"FIL-09-001, FIL-09-002, FIL-09-003, FIL-09-004, FIL-09-005, FIL-10-001, FIL-10-002, FIL-10-003"
+FIL,FIL-03,Zbilja i pojava,0,,
+FIL,FIL-04,Supstancija i uzročnost,0,,"FIL-10-004, FIL-10-005, FIL-10-006, FIL-10-007, FIL-10-008"
+FIL,FIL-05,Sloboda i nužnost,0,,
+FIL,FIL-06,"Mišljenje, vjerovanje i opravdanje",5,"FIL-12-001, FIL-12-002, FIL-12-003, FIL-12-004, FIL-12-005",
+FIL,FIL-07,Osjetila i razum,6,"FIL-11-001, FIL-11-002, FIL-11-003, FIL-11-004, FIL-11-005, FIL-11-006",FIL-12-005
+FIL,FIL-08,Skepticizam i granice spoznaje,0,,"FIL-11-001, FIL-11-002, FIL-11-003, FIL-11-004, FIL-11-005, FIL-11-006, FIL-12-001, FIL-12-002, FIL-12-003, FIL-12-004"
+FIL,FIL-09,Istina i mjerila istinitosti,0,,
+FIL,FIL-10,Od problema do usporedbe autora,0,,
+FIL,FIL-11,Dobro i smisao djelovanja,9,"FIL-12-006, FIL-12-007, FIL-12-008, FIL-12-009, FIL-12-010, FIL-13-001, FIL-13-002, FIL-13-003, FIL-13-004",FIL-13-009
+FIL,FIL-12,Vrlina i dobar život,0,,
+FIL,FIL-13,Dužnost i autonomija,0,,
+FIL,FIL-14,Posljedice i odgovornost,1,FIL-13-009,"FIL-12-006, FIL-12-007, FIL-12-008, FIL-12-009, FIL-12-010, FIL-13-001, FIL-13-002, FIL-13-003, FIL-13-004, FIL-13-005, FIL-13-006, FIL-13-007, FIL-13-008"
+FIL,FIL-15,Moralni relativizam i univerzalnost,4,"FIL-13-005, FIL-13-006, FIL-13-007, FIL-13-008",
+FIL,FIL-16,Čovjek i politička zajednica,0,,"FIL-14-006, FIL-14-007, FIL-14-008, FIL-14-009"
+FIL,FIL-17,Podrijetlo države i društveni ugovor,0,,
+FIL,FIL-18,"Moć, vlast i legitimnost",0,,
+FIL,FIL-19,Pravednost i jednakost,0,,
+FIL,FIL-20,Sloboda pojedinca i zajedničko dobro,0,,
+FIL,FIL-21,Rekonstrukcija argumenta iz izvornika,0,,"FIL-14-001, FIL-14-002, FIL-14-003, FIL-14-004, FIL-14-005, FIL-15-001, FIL-15-002, FIL-15-003, FIL-15-004, FIL-15-005"
+FIL,FIL-22,Usporedba dvaju tekstova,1,FIL-15-005,
+FIL,FIL-23,"Teza, protuargument i odgovor",13,"FIL-14-001, FIL-14-002, FIL-14-003, FIL-14-004, FIL-14-005, FIL-14-006, FIL-14-007, FIL-14-008, FIL-14-009, FIL-15-001, FIL-15-002, FIL-15-003, FIL-15-004",
+FIL,FIL-24,Probni esej prema sastavnicama vrednovanja,0,,
+SPA-A,SPAA-01,"Indefinido, imperfecto i perfecto",0,,
+SPA-A,SPAA-02,Slijed prošlih događaja,0,,
+SPA-A,SPAA-03,Futur i kondicional,0,,
+SPA-A,SPAA-04,Subjuntivo i izrazi stava,1,SPA-A-11-008,
+SPA-A,SPAA-05,Uvjetne rečenice,0,,
+SPA-A,SPAA-06,Objektne zamjenice i udvajanje,0,,
+SPA-A,SPAA-07,Uporabe se,0,,
+SPA-A,SPAA-08,Neupravni govor,0,,
+SPA-A,SPAA-09,Veznici i ustaljeni izrazi,0,,
+SPA-A,SPAA-10,Stajališta i ton,1,SPA-A-10-004,"SPA-A-10-003, SPA-A-10-008"
+SPA-A,SPAA-11,Tekstne poveznice,6,"SPA-A-09-001, SPA-A-09-002, SPA-A-10-001, SPA-A-10-002, SPA-A-10-007, SPA-A-10-008","SPA-A-10-005, SPA-A-10-006"
+SPA-A,SPAA-12,Dopunjavanje i kolokacije,1,SPA-A-10-005,"SPA-A-09-002, SPA-A-09-003, SPA-A-10-001, SPA-A-10-002, SPA-A-10-004"
+SPA-A,SPAA-13,Zaključivanje iz konteksta,3,"SPA-A-09-003, SPA-A-10-003, SPA-A-10-006","SPA-A-09-001, SPA-A-10-007"
+SPA-A,SPAA-14,Izgovorne varijante,5,"SPA-A-10-009, SPA-A-10-011, SPA-A-10-013, SPA-A-10-014, SPA-A-10-016","SPA-A-10-010, SPA-A-10-012, SPA-A-10-015"
+SPA-A,SPAA-15,Intervju i kontrast mišljenja,0,,
+SPA-A,SPAA-16,Detalj u duljem izlaganju,3,"SPA-A-10-010, SPA-A-10-012, SPA-A-10-015","SPA-A-10-009, SPA-A-10-011, SPA-A-10-013, SPA-A-10-014, SPA-A-10-016"
+SPA-A,SPAA-17,Odrednice i struktura teksta,5,"SPA-A-11-002, SPA-A-11-003, SPA-A-11-004, SPA-A-11-006, SPA-A-11-007",SPA-A-11-005
+SPA-A,SPAA-18,Razrada stavova i primjera,2,"SPA-A-11-001, SPA-A-11-005","SPA-A-11-003, SPA-A-11-006"
+SPA-A,SPAA-19,Revizija 150–180 riječi,0,,"SPA-A-11-001, SPA-A-11-002, SPA-A-11-004, SPA-A-11-007, SPA-A-11-008"
+SPA-A,SPAA-20,Probni ispit A,0,,
+SPA-B,SPAB-01,Predstavljanje i opis prostora,0,,
+SPA-B,SPAB-02,Vrijeme i navike,0,,
+SPA-B,SPAB-03,Snalaženje u gradu,0,,
+SPA-B,SPAB-04,"Rod, broj i članovi",0,,
+SPA-B,SPAB-05,"Ser, estar i hay",0,,
+SPA-B,SPAB-06,Prezent i povratni glagoli,0,,
+SPA-B,SPAB-07,Gustar i zamjenice,0,,
+SPA-B,SPAB-08,Prošla radnja i pozadina,0,,
+SPA-B,SPAB-09,Ir a i planovi,0,,
+SPA-B,SPAB-10,Por i para u porukama,0,,
+SPA-B,SPAB-11,Rasporedi i oglasi,2,"SPA-B-31-004, SPA-B-32-003","SPA-B-31-001, SPA-B-31-002, SPA-B-31-003, SPA-B-31-005, SPA-B-32-001, SPA-B-32-002, SPA-B-32-004, SPA-B-32-005, SPA-B-32-006"
+SPA-B,SPAB-12,Povezivanje kratkih tekstova,9,"SPA-B-31-001, SPA-B-31-002, SPA-B-31-003, SPA-B-31-005, SPA-B-32-001, SPA-B-32-002, SPA-B-32-004, SPA-B-32-005, SPA-B-32-006","SPA-B-31-004, SPA-B-32-003"
+SPA-B,SPAB-13,Slušanje cijena i satnice,3,"SPA-B-33-004, SPA-B-33-005, SPA-B-33-008","SPA-B-33-001, SPA-B-33-002, SPA-B-33-003, SPA-B-33-006, SPA-B-33-007"
+SPA-B,SPAB-14,Dijalog i namjera,5,"SPA-B-33-001, SPA-B-33-002, SPA-B-33-003, SPA-B-33-006, SPA-B-33-007","SPA-B-33-004, SPA-B-33-005, SPA-B-33-008"
+SPA-B,SPAB-15,Odgovor od 60–80 riječi,2,"SPA-B-32-007, SPA-B-32-011","SPA-B-32-008, SPA-B-32-009, SPA-B-32-010, SPA-B-32-012, SPA-B-32-013"
+SPA-B,SPAB-16,Pitanja i jasni odgovori,5,"SPA-B-32-008, SPA-B-32-009, SPA-B-32-010, SPA-B-32-012, SPA-B-32-013","SPA-B-32-007, SPA-B-32-011"
+SPA-B,SPAB-17,Probni ispit B,0,,
+LOG,LOG-01,"Rečenice, sudovi i iskazi",3,"LOG-09-001, LOG-09-002, LOG-09-005",LOG-09-003
+LOG,LOG-02,Atomarni iskazi i negacija,0,,
+LOG,LOG-03,Konjunkcija i disjunkcija,0,,LOG-09-005
+LOG,LOG-04,Pogodba i dvopogodba,0,,
+LOG,LOG-05,Doseg veznika i prijevod složenih rečenica,3,"LOG-09-003, LOG-09-004, LOG-09-006","LOG-09-001, LOG-09-002"
+LOG,LOG-06,Predikati i kvantifikatori,0,,"LOG-09-004, LOG-09-006"
+LOG,LOG-07,Sadržaj i opseg pojma,0,,"LOG-10-007, LOG-10-008"
+LOG,LOG-08,Odnosi pojmova i dijagrami,5,"LOG-09-007, LOG-10-007, LOG-10-009, LOG-10-010, LOG-10-011",
+LOG,LOG-09,Definicija i dioba,1,LOG-10-008,"LOG-10-009, LOG-10-010, LOG-10-011"
+LOG,LOG-10,"Hipoteza, objašnjenje i provjera",1,LOG-10-012,
+LOG,LOG-11,"Indukcija, analogija i dedukcija",0,,
+LOG,LOG-12,Tablice istinitosti,1,LOG-10-003,LOG-10-006
+LOG,LOG-13,"Tautologija, protuslovlje i zadovoljivost",0,,"LOG-10-004, LOG-10-005"
+LOG,LOG-14,Ekvivalentnost i međusobna dosljednost,0,,
+LOG,LOG-15,"Posljedica, valjanost i protuprimjer",6,"LOG-10-002, LOG-10-004, LOG-10-005, LOG-10-006, LOG-11-001, LOG-11-002","LOG-10-001, LOG-10-003, LOG-11-003, LOG-11-004, LOG-11-005, LOG-11-006, LOG-11-007, LOG-11-008, LOG-11-009"
+LOG,LOG-16,Kategorički sudovi i odnosi,1,LOG-10-001,"LOG-10-002, LOG-11-002"
+LOG,LOG-17,Dokazivanje i pobijanje zaključaka,7,"LOG-11-003, LOG-11-004, LOG-11-005, LOG-11-006, LOG-11-007, LOG-11-008, LOG-11-009",LOG-11-001
+LOG,LOG-18,"Premise, zaključak i skrivene pretpostavke",0,,"LOG-12-001, LOG-12-002, LOG-12-003, LOG-12-004, LOG-12-005, LOG-12-006"
+LOG,LOG-19,Struktura argumenta u tekstu,6,"LOG-12-001, LOG-12-002, LOG-12-003, LOG-12-004, LOG-12-005, LOG-12-006",
+LOG,LOG-20,Pogreške u zaključivanju,4,"LOG-12-007, LOG-12-008, LOG-12-009, LOG-12-010",
+LOG,LOG-21,Probni ispit s obrazloženjem postupka,0,,
+POV,POV-01,"Vrijeme, prostor i periodizacija",0,,
+POV,POV-02,"Autor, perspektiva i pouzdanost izvora",0,,
+POV,POV-03,Od lovaca do poljodjelaca,6,"POV-12-005, POV-12-010, POV-13-010, POV-13-011, POV-14-004, POV-14-006","POV-09-001, POV-09-002, POV-09-003, POV-09-006, POV-12-002, POV-12-003, POV-12-007, POV-12-008, POV-13-007, POV-14-001, POV-14-002"
+POV,POV-04,Rane civilizacije i država,24,"POV-09-001, POV-09-002, POV-09-003, POV-09-005, POV-09-006, POV-12-001, POV-12-002, POV-12-003, POV-12-004, POV-12-006, POV-12-007, POV-12-008, POV-12-009, POV-13-001, POV-13-002, POV-13-003, POV-13-004, POV-13-005, POV-13-006, POV-13-007, POV-13-008, POV-14-001, POV-14-002, POV-14-003","POV-09-004, POV-09-007, POV-12-005, POV-12-010, POV-12-011, POV-13-009, POV-13-010, POV-14-004, POV-14-005, POV-14-006"
+POV,POV-05,Grčki polis i helenizam,0,,
+POV,POV-06,Rim od republike do carstva,1,POV-09-004,"POV-09-005, POV-12-004, POV-12-009, POV-13-001, POV-13-003, POV-13-006, POV-13-008, POV-14-003"
+POV,POV-07,Antika na istočnoj obali Jadrana,0,,"POV-12-001, POV-13-002, POV-13-004, POV-13-011"
+POV,POV-08,Kršćanstvo i preobrazba Rimskog Carstva,4,"POV-09-007, POV-12-011, POV-13-009, POV-14-005","POV-12-006, POV-13-005"
+POV,POV-09,"Seobe, Bizant, Franci i islam",0,,"POV-10-005, POV-10-006, POV-15-007, POV-16-002, POV-17-001, POV-17-002, POV-17-006, POV-17-007, POV-17-008"
+POV,POV-10,Hrvatska u ranom srednjem vijeku,10,"POV-10-002, POV-10-004, POV-10-005, POV-15-001, POV-15-008, POV-16-001, POV-16-003, POV-16-005, POV-16-006, POV-16-011","POV-10-001, POV-10-003, POV-15-004, POV-15-005, POV-15-010, POV-16-004, POV-16-007, POV-16-009, POV-16-010"
+POV,POV-11,"Feudalno društvo, Crkva i gradovi",0,,"POV-15-003, POV-15-006"
+POV,POV-12,Hrvatsko-Ugarsko Kraljevstvo,7,"POV-15-002, POV-15-004, POV-15-010, POV-16-008, POV-16-010, POV-17-003, POV-17-005","POV-10-002, POV-10-004, POV-15-008, POV-15-009, POV-16-001"
+POV,POV-13,Osmanska osvajanja i hrvatski prostor,0,,"POV-15-001, POV-16-003, POV-16-005, POV-16-008, POV-17-005"
+POV,POV-14,"Humanizam, otkrića i kolonijalizam",9,"POV-10-001, POV-10-003, POV-15-003, POV-15-005, POV-15-009, POV-16-004, POV-16-009, POV-17-004, POV-17-006","POV-16-006, POV-16-011"
+POV,POV-15,Reformacija i vjerski sukobi,9,"POV-10-006, POV-15-006, POV-15-007, POV-16-002, POV-16-007, POV-17-001, POV-17-002, POV-17-007, POV-17-008",
+POV,POV-16,Apsolutizam i habsburška vlast,0,,"POV-15-002, POV-17-003, POV-17-004"
+POV,POV-17,Prosvjetiteljstvo i revolucije,1,POV-19-004,"POV-18-002, POV-18-004, POV-18-005, POV-18-008, POV-19-001, POV-19-003, POV-19-007, POV-19-008"
+POV,POV-18,Industrijalizacija i društvene promjene,8,"POV-10-009, POV-18-002, POV-18-003, POV-18-005, POV-18-006, POV-19-001, POV-19-005, POV-19-009","POV-10-007, POV-10-008, POV-10-012, POV-18-001, POV-18-007, POV-18-009, POV-19-006"
+POV,POV-19,Nacionalne države i ideologije,7,"POV-18-004, POV-18-008, POV-19-003, POV-19-007, POV-19-010, POV-19-011, POV-19-012","POV-10-009, POV-10-010, POV-10-011, POV-19-009"
+POV,POV-20,Hrvatski narodni preporod i 1848.,2,"POV-18-007, POV-19-002","POV-18-003, POV-19-004, POV-19-010"
+POV,POV-21,Nagodbe i modernizacija Hrvatske,9,"POV-10-007, POV-10-008, POV-10-010, POV-10-011, POV-10-012, POV-18-001, POV-18-009, POV-19-006, POV-19-008","POV-18-006, POV-19-002, POV-19-005, POV-19-012"
+POV,POV-22,Imperijalizam i Prvi svjetski rat,0,,POV-19-011
+POV,POV-23,Mirovni poredak i međuratne krize,2,"POV-21-005, POV-21-011","POV-20-003, POV-20-009, POV-22-003"
+POV,POV-24,Hrvatska u prvoj Jugoslaviji,8,"POV-11-002, POV-20-001, POV-20-007, POV-21-003, POV-21-008, POV-21-009, POV-21-014, POV-22-001","POV-11-001, POV-11-005, POV-21-002, POV-21-006, POV-21-012"
+POV,POV-25,Totalitarizmi i Drugi svjetski rat,2,"POV-20-002, POV-22-002","POV-11-003, POV-11-004, POV-11-006, POV-20-005, POV-20-006, POV-21-001, POV-21-010, POV-22-004, POV-22-005, POV-22-006"
+POV,POV-26,"NDH, Holokaust i antifašistički otpor",3,"POV-20-009, POV-21-001, POV-21-004","POV-20-002, POV-20-008, POV-21-005, POV-22-002"
+POV,POV-27,Hladni rat i dekolonizacija,0,,POV-21-007
+POV,POV-28,Hrvatska u socijalističkoj Jugoslaviji,6,"POV-11-001, POV-11-005, POV-20-008, POV-21-006, POV-21-010, POV-21-012","POV-11-002, POV-20-001, POV-20-004, POV-20-007, POV-20-010, POV-21-003, POV-21-004, POV-21-009, POV-21-013, POV-21-014, POV-22-001, POV-22-007"
+POV,POV-29,Osamostaljenje i Domovinski rat,6,"POV-20-003, POV-20-005, POV-21-007, POV-21-013, POV-22-003, POV-22-005",POV-21-011
+POV,POV-30,Europske integracije i suvremeni svijet,9,"POV-11-003, POV-11-004, POV-11-006, POV-20-004, POV-20-006, POV-20-010, POV-21-002, POV-22-004, POV-22-006",POV-21-008
+POV,POV-31,"Karte, usporedba izvora i probni ispit",1,POV-22-007,
+PSI,PSI-01,Predmet i područja psihologije,3,"PSI-09-001, PSI-09-002, PSI-09-003",
+PSI,PSI-02,"Opažanje, intervju i anketa",1,PSI-09-006,
+PSI,PSI-03,Eksperiment i varijable,0,,"PSI-09-004, PSI-09-007"
+PSI,PSI-04,"Korelacija, uzorak i zaključivanje",2,"PSI-09-004, PSI-09-007","PSI-09-005, PSI-09-006"
+PSI,PSI-05,Etika istraživanja i prikazi podataka,1,PSI-09-005,
+PSI,PSI-06,Biološke osnove ponašanja,0,,
+PSI,PSI-07,Osjeti i percepcija,1,PSI-09-009,PSI-09-008
+PSI,PSI-08,Pažnja i organizacija opažanja,1,PSI-09-008,PSI-09-009
+PSI,PSI-09,Klasično i operantno uvjetovanje,0,,PSI-10-002
+PSI,PSI-10,Učenje prema modelu i uvidom,1,PSI-10-002,
+PSI,PSI-11,Pamćenje i zaboravljanje,3,"PSI-09-010, PSI-09-011, PSI-10-001",
+PSI,PSI-12,Mišljenje i inteligencija,4,"PSI-10-010, PSI-10-011, PSI-10-012, PSI-11-001",
+PSI,PSI-13,Emocije i njihova regulacija,3,"PSI-10-003, PSI-10-004, PSI-10-005",PSI-10-006
+PSI,PSI-14,Motivacija i sukobi motiva,1,PSI-10-006,"PSI-10-003, PSI-10-004, PSI-10-005"
+PSI,PSI-15,Stres i suočavanje,3,"PSI-10-007, PSI-10-008, PSI-10-009",
+PSI,PSI-16,Ličnost i individualne razlike,3,"PSI-11-002, PSI-11-003, PSI-11-004",
+PSI,PSI-17,Razvoj kroz život i pojam o sebi,5,"PSI-11-008, PSI-11-009, PSI-11-010, PSI-11-011, PSI-11-012",
+PSI,PSI-18,Psihičko zdravlje,3,"PSI-11-005, PSI-11-006, PSI-11-007",
+PSI,PSI-19,Socijalna percepcija i atribucije,2,"PSI-12-001, PSI-12-002",
+PSI,PSI-20,"Stavovi, stereotipi i predrasude",5,"PSI-12-003, PSI-12-004, PSI-12-005, PSI-12-006, PSI-12-007",
+PSI,PSI-21,"Konformizam, poslušnost i grupa",6,"PSI-12-011, PSI-12-012, PSI-13-001, PSI-13-004, PSI-13-005, PSI-13-006","PSI-13-002, PSI-13-003, PSI-13-007"
+PSI,PSI-22,"Komunikacija, sukobi i pomaganje",6,"PSI-12-008, PSI-12-009, PSI-12-010, PSI-13-002, PSI-13-003, PSI-13-007","PSI-13-004, PSI-13-005, PSI-13-006"
+PSI,PSI-23,Analiza istraživačkog scenarija,0,,
+PSI,PSI-24,Probni ispit,0,,
+INF,INF-01,Komponente računala,1,INF-09-001,
+INF,INF-02,Memorija i veličina podataka,0,,
+INF,INF-03,"Mape, datoteke i formati",2,"INF-09-002, INF-09-003",
+INF,INF-04,Brojevni sustavi,0,,INF-09-004
+INF,INF-05,Zapis brojeva i znakova,1,INF-09-004,
+INF,INF-06,Logičke operacije i sklopovi,1,INF-09-005,
+INF,INF-07,Mreže i prijenos podataka,0,,
+INF,INF-08,Specifikacija ulaza i izlaza,1,INF-09-006,
+INF,INF-09,Varijable i izrazi,0,,INF-09-007
+INF,INF-10,Uvjeti i grananje,0,,
+INF,INF-11,Petlje s poznatim brojem koraka,0,,
+INF,INF-12,Petlje s uvjetom,0,,
+INF,INF-13,Ugniježđene strukture,0,,
+INF,INF-14,Standardne funkcije i tipovi podataka,1,INF-09-007,INF-09-008
+INF,INF-15,Brojači i akumulatori,0,,
+INF,INF-16,Minimum i maksimum u slijedu ulaza,0,,
+INF,INF-17,Praćenje i ispravljanje algoritma,1,INF-09-008,
+INF,INF-18,Organizacija i obrada podataka,0,,
+INF,INF-19,Vrednovanje izvora i digitalna suradnja,1,INF-09-009,"INF-09-011, INF-09-012"
+INF,INF-20,Internetske usluge i dijeljenje sadržaja,3,"INF-09-010, INF-09-011, INF-09-012",
+INF,INF-21,"Privatnost, autorska prava i e-društvo",0,,
+INF,INF-22,Zaštita digitalnog identiteta,1,INF-09-013,
+INF,INF-23,Tablica stanja i rubni slučajevi,0,,
+INF,INF-24,Zadatci otvorenog tipa i probni ispit,0,,
+PIG,PIG-01,"Politika, moć i legitimnost",1,PIG-09-002,"PIG-09-001, PIG-09-003, PIG-09-004"
+PIG,PIG-02,"Država, suverenitet i ustav",1,PIG-09-013,"PIG-09-014, PIG-09-015, PIG-12-008"
+PIG,PIG-03,Demokratski i nedemokratski sustavi,5,"PIG-09-001, PIG-09-003, PIG-09-004, PIG-09-005, PIG-09-006","PIG-09-002, PIG-09-007"
+PIG,PIG-04,"Ideologije, stranke i politički pluralizam",0,,PIG-09-008
+PIG,PIG-05,Izbori i izborni sustavi,2,"PIG-09-007, PIG-09-008","PIG-09-005, PIG-09-006"
+PIG,PIG-06,Dioba vlasti u Hrvatskoj,11,"PIG-09-009, PIG-09-010, PIG-09-011, PIG-12-001, PIG-12-002, PIG-12-003, PIG-12-004, PIG-12-005, PIG-12-006, PIG-12-007, PIG-12-008",PIG-09-012
+PIG,PIG-07,Lokalna i područna samouprava,1,PIG-09-012,PIG-09-011
+PIG,PIG-08,Europske institucije i međunarodni odnosi,0,,"PIG-09-009, PIG-09-010, PIG-12-001, PIG-12-002, PIG-12-003, PIG-12-004, PIG-12-005, PIG-12-006, PIG-12-007"
+PIG,PIG-09,"Oskudnost, izbor i oportunitetni trošak",2,"PIG-10-001, PIG-10-002",
+PIG,PIG-10,"Tržište, ponuda i potražnja",4,"PIG-10-003, PIG-10-004, PIG-10-005, PIG-10-007",PIG-10-006
+PIG,PIG-11,Poduzetništvo i oblici konkurencije,2,"PIG-10-006, PIG-10-008","PIG-10-003, PIG-10-004, PIG-10-005, PIG-10-007"
+PIG,PIG-12,"Rad, dohodak i nezaposlenost",0,,PIG-10-010
+PIG,PIG-13,"Novac, banke i inflacija",1,PIG-11-001,
+PIG,PIG-14,Proračun i porezi,1,PIG-10-010,"PIG-10-009, PIG-10-011, PIG-10-012"
+PIG,PIG-15,"BDP, rast i međunarodna razmjena",6,"PIG-10-009, PIG-10-011, PIG-10-012, PIG-10-013, PIG-10-014, PIG-12-009",
+PIG,PIG-16,"Prava, slobode i odgovornosti",7,"PIG-09-014, PIG-09-015, PIG-11-004, PIG-11-005, PIG-11-006, PIG-11-007, PIG-11-008","PIG-09-013, PIG-11-009"
+PIG,PIG-17,"Jednakost, diskriminacija i manjine",1,PIG-11-009,"PIG-11-004, PIG-11-005, PIG-11-006, PIG-11-007, PIG-11-008"
+PIG,PIG-18,Građansko sudjelovanje i udruge,2,"PIG-11-010, PIG-11-011",
+PIG,PIG-19,Mediji i javno mnijenje,1,PIG-11-012,
+PIG,PIG-20,Politička kultura i odgovornost vlasti,0,,
+PIG,PIG-21,Potrošači i odgovorno financijsko odlučivanje,1,PIG-11-002,PIG-11-003
+PIG,PIG-22,Solidarnost i održivi razvoj,1,PIG-11-003,PIG-11-002
+PIG,PIG-23,"Aktualni propisi, izvori i probni ispit",0,,
+GEO,GEO-01,"Koordinate, vrijeme i orijentacija",3,"GEO-21-001, GEO-21-002, GEO-21-003",
+GEO,GEO-02,"Mjerilo, izohipse i profil",0,,
+GEO,GEO-03,Tematske karte i prostorni podatci,0,,
+GEO,GEO-04,Dijagrami i geografsko istraživanje,0,,
+GEO,GEO-05,Građa Zemlje i tektonika,9,"GEO-12-001, GEO-13-001, GEO-13-002, GEO-13-003, GEO-13-004, GEO-13-005, GEO-13-006, GEO-13-007, GEO-13-008",
+GEO,GEO-06,Reljefni procesi i krš,0,,"GEO-12-001, GEO-13-001, GEO-13-002, GEO-13-003, GEO-13-004, GEO-13-005, GEO-13-006, GEO-13-007, GEO-13-008"
+GEO,GEO-07,"Atmosfera, vrijeme i klima",9,"GEO-13-010, GEO-13-011, GEO-14-002, GEO-14-003, GEO-14-007, GEO-14-008, GEO-14-009, GEO-14-010, GEO-14-011","GEO-13-009, GEO-14-001, GEO-14-004, GEO-14-005, GEO-14-006"
+GEO,GEO-08,Klimatski dijagrami i vegetacija,5,"GEO-13-009, GEO-14-001, GEO-14-004, GEO-14-005, GEO-14-006","GEO-13-010, GEO-13-011, GEO-14-002, GEO-14-003, GEO-14-007, GEO-14-008, GEO-14-009, GEO-14-010, GEO-14-011"
+GEO,GEO-09,Vode na kopnu i u moru,21,"GEO-14-012, GEO-14-013, GEO-14-014, GEO-15-001, GEO-15-002, GEO-15-003, GEO-15-004, GEO-15-005, GEO-15-006, GEO-15-007, GEO-15-008, GEO-15-009, GEO-15-010, GEO-15-011, GEO-15-012, GEO-15-013, GEO-23-002, GEO-23-006, GEO-23-008, GEO-23-009, GEO-23-011","GEO-23-003, GEO-23-004, GEO-23-005"
+GEO,GEO-10,Regionalizacija Hrvatske,0,,
+GEO,GEO-11,Europa i svjetske regije,0,,
+GEO,GEO-12,Demografski pokazatelji,17,"GEO-11-001, GEO-11-003, GEO-11-004, GEO-16-008, GEO-16-009, GEO-16-012, GEO-17-001, GEO-17-002, GEO-17-003, GEO-17-004, GEO-17-005, GEO-17-007, GEO-17-008, GEO-17-009, GEO-17-010, GEO-18-001, GEO-18-002","GEO-11-002, GEO-11-005, GEO-11-006, GEO-16-007, GEO-16-010, GEO-16-011, GEO-17-006"
+GEO,GEO-13,Dobno-spolna struktura i tranzicija,0,,"GEO-11-003, GEO-17-007, GEO-18-002"
+GEO,GEO-14,Migracije i stanovništvo Hrvatske,7,"GEO-11-002, GEO-11-005, GEO-11-006, GEO-16-007, GEO-16-010, GEO-16-011, GEO-17-006","GEO-11-001, GEO-11-004, GEO-16-008, GEO-16-009, GEO-16-012, GEO-17-001, GEO-17-002, GEO-17-003, GEO-17-004, GEO-17-005, GEO-17-008, GEO-17-009, GEO-17-010, GEO-18-001"
+GEO,GEO-15,Naselja i urbanizacija,10,"GEO-18-003, GEO-18-004, GEO-18-005, GEO-18-006, GEO-18-007, GEO-18-008, GEO-18-009, GEO-18-010, GEO-18-011, GEO-18-012",
+GEO,GEO-16,Poljoprivreda i prehrana,5,"GEO-23-007, GEO-24-013, GEO-25-001, GEO-25-002, GEO-25-003","GEO-18-013, GEO-19-001, GEO-19-004, GEO-19-006, GEO-19-007, GEO-19-011, GEO-20-011"
+GEO,GEO-17,Industrija i energija,12,"GEO-19-002, GEO-19-003, GEO-19-004, GEO-19-006, GEO-19-007, GEO-19-008, GEO-19-009, GEO-19-010, GEO-19-011, GEO-20-010, GEO-24-003, GEO-24-005","GEO-23-008, GEO-24-008, GEO-24-013"
+GEO,GEO-18,Promet i svjetska trgovina,5,"GEO-18-013, GEO-20-006, GEO-20-007, GEO-20-008, GEO-23-003","GEO-19-005, GEO-19-012, GEO-19-014, GEO-20-001, GEO-20-002, GEO-20-003, GEO-20-009, GEO-20-010, GEO-24-005, GEO-25-001, GEO-25-002"
+GEO,GEO-19,Turizam i prostorne posljedice,13,"GEO-19-001, GEO-19-012, GEO-19-013, GEO-19-014, GEO-20-001, GEO-20-002, GEO-20-003, GEO-20-004, GEO-20-005, GEO-20-009, GEO-20-011, GEO-20-012, GEO-24-012",GEO-20-006
+GEO,GEO-20,Globalizacija i nejednaki razvoj,9,"GEO-10-001, GEO-10-002, GEO-10-003, GEO-10-004, GEO-10-005, GEO-10-007, GEO-10-009, GEO-10-011, GEO-19-005","GEO-10-006, GEO-10-008, GEO-10-010, GEO-19-002, GEO-19-003, GEO-19-008, GEO-19-009, GEO-19-010, GEO-19-013, GEO-20-004, GEO-20-005, GEO-20-007, GEO-20-008, GEO-20-012"
+GEO,GEO-21,"Granice, integracije i geopolitika",9,"GEO-10-006, GEO-10-008, GEO-10-010, GEO-16-001, GEO-16-002, GEO-16-003, GEO-16-004, GEO-16-005, GEO-16-006","GEO-10-001, GEO-10-002, GEO-10-003, GEO-10-004, GEO-10-005, GEO-10-007, GEO-10-009, GEO-10-011"
+GEO,GEO-22,Klimatske promjene i prirodne opasnosti,11,"GEO-22-004, GEO-22-005, GEO-22-006, GEO-22-008, GEO-22-009, GEO-23-004, GEO-23-005, GEO-23-010, GEO-24-004, GEO-24-006, GEO-24-010","GEO-23-002, GEO-23-006, GEO-23-007, GEO-23-011, GEO-23-012, GEO-24-007, GEO-25-003"
+GEO,GEO-23,Upravljanje resursima i otpadom,7,"GEO-23-001, GEO-23-012, GEO-24-002, GEO-24-007, GEO-24-008, GEO-24-009, GEO-24-011","GEO-22-004, GEO-22-007, GEO-22-009, GEO-23-009, GEO-23-013, GEO-24-001, GEO-24-010"
+GEO,GEO-24,Zaštita prostora i održivi grad,6,"GEO-22-001, GEO-22-002, GEO-22-003, GEO-22-007, GEO-23-013, GEO-24-001","GEO-22-005, GEO-22-006, GEO-22-008, GEO-23-001, GEO-23-010, GEO-24-002, GEO-24-003, GEO-24-004, GEO-24-006, GEO-24-009, GEO-24-011, GEO-24-012"
+GEO,GEO-25,Hrvatska u kartama i statistici,0,,
+GEO,GEO-26,Probni ispit,0,,
+GRK,GRK-01,"Pismo, čitanje i naglasci",2,"GRK-10-007, GRK-10-008",
+GRK,GRK-02,Član i imeničke deklinacije,0,,
+GRK,GRK-03,Pridjevi i komparacija,3,"GRK-10-009, GRK-10-010, GRK-10-011",
+GRK,GRK-04,Zamjenice i brojevi,0,,
+GRK,GRK-05,Glagolske osnove i vremena,0,,
+GRK,GRK-06,"Aktiv, medij i pasiv",0,,
+GRK,GRK-07,Načini i njihova uporaba,0,,"GRK-10-009, GRK-10-010, GRK-10-011"
+GRK,GRK-08,Participi i infinitivi,0,,
+GRK,GRK-09,Padeži i prijedlozi,0,,
+GRK,GRK-10,Slaganje i rečenične službe,0,,"GRK-09-001, GRK-09-002"
+GRK,GRK-11,Zavisne rečenice,2,"GRK-09-001, GRK-09-002",
+GRK,GRK-12,Konstrukcije i prijevod,0,,
+GRK,GRK-13,Vokabular u kontekstu,5,"GRK-09-005, GRK-09-006, GRK-09-007, GRK-10-012, GRK-10-013","GRK-09-003, GRK-09-004, GRK-10-014"
+GRK,GRK-14,Grčki korijeni u hrvatskom jeziku,1,GRK-10-014,"GRK-10-012, GRK-10-013"
+GRK,GRK-15,Razumijevanje izvornog ulomka,2,"GRK-09-003, GRK-09-004","GRK-09-005, GRK-09-006, GRK-09-007"
+GRK,GRK-16,Mitologija i religija,5,"GRK-11-005, GRK-11-006, GRK-11-007, GRK-11-008, GRK-11-009",
+GRK,GRK-17,"Polis, ustanove i svakodnevica",14,"GRK-11-010, GRK-11-011, GRK-11-012, GRK-11-013, GRK-11-014, GRK-11-015, GRK-11-016, GRK-12-001, GRK-12-002, GRK-12-003, GRK-12-004, GRK-12-005, GRK-12-006, GRK-12-007",
+GRK,GRK-18,Ep i lirika,8,"GRK-09-008, GRK-10-003, GRK-10-004, GRK-10-005, GRK-10-006, GRK-11-001, GRK-11-002, GRK-11-003","GRK-09-009, GRK-11-004"
+GRK,GRK-19,Tragedija i komedija,0,,GRK-10-001
+GRK,GRK-20,"Povijest, govorništvo i filozofija",0,,"GRK-09-010, GRK-09-011, GRK-10-002, GRK-11-001"
+GRK,GRK-21,"Autor, žanr i kontekst na probnom ispitu",6,"GRK-09-009, GRK-09-010, GRK-09-011, GRK-10-001, GRK-10-002, GRK-11-004","GRK-09-008, GRK-11-002, GRK-11-003"
+TAL-A,TALA-01,Sustav prošlih vremena,0,,
+TAL-A,TALA-02,Slaganje participa,0,,
+TAL-A,TALA-03,Condizionale i uljudnost,0,,
+TAL-A,TALA-04,Congiuntivo i stav,1,TAL-A-11-009,
+TAL-A,TALA-05,Pogodbene rečenice,0,,
+TAL-A,TALA-06,Združene zamjenice,0,,
+TAL-A,TALA-07,Ci i ne,0,,
+TAL-A,TALA-08,Bezlične konstrukcije i pasiv,0,,
+TAL-A,TALA-09,Neupravni govor,0,,
+TAL-A,TALA-10,Tvorba i kolokacije,0,,
+TAL-A,TALA-11,Tema i struktura članka,0,,"TAL-A-09-001, TAL-A-10-001, TAL-A-10-002"
+TAL-A,TALA-12,Zaključivanje o stavu,3,"TAL-A-10-001, TAL-A-10-002, TAL-A-10-004",
+TAL-A,TALA-13,Kohezija odlomaka,2,"TAL-A-09-002, TAL-A-10-003","TAL-A-10-005, TAL-A-10-006"
+TAL-A,TALA-14,Dopunjavanje teksta,3,"TAL-A-09-001, TAL-A-10-005, TAL-A-10-006","TAL-A-09-002, TAL-A-10-003, TAL-A-10-004"
+TAL-A,TALA-15,Izjave različitih govornika,1,TAL-A-10-011,"TAL-A-10-007, TAL-A-10-009"
+TAL-A,TALA-16,Intervju i izneseni razlozi,1,TAL-A-10-008,TAL-A-10-010
+TAL-A,TALA-17,Bilježenje detalja iz reportaže,3,"TAL-A-10-007, TAL-A-10-009, TAL-A-10-010","TAL-A-10-008, TAL-A-10-011"
+TAL-A,TALA-18,Plan prema zadanoj temi,2,"TAL-A-11-001, TAL-A-11-006","TAL-A-11-004, TAL-A-11-007, TAL-A-11-009"
+TAL-A,TALA-19,Povezivanje argumenta i primjera,6,"TAL-A-11-002, TAL-A-11-003, TAL-A-11-004, TAL-A-11-005, TAL-A-11-007, TAL-A-11-008",TAL-A-11-006
+TAL-A,TALA-20,Samoprovjera 150–180 riječi,0,,"TAL-A-11-001, TAL-A-11-002, TAL-A-11-003, TAL-A-11-005, TAL-A-11-008"
+TAL-A,TALA-21,Probni ispit A,0,,
+TAL-B,TALB-01,Predstavljanje i obitelj,0,,
+TAL-B,TALB-02,Sat i rasporedi,0,,
+TAL-B,TALB-03,"Grad, putovanje i naručivanje",0,,
+TAL-B,TALB-04,Članovi i množina,0,,
+TAL-B,TALB-05,Prezent i modalni glagoli,0,,
+TAL-B,TALB-06,Prijedlozi s članom,0,,
+TAL-B,TALB-07,Passato prossimo i izbor pomoćnog glagola,0,,
+TAL-B,TALB-08,Imperfetto u opisu,0,,
+TAL-B,TALB-09,Izravne zamjenice,0,,
+TAL-B,TALB-10,Futur i dogovori,0,,
+TAL-B,TALB-11,Obavijesti i upute,5,"TAL-B-35-001, TAL-B-35-002, TAL-B-35-003, TAL-B-35-004, TAL-B-35-005","TAL-B-34-001, TAL-B-34-002, TAL-B-35-006, TAL-B-35-007"
+TAL-B,TALB-12,Dopunjavanje kratkog teksta,4,"TAL-B-34-001, TAL-B-34-002, TAL-B-35-006, TAL-B-35-007","TAL-B-35-001, TAL-B-35-002, TAL-B-35-003, TAL-B-35-004, TAL-B-35-005"
+TAL-B,TALB-13,Slušanje vremena i smjera,4,"TAL-B-36-001, TAL-B-36-003, TAL-B-36-004, TAL-B-36-006","TAL-B-36-002, TAL-B-36-005"
+TAL-B,TALB-14,Zaključivanje iz dijaloga,2,"TAL-B-36-002, TAL-B-36-005","TAL-B-36-001, TAL-B-36-003, TAL-B-36-004, TAL-B-36-006"
+TAL-B,TALB-15,Poruka od 60–80 riječi,5,"TAL-B-35-008, TAL-B-35-010, TAL-B-35-011, TAL-B-35-012, TAL-B-35-013",TAL-B-35-009
+TAL-B,TALB-16,"Pozdrav, odrednice i završetak",1,TAL-B-35-009,"TAL-B-35-008, TAL-B-35-010, TAL-B-35-011, TAL-B-35-012, TAL-B-35-013"
+TAL-B,TALB-17,Probni ispit B,0,,
+GLU,GLU-01,"Puls, metar i ritam",0,,
+GLU,GLU-02,Melodija i tonski odnosi,5,"GLU-09-001, GLU-09-002, GLU-09-003, GLU-09-004, GLU-09-010",GLU-09-005
+GLU,GLU-03,"Tempo, dinamika i artikulacija",0,,
+GLU,GLU-04,"Boja, glasovi i glazbala",0,,"GLU-09-001, GLU-09-002, GLU-09-003, GLU-09-004"
+GLU,GLU-05,Izvođački sastavi,1,GLU-09-005,
+GLU,GLU-06,Homofonija i polifonija,0,,GLU-09-011
+GLU,GLU-07,"Motiv, fraza i tema",0,,
+GLU,GLU-08,"Pjesma, rondo i varijacije",2,"GLU-09-006, GLU-09-009",
+GLU,GLU-09,Fuga i imitacija,0,,
+GLU,GLU-10,Sonatni oblik i ciklus,0,,
+GLU,GLU-11,"Koncert, simfonija i komorna glazba",0,,GLU-09-007
+GLU,GLU-12,"Opera, oratorij i druge vokalno-instrumentalne vrste",1,GLU-09-007,"GLU-09-006, GLU-09-009"
+GLU,GLU-13,Srednji vijek i renesansa,1,GLU-09-008,
+GLU,GLU-14,Barok,0,,
+GLU,GLU-15,Klasika,0,,
+GLU,GLU-16,Romantizam,0,,
+GLU,GLU-17,Nacionalni stilovi i hrvatski skladatelji,1,GLU-09-013,GLU-09-008
+GLU,GLU-18,Prijelaz u 20. stoljeće,0,,
+GLU,GLU-19,Glazba 20. i 21. stoljeća,2,"GLU-09-011, GLU-09-012",
+GLU,GLU-20,"Tradicijska glazba, jazz i popularni žanrovi",0,,
+GLU,GLU-21,Kataloški primjeri po razdobljima,1,GLU-10-010,GLU-09-013
+GLU,GLU-22,Prepoznavanje oblika po vremenskim oznakama,8,"GLU-10-001, GLU-10-002, GLU-10-003, GLU-10-004, GLU-10-005, GLU-10-006, GLU-10-008, GLU-10-009",GLU-10-007
+GLU,GLU-23,Usporedno slušanje dvaju primjera,1,GLU-10-007,"GLU-10-001, GLU-10-002, GLU-10-003, GLU-10-004, GLU-10-005, GLU-10-006, GLU-10-008, GLU-10-009"
+GLU,GLU-24,Probni ispit uz zvučne zapise,0,,
+VJE,VJE-01,Pitanja smisla i religioznost,10,"VJE-09-002, VJE-10-004, VJE-10-005, VJE-10-008, VJE-10-010, VJE-10-011, VJE-10-012, VJE-11-013, VJE-11-014, VJE-11-015","VJE-09-001, VJE-09-003, VJE-09-004, VJE-09-005, VJE-10-007, VJE-10-009"
+VJE,VJE-02,"Vjera, razum i znanost",2,"VJE-10-007, VJE-10-009","VJE-09-014, VJE-09-015, VJE-09-016, VJE-09-017, VJE-10-008, VJE-10-010, VJE-10-011, VJE-10-012"
+VJE,VJE-03,Religije svijeta i međureligijski dijalog,4,"VJE-09-001, VJE-09-003, VJE-09-004, VJE-09-005","VJE-09-002, VJE-10-006"
+VJE,VJE-04,"Stvaranje, sloboda i ljudsko dostojanstvo",7,"VJE-09-014, VJE-09-015, VJE-09-016, VJE-09-017, VJE-09-018, VJE-09-019, VJE-09-020",
+VJE,VJE-05,"Zlo, patnja i nada",0,,"VJE-10-004, VJE-10-005, VJE-11-013, VJE-11-014, VJE-11-015"
+VJE,VJE-06,Objava i predaja,5,"VJE-10-013, VJE-10-014, VJE-10-015, VJE-10-016, VJE-10-022","VJE-10-023, VJE-10-024, VJE-10-025, VJE-11-001"
+VJE,VJE-07,Biblijske knjige i književne vrste,8,"VJE-09-006, VJE-09-007, VJE-09-008, VJE-09-009, VJE-09-010, VJE-09-011, VJE-09-012, VJE-09-013",
+VJE,VJE-08,Stari zavjet i savez,0,,"VJE-09-006, VJE-09-007, VJE-09-008, VJE-09-009, VJE-09-010, VJE-09-011, VJE-09-012, VJE-09-013"
+VJE,VJE-09,Evanđelja i Isusova poruka,9,"VJE-10-017, VJE-10-019, VJE-10-020, VJE-10-021, VJE-11-016, VJE-11-017, VJE-11-018, VJE-11-020, VJE-11-021","VJE-10-018, VJE-11-019"
+VJE,VJE-10,Kristovo vazmeno otajstvo,4,"VJE-10-018, VJE-11-019, VJE-11-026, VJE-11-028","VJE-10-017, VJE-10-019, VJE-10-020, VJE-10-021, VJE-11-016, VJE-11-017, VJE-11-018, VJE-11-020, VJE-11-021, VJE-11-022, VJE-11-023, VJE-11-024, VJE-11-025, VJE-11-027, VJE-11-029"
+VJE,VJE-11,Trojstvo i Duh Sveti,4,"VJE-12-001, VJE-12-002, VJE-12-004, VJE-12-005","VJE-11-004, VJE-11-005, VJE-12-003"
+VJE,VJE-12,Sakramenti i liturgija,20,"VJE-10-023, VJE-10-024, VJE-10-025, VJE-11-001, VJE-11-003, VJE-11-004, VJE-11-005, VJE-11-007, VJE-11-008, VJE-11-009, VJE-11-010, VJE-11-011, VJE-11-012, VJE-11-022, VJE-11-023, VJE-11-024, VJE-11-025, VJE-11-027, VJE-11-029, VJE-12-003","VJE-10-022, VJE-11-002, VJE-11-006, VJE-11-026, VJE-11-028, VJE-12-001, VJE-12-002, VJE-12-004, VJE-12-005"
+VJE,VJE-13,"Savjest, grijeh i oproštenje",5,"VJE-12-012, VJE-12-016, VJE-13-007, VJE-13-008, VJE-13-009","VJE-09-018, VJE-09-019, VJE-09-020, VJE-12-007, VJE-12-008, VJE-12-009, VJE-12-013, VJE-12-014, VJE-13-002"
+VJE,VJE-14,Zapovijedi i blaženstva,14,"VJE-12-006, VJE-12-007, VJE-12-008, VJE-12-009, VJE-12-010, VJE-12-011, VJE-12-013, VJE-12-014, VJE-12-015, VJE-12-017, VJE-13-001, VJE-13-003, VJE-13-011, VJE-13-017","VJE-12-012, VJE-12-018, VJE-13-007, VJE-13-008, VJE-13-009, VJE-13-010, VJE-13-012, VJE-13-014, VJE-13-015, VJE-13-016"
+VJE,VJE-15,"Život, obitelj i odgovornost",4,"VJE-10-001, VJE-10-002, VJE-10-003, VJE-13-002","VJE-12-006, VJE-12-010, VJE-12-011, VJE-13-003, VJE-13-006, VJE-13-017"
+VJE,VJE-16,Socijalni nauk i solidarnost,5,"VJE-13-005, VJE-13-010, VJE-13-012, VJE-13-013, VJE-13-015",VJE-13-004
+VJE,VJE-17,Briga za stvoreni svijet,5,"VJE-12-018, VJE-13-004, VJE-13-006, VJE-13-014, VJE-13-016","VJE-12-015, VJE-12-016, VJE-12-017, VJE-13-001, VJE-13-005, VJE-13-011, VJE-13-013"
+VJE,VJE-18,Prve zajednice i poslanje Crkve,11,"VJE-11-002, VJE-11-006, VJE-14-001, VJE-14-002, VJE-14-003, VJE-14-004, VJE-14-005, VJE-14-006, VJE-14-007, VJE-14-008, VJE-14-017","VJE-11-003, VJE-11-007, VJE-11-008, VJE-14-014, VJE-14-019, VJE-14-020"
+VJE,VJE-19,"Crkveni sabori, podjele i obnove",3,"VJE-14-014, VJE-14-018, VJE-15-001",VJE-14-011
+VJE,VJE-20,Kršćanstvo u hrvatskoj povijesti,9,"VJE-14-009, VJE-14-011, VJE-14-012, VJE-14-013, VJE-14-015, VJE-14-021, VJE-14-022, VJE-14-023, VJE-14-024","VJE-14-010, VJE-14-016"
+VJE,VJE-21,Ekumenizam i suvremeni izazovi,5,"VJE-10-006, VJE-14-010, VJE-14-016, VJE-14-019, VJE-14-020","VJE-14-009, VJE-14-012, VJE-14-013, VJE-14-015, VJE-14-017, VJE-14-018"
+VJE,VJE-22,Čitanje izvora i probni ispit,0,,
+ETI,ETI-01,"Moral, etika i vrijednosti",8,"ETI-12-001, ETI-12-002, ETI-12-005, ETI-12-009, ETI-13-003, ETI-13-004, ETI-13-006, ETI-13-007","ETI-09-004, ETI-09-005, ETI-09-006, ETI-09-007, ETI-09-008, ETI-09-009, ETI-10-001, ETI-10-002, ETI-10-003, ETI-10-004, ETI-10-005, ETI-10-006, ETI-10-008, ETI-10-010, ETI-11-009, ETI-11-010, ETI-11-012, ETI-12-003, ETI-12-004, ETI-12-006, ETI-12-007, ETI-13-005"
+ETI,ETI-02,Činjenice i vrijednosni sudovi,0,,
+ETI,ETI-03,"Sloboda, savjest i odgovornost",2,"ETI-11-003, ETI-11-004","ETI-11-001, ETI-11-002, ETI-11-013"
+ETI,ETI-04,"Osoba, identitet i dostojanstvo",18,"ETI-09-008, ETI-09-009, ETI-10-001, ETI-10-002, ETI-10-003, ETI-10-004, ETI-10-005, ETI-10-006, ETI-10-007, ETI-10-008, ETI-10-009, ETI-10-010, ETI-11-001, ETI-11-002, ETI-11-011, ETI-12-006, ETI-12-007, ETI-13-001","ETI-11-003, ETI-11-005, ETI-12-008, ETI-13-002"
+ETI,ETI-05,"Dobro, sreća i vrlina",0,,
+ETI,ETI-06,Dužnost i moralni zakon,14,"ETI-09-004, ETI-09-005, ETI-09-006, ETI-09-007, ETI-11-005, ETI-11-006, ETI-11-007, ETI-11-008, ETI-11-009, ETI-11-010, ETI-11-012, ETI-11-013, ETI-12-008, ETI-13-002","ETI-09-001, ETI-09-002, ETI-09-003, ETI-10-009, ETI-11-011, ETI-12-001, ETI-12-009, ETI-13-001, ETI-13-003, ETI-13-004, ETI-13-006, ETI-13-007"
+ETI,ETI-07,Korist i posljedice,6,"ETI-09-001, ETI-09-002, ETI-09-003, ETI-12-003, ETI-12-004, ETI-13-005","ETI-10-007, ETI-11-006, ETI-11-007, ETI-11-008, ETI-12-002, ETI-12-005"
+ETI,ETI-08,"Pravednost, prava i jednakost",0,,ETI-11-004
+ETI,ETI-09,"Odnosi, zajednica i različitost",0,,
+ETI,ETI-10,Diskriminacija i solidarnost,0,,
+ETI,ETI-11,Odgovornost u javnom prostoru,0,,
+ETI,ETI-12,"Znanost, tehnologija i privatnost",0,,
+ETI,ETI-13,Bioetičke dvojbe i autonomija,0,,
+ETI,ETI-14,Okoliš i odgovornost prema budućima,0,,
+ETI,ETI-15,Životinje i moralni status,0,,
+ETI,ETI-16,Dionici i sukob vrijednosti,0,,
+ETI,ETI-17,Usporedba dvaju etičkih pristupa,8,"ETI-14-002, ETI-14-004, ETI-14-006, ETI-14-007, ETI-14-008, ETI-14-009, ETI-14-010, ETI-14-011","ETI-14-001, ETI-14-003, ETI-14-005"
+ETI,ETI-18,"Argument, prigovor i obrazloženje izbora",3,"ETI-14-003, ETI-14-005, ETI-14-012","ETI-14-002, ETI-14-004, ETI-14-006, ETI-14-007, ETI-14-008, ETI-14-009, ETI-14-010, ETI-14-011"
+ETI,ETI-19,Esej uz polazni tekst,1,ETI-14-001,
+ETI,ETI-20,Probni ispit i primjena kriterija,0,,
+CES,CES-01,Glasovi i pravopis,13,"CES-09-003, CES-09-007, CES-09-008, CES-09-009, CES-09-010, CES-09-011, CES-09-012, CES-09-013, CES-09-014, CES-09-015, CES-09-016, CES-09-017, CES-09-018",
+CES,CES-02,Tvorba riječi,1,CES-09-001,"CES-09-002, CES-09-003, CES-09-004, CES-09-006"
+CES,CES-03,Promjenjive vrste riječi,3,"CES-09-002, CES-09-005, CES-09-006",CES-09-001
+CES,CES-04,Glagolski oblici,0,,
+CES,CES-05,Skladnja i interpunkcija,1,CES-09-004,"CES-09-005, CES-09-007"
+CES,CES-06,Stil i uporaba jezika,1,CES-09-019,
+CES,CES-07,Književni rodovi,0,,
+CES,CES-08,Analiza stiha,0,,
+CES,CES-09,Pripovjedač i kompozicija,1,CES-10-003,"CES-10-001, CES-10-002"
+CES,CES-10,Drama i dijalog,1,CES-10-001,CES-10-003
+CES,CES-11,Starija češka književnost,0,,
+CES,CES-12,Preporod i 19. stoljeće,0,,
+CES,CES-13,Književnost 20. stoljeća,0,,CES-10-004
+CES,CES-14,Suvremeni tekstovi iz kataloga,1,CES-10-004,
+CES,CES-15,Analiza polaznoga teksta,1,CES-10-002,
+CES,CES-16,Plan i odlomci,3,"CES-11-001, CES-11-003, CES-11-005","CES-11-002, CES-11-004, CES-11-006"
+CES,CES-17,Jezična revizija i probni rad,4,"CES-11-002, CES-11-004, CES-11-006, CES-11-007","CES-11-001, CES-11-003, CES-11-005"
+SRP,SRP-01,Pisma i pravopis,8,"SRP-21-007, SRP-21-008, SRP-23-010, SRP-23-012, SRP-23-014, SRP-24-001, SRP-24-002, SRP-24-003","SRP-23-011, SRP-23-013"
+SRP,SRP-02,Glasovni sustav,3,"SRP-21-009, SRP-21-010, SRP-21-011",
+SRP,SRP-03,Oblici riječi,5,"SRP-22-001, SRP-22-002, SRP-22-003, SRP-22-004, SRP-22-005",
+SRP,SRP-04,Tvorba i značenje,6,"SRP-22-012, SRP-22-013, SRP-22-014, SRP-22-015, SRP-22-016, SRP-23-001",
+SRP,SRP-05,Rečenica i interpunkcija,6,"SRP-22-006, SRP-22-007, SRP-22-008, SRP-22-009, SRP-22-010, SRP-22-011",
+SRP,SRP-06,Stilsko raslojavanje,8,"SRP-23-002, SRP-23-003, SRP-23-004, SRP-23-005, SRP-23-006, SRP-23-007, SRP-23-008, SRP-23-009",
+SRP,SRP-07,Književni rodovi i interpretacija,11,"SRP-15-001, SRP-15-002, SRP-15-003, SRP-15-004, SRP-15-005, SRP-15-006, SRP-15-007, SRP-15-008, SRP-15-009, SRP-15-010, SRP-15-011",
+SRP,SRP-08,Usmena književnost,12,"SRP-16-009, SRP-16-010, SRP-16-011, SRP-16-012, SRP-16-013, SRP-16-014, SRP-16-015, SRP-16-016, SRP-16-017, SRP-16-018, SRP-16-019, SRP-16-020",
+SRP,SRP-09,Srednjovjekovni tekstovi,13,"SRP-17-001, SRP-17-002, SRP-17-003, SRP-17-004, SRP-17-005, SRP-17-006, SRP-17-007, SRP-17-008, SRP-17-009, SRP-17-010, SRP-17-011, SRP-23-011, SRP-23-013","SRP-23-010, SRP-23-012, SRP-23-014, SRP-24-001, SRP-24-002, SRP-24-003"
+SRP,SRP-10,Prosvjetiteljstvo i romantizam,17,"SRP-17-012, SRP-17-013, SRP-17-014, SRP-17-015, SRP-17-016, SRP-17-017, SRP-17-018, SRP-18-001, SRP-18-002, SRP-18-003, SRP-18-006, SRP-18-007, SRP-18-009, SRP-18-011, SRP-18-012, SRP-18-013, SRP-18-015","SRP-18-004, SRP-18-005, SRP-18-008, SRP-18-010, SRP-18-014"
+SRP,SRP-11,Realizam,9,"SRP-19-001, SRP-19-002, SRP-19-003, SRP-19-004, SRP-19-005, SRP-19-006, SRP-19-007, SRP-19-008, SRP-19-009",
+SRP,SRP-12,Moderna,11,"SRP-19-010, SRP-19-011, SRP-19-012, SRP-19-013, SRP-19-014, SRP-19-015, SRP-19-016, SRP-19-017, SRP-20-001, SRP-20-002, SRP-20-003",
+SRP,SRP-13,Međuratna književnost,9,"SRP-20-004, SRP-20-005, SRP-20-006, SRP-20-007, SRP-20-008, SRP-20-009, SRP-20-010, SRP-20-011, SRP-20-012",
+SRP,SRP-14,Suvremena književnost,9,"SRP-20-013, SRP-20-014, SRP-20-015, SRP-21-001, SRP-21-002, SRP-21-003, SRP-21-004, SRP-21-005, SRP-21-006",
+SRP,SRP-15,Tekstovi s godišnjeg popisa,5,"SRP-18-004, SRP-18-005, SRP-18-008, SRP-18-010, SRP-18-014","SRP-18-003, SRP-18-006, SRP-18-007, SRP-18-009, SRP-18-011, SRP-18-012, SRP-18-013, SRP-18-015"
+SRP,SRP-16,Tumačenje zadanog ulomka,11,"SRP-15-012, SRP-15-013, SRP-15-014, SRP-16-001, SRP-16-002, SRP-16-004, SRP-16-006, SRP-16-007, SRP-24-008, SRP-24-013, SRP-24-014","SRP-16-003, SRP-16-005, SRP-16-008, SRP-24-004, SRP-24-005, SRP-24-006, SRP-24-009, SRP-24-010, SRP-24-012"
+SRP,SRP-17,Dokazivanje tvrdnje,3,"SRP-16-003, SRP-16-005, SRP-16-008","SRP-15-012, SRP-15-013, SRP-15-014, SRP-16-001, SRP-16-002, SRP-16-004, SRP-16-006, SRP-16-007, SRP-24-007, SRP-24-011"
+SRP,SRP-18,Struktura eseja i jezična revizija,8,"SRP-24-004, SRP-24-005, SRP-24-006, SRP-24-007, SRP-24-009, SRP-24-010, SRP-24-011, SRP-24-012","SRP-24-008, SRP-24-013"
+SRP,SRP-19,Probni ispit,0,,
+MAG,MAG-01,Rodovi i vrste,1,MAG-19-002,"MAG-18-006, MAG-18-009, MAG-19-003, MAG-19-006"
+MAG,MAG-02,Stih i pjesničke slike,7,"MAG-18-006, MAG-18-007, MAG-18-009, MAG-19-001, MAG-19-003, MAG-19-004, MAG-19-005",MAG-18-008
+MAG,MAG-03,Pripovjedne tehnike,3,"MAG-18-008, MAG-18-010, MAG-19-006","MAG-19-004, MAG-19-005"
+MAG,MAG-04,Drama i izvedba,0,,"MAG-18-007, MAG-18-010, MAG-19-001, MAG-19-002"
+MAG,MAG-05,Starija mađarska književnost,0,,
+MAG,MAG-06,19. stoljeće,2,"MAG-20-001, MAG-20-002","MAG-20-004, MAG-20-006"
+MAG,MAG-07,Moderna i suvremena književnost,0,,"MAG-20-003, MAG-20-005"
+MAG,MAG-08,Tumačenje djela s popisa,10,"MAG-19-007, MAG-19-008, MAG-19-009, MAG-19-010, MAG-19-011, MAG-19-012, MAG-20-003, MAG-20-004, MAG-20-005, MAG-20-006","MAG-20-001, MAG-20-002"
+MAG,MAG-09,Komunikacija i jezične varijante,5,"MAG-18-001, MAG-18-002, MAG-18-003, MAG-18-004, MAG-18-005",
+MAG,MAG-10,Glasovni sustav,4,"MAG-15-011, MAG-15-012, MAG-16-001, MAG-17-002","MAG-16-003, MAG-17-001"
+MAG,MAG-11,Tvorba i nastavci,1,MAG-17-003,"MAG-15-011, MAG-15-012, MAG-15-013, MAG-15-014, MAG-16-002, MAG-16-005, MAG-17-002"
+MAG,MAG-12,Vrste riječi,4,"MAG-15-013, MAG-16-003, MAG-16-004, MAG-17-001","MAG-16-001, MAG-17-004"
+MAG,MAG-13,Rečenica,0,,MAG-16-004
+MAG,MAG-14,Stil i pravopis,4,"MAG-15-014, MAG-16-002, MAG-16-005, MAG-17-004",MAG-17-003
+MAG,MAG-15,Informacije u tekstu,4,"MAG-14-001, MAG-14-005, MAG-14-006, MAG-14-008","MAG-14-002, MAG-14-003, MAG-14-004, MAG-14-007, MAG-14-009, MAG-14-010"
+MAG,MAG-16,Povezivanje ulomka i djela,6,"MAG-14-002, MAG-14-003, MAG-14-004, MAG-14-007, MAG-14-009, MAG-14-010","MAG-14-001, MAG-14-005, MAG-14-006, MAG-14-008"
+MAG,MAG-17,Plan interpretacije,3,"MAG-15-001, MAG-15-008, MAG-15-010","MAG-15-004, MAG-15-005, MAG-15-009"
+MAG,MAG-18,Dokaz i zaključak,1,MAG-15-002,"MAG-15-003, MAG-15-006, MAG-15-007"
+MAG,MAG-19,Probni esej prema rubrici,6,"MAG-15-003, MAG-15-004, MAG-15-005, MAG-15-006, MAG-15-007, MAG-15-009","MAG-15-001, MAG-15-002, MAG-15-008, MAG-15-010"
+ITA,ITA-01,Poetika i kontekst,2,"ITA-15-024, ITA-15-026","ITA-15-012, ITA-15-013, ITA-15-014, ITA-15-015, ITA-15-016, ITA-15-017, ITA-15-018, ITA-15-019, ITA-15-020, ITA-15-021, ITA-15-022, ITA-15-023, ITA-15-027"
+ITA,ITA-02,Analiza pjesme,11,"ITA-14-001, ITA-14-002, ITA-14-003, ITA-14-004, ITA-14-005, ITA-14-006, ITA-14-007, ITA-14-008, ITA-14-009, ITA-15-025, ITA-15-027","ITA-15-024, ITA-15-026"
+ITA,ITA-03,Pripovjedna perspektiva,9,"ITA-14-010, ITA-14-011, ITA-14-012, ITA-14-013, ITA-14-014, ITA-14-015, ITA-14-016, ITA-15-001, ITA-15-002",ITA-15-025
+ITA,ITA-04,Drama,9,"ITA-15-003, ITA-15-004, ITA-15-005, ITA-15-006, ITA-15-007, ITA-15-008, ITA-15-009, ITA-15-010, ITA-15-011",
+ITA,ITA-05,Srednji vijek,0,,"ITA-16-001, ITA-16-006, ITA-16-007, ITA-16-008, ITA-16-011"
+ITA,ITA-06,Humanizam i renesansa,1,ITA-16-002,"ITA-16-003, ITA-16-012"
+ITA,ITA-07,Barok i prosvjetiteljstvo,5,"ITA-16-003, ITA-16-006, ITA-16-009, ITA-16-010, ITA-16-012","ITA-16-002, ITA-16-004, ITA-16-005"
+ITA,ITA-08,19. stoljeće,0,,
+ITA,ITA-09,Književnost 20. stoljeća,6,"ITA-16-001, ITA-16-004, ITA-16-005, ITA-16-007, ITA-16-008, ITA-16-011","ITA-16-009, ITA-16-010"
+ITA,ITA-10,Tekstovi s kataloškog popisa,0,,
+ITA,ITA-11,Morfologija,7,"ITA-16-020, ITA-16-021, ITA-16-022, ITA-16-023, ITA-16-024, ITA-16-025, ITA-16-026",
+ITA,ITA-12,Sintaksa rečenice,4,"ITA-16-027, ITA-16-028, ITA-16-029, ITA-16-030",
+ITA,ITA-13,Leksik i registar,7,"ITA-16-031, ITA-16-032, ITA-16-033, ITA-16-034, ITA-16-035, ITA-16-036, ITA-16-037",ITA-18-002
+ITA,ITA-14,Kohezija i stil,1,ITA-18-001,
+ITA,ITA-15,Jezična norma,9,"ITA-16-013, ITA-16-014, ITA-16-015, ITA-16-016, ITA-16-017, ITA-16-018, ITA-16-019, ITA-18-002, ITA-18-003",ITA-18-001
+ITA,ITA-16,Čitanje književnog ulomka,24,"ITA-15-012, ITA-15-013, ITA-15-014, ITA-15-015, ITA-15-016, ITA-15-017, ITA-15-018, ITA-15-019, ITA-15-020, ITA-15-021, ITA-15-022, ITA-15-023, ITA-17-001, ITA-17-002, ITA-17-003, ITA-17-004, ITA-17-005, ITA-17-006, ITA-17-007, ITA-17-008, ITA-17-009, ITA-17-010, ITA-17-011, ITA-17-015",
+ITA,ITA-17,Analitički plan,1,ITA-17-012,"ITA-17-013, ITA-17-014"
+ITA,ITA-18,Argument i citat,1,ITA-17-014,
+ITA,ITA-19,Jezična dorada,1,ITA-17-013,ITA-17-012
+ITA,ITA-20,Probni ispit,0,,

@@ -1,6 +1,6 @@
 # Engleski jezik · B
 
-[Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Provjera ishoda i skripti](../provjera/ENG-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 16 · Prvi rok 18. 6. · Drugi rok 27. 8.
 

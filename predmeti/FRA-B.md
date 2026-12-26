@@ -1,6 +1,6 @@
 # Francuski jezik · B
 
-[Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Provjera ishoda i skripti](../provjera/FRA-B.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 17 · Prvi rok 3. 6. · Drugi rok 19. 8.
 

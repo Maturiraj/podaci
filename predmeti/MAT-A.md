@@ -1,12 +1,12 @@
 # Matematika · A
 
-[Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Provjera ishoda i skripti](../provjera/MAT-A.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 26 · Prvi rok 24. 6. · Drugi rok 30. 8.
 
 ## Službeni okvir
 
-[Katalog NCVVO-a](https://www.ncvvo.hr/wp-content/uploads/2026/09/MAT-2027.pdf) · [Ishodi, PDF str. 9](https://www.ncvvo.hr/wp-content/uploads/2026/09/MAT-2027.pdf#page=9) · [Struktura, PDF str. 14](https://www.ncvvo.hr/wp-content/uploads/2026/09/MAT-2027.pdf#page=14)
+[Katalog NCVVO-a](https://www.ncvvo.hr/wp-content/uploads/2026/09/MAT-2027.pdf) · [Ishodi, PDF str. 11](https://www.ncvvo.hr/wp-content/uploads/2026/09/MAT-2027.pdf#page=11) · [Struktura, PDF str. 14](https://www.ncvvo.hr/wp-content/uploads/2026/09/MAT-2027.pdf#page=14)
 
 [2026. – 1. rok](https://www.ncvvo.hr/wp-content/uploads/2026/07/MAT_A_1_rok_2025_2026.zip) · [2026. – 2. rok](https://www.ncvvo.hr/wp-content/uploads/2026/09/MAT_A_2_rok_2025_2026_Rev1.zip)
 

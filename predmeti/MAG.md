@@ -1,6 +1,6 @@
 # Mađarski jezik i književnost
 
-[Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Provjera ishoda i skripti](../provjera/MAG.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 19 · Prvi rok 1. 6., 2. 6. · Drugi rok 18. 8., 19. 8.
 

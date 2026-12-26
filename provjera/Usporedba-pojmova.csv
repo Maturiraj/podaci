@@ -1,0 +1,2091 @@
+﻿ID,Plan,Predložena oznaka,Zajednički počeci riječi,Druge oznake sa zajedničkim početkom,Usporedba s vanjskim tekstom (broj izvora i podudaranja)
+SOC-09-001,SOC,S01,sociol,"S05, S06, S11, S14, S15, S16, S20, S22, S24",
+SOC-09-002,SOC,S01,"imagin, sociol",,
+SOC-09-003,SOC,S03,"istraž, metode","S01, S04",
+SOC-09-004,SOC,S02,znanst,,
+SOC-09-005,SOC,S04,istraž,"S01, S03",
+SOC-09-006,SOC,S05,"modern, tradic",,
+SOC-09-007,SOC,S06,"društv, makror, mikror","S05, S11, S14, S15, S16, S20, S22, S24",
+SOC-09-008,SOC,S05,,S13,
+SOC-09-009,SOC,S05,društv,"S06, S11, S14, S15, S16, S19, S20, S22, S24, S26",
+SOC-09-010,SOC,S09,vrijed,,
+SOC-09-011,SOC,S08,perspe,"S01, S12, S14",
+SOC-09-012,SOC,S08,perspe,,
+SOC-09-013,SOC,S07,,S01,
+SOC-10-001,SOC,S09,kultur,S26,
+SOC-10-002,SOC,S10,"ritual, simbol",,
+SOC-10-003,SOC,S09,,S10,
+SOC-10-004,SOC,S11,devija,S12,
+SOC-10-005,SOC,S12,devija,S11,
+SOC-10-006,SOC,S11,"devija, društv","S05, S06, S12, S14, S15, S16, S20, S22, S24, S25",
+SOC-10-007,SOC,S13,"nejedn, strati","S05, S06, S11, S14, S15, S16, S18, S20, S22, S24",
+SOC-10-008,SOC,S14,"društv, teorij","S05, S06, S08, S11, S12, S13, S15, S16, S18, S20, S22, S24, S28",
+SOC-10-009,SOC,S13,"povije, strati",S18,
+SOC-10-010,SOC,S15,"društv, pokret","S05, S06, S11, S14, S16, S20, S22, S24",
+SOC-10-011,SOC,S16,identi,,
+SOC-10-012,SOC,S16,"društv, identi","S05, S06, S11, S14, S15, S19, S20, S22, S24, S26",
+SOC-10-013,SOC,S16,"društv, identi","S05, S06, S11, S14, S15, S20, S22, S24",
+SOC-10-014,SOC,S16,"društv, identi","S05, S06, S11, S13, S14, S15, S18, S20, S22, S24",
+SOC-10-015,SOC,S17,obitel,"S05, S06, S11, S12, S14, S15, S16, S19, S20, S22, S24, S25",
+SOC-10-016,SOC,S17,obitel,S19,
+SOC-10-017,SOC,S17,"funkci, obitel","S08, S19",
+SOC-10-018,SOC,S19,"obitel, promje","S06, S17, S26",
+SOC-10-019,SOC,S19,obitel,"S05, S06, S11, S14, S15, S16, S17, S20, S22, S24",
+SOC-10-020,SOC,S19,"obitel, promje","S05, S06, S11, S12, S14, S15, S16, S17, S20, S22, S24, S25, S26",
+SOC-10-021,SOC,S18,,,
+SOC-10-022,SOC,S18,,"S05, S06, S11, S14, S15, S16, S17, S19, S20, S22, S24",
+SOC-10-023,SOC,S18,"obrazo, strati","S05, S06, S11, S12, S13, S14, S15, S16, S20, S22, S24, S25",
+SOC-11-001,SOC,S20,društv,"S05, S06, S11, S14, S15, S16, S22, S24",
+SOC-11-002,SOC,S09,vrijed,,
+SOC-11-003,SOC,S20,"društv, intera, odnosa","S05, S06, S08, S11, S14, S15, S16, S22, S24",
+SOC-11-004,SOC,S21,"primar, sekund","S05, S06, S11, S14, S15, S16, S20, S22, S24",
+SOC-11-005,SOC,S22,"društv, kolekt, ponaša","S05, S06, S11, S14, S15, S16, S20, S24",
+SOC-11-006,SOC,S22,"kolekt, ponaša",,
+SOC-11-007,SOC,S22,"društv, pokret","S05, S06, S11, S14, S15, S16, S20, S24",
+SOC-11-008,SOC,S23,socija,,
+SOC-11-009,SOC,S23,socija,,
+SOC-11-010,SOC,S23,"socija, čimben",,
+SOC-11-011,SOC,S23,"socija, čimben",,
+SOC-11-012,SOC,S24,"društv, strukt","S05, S06, S11, S14, S15, S16, S20, S22",
+SOC-11-013,SOC,S24,društv,"S05, S06, S11, S14, S15, S16, S20, S22",
+SOC-11-014,SOC,S06,"društv, makror, mikror","S05, S11, S14, S15, S16, S20, S22, S24",
+SOC-11-015,SOC,S25,instit,"S05, S06, S11, S12, S14, S15, S16, S20, S22, S24",
+SOC-11-016,SOC,S24,"društv, strukt","S05, S06, S11, S14, S15, S16, S20, S22",
+SOC-11-017,SOC,S24,"društv, položa","S05, S06, S11, S14, S15, S16, S20, S22",
+SOC-11-018,SOC,S06,"društv, makror, mikror","S05, S11, S14, S15, S16, S20, S22, S24",
+SOC-11-019,SOC,S25,instit,"S05, S06, S11, S12, S14, S15, S16, S20, S22, S24",
+SOC-11-020,SOC,S25,instit,"S05, S06, S11, S12, S14, S15, S16, S19, S20, S22, S24, S26",
+SOC-11-021,SOC,S26,promje,"S05, S06, S11, S14, S15, S16, S19, S20, S22, S24",
+SOC-11-022,SOC,S26,"global, promje","S05, S06, S11, S12, S14, S15, S16, S19, S20, S22, S24, S25",
+SOC-11-023,SOC,S26,"kultur, promje","S05, S06, S09, S11, S14, S15, S16, S19, S20, S22, S24",
+SOC-11-024,SOC,S27,"komuni, tehnol, zdravl",S19,
+HRV-15-001,HRV,H32,,,103 · bez podudaranja
+HRV-15-002,HRV,H32,,,103 · bez podudaranja
+HRV-15-003,HRV,H32,,,103 · bez podudaranja
+HRV-15-004,HRV,H32,,,103 · bez podudaranja
+HRV-15-005,HRV,H32,,,103 · bez podudaranja
+HRV-15-006,HRV,H32,,,103 · bez podudaranja
+HRV-15-007,HRV,H32,knjiže,"H13, H27, H28","103 · knjiže, riječi"
+HRV-15-008,HRV,H32,knjiže,"H13, H27, H28","103 · knjiže, riječi"
+HRV-15-009,HRV,H32,,,103 · rečeni
+HRV-15-010,HRV,H32,,,103 · gramat
+HRV-15-011,HRV,H32,,,103 · strukt
+HRV-16-001,HRV,H32,knjiže,"H13, H27","103 · knjiže, sastav"
+HRV-16-002,HRV,H32,knjiže,H13,"103 · knjiže, razdob"
+HRV-16-003,HRV,H32,,,103 · strukt
+HRV-17-001,HRV,H31,,"H27, H28","103 · rečeni, riječi"
+HRV-17-002,HRV,H31,,,103 · postup
+HRV-17-003,HRV,H31,,,103 · bez podudaranja
+HRV-17-004,HRV,H31,,,103 · bez podudaranja
+HRV-17-005,HRV,H31,,,103 · bez podudaranja
+HRV-17-006,HRV,H31,,,103 · bez podudaranja
+HRV-17-007,HRV,H31,,,103 · bez podudaranja
+HRV-17-008,HRV,H31,,,103 · bez podudaranja
+HRV-17-009,HRV,H31,,,103 · bez podudaranja
+HRV-17-010,HRV,H31,,"H27, H28",103 · riječi
+HRV-17-011,HRV,H31,,,103 · gramat
+HRV-17-012,HRV,H31,grafič,,103 · bez podudaranja
+HRV-17-013,HRV,H31,,,103 · bez podudaranja
+HRV-17-014,HRV,H31,,,103 · bez podudaranja
+HRV-17-015,HRV,H31,,,103 · bez podudaranja
+HRV-17-016,HRV,H31,,H17,"103 · postup, stilsk"
+HRV-17-017,HRV,H31,,,103 · strukt
+HRV-17-018,HRV,H31,,H17,"103 · postup, stilsk"
+HRV-17-019,HRV,H31,,,103 · strukt
+HRV-17-020,HRV,H31,grafič,H23,"103 · jezika, strukt"
+HRV-18-001,HRV,H01,,"H13, H32","103 · knjiže, razdob"
+HRV-18-002,HRV,H09,,"H13, H32",103 · knjiže
+HRV-18-003,HRV,H04,,"H13, H32","103 · knjiže, razdob"
+HRV-18-004,HRV,H04,,"H13, H27, H32","103 · knjiže, razdob, sastav"
+HRV-18-005,HRV,H04,,"H02, H12, H13, H31, H32","103 · knjiže, predme, razdob, srednj"
+HRV-19-001,HRV,H21,,,103 · pravil
+HRV-19-002,HRV,H23,,,103 · katego
+HRV-19-003,HRV,H21,,,103 · pravil
+HRV-19-004,HRV,H21,,,103 · pravil
+HRV-19-005,HRV,H22,,,103 · pravil
+HRV-19-006,HRV,H22,,,103 · bez podudaranja
+HRV-19-007,HRV,H21,,"H27, H28",103 · riječi
+HRV-19-008,HRV,H24,hrvats,H23,"103 · hrvats, jezika, povije, razvoj"
+HRV-20-001,HRV,H28,,,103 · bez podudaranja
+HRV-20-002,HRV,H28,,,103 · bez podudaranja
+HRV-20-003,HRV,H28,,,103 · bez podudaranja
+HRV-20-004,HRV,H28,,,103 · bez podudaranja
+HRV-20-005,HRV,H28,,,103 · bez podudaranja
+HRV-20-006,HRV,H28,,,103 · bez podudaranja
+HRV-20-007,HRV,H28,riječi,H27,103 · riječi
+HRV-20-008,HRV,H28,,"H23, H24","103 · hrvats, jezika, standa"
+HRV-20-009,HRV,H28,,,103 · bez podudaranja
+HRV-21-001,HRV,H27,,,103 · bez podudaranja
+HRV-21-002,HRV,H27,,,103 · bez podudaranja
+HRV-21-003,HRV,H27,,"H17, H32","103 · stilsk, strukt"
+HRV-21-004,HRV,H27,,"H13, H17, H32","103 · knjiže, razdob, stilsk, strukt"
+HRV-21-005,HRV,H27,,,103 · bez podudaranja
+HRV-21-006,HRV,H27,,,103 · bez podudaranja
+HRV-21-007,HRV,H27,školsk,,103 · bez podudaranja
+HRV-21-008,HRV,H27,,"H13, H32",103 · knjiže
+HRV-21-009,HRV,H27,,"H23, H24","103 · hrvats, jezika, standa"
+MAT-A-11-001,MAT-A,MAT-A P01,brojev,MAT-A P05,104 · brojev
+MAT-A-11-002,MAT-A,MAT-A P05,"brojev, komple",MAT-A P01,"104 · brojev, komple, računa"
+MAT-A-11-003,MAT-A,MAT-A P01,brojev,"MAT-A P05, MAT-A N2","104 · brojev, gausso, komple, ravnin"
+MAT-A-11-004,MAT-A,MAT-A P02,potenc,MAT-A P08,"104 · ekspon, potenc, primje"
+MAT-A-11-005,MAT-A,MAT-A P02,korije,,"104 · korije, računa"
+MAT-A-11-006,MAT-A,MAT-A P02,potenc,MAT-A P08,"104 · ekspon, potenc, primje, računa"
+MAT-A-11-007,MAT-A,MAT-A P03,"algeba, izrazi",,"104 · algeba, izrazi, razlom, računa"
+MAT-A-11-008,MAT-A,MAT-A P01,skupov,MAT-A P04,"104 · interv, nejedn, rješen, skupov"
+MAT-A-11-009,MAT-A,MAT-A P04,jednad,,"104 · jednad, linear, primje, sustav"
+MAT-A-11-010,MAT-A,MAT-A P04,nejedn,,"104 · linear, nejedn, primje"
+MAT-A-11-011,MAT-A,MAT-A P04,jednad,MAT-A P07,"104 · jednad, kvadra, primje"
+MAT-A-11-012,MAT-A,MAT-A P04,jednad,MAT-A P07,"104 · formul, jednad, kvadra, primje"
+MAT-A-11-013,MAT-A,MAT-A P08,"ekspon, logari",MAT-A P04,"104 · ekspon, jednad, logari"
+MAT-A-11-014,MAT-A,MAT-A P09,trigon,MAT-A P04,"104 · jednad, primje, trigon"
+MAT-A-12-001,MAT-A,MAT-A P06,funkci,"MAT-A P07, MAT-A P08, MAT-A P16","104 · funkci, linear"
+MAT-A-12-002,MAT-A,MAT-A P06,funkci,"MAT-A P07, MAT-A P08, MAT-A P16","104 · funkci, linear, primje, proble"
+MAT-A-12-003,MAT-A,MAT-A P07,"funkci, kvadra","MAT-A P06, MAT-A P08, MAT-A P16","104 · funkci, kvadra, primje"
+MAT-A-12-004,MAT-A,MAT-A P06,funkci,"MAT-A P07, MAT-A P08, MAT-A P16",104 · funkci
+MAT-A-12-005,MAT-A,MAT-A P06,funkci,"MAT-A P07, MAT-A P08, MAT-A P16",104 · funkci
+MAT-A-12-006,MAT-A,MAT-A P08,"ekspon, funkci, logari","MAT-A P06, MAT-A P07, MAT-A P16","104 · ekspon, funkci, logari"
+MAT-A-12-007,MAT-A,MAT-A P08,"ekspon, funkci, logari","MAT-A P06, MAT-A P07, MAT-A P16","104 · ekspon, funkci, logari, primje"
+MAT-A-12-008,MAT-A,MAT-A P09,trigon,"MAT-A P06, MAT-A P07, MAT-A P08, MAT-A P16","104 · funkci, primje, svojst, trigon"
+MAT-A-12-009,MAT-A,MAT-A P09,trigon,"MAT-A P06, MAT-A P07, MAT-A P08, MAT-A P16","104 · funkci, trigon"
+MAT-A-12-010,MAT-A,MAT-A P09,trigon,"MAT-A P06, MAT-A P07, MAT-A P08, MAT-A P16","104 · funkci, primje, trigon"
+MAT-A-12-011,MAT-A,MAT-A P06,funkci,"MAT-A P07, MAT-A P08, MAT-A P16","104 · funkci, svojst"
+MAT-A-12-012,MAT-A,MAT-A P14,,"MAT-A P10, MAT-A P11","104 · aritme, geomet, primje"
+MAT-A-12-013,MAT-A,MAT-A P14,,,104 · računa
+MAT-A-12-014,MAT-A,MAT-A P16,funkci,"MAT-A P06, MAT-A P07, MAT-A P08",104 · funkci
+MAT-A-12-015,MAT-A,MAT-A P17,deriva,"MAT-A P06, MAT-A P07, MAT-A P08, MAT-A P16","104 · deriva, funkci, proble, tangen"
+MAT-A-12-016,MAT-A,MAT-A P17,deriva,"MAT-A P06, MAT-A P07, MAT-A P08, MAT-A P16","104 · deriva, funkci, primje, proble"
+MAT-A-12-017,MAT-A,MAT-A P17,deriva,"MAT-A P06, MAT-A P07, MAT-A P08, MAT-A P16","104 · crtanj, deriva, funkci"
+MAT-A-13-001,MAT-A,MAT-A N1,"karakt, trokut",,104 · trokut
+MAT-A-13-002,MAT-A,MAT-A N1,trokut,,"104 · primje, trokut"
+MAT-A-13-003,MAT-A,MAT-A P13,,,"104 · kružni, primje"
+MAT-A-13-004,MAT-A,MAT-A N2,"prosto, ravnin",MAT-A P11,"104 · pravac, prosto, ravnin, računa"
+MAT-A-13-005,MAT-A,MAT-A P12,vektor,,"104 · računa, vektor"
+MAT-A-13-006,MAT-A,MAT-A P10,,MAT-A P04,"104 · jednad, pravca, primje"
+MAT-A-13-007,MAT-A,MAT-A P10,,MAT-A P04,"104 · jednad, kružni, primje"
+MAT-A-13-008,MAT-A,MAT-A P09,trigon,,"104 · primje, trigon"
+MAT-A-13-009,MAT-A,MAT-A P09,,,"104 · kosinu, primje"
+MAT-A-13-010,MAT-A,MAT-A P11,"geomet, oplošj",MAT-A P10,"104 · geomet, računa"
+MAT-A-13-011,MAT-A,MAT-A N3,,,104 · podatc
+MAT-A-13-012,MAT-A,MAT-A P21,vjeroj,,"104 · primje, vjeroj"
+MAT-A-13-013,MAT-A,MAT-A P15,kombin,,"104 · kombin, proble"
+MAT-A-13-014,MAT-A,MAT-A P21,vjeroj,,"104 · računa, vjeroj"
+MAT-B-09-001,MAT-B,MAT-B P01,brojev,,105 · brojev
+MAT-B-09-002,MAT-B,MAT-B P03,potenc,MAT-B P10,"105 · ekspon, potenc"
+MAT-B-09-003,MAT-B,MAT-B P03,korije,,"105 · korije, računa"
+MAT-B-09-004,MAT-B,MAT-B P03,potenc,MAT-B P10,"105 · ekspon, potenc, računa"
+MAT-B-09-005,MAT-B,MAT-B P04,"algeba, izrazi",MAT-B P02,"105 · algeba, izrazi, razlom, računa"
+MAT-B-09-006,MAT-B,MAT-B P01,skupov,,"105 · interv, nejedn, rješen, skupov"
+MAT-B-09-007,MAT-B,MAT-B P02,,"MAT-B P05, MAT-B P06, MAT-B P07, MAT-B P08","105 · jednad, linear, sustav"
+MAT-B-09-008,MAT-B,MAT-B P05,linear,MAT-B P08,"105 · linear, nejedn"
+MAT-B-09-009,MAT-B,MAT-B P06,"jednad, kvadra","MAT-B P05, MAT-B P07, MAT-B P09","105 · jednad, kvadra"
+MAT-B-09-010,MAT-B,MAT-B P06,"jednad, kvadra","MAT-B P05, MAT-B P07, MAT-B P09","105 · formul, jednad, kvadra"
+MAT-B-09-011,MAT-B,MAT-B P10,"ekspon, logari","MAT-B P05, MAT-B P06, MAT-B P07","105 · ekspon, jednad, logari"
+MAT-B-10-001,MAT-B,MAT-B P08,"funkci, linear","MAT-B P05, MAT-B P09, MAT-B P10","105 · funkci, linear"
+MAT-B-10-002,MAT-B,MAT-B P08,"funkci, linear","MAT-B P05, MAT-B P09, MAT-B P10","105 · funkci, linear, proble"
+MAT-B-10-003,MAT-B,MAT-B P09,"funkci, kvadra","MAT-B P06, MAT-B P08, MAT-B P10","105 · funkci, kvadra"
+MAT-B-10-004,MAT-B,MAT-B P09,funkci,"MAT-B P08, MAT-B P10","105 · funkci, svojst"
+MAT-B-10-005,MAT-B,MAT-B P17,,"MAT-B P13, MAT-B P14","105 · aritme, geomet"
+MAT-B-10-006,MAT-B,MAT-B N1,"karakt, trokut",MAT-B N2,105 · trokut
+MAT-B-10-007,MAT-B,MAT-B N1,trokut,,105 · trokut
+MAT-B-10-008,MAT-B,MAT-B P13,,,105 · kružni
+MAT-B-10-009,MAT-B,MAT-B N2,"položa, prosto","MAT-B P13, MAT-B P14","105 · pravac, prosto, ravnin, računa"
+MAT-B-10-010,MAT-B,MAT-B P11,vektor,,"105 · računa, vektor"
+MAT-B-10-011,MAT-B,MAT-B P08,,"MAT-B P05, MAT-B P06, MAT-B P07","105 · jednad, pravca"
+MAT-B-10-012,MAT-B,MAT-B P12,trigon,,105 · trigon
+MAT-B-10-013,MAT-B,MAT-B P12,,,105 · bez podudaranja
+MAT-B-10-014,MAT-B,MAT-B P14,geomet,MAT-B P13,"105 · geomet, računa"
+MAT-B-10-015,MAT-B,MAT-B P16,,,105 · podatc
+MAT-B-10-016,MAT-B,MAT-B N3,vjeroj,,105 · vjeroj
+ENG-A-09-001,ENG-A,ENG-A 17,slušan,ENG-A N1,106 · bez podudaranja
+ENG-A-09-002,ENG-A,ENG-A 18,,,106 · bez podudaranja
+ENG-A-09-003,ENG-A,ENG-A 18,,,106 · bez podudaranja
+ENG-A-09-004,ENG-A,ENG-A 18,,,106 · bez podudaranja
+ENG-A-09-005,ENG-A,ENG-A 18,,,106 · bez podudaranja
+ENG-A-09-006,ENG-A,ENG-A 18,,,106 · bez podudaranja
+ENG-A-10-001,ENG-A,ENG-A 18,,,106 · bez podudaranja
+ENG-A-10-002,ENG-A,ENG-A 17,,,106 · bez podudaranja
+ENG-A-10-003,ENG-A,ENG-A 18,,,106 · bez podudaranja
+ENG-A-10-004,ENG-A,ENG-A 17,,,106 · bez podudaranja
+ENG-A-10-005,ENG-A,ENG-A 18,,,106 · bez podudaranja
+ENG-A-10-006,ENG-A,ENG-A 17,,,106 · bez podudaranja
+ENG-A-10-007,ENG-A,ENG-A N1,slušan,ENG-A 17,106 · bez podudaranja
+ENG-A-10-008,ENG-A,ENG-A N1,,,106 · bez podudaranja
+ENG-A-10-009,ENG-A,ENG-A N1,,,106 · bez podudaranja
+ENG-A-10-010,ENG-A,ENG-A N1,,,106 · bez podudaranja
+ENG-A-10-011,ENG-A,ENG-A N1,,,106 · bez podudaranja
+ENG-A-10-012,ENG-A,ENG-A N1,,,106 · bez podudaranja
+ENG-A-10-013,ENG-A,ENG-A N1,,,106 · bez podudaranja
+ENG-A-10-014,ENG-A,ENG-A N1,,,106 · bez podudaranja
+ENG-A-11-001,ENG-A,ENG-A 13,,,106 · bez podudaranja
+ENG-A-11-002,ENG-A,ENG-A 13,,,106 · bez podudaranja
+ENG-A-11-003,ENG-A,ENG-A 13,,,106 · bez podudaranja
+ENG-A-11-004,ENG-A,ENG-A 13,,,106 · bez podudaranja
+ENG-A-11-005,ENG-A,ENG-A 13,,,106 · bez podudaranja
+ENG-A-11-006,ENG-A,ENG-A 14,,,106 · bez podudaranja
+ENG-A-11-007,ENG-A,ENG-A 13,argume,,106 · bez podudaranja
+ENG-A-11-008,ENG-A,ENG-A 13,,,106 · rečeni
+ENG-A-11-009,ENG-A,ENG-A 13,,,106 · bez podudaranja
+ENG-A-11-010,ENG-A,ENG-A 13,,,106 · bez podudaranja
+ENG-B-44-001,ENG-B,ENG-B 09,"razumi, čitanj",ENG-B N1,107 · srednj
+ENG-B-44-002,ENG-B,ENG-B 09,razumi,,107 · bez podudaranja
+ENG-B-44-003,ENG-B,ENG-B 09,,,107 · bez podudaranja
+ENG-B-44-004,ENG-B,ENG-B 09,"razumi, čitanj","ENG-B 11, ENG-B N1",107 · bez podudaranja
+ENG-B-45-001,ENG-B,ENG-B 09,,,107 · bez podudaranja
+ENG-B-45-002,ENG-B,ENG-B 09,,,107 · bez podudaranja
+ENG-B-45-003,ENG-B,ENG-B 09,,,107 · bez podudaranja
+ENG-B-45-004,ENG-B,ENG-B 09,,ENG-B 10,107 · bez podudaranja
+ENG-B-45-005,ENG-B,ENG-B 09,,,107 · bez podudaranja
+ENG-B-45-006,ENG-B,ENG-B 09,,,107 · bez podudaranja
+ENG-B-45-007,ENG-B,ENG-B 10,,,107 · srednj
+ENG-B-45-008,ENG-B,ENG-B 10,,,107 · bez podudaranja
+ENG-B-45-009,ENG-B,ENG-B 10,,,107 · bez podudaranja
+ENG-B-45-010,ENG-B,ENG-B 10,,,107 · srednj
+ENG-B-45-011,ENG-B,ENG-B 10,,,107 · bez podudaranja
+ENG-B-45-012,ENG-B,ENG-B 10,,,107 · bez podudaranja
+ENG-B-45-013,ENG-B,ENG-B 10,odredn,,107 · bez podudaranja
+ENG-B-45-014,ENG-B,ENG-B 10,,,107 · srednj
+ENG-B-46-001,ENG-B,ENG-B 11,,"ENG-B 09, ENG-B N1",107 · srednj
+ENG-B-46-002,ENG-B,ENG-B 11,,ENG-B 09,107 · bez podudaranja
+ENG-B-46-003,ENG-B,ENG-B N1,,,107 · bez podudaranja
+ENG-B-46-004,ENG-B,ENG-B 11,strate,"ENG-B 09, ENG-B N1",107 · bez podudaranja
+ENG-B-46-005,ENG-B,ENG-B N1,,,107 · bez podudaranja
+ENG-B-46-006,ENG-B,ENG-B 11,,,107 · bez podudaranja
+ENG-B-46-007,ENG-B,ENG-B N1,,,107 · bez podudaranja
+ENG-B-46-008,ENG-B,ENG-B N1,,ENG-B 10,107 · bez podudaranja
+KEM-10-001,KEM,KEM-41,svojst,,108 · svojst
+KEM-10-002,KEM,KEM-04,sustav,KEM-41,"108 · koloid, sustav, svojst"
+KEM-10-003,KEM,KEM-09,,"KEM-05, KEM-17, KEM-39, KEM-41","108 · kemijs, postup, svojst"
+KEM-10-004,KEM,KEM-09,,"KEM-04, KEM-05, KEM-17, KEM-41","108 · kemijs, period, svojst"
+KEM-10-005,KEM,KEM-01,,"KEM-02, KEM-03, KEM-04, KEM-24, KEM-26, KEM-44","108 · elektr, elemen, energi, period, sustav"
+KEM-11-001,KEM,KEM-01,,"KEM-03, KEM-05, KEM-17, KEM-24, KEM-26","108 · elektr, kemijs"
+KEM-11-002,KEM,KEM-41,svojst,,108 · svojst
+KEM-11-003,KEM,KEM-01,,KEM-02,"108 · formul, moleku"
+KEM-11-004,KEM,KEM-09,,"KEM-05, KEM-17","108 · empiri, formul, kemijs, moleku"
+KEM-11-005,KEM,KEM-06,molarn,,"108 · množin, molarn"
+KEM-11-006,KEM,KEM-08,idealn,,108 · stanja
+KEM-11-007,KEM,KEM-06,,"KEM-02, KEM-09","108 · množin, otopin"
+KEM-11-008,KEM,KEM-11,,"KEM-05, KEM-09, KEM-17","108 · kemijs, otopin"
+KEM-11-009,KEM,KEM-06,,KEM-09,"108 · otopin, zasiće"
+KEM-11-010,KEM,KEM-06,,"KEM-02, KEM-09","108 · množin, otopin, toplji, zasiće"
+KEM-11-011,KEM,KEM-09,otopin,,"108 · nezasi, otopin, toplji, zasiće"
+KEM-11-012,KEM,KEM-06,,KEM-44,"108 · agrega, promje, uvjeti"
+KEM-12-001,KEM,KEM-09,,"KEM-05, KEM-17, KEM-41","108 · fizika, kemijs, svojst"
+KEM-12-002,KEM,KEM-09,,"KEM-05, KEM-17, KEM-41","108 · fizika, kemijs, svojst"
+KEM-12-003,KEM,KEM-09,,"KEM-05, KEM-17, KEM-41","108 · fizika, kemijs, svojst"
+KEM-12-004,KEM,KEM-10,,KEM-04,"108 · koloid, sustav, čimben"
+KEM-12-005,KEM,KEM-06,,,108 · bez podudaranja
+KEM-12-006,KEM,KEM-09,otopin,KEM-41,"108 · koliga, otopin, svojst"
+KEM-12-007,KEM,KEM-21,,"KEM-09, KEM-41","108 · koliga, otopin, promje, svojst"
+KEM-12-008,KEM,KEM-13,kiseli,KEM-31,"108 · kiseli, teorij"
+KEM-12-009,KEM,KEM-14,amfote,"KEM-13, KEM-31",108 · kiseli
+KEM-12-010,KEM,KEM-19,vodeni,KEM-09,108 · otopin
+KEM-12-011,KEM,KEM-19,vodeni,KEM-09,108 · otopin
+KEM-12-012,KEM,KEM-19,vodeni,"KEM-05, KEM-09, KEM-13, KEM-17, KEM-23, KEM-31, KEM-42","108 · kemijs, kiseli, otopin, reakci, teorij"
+KEM-13-001,KEM,KEM-19,,KEM-09,"108 · otopin, promje"
+KEM-13-002,KEM,KEM-13,kiseli,"KEM-31, KEM-41","108 · kiseli, svojst"
+KEM-13-003,KEM,KEM-21,,"KEM-09, KEM-17, KEM-20, KEM-23, KEM-42","108 · otopin, ravnot, reakci"
+KEM-13-004,KEM,KEM-29,,KEM-41,"108 · organs, svojst"
+KEM-13-005,KEM,KEM-21,,"KEM-05, KEM-17",108 · kemijs
+KEM-13-006,KEM,KEM-21,,,"108 · korozi, opasno, tijeko"
+KEM-13-007,KEM,KEM-21,,,108 · bez podudaranja
+KEM-13-008,KEM,KEM-21,,"KEM-04, KEM-41","108 · koloid, njihov, sustav, svojst"
+KEM-13-009,KEM,KEM-21,,,108 · opasno
+KEM-13-010,KEM,KEM-13,,"KEM-05, KEM-17, KEM-39","108 · izvođe, kemijs, labora, pokusa, postup, pribor"
+KEM-13-011,KEM,KEM-21,,,108 · bez podudaranja
+KEM-13-012,KEM,KEM-16,,"KEM-05, KEM-17","108 · formul, kemijs"
+KEM-13-013,KEM,KEM-16,,"KEM-05, KEM-17","108 · formul, kemijs"
+KEM-13-014,KEM,KEM-16,spojev,,"108 · formul, moleku, organs, spojev"
+KEM-13-015,KEM,KEM-32,,KEM-16,"108 · imenov, nomenk, organs, spojev"
+KEM-14-001,KEM,KEM-16,spojev,,"108 · moleku, organs, spojev"
+KEM-14-002,KEM,KEM-16,,"KEM-27, KEM-28, KEM-33",108 · ugljik
+KEM-14-003,KEM,KEM-16,anorga,KEM-02,"108 · anorga, formul, moleku, organs"
+KEM-14-004,KEM,KEM-02,"atomsk, maseni",,108 · bez podudaranja
+KEM-14-005,KEM,KEM-02,izotop,,108 · izotop
+KEM-14-006,KEM,KEM-02,atomsk,,108 · moleku
+KEM-14-007,KEM,KEM-03,elektr,"KEM-02, KEM-04, KEM-24, KEM-26","108 · elektr, elemen, period, sustav"
+KEM-14-008,KEM,KEM-01,,,108 · stanja
+KEM-14-009,KEM,KEM-01,,KEM-44,"108 · energi, moleku, promje, stanja"
+KEM-14-010,KEM,KEM-02,,,"108 · radioa, raspad, tijeko, čestic"
+KEM-14-011,KEM,KEM-40,,"KEM-23, KEM-42","108 · radioa, raspad, reakci"
+KEM-14-012,KEM,KEM-02,,"KEM-03, KEM-24, KEM-26, KEM-44","108 · elektr, energi, zračen"
+KEM-14-013,KEM,KEM-05,,,108 · moleku
+KEM-14-014,KEM,KEM-05,,,"108 · moleku, prosto"
+KEM-15-001,KEM,KEM-05,,"KEM-16, KEM-29","108 · formul, njihov, organs, spojev"
+KEM-15-002,KEM,KEM-05,,KEM-41,"108 · intera, međumo, moleku"
+KEM-15-003,KEM,KEM-03,"elektr, konfig","KEM-24, KEM-26","108 · elektr, konfig"
+KEM-15-004,KEM,KEM-04,"elemen, period, sustav","KEM-03, KEM-05, KEM-17, KEM-24, KEM-26","108 · elektr, elemen, kemijs, omotač, period, sustav"
+KEM-15-005,KEM,KEM-05,,,108 · moleku
+KEM-15-006,KEM,KEM-05,,,108 · krista
+KEM-16-001,KEM,KEM-07,,"KEM-05, KEM-09, KEM-17, KEM-23, KEM-42, KEM-44","108 · kemijs, reakci"
+KEM-16-002,KEM,KEM-07,,"KEM-05, KEM-10, KEM-17, KEM-23, KEM-42","108 · kemijs, množin, promje, reakci, reakta"
+KEM-16-003,KEM,KEM-07,,"KEM-04, KEM-10, KEM-23, KEM-42","108 · mjerod, reakci, reakta, sustav"
+KEM-16-004,KEM,KEM-07,,"KEM-05, KEM-17, KEM-23, KEM-42","108 · iskori, kemijs, reakci"
+KEM-16-005,KEM,KEM-07,,"KEM-04, KEM-05, KEM-16, KEM-17","108 · elemen, kemijs, njihov, period, spojev, sustav"
+KEM-16-006,KEM,KEM-28,,"KEM-05, KEM-17, KEM-23, KEM-42","108 · kemijs, promje, reakci"
+KEM-16-007,KEM,KEM-28,,"KEM-05, KEM-10, KEM-16, KEM-17, KEM-23, KEM-42","108 · anorga, kemijs, reakci, reakta, spojev"
+KEM-16-008,KEM,KEM-16,"anorga, spojev","KEM-05, KEM-17, KEM-23, KEM-42","108 · agrega, anorga, kemijs, reakci, spojev, stanja"
+KEM-16-009,KEM,KEM-22,oksida,"KEM-05, KEM-17, KEM-23, KEM-42","108 · kemijs, reakci"
+KEM-17-001,KEM,KEM-23,"reakci, redoks","KEM-22, KEM-42","108 · agrega, proces, reakci, redoks, stanja"
+KEM-17-002,KEM,KEM-28,,"KEM-05, KEM-10, KEM-16, KEM-17, KEM-23, KEM-42","108 · kemijs, organs, reakci, reakta, spojev"
+KEM-17-003,KEM,KEM-16,spojev,"KEM-05, KEM-17, KEM-23, KEM-42","108 · agrega, kemijs, organs, reakci, spojev, stanja"
+KEM-17-004,KEM,KEM-16,,"KEM-05, KEM-17, KEM-23, KEM-42","108 · agrega, kemijs, reakci, stanja"
+KEM-17-005,KEM,KEM-28,,"KEM-16, KEM-23, KEM-42","108 · organs, reakci, spojev"
+KEM-17-006,KEM,KEM-28,,"KEM-16, KEM-23, KEM-42","108 · karakt, organs, reakci, spojev"
+KEM-17-007,KEM,KEM-16,,"KEM-23, KEM-42","108 · karakt, reakci"
+KEM-17-008,KEM,KEM-42,reakci,"KEM-05, KEM-17, KEM-23","108 · brzinu, kemijs, reakci"
+KEM-17-009,KEM,KEM-42,reakci,"KEM-05, KEM-10, KEM-17, KEM-23","108 · brzinu, kemijs, reakci, reakta"
+KEM-17-010,KEM,KEM-42,reakci,"KEM-05, KEM-17, KEM-23","108 · brzinu, kemijs, reakci, čimben"
+KEM-17-011,KEM,KEM-42,"katali, reakci","KEM-05, KEM-17, KEM-23, KEM-44","108 · brzinu, energi, kemijs, reakci"
+KEM-18-001,KEM,KEM-17,"kemijs, ravnot","KEM-05, KEM-20, KEM-23, KEM-42","108 · empiri, kemijs, konsta, ravnot, reakci"
+KEM-18-002,KEM,KEM-20,ravnot,"KEM-17, KEM-23, KEM-42","108 · konsta, ravnot, reakci"
+KEM-18-003,KEM,KEM-17,ravnot,"KEM-20, KEM-23, KEM-42","108 · konsta, ravnot, reakci"
+KEM-18-004,KEM,KEM-17,ravnot,"KEM-04, KEM-20, KEM-23, KEM-42","108 · ravnot, reakci, sustav, čimben"
+KEM-18-005,KEM,KEM-19,,"KEM-17, KEM-20","108 · konsta, ravnot"
+KEM-18-006,KEM,KEM-18,,"KEM-09, KEM-13, KEM-31","108 · kiseli, množin"
+KEM-18-007,KEM,KEM-19,,"KEM-13, KEM-17, KEM-20, KEM-31","108 · kiseli, konsta, ravnot"
+KEM-18-008,KEM,KEM-19,,"KEM-13, KEM-17, KEM-20, KEM-31","108 · kiseli, konsta, ravnot"
+KEM-19-001,KEM,KEM-44,energi,"KEM-04, KEM-43","108 · energi, sustav"
+KEM-19-002,KEM,KEM-43,,,108 · promje
+KEM-19-003,KEM,KEM-44,energi,"KEM-05, KEM-17, KEM-23, KEM-42","108 · agrega, energi, kemijs, promje, reakci, stanja, tijeko"
+KEM-19-004,KEM,KEM-44,,"KEM-23, KEM-42, KEM-43","108 · entalp, promje, reakci"
+KEM-19-005,KEM,KEM-44,energi,"KEM-05, KEM-16, KEM-17, KEM-23, KEM-42, KEM-43","108 · energi, entalp, kemijs, promje, reakci, spojev, tijeko"
+KEM-19-006,KEM,KEM-44,dijagr,"KEM-10, KEM-23, KEM-42, KEM-43","108 · entalp, promje, reakci, reakta"
+KEM-19-007,KEM,KEM-43,,KEM-44,"108 · energi, promje, tijeko, toplji"
+KEM-20-001,KEM,KEM-26,elektr,"KEM-03, KEM-24, KEM-25",108 · elektr
+KEM-20-002,KEM,KEM-26,elektr,"KEM-03, KEM-24","108 · elektr, promje"
+KEM-20-003,KEM,KEM-24,elektr,"KEM-03, KEM-26","108 · elektr, potenc"
+KEM-20-004,KEM,KEM-26,elektr,"KEM-03, KEM-23, KEM-24, KEM-42","108 · agrega, elektr, reakci, stanja"
+KEM-20-005,KEM,KEM-26,elektr,"KEM-03, KEM-23, KEM-24, KEM-42","108 · elektr, reakci"
+KEM-20-006,KEM,KEM-26,elektr,"KEM-03, KEM-05, KEM-17, KEM-23, KEM-24, KEM-42","108 · agrega, elektr, kemijs, reakci, stanja"
+KEM-20-007,KEM,KEM-26,elektr,"KEM-03, KEM-24","108 · elektr, promje"
+FIZ-09-001,FIZ,FIZ-04,"gibanj, pravoc","FIZ-07, FIZ-09","109 · gibanj, pravoc"
+FIZ-09-002,FIZ,FIZ-06,newton,,109 · newton
+FIZ-09-003,FIZ,FIZ-06,newton,,109 · newton
+FIZ-09-004,FIZ,FIZ-06,newton,"FIZ-04, FIZ-07, FIZ-09","109 · gibanj, količi, newton"
+FIZ-09-005,FIZ,FIZ-08,energi,FIZ-29,109 · energi
+FIZ-09-006,FIZ,FIZ-09,"gibanj, kružno","FIZ-04, FIZ-07",109 · gibanj
+FIZ-09-007,FIZ,FIZ-10,gravit,"FIZ-04, FIZ-07, FIZ-09","109 · gibanj, gravit, tijela"
+FIZ-09-008,FIZ,FIZ-11,,FIZ-12,109 · fluida
+FIZ-09-009,FIZ,FIZ-12,fluida,,109 · fluida
+FIZ-09-010,FIZ,FIZ-14,,,109 · bez podudaranja
+FIZ-09-011,FIZ,FIZ-14,idealn,,109 · idealn
+FIZ-09-012,FIZ,FIZ-15,termod,,"109 · proces, termod"
+FIZ-09-013,FIZ,FIZ-16,elektr,FIZ-21,109 · elektr
+FIZ-09-014,FIZ,FIZ-16,elektr,FIZ-21,109 · elektr
+FIZ-09-015,FIZ,FIZ-18,strujn,"FIZ-16, FIZ-21","109 · elektr, strujn"
+FIZ-09-016,FIZ,FIZ-20,magnet,"FIZ-16, FIZ-19, FIZ-21","109 · elektr, magnet"
+FIZ-09-017,FIZ,FIZ-20,magnet,,"109 · magnet, međudj"
+FIZ-09-018,FIZ,FIZ-21,"elektr, indukc",FIZ-16,"109 · elektr, indukc"
+FIZ-09-019,FIZ,FIZ-22,"harmon, titran",,"109 · harmon, titran"
+FIZ-09-020,FIZ,FIZ-23,,FIZ-30,109 · bez podudaranja
+FIZ-09-021,FIZ,FIZ-23,,,109 · bez podudaranja
+FIZ-09-022,FIZ,FIZ-25,,,"109 · geomet, optike"
+FIZ-10-001,FIZ,FIZ-24,,,"109 · prirod, svjetl"
+FIZ-10-002,FIZ,FIZ-23,,"FIZ-16, FIZ-21, FIZ-30","109 · elektr, valova"
+FIZ-10-003,FIZ,FIZ-27,,,109 · svjetl
+FIZ-10-004,FIZ,FIZ-28,spektr,"FIZ-08, FIZ-29",109 · energi
+FIZ-10-005,FIZ,FIZ-29,,FIZ-28,"109 · atomsk, jezgre, nuklea, reakci"
+FIZ-10-006,FIZ,FIZ-29,radioa,,"109 · radioa, zračen"
+FIZ-10-007,FIZ,FIZ-26,relati,,109 · relati
+FIZ-10-008,FIZ,FIZ-30,"nastan, strukt, svemir",,109 · bez podudaranja
+BIO-10-001,BIO,BIO-02,stanic,"BIO-07, BIO-18","1 · dijelo, kemijs, morske, postan, povezu, sastav, stanic, stanič, tekući, tjeles, ulogom / 3 · dijelo, kemijs, morske, postan, povezu, sastav, stanic, tjeles"
+BIO-10-002,BIO,BIO-03,,"BIO-07, BIO-18","1 · dijelo, povezu, stanič / 3 · dijelo, povezu"
+BIO-11-001,BIO,BIO-03,,"BIO-07, BIO-18","1 · dijelo, povezu, stanič / 3 · dijelo, povezu"
+BIO-11-002,BIO,BIO-02,biomol,,"1 · biomol, monome, polime, povezu / 3 · monome, polime, povezu"
+BIO-11-003,BIO,BIO-02,stanic,BIO-04,"1 · eukari, prokar, stanic / 3 · eukari, prokar, stanic, ustroj"
+BIO-11-004,BIO,BIO-02,stanic,BIO-18,"1 · ciklus, fazama, kromat, kromos, stanic, stavlj, životn / 3 · ciklus, fazama, kromat, kromos, stanic, stavlj, životn"
+BIO-11-005,BIO,BIO-02,organi,"BIO-05, BIO-14, BIO-19, BIO-23","1 · dijelo, jednos, organi, organs, razvoj, sustav, višest / 3 · dijelo, jednos, organi, organs, razvoj, sustav, višest"
+BIO-11-006,BIO,BIO-04,,,"1 · odnosu, položa, priona, svijet, virusa / 3 · odnosu, položa, raspra, svijet, virusa"
+BIO-12-001,BIO,BIO-02,,,"1 · fenoti, genoti / 3 · fenoti, genoti"
+BIO-12-002,BIO,BIO-02,stanic,BIO-18,"1 · ciklus, fazama, kromos, moleku, objašn, stanic, značen, životn / 3 · ciklus, fazama, kromos, moleku, objašn, stanic, životn"
+BIO-12-003,BIO,BIO-02,,BIO-05,"1 · kiseli, nuklei, objašn, raznol, srodno, svijet, živoga / 3 · kiseli, nuklei, objašn, raznol, srodno, svijet, živoga"
+BIO-12-004,BIO,BIO-01,,"BIO-02, BIO-05, BIO-14, BIO-23","1 · organi, organs, razina, složen, sustav / 3 · organi, organs, razina, složen, sustav"
+BIO-12-005,BIO,BIO-14,,BIO-08,"1 · povezu, prilag, staniš, tijela, uvjeti / 3 · povezu, prilag, staniš, tijela, uvjeti"
+BIO-12-006,BIO,BIO-01,,"BIO-02, BIO-05, BIO-14, BIO-23, BIO-25","1 · drugim, obavlj, organi, sustav, zadaće, čovjek / 3 · drugim, obavlj, organi, sustav"
+BIO-13-001,BIO,BIO-01,svojst,"BIO-02, BIO-05, BIO-23","1 · ekonom, funkci, organi, pojavu, povezu, princi, svojst / 3 · ekonom, funkci, organi, pojavu, povezu, princi, svojst"
+BIO-13-002,BIO,BIO-01,,"BIO-02, BIO-05, BIO-23","1 · funkci, morfol, organi, značaj / 3 · funkci, morfol, organi"
+BIO-13-003,BIO,BIO-15,,,1 · povezu / 3 · povezu
+BIO-13-004,BIO,BIO-01,razine,"BIO-02, BIO-05, BIO-23","1 · biosfe, organi, razine / 3 · biosfe, organi, razine"
+BIO-13-005,BIO,BIO-01,,BIO-05,"1 · kiseli, nuklei, objašn, raznol, srodno, svijet, živoga / 3 · kiseli, nuklei, objašn, raznol, srodno, svijet, živoga"
+BIO-13-006,BIO,BIO-01,razine,"BIO-02, BIO-05, BIO-23","1 · biosfe, organi, razine / 3 · biosfe, organi, razine"
+BIO-14-001,BIO,BIO-01,,"BIO-02, BIO-05, BIO-23","1 · biosfe, jedink, organi, razina, složen / 3 · biosfe, jedink, organi, razina, složen"
+BIO-14-002,BIO,BIO-05,,,"1 · objašn, princi, svijet, živoga / 3 · klasif, objašn, princi, svijet, živoga"
+BIO-14-003,BIO,BIO-05,,,"1 · neposr, određi, okoliš, primje / 3 · neposr, okoliš, primje"
+BIO-14-004,BIO,BIO-05,,,"1 · carstv, najvaž, skupin, svijet, živoga / 3 · carstv, najvaž, skupin, svijet, živoga"
+BIO-15-001,BIO,BIO-05,,,"1 · morfol, predst, razvrs, skupin / 3 · morfol, predst, skupin"
+BIO-15-002,BIO,BIO-05,organi,"BIO-02, BIO-19, BIO-23","1 · organi, poznat, razvoj, razvrs, svijet, živoga / 3 · organi, poznat, razvoj, svijet, živoga"
+BIO-15-003,BIO,BIO-05,"raznol, srodno",,"1 · kiseli, nuklei, objašn, raznol, srodno, svijet, živoga / 3 · kiseli, nuklei, objašn, raznol, srodno, svijet, živoga"
+BIO-15-004,BIO,BIO-03,,,"1 · homeos, objašn / 3 · homeos, objašn"
+BIO-16-001,BIO,BIO-03,,"BIO-02, BIO-05, BIO-23","1 · homeos, jednos, održav, organi, princi, višest / 3 · homeos, jednos, održav, organi, princi, višest"
+BIO-16-002,BIO,BIO-03,,"BIO-02, BIO-05, BIO-14, BIO-23","1 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, usklađ, životi / 3 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, životi"
+BIO-16-003,BIO,BIO-03,,"BIO-02, BIO-05, BIO-23","1 · homeos, organi, povezu, stanic / 3 · homeos, organi, povezu, stanic"
+BIO-16-004,BIO,BIO-03,,"BIO-02, BIO-05, BIO-23","1 · abioti, biotič, homeos, njihov, objašn, odgovo, organi, stanic, utjeca, čimben / 3 · abioti, homeos, njihov, objašn, odgovo, opisuj, organi, stanic, utjeca"
+BIO-16-005,BIO,BIO-10,,"BIO-02, BIO-05, BIO-23","1 · manjka, minera, nedost, njihov, objašn, organi, poslje, vitami / 3 · manjka, minera, nedost, njihov, objašn, organi, poslje, vitami"
+BIO-16-006,BIO,BIO-03,,,"1 · homeos, objašn / 3 · homeos, objašn"
+BIO-17-001,BIO,BIO-03,,"BIO-02, BIO-05, BIO-23","1 · homeos, jednos, održav, organi, princi, višest / 3 · homeos, jednos, održav, organi, princi, višest"
+BIO-17-002,BIO,BIO-15,,"BIO-02, BIO-05, BIO-23","1 · abioti, biotič, homeos, održav, organi, povezu, reakci, čimben / 3 · abioti, homeos, održav, organi, povezu, reakci"
+BIO-17-003,BIO,BIO-12,,"BIO-07, BIO-18","1 · dijelo, homeos, održav, stanič, uočava / 3 · dijelo, homeos, održav"
+BIO-17-004,BIO,BIO-03,,"BIO-02, BIO-05, BIO-23","1 · homeos, organi, povezu, stanic / 3 · homeos, organi, povezu, stanic"
+BIO-17-005,BIO,BIO-03,,"BIO-02, BIO-05, BIO-23","1 · abioti, biotič, homeos, njihov, objašn, odgovo, organi, stanic, utjeca, čimben / 3 · abioti, homeos, njihov, objašn, odgovo, opisuj, organi, stanic, utjeca"
+BIO-17-006,BIO,BIO-03,,"BIO-02, BIO-04","1 · eukari, funkci, prokar, stanic / 3 · eukari, funkci, prokar, stanic"
+BIO-17-007,BIO,BIO-03,,"BIO-01, BIO-02","1 · funkci, pojavu, povezu, princi, stanic, svojst / 3 · funkci, pojavu, povezu, princi, stanic, svojst"
+BIO-17-008,BIO,BIO-12,,BIO-22,"1 · mehani, objašn, održav, prirod, stanja, uravno / 3 · mehani, objašn, održav, prirod, stanja, uravno"
+BIO-17-009,BIO,BIO-13,zdravl,,"1 · okoliš, očuvan, povezu, vlasti, zdravl / 3 · okoliš, povezu, vlasti, zdravl"
+BIO-17-010,BIO,BIO-12,,"BIO-02, BIO-05, BIO-23","1 · homeos, jednos, održav, organi, princi, višest / 3 · homeos, jednos, održav, organi, princi, višest"
+BIO-17-011,BIO,BIO-15,,"BIO-02, BIO-05, BIO-14, BIO-23","1 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, usklađ, životi / 3 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, životi"
+BIO-18-001,BIO,BIO-13,zdravl,BIO-25,"1 · odgovo, utjeca, vlasti, zdravl, čovjek, životn / 3 · navika, odgovo, utjeca, vlasti, zdravl, životn"
+BIO-18-002,BIO,BIO-13,,,"1 · pomoći, postup, primje / 3 · postup, primje"
+BIO-18-003,BIO,BIO-12,,"BIO-07, BIO-18","1 · dijelo, homeos, održav, stanič, uočava / 3 · dijelo, homeos, održav"
+BIO-18-004,BIO,BIO-15,,"BIO-02, BIO-05, BIO-23","1 · abioti, biotič, homeos, njihov, objašn, odgovo, organi, stanic, utjeca, čimben / 3 · abioti, homeos, njihov, objašn, odgovo, opisuj, organi, stanic, utjeca"
+BIO-18-005,BIO,BIO-13,imunos,"BIO-02, BIO-05, BIO-19, BIO-23","1 · bolest, imunos, liječe, objašn, odgovo, organi, preven, razvoj, ukazuj / 3 · bolest, imunos, objašn, odgovo, organi, razvoj, ukazuj"
+BIO-18-006,BIO,BIO-15,,"BIO-02, BIO-05, BIO-13, BIO-23","1 · alergi, djelov, imunos, odbaci, organa, organi, povezu, reakci, transp / 3 · alergi, djelov, imunos, odbaci, organa, organi, povezu, reakci, transp"
+BIO-19-001,BIO,BIO-13,,BIO-19,"1 · bolest, okoliš, patoge, razvoj, utjeca, čimben / 3 · bolest, okoliš, patoge, razvoj, utjeca"
+BIO-19-002,BIO,BIO-13,,,"1 · bolest, epidem, povezu, preven, zarazn / 3 · bolest, povezu, zarazn"
+BIO-19-003,BIO,BIO-15,,"BIO-02, BIO-19","1 · nekont, povezu, razvoj, stanic, tumora / 3 · nekont, povezu, razvoj, stanic, tumora"
+BIO-19-004,BIO,BIO-12,,"BIO-22, BIO-25","1 · bioraz, odgovo, održav, očuvan, prirod, stanja, uravno, čovjek / 3 · bioraz, odgovo, održav, prirod, stanja, uravno"
+BIO-19-005,BIO,BIO-13,,,"1 · bolest, pojavu, utjeca, uvjete, širenj, životn / 3 · bolest, opisuj, pojavu, utjeca, uvjete, širenj, životn"
+BIO-19-006,BIO,BIO-15,,"BIO-02, BIO-05, BIO-19, BIO-23","1 · abioti, biotič, djelov, organi, preživ, razvoj, čimben / 3 · abioti, djelov, organi, preživ, razvoj"
+BIO-19-007,BIO,BIO-15,,"BIO-02, BIO-05, BIO-23","1 · homeos, jednos, održav, organi, princi, višest / 3 · homeos, jednos, održav, organi, princi, višest"
+BIO-20-001,BIO,BIO-15,,"BIO-02, BIO-05, BIO-14, BIO-23","1 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, usklađ, životi / 3 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, životi"
+BIO-20-002,BIO,BIO-14,,"BIO-02, BIO-05, BIO-23","1 · organi, podraž, preživ, reakci, sposob, stavlj / 3 · organi, podraž, preživ, reakci, sposob, stavlj"
+BIO-20-003,BIO,BIO-14,"osjeti, sustav, živčan","BIO-19, BIO-25","1 · objašn, osjeti, razvoj, sustav, čovjek, životi, živčan / 3 · objašn, osjeti, razvoj, sustav, životi"
+BIO-20-004,BIO,BIO-14,,"BIO-02, BIO-03, BIO-05, BIO-06, BIO-09, BIO-15, BIO-23, BIO-28","1 · inform, objašn, organi, prijen, proces, regula, životn / 3 · inform, objašn, organi, prijen, proces, regula, životn"
+BIO-20-005,BIO,BIO-23,organi,"BIO-02, BIO-05, BIO-19","1 · abioti, biotič, djelov, organi, preživ, razvoj, čimben / 3 · abioti, djelov, organi, preživ, razvoj"
+BIO-20-006,BIO,BIO-23,,,"1 · autoht, prilag, strani, uspješ / 3 · prilag, strani, uspješ"
+BIO-20-007,BIO,BIO-23,,,"1 · okoliš, prilag, specif, uvjete / 3 · okoliš, prilag, specif, uvjete"
+BIO-20-008,BIO,BIO-23,,,"1 · obziro, okoliš, ponaša, prilag, promje, uvjeta, životi / 3 · obziro, okoliš, opisuj, ponaša, prilag, promje, uvjeta, životi"
+BIO-20-009,BIO,BIO-23,organi,"BIO-02, BIO-05, BIO-14","1 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, usklađ, životi / 3 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, životi"
+BIO-21-001,BIO,BIO-23,organi,"BIO-02, BIO-05","1 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje / 3 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje"
+BIO-21-002,BIO,BIO-23,organi,"BIO-02, BIO-05","1 · organi, podraž, preživ, reakci, sposob, stavlj / 3 · organi, podraž, preživ, reakci, sposob, stavlj"
+BIO-21-003,BIO,BIO-22,"evoluc, selekc",,"1 · adapta, evoluc, povezu, selekc, specij, svijet, živoga / 3 · adapta, evoluc, povezu, selekc, specij, svijet, živoga"
+BIO-21-004,BIO,BIO-05,organi,"BIO-02, BIO-14, BIO-23","1 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, usklađ, životi / 3 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, životi"
+BIO-21-005,BIO,BIO-05,organi,"BIO-02, BIO-23","1 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje / 3 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje"
+BIO-21-006,BIO,BIO-22,,BIO-25,"1 · bioraz, ekosus, opstan, očuvan, stabil, čovjek / 3 · bioraz, ekosus, opstan, stabil"
+BIO-21-007,BIO,BIO-05,,"BIO-06, BIO-17, BIO-28","1 · objašn, proces, protei, sintez / 3 · objašn, proces, protei, sintez"
+BIO-21-008,BIO,BIO-05,organi,"BIO-02, BIO-19, BIO-23","1 · abioti, biotič, djelov, organi, preživ, razvoj, čimben / 3 · abioti, djelov, organi, preživ, razvoj"
+BIO-22-001,BIO,BIO-25,,,"1 · global, lokaln, njihov, razini, razlog, ugrože / 3 · global, lokaln, njihov, razini, razlog, ugrože"
+BIO-22-002,BIO,BIO-25,,BIO-22,"1 · antrop, dinami, načini, onečiš, prirod, ravnot, sanira, spreča, utjeca / 3 · antrop, dinami, prirod, raspra, ravnot, utjeca"
+BIO-22-003,BIO,BIO-25,,BIO-22,"1 · hrvats, objašn, područ, potreb, prirod, staniš, zaštit / 3 · hrvats, objašn, potreb, prirod, staniš, zaštit"
+BIO-22-004,BIO,BIO-25,,"BIO-02, BIO-05, BIO-23","1 · abioti, biotič, homeos, održav, organi, povezu, reakci, čimben / 3 · abioti, homeos, održav, organi, povezu, reakci"
+BIO-23-001,BIO,BIO-25,,"BIO-02, BIO-05, BIO-23","1 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje / 3 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje"
+BIO-23-002,BIO,BIO-04,,BIO-19,"1 · bolest, okoliš, patoge, razvoj, utjeca, čimben / 3 · bolest, okoliš, patoge, razvoj, utjeca"
+BIO-23-003,BIO,BIO-25,"bioraz, čovjek",,"1 · bioraz, ekosus, opstan, očuvan, stabil, čovjek / 3 · bioraz, ekosus, opstan, stabil"
+BIO-23-004,BIO,BIO-25,"bioraz, čovjek",BIO-22,"1 · bioraz, odgovo, održav, očuvan, prirod, stanja, uravno, čovjek / 3 · bioraz, odgovo, održav, prirod, stanja, uravno"
+BIO-23-005,BIO,BIO-25,,BIO-23,"1 · popula, ugrože, uzroci / 3 · popula, raspra, ugrože, uzroci"
+BIO-23-006,BIO,BIO-05,,"BIO-22, BIO-25","1 · evoluc, njegov, objašn, svijet, utjeca, čovjek, živoga / 3 · evoluc, njegov, objašn, svijet, utjeca, živoga"
+BIO-23-007,BIO,BIO-19,,"BIO-02, BIO-05, BIO-14, BIO-23","1 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, usklađ, životi / 3 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, životi"
+BIO-24-001,BIO,BIO-19,razmno,,"1 · načine, razmno / 3 · razmno"
+BIO-24-002,BIO,BIO-19,razvoj,"BIO-02, BIO-05, BIO-14, BIO-23","1 · organi, parenj, potoms, raspro, razvoj, sazrij, sustav / 3 · organi, parenj, potoms, raspro, razvoj, sazrij, sustav"
+BIO-24-003,BIO,BIO-19,,"BIO-02, BIO-05, BIO-23","1 · jednos, organi, prilag, uvjete, životn / 3 · jednos, organi, prilag, uvjete, životn"
+BIO-24-004,BIO,BIO-19,,"BIO-02, BIO-05, BIO-23","1 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje / 3 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje"
+BIO-24-005,BIO,BIO-19,,"BIO-01, BIO-02, BIO-05, BIO-23","1 · organi, stanic, života / 3 · organi, stanic, života"
+BIO-24-006,BIO,BIO-19,razmno,"BIO-21, BIO-26","1 · mejoze, načina, objašn, održan, razmno, spolno, varija / 3 · mejoze, objašn, održan, razmno, spolno, varija"
+BIO-24-007,BIO,BIO-19,,"BIO-07, BIO-18","1 · naslje, objašn, očuvan, stanič / 3 · naslje, objašn"
+BIO-24-008,BIO,BIO-19,razmno,"BIO-02, BIO-05, BIO-21, BIO-23, BIO-26","1 · mitozu, obnavl, organi, potoms, povezu, razmno, varija / 3 · mejozu, mitozu, obnavl, organi, potoms, povezu, rastom, razmno, varija"
+BIO-25-001,BIO,BIO-19,razmno,BIO-22,"1 · evoluc, mejoze, načina, objašn, razmno, spolno / 3 · evoluc, mejoze, objašn, razmno, spolno"
+BIO-25-002,BIO,BIO-19,,,"1 · djelov, fenoti, genoti, objašn, okoliš, stvara, zajedn, čimben / 3 · djelov, fenoti, genoti, objašn, okoliš, stvara, zajedn"
+BIO-25-003,BIO,BIO-19,,BIO-13,"1 · okoliš, očuvan, povezu, vlasti, zdravl / 3 · okoliš, povezu, vlasti, zdravl"
+BIO-25-004,BIO,BIO-19,razmno,,"1 · načine, razmno / 3 · razmno"
+BIO-25-005,BIO,BIO-19,razmno,"BIO-06, BIO-18, BIO-28","1 · ciklus, menstr, povezu, proces, razmno, spolno / 3 · ciklus, menstr, povezu, proces, razmno, spolno"
+BIO-25-006,BIO,BIO-19,,BIO-13,"1 · metoda, obitel, održav, planir, spolno, zdravl / 3 · metoda, obitel, održav, planir, raspra, spolno, spolov, zdravl"
+BIO-26-001,BIO,BIO-19,,BIO-13,"1 · odgovo, povezu, utjeca, vlasti, zdravl, životn / 3 · navika, odgovo, povezu, utjeca, vlasti, zdravl, životn"
+BIO-26-002,BIO,BIO-19,razmno,"BIO-21, BIO-26","1 · mejoze, načina, objašn, održan, razmno, spolno, varija / 3 · mejoze, objašn, održan, razmno, spolno, varija"
+BIO-26-003,BIO,BIO-19,,"BIO-06, BIO-28","1 · oplodn, proces / 3 · oplodn, proces, raspra"
+BIO-26-004,BIO,BIO-19,,BIO-25,"1 · bioraz, ekosus, opstan, očuvan, stabil, čovjek / 3 · bioraz, ekosus, opstan, stabil"
+BIO-26-005,BIO,BIO-18,,"BIO-02, BIO-03, BIO-05, BIO-06, BIO-09, BIO-15, BIO-23, BIO-28","1 · inform, objašn, organi, prijen, proces, regula, životn / 3 · inform, objašn, organi, prijen, proces, regula, životn"
+BIO-26-006,BIO,BIO-18,"ciklus, stanič",BIO-07,"1 · ciklus, stanič / 3 · ciklus"
+BIO-26-007,BIO,BIO-18,stanič,BIO-07,"1 · naslje, objašn, očuvan, stanič / 3 · naslje, objašn"
+BIO-27-001,BIO,BIO-18,"ciklus, stanič",BIO-07,"1 · ciklus, mehani, objašn, replik, stanič / 3 · ciklus, mehani, objašn, replik"
+BIO-27-002,BIO,BIO-18,,"BIO-06, BIO-17, BIO-28","1 · objašn, proces, protei, sintez / 3 · objašn, proces, protei, sintez"
+BIO-27-003,BIO,BIO-04,,"BIO-19, BIO-21, BIO-26","1 · mejoze, načina, objašn, održan, razmno, spolno, varija / 3 · mejoze, objašn, održan, razmno, spolno, varija"
+BIO-27-004,BIO,BIO-04,,BIO-02,"1 · aspekt, kromos, nastal, oogene, sperma, stanic / 3 · kromos, nastal, oogene, opisuj, sperma, stanic"
+BIO-27-005,BIO,BIO-18,stanič,BIO-07,"1 · naslje, objašn, očuvan, stanič / 3 · naslje, objašn"
+BIO-27-006,BIO,BIO-04,,"BIO-01, BIO-02, BIO-05, BIO-23","1 · organi, stanic, života / 3 · organi, stanic, života"
+BIO-27-007,BIO,BIO-04,"eukari, prokar",BIO-02,"1 · eukari, funkci, prokar, stanic / 3 · eukari, funkci, prokar, stanic"
+BIO-27-008,BIO,BIO-04,,,"1 · geneti, inženj, objašn, princi / 3 · geneti, inženj, objašn, princi"
+BIO-27-009,BIO,BIO-04,,,"1 · mehani, umnoža, virusa / 3 · mehani, opisuj, umnoža, virusa"
+BIO-28-001,BIO,BIO-19,,"BIO-02, BIO-05, BIO-14, BIO-23","1 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, usklađ, životi / 3 · biljno, homeos, ljudsk, održav, organa, organi, organs, povezu, sustav, životi"
+BIO-28-002,BIO,BIO-19,razvoj,"BIO-02, BIO-05, BIO-23","1 · difere, organi, povezu, razvoj, stanic, višest / 3 · difere, organi, povezu, razvoj, stanic, višest"
+BIO-28-003,BIO,BIO-19,,BIO-02,"1 · specij, stanic / 3 · opisuj, specij, stanic"
+BIO-28-004,BIO,BIO-19,,,"1 · geneti, inženj, objašn, princi / 3 · geneti, inženj, objašn, princi"
+BIO-28-005,BIO,BIO-19,,BIO-02,"1 · difere, geneti, inženj, stanic, značaj / 3 · difere, geneti, inženj, stanic"
+BIO-28-006,BIO,BIO-17,,"BIO-01, BIO-02, BIO-05, BIO-23","1 · organi, stanic, života / 3 · organi, stanic, života"
+BIO-28-007,BIO,BIO-21,,"BIO-07, BIO-18","1 · naslje, objašn, očuvan, stanič / 3 · naslje, objašn"
+BIO-28-008,BIO,BIO-17,,"BIO-02, BIO-19","1 · nekont, povezu, razvoj, stanic, tumora / 3 · nekont, povezu, razvoj, stanic, tumora"
+BIO-28-009,BIO,BIO-21,,"BIO-02, BIO-05, BIO-22, BIO-23","1 · geneti, modifi, nedost, njihov, organi, predno, prirod, stanje, uravno, utjeca / 3 · geneti, modifi, nedost, njihov, organi, predno, prirod, raspra, stanje, uravno, utjeca"
+BIO-29-001,BIO,BIO-17,,"BIO-20, BIO-26","1 · bioteh, kontro, križan, mogući, primje / 3 · kontro, križan, primje, raspra"
+BIO-29-002,BIO,BIO-21,,BIO-25,"1 · bioraz, ekosus, opstan, očuvan, stabil, čovjek / 3 · bioraz, ekosus, opstan, stabil"
+BIO-29-003,BIO,BIO-20,,"BIO-22, BIO-25","1 · bioraz, odgovo, održav, očuvan, prirod, stanja, uravno, čovjek / 3 · bioraz, odgovo, održav, prirod, stanja, uravno"
+BIO-29-004,BIO,BIO-21,,"BIO-22, BIO-25","1 · evoluc, objašn, svijet, utjeca, vlasti, čovjek, živoga / 3 · evoluc, objašn, svijet, utjeca, vlasti, živoga"
+BIO-29-005,BIO,BIO-21,varija,"BIO-02, BIO-05, BIO-23, BIO-26","1 · mendel, naslje, objašn, organi, primje, varija, zakone / 3 · mendel, naslje, objašn, organi, primje, varija, zakone"
+BIO-29-006,BIO,BIO-21,,,"1 · naslje, objašn, spolno, vezano / 3 · naslje, objašn, spolno, vezano"
+BIO-29-007,BIO,BIO-21,,,"1 · djelov, fenoti, genoti, objašn, okoliš, stvara, zajedn, čimben / 3 · djelov, fenoti, genoti, objašn, okoliš, stvara, zajedn"
+BIO-29-008,BIO,BIO-17,,,"1 · geneti, inženj, objašn, princi / 3 · geneti, inženj, objašn, princi"
+BIO-30-001,BIO,BIO-21,,"BIO-07, BIO-18","1 · naslje, objašn, očuvan, stanič / 3 · naslje, objašn"
+BIO-30-002,BIO,BIO-17,,"BIO-20, BIO-26","1 · bioteh, kontro, križan, mogući, primje / 3 · kontro, križan, primje, raspra"
+BIO-30-003,BIO,BIO-21,mutaci,,"1 · kromos, mutaci, promje, razini / 3 · kromos, mutaci, promje, razini"
+BIO-30-004,BIO,BIO-21,mutaci,BIO-22,"1 · evoluc, kromos, mutaci, objašn, promje, značen / 3 · evoluc, kromos, mutaci, objašn, promje"
+BIO-30-005,BIO,BIO-17,,,"1 · geneti, inženj, objašn, princi / 3 · geneti, inženj, objašn, princi"
+BIO-30-006,BIO,BIO-22,,"BIO-01, BIO-19","1 · abioti, postan, povezu, praoce, razvoj, uvjete, života / 3 · abioti, postan, povezu, praoce, razvoj, uvjete, života"
+BIO-31-001,BIO,BIO-22,,"BIO-02, BIO-05, BIO-23","1 · organi, podraž, preživ, reakci, sposob, stavlj / 3 · organi, podraž, preživ, reakci, sposob, stavlj"
+BIO-31-002,BIO,BIO-21,,"BIO-02, BIO-05, BIO-23","1 · abioti, biotič, homeos, njihov, objašn, odgovo, organi, stanic, utjeca, čimben / 3 · abioti, homeos, njihov, objašn, odgovo, opisuj, organi, stanic, utjeca"
+BIO-31-003,BIO,BIO-21,,,"1 · endosi, teorij / 3 · endosi, opisuj, teorij"
+BIO-31-004,BIO,BIO-21,,"BIO-01, BIO-02","1 · funkci, pojavu, povezu, princi, stanic, svojst / 3 · funkci, pojavu, povezu, princi, stanic, svojst"
+BIO-31-005,BIO,BIO-22,evoluc,BIO-25,"1 · evoluc, objašn, svijet, utjeca, vlasti, čovjek, živoga / 3 · evoluc, objašn, svijet, utjeca, vlasti, živoga"
+BIO-32-001,BIO,BIO-21,mutaci,BIO-22,"1 · evoluc, kromos, mutaci, objašn, promje, značen / 3 · evoluc, kromos, mutaci, objašn, promje"
+BIO-32-002,BIO,BIO-22,evoluc,BIO-01,"1 · biološ, evoluc, kemijs, načela, objašn / 3 · biološ, evoluc, kemijs, objašn"
+BIO-32-003,BIO,BIO-22,evoluc,,"1 · dokaza, evoluc, objašn, postoj, teorij / 3 · dokaza, evoluc, objašn, postoj, teorij"
+BIO-32-004,BIO,BIO-22,evoluc,,"1 · evoluc, njihov, poslje, čimben / 3 · evoluc, njihov, poslje, raspra"
+BIO-32-005,BIO,BIO-22,"evoluc, selekc",,"1 · adapta, evoluc, povezu, selekc, specij, svijet, živoga / 3 · adapta, evoluc, povezu, selekc, specij, svijet, živoga"
+BIO-32-006,BIO,BIO-21,,,"1 · izumir, povezu, promje, prošlo, uvjeta, velika, zemlji, životn / 3 · izumir, povezu, promje, prošlo, uvjeta, velika, zemlji, životn"
+BIO-32-007,BIO,BIO-21,,,"1 · bolest, pojavu, utjeca, uvjete, širenj, životn / 3 · bolest, opisuj, pojavu, utjeca, uvjete, širenj, životn"
+BIO-33-001,BIO,BIO-22,evoluc,BIO-19,"1 · evoluc, mejoze, načina, objašn, razmno, spolno / 3 · evoluc, mejoze, objašn, razmno, spolno"
+BIO-33-002,BIO,BIO-22,,"BIO-01, BIO-02","1 · funkci, pojavu, povezu, princi, stanic, svojst / 3 · funkci, pojavu, povezu, princi, stanic, svojst"
+BIO-33-003,BIO,BIO-22,evoluc,BIO-25,"1 · evoluc, objašn, svijet, utjeca, vlasti, čovjek, živoga / 3 · evoluc, objašn, svijet, utjeca, vlasti, živoga"
+BIO-33-004,BIO,BIO-22,,BIO-21,"1 · kromos, mutaci, promje, razini / 3 · kromos, mutaci, promje, razini"
+BIO-33-005,BIO,BIO-22,evoluc,BIO-21,"1 · evoluc, kromos, mutaci, objašn, promje, značen / 3 · evoluc, kromos, mutaci, objašn, promje"
+BIO-33-006,BIO,BIO-22,evoluc,BIO-01,"1 · biološ, evoluc, kemijs, načela, objašn / 3 · biološ, evoluc, kemijs, objašn"
+BIO-33-007,BIO,BIO-22,evoluc,,"1 · dokaza, evoluc, objašn, postoj, teorij / 3 · dokaza, evoluc, objašn, postoj, teorij"
+BIO-34-001,BIO,BIO-22,evoluc,BIO-25,"1 · evoluc, čovjek / 3 · evoluc, opisuj"
+BIO-34-002,BIO,BIO-23,organi,"BIO-02, BIO-05, BIO-19","1 · abioti, biotič, djelov, organi, preživ, razvoj, čimben / 3 · abioti, djelov, organi, preživ, razvoj"
+BIO-34-003,BIO,BIO-23,,,"1 · ekološ, objašn, valenc / 3 · ekološ, objašn, valenc"
+BIO-35-001,BIO,BIO-23,organi,"BIO-02, BIO-05","1 · abioti, biotič, homeos, održav, organi, povezu, reakci, čimben / 3 · abioti, homeos, održav, organi, povezu, reakci"
+BIO-35-002,BIO,BIO-23,organi,"BIO-02, BIO-05","1 · jednos, organi, prilag, uvjete, životn / 3 · jednos, organi, prilag, uvjete, životn"
+BIO-35-003,BIO,BIO-23,organi,"BIO-02, BIO-05","1 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje / 3 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje"
+BIO-35-004,BIO,BIO-23,organi,"BIO-02, BIO-05","1 · organi, podraž, preživ, reakci, sposob, stavlj / 3 · organi, podraž, preživ, reakci, sposob, stavlj"
+BIO-35-005,BIO,BIO-23,organi,"BIO-02, BIO-05","1 · abioti, biotič, homeos, njihov, objašn, odgovo, organi, stanic, utjeca, čimben / 3 · abioti, homeos, njihov, objašn, odgovo, opisuj, organi, stanic, utjeca"
+BIO-35-006,BIO,BIO-23,,"BIO-22, BIO-25","1 · bioraz, odgovo, održav, očuvan, prirod, stanja, uravno, čovjek / 3 · bioraz, odgovo, održav, prirod, stanja, uravno"
+BIO-35-007,BIO,BIO-23,,BIO-22,"1 · evoluc, njihov, poslje, čimben / 3 · evoluc, njihov, poslje, raspra"
+BIO-35-008,BIO,BIO-23,,,"1 · bolest, pojavu, utjeca, uvjete, širenj, životn / 3 · bolest, opisuj, pojavu, utjeca, uvjete, širenj, životn"
+BIO-36-001,BIO,BIO-23,,,"1 · autoht, prilag, strani, uspješ / 3 · prilag, strani, uspješ"
+BIO-36-002,BIO,BIO-23,,BIO-22,"1 · antrop, dinami, načini, onečiš, prirod, ravnot, sanira, spreča, utjeca / 3 · antrop, dinami, prirod, raspra, ravnot, utjeca"
+BIO-36-003,BIO,BIO-23,,BIO-22,"1 · hrvats, objašn, područ, potreb, prirod, staniš, zaštit / 3 · hrvats, objašn, potreb, prirod, staniš, zaštit"
+BIO-36-004,BIO,BIO-23,organi,"BIO-02, BIO-05","1 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje / 3 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje"
+BIO-36-005,BIO,BIO-23,organi,"BIO-02, BIO-05, BIO-22","1 · geneti, modifi, nedost, njihov, organi, predno, prirod, stanje, uravno, utjeca / 3 · geneti, modifi, nedost, njihov, organi, predno, prirod, raspra, stanje, uravno, utjeca"
+BIO-36-006,BIO,BIO-23,,BIO-22,"1 · mehani, objašn, održav, prirod, stanja, uravno / 3 · mehani, objašn, održav, prirod, stanja, uravno"
+BIO-36-007,BIO,BIO-23,,BIO-22,"1 · hrvats, objašn, područ, potreb, prirod, staniš, zaštit / 3 · hrvats, objašn, potreb, prirod, staniš, zaštit"
+BIO-36-008,BIO,BIO-25,,"BIO-19, BIO-23","1 · ljudsk, održiv, popula, porast, povezu, razvoj / 3 · ljudsk, popula, porast, povezu, razvoj"
+BIO-37-001,BIO,BIO-24,,"BIO-19, BIO-22","1 · lokaln, odgovo, održav, održiv, predla, prirod, promje, razini, razvoj, stanja, uravno, usmjer / 3 · lokaln, odgovo, održav, predla, prirod, promje, razini, razvoj, stanja, uravno, usmjer"
+BIO-37-002,BIO,BIO-25,,BIO-22,"1 · ekosus, prirod, utjeca / 3 · ekosus, katast, prirod, raspra, utjeca"
+BIO-37-003,BIO,BIO-23,organi,"BIO-02, BIO-05","1 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje / 3 · ekonom, okoliš, organi, povezu, preživ, prilag, princi, promje"
+BIO-37-004,BIO,BIO-23,,BIO-19,"1 · bolest, okoliš, patoge, razvoj, utjeca, čimben / 3 · bolest, okoliš, patoge, razvoj, utjeca"
+BIO-37-005,BIO,BIO-25,"bioraz, čovjek",,"1 · bioraz, ekosus, opstan, očuvan, stabil, čovjek / 3 · bioraz, ekosus, opstan, stabil"
+BIO-37-006,BIO,BIO-25,"bioraz, čovjek",BIO-22,"1 · bioraz, odgovo, održav, očuvan, prirod, stanja, uravno, čovjek / 3 · bioraz, odgovo, održav, prirod, stanja, uravno"
+BIO-37-007,BIO,BIO-23,,,"1 · bolest, pojavu, utjeca, uvjete, širenj, životn / 3 · bolest, opisuj, pojavu, utjeca, uvjete, širenj, životn"
+BIO-38-001,BIO,BIO-06,,"BIO-09, BIO-24","1 · ekosus, energi, kružen, objašn, protje / 3 · ekosus, energi, kružen, objašn, protje"
+BIO-38-002,BIO,BIO-07,,"BIO-02, BIO-05, BIO-09, BIO-23","1 · energi, fiziol, homeos, iskori, održav, organi, povezu / 3 · energi, fiziol, homeos, iskori, održav, organi, povezu, stanji"
+BIO-38-003,BIO,BIO-06,proces,"BIO-02, BIO-28","1 · metabo, proces, razini, stanic / 3 · metabo, proces, razini, stanic"
+BIO-38-004,BIO,BIO-06,,"BIO-03, BIO-09","1 · aspekt, energi, korišt, membra, prijen / 3 · energi, korišt, membra, prijen"
+BIO-39-001,BIO,BIO-06,,BIO-09,"1 · aktivn, ekonom, energi, povezu, raspol / 3 · aktivn, ekonom, energi, povezu, raspol"
+BIO-39-002,BIO,BIO-08,,,"1 · ekosus, objašn, primar, proizv / 3 · ekosus, objašn, primar, proizv"
+BIO-39-003,BIO,BIO-08,,,"1 · aerobn, cijano, objašn, preduv, stvara, uvjeta, zemlji / 3 · aerobn, cijano, objašn, osvaja, preduv, stvara, uvjeta, zemlji"
+BIO-39-004,BIO,BIO-08,uvjeti,"BIO-02, BIO-05, BIO-23","1 · aerobn, organi, povezu, uvjeti, životn / 3 · aerobn, organi, povezu, uvjeti, životn"
+BIO-39-005,BIO,BIO-08,,"BIO-02, BIO-06, BIO-28","1 · metabo, proces, razini, stanic / 3 · metabo, proces, razini, stanic"
+BIO-40-001,BIO,BIO-08,,BIO-25,"1 · aerobn, bioraz, stavlj / 3 · aerobn, bioraz, stavlj"
+BIO-40-002,BIO,BIO-07,,BIO-09,"1 · energi, konzum, objašn, potroš, pretvo / 3 · energi, konzum, objašn, potroš, pretvo"
+BIO-40-003,BIO,BIO-07,,"BIO-02, BIO-05, BIO-08, BIO-23","1 · aerobn, organi, povezu, uvjeti, životn / 3 · aerobn, organi, povezu, uvjeti, životn"
+BIO-40-004,BIO,BIO-07,,,"1 · intenz, metabo, povezu, temper, tjeles / 3 · intenz, metabo, povezu, temper, tjeles"
+BIO-40-005,BIO,BIO-07,,"BIO-06, BIO-28","1 · aerobn, anaero, hranji, iskori, proces / 3 · aerobn, anaero, hranji, iskori, proces"
+BIO-40-006,BIO,BIO-07,,"BIO-02, BIO-06, BIO-28","1 · metabo, proces, razini, stanic / 3 · metabo, proces, razini, stanic"
+BIO-40-007,BIO,BIO-07,,"BIO-02, BIO-05, BIO-17, BIO-23","1 · organi, protei, ugljik / 3 · opisuj, organi, protei, ugljik"
+BIO-40-008,BIO,BIO-07,,"BIO-09, BIO-15","1 · energi, hormon, objašn, raspol / 3 · energi, hormon, objašn, raspol"
+BIO-41-001,BIO,BIO-07,stanič,"BIO-02, BIO-08, BIO-09, BIO-18","1 · brojem, energi, iskori, okoliš, povezu, stanic, stanič, tvorba, uvjeti / 3 · brojem, energi, iskori, okoliš, povezu, stanic, uvjeti"
+BIO-41-002,BIO,BIO-07,,"BIO-06, BIO-28","1 · bioteh, proces, uzimaj, učinak / 3 · cjelok, proces, uzimaj"
+BIO-41-003,BIO,BIO-09,energi,,"1 · energi, konzum, objašn, potroš, pretvo / 3 · energi, konzum, objašn, potroš, pretvo"
+BIO-41-004,BIO,BIO-10,prehra,"BIO-02, BIO-05, BIO-23","1 · načine, organi, prehra / 3 · organi, prehra"
+BIO-41-005,BIO,BIO-09,energi,"BIO-01, BIO-02, BIO-05, BIO-23","1 · energi, načino, obrasc, organi, ponaša, povezu, preživ, raspol, života / 3 · energi, organi, ponaša, povezu, preživ, raspol, života"
+BIO-41-006,BIO,BIO-09,,"BIO-02, BIO-06, BIO-28","1 · metabo, proces, razini, stanic / 3 · metabo, proces, razini, stanic"
+BIO-42-001,BIO,BIO-09,energi,BIO-25,"1 · energi, korišt, objašn, ponaša, čovjek / 3 · energi, korišt, objašn, ponaša"
+BIO-42-002,BIO,BIO-10,prehra,"BIO-02, BIO-05, BIO-23","1 · načine, organi, prehra / 3 · organi, prehra"
+BIO-42-003,BIO,BIO-09,,,"1 · intenz, metabo, povezu, temper, tjeles / 3 · intenz, metabo, povezu, temper, tjeles"
+BIO-42-004,BIO,BIO-09,energi,"BIO-02, BIO-05, BIO-23","1 · energi, fiziol, homeos, iskori, održav, organi, povezu / 3 · energi, fiziol, homeos, iskori, održav, organi, povezu, stanji"
+BIO-42-005,BIO,BIO-09,,"BIO-06, BIO-28","1 · aerobn, anaero, hranji, iskori, proces / 3 · aerobn, anaero, hranji, iskori, proces"
+BIO-42-006,BIO,BIO-09,energi,"BIO-02, BIO-07, BIO-08, BIO-18","1 · brojem, energi, iskori, okoliš, povezu, stanic, stanič, tvorba, uvjeti / 3 · brojem, energi, iskori, okoliš, povezu, stanic, uvjeti"
+BIO-43-001,BIO,BIO-24,,,"1 · ekosus, objašn, primar, proizv / 3 · ekosus, objašn, primar, proizv"
+BIO-43-002,BIO,BIO-24,kružen,BIO-09,"1 · ekosus, energi, kružen, objašn, protje / 3 · ekosus, energi, kružen, objašn, protje"
+BIO-43-003,BIO,BIO-24,hranid,,"1 · biomas, ekosus, hranid, odnose, pirami, uzimaj, članov / 3 · biomas, ekosus, hranid, odnose, uzimaj"
+BIO-43-004,BIO,BIO-24,,BIO-09,"1 · energi, konzum, objašn, potroš, pretvo / 3 · energi, konzum, objašn, potroš, pretvo"
+BIO-43-005,BIO,BIO-24,,BIO-18,"1 · biogeo, ciklus, dušika, fosfor, njihov, objašn, ugljik / 3 · biogeo, ciklus, dušika, fosfor, njihov, objašn, opisuj, ugljik"
+BIO-43-006,BIO,BIO-24,,BIO-09,"1 · biosfe, ekosus, energi, iskori, objašn / 3 · biosfe, ekosus, energi, iskori, objašn"
+BIO-43-007,BIO,BIO-24,,"BIO-19, BIO-25","1 · održiv, ponaša, povezu, razvoj, čovjek / 3 · koncep, ponaša, povezu, razvoj"
+BIO-43-008,BIO,BIO-24,,"BIO-02, BIO-05, BIO-09, BIO-23","1 · energi, fiziol, homeos, iskori, održav, organi, povezu / 3 · energi, fiziol, homeos, iskori, održav, organi, povezu, stanji"
+BIO-44-001,BIO,BIO-24,,,"1 · ekosus, objašn, primar, proizv / 3 · ekosus, objašn, primar, proizv"
+BIO-44-002,BIO,BIO-24,hranid,,"1 · biomas, ekosus, hranid, odnose, pirami, uzimaj, članov / 3 · biomas, ekosus, hranid, odnose, uzimaj"
+BIO-44-003,BIO,BIO-08,,BIO-09,"1 · biosfe, ekosus, energi, iskori, objašn / 3 · biosfe, ekosus, energi, iskori, objašn"
+BIO-44-004,BIO,BIO-07,,"BIO-01, BIO-02, BIO-05, BIO-09, BIO-23","1 · energi, načino, obrasc, organi, ponaša, povezu, preživ, raspol, života / 3 · energi, organi, ponaša, povezu, preživ, raspol, života"
+BIO-44-005,BIO,BIO-24,,"BIO-01, BIO-02, BIO-05, BIO-09, BIO-23","1 · ekonom, energi, iskori, organi, povezu, višest, zadruž, života / 3 · ekonom, energi, iskori, organi, povezu, višest, zadruž, života"
+BIO-44-006,BIO,BIO-08,,BIO-09,"1 · energi, homeos, naruša, potroš, povezu / 3 · energi, homeos, naruša, potroš, povezu"
+BIO-44-007,BIO,BIO-08,,"BIO-09, BIO-22","1 · dostup, energi, evoluc, kemijs, povezu, praatm / 3 · dostup, energi, evoluc, kemijs, povezu, praatm"
+BIO-44-008,BIO,BIO-08,,"BIO-02, BIO-05, BIO-09, BIO-23","1 · dostup, energi, nastan, organi, povezu, praoce / 3 · dostup, energi, nastan, organi, povezu, praoce"
+BIO-44-009,BIO,BIO-08,,BIO-09,"1 · aktivn, ekonom, energi, povezu, raspol / 3 · aktivn, ekonom, energi, povezu, raspol"
+BIO-45-001,BIO,BIO-24,,,"1 · bioteh, ekonom, objašn, proizv, utjeca / 3 · ekonom, objašn, prinos, proizv, utjeca"
+BIO-45-002,BIO,BIO-07,,"BIO-06, BIO-28","1 · bioteh, proces, uzimaj, učinak / 3 · cjelok, proces, uzimaj"
+BIO-45-003,BIO,BIO-27,,,"1 · obrađu, otkrić, prošlo, stavlj, tijeko, znanst / 3 · opisuj, povije, prošlo, stavlj, tijeko, znanst"
+BIO-45-004,BIO,BIO-27,,,"1 · biolog, ekonom, otkrić, poslje, promij, stavlj, znanos, značaj / 3 · biolog, ekonom, opisuj, poslje, povije, promij, stavlj, znanos"
+BIO-46-001,BIO,BIO-26,,BIO-22,"1 · objašn, podraz, pogled, pojave, poslje, postoj, prirod, promje, teorij, uzročn, znanst / 3 · nadopu, objašn, podlož, podraz, pogled, pojave, poslje, postoj, predvi, prirod, promje, raspra, teorij, znanst"
+BIO-46-002,BIO,BIO-27,zaklju,BIO-20,"1 · donosi, podatk, prikup, promat, tijeko, zaklju / 3 · donosi, podata, podatk, prikup, promat, tijeko, zaklju"
+BIO-46-003,BIO,BIO-26,"hipote, varija",BIO-21,"1 · ciljev, defini, hipote, istraž, nezavi, postav, predlo, varija / 3 · defini, hipote, istraž, nezavi, postav, varija"
+BIO-46-004,BIO,BIO-26,kontro,,"1 · ciljev, istraž, kontro, metodo, odabir, postav, pravil, replik, skupin / 3 · istraž, kontro, metodo, odabir, postav, pravil, replik, skupin, uzorak"
+BIO-47-001,BIO,BIO-27,,,"1 · metode, odabir, prikup / 3 · metode, odabir, podata, prikup"
+BIO-47-002,BIO,BIO-27,,,"1 · istraž, korišt, objašn, podatk, potreb, pravil, primje, protok, sakupl, slijed / 3 · istraž, korišt, objašn, podatk, potreb, pravil, primje, protok, sakupl, slijed"
+BIO-47-003,BIO,BIO-27,,,"1 · istraž, obrađu, rezult / 3 · istraž, rezult"
+BIO-47-004,BIO,BIO-27,zaklju,BIO-20,"1 · dobive, donosi, osnovi, predst, rezult, zaklju / 3 · dobive, donosi, osnovi, predst, rezult, zaklju"
+BIO-47-005,BIO,BIO-27,,,"1 · izvore, izvori, njihov, pouzda, pravil / 3 · izvore, izvori, litera, njihov, pravil"
+BIO-48-001,BIO,BIO-27,,,"1 · istraž, metodo, predlo, znanst / 3 · istraž, metodo, znanst"
+BIO-48-002,BIO,BIO-27,,,"1 · kvalit, obrađu, odgova, podatk / 3 · kvalit, kvanti, odgova, podatk"
+BIO-48-003,BIO,BIO-27,zaklju,BIO-20,"1 · opisan, rezult, zaklju / 3 · opisan, raspra, rezult, zaklju"
+BIO-48-004,BIO,BIO-27,,,"1 · dobive, izvore, odnosu, pravil, rezult / 3 · dobive, izvore, litera, odnosu, pravil, raspra, rezult"
+BIO-48-005,BIO,BIO-27,,,"1 · drugih, istraž, jednos, njihov, obliku / 3 · drugih, istraž, jednos, njihov, obliku"
+BIO-49-001,BIO,BIO-28,,"BIO-02, BIO-05, BIO-23","1 · istraž, opravd, organi / 3 · istraž, opravd, organi, raspra"
+BIO-49-002,BIO,BIO-28,,,"1 · inform, kritič, prenoš, sredst, znanst / 3 · inform, interp, prenoš, sredst, znanst"
+BIO-50-001,BIO,BIO-26,,BIO-22,"1 · međuso, prirod, stanja, uravno, uspost, zajedn, čovječ / 3 · prirod, raspra, stanja, uravno, uspost, zajedn"
+BIO-50-002,BIO,BIO-28,,BIO-01,"1 · biološ, otkrić, primje, svakod, životu / 3 · biološ, primje, svakod, životu"
+BIO-51-001,BIO,BIO-28,,BIO-01,"1 · autors, biološ, društv, korišt, objašn, odgovo, otkrić, rezult, znanst / 3 · biološ, cjelok, društv, korišt, objašn, odgovo, poštov, raspra, rezult, znanst"
+BIO-51-002,BIO,BIO-28,proces,"BIO-06, BIO-22","1 · djelat, ljudsk, mogućn, objašn, onečiš, prirod, proces, smanje, utjeca / 3 · djelat, ljudsk, objašn, prirod, proces, smanje, utjeca"
+BIO-51-003,BIO,BIO-13,zdravl,,"1 · bolest, liječe, mogućn, odgovo, okolin, osobno, ostali, preven, svojoj, zdravl / 3 · bolest, odgovo, okolin, ostali, svojoj, zdravl"
+BIO-52-001,BIO,BIO-13,,BIO-19,"1 · djelov, objašn, odgovo, održiv, razvoj / 3 · djelov, objašn, odgovo, razvoj"
+BIO-52-002,BIO,BIO-13,,BIO-23,"1 · bolest, društv, ljudsk, objašn, popula, tijeko, utjeca / 3 · bolest, društv, ljudsk, objašn, popula, povije, tijeko, utjeca"
+BIO-52-003,BIO,BIO-13,zdravl,,"1 · odgovo, vlasti, zdravl, značen / 3 · odgovo, vlasti, zdravl"
+FRA-A-10-001,FRA-A,FRAA-14,,,
+FRA-A-10-002,FRA-A,FRAA-12,,,
+FRA-A-10-003,FRA-A,FRAA-14,teksta,FRAA-18,
+FRA-A-10-004,FRA-A,FRAA-12,,,
+FRA-A-10-005,FRA-A,FRAA-12,,,
+FRA-A-10-006,FRA-A,FRAA-13,,,
+FRA-A-10-007,FRA-A,FRAA-12,implic,,
+FRA-A-10-008,FRA-A,FRAA-14,,FRAA-12,
+FRA-A-10-009,FRA-A,FRAA-14,teksta,FRAA-18,
+FRA-A-10-010,FRA-A,FRAA-15,,,
+FRA-A-10-011,FRA-A,FRAA-15,,"FRAA-14, FRAA-18",
+FRA-A-11-001,FRA-A,FRAA-17,,,
+FRA-A-11-002,FRA-A,FRAA-17,,,
+FRA-A-11-003,FRA-A,FRAA-17,,,
+FRA-A-11-004,FRA-A,FRAA-15,,FRAA-12,
+FRA-A-11-005,FRA-A,FRAA-19,formal,,
+FRA-A-11-006,FRA-A,FRAA-19,,,
+FRA-A-11-007,FRA-A,FRAA-19,,,
+FRA-A-11-008,FRA-A,FRAA-18,organi,FRAA-11,
+FRA-A-11-009,FRA-A,FRAA-19,formal,,
+FRA-A-11-010,FRA-A,FRAA-20,,FRAA-11,
+FRA-A-11-011,FRA-A,FRAA-18,odredn,,
+FRA-A-11-012,FRA-A,FRAA-18,"organi, teksta","FRAA-11, FRAA-13, FRAA-14",
+FRA-A-11-013,FRA-A,FRAA-18,,FRAA-11,
+FRA-A-11-014,FRA-A,FRAA-04,,FRAA-11,
+FRA-B-34-001,FRA-B,FRAB-11,,,
+FRA-B-34-002,FRA-B,FRAB-12,,,
+FRA-B-34-003,FRA-B,FRAB-11,,,
+FRA-B-34-004,FRA-B,FRAB-12,,,
+FRA-B-34-005,FRA-B,FRAB-11,,,
+FRA-B-34-006,FRA-B,FRAB-11,,,
+FRA-B-34-007,FRA-B,FRAB-12,,,
+FRA-B-34-008,FRA-B,FRAB-12,,,
+FRA-B-34-009,FRA-B,FRAB-15,,,
+FRA-B-34-010,FRA-B,FRAB-15,,,
+FRA-B-34-011,FRA-B,FRAB-16,,,
+FRA-B-34-012,FRA-B,FRAB-16,,,
+FRA-B-34-013,FRA-B,FRAB-15,,,
+FRA-B-34-014,FRA-B,FRAB-16,,,
+FRA-B-35-001,FRA-B,FRAB-15,,FRAB-16,
+FRA-B-35-002,FRA-B,FRAB-15,,,
+FRA-B-35-003,FRA-B,FRAB-13,,,
+FRA-B-35-004,FRA-B,FRAB-13,,,
+FRA-B-35-005,FRA-B,FRAB-13,,,
+FRA-B-35-006,FRA-B,FRAB-14,,,
+FRA-B-35-007,FRA-B,FRAB-14,,,
+FRA-B-35-008,FRA-B,FRAB-13,,,
+LAT-A-10-001,LAT-A,LATA-01,,,
+LAT-A-10-002,LAT-A,LATA-01,,LATA-16,
+LAT-A-10-003,LAT-A,LATA-02,"pridje, zamjen","LATA-04, LATA-05",
+LAT-A-10-004,LAT-A,LATA-02,"pridje, zamjen","LATA-04, LATA-05",
+LAT-A-10-005,LAT-A,LATA-02,"pridje, zamjen","LATA-04, LATA-05",
+LAT-A-10-006,LAT-A,LATA-02,"pridje, zamjen","LATA-04, LATA-05, LATA-13, LATA-14",
+LAT-A-10-007,LAT-A,LATA-02,,,
+LAT-A-10-008,LAT-A,LATA-02,,,
+LAT-A-10-009,LAT-A,LATA-15,,"LATA-12, LATA-13, LATA-14",
+LAT-A-10-010,LAT-A,LATA-15,,,
+LAT-A-10-011,LAT-A,LATA-16,,,
+LAT-A-10-012,LAT-A,LATA-17,,LATA-16,
+LAT-A-10-013,LAT-A,LATA-17,,LATA-16,
+LAT-A-11-001,LAT-A,LATA-08,funkci,LATA-16,
+LAT-A-11-002,LAT-A,LATA-13,rečeni,LATA-14,
+LAT-A-11-003,LAT-A,LATA-13,rečeni,LATA-14,
+LAT-A-11-004,LAT-A,LATA-15,,,
+LAT-A-11-005,LAT-A,LATA-15,,"LATA-13, LATA-14",
+LAT-A-11-006,LAT-A,LATA-22,,,
+LAT-A-11-007,LAT-A,LATA-22,"knjiže, razdob",,
+LAT-A-11-008,LAT-A,LATA-22,knjiže,,
+LAT-A-11-009,LAT-A,LATA-22,razdob,,
+LAT-A-11-010,LAT-A,LATA-22,,,
+LAT-A-11-011,LAT-A,LATA-22,,,
+LAT-A-11-012,LAT-A,LATA-22,,,
+LAT-A-11-013,LAT-A,LATA-22,"knjiže, razdob",,
+LAT-A-11-014,LAT-A,LATA-22,knjiže,,
+LAT-A-11-015,LAT-A,LATA-22,razdob,,
+LAT-A-11-016,LAT-A,LATA-22,,,
+LAT-A-11-017,LAT-A,LATA-22,,,
+LAT-A-11-018,LAT-A,LATA-22,,,
+LAT-A-11-019,LAT-A,LATA-22,"knjiže, razdob",,
+LAT-A-11-020,LAT-A,LATA-22,knjiže,,
+LAT-A-11-021,LAT-A,LATA-22,razdob,,
+LAT-A-11-022,LAT-A,LATA-22,,,
+LAT-A-11-023,LAT-A,LATA-22,,,
+LAT-A-11-024,LAT-A,LATA-16,,,
+LAT-A-11-025,LAT-A,LATA-16,stilsk,,
+LAT-A-11-026,LAT-A,LATA-17,,LATA-22,
+LAT-A-12-001,LAT-A,LATA-21,,,
+LAT-A-12-002,LAT-A,LATA-19,,,
+LAT-A-12-003,LAT-A,LATA-19,,,
+LAT-A-12-004,LAT-A,LATA-21,religi,,
+LAT-A-12-005,LAT-A,LATA-19,,,
+LAT-A-12-006,LAT-A,LATA-17,,"LATA-16, LATA-23",
+LAT-A-12-007,LAT-A,LATA-17,,LATA-23,
+LAT-A-12-008,LAT-A,LATA-17,,LATA-23,
+LAT-B-33-001,LAT-B,LATB-01,,,
+LAT-B-33-002,LAT-B,LATB-01,,,
+LAT-B-33-003,LAT-B,LATB-07,,"LATB-02, LATB-03, LATB-04, LATB-06",
+LAT-B-33-004,LAT-B,LATB-02,imenic,"LATB-03, LATB-04, LATB-06",
+LAT-B-33-005,LAT-B,LATB-02,imenic,"LATB-03, LATB-04, LATB-06",
+LAT-B-33-006,LAT-B,LATB-02,imenic,"LATB-03, LATB-04, LATB-06, LATB-11",
+LAT-B-33-007,LAT-B,LATB-07,,LATB-12,
+LAT-B-33-008,LAT-B,LATB-01,,,
+LAT-B-33-009,LAT-B,LATB-01,,,
+LAT-B-33-010,LAT-B,LATB-14,,,
+LAT-B-34-001,LAT-B,LATB-12,,,
+LAT-B-34-002,LAT-B,LATB-11,rečeni,,
+LAT-B-34-003,LAT-B,LATB-11,rečeni,,
+LAT-B-34-004,LAT-B,LATB-13,,LATB-18,
+LAT-B-34-005,LAT-B,LATB-13,,LATB-11,
+LAT-B-35-001,LAT-B,LATB-15,povije,,
+LAT-B-35-002,LAT-B,LATB-15,,,
+LAT-B-35-003,LAT-B,LATB-15,,LATB-16,
+LAT-B-35-004,LAT-B,LATB-15,,,
+LAT-B-35-005,LAT-B,LATB-17,hrvats,,
+LAT-B-35-006,LAT-B,LATB-15,,,
+LAT-B-35-007,LAT-B,LATB-15,,,
+LAT-B-35-008,LAT-B,LATB-14,,,
+LAT-B-35-009,LAT-B,LATB-14,,,
+LIU-10-001,LIU,LIU-08,,LIU-01,
+LIU-10-002,LIU,LIU-01,likovn,LIU-03,
+LIU-10-003,LIU,LIU-08,,LIU-01,
+LIU-10-004,LIU,LIU-08,,LIU-01,
+LIU-10-005,LIU,LIU-01,likovn,,
+LIU-10-006,LIU,LIU-08,,"LIU-15, LIU-20, LIU-21, LIU-24",
+LIU-10-007,LIU,LIU-07,,"LIU-15, LIU-20, LIU-24, LIU-25",
+LIU-10-008,LIU,LIU-04,,LIU-01,
+LIU-11-001,LIU,LIU-10,,"LIU-01, LIU-07, LIU-11, LIU-12, LIU-13, LIU-14, LIU-22, LIU-24",
+LIU-11-002,LIU,LIU-11,,,
+LIU-11-003,LIU,LIU-11,,LIU-14,
+LIU-11-004,LIU,LIU-11,,LIU-14,
+LIU-11-005,LIU,LIU-11,,"LIU-14, LIU-20, LIU-25",
+LIU-11-006,LIU,LIU-10,,"LIU-15, LIU-20, LIU-24, LIU-25",
+LIU-11-007,LIU,LIU-11,,LIU-14,
+LIU-11-008,LIU,LIU-13,urbani,,
+LIU-11-009,LIU,LIU-13,urbani,,
+LIU-11-010,LIU,LIU-14,,"LIU-07, LIU-12, LIU-13",
+LIU-11-011,LIU,LIU-14,,"LIU-15, LIU-20, LIU-24, LIU-25",
+LIU-11-012,LIU,LIU-13,urbani,,
+LIU-12-001,LIU,LIU-15,,LIU-01,
+LIU-12-002,LIU,LIU-16,,"LIU-01, LIU-09, LIU-12, LIU-15, LIU-20, LIU-24",
+LIU-12-003,LIU,LIU-15,,"LIU-07, LIU-12, LIU-13, LIU-14",
+LIU-12-004,LIU,LIU-15,,LIU-01,
+LIU-12-005,LIU,LIU-15,,LIU-01,
+LIU-12-006,LIU,LIU-16,,"LIU-15, LIU-20, LIU-24, LIU-25",
+LIU-12-007,LIU,LIU-16,,LIU-01,
+LIU-12-008,LIU,LIU-17,tehnol,LIU-01,
+LIU-12-009,LIU,LIU-17,,"LIU-03, LIU-11",
+LIU-12-010,LIU,LIU-17,"tehnol, znanos",LIU-01,
+LIU-12-011,LIU,LIU-17,tehnol,LIU-01,
+LIU-12-012,LIU,LIU-18,,"LIU-15, LIU-20, LIU-24, LIU-25",
+LIU-12-013,LIU,LIU-18,,LIU-01,
+LIU-13-001,LIU,LIU-20,društv,LIU-01,
+LIU-13-002,LIU,LIU-19,,"LIU-01, LIU-09, LIU-20",
+LIU-13-003,LIU,LIU-20,umjetn,"LIU-01, LIU-15, LIU-24",
+LIU-13-004,LIU,LIU-20,umjetn,"LIU-01, LIU-15, LIU-24",
+LIU-13-005,LIU,LIU-20,umjetn,"LIU-01, LIU-15, LIU-24",
+LIU-13-006,LIU,LIU-20,"društv, umjetn","LIU-15, LIU-24",
+LIU-13-007,LIU,LIU-19,,LIU-01,
+LIU-13-008,LIU,LIU-20,"društv, umjetn","LIU-01, LIU-15, LIU-24, LIU-25",
+LIU-13-009,LIU,LIU-19,,"LIU-15, LIU-20, LIU-24, LIU-25",
+LIU-13-010,LIU,LIU-19,,LIU-01,
+LIU-14-001,LIU,LIU-21,,LIU-01,
+LIU-14-002,LIU,LIU-21,,"LIU-01, LIU-15, LIU-20, LIU-24",
+LIU-14-003,LIU,LIU-24,umjetn,"LIU-15, LIU-20, LIU-25",
+LIU-14-004,LIU,LIU-25,,LIU-01,
+NJEM-A-10-001,NJEM-A,NJEMA-14,,"NJEMA-09, NJEMA-10",
+NJEM-A-10-002,NJEM-A,NJEMA-11,,,
+NJEM-A-10-003,NJEM-A,NJEMA-14,,,
+NJEM-A-10-004,NJEM-A,NJEMA-14,zaklju,,
+NJEM-A-10-005,NJEM-A,NJEMA-13,,,
+NJEM-A-10-006,NJEM-A,NJEMA-11,,,
+NJEM-A-11-001,NJEM-A,NJEMA-14,,"NJEMA-09, NJEMA-21",
+NJEM-A-11-002,NJEM-A,NJEMA-14,,,
+NJEM-A-11-003,NJEM-A,NJEMA-14,,,
+NJEM-A-11-004,NJEM-A,NJEMA-12,,,
+NJEM-A-11-005,NJEM-A,NJEMA-14,zaklju,,
+NJEM-A-11-006,NJEM-A,NJEMA-12,,"NJEMA-09, NJEMA-10",
+NJEM-A-11-007,NJEM-A,NJEMA-12,,,
+NJEM-A-11-008,NJEM-A,NJEMA-17,,"NJEMA-09, NJEMA-10",
+NJEM-A-11-009,NJEM-A,NJEMA-15,,,
+NJEM-A-11-010,NJEM-A,NJEMA-17,,,
+NJEM-A-11-011,NJEM-A,NJEMA-15,,NJEMA-14,
+NJEM-A-11-012,NJEM-A,NJEMA-16,,,
+NJEM-A-11-013,NJEM-A,NJEMA-17,,,
+NJEM-A-11-014,NJEM-A,NJEMA-15,,,
+NJEM-A-11-015,NJEM-A,NJEMA-15,,,
+NJEM-A-11-016,NJEM-A,NJEMA-17,,,
+NJEM-A-11-017,NJEM-A,NJEMA-15,,NJEMA-14,
+NJEM-A-12-001,NJEM-A,NJEMA-18,,,
+NJEM-A-12-002,NJEM-A,NJEMA-19,argume,NJEMA-11,
+NJEM-A-12-003,NJEM-A,NJEMA-18,,,
+NJEM-A-12-004,NJEM-A,NJEMA-20,,NJEMA-04,
+NJEM-A-12-005,NJEM-A,NJEMA-19,suprot,,
+NJEM-A-12-006,NJEM-A,NJEMA-19,,,
+NJEM-A-12-007,NJEM-A,NJEMA-18,,,
+NJEM-A-12-008,NJEM-A,NJEMA-20,,,
+NJEM-A-12-009,NJEM-A,NJEMA-18,,,
+NJEM-A-12-010,NJEM-A,NJEMA-19,,,
+NJEM-A-12-011,NJEM-A,NJEMA-19,,,
+NJEM-A-12-012,NJEM-A,NJEMA-19,argume,NJEMA-11,
+NJEM-A-12-013,NJEM-A,NJEMA-19,stajal,,
+NJEM-A-12-014,NJEM-A,NJEMA-20,,,
+NJEM-A-12-015,NJEM-A,NJEMA-18,,"NJEMA-07, NJEMA-09, NJEMA-11, NJEMA-12, NJEMA-19",
+NJEM-A-12-016,NJEM-A,NJEMA-20,,,
+NJEM-A-12-017,NJEM-A,NJEMA-20,,,
+NJEM-A-12-018,NJEM-A,NJEMA-18,odredn,,
+NJEM-A-13-001,NJEM-A,NJEMA-20,,"NJEMA-07, NJEMA-09, NJEMA-12",
+NJEM-A-13-002,NJEM-A,NJEMA-20,,NJEMA-13,
+NJEM-A-13-003,NJEM-A,NJEMA-21,,"NJEMA-09, NJEMA-10, NJEMA-13",
+NJEM-B-45-001,NJEM-B,NJEMB-13,,,
+NJEM-B-45-002,NJEM-B,NJEMB-12,inform,,
+NJEM-B-45-003,NJEM-B,NJEMB-13,,,
+NJEM-B-45-004,NJEM-B,NJEMB-12,,,
+NJEM-B-45-005,NJEM-B,NJEMB-12,,,
+NJEM-B-46-001,NJEM-B,NJEMB-13,teksta,,
+NJEM-B-46-002,NJEM-B,NJEMB-11,,,
+NJEM-B-46-003,NJEM-B,NJEMB-12,inform,,
+NJEM-B-46-004,NJEM-B,NJEMB-11,,"NJEMB-12, NJEMB-16",
+NJEM-B-46-005,NJEM-B,NJEMB-13,,,
+NJEM-B-46-006,NJEM-B,NJEMB-13,teksta,,
+NJEM-B-46-007,NJEM-B,NJEMB-16,poruke,NJEMB-12,
+NJEM-B-46-008,NJEM-B,NJEMB-16,,NJEMB-12,
+NJEM-B-46-009,NJEM-B,NJEMB-17,,,
+NJEM-B-46-010,NJEM-B,NJEMB-16,,NJEMB-13,
+NJEM-B-46-011,NJEM-B,NJEMB-16,,,
+NJEM-B-46-012,NJEM-B,NJEMB-17,,"NJEMB-10, NJEMB-12, NJEMB-13",
+NJEM-B-46-013,NJEM-B,NJEMB-16,,,
+NJEM-B-46-014,NJEM-B,NJEMB-17,riječi,NJEMB-09,
+NJEM-B-47-001,NJEM-B,NJEMB-17,,,
+NJEM-B-47-002,NJEM-B,NJEMB-17,,,
+NJEM-B-47-003,NJEM-B,NJEMB-14,,,
+NJEM-B-47-004,NJEM-B,NJEMB-14,,NJEMB-12,
+NJEM-B-47-005,NJEM-B,NJEMB-14,,,
+NJEM-B-47-006,NJEM-B,NJEMB-15,razgov,,
+NJEM-B-47-007,NJEM-B,NJEMB-15,,,
+NJEM-B-47-008,NJEM-B,NJEMB-14,,,
+NJEM-B-47-009,NJEM-B,NJEMB-14,,NJEMB-13,
+NJEM-B-47-010,NJEM-B,NJEMB-15,,,
+NJEM-B-47-011,NJEM-B,NJEMB-14,,NJEMB-12,
+NJEM-B-47-012,NJEM-B,NJEMB-15,,"NJEMB-12, NJEMB-16",
+FIL-09-001,FIL,FIL-01,filozo,,
+FIL-09-002,FIL,FIL-01,filozo,,
+FIL-09-003,FIL,FIL-01,filozo,,
+FIL-09-004,FIL,FIL-01,filozo,,
+FIL-09-005,FIL,FIL-01,pitanj,"FIL-14, FIL-23",
+FIL-10-001,FIL,FIL-01,pitanj,"FIL-14, FIL-23",
+FIL-10-002,FIL,FIL-01,pitanj,"FIL-14, FIL-23",
+FIL-10-003,FIL,FIL-01,pitanj,"FIL-14, FIL-23",
+FIL-10-004,FIL,FIL-01,filozo,,
+FIL-10-005,FIL,FIL-01,filozo,,
+FIL-10-006,FIL,FIL-01,filozo,,
+FIL-10-007,FIL,FIL-01,filozo,FIL-21,
+FIL-10-008,FIL,FIL-01,filozo,FIL-10,
+FIL-11-001,FIL,FIL-07,,"FIL-01, FIL-08, FIL-10, FIL-14, FIL-23",
+FIL-11-002,FIL,FIL-07,,"FIL-01, FIL-08, FIL-14, FIL-23",
+FIL-11-003,FIL,FIL-07,,"FIL-01, FIL-08, FIL-14, FIL-23",
+FIL-11-004,FIL,FIL-07,,"FIL-01, FIL-08, FIL-14, FIL-23",
+FIL-11-005,FIL,FIL-07,,"FIL-01, FIL-08, FIL-14, FIL-23",
+FIL-11-006,FIL,FIL-07,,"FIL-01, FIL-08, FIL-14, FIL-23",
+FIL-12-001,FIL,FIL-06,,FIL-01,
+FIL-12-002,FIL,FIL-06,,FIL-01,
+FIL-12-003,FIL,FIL-06,,FIL-01,
+FIL-12-004,FIL,FIL-06,,"FIL-01, FIL-21",
+FIL-12-005,FIL,FIL-06,,"FIL-01, FIL-10",
+FIL-12-006,FIL,FIL-11,djelov,FIL-01,
+FIL-12-007,FIL,FIL-11,djelov,FIL-01,
+FIL-12-008,FIL,FIL-11,djelov,FIL-01,
+FIL-12-009,FIL,FIL-11,djelov,FIL-01,
+FIL-12-010,FIL,FIL-11,djelov,FIL-01,
+FIL-13-001,FIL,FIL-11,djelov,"FIL-01, FIL-14, FIL-23",
+FIL-13-002,FIL,FIL-11,djelov,"FIL-01, FIL-14, FIL-23",
+FIL-13-003,FIL,FIL-11,djelov,"FIL-01, FIL-14, FIL-23",
+FIL-13-004,FIL,FIL-11,djelov,"FIL-01, FIL-14, FIL-23",
+FIL-13-005,FIL,FIL-15,,FIL-01,
+FIL-13-006,FIL,FIL-15,,FIL-01,
+FIL-13-007,FIL,FIL-15,,FIL-01,
+FIL-13-008,FIL,FIL-15,,"FIL-01, FIL-21",
+FIL-13-009,FIL,FIL-14,,"FIL-01, FIL-10",
+FIL-14-001,FIL,FIL-23,,"FIL-01, FIL-16, FIL-17",
+FIL-14-002,FIL,FIL-23,,"FIL-01, FIL-16, FIL-17",
+FIL-14-003,FIL,FIL-23,,"FIL-01, FIL-16, FIL-17",
+FIL-14-004,FIL,FIL-23,,"FIL-01, FIL-16, FIL-17",
+FIL-14-005,FIL,FIL-23,,"FIL-01, FIL-16, FIL-17",
+FIL-14-006,FIL,FIL-23,odgovo,"FIL-01, FIL-14, FIL-16, FIL-17",
+FIL-14-007,FIL,FIL-23,odgovo,"FIL-01, FIL-14, FIL-16, FIL-17",
+FIL-14-008,FIL,FIL-23,odgovo,"FIL-01, FIL-14, FIL-16, FIL-17",
+FIL-14-009,FIL,FIL-23,odgovo,"FIL-01, FIL-14, FIL-16, FIL-17",
+FIL-15-001,FIL,FIL-23,,FIL-01,
+FIL-15-002,FIL,FIL-23,,FIL-01,
+FIL-15-003,FIL,FIL-23,,FIL-01,
+FIL-15-004,FIL,FIL-23,,"FIL-01, FIL-21",
+FIL-15-005,FIL,FIL-22,,"FIL-01, FIL-10",
+SPA-A-09-001,SPA-A,SPAA-11,,,
+SPA-A-09-002,SPA-A,SPAA-11,,,
+SPA-A-09-003,SPA-A,SPAA-13,,SPAA-02,
+SPA-A-10-001,SPA-A,SPAA-11,,,
+SPA-A-10-002,SPA-A,SPAA-11,,,
+SPA-A-10-003,SPA-A,SPAA-13,,,
+SPA-A-10-004,SPA-A,SPAA-10,,,
+SPA-A-10-005,SPA-A,SPAA-12,,,
+SPA-A-10-006,SPA-A,SPAA-13,zaklju,,
+SPA-A-10-007,SPA-A,SPAA-11,,,
+SPA-A-10-008,SPA-A,SPAA-11,,SPAA-17,
+SPA-A-10-009,SPA-A,SPAA-14,,,
+SPA-A-10-010,SPA-A,SPAA-16,,SPAA-14,
+SPA-A-10-011,SPA-A,SPAA-14,,,
+SPA-A-10-012,SPA-A,SPAA-16,,SPAA-02,
+SPA-A-10-013,SPA-A,SPAA-14,,,
+SPA-A-10-014,SPA-A,SPAA-14,,,
+SPA-A-10-015,SPA-A,SPAA-16,,,
+SPA-A-10-016,SPA-A,SPAA-14,,SPAA-13,
+SPA-A-11-001,SPA-A,SPAA-18,,SPAA-02,
+SPA-A-11-002,SPA-A,SPAA-17,,,
+SPA-A-11-003,SPA-A,SPAA-17,,,
+SPA-A-11-004,SPA-A,SPAA-17,,,
+SPA-A-11-005,SPA-A,SPAA-18,,SPAA-17,
+SPA-A-11-006,SPA-A,SPAA-17,"strukt, teksta",SPAA-05,
+SPA-A-11-007,SPA-A,SPAA-17,strukt,,
+SPA-A-11-008,SPA-A,SPAA-04,,SPAA-17,
+SPA-B-31-001,SPA-B,SPAB-12,,,
+SPA-B-31-002,SPA-B,SPAB-12,,,
+SPA-B-31-003,SPA-B,SPAB-12,,,
+SPA-B-31-004,SPA-B,SPAB-11,,,
+SPA-B-31-005,SPA-B,SPAB-12,,,
+SPA-B-32-001,SPA-B,SPAB-12,,,
+SPA-B-32-002,SPA-B,SPAB-12,,,
+SPA-B-32-003,SPA-B,SPAB-11,,,
+SPA-B-32-004,SPA-B,SPAB-12,,,
+SPA-B-32-005,SPA-B,SPAB-12,,,
+SPA-B-32-006,SPA-B,SPAB-12,,,
+SPA-B-32-007,SPA-B,SPAB-15,,,
+SPA-B-32-008,SPA-B,SPAB-16,,SPAB-12,
+SPA-B-32-009,SPA-B,SPAB-16,,,
+SPA-B-32-010,SPA-B,SPAB-16,,,
+SPA-B-32-011,SPA-B,SPAB-15,riječi,,
+SPA-B-32-012,SPA-B,SPAB-16,,,
+SPA-B-32-013,SPA-B,SPAB-16,,,
+SPA-B-33-001,SPA-B,SPAB-14,,SPAB-13,
+SPA-B-33-002,SPA-B,SPAB-14,namjer,,
+SPA-B-33-003,SPA-B,SPAB-14,,,
+SPA-B-33-004,SPA-B,SPAB-13,,,
+SPA-B-33-005,SPA-B,SPAB-13,,,
+SPA-B-33-006,SPA-B,SPAB-14,,,
+SPA-B-33-007,SPA-B,SPAB-14,,,
+SPA-B-33-008,SPA-B,SPAB-13,,,
+LOG-09-001,LOG,LOG-01,rečeni,LOG-05,"27 · iskaza, logike, prvoga, rečeni, sudova"
+LOG-09-002,LOG,LOG-01,rečeni,LOG-05,"27 · navodi, rečeni"
+LOG-09-003,LOG,LOG-05,rečeni,LOG-01,"27 · jezika, logike, rečeni, sudova"
+LOG-09-004,LOG,LOG-05,rečeni,LOG-01,"27 · jezika, logike, prvoga, rečeni"
+LOG-09-005,LOG,LOG-01,,"LOG-03, LOG-05, LOG-06","27 · disjun, domeni, konjun, kvanti, predme, sudova"
+LOG-09-006,LOG,LOG-05,rečeni,"LOG-01, LOG-08","27 · dijagr, iskaza, rečeni"
+LOG-09-007,LOG,LOG-08,dijagr,"LOG-01, LOG-05","27 · dijagr, iskaza, jezika, logičk, nekoga, odnosa, poznat, rečeni, vennov"
+LOG-10-001,LOG,LOG-16,,,"27 · obziro, stvari"
+LOG-10-002,LOG,LOG-15,,"LOG-02, LOG-03, LOG-05, LOG-12","27 · altern, disjun, istino, kondic, konjun, logičk, negaci, skupov, sljede, složen, sudova, tablic, veznic, veznik"
+LOG-10-003,LOG,LOG-12,,,"27 · istino, istinu, neisti, nekoga, obziro, vrijed"
+LOG-10-004,LOG,LOG-15,valjan,"LOG-13, LOG-21","27 · konzis, nevalj, njihov, razlog, svojst, valjan, zadovo"
+LOG-10-005,LOG,LOG-15,,LOG-13,"27 · kojemu, zadovo"
+LOG-10-006,LOG,LOG-15,,"LOG-12, LOG-13","27 · istino, kojemu, nekvan, tablic, zadovo"
+LOG-10-007,LOG,LOG-08,,,"27 · elemen, logičk, metodo, znanst"
+LOG-10-008,LOG,LOG-09,,"LOG-11, LOG-12, LOG-18, LOG-19","27 · dodatn, indukc, istini, navodi, premis, slučaj, vjerov"
+LOG-10-009,LOG,LOG-08,,"LOG-11, LOG-12, LOG-18, LOG-19","27 · analog, dodatn, istini, navodi, posebn, premis, slučaj, vjerov"
+LOG-10-010,LOG,LOG-08,,LOG-09,"27 · defini, elemen, kojemu, nalaze, postav"
+LOG-10-011,LOG,LOG-08,dijagr,LOG-13,"27 · dijagr, ekvipo, interf, iskaza, jednak, kontra, koordi, obrnut, obziro, subord, sudova, supero, suprot"
+LOG-10-012,LOG,LOG-10,hipote,LOG-19,27 · hipote
+LOG-11-001,LOG,LOG-15,,,"27 · dokazu, logičk, njihov, oblika, svojst"
+LOG-11-002,LOG,LOG-15,,"LOG-01, LOG-05, LOG-08, LOG-13, LOG-16","27 · istovr, logičk, odnosi, rečeni, slijed"
+LOG-11-003,LOG,LOG-17,zaklju,"LOG-01, LOG-05, LOG-06, LOG-10, LOG-11, LOG-18, LOG-20","27 · dedukc, dokazu, formal, hipote, kvanti, logičk, morgan, pravil, primje, prirod, rečeni, silogi, slijed, teorem, tollen, veznik, zaklju"
+LOG-11-004,LOG,LOG-17,,"LOG-01, LOG-05, LOG-18","27 · konklu, logičk, premis, rečeni, slijed"
+LOG-11-005,LOG,LOG-17,zaklju,"LOG-15, LOG-18, LOG-20","27 · logičk, metoda, valjan, zaklju"
+LOG-11-006,LOG,LOG-17,,LOG-10,"27 · logičk, objašn, odnosa, razlog, svojst"
+LOG-11-007,LOG,LOG-17,,"LOG-01, LOG-05, LOG-08, LOG-13, LOG-16, LOG-18, LOG-21","27 · istovr, konklu, logičk, odnosi, premis, rečeni, slijed, sljede"
+LOG-11-008,LOG,LOG-17,,"LOG-01, LOG-05, LOG-12, LOG-15, LOG-18, LOG-21","27 · istini, istino, kojemu, konklu, logike, neisti, premis, rečeni, slijed, stvari, sudova, tablic"
+LOG-11-009,LOG,LOG-17,,"LOG-13, LOG-15, LOG-21","27 · istovr, odnosa, suprot"
+LOG-12-001,LOG,LOG-19,strukt,,"27 · funkci, logičk, strukt"
+LOG-12-002,LOG,LOG-19,,"LOG-01, LOG-05, LOG-13","27 · istovr, navodi, rečeni, slijed"
+LOG-12-003,LOG,LOG-19,,"LOG-01, LOG-05, LOG-13","27 · navodi, rečeni, zadovo"
+LOG-12-004,LOG,LOG-19,,"LOG-01, LOG-05","27 · navodi, nekoga, rečeni, slijed"
+LOG-12-005,LOG,LOG-19,strukt,LOG-08,"27 · dijagr, logičk, njegov, parafr, strukt"
+LOG-12-006,LOG,LOG-19,strukt,"LOG-05, LOG-17, LOG-18, LOG-20","27 · drugih, kojima, konklu, logičk, premis, složen, strukt, zaklju"
+LOG-12-007,LOG,LOG-20,,LOG-19,"27 · argume, funkci, logičk, njihov, politi, strukt, svakod, znanos"
+LOG-12-008,LOG,LOG-20,,LOG-18,"27 · konklu, navodi, premis"
+LOG-12-009,LOG,LOG-20,pogreš,LOG-19,"27 · argume, pogreš"
+LOG-12-010,LOG,LOG-20,pogreš,"LOG-07, LOG-19, LOG-21","27 · argume, kojemu, logičk, pogreš, pripad, sadrža, skupin"
+POV-09-001,POV,POV-04,,"POV-10, POV-11, POV-18",
+POV-09-002,POV,POV-04,,POV-10,
+POV-09-003,POV,POV-04,,POV-10,
+POV-09-004,POV,POV-06,,POV-19,
+POV-09-005,POV,POV-04,,POV-10,
+POV-09-006,POV,POV-04,,POV-10,
+POV-09-007,POV,POV-08,,POV-10,
+POV-10-001,POV,POV-14,,"POV-10, POV-11, POV-18",
+POV-10-002,POV,POV-10,srednj,,
+POV-10-003,POV,POV-14,,"POV-10, POV-11, POV-18",
+POV-10-004,POV,POV-10,"hrvats, srednj, vijeku","POV-12, POV-13, POV-20, POV-21, POV-24, POV-28, POV-30",
+POV-10-005,POV,POV-10,srednj,,
+POV-10-006,POV,POV-15,,"POV-10, POV-11, POV-18",
+POV-10-007,POV,POV-21,hrvats,"POV-10, POV-11, POV-12, POV-13, POV-18, POV-20, POV-24, POV-28, POV-30",
+POV-10-008,POV,POV-21,hrvats,"POV-10, POV-12, POV-13, POV-18, POV-20, POV-24, POV-28, POV-30",
+POV-10-009,POV,POV-18,indust,"POV-17, POV-19",
+POV-10-010,POV,POV-21,hrvats,"POV-10, POV-12, POV-13, POV-19, POV-20, POV-24, POV-28, POV-30",
+POV-10-011,POV,POV-21,hrvats,"POV-01, POV-10, POV-12, POV-13, POV-19, POV-20, POV-24, POV-28, POV-30",
+POV-10-012,POV,POV-21,hrvats,"POV-10, POV-12, POV-13, POV-20, POV-24, POV-28, POV-30",
+POV-11-001,POV,POV-28,hrvats,"POV-10, POV-11, POV-12, POV-13, POV-18, POV-20, POV-21, POV-24, POV-30",
+POV-11-002,POV,POV-24,hrvats,"POV-10, POV-12, POV-13, POV-20, POV-21, POV-28, POV-30",
+POV-11-003,POV,POV-30,,,
+POV-11-004,POV,POV-30,svijet,"POV-04, POV-22, POV-25",
+POV-11-005,POV,POV-28,"hrvats, jugosl","POV-04, POV-10, POV-12, POV-13, POV-20, POV-21, POV-24",
+POV-11-006,POV,POV-30,,,
+POV-12-001,POV,POV-04,,"POV-01, POV-10, POV-12, POV-13, POV-20, POV-21, POV-24, POV-28, POV-30",
+POV-12-002,POV,POV-04,,"POV-11, POV-18",
+POV-12-003,POV,POV-04,,,
+POV-12-004,POV,POV-04,država,,
+POV-12-005,POV,POV-03,,,
+POV-12-006,POV,POV-04,,POV-10,
+POV-12-007,POV,POV-04,,"POV-10, POV-11, POV-18",
+POV-12-008,POV,POV-04,,POV-18,
+POV-12-009,POV,POV-04,država,POV-18,
+POV-12-010,POV,POV-03,,POV-18,
+POV-12-011,POV,POV-08,,"POV-10, POV-18",
+POV-13-001,POV,POV-04,,"POV-02, POV-11, POV-18, POV-31",
+POV-13-002,POV,POV-04,,"POV-02, POV-31",
+POV-13-003,POV,POV-04,država,"POV-02, POV-31",
+POV-13-004,POV,POV-04,,"POV-02, POV-31",
+POV-13-005,POV,POV-04,,"POV-02, POV-10, POV-31",
+POV-13-006,POV,POV-04,,"POV-02, POV-11, POV-18",
+POV-13-007,POV,POV-04,,POV-02,
+POV-13-008,POV,POV-04,država,POV-02,
+POV-13-009,POV,POV-08,,"POV-02, POV-10",
+POV-13-010,POV,POV-03,,POV-02,
+POV-13-011,POV,POV-03,,POV-02,
+POV-14-001,POV,POV-04,,"POV-11, POV-18",
+POV-14-002,POV,POV-04,,,
+POV-14-003,POV,POV-04,država,,
+POV-14-004,POV,POV-03,,,
+POV-14-005,POV,POV-08,,POV-10,
+POV-14-006,POV,POV-03,,,
+POV-15-001,POV,POV-10,"hrvats, srednj","POV-01, POV-12, POV-13, POV-20, POV-21, POV-24, POV-28, POV-30",
+POV-15-002,POV,POV-12,,"POV-04, POV-11, POV-18",
+POV-15-003,POV,POV-14,,"POV-11, POV-18",
+POV-15-004,POV,POV-12,hrvats,"POV-10, POV-13, POV-20, POV-21, POV-24, POV-28",
+POV-15-005,POV,POV-14,,,
+POV-15-006,POV,POV-15,,,
+POV-15-007,POV,POV-15,,"POV-10, POV-11, POV-18",
+POV-15-008,POV,POV-10,srednj,POV-18,
+POV-15-009,POV,POV-14,,"POV-11, POV-18",
+POV-15-010,POV,POV-12,hrvats,"POV-10, POV-13, POV-18, POV-20, POV-21, POV-24, POV-28",
+POV-16-001,POV,POV-10,,POV-18,
+POV-16-002,POV,POV-15,,POV-18,
+POV-16-003,POV,POV-10,,"POV-02, POV-04, POV-11, POV-18, POV-31",
+POV-16-004,POV,POV-14,,"POV-02, POV-11, POV-18, POV-31",
+POV-16-005,POV,POV-10,hrvats,"POV-02, POV-12, POV-13, POV-20, POV-21, POV-24, POV-28, POV-31",
+POV-16-006,POV,POV-10,,"POV-02, POV-31",
+POV-16-007,POV,POV-15,,"POV-02, POV-31",
+POV-16-008,POV,POV-12,,"POV-02, POV-04, POV-11, POV-18",
+POV-16-009,POV,POV-14,,POV-02,
+POV-16-010,POV,POV-12,hrvats,"POV-02, POV-10, POV-13, POV-20, POV-21, POV-24, POV-28",
+POV-16-011,POV,POV-10,,POV-02,
+POV-17-001,POV,POV-15,,POV-02,
+POV-17-002,POV,POV-15,,"POV-02, POV-10, POV-11, POV-18",
+POV-17-003,POV,POV-12,,"POV-04, POV-11, POV-18",
+POV-17-004,POV,POV-14,,,
+POV-17-005,POV,POV-12,hrvats,"POV-10, POV-13, POV-20, POV-21, POV-24, POV-28",
+POV-17-006,POV,POV-14,,,
+POV-17-007,POV,POV-15,,,
+POV-17-008,POV,POV-15,,"POV-10, POV-11, POV-18",
+POV-18-001,POV,POV-21,hrvats,"POV-01, POV-10, POV-11, POV-12, POV-13, POV-18, POV-20, POV-24, POV-28, POV-30",
+POV-18-002,POV,POV-18,"društv, promje",POV-11,
+POV-18-003,POV,POV-18,,,
+POV-18-004,POV,POV-19,"ideolo, nacion",POV-17,
+POV-18-005,POV,POV-18,,"POV-10, POV-12, POV-13, POV-20, POV-21, POV-24, POV-28, POV-30",
+POV-18-006,POV,POV-18,"društv, promje",POV-11,
+POV-18-007,POV,POV-20,,POV-18,
+POV-18-008,POV,POV-19,"ideolo, nacion","POV-17, POV-18",
+POV-18-009,POV,POV-21,hrvats,"POV-10, POV-12, POV-13, POV-18, POV-20, POV-24, POV-28, POV-30",
+POV-19-001,POV,POV-18,"društv, promje","POV-02, POV-11, POV-31",
+POV-19-002,POV,POV-20,,"POV-02, POV-31",
+POV-19-003,POV,POV-19,"ideolo, nacion","POV-02, POV-17, POV-31",
+POV-19-004,POV,POV-17,,"POV-02, POV-31",
+POV-19-005,POV,POV-18,"društv, promje","POV-02, POV-11",
+POV-19-006,POV,POV-21,,POV-02,
+POV-19-007,POV,POV-19,"ideolo, nacion","POV-02, POV-17",
+POV-19-008,POV,POV-21,hrvats,"POV-02, POV-10, POV-12, POV-13, POV-20, POV-24, POV-28, POV-30",
+POV-19-009,POV,POV-18,"društv, promje",POV-11,
+POV-19-010,POV,POV-19,,,
+POV-19-011,POV,POV-19,"ideolo, nacion",POV-17,
+POV-19-012,POV,POV-19,,"POV-10, POV-12, POV-13, POV-20, POV-21, POV-24, POV-28, POV-30",
+POV-20-001,POV,POV-24,hrvats,"POV-01, POV-04, POV-10, POV-11, POV-12, POV-13, POV-18, POV-20, POV-21, POV-22, POV-25, POV-28, POV-30",
+POV-20-002,POV,POV-25,totali,,
+POV-20-003,POV,POV-29,,,
+POV-20-004,POV,POV-30,,,
+POV-20-005,POV,POV-29,,,
+POV-20-006,POV,POV-30,,,
+POV-20-007,POV,POV-24,hrvats,"POV-10, POV-12, POV-13, POV-20, POV-21, POV-28, POV-30",
+POV-20-008,POV,POV-28,,"POV-18, POV-25",
+POV-20-009,POV,POV-26,,POV-18,
+POV-20-010,POV,POV-30,,POV-18,
+POV-21-001,POV,POV-26,,POV-18,
+POV-21-002,POV,POV-30,,POV-18,
+POV-21-003,POV,POV-24,hrvats,"POV-10, POV-12, POV-13, POV-18, POV-20, POV-21, POV-28, POV-30",
+POV-21-004,POV,POV-26,,"POV-02, POV-25, POV-31",
+POV-21-005,POV,POV-23,,"POV-02, POV-31",
+POV-21-006,POV,POV-28,,"POV-02, POV-31",
+POV-21-007,POV,POV-29,,"POV-02, POV-31",
+POV-21-008,POV,POV-24,,"POV-02, POV-31",
+POV-21-009,POV,POV-24,hrvats,"POV-02, POV-10, POV-12, POV-13, POV-20, POV-21, POV-28, POV-30, POV-31",
+POV-21-010,POV,POV-28,,"POV-02, POV-25",
+POV-21-011,POV,POV-23,,POV-02,
+POV-21-012,POV,POV-28,,POV-02,
+POV-21-013,POV,POV-29,,POV-02,
+POV-21-014,POV,POV-24,,POV-02,
+POV-22-001,POV,POV-24,hrvats,"POV-02, POV-10, POV-12, POV-13, POV-20, POV-21, POV-28, POV-30",
+POV-22-002,POV,POV-25,totali,,
+POV-22-003,POV,POV-29,,,
+POV-22-004,POV,POV-30,,,
+POV-22-005,POV,POV-29,,,
+POV-22-006,POV,POV-30,,,
+POV-22-007,POV,POV-31,,"POV-10, POV-12, POV-13, POV-20, POV-21, POV-24, POV-28, POV-30",
+PSI-09-001,PSI,PSI-01,"predme, psihol","PSI-05, PSI-23",
+PSI-09-002,PSI,PSI-01,,PSI-06,
+PSI-09-003,PSI,PSI-01,"područ, psihol","PSI-08, PSI-17, PSI-19",
+PSI-09-004,PSI,PSI-04,,"PSI-01, PSI-05, PSI-23",
+PSI-09-005,PSI,PSI-05,istraž,"PSI-01, PSI-23",
+PSI-09-006,PSI,PSI-02,,"PSI-01, PSI-05, PSI-23",
+PSI-09-007,PSI,PSI-04,,"PSI-01, PSI-05, PSI-23",
+PSI-09-008,PSI,PSI-08,organi,"PSI-07, PSI-19",
+PSI-09-009,PSI,PSI-07,percep,PSI-19,
+PSI-09-010,PSI,PSI-11,pamćen,,
+PSI-09-011,PSI,PSI-11,zabora,,
+PSI-10-001,PSI,PSI-11,pamćen,"PSI-05, PSI-23",
+PSI-10-002,PSI,PSI-10,,PSI-01,
+PSI-10-003,PSI,PSI-13,emocij,,
+PSI-10-004,PSI,PSI-13,emocij,,
+PSI-10-005,PSI,PSI-13,emocij,"PSI-06, PSI-18",
+PSI-10-006,PSI,PSI-14,motiva,"PSI-06, PSI-13",
+PSI-10-007,PSI,PSI-15,,PSI-13,
+PSI-10-008,PSI,PSI-15,,,
+PSI-10-009,PSI,PSI-15,,,
+PSI-10-010,PSI,PSI-12,inteli,,
+PSI-10-011,PSI,PSI-12,inteli,PSI-17,
+PSI-10-012,PSI,PSI-12,inteli,PSI-06,
+PSI-11-001,PSI,PSI-12,inteli,"PSI-01, PSI-04",
+PSI-11-002,PSI,PSI-16,ličnos,,
+PSI-11-003,PSI,PSI-16,ličnos,PSI-19,
+PSI-11-004,PSI,PSI-16,ličnos,PSI-13,
+PSI-11-005,PSI,PSI-18,psihič,PSI-13,
+PSI-11-006,PSI,PSI-18,"psihič, zdravl",PSI-04,
+PSI-11-007,PSI,PSI-18,psihič,,
+PSI-11-008,PSI,PSI-17,razvoj,,
+PSI-11-009,PSI,PSI-17,razvoj,PSI-19,
+PSI-11-010,PSI,PSI-17,razvoj,,
+PSI-11-011,PSI,PSI-17,razvoj,,
+PSI-11-012,PSI,PSI-17,,,
+PSI-12-001,PSI,PSI-19,"atribu, percep, socija","PSI-07, PSI-16, PSI-22",
+PSI-12-002,PSI,PSI-19,"percep, socija","PSI-06, PSI-07",
+PSI-12-003,PSI,PSI-20,"predra, stavov, stereo",,
+PSI-12-004,PSI,PSI-20,predra,,
+PSI-12-005,PSI,PSI-20,"predra, stavov, stereo","PSI-07, PSI-11, PSI-13, PSI-19",
+PSI-12-006,PSI,PSI-20,"predra, stavov, stereo",PSI-06,
+PSI-12-007,PSI,PSI-20,"predra, stereo",,
+PSI-12-008,PSI,PSI-22,,PSI-16,
+PSI-12-009,PSI,PSI-22,,,
+PSI-12-010,PSI,PSI-22,,"PSI-12, PSI-19",
+PSI-12-011,PSI,PSI-21,,,
+PSI-12-012,PSI,PSI-21,,"PSI-06, PSI-19",
+PSI-13-001,PSI,PSI-21,,"PSI-06, PSI-20",
+PSI-13-002,PSI,PSI-22,,"PSI-05, PSI-23",
+PSI-13-003,PSI,PSI-22,,"PSI-05, PSI-23",
+PSI-13-004,PSI,PSI-21,,PSI-06,
+PSI-13-005,PSI,PSI-21,,PSI-06,
+PSI-13-006,PSI,PSI-21,,"PSI-06, PSI-17",
+PSI-13-007,PSI,PSI-22,,PSI-06,
+INF-09-001,INF,INF-01,"kompon, računa","INF-04, INF-14",
+INF-09-002,INF,INF-03,"datote, format","INF-01, INF-02, INF-18",
+INF-09-003,INF,INF-03,datote,,
+INF-09-004,INF,INF-05,brojev,"INF-02, INF-04, INF-07, INF-14, INF-18, INF-19, INF-22",
+INF-09-005,INF,INF-06,logičk,,
+INF-09-006,INF,INF-08,,,
+INF-09-007,INF,INF-14,"funkci, podata, standa","INF-02, INF-06, INF-07, INF-18",
+INF-09-008,INF,INF-17,algori,"INF-10, INF-13",
+INF-09-009,INF,INF-19,digita,"INF-20, INF-22",
+INF-09-010,INF,INF-20,"intern, usluge",,
+INF-09-011,INF,INF-20,,,
+INF-09-012,INF,INF-20,,"INF-01, INF-19",
+INF-09-013,INF,INF-22,identi,,
+PIG-09-001,PIG,PIG-03,,"PIG-01, PIG-04, PIG-20",
+PIG-09-002,PIG,PIG-01,politi,"PIG-04, PIG-20",
+PIG-09-003,PIG,PIG-03,,"PIG-01, PIG-04, PIG-18, PIG-20",
+PIG-09-004,PIG,PIG-03,,"PIG-01, PIG-04, PIG-18, PIG-20",
+PIG-09-005,PIG,PIG-03,,"PIG-01, PIG-04, PIG-20",
+PIG-09-006,PIG,PIG-03,,"PIG-01, PIG-04, PIG-20",
+PIG-09-007,PIG,PIG-05,sustav,"PIG-01, PIG-03, PIG-04, PIG-20",
+PIG-09-008,PIG,PIG-05,,"PIG-01, PIG-04, PIG-20",
+PIG-09-009,PIG,PIG-06,vlasti,"PIG-08, PIG-20",
+PIG-09-010,PIG,PIG-06,vlasti,"PIG-08, PIG-20",
+PIG-09-011,PIG,PIG-06,vlasti,"PIG-01, PIG-20",
+PIG-09-012,PIG,PIG-07,,"PIG-01, PIG-04, PIG-05, PIG-20",
+PIG-09-013,PIG,PIG-02,,"PIG-03, PIG-05",
+PIG-09-014,PIG,PIG-16,,,
+PIG-09-015,PIG,PIG-16,odgovo,"PIG-01, PIG-04, PIG-06, PIG-18, PIG-20, PIG-21",
+PIG-10-001,PIG,PIG-09,,,
+PIG-10-002,PIG,PIG-09,,,
+PIG-10-003,PIG,PIG-10,,"PIG-03, PIG-05",
+PIG-10-004,PIG,PIG-10,,"PIG-03, PIG-05",
+PIG-10-005,PIG,PIG-10,,,
+PIG-10-006,PIG,PIG-11,,,
+PIG-10-007,PIG,PIG-10,,,
+PIG-10-008,PIG,PIG-11,"konkur, poduze",,
+PIG-10-009,PIG,PIG-15,,,
+PIG-10-010,PIG,PIG-14,,"PIG-16, PIG-20, PIG-21",
+PIG-10-011,PIG,PIG-15,,PIG-07,
+PIG-10-012,PIG,PIG-15,,PIG-07,
+PIG-10-013,PIG,PIG-15,međuna,PIG-08,
+PIG-10-014,PIG,PIG-15,,"PIG-10, PIG-23",
+PIG-11-001,PIG,PIG-13,,"PIG-08, PIG-21",
+PIG-11-002,PIG,PIG-21,,,
+PIG-11-003,PIG,PIG-22,razvoj,,
+PIG-11-004,PIG,PIG-16,slobod,,
+PIG-11-005,PIG,PIG-16,slobod,"PIG-01, PIG-04, PIG-20, PIG-22",
+PIG-11-006,PIG,PIG-16,,,
+PIG-11-007,PIG,PIG-16,,"PIG-06, PIG-08",
+PIG-11-008,PIG,PIG-16,odgovo,"PIG-01, PIG-04, PIG-20, PIG-21",
+PIG-11-009,PIG,PIG-17,diskri,,
+PIG-11-010,PIG,PIG-18,,"PIG-03, PIG-22",
+PIG-11-011,PIG,PIG-18,sudjel,"PIG-03, PIG-21",
+PIG-11-012,PIG,PIG-19,mnijen,"PIG-01, PIG-04, PIG-20",
+PIG-12-001,PIG,PIG-06,"hrvats, vlasti","PIG-08, PIG-20",
+PIG-12-002,PIG,PIG-06,"hrvats, vlasti","PIG-08, PIG-20",
+PIG-12-003,PIG,PIG-06,"hrvats, vlasti","PIG-08, PIG-20",
+PIG-12-004,PIG,PIG-06,"hrvats, vlasti",PIG-20,
+PIG-12-005,PIG,PIG-06,hrvats,"PIG-01, PIG-03, PIG-04, PIG-05, PIG-20",
+PIG-12-006,PIG,PIG-06,hrvats,"PIG-03, PIG-05",
+PIG-12-007,PIG,PIG-06,hrvats,"PIG-01, PIG-04, PIG-20",
+PIG-12-008,PIG,PIG-06,hrvats,PIG-02,
+PIG-12-009,PIG,PIG-15,,"PIG-01, PIG-04, PIG-06, PIG-20",
+GEO-10-001,GEO,GEO-20,,"GEO-11, GEO-18",
+GEO-10-002,GEO,GEO-20,,GEO-21,
+GEO-10-003,GEO,GEO-20,global,"GEO-06, GEO-18",
+GEO-10-004,GEO,GEO-20,global,"GEO-16, GEO-17, GEO-18, GEO-19",
+GEO-10-005,GEO,GEO-20,global,"GEO-06, GEO-21",
+GEO-10-006,GEO,GEO-21,,,
+GEO-10-007,GEO,GEO-20,,"GEO-10, GEO-14, GEO-25",
+GEO-10-008,GEO,GEO-21,,GEO-19,
+GEO-10-009,GEO,GEO-20,,,
+GEO-10-010,GEO,GEO-21,,,
+GEO-10-011,GEO,GEO-20,,,
+GEO-11-001,GEO,GEO-12,,,
+GEO-11-002,GEO,GEO-14,"hrvats, stanov","GEO-10, GEO-22, GEO-25",
+GEO-11-003,GEO,GEO-12,,"GEO-03, GEO-04, GEO-08, GEO-15",
+GEO-11-004,GEO,GEO-12,demogr,"GEO-13, GEO-22, GEO-24",
+GEO-11-005,GEO,GEO-14,hrvats,"GEO-10, GEO-12, GEO-19, GEO-20, GEO-24, GEO-25",
+GEO-11-006,GEO,GEO-14,"migrac, stanov","GEO-13, GEO-22",
+GEO-12-001,GEO,GEO-05,,,
+GEO-13-001,GEO,GEO-05,,GEO-13,
+GEO-13-002,GEO,GEO-05,,,
+GEO-13-003,GEO,GEO-05,,,
+GEO-13-004,GEO,GEO-05,,,
+GEO-13-005,GEO,GEO-05,tekton,GEO-06,
+GEO-13-006,GEO,GEO-05,,GEO-06,
+GEO-13-007,GEO,GEO-05,,"GEO-04, GEO-06, GEO-10, GEO-14, GEO-15, GEO-25",
+GEO-13-008,GEO,GEO-05,,"GEO-04, GEO-21",
+GEO-13-009,GEO,GEO-08,dijagr,GEO-04,
+GEO-13-010,GEO,GEO-07,,,
+GEO-13-011,GEO,GEO-07,atmosf,"GEO-04, GEO-06, GEO-08, GEO-22",
+GEO-14-001,GEO,GEO-08,,,
+GEO-14-002,GEO,GEO-07,,,
+GEO-14-003,GEO,GEO-07,,,
+GEO-14-004,GEO,GEO-08,,,
+GEO-14-005,GEO,GEO-08,,"GEO-01, GEO-04, GEO-07",
+GEO-14-006,GEO,GEO-08,,GEO-22,
+GEO-14-007,GEO,GEO-07,,,
+GEO-14-008,GEO,GEO-07,,"GEO-06, GEO-22",
+GEO-14-009,GEO,GEO-07,,"GEO-08, GEO-22",
+GEO-14-010,GEO,GEO-07,,"GEO-08, GEO-22",
+GEO-14-011,GEO,GEO-07,,"GEO-19, GEO-20",
+GEO-14-012,GEO,GEO-09,,"GEO-03, GEO-19, GEO-24",
+GEO-14-013,GEO,GEO-09,,"GEO-11, GEO-18",
+GEO-14-014,GEO,GEO-09,,,
+GEO-15-001,GEO,GEO-09,,"GEO-06, GEO-10, GEO-14, GEO-25",
+GEO-15-002,GEO,GEO-09,,GEO-04,
+GEO-15-003,GEO,GEO-09,,,
+GEO-15-004,GEO,GEO-09,,,
+GEO-15-005,GEO,GEO-09,,,
+GEO-15-006,GEO,GEO-09,,"GEO-10, GEO-14, GEO-25",
+GEO-15-007,GEO,GEO-09,,,
+GEO-15-008,GEO,GEO-09,,"GEO-10, GEO-14, GEO-24, GEO-25",
+GEO-15-009,GEO,GEO-09,,"GEO-03, GEO-19, GEO-24",
+GEO-15-010,GEO,GEO-09,,"GEO-10, GEO-14, GEO-25",
+GEO-15-011,GEO,GEO-09,,GEO-19,
+GEO-15-012,GEO,GEO-09,,"GEO-10, GEO-14, GEO-19, GEO-25",
+GEO-15-013,GEO,GEO-09,,GEO-15,
+GEO-16-001,GEO,GEO-21,granic,"GEO-10, GEO-14, GEO-25",
+GEO-16-002,GEO,GEO-21,,,
+GEO-16-003,GEO,GEO-21,,,
+GEO-16-004,GEO,GEO-21,,"GEO-10, GEO-14, GEO-25",
+GEO-16-005,GEO,GEO-21,,,
+GEO-16-006,GEO,GEO-21,,,
+GEO-16-007,GEO,GEO-14,,"GEO-12, GEO-20",
+GEO-16-008,GEO,GEO-12,,"GEO-03, GEO-14, GEO-19, GEO-24",
+GEO-16-009,GEO,GEO-12,,"GEO-04, GEO-14, GEO-15",
+GEO-16-010,GEO,GEO-14,,GEO-22,
+GEO-16-011,GEO,GEO-14,"migrac, stanov","GEO-03, GEO-19, GEO-24",
+GEO-16-012,GEO,GEO-12,demogr,GEO-13,
+GEO-17-001,GEO,GEO-12,,,
+GEO-17-002,GEO,GEO-12,,,
+GEO-17-003,GEO,GEO-12,demogr,"GEO-03, GEO-06, GEO-13, GEO-19, GEO-20, GEO-24",
+GEO-17-004,GEO,GEO-12,,"GEO-04, GEO-15",
+GEO-17-005,GEO,GEO-12,,GEO-04,
+GEO-17-006,GEO,GEO-14,hrvats,"GEO-04, GEO-10, GEO-25",
+GEO-17-007,GEO,GEO-12,,"GEO-11, GEO-18",
+GEO-17-008,GEO,GEO-12,,,
+GEO-17-009,GEO,GEO-12,,GEO-21,
+GEO-17-010,GEO,GEO-12,,"GEO-10, GEO-11, GEO-18",
+GEO-18-001,GEO,GEO-12,,"GEO-04, GEO-22",
+GEO-18-002,GEO,GEO-12,,"GEO-03, GEO-19, GEO-24",
+GEO-18-003,GEO,GEO-15,naselj,,
+GEO-18-004,GEO,GEO-15,naselj,,
+GEO-18-005,GEO,GEO-15,naselj,"GEO-10, GEO-13, GEO-14, GEO-25",
+GEO-18-006,GEO,GEO-15,naselj,"GEO-10, GEO-13, GEO-14, GEO-25",
+GEO-18-007,GEO,GEO-15,urbani,,
+GEO-18-008,GEO,GEO-15,"naselj, urbani","GEO-03, GEO-13, GEO-19, GEO-20, GEO-24",
+GEO-18-009,GEO,GEO-15,,,
+GEO-18-010,GEO,GEO-15,naselj,"GEO-13, GEO-22",
+GEO-18-011,GEO,GEO-15,,,
+GEO-18-012,GEO,GEO-15,,,
+GEO-18-013,GEO,GEO-18,,"GEO-04, GEO-10, GEO-14, GEO-22, GEO-25",
+GEO-19-001,GEO,GEO-19,,GEO-22,
+GEO-19-002,GEO,GEO-17,,"GEO-03, GEO-19, GEO-20, GEO-24",
+GEO-19-003,GEO,GEO-17,,,
+GEO-19-004,GEO,GEO-17,,GEO-13,
+GEO-19-005,GEO,GEO-20,,GEO-12,
+GEO-19-006,GEO,GEO-17,energi,,
+GEO-19-007,GEO,GEO-17,energi,"GEO-03, GEO-19, GEO-24",
+GEO-19-008,GEO,GEO-17,indust,,
+GEO-19-009,GEO,GEO-17,indust,"GEO-03, GEO-19, GEO-24",
+GEO-19-010,GEO,GEO-17,indust,GEO-06,
+GEO-19-011,GEO,GEO-17,indust,GEO-20,
+GEO-19-012,GEO,GEO-19,,,
+GEO-19-013,GEO,GEO-19,,GEO-14,
+GEO-19-014,GEO,GEO-19,,,
+GEO-20-001,GEO,GEO-19,,GEO-20,
+GEO-20-002,GEO,GEO-19,,"GEO-10, GEO-14, GEO-25",
+GEO-20-003,GEO,GEO-19,,,
+GEO-20-004,GEO,GEO-19,,GEO-20,
+GEO-20-005,GEO,GEO-19,"prosto, turiza","GEO-03, GEO-22, GEO-24",
+GEO-20-006,GEO,GEO-18,promet,,
+GEO-20-007,GEO,GEO-18,"promet, trgovi",,
+GEO-20-008,GEO,GEO-18,"svjets, trgovi",GEO-11,
+GEO-20-009,GEO,GEO-19,prosto,"GEO-03, GEO-10, GEO-14, GEO-22, GEO-24, GEO-25",
+GEO-20-010,GEO,GEO-17,,,
+GEO-20-011,GEO,GEO-19,,,
+GEO-20-012,GEO,GEO-19,,"GEO-13, GEO-14",
+GEO-21-001,GEO,GEO-01,,GEO-05,
+GEO-21-002,GEO,GEO-01,,GEO-04,
+GEO-21-003,GEO,GEO-01,,GEO-13,
+GEO-22-001,GEO,GEO-24,zaštit,"GEO-10, GEO-14, GEO-25",
+GEO-22-002,GEO,GEO-24,,"GEO-10, GEO-14, GEO-25",
+GEO-22-003,GEO,GEO-24,,,
+GEO-22-004,GEO,GEO-22,,,
+GEO-22-005,GEO,GEO-22,prirod,GEO-23,
+GEO-22-006,GEO,GEO-22,prirod,"GEO-10, GEO-14, GEO-24, GEO-25",
+GEO-22-007,GEO,GEO-24,,"GEO-10, GEO-14, GEO-25",
+GEO-22-008,GEO,GEO-22,,"GEO-19, GEO-20",
+GEO-22-009,GEO,GEO-22,,"GEO-10, GEO-14, GEO-19, GEO-25",
+GEO-23-001,GEO,GEO-23,otpado,"GEO-10, GEO-14, GEO-25",
+GEO-23-002,GEO,GEO-09,,GEO-17,
+GEO-23-003,GEO,GEO-18,,,
+GEO-23-004,GEO,GEO-22,opasno,,
+GEO-23-005,GEO,GEO-22,,GEO-24,
+GEO-23-006,GEO,GEO-09,,GEO-24,
+GEO-23-007,GEO,GEO-16,,,
+GEO-23-008,GEO,GEO-09,,,
+GEO-23-009,GEO,GEO-09,,,
+GEO-23-010,GEO,GEO-22,prirod,GEO-19,
+GEO-23-011,GEO,GEO-09,,GEO-04,
+GEO-23-012,GEO,GEO-23,,GEO-06,
+GEO-23-013,GEO,GEO-24,održiv,GEO-12,
+GEO-24-001,GEO,GEO-24,održiv,,
+GEO-24-002,GEO,GEO-23,,GEO-18,
+GEO-24-003,GEO,GEO-17,,,
+GEO-24-004,GEO,GEO-22,,"GEO-10, GEO-14, GEO-24, GEO-25",
+GEO-24-005,GEO,GEO-17,indust,GEO-18,
+GEO-24-006,GEO,GEO-22,,"GEO-03, GEO-14, GEO-19, GEO-24",
+GEO-24-007,GEO,GEO-23,,,
+GEO-24-008,GEO,GEO-23,otpado,,
+GEO-24-009,GEO,GEO-23,,,
+GEO-24-010,GEO,GEO-22,,"GEO-10, GEO-14, GEO-20, GEO-24, GEO-25",
+GEO-24-011,GEO,GEO-23,,GEO-24,
+GEO-24-012,GEO,GEO-19,,"GEO-20, GEO-22, GEO-24",
+GEO-24-013,GEO,GEO-16,,,
+GEO-25-001,GEO,GEO-16,"poljop, prehra",,
+GEO-25-002,GEO,GEO-16,,GEO-20,
+GEO-25-003,GEO,GEO-16,poljop,"GEO-04, GEO-20, GEO-22",
+GRK-09-001,GRK,GRK-11,rečeni,GRK-10,
+GRK-09-002,GRK,GRK-11,rečeni,GRK-10,
+GRK-09-003,GRK,GRK-15,izvorn,GRK-14,
+GRK-09-004,GRK,GRK-15,,,
+GRK-09-005,GRK,GRK-13,kontek,"GRK-10, GRK-11, GRK-21",
+GRK-09-006,GRK,GRK-13,,"GRK-10, GRK-11, GRK-12",
+GRK-09-007,GRK,GRK-13,,"GRK-10, GRK-11",
+GRK-09-008,GRK,GRK-18,,,
+GRK-09-009,GRK,GRK-21,,,
+GRK-09-010,GRK,GRK-21,,,
+GRK-09-011,GRK,GRK-21,,,
+GRK-10-001,GRK,GRK-21,,GRK-20,
+GRK-10-002,GRK,GRK-21,,GRK-20,
+GRK-10-003,GRK,GRK-18,,,
+GRK-10-004,GRK,GRK-18,,,
+GRK-10-005,GRK,GRK-18,,,
+GRK-10-006,GRK,GRK-18,,,
+GRK-10-007,GRK,GRK-01,,,
+GRK-10-008,GRK,GRK-01,,,
+GRK-10-009,GRK,GRK-03,,GRK-05,
+GRK-10-010,GRK,GRK-03,,GRK-05,
+GRK-10-011,GRK,GRK-03,,GRK-05,
+GRK-10-012,GRK,GRK-13,,,
+GRK-10-013,GRK,GRK-13,,,
+GRK-10-014,GRK,GRK-14,,,
+GRK-11-001,GRK,GRK-18,,GRK-20,
+GRK-11-002,GRK,GRK-18,,,
+GRK-11-003,GRK,GRK-18,,,
+GRK-11-004,GRK,GRK-21,,,
+GRK-11-005,GRK,GRK-16,mitolo,,
+GRK-11-006,GRK,GRK-16,mitolo,,
+GRK-11-007,GRK,GRK-16,mitolo,,
+GRK-11-008,GRK,GRK-16,,,
+GRK-11-009,GRK,GRK-16,mitolo,,
+GRK-11-010,GRK,GRK-17,,,
+GRK-11-011,GRK,GRK-17,ustano,,
+GRK-11-012,GRK,GRK-17,,GRK-16,
+GRK-11-013,GRK,GRK-17,,,
+GRK-11-014,GRK,GRK-17,svakod,,
+GRK-11-015,GRK,GRK-17,,,
+GRK-11-016,GRK,GRK-17,,,
+GRK-12-001,GRK,GRK-17,,GRK-20,
+GRK-12-002,GRK,GRK-17,,GRK-20,
+GRK-12-003,GRK,GRK-17,,GRK-20,
+GRK-12-004,GRK,GRK-17,,,
+GRK-12-005,GRK,GRK-17,,GRK-14,
+GRK-12-006,GRK,GRK-17,,GRK-14,
+GRK-12-007,GRK,GRK-17,,GRK-14,
+TAL-A-09-001,TAL-A,TALA-14,,,
+TAL-A-09-002,TAL-A,TALA-13,,,
+TAL-A-10-001,TAL-A,TALA-12,,,
+TAL-A-10-002,TAL-A,TALA-12,,,
+TAL-A-10-003,TAL-A,TALA-13,,,
+TAL-A-10-004,TAL-A,TALA-12,zaklju,,
+TAL-A-10-005,TAL-A,TALA-14,,,
+TAL-A-10-006,TAL-A,TALA-14,teksta,,
+TAL-A-10-007,TAL-A,TALA-17,,,
+TAL-A-10-008,TAL-A,TALA-16,,,
+TAL-A-10-009,TAL-A,TALA-17,,,
+TAL-A-10-010,TAL-A,TALA-17,,,
+TAL-A-10-011,TAL-A,TALA-15,,TALA-12,
+TAL-A-11-001,TAL-A,TALA-18,,"TALA-01, TALA-11",
+TAL-A-11-002,TAL-A,TALA-19,,TALA-14,
+TAL-A-11-003,TAL-A,TALA-19,,,
+TAL-A-11-004,TAL-A,TALA-19,,TALA-02,
+TAL-A-11-005,TAL-A,TALA-19,,,
+TAL-A-11-006,TAL-A,TALA-18,,,
+TAL-A-11-007,TAL-A,TALA-19,povezi,"TALA-05, TALA-11, TALA-14",
+TAL-A-11-008,TAL-A,TALA-19,,TALA-11,
+TAL-A-11-009,TAL-A,TALA-04,,TALA-11,
+TAL-B-34-001,TAL-B,TALB-12,,,
+TAL-B-34-002,TAL-B,TALB-12,,,
+TAL-B-35-001,TAL-B,TALB-11,,,
+TAL-B-35-002,TAL-B,TALB-11,,,
+TAL-B-35-003,TAL-B,TALB-11,,,
+TAL-B-35-004,TAL-B,TALB-11,,,
+TAL-B-35-005,TAL-B,TALB-11,,TALB-14,
+TAL-B-35-006,TAL-B,TALB-12,,,
+TAL-B-35-007,TAL-B,TALB-12,teksta,,
+TAL-B-35-008,TAL-B,TALB-15,,TALB-13,
+TAL-B-35-009,TAL-B,TALB-16,,TALB-13,
+TAL-B-35-010,TAL-B,TALB-15,,,
+TAL-B-35-011,TAL-B,TALB-15,,,
+TAL-B-35-012,TAL-B,TALB-15,,TALB-16,
+TAL-B-35-013,TAL-B,TALB-15,,,
+TAL-B-36-001,TAL-B,TALB-13,slušan,,
+TAL-B-36-002,TAL-B,TALB-14,,,
+TAL-B-36-003,TAL-B,TALB-13,,,
+TAL-B-36-004,TAL-B,TALB-13,,,
+TAL-B-36-005,TAL-B,TALB-14,,,
+TAL-B-36-006,TAL-B,TALB-13,,,
+GLU-09-001,GLU,GLU-02,,GLU-05,
+GLU-09-002,GLU,GLU-02,,,
+GLU-09-003,GLU,GLU-02,,,
+GLU-09-004,GLU,GLU-02,,,
+GLU-09-005,GLU,GLU-05,,,
+GLU-09-006,GLU,GLU-08,,"GLU-21, GLU-22",
+GLU-09-007,GLU,GLU-12,,,
+GLU-09-008,GLU,GLU-13,,GLU-21,
+GLU-09-009,GLU,GLU-08,,,
+GLU-09-010,GLU,GLU-02,,,
+GLU-09-011,GLU,GLU-19,,GLU-17,
+GLU-09-012,GLU,GLU-19,stolje,GLU-18,
+GLU-09-013,GLU,GLU-17,hrvats,,
+GLU-10-001,GLU,GLU-22,,"GLU-02, GLU-03, GLU-05",
+GLU-10-002,GLU,GLU-22,,,
+GLU-10-003,GLU,GLU-22,,,
+GLU-10-004,GLU,GLU-22,oblika,GLU-21,
+GLU-10-005,GLU,GLU-22,,GLU-21,
+GLU-10-006,GLU,GLU-22,,GLU-17,
+GLU-10-007,GLU,GLU-23,,,
+GLU-10-008,GLU,GLU-22,,,
+GLU-10-009,GLU,GLU-22,,"GLU-17, GLU-20",
+GLU-10-010,GLU,GLU-21,razdob,,
+VJE-09-001,VJE,VJE-03,religi,VJE-01,
+VJE-09-002,VJE,VJE-01,religi,VJE-03,
+VJE-09-003,VJE,VJE-03,religi,"VJE-01, VJE-18",
+VJE-09-004,VJE,VJE-03,religi,VJE-01,
+VJE-09-005,VJE,VJE-03,religi,"VJE-01, VJE-20",
+VJE-09-006,VJE,VJE-07,biblij,,
+VJE-09-007,VJE,VJE-07,biblij,VJE-20,
+VJE-09-008,VJE,VJE-07,biblij,,
+VJE-09-009,VJE,VJE-07,"biblij, knjige, knjiže",,
+VJE-09-010,VJE,VJE-07,biblij,,
+VJE-09-011,VJE,VJE-07,,,
+VJE-09-012,VJE,VJE-07,biblij,VJE-12,
+VJE-09-013,VJE,VJE-07,biblij,VJE-20,
+VJE-09-014,VJE,VJE-04,,"VJE-03, VJE-07, VJE-17",
+VJE-09-015,VJE,VJE-04,,"VJE-03, VJE-17",
+VJE-09-016,VJE,VJE-04,stvara,"VJE-03, VJE-07, VJE-17",
+VJE-09-017,VJE,VJE-04,stvara,"VJE-03, VJE-07, VJE-17",
+VJE-09-018,VJE,VJE-04,slobod,,
+VJE-09-019,VJE,VJE-04,slobod,,
+VJE-09-020,VJE,VJE-04,slobod,,
+VJE-10-001,VJE,VJE-15,,VJE-04,
+VJE-10-002,VJE,VJE-15,,VJE-09,
+VJE-10-003,VJE,VJE-15,,VJE-09,
+VJE-10-004,VJE,VJE-01,,VJE-20,
+VJE-10-005,VJE,VJE-01,,VJE-20,
+VJE-10-006,VJE,VJE-21,,,
+VJE-10-007,VJE,VJE-02,,VJE-21,
+VJE-10-008,VJE,VJE-01,,,
+VJE-10-009,VJE,VJE-02,,,
+VJE-10-010,VJE,VJE-01,,,
+VJE-10-011,VJE,VJE-01,,,
+VJE-10-012,VJE,VJE-01,,VJE-07,
+VJE-10-013,VJE,VJE-06,,,
+VJE-10-014,VJE,VJE-06,,VJE-07,
+VJE-10-015,VJE,VJE-06,,VJE-07,
+VJE-10-016,VJE,VJE-06,,"VJE-07, VJE-08",
+VJE-10-017,VJE,VJE-09,,,
+VJE-10-018,VJE,VJE-10,,VJE-20,
+VJE-10-019,VJE,VJE-09,,VJE-20,
+VJE-10-020,VJE,VJE-09,isusov,"VJE-04, VJE-07",
+VJE-10-021,VJE,VJE-09,"evanđe, isusov",,
+VJE-10-022,VJE,VJE-06,,VJE-20,
+VJE-10-023,VJE,VJE-12,,"VJE-07, VJE-20",
+VJE-10-024,VJE,VJE-12,sakram,,
+VJE-10-025,VJE,VJE-12,sakram,,
+VJE-11-001,VJE,VJE-12,,VJE-18,
+VJE-11-002,VJE,VJE-18,,,
+VJE-11-003,VJE,VJE-12,,,
+VJE-11-004,VJE,VJE-12,sakram,VJE-07,
+VJE-11-005,VJE,VJE-12,sakram,,
+VJE-11-006,VJE,VJE-18,,,
+VJE-11-007,VJE,VJE-12,,VJE-21,
+VJE-11-008,VJE,VJE-12,,VJE-21,
+VJE-11-009,VJE,VJE-12,sakram,VJE-20,
+VJE-11-010,VJE,VJE-12,sakram,,
+VJE-11-011,VJE,VJE-12,sakram,,
+VJE-11-012,VJE,VJE-12,sakram,,
+VJE-11-013,VJE,VJE-01,,,
+VJE-11-014,VJE,VJE-01,,"VJE-08, VJE-11",
+VJE-11-015,VJE,VJE-01,,VJE-09,
+VJE-11-016,VJE,VJE-09,isusov,,
+VJE-11-017,VJE,VJE-09,isusov,,
+VJE-11-018,VJE,VJE-09,isusov,,
+VJE-11-019,VJE,VJE-10,kristo,,
+VJE-11-020,VJE,VJE-09,,VJE-12,
+VJE-11-021,VJE,VJE-09,,"VJE-07, VJE-12",
+VJE-11-022,VJE,VJE-12,,,
+VJE-11-023,VJE,VJE-12,,,
+VJE-11-024,VJE,VJE-12,,VJE-15,
+VJE-11-025,VJE,VJE-12,sakram,VJE-07,
+VJE-11-026,VJE,VJE-10,,,
+VJE-11-027,VJE,VJE-12,sakram,,
+VJE-11-028,VJE,VJE-10,,"VJE-15, VJE-20",
+VJE-11-029,VJE,VJE-12,,"VJE-04, VJE-15",
+VJE-12-001,VJE,VJE-11,,"VJE-07, VJE-20",
+VJE-12-002,VJE,VJE-11,,VJE-07,
+VJE-12-003,VJE,VJE-12,,"VJE-03, VJE-07, VJE-17",
+VJE-12-004,VJE,VJE-11,,VJE-20,
+VJE-12-005,VJE,VJE-11,,"VJE-10, VJE-20",
+VJE-12-006,VJE,VJE-14,,"VJE-18, VJE-20",
+VJE-12-007,VJE,VJE-14,,,
+VJE-12-008,VJE,VJE-14,,VJE-20,
+VJE-12-009,VJE,VJE-14,,"VJE-01, VJE-03",
+VJE-12-010,VJE,VJE-14,,,
+VJE-12-011,VJE,VJE-14,,,
+VJE-12-012,VJE,VJE-13,,VJE-20,
+VJE-12-013,VJE,VJE-14,,VJE-20,
+VJE-12-014,VJE,VJE-14,,VJE-20,
+VJE-12-015,VJE,VJE-14,,,
+VJE-12-016,VJE,VJE-13,,VJE-04,
+VJE-12-017,VJE,VJE-14,,,
+VJE-12-018,VJE,VJE-17,,,
+VJE-13-001,VJE,VJE-14,,"VJE-04, VJE-20",
+VJE-13-002,VJE,VJE-15,,VJE-04,
+VJE-13-003,VJE,VJE-14,,,
+VJE-13-004,VJE,VJE-17,,,
+VJE-13-005,VJE,VJE-16,,,
+VJE-13-006,VJE,VJE-17,,,
+VJE-13-007,VJE,VJE-13,grijeh,,
+VJE-13-008,VJE,VJE-13,,,
+VJE-13-009,VJE,VJE-13,savjes,,
+VJE-13-010,VJE,VJE-16,solida,,
+VJE-13-011,VJE,VJE-14,,VJE-07,
+VJE-13-012,VJE,VJE-16,socija,,
+VJE-13-013,VJE,VJE-16,socija,"VJE-20, VJE-21",
+VJE-13-014,VJE,VJE-17,,,
+VJE-13-015,VJE,VJE-16,,,
+VJE-13-016,VJE,VJE-17,,,
+VJE-13-017,VJE,VJE-14,,VJE-20,
+VJE-14-001,VJE,VJE-18,zajedn,,
+VJE-14-002,VJE,VJE-18,zajedn,VJE-20,
+VJE-14-003,VJE,VJE-18,,VJE-20,
+VJE-14-004,VJE,VJE-18,,,
+VJE-14-005,VJE,VJE-18,,,
+VJE-14-006,VJE,VJE-18,,VJE-20,
+VJE-14-007,VJE,VJE-18,,,
+VJE-14-008,VJE,VJE-18,,VJE-20,
+VJE-14-009,VJE,VJE-20,kršćan,"VJE-01, VJE-03",
+VJE-14-010,VJE,VJE-21,,,
+VJE-14-011,VJE,VJE-20,,,
+VJE-14-012,VJE,VJE-20,kršćan,,
+VJE-14-013,VJE,VJE-20,hrvats,,
+VJE-14-014,VJE,VJE-19,,,
+VJE-14-015,VJE,VJE-20,,,
+VJE-14-016,VJE,VJE-21,,,
+VJE-14-017,VJE,VJE-18,,,
+VJE-14-018,VJE,VJE-19,,,
+VJE-14-019,VJE,VJE-21,,,
+VJE-14-020,VJE,VJE-21,,,
+VJE-14-021,VJE,VJE-20,kršćan,,
+VJE-14-022,VJE,VJE-20,,,
+VJE-14-023,VJE,VJE-20,hrvats,VJE-14,
+VJE-14-024,VJE,VJE-20,hrvats,,
+VJE-15-001,VJE,VJE-19,,,
+ETI-09-001,ETI,ETI-07,,"ETI-06, ETI-15",
+ETI-09-002,ETI,ETI-07,,"ETI-06, ETI-15",
+ETI-09-003,ETI,ETI-07,,"ETI-06, ETI-15",
+ETI-09-004,ETI,ETI-06,,,
+ETI-09-005,ETI,ETI-06,,,
+ETI-09-006,ETI,ETI-06,,,
+ETI-09-007,ETI,ETI-06,,ETI-20,
+ETI-09-008,ETI,ETI-04,,,
+ETI-09-009,ETI,ETI-04,,,
+ETI-10-001,ETI,ETI-04,,,
+ETI-10-002,ETI,ETI-04,,ETI-20,
+ETI-10-003,ETI,ETI-04,,"ETI-06, ETI-15",
+ETI-10-004,ETI,ETI-04,,"ETI-06, ETI-15",
+ETI-10-005,ETI,ETI-04,,"ETI-06, ETI-15",
+ETI-10-006,ETI,ETI-04,,"ETI-06, ETI-09, ETI-15",
+ETI-10-007,ETI,ETI-04,,ETI-09,
+ETI-10-008,ETI,ETI-04,,"ETI-06, ETI-09, ETI-15",
+ETI-10-009,ETI,ETI-04,,"ETI-06, ETI-09, ETI-15",
+ETI-10-010,ETI,ETI-04,,"ETI-06, ETI-09, ETI-15, ETI-20",
+ETI-11-001,ETI,ETI-04,,,
+ETI-11-002,ETI,ETI-04,,,
+ETI-11-003,ETI,ETI-03,,"ETI-06, ETI-15",
+ETI-11-004,ETI,ETI-03,,"ETI-06, ETI-15",
+ETI-11-005,ETI,ETI-06,moraln,"ETI-15, ETI-20",
+ETI-11-006,ETI,ETI-06,moraln,ETI-15,
+ETI-11-007,ETI,ETI-06,,,
+ETI-11-008,ETI,ETI-06,moraln,ETI-15,
+ETI-11-009,ETI,ETI-06,moraln,"ETI-15, ETI-20",
+ETI-11-010,ETI,ETI-06,moraln,"ETI-03, ETI-09, ETI-11, ETI-14, ETI-15",
+ETI-11-011,ETI,ETI-04,,"ETI-03, ETI-09, ETI-11, ETI-14",
+ETI-11-012,ETI,ETI-06,moraln,"ETI-03, ETI-09, ETI-11, ETI-14, ETI-15",
+ETI-11-013,ETI,ETI-06,moraln,"ETI-03, ETI-09, ETI-11, ETI-14, ETI-15",
+ETI-12-001,ETI,ETI-01,,"ETI-03, ETI-06, ETI-09, ETI-11, ETI-14, ETI-15, ETI-20",
+ETI-12-002,ETI,ETI-01,,"ETI-06, ETI-15",
+ETI-12-003,ETI,ETI-07,poslje,,
+ETI-12-004,ETI,ETI-07,,"ETI-06, ETI-15, ETI-17",
+ETI-12-005,ETI,ETI-01,,"ETI-06, ETI-15, ETI-20",
+ETI-12-006,ETI,ETI-04,,,
+ETI-12-007,ETI,ETI-04,,,
+ETI-12-008,ETI,ETI-06,moraln,ETI-15,
+ETI-12-009,ETI,ETI-01,,"ETI-06, ETI-15, ETI-20",
+ETI-13-001,ETI,ETI-04,,"ETI-06, ETI-15",
+ETI-13-002,ETI,ETI-06,moraln,ETI-15,
+ETI-13-003,ETI,ETI-01,,"ETI-06, ETI-15, ETI-20",
+ETI-13-004,ETI,ETI-01,,,
+ETI-13-005,ETI,ETI-07,,,
+ETI-13-006,ETI,ETI-01,,"ETI-06, ETI-15",
+ETI-13-007,ETI,ETI-01,,"ETI-06, ETI-15, ETI-20",
+ETI-14-001,ETI,ETI-19,,"ETI-01, ETI-02, ETI-06, ETI-15, ETI-16",
+ETI-14-002,ETI,ETI-17,,"ETI-02, ETI-06, ETI-15",
+ETI-14-003,ETI,ETI-18,,"ETI-06, ETI-13, ETI-15",
+ETI-14-004,ETI,ETI-17,,"ETI-06, ETI-15",
+ETI-14-005,ETI,ETI-18,,"ETI-01, ETI-02, ETI-07, ETI-16",
+ETI-14-006,ETI,ETI-17,,"ETI-06, ETI-15",
+ETI-14-007,ETI,ETI-17,,"ETI-06, ETI-15, ETI-20",
+ETI-14-008,ETI,ETI-17,,,
+ETI-14-009,ETI,ETI-17,,"ETI-06, ETI-15",
+ETI-14-010,ETI,ETI-17,,"ETI-06, ETI-15",
+ETI-14-011,ETI,ETI-17,etički,ETI-18,
+ETI-14-012,ETI,ETI-18,argume,,
+CES-09-001,CES,CES-02,,,
+CES-09-002,CES,CES-03,,,
+CES-09-003,CES,CES-01,,,
+CES-09-004,CES,CES-05,,,
+CES-09-005,CES,CES-03,,,
+CES-09-006,CES,CES-03,,,
+CES-09-007,CES,CES-01,,,
+CES-09-008,CES,CES-01,,,
+CES-09-009,CES,CES-01,,,
+CES-09-010,CES,CES-01,,,
+CES-09-011,CES,CES-01,,,
+CES-09-012,CES,CES-01,,,
+CES-09-013,CES,CES-01,,,
+CES-09-014,CES,CES-01,,CES-05,
+CES-09-015,CES,CES-01,,,
+CES-09-016,CES,CES-01,,,
+CES-09-017,CES,CES-01,,,
+CES-09-018,CES,CES-01,,,
+CES-09-019,CES,CES-06,,,
+CES-10-001,CES,CES-10,,CES-09,
+CES-10-002,CES,CES-15,,,
+CES-10-003,CES,CES-09,,,
+CES-10-004,CES,CES-14,,,
+CES-11-001,CES,CES-16,,,
+CES-11-002,CES,CES-17,,,
+CES-11-003,CES,CES-16,,,
+CES-11-004,CES,CES-17,,,
+CES-11-005,CES,CES-16,,,
+CES-11-006,CES,CES-17,,,
+CES-11-007,CES,CES-17,,,
+SRP-15-001,SRP,SRP-07,,,
+SRP-15-002,SRP,SRP-07,,,
+SRP-15-003,SRP,SRP-07,,,
+SRP-15-004,SRP,SRP-07,,,
+SRP-15-005,SRP,SRP-07,,,
+SRP-15-006,SRP,SRP-07,,,
+SRP-15-007,SRP,SRP-07,,,
+SRP-15-008,SRP,SRP-07,,,
+SRP-15-009,SRP,SRP-07,,,
+SRP-15-010,SRP,SRP-07,,,
+SRP-15-011,SRP,SRP-07,,,
+SRP-15-012,SRP,SRP-16,,,
+SRP-15-013,SRP,SRP-16,,,
+SRP-15-014,SRP,SRP-16,,,
+SRP-16-001,SRP,SRP-16,,,
+SRP-16-002,SRP,SRP-16,,,
+SRP-16-003,SRP,SRP-17,,,
+SRP-16-004,SRP,SRP-16,,,
+SRP-16-005,SRP,SRP-17,,,
+SRP-16-006,SRP,SRP-16,,,
+SRP-16-007,SRP,SRP-16,,,
+SRP-16-008,SRP,SRP-17,,,
+SRP-16-009,SRP,SRP-08,,,
+SRP-16-010,SRP,SRP-08,,,
+SRP-16-011,SRP,SRP-08,,,
+SRP-16-012,SRP,SRP-08,,,
+SRP-16-013,SRP,SRP-08,,,
+SRP-16-014,SRP,SRP-08,,,
+SRP-16-015,SRP,SRP-08,,,
+SRP-16-016,SRP,SRP-08,,,
+SRP-16-017,SRP,SRP-08,,,
+SRP-16-018,SRP,SRP-08,,,
+SRP-16-019,SRP,SRP-08,,,
+SRP-16-020,SRP,SRP-08,,,
+SRP-17-001,SRP,SRP-09,,,
+SRP-17-002,SRP,SRP-09,,,
+SRP-17-003,SRP,SRP-09,,,
+SRP-17-004,SRP,SRP-09,,,
+SRP-17-005,SRP,SRP-09,,,
+SRP-17-006,SRP,SRP-09,,,
+SRP-17-007,SRP,SRP-09,,,
+SRP-17-008,SRP,SRP-09,,,
+SRP-17-009,SRP,SRP-09,,,
+SRP-17-010,SRP,SRP-09,,,
+SRP-17-011,SRP,SRP-09,,,
+SRP-17-012,SRP,SRP-10,,,
+SRP-17-013,SRP,SRP-10,,,
+SRP-17-014,SRP,SRP-10,,,
+SRP-17-015,SRP,SRP-10,,,
+SRP-17-016,SRP,SRP-10,,,
+SRP-17-017,SRP,SRP-10,,,
+SRP-17-018,SRP,SRP-10,,,
+SRP-18-001,SRP,SRP-10,,,
+SRP-18-002,SRP,SRP-10,,,
+SRP-18-003,SRP,SRP-10,,,
+SRP-18-004,SRP,SRP-15,,,
+SRP-18-005,SRP,SRP-15,,,
+SRP-18-006,SRP,SRP-10,,,
+SRP-18-007,SRP,SRP-10,,,
+SRP-18-008,SRP,SRP-15,,,
+SRP-18-009,SRP,SRP-10,,,
+SRP-18-010,SRP,SRP-15,,,
+SRP-18-011,SRP,SRP-10,,,
+SRP-18-012,SRP,SRP-10,,,
+SRP-18-013,SRP,SRP-10,,,
+SRP-18-014,SRP,SRP-15,,,
+SRP-18-015,SRP,SRP-10,,,
+SRP-19-001,SRP,SRP-11,,,
+SRP-19-002,SRP,SRP-11,,,
+SRP-19-003,SRP,SRP-11,,,
+SRP-19-004,SRP,SRP-11,,,
+SRP-19-005,SRP,SRP-11,,,
+SRP-19-006,SRP,SRP-11,,,
+SRP-19-007,SRP,SRP-11,,,
+SRP-19-008,SRP,SRP-11,,,
+SRP-19-009,SRP,SRP-11,,,
+SRP-19-010,SRP,SRP-12,,,
+SRP-19-011,SRP,SRP-12,,,
+SRP-19-012,SRP,SRP-12,,,
+SRP-19-013,SRP,SRP-12,,,
+SRP-19-014,SRP,SRP-12,,,
+SRP-19-015,SRP,SRP-12,,,
+SRP-19-016,SRP,SRP-12,,,
+SRP-19-017,SRP,SRP-12,,,
+SRP-20-001,SRP,SRP-12,,,
+SRP-20-002,SRP,SRP-12,,,
+SRP-20-003,SRP,SRP-12,,,
+SRP-20-004,SRP,SRP-13,,,
+SRP-20-005,SRP,SRP-13,,,
+SRP-20-006,SRP,SRP-13,,,
+SRP-20-007,SRP,SRP-13,,,
+SRP-20-008,SRP,SRP-13,,,
+SRP-20-009,SRP,SRP-13,,,
+SRP-20-010,SRP,SRP-13,,,
+SRP-20-011,SRP,SRP-13,,,
+SRP-20-012,SRP,SRP-13,,,
+SRP-20-013,SRP,SRP-14,,,
+SRP-20-014,SRP,SRP-14,,,
+SRP-20-015,SRP,SRP-14,,,
+SRP-21-001,SRP,SRP-14,,,
+SRP-21-002,SRP,SRP-14,,,
+SRP-21-003,SRP,SRP-14,,,
+SRP-21-004,SRP,SRP-14,,,
+SRP-21-005,SRP,SRP-14,,,
+SRP-21-006,SRP,SRP-14,,,
+SRP-21-007,SRP,SRP-01,,,
+SRP-21-008,SRP,SRP-01,,,
+SRP-21-009,SRP,SRP-02,,,
+SRP-21-010,SRP,SRP-02,,,
+SRP-21-011,SRP,SRP-02,,,
+SRP-22-001,SRP,SRP-03,,,
+SRP-22-002,SRP,SRP-03,,,
+SRP-22-003,SRP,SRP-03,,,
+SRP-22-004,SRP,SRP-03,,,
+SRP-22-005,SRP,SRP-03,,,
+SRP-22-006,SRP,SRP-05,,,
+SRP-22-007,SRP,SRP-05,,,
+SRP-22-008,SRP,SRP-05,,,
+SRP-22-009,SRP,SRP-05,,,
+SRP-22-010,SRP,SRP-05,,,
+SRP-22-011,SRP,SRP-05,,,
+SRP-22-012,SRP,SRP-04,,,
+SRP-22-013,SRP,SRP-04,,,
+SRP-22-014,SRP,SRP-04,,,
+SRP-22-015,SRP,SRP-04,,,
+SRP-22-016,SRP,SRP-04,,,
+SRP-23-001,SRP,SRP-04,,,
+SRP-23-002,SRP,SRP-06,,,
+SRP-23-003,SRP,SRP-06,,,
+SRP-23-004,SRP,SRP-06,,,
+SRP-23-005,SRP,SRP-06,,,
+SRP-23-006,SRP,SRP-06,,,
+SRP-23-007,SRP,SRP-06,,,
+SRP-23-008,SRP,SRP-06,,,
+SRP-23-009,SRP,SRP-06,,,
+SRP-23-010,SRP,SRP-01,,,
+SRP-23-011,SRP,SRP-09,,,
+SRP-23-012,SRP,SRP-01,,,
+SRP-23-013,SRP,SRP-09,,,
+SRP-23-014,SRP,SRP-01,,,
+SRP-24-001,SRP,SRP-01,,,
+SRP-24-002,SRP,SRP-01,,,
+SRP-24-003,SRP,SRP-01,,,
+SRP-24-004,SRP,SRP-18,,,
+SRP-24-005,SRP,SRP-18,,,
+SRP-24-006,SRP,SRP-18,,,
+SRP-24-007,SRP,SRP-18,,,
+SRP-24-008,SRP,SRP-16,,,
+SRP-24-009,SRP,SRP-18,,,
+SRP-24-010,SRP,SRP-18,,,
+SRP-24-011,SRP,SRP-18,,,
+SRP-24-012,SRP,SRP-18,,,
+SRP-24-013,SRP,SRP-16,,,
+SRP-24-014,SRP,SRP-16,,,
+MAG-14-001,MAG,MAG-15,inform,,
+MAG-14-002,MAG,MAG-16,,,
+MAG-14-003,MAG,MAG-16,,,
+MAG-14-004,MAG,MAG-16,,,
+MAG-14-005,MAG,MAG-15,inform,,
+MAG-14-006,MAG,MAG-15,,,
+MAG-14-007,MAG,MAG-16,,,
+MAG-14-008,MAG,MAG-15,inform,,
+MAG-14-009,MAG,MAG-16,,,
+MAG-14-010,MAG,MAG-16,,,
+MAG-15-001,MAG,MAG-17,,,
+MAG-15-002,MAG,MAG-18,,,
+MAG-15-003,MAG,MAG-19,,,
+MAG-15-004,MAG,MAG-19,,,
+MAG-15-005,MAG,MAG-19,,,
+MAG-15-006,MAG,MAG-19,,,
+MAG-15-007,MAG,MAG-19,,,
+MAG-15-008,MAG,MAG-17,,,
+MAG-15-009,MAG,MAG-19,,,
+MAG-15-010,MAG,MAG-17,,,
+MAG-15-011,MAG,MAG-10,,,
+MAG-15-012,MAG,MAG-10,,,
+MAG-15-013,MAG,MAG-12,,,
+MAG-15-014,MAG,MAG-14,,,
+MAG-16-001,MAG,MAG-10,,,
+MAG-16-002,MAG,MAG-14,,,
+MAG-16-003,MAG,MAG-12,,,
+MAG-16-004,MAG,MAG-12,,,
+MAG-16-005,MAG,MAG-14,,,
+MAG-17-001,MAG,MAG-12,,,
+MAG-17-002,MAG,MAG-10,,,
+MAG-17-003,MAG,MAG-11,,,
+MAG-17-004,MAG,MAG-14,,,
+MAG-18-001,MAG,MAG-09,,,
+MAG-18-002,MAG,MAG-09,,,
+MAG-18-003,MAG,MAG-09,,,
+MAG-18-004,MAG,MAG-09,,,
+MAG-18-005,MAG,MAG-09,,,
+MAG-18-006,MAG,MAG-02,,,
+MAG-18-007,MAG,MAG-02,,,
+MAG-18-008,MAG,MAG-03,,,
+MAG-18-009,MAG,MAG-02,,,
+MAG-18-010,MAG,MAG-03,,,
+MAG-19-001,MAG,MAG-02,,,
+MAG-19-002,MAG,MAG-01,,,
+MAG-19-003,MAG,MAG-02,,,
+MAG-19-004,MAG,MAG-02,,,
+MAG-19-005,MAG,MAG-02,,,
+MAG-19-006,MAG,MAG-03,,,
+MAG-19-007,MAG,MAG-08,,,
+MAG-19-008,MAG,MAG-08,,,
+MAG-19-009,MAG,MAG-08,,,
+MAG-19-010,MAG,MAG-08,,,
+MAG-19-011,MAG,MAG-08,,,
+MAG-19-012,MAG,MAG-08,,,
+MAG-20-001,MAG,MAG-06,,,
+MAG-20-002,MAG,MAG-06,,,
+MAG-20-003,MAG,MAG-08,,,
+MAG-20-004,MAG,MAG-08,,,
+MAG-20-005,MAG,MAG-08,,,
+MAG-20-006,MAG,MAG-08,,,
+ITA-14-001,ITA,ITA-02,,,
+ITA-14-002,ITA,ITA-02,,,
+ITA-14-003,ITA,ITA-02,,,
+ITA-14-004,ITA,ITA-02,,,
+ITA-14-005,ITA,ITA-02,,,
+ITA-14-006,ITA,ITA-02,,,
+ITA-14-007,ITA,ITA-02,,ITA-13,
+ITA-14-008,ITA,ITA-02,,,
+ITA-14-009,ITA,ITA-02,,,
+ITA-14-010,ITA,ITA-03,,,
+ITA-14-011,ITA,ITA-03,,,
+ITA-14-012,ITA,ITA-03,,,
+ITA-14-013,ITA,ITA-03,,,
+ITA-14-014,ITA,ITA-03,,,
+ITA-14-015,ITA,ITA-03,,,
+ITA-14-016,ITA,ITA-03,,ITA-13,
+ITA-15-001,ITA,ITA-03,,,
+ITA-15-002,ITA,ITA-03,,,
+ITA-15-003,ITA,ITA-04,,,
+ITA-15-004,ITA,ITA-04,,,
+ITA-15-005,ITA,ITA-04,,,
+ITA-15-006,ITA,ITA-04,,,
+ITA-15-007,ITA,ITA-04,,,
+ITA-15-008,ITA,ITA-04,,,
+ITA-15-009,ITA,ITA-04,,ITA-13,
+ITA-15-010,ITA,ITA-04,,,
+ITA-15-011,ITA,ITA-04,,,
+ITA-15-012,ITA,ITA-16,,,
+ITA-15-013,ITA,ITA-16,,,
+ITA-15-014,ITA,ITA-16,,,
+ITA-15-015,ITA,ITA-16,,,
+ITA-15-016,ITA,ITA-16,,,
+ITA-15-017,ITA,ITA-16,,,
+ITA-15-018,ITA,ITA-16,,,
+ITA-15-019,ITA,ITA-16,,ITA-13,
+ITA-15-020,ITA,ITA-16,,,
+ITA-15-021,ITA,ITA-16,,,
+ITA-15-022,ITA,ITA-16,,,
+ITA-15-023,ITA,ITA-16,,,
+ITA-15-024,ITA,ITA-01,,,
+ITA-15-025,ITA,ITA-02,,ITA-13,
+ITA-15-026,ITA,ITA-01,,,
+ITA-15-027,ITA,ITA-02,,ITA-13,
+ITA-16-001,ITA,ITA-09,,,
+ITA-16-002,ITA,ITA-06,,,
+ITA-16-003,ITA,ITA-07,,,
+ITA-16-004,ITA,ITA-09,,,
+ITA-16-005,ITA,ITA-09,,,
+ITA-16-006,ITA,ITA-07,,,
+ITA-16-007,ITA,ITA-09,,,
+ITA-16-008,ITA,ITA-09,,,
+ITA-16-009,ITA,ITA-07,,,
+ITA-16-010,ITA,ITA-07,,,
+ITA-16-011,ITA,ITA-09,,,
+ITA-16-012,ITA,ITA-07,,,
+ITA-16-013,ITA,ITA-15,,,
+ITA-16-014,ITA,ITA-15,,,
+ITA-16-015,ITA,ITA-15,,,
+ITA-16-016,ITA,ITA-15,,,
+ITA-16-017,ITA,ITA-15,,,
+ITA-16-018,ITA,ITA-15,,,
+ITA-16-019,ITA,ITA-15,,,
+ITA-16-020,ITA,ITA-11,morfol,,
+ITA-16-021,ITA,ITA-11,,,
+ITA-16-022,ITA,ITA-11,morfol,,
+ITA-16-023,ITA,ITA-11,morfol,,
+ITA-16-024,ITA,ITA-11,,,
+ITA-16-025,ITA,ITA-11,,,
+ITA-16-026,ITA,ITA-11,morfol,,
+ITA-16-027,ITA,ITA-12,,,
+ITA-16-028,ITA,ITA-12,,,
+ITA-16-029,ITA,ITA-12,,,
+ITA-16-030,ITA,ITA-12,,,
+ITA-16-031,ITA,ITA-13,,,
+ITA-16-032,ITA,ITA-13,,,
+ITA-16-033,ITA,ITA-13,,,
+ITA-16-034,ITA,ITA-13,,,
+ITA-16-035,ITA,ITA-13,,,
+ITA-16-036,ITA,ITA-13,,,
+ITA-16-037,ITA,ITA-13,,,
+ITA-17-001,ITA,ITA-16,,,
+ITA-17-002,ITA,ITA-16,,,
+ITA-17-003,ITA,ITA-16,,,
+ITA-17-004,ITA,ITA-16,,ITA-13,
+ITA-17-005,ITA,ITA-16,,,
+ITA-17-006,ITA,ITA-16,,,
+ITA-17-007,ITA,ITA-16,,,
+ITA-17-008,ITA,ITA-16,,,
+ITA-17-009,ITA,ITA-16,,,
+ITA-17-010,ITA,ITA-16,,,
+ITA-17-011,ITA,ITA-16,,,
+ITA-17-012,ITA,ITA-17,,,
+ITA-17-013,ITA,ITA-19,,ITA-11,
+ITA-17-014,ITA,ITA-18,,,
+ITA-17-015,ITA,ITA-16,,,
+ITA-18-001,ITA,ITA-14,,ITA-11,
+ITA-18-002,ITA,ITA-15,,,
+ITA-18-003,ITA,ITA-15,,,

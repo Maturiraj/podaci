@@ -1,6 +1,6 @@
 # Sociologija
 
-[Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
+[Provjera ishoda i skripti](../provjera/SOC.md) · [Svi predmeti](../README.md) · [Usporedba priprema](../Usporedba.md) · [Izvori i statusi](../podaci/Izvori.csv)
 
 **Plan za maturu 2026./2027.** · Broj poglavlja u prijedlogu 29 · Prvi rok 4. 6. · Drugi rok 30. 8.
 

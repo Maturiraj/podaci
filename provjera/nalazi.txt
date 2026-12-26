@@ -1,0 +1,44 @@
+SOC|09-002|1|tema|4,6,102|Maturalna skripta od 28 stranica dostupna je samo u opisu. Uvod OpenStaxa daje okvir za sociološki pogled. Uz definiciju imaginacije tražiti tumačenje istog događaja na osobnoj i društvenoj razini.
+HRV|15-001|32|dio|103|Gradivo odvaja svjetsku i hrvatsku književnost po razdobljima. Uz nepoznati ulomak odvojeno uvježbati izdvajanje doslovnog podatka i zaključivanje. Provjeriti i godišnji popis djela.
+MAT-A|13-014|23|dio|104|Oba sadržaja navode vjerojatnost. U višu razinu dodati obrazloženje izbora modela i provjeru rezultata.
+MAT-B|10-016|24|tema|105|Gradivo obrađuje vjerojatnost. Zadržati primjere konkretnih događaja i provjeriti račun na malom uzorku.
+ENG-A|11-001|13|dio|106|Gradivo detaljno razdvaja prijedloge. Za pisanje tražiti cjelovit argumentirani tekst i ocijeniti povezanost odlomaka prema katalogu.
+ENG-B|46-008|16|dio|107|Popis prijedloga nije dovoljan za zaključivanje iz govora. Dodati primjer u kojem govornik ne kaže izravno što namjerava.
+KEM|20-007|26|dio|108|Elektroliza se vidi u oba plana. Uključiti račun promjene mase iz naboja i zasebno protumačiti opažanje na elektrodi.
+FIZ|10-008|30|tema|109|Gradivo ima poglavlja o gravitaciji i Keplerovim zakonima. Naš plan zasebno navodi nastanak i strukturu svemira. Za to poglavlje tražiti opis modela, uz razliku između opažanja i zaključka.
+BIO|10-001|2|praznina|1,3,102|Galić i Kučanda slijede katalog 2011./12., a Pomak je iz 2009. Usporedbu sastava tjelesnih tekućina i mora povezati s nastankom stanica i membranama u BIO-03. Naslovi tu vezu ne navode.
+FRA-A|11-014|4|dio|15,88|Skripta od 14 stranica nema dostupan sadržaj. Tex navodi subjunktiv. Tražiti samostalnu uporabu složenije strukture u pisanju uz obrazloženje odabira načina.
+FRA-B|35-008|13|dio|15,88|Texov pregled članova pomaže gramatici. Za slušanje dodati razlikovanje dvaju sličnih brojeva u najavi promjene termina.
+LAT-A|10-001|1|praznina|11,12|Opis kratke skripte spominje izgovor. Dickinson obrađuje glasove. Plan treba izričito usporediti klasični i tradicionalni izgovor na istim riječima.
+LAT-B|33-001|1|dio|11,12|Čitanje i rječnik daju mjesto za oba izgovora iz kataloga. Dodati primjere razlike prema pravilima, uz provjeru primjene na novoj riječi.
+LIU|14-004|25|dio|7,97,102|Sadržaj Trinomove skripte nije otvoren. Boundless razdvaja renesansu i barok. Za svako traženo djelo povezati reprodukciju, autora, naziv i razdoblje te provjeriti podatke prema bilješci kataloga.
+NJEM-A|13-003|21|dio|19|Deutsch.info razdvaja gramatičke teme. Pri reviziji eseja provjeriti poredak riječi u složenoj rečenici i opravdati ispravak.
+NJEM-B|47-012|15|dio|19|Pregled gramatike daje oslonac za članove. U razgovoru dodati pitanje o neizrečenoj poruci i zatražiti dokaz iz govora.
+FIL|15-005|22|dio|30|OpenStax uvodi filozofsko pitanje. Nakon usporedbe tekstova tražiti dva različita rješenja istog problema iz dviju teorija.
+SPA-A|11-008|4|dio|21|SpanishDictionary ima lekcije o subjunktivu. U pisanju tražiti točnu uporabu u kontekstu, uz kontrast s indikativom.
+SPA-B|33-008|13|dio|21|Gramatički pregled pokriva ser. Za razlikovanje podataka u govoru dodati cijenu prije i nakon popusta uz distraktor.
+LOG|12-010|20|dio|27,28|Ćirić obrađuje pogreške i silogizme, a forall x formalnu logiku. U istom argumentu učenik treba pronaći više pogrešaka i odvojeno ih obrazložiti.
+POV|22-007|31|dio|36,101,102|Hrvatska enciklopedija nudi kronologiju svjetskih ratova. Za kraj plana trebaju i dvije interpretacije razvoja Hrvatske, Europe i svijeta u 21. stoljeću uz usporedbu izvora.
+PSI|13-007|22|praznina|53,102|Otvoreni udžbenik razdvaja učenje i pamćenje kao i PSI-09 do PSI-11. U socijalnoj psihologiji posebno tražiti plan prosocijalnog ponašanja prema drugima i drugačijima.
+INF|09-013|22|dio|99,81,102|ITdesk pokriva osnove računala, a Think Python iteraciju. Za sigurnost uz identitet eksplicitno uvrstiti zlonamjerne programe, elektroničke napade i izbor zaštitne mjere.
+PIG|12-009|15|praznina|48,49,102|OpenStax razdvaja ekonomiju i političku znanost. Naš plan treba povezati gospodarsku i političku tranziciju Hrvatske, s vremenskom crtom i primjerom promjene institucija.
+GEO|10-001|20|praznina|41,83|Fizička i regionalna geografija korisne su za prirodne procese i regije. U globalizaciji izričito obraditi multinacionalne kompanije na karti proizvodnog lanca.
+GRK|12-007|17|praznina|13,14|Dickinson počinje alfabetom, a Ancient Greek for Everyone uključuje sintaksu. Dodati kartu grčke baštine u Hrvatskoj i povezati lokalitet s tragom naseljavanja.
+TAL-A|11-009|4|dio|24,25|One World Italiano obrađuje kondicional. Pri pisanju razlikovati kondicional i konjunktiv na primjeru stava i uvjeta.
+TAL-B|36-006|13|dio|24,25|Pregledi prošlih vremena pomažu opisu događaja. Za slušanje tražiti razlikovanje dogovorenog i naknadno izmijenjenog vremena.
+GLU|10-010|21|dio|54,55|Open Music Theory obrađuje sonatni oblik, a musictheory.net ritam. Uz svaki primjer iz kataloga na stranicama 11–13 povezati predstavnika, djelo i stilsko razdoblje.
+VJE|15-001|19|dio|98,59|Školski portal organizira građu po razredima, a Kompendij po pitanjima. Opći naslov o saborima dopuniti promjenama nakon Drugoga vatikanskog koncila i primjerom.
+ETI|14-012|18|dio|33|Ethics for A-Level obrađuje Kanta i etiku vrline. Uz argument tražiti vlastiti primjer koji podupire tezu te objasniti zašto je relevantan.
+CES|11-007|17|dio|60,61|Češki portal ima ogledne pisane radove, a Rozbor analize djela. Reviziji pridružiti provjeru čitljivosti i pravopisa po hrvatskim kriterijima za češki jezik.
+SRP|24-014|16|praznina|63,64|Jezične bilješke i interpretacije lektire ne rješavaju zahtjev za filmskim izražajnim sredstvima. Dodati analizu kadra, plana i montaže na primjeru.
+MAG|20-006|8|praznina|65,66|Mađarske bilješke razdvajaju jezik i književnost. Dodati prepoznavanje karakterističnih citata i izreka iz propisanih djela, s obrazloženjem konteksta.
+ITA|18-003|15|tema|69|Skuola nudi zbirku školskih bilježaka. Uz jezičnu normu provjeriti primjenu pravopisa u vlastitom tekstu. Odvojiti zahtjeve materinskog jezika od stranog jezika TAL.
+INF|09-003|3|praznina|99|Uz formate datoteka izrijekom obraditi sažimanje, izbor postupka i izračun uštede prostora.
+GEO|21-001|1|praznina|41|Uvesti zasebnu cjelinu Zemlja u svemiru prije koordinata. Učenik treba odrediti položaj Zemlje u Sunčevu sustavu i svemiru.
+GEO|21-002|1|praznina|41|U istu cjelinu dodati primjere tehnologije za istraživanje svemira i mogućih utjecaja iz svemira na Zemlju.
+GEO|21-003|1|praznina|41|Razlikovati strukturu svemira od strukture Sunčeva sustava na dva prikaza različitih mjerila.
+LAT-A|10-011|16|praznina|12|Dodati metričku shemu daktilskog heksametra i elegijskoga distiha s primjerom označavanja stopa.
+GRK|10-003|18|praznina|14|Uz ep i liriku eksplicitno uvrstiti prozodiju te razliku dugih i kratkih slogova.
+SRP|23-010|1|praznina|63|Uz pisma obraditi početke slavenske pismenosti. Zasebno provjeriti sve retke povijesti jezika na stranici 23 i nastavak na stranici 24.
+KEM|12-006|9|praznina|108|Uz koncentracije dodati posljedice promjene sastava smjese na koligativna svojstva.
+GLU|09-007|12|dio|54|Uz operu eksplicitno usporediti različite multimedijalne glazbene vrste i izdvojiti prepoznatljiva obilježja.
