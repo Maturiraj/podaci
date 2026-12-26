@@ -156,3 +156,26 @@ Prošlo je 2865 testova iz 173 datoteke uz šest odgođenih testova. Prošla je 
 Pregledom konzole pronađena je pogreška u HRV-D13-019 koju sam odabir zadatka ne otkriva. Polazište članka već je sadržavalo podatke tablice pa su uz zasebnu tablicu ponovljena oba mjeseca i zaglavlje. [PR #40](https://github.com/Maturiraj/skripte/pull/40) a411602 uklanja drugu kopiju bez promjene ID-a i teksta zadatka. [Izvoz](../../../alati/hrv_tablica.py) može se provjeriti zastavicom `--provjeri` uz put do JSON-a iz #40 ili dodatno `--upute` za sastav s #39. Povijesni izvozi ostaju ponovljivi.
 
 Nakon ispravka [provjera tablice](../../../alati/hrv_tablica.cjs) na obje širine potvrđuje sva tri retka, svaku ćeliju i izostanak upozorenja o jednakim ključevima. U kombiniranom testu vježbi prošlo je svih 13 provjera. Ukupni rezultat od 2865 odnosi se na sastav prije tog ispravka.
+
+## Revizija nakon #40
+
+| Prijedlog | Nalaz i izmjena | Provjera |
+|---|---|---|
+| [#41](https://github.com/Maturiraj/skripte/pull/41) 880d4aa | H29 i H27 povezuju tri cjelovite novele. Učenik prati kako se mijenja Forestova sumnja. | [Čitanje i poveznice](../../../alati/hrv_matos.cjs) |
+| [#42](https://github.com/Maturiraj/skripte/pull/42) 670c8a4 | H27 ima šest godišnjih tema s uputom gdje pronaći tekst. Dok nema ulomka u zahtjevu, ostaju opisni komentari. Nema brojčane procjene. | Simulirani AI odgovor s najvišim ocjenama prethodno je prikazivao 30/30. Regresije obuhvaćaju oba puta prikaza i očuvanje nacrta. Nije korišten živi AI servis. |
+| [#43](https://github.com/Maturiraj/skripte/pull/43) f668dce | [19 uputa](Citanje.txt) umjesto samih bibliografskih oznaka, uključujući nacrte D22-001, 002, 003 i 005 i razliku između indicija i priznanja u H16. | [42 vježbe](../../../alati/hrv_prizori.cjs) na obje širine, prikaz polazišta i oglednog odgovora. |
+| [#44](https://github.com/Maturiraj/skripte/pull/44) bf60944 | H18 ispravlja primjere stiha, strofe i rime te skener. | [Primarni izvori i ograničenja](H18.md) i [provjera skenera](../../../alati/hrv_stih.cjs). |
+
+### Prizori i izvori
+
+- [Camao](https://www.knjizevnost.hr/camao-antun-gustav-matos/) · Petrov telegram upozorava Foresta. Petar poslije povlači iskaz. Papiga donosi kravatu i ponavlja ljubavne riječi. Poslije tragedije nastavlja oponašati govor. Zato su važne i njezina uloga u razotkrivanju i groteska završetka. U digitalnom tekstu u opisu očiju stoji „naperio”, a u knjižici NCVVO-a 2015-IA na PDF stranici 8 „uperio”. Provjerena je knjižica SHA256 `4476b8a461939f89ae86eca83ff1088b1361250b9f156710533fb3c7952c706b`. Navod iz ispitne knjižice zadržava tu varijantu.
+- [Cvijet sa raskršća](https://www.knjizevnost.hr/cvijet-sa-raskrsca-antun-gustav-matos/) · usporedba sa sokolom i završna personifikacija Avantire omogućuju tumačenje slobode i gubitka. [Kip domovine leta 188*](https://www.knjizevnost.hr/kip-domovine-leta-188-antun-gustav-matos/) · usporediti Pepičin pogled prema Banu i ponavljanje riječi „krišom”.
+- [Gospoda Glembajevi, II. čin](https://archive.org/details/krleza-miroslav-gospoda-glembajevi-1999/page/n87/mode/1up) · u HRV-D15-004 i HRV-D21-004 razlikovati Leoneovu tvrdnju o Silberbrandtu i njegovo priznanje o vlastitom odnosu s barunicom. Priznanje nije dokaz prve tvrdnje.
+
+[Izvoz uputa](../../../alati/hrv_prizori.py) povezuje 14 zahtjeva D15, pet D16, 19 D21 i četiri D22 s konkretnim mjestima za čitanje. Isti se prizor koristi za više pitanja. Uputa upućuje na vlastito izdanje, a cjelovit tekst nije ugrađen u svaku vježbu.
+
+### Zajednička provjera
+
+[Alat za sastavljanje vježbi](../../../alati/hrv_sastavi_vjezbe.py) uzima put do repozitorija skripti s navedenim commitima i put do izlaznog JSON-a. S opcijom `--provjeri` uspoređuje datoteku bez pisanja. U H29-uvod čuva uputu iz #39 i ispravljeni odgovor iz #41. Zasebno uključuje #40 i #43, odbija neočekivane izmjene i provjerava 206 identifikatora s uputama. Izmjene u H29 još treba uskladiti pri odobrenom spajanju.
+
+U lokalnom sastavu Hrvatskog s tim izmjenama, H18, ispravcima H27 i vježbama #32–34 i #36 prošlo je 147 testova u 12 datoteka modula skripti. Prvi pokušaj sadržavao je staru provjeru za 153 upute. Nakon uključivanja odgovarajuće verzije testa iz #39 provjereno je svih 206. U Chromiumu na širinama 375 i 1280 px ponovljene su provjere skenera, otvaranja tumačenja za tri novele, pripadnih poveznica u H27 i tablice u H31. Na samostalnom #41 otvaranje kartice tijekom učitavanja nije uvijek opstalo. U sastavu s #34 ponovljena provjera prolazi. Rezultati se odnose na lokalne prijedloge.

@@ -1,0 +1,25 @@
+A 0 94 246 14 Razlikuj stres zbog završnih ispita od neizvjesnosti na koju se govornik usredotočuje u pitanjima na kraju.
+A 0 121 273 12 Poveži usporedbu ocjena i državnih ispita s pitanjem zašto učenici uče. Odvoji ga od opisa uloge nastavnika.
+A 0 152 304 12 Usporedi ustroj nastave nekada i danas. Razlikuj metode rada od natjecateljskih odnosa koje govornik navodi kao posljedicu starog sustava.
+A 0 186 338 14 Utvrdi što zajednički povezuje tvrdnje o školi, zaposlenju, novcu i odnosima. Odvoji osobne maštarije od pritiska koji ih izaziva.
+A 0 216 368 12 Poveži što učenik radi kad ga nastava ne zanima i što se dogodi kad mu se nastavnik obrati.
+A 0 469 500 13 Razlikuj govornikinu reakciju na zastrašujuće prizore od pohvale onome što je nevjerojatnu priču učinilo uvjerljivom.
+A 0 528 559 12 Izdvoji voditeljev zadatak iz objašnjenja zajedničkog rada. Usporedi ga s učincima koje njegovo vodstvo ima na ponašanje članova.
+A 0 588 624 13 Uoči uz koji dio projekta govornica izražava posebno zadovoljstvo i odvoji ga od zahtjevnog raspoređivanja podataka i rada u skupini.
+A 0 660 693 11 Prepoznaj koji izvor podataka povezuje raspravu o odabiru predmeta s usporedbom uspjeha u različitim školama.
+A 0 723 756 14 Poveži Brandonovu odluku s njegovim opisom života nakon studija. Odvoji tu želju od roditeljskih očekivanja i zanimanja za gradivo.
+A 0 787 819 13 Razlikuj administrativni uvjet i izgovor za odbijanje od razloga zbog kojega par odlučuje da neće putovati.
+A 0 849 879 13 Razdvoji prvi poticaj za izbor hobija od onoga što govornik kaže da mu na kraju daje zadovoljstvo.
+A 0 908 935 13 Razlikuj stvarni tijek večeri od prijateljičina prijedloga i onoga što govornica smatra da je trebala učiniti.
+A 0 1029 1183 13 Usporedi kome je namijenjen svaki tečaj. Razlikuj uvodni tečaj od onih na kojima polaznici nadograđuju znanje ili vještine.
+A 0 1048 1202 13 Odvoji način rada koji se oslanja na predavanja i rasprave od slikanja pred modelom i vježbi izražavanja.
+A 0 1068 1222 13 Razlikuj smještaj organiziran u sklopu škole od boravka kod obitelji i samostalnog najma.
+A 0 1098 1252 13 Usporedi namjenu triju izleta. Odvoji onaj uklopljen u gradivo od odlaska u kupnju i turističkog razgledavanja.
+A 0 1116 1270 13 Razlikuj školu do prirode za koju treba izići iz grada od one koja je izravno u takvu krajoliku.
+A 0 1137 1291 13 Odvoji sportske mogućnosti u blizini škole od sadržaja na njezinu vlastitom zemljištu.
+A 0 1389 1531 14 Razlikuj Charliejevu procjenu koliko će posao biti zahtjevan od okolnosti zbog kojih ga je prihvatio.
+A 0 1408 1550 13 Odvoji što Charlie kaže da dugotrajni mrak može učiniti drugima od promjene koju je osobno primijetio.
+A 0 1435 1577 14 Razlikuj zamišljenu reakciju nekoga kome smetaju skučeni prostori od toga kako Charlie opisuje boravak u domu tijekom zime.
+A 0 1457 1599 14 Usporedi što Charlie očekuje od povratka s onime što ga brine oko prilagodbe i rastanka.
+A 0 1478 1620 14 Zaključi kako se osjeća nakon povratka iz usporedbe poznate okoline s gledanjem filma.
+A 0 1496 1638 12 Razlikuj vremenski prekid svakodnevice i novi posao od učinka koji Charlie ističe u opisu pogleda na svijet.
