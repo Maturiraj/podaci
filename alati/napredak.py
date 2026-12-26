@@ -67,7 +67,9 @@ def report():
     assert len(schedule)==len(audio)
     affected={r['Ispit'] for r in schedule if r['Nedostaju dijelovi']}
     excluded=[r for r in schedule if r['Status'].startswith('Isključiti')]
-    yield f"[Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [90 čestica za preslušavanje ENG 2024.](analiza/ENG/slusanje/README.md) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Broj nepotpunih nizova je {len(affected)}, a broj izdvojenih datoteka drugog predmeta {len(excluded)}.\n"
+    times=list(rows('analiza/ENG/slusanje/Vremena.csv'))
+    years=', '.join(sorted({r['ID'].split('-')[2]+'.' for r in times}))
+    yield f"[Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [{len(times)} čestica za preslušavanje ENG ({years})](analiza/ENG/slusanje/README.md) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Broj nepotpunih nizova je {len(affected)}, a broj izdvojenih datoteka drugog predmeta {len(excluded)}.\n"
     status=defaultdict(Counter)
     reviewed_ids=defaultdict(set)
     checked=defaultdict(int)

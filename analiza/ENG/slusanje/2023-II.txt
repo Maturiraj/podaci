@@ -1,0 +1,45 @@
+A 2 0 148 12 Razlikovati klupske ciljeve od osobnog razloga za odlazak u teretanu.
+A 2 32 180 12 Odvojiti prvotnu preporuku fizioterapeuta od razloga za nastavak treninga.
+A 2 54 202 12 Utvrditi kako društvo drugih utječe na ustrajnost u vježbanju.
+A 2 85 233 12 Povezati izbor vježbi s planovima nakon završetka školovanja.
+A 2 114 262 12 Razlikovati očekivanja roditelja od vlastitih sportskih ambicija.
+A 4 0 40 13 Razlučiti što je Jeffa potaknulo na prve fotografije od daljnjeg bavljenja fotografijom.
+A 4 79 112 14 Prepoznati Anninu procjenu nakon početne pretpostavke sugovornika.
+A 4 143 174 13 Razlikovati usput spomenuta mjesta od Fredova odredišta.
+A 4 204 236 14 Zaključiti kako se Jane osjećala poslije događaja iz njezina opisa.
+A 4 266 298 12 Odrediti središnju temu govora odvojeno od uzroka i posljedica.
+A 4 327 364 12 Utvrditi što profesor traži da student ispravi u eseju.
+A 4 400 427 14 Iz Ianova postupka zaključiti koju osobinu sugovornica cijeni.
+A 4 454 489 14 Odvojiti razloge drugih igrača od osobnog motiva govornika.
+A 6 0 187 13 Usporediti koliko koraka pri izradi popisa izvora obavlja aplikacija.
+A 6 41 228 13 Razlikovati spremanje vlastitih datoteka od dijeljenja rada sa skupinom.
+A 6 69 256 13 ?Provjeriti nazive aplikacija uz navode o veličini baze korisnika jer ih prijepis mijenja.
+A 6 97 284 14 Razlikovati virtualni prikaz stabla od stvarnog učinka na okoliš.
+A 6 136 323 14 Usporediti prikaz rezultata s poučavanjem o postupku rješavanja.
+A 6 162 349 13 Razlikovati nisku cijenu i popuste od izostanka naknade.
+A 8 4 150 12 Odvojiti preduvjet za fotografiranje u oceanu od tehničkih pojedinosti snimanja.
+A 8 26 172 13 Razlikovati vlastito suočavanje sa strahom od postupaka drugih fotografa.
+A 8 55 201 13 Razlučiti interes za morski život od trenutka odluke o budućem poslu.
+A 8 80 226 14 Prepoznati stav o promjeni karijere iza razloga za napuštanje vjenčane fotografije.
+A 8 103 249 13 Usporediti troškove opreme s ostalim izdacima na terenu.
+A 8 126 272 14 Povezati odnos prema slavi s načinom na koji Ian koristi javnu pozornost.
+B 2 0 59 8 Povezati spriječenost putovanja s prijedlogom zamjenskog sastanka.
+B 2 12 71 8 Odvojiti razlog kašnjenja od molbe upućene sudionicima sastanka.
+B 2 26 85 8 Iz neodlučnosti i potrebe za usporedbom mogućnosti prepoznati neizravnu molbu.
+B 2 36 95 8 Zaključiti koji oblik razgovora govornik traži i zašto mu telefonski ne odgovara.
+B 2 46 105 8 Povezati posljednju lokaciju predmeta s očekivanim postupkom primatelja poruke.
+B 4 0 34 7 Razlikovati trajanje leta od vremena provedenog u zračnoj luci.
+B 4 66 98 7 ?Provjeriti izgovor brojeva za međurezultat i konačan ishod.
+B 4 128 160 8 Razdvojiti prvi dojam i završnu ocjenu sugovornika.
+B 4 190 219 7 Odvojiti trenutnu lokaciju od mjesta prema kojemu su krenuli.
+B 4 245 279 8 Iz opisa problema s naočalama odrediti razlog odlaska.
+B 6 6 124 6 Razlikovati predodžbu javnosti o zanimanju od opisa stvarnih dužnosti.
+B 6 44 162 7 Razlučiti raspon plaća u struci od prošlogodišnjeg osobnog prihoda.
+B 6 64 182 7 Izdvojiti neugodnost koju sugovornik posebno naglašava.
+B 6 78 196 7 Usporediti opće zadovoljstvo poslom i razlog koji izdvaja kao najvažniji.
+B 6 93 211 7 Razlikovati tipične kvalifikacije od presudne sposobnosti.
+B 8 7 117 7 Usporediti prošli posjet i najavljeni cilj idućeg izleta.
+B 8 23 133 7 Razlikovati što pripremaju domaćini od onoga što trebaju učiniti učenici.
+B 8 42 152 7 Odvojiti datum početka natječaja od posljednjega dana za predaju.
+B 8 62 172 7 Uočiti razliku između pravila u razmatranju i prvoga koje se primjenjuje.
+B 8 82 192 7 Od ponuđenih projekata izdvojiti učiteljičinu preporuku.

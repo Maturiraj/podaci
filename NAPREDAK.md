@@ -10,7 +10,7 @@ U 35 planova izdvojeno je 62.764 zapisa. Uključeni su podzadatci i oznake skupi
 
 [Snimke stranih jezika](rokovi-obradeni/Snimke.csv) · dekodirano 1986 od 1986. Sadržaj snimke treba upariti s pitanjima. [Kandidati za ključeve](rokovi-obradeni/Kandidati-kljuceva.csv) temelje se na nazivu i paketu.
 
-[Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [90 čestica za preslušavanje ENG 2024.](analiza/ENG/slusanje/README.md) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Broj nepotpunih nizova je 1, a broj izdvojenih datoteka drugog predmeta 1.
+[Raspored snimki](rokovi-obradeni/Raspored-snimki.csv) · [prijepisi](rokovi-obradeni/Prijepisi.csv) · [180 čestica za preslušavanje ENG (2023., 2024.)](analiza/ENG/slusanje/README.md) · [napomene za slušanje](rokovi-obradeni/Slusanje.md). Broj nepotpunih nizova je 1, a broj izdvojenih datoteka drugog predmeta 1.
 
 [Ograničenja prema podzadatcima](rokovi-obradeni/Ogranicenja-skupina.csv) čuvaju polaznu i zbirnu procjenu. Kad je pojedini odgovor otvoren, i cijeli zadatak ostaje otvoren. Djelomične i povijesne veze ne ulaze u pune potvrde.
 

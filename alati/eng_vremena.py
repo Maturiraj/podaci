@@ -54,7 +54,9 @@ def main():
                     page+=1
             key,=[k['SHA256 kandidata'] for k in keys if k['SHA256 ispita']==book and k['Signal'].startswith('Ključ') and k['Paket']==item['Paket']]
             key_page,=[i for i,t in enumerate(pages(key),1) if 'SLUŠANJE' in t and re.search(r'\b'+str(n)+r' [A-H]\b',t.split('SLUŠANJE')[-1])]
-            assert '2023./2024.' in pages(key)[0] and '2023./2024.' in pages(book)[0]
+            year=int(f.stem[:4])
+            school=f'{year-1}./{year}.'
+            assert school in pages(key)[0] and school in pages(book)[0],ident
             code=('ENG-A-10-' if level=='A' else 'ENG-B-46-')+outcome.zfill(3)
             chapter='ENG-A N1' if level=='A' else 'ENG-B 11'
             assert chapter in requirements[code]['Poglavlja'].split(', ')

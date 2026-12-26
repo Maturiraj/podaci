@@ -1,0 +1,45 @@
+A 2 0 141 12 Odvojiti svrhu sadašnjeg putovanja od ranijih poslovnih putovanja i usputnog veslanja.
+A 2 28 169 12 Usporediti spomen hodočašća s opisom aktivnosti na snijegu.
+A 2 56 197 12 Razlikovati sklonost toplini od aktivnosti zbog koje se putuje.
+A 2 84 225 12 Razdvojiti uspomenu na školski izlet i okolnosti nedavnog putovanja.
+A 2 110 251 12 Provjeriti koji dio puta određuju sastanci, a što je tek plan.
+A 4 0 27 14 Izdvojiti razlog zbog kojeg govornik uživa u kuhanju iz opisa postupka.
+A 4 51 83 14 Razlikovati tuđe mišljenje od završne prosudbe govornice.
+A 4 112 145 14 Usporediti okolnosti sadašnjeg stanovanja sa željenim mjestom života.
+A 4 177 205 14 Povezati primjer ponašanja prijatelja s osobinom koju govornik cijeni.
+A 4 230 262 12 Razdvojiti glavni problem na poslu od pratećih neugodnosti.
+A 4 291 314 14 Prepoznati dojam o Ricku prema procjeni postupaka u razgovoru.
+A 4 337 368 13 Odvojiti atrakcije koje spominje od dijela Sydneyja koji posebno ističe.
+A 4 397 430 13 U vijesti razlikovati potražnju za zanimanjima od visine plaće.
+A 6 0 193 13 Usporediti organizaciju nastave sa sveučilišnim pristupom.
+A 6 36 229 13 Povezati vrste aktivnosti s platformom koja ih kombinira.
+A 6 62 255 14 Iz cilja usavršavanja zaključiti kome najviše odgovara program.
+A 6 97 290 13 Prepoznati tko predaje i odvojiti poznate osobe od stručnih kvalifikacija.
+A 6 124 317 14 Razlikovati lakoću snalaženja od količine dostupnoga sadržaja.
+A 6 152 345 14 ?Provjeriti iznose i valutu te usporediti cijenu jednoga tečaja s pretplatom.
+A 8 4 176 13 Razlikovati prvi poticaj za fotografiranje od kasnijeg profesionalnog razvoja.
+A 8 30 202 13 Utvrditi što je bio prvi stalni posao, a što osobni interes.
+A 8 62 234 13 Prepoznati okolnost koja je otvorila priliku za fotografiranje glazbenika.
+A 8 95 267 13 Odvojiti pripremu snimanja od odluka na samome snimanju.
+A 8 117 289 12 Prepoznati što Lucy želi prikazati na fotografijama kroz različite primjere.
+A 8 143 315 13 Razlikovati sljedeći projekt od dugoročnih želja fotografkinje.
+B 2 0 63 8 Prepoznati savjet o sastavu ekipe iza početne pohvale sposobnosti.
+B 2 13 76 8 Razlikovati granice utjecaja sugovornika od odgovornosti drugih članova.
+B 2 28 91 8 Razlučiti što govornik nudi, a što savjetuje sugovorniku da prepusti drugima.
+B 2 40 103 6 Iz poticaja na ponavljanje izdvojiti glavnu poruku.
+B 2 50 113 8 Povezati prigovor na ponašanje sa završnim prijedlogom suradnje.
+B 4 0 29 7 Odvojiti sat povratka od vremena treninga i puta.
+B 4 56 90 7 ?Provjeriti glas po glas pri ponovljenom slovkanju prezimena. Radni prijepis nije pouzdan za slova.
+B 4 123 155 8 Izdvojiti konačan dojam o članovima skupine iz opisa ponašanja.
+B 4 185 221 8 Razlikovati reakciju prijatelja od preporuke koju dobiva.
+B 4 253 288 8 Odvojiti motiv putovanja od pretpostavki druge osobe.
+B 6 7 110 7 Među koristima izdvojiti osobnu prednost označenu pojačivačem.
+B 6 26 129 8 Pratiti vremensku promjenu majčina stava i ograničenje odobravanja.
+B 6 38 141 7 Razlikovati utjecaj na početak sporta od kasnijeg uzora.
+B 6 57 160 7 Odvojiti opis poteza od osobine koja je posebno zadivila sugovornika.
+B 6 72 175 7 Uočiti prijelaz s niza savjeta na posebno istaknutu preporuku.
+B 8 7 117 7 ?Usporediti prvotno otvorenje, preuređenje i puštanje sadašnjeg modela u rad.
+B 8 28 138 7 Pratiti promjenu mjesta igre prema riječima o sadašnjem stanju.
+B 8 54 164 7 Razlikovati raspoloživa mjesta za jelo od vodičeve preporuke.
+B 8 73 183 7 Provjeriti odnos cijene vožnje za odraslu osobu i cijene suvenira.
+B 8 87 197 7 Usporediti parkiralište s konačnim mjestom polaska i odvojiti ga od sata polaska.
