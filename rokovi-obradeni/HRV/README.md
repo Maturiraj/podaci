@@ -71,3 +71,9 @@ Skript provjerava SHA-256 upotrijebljenog dokumenta i čuva jednu statusnu odluk
 Za skenirane ključeve pojedinačne datoteke u [pregledu](../../analiza/HRV/pregled/) imaju prednost pred rezultatima OCR-a. Pri obnovi se provjeravaju identifikator, otisak izvorne datoteke i raspon stranica. To su tehničke kontrole, a prosudba čitljivosti ostaje urednička.
 
 [Odluke NCVVO-a o priznavanju bodova](../../analiza/HRV/pregled/Bodovi.csv) imaju prednost pred oznakama na listu. Za 11 zadataka od 2012. do 2015. dodijeljen je bod svima. U 2014-IIB-72 oznaka na listu čitljiva je, ali je zbog tiskarske pogreške bod priznat svima. U 2015-IA-35 označene su sve kućice jer nije bio ponuđen točan odgovor. Pri uporabi zadataka za današnju vježbu ne određuj jedini točan odgovor iz takva lista.
+
+## Stariji eseji i granice provjere
+
+Za 18 ispitnih inačica iz 2010. do 2015. pronađeno je [26 ocjenjivačkih obrazaca](Obrasci-eseja.csv). Na prvoj stranici svakoga obrasca provjereni su redci kućica, uključujući nulu. U svim je slučajevima raspodjela 20, 6 i 14 bodova, ukupno 40. U starijoj skupini B ima raspodjelu 3 + 2 + 1 i C ima 4 + 5 + 5. Na novijim obrascima B ima 1 + 4 + 1 i C ima 4 + 6 + 2 + 2. Usporedba pokazuje zašto se i kod jednakoga ukupnog broja bodova opisi ne mogu prenositi između godina.
+
+Za četiri zadatka iz prvoga roka 2011. izdvojeni su [izvorni opisi i adrese](Opisivaci-2011.csv). Službena objava za taj ispit potvrđuje dopušteno odstupanje od donje granice za 10 %. Povezani PDF-ovi nisu dostupni na arhivskim adresama. Upute o duljini i zbroj kućica ne zamjenjuju cjelovite ljestvice. Za ponovnu mrežnu provjeru pokreni `python alati/hrv_opisivaci.py`.

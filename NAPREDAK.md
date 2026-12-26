@@ -4,13 +4,15 @@ U 35 planova izdvojeno je 62.762 zapisa. Uključeni su podzadatci i oznake skupi
 
 [Revizija registra skripti po zahtjevu](rokovi-obradeni/Skripte/README.md) · [Ljestvice pisanja od 2016.](rokovi-obradeni/HRV/Ljestvice.csv)
 
-[Zahtjevi bez kandidata za vezu](rokovi-obradeni/Zahtjevi-bez-veze.csv) obuhvaćaju 1305 kataloških stavki te dodatne popise i priloge. To znači da u izvatku nema povezanoga starog pitanja. Za nova djela i druge zahtjeve bez primjera treba napisati vlastite vježbe. [Razlike u poglavljima](rokovi-obradeni/Razlike-poglavlja.csv) mogu značiti da pitanje pripada posebnoj lekciji dok plan upućuje na širi pregled.
+[Zahtjevi bez kandidata za vezu](rokovi-obradeni/Zahtjevi-bez-veze.csv) obuhvaćaju 1304 kataloških stavki te dodatne popise i priloge. To znači da u izvatku nema povezanoga starog pitanja. Za nova djela i druge zahtjeve bez primjera treba napisati vlastite vježbe. [Razlike u poglavljima](rokovi-obradeni/Razlike-poglavlja.csv) mogu značiti da pitanje pripada posebnoj lekciji dok plan upućuje na širi pregled.
 
 [Odluke o bodovanju](rokovi-obradeni/Odluke-bodovanje.csv) · [podzadatci povezivanja](rokovi-obradeni/Povezivanje.csv) · [ograničenja i primjeri](rokovi-obradeni/Iznimke.md) · [knjižice polaznih tekstova Hrvatskoga](rokovi-obradeni/HRV/Polazni-tekstovi.csv)
 
-Hrvatski · [pregled svih 66 ispitnih inačica](rokovi-obradeni/HRV/Pregled-rokova.csv) · [provjera vježbi u PR-u 15](analiza/HRV/revizija/PR15.md) · [dokazi prema zahtjevu](rokovi-obradeni/HRV/Ishodi-aplikacija.csv). Preostalo je 656 aktivnih zapisa bez pojedinačne prosudbe. Broj uputa za pisanje odnosi se na povezanost s ishodom, bez ocjene učeničkoga teksta.
+Hrvatski · 4825 punih i 107 djelomičnih veza s testnim zadatcima. Za 161 nema potvrđenoga ključa, 11 ima službeni bod svima, a 16 ima crtice u ključu. Od 86 uputa za pisanje njih 42 još nema potvrđenu cjelovitu ljestvicu.
 
-Hrvatski · [aktivne veze](rokovi-obradeni/HRV/Aktivne-veze.csv) · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za 4550 zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija.
+Hrvatski · [pregled svih 66 ispitnih inačica](rokovi-obradeni/HRV/Pregled-rokova.csv) · [provjera vježbi u PR-u 15](analiza/HRV/revizija/PR15.md) · [dokazi prema zahtjevu](rokovi-obradeni/HRV/Ishodi-aplikacija.csv). Preostalo je 0 aktivnih zapisa bez pojedinačne prosudbe. Broj uputa za pisanje odnosi se na povezanost s ishodom, bez ocjene učeničkoga teksta.
+
+Hrvatski · [aktivne veze](rokovi-obradeni/HRV/Aktivne-veze.csv) · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za 5206 zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija.
 
 
 [Provjera kataloga i vremenika](rokovi-obradeni/Katalozi/README.md) · [Arhiva](rokovi-obradeni/Arhiva.csv) · [Problemi s prilozima](rokovi-obradeni/Problemi.csv)
@@ -29,7 +31,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
 | Predmet i razina | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Sljedeća provjera |
 |---|---|---|---|---|---|---|---|---|---|
 | Sociologija | [57/62](analiza/SOC/Ulazi.csv) | [29](predmeti/SOC.md) | [1594](rokovi-obradeni/Izborni/README.md) | 412 | [pilot](pilot/skripte.md) | — | — | — | Provjeriti 1182 zapisa bez pune veze i ostale prijedloge |
-| Hrvatski jezik | [84/98](analiza/HRV/Ulazi.csv) | [32](predmeti/HRV.md) | [5206](analiza/HRV/Faze.md) | 5190 | [28 pogl.](analiza/HRV/revizija/README.md) | [PR 15](https://github.com/Maturiraj/skripte/pull/15) | — | CI i lokalno | Usporediti sljedeći rok s izvornikom i kriterijima |
+| Hrvatski jezik | [84/98](analiza/HRV/Ulazi.csv) | [32](predmeti/HRV.md) | [5206](analiza/HRV/Faze.md) | 5206 | [65 primjera](analiza/HRV/revizija/Provjera-PR15.csv) | [PR 15](https://github.com/Maturiraj/skripte/pull/15) | — | CI i lokalno | Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze |
 | Matematika · A | [104/110](analiza/MAT-A/Ulazi.csv) | [26](predmeti/MAT-A.md) | [2163](rokovi-obradeni/MAT/README.md) | 1168 | [pilot](pilot/skripte.md) | [PR 16](https://github.com/Maturiraj/skripte/pull/16) | — | CI i lokalno | Provjeriti potpitanja i bodovanje |
 | Matematika · B | [137/143](analiza/MAT-B/Ulazi.csv) | [24](predmeti/MAT-B.md) | [1637](rokovi-obradeni/MAT/README.md) | 773 | [pilot](pilot/skripte.md) | [PR 16](https://github.com/Maturiraj/skripte/pull/16) | — | CI i lokalno | Provjeriti potpitanja i bodovanje |
 | Engleski jezik · A | [116/122](analiza/ENG-A/Ulazi.csv) | [21](predmeti/ENG-A.md) | [2442](rokovi-obradeni/ENG/README.md) | 2442 | [pilot](pilot/skripte.md) | [PR 16](https://github.com/Maturiraj/skripte/pull/16) | — | CI i lokalno | Provjeriti slušanje i ključeve |

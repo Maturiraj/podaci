@@ -63,6 +63,8 @@ def report():
     exams=list(rows(prefix+'HRV/Pregled-rokova.csv'))
     pending=sum(int(e['Bez prosudbe']) for e in exams)
     assert len(reviewed)+pending==len(counts['HRV'])
+    totals={k:sum(int(r[k]) for r in exams) for k in exams[0] if k!='Ispit'}
+    yield f"Hrvatski · {totals['Puna veza']} punih i {totals['Djelomična veza']} djelomičnih veza s testnim zadatcima. Za {totals['Otvoren ključ']} nema potvrđenoga ključa, {totals['Bod svima']} ima službeni bod svima, a {totals['Crtice']} ima crtice u ključu. Od {totals['Pisanje s ljestvicom']+totals['Pisanje bez ljestvice']} uputa za pisanje njih {totals['Pisanje bez ljestvice']} još nema potvrđenu cjelovitu ljestvicu.\n"
     yield f"Hrvatski · [pregled svih {len(exams)} ispitnih inačica](rokovi-obradeni/HRV/Pregled-rokova.csv) · [provjera vježbi u PR-u 15](analiza/HRV/revizija/PR15.md) · [dokazi prema zahtjevu](rokovi-obradeni/HRV/Ishodi-aplikacija.csv). Preostalo je {pending} aktivnih zapisa bez pojedinačne prosudbe. Broj uputa za pisanje odnosi se na povezanost s ishodom, bez ocjene učeničkoga teksta.\n"
     yield f"Hrvatski · [aktivne veze](rokovi-obradeni/HRV/Aktivne-veze.csv) · [arhivski ključevi](rokovi-obradeni/HRV/README.md) · [pojedinačne prosudbe za {len(reviewed)} zapisa](rokovi-obradeni/HRV/Provjerene-veze.csv). Pri neslaganju s radnom matricom prednost ima novija prosudba. Djelomične veze i upute za pisanje nisu potvrda svih kriterija."
     yield '''
@@ -92,7 +94,7 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
         if k in sources:
             cells.extend([link(len(counts[k]),sources[k]),str(len(mapped[k]))])
             if k=='HRV':
-                cells.extend([link('28 pogl.','analiza/HRV/revizija/README.md'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15)','—','CI i lokalno','Usporediti sljedeći rok s izvornikom i kriterijima'])
+                cells.extend([link('65 primjera','analiza/HRV/revizija/Provjera-PR15.csv'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15)','—','CI i lokalno','Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze'])
             elif k not in pilots:
                 tasks = {'GLU':'Provjeriti knjižice za 2023. i 2024. te prava na zvuk',
                          'LIU':'Usporediti ponovljene oznake sa slikovnim prilozima',

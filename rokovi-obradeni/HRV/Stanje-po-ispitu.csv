@@ -1,10 +1,21 @@
 ﻿Ispit,Pregled,Broj
-2010-IA,Bez pojedinačne prosudbe u novom pregledu,82
-2010-IB,Bez pojedinačne prosudbe u novom pregledu,82
-2010-IIA,Bez pojedinačne prosudbe u novom pregledu,82
-2010-IIB,Bez pojedinačne prosudbe u novom pregledu,82
-2010-zimskiA,Bez pojedinačne prosudbe u novom pregledu,82
-2010-zimskiB,Bez pojedinačne prosudbe u novom pregledu,82
+2010-IA,Ispravak,38
+2010-IA,Otvoreno · nepotvrđen ključ,1
+2010-IA,Potvrđeno,41
+2010-IA,Povijesna razlika · djelomično,2
+2010-IB,Ispravak,37
+2010-IB,Potvrđeno,43
+2010-IB,Povijesna razlika · djelomično,2
+2010-IIA,Ispravak,42
+2010-IIA,Potvrđeno,38
+2010-IIA,Povijesna razlika · djelomično,2
+2010-IIB,Ispravak,39
+2010-IIB,Potvrđeno,41
+2010-IIB,Povijesna razlika · djelomično,2
+2010-zimskiA,Otvoreno · nepotvrđen ključ,80
+2010-zimskiA,Povijesna razlika · djelomično,2
+2010-zimskiB,Otvoreno · nepotvrđen ključ,80
+2010-zimskiB,Povijesna razlika · djelomično,2
 2011-IA,Ispravak,41
 2011-IA,Potvrđeno,37
 2011-IA,Povijesna razlika · djelomično,4
@@ -17,8 +28,12 @@
 2011-IIB,Ispravak,32
 2011-IIB,Potvrđeno,48
 2011-IIB,Povijesna razlika · djelomično,2
-2011-zimskiA,Bez pojedinačne prosudbe u novom pregledu,82
-2011-zimskiB,Bez pojedinačne prosudbe u novom pregledu,82
+2011-zimskiA,Ispravak,37
+2011-zimskiA,Potvrđeno,43
+2011-zimskiA,Povijesna razlika · djelomično,2
+2011-zimskiB,Ispravak,35
+2011-zimskiB,Potvrđeno,43
+2011-zimskiB,Povijesna razlika · djelomično,4
 2012-IA,Ispravak,40
 2012-IA,Odluka NCVVO-a · bod svima,5
 2012-IA,Potvrđeno,35

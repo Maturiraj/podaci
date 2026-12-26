@@ -20,6 +20,7 @@ def main():
     run('hrv_izvoz','--provjeri')
     run('hrv_primjeri_pisanja','--provjeri')
     run('hrv_tekstovi')
+    run('hrv_bodovi_eseja')
     run('hrv_kontekst')
     run('hrv_aktivne_veze')
     run('usporedi_poglavlja')
@@ -35,7 +36,11 @@ def main():
     assert sum('Prazan list' in r['Ključ ili kriterij'] for r in active.values())==160
     assert sum('Tekst postoji' in r['Ključ ili kriterij'] for r in active.values())==16
     proof=list(read('HRV/Provjerene-veze.csv'))
-    assert len(proof)==len({r['ID'] for r in proof})
+    assert len(proof)==len({r['ID'] for r in proof})==5206
+    credit={r['ID ili kandidat'] for r in read('Odluke-bodovanje.csv') if r['Provjera']=='Provjereno u Hrvatskom'}
+    assert credit=={r['ID'] for r in proof if r['Odluka']=='Odluka NCVVO-a · bod svima'}
+    assert all(active[i]['Pregled'].startswith('Otvoreno') for i in active
+               if 'Prazan list' in active[i]['Ključ ili kriterij'])
     for r in proof:
         item=active[r['ID']]
         assert r['Ishod']==item['Ishod'] and r['Plan']==item['Poglavlje pitanja']
