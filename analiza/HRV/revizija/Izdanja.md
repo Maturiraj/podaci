@@ -67,3 +67,13 @@ U [34 ponovno razmotrene čestice](../../../rokovi-obradeni/HRV/Procjena-teksta.
 Lokalno je na zasebnoj grani prošlo 350 testova skripti i sigurnosti. Privremeni zajednički sastav s #32 imao je stablo 52286bc652fa0ce5a65727e775ab7b14b649e435 i prošao 351 test. Na oba sastava [Chromium](../../../alati/hrv_primjena.cjs) na širinama 375 i 1280 px prošao je po 18 izbora na svakoj širini te provjerio obnovu odabira, nacrta i samoprocjene nakon osvježavanja. Za zajednički sastav postaviti `S_POVEZNICAMA=1` da prijelazi unutar poglavlja idu izravno na novi fragment adrese. Ova provjera ne potvrđuje objavu.
 
 [GitHub provjere za PR 33](https://github.com/Maturiraj/skripte/actions/runs/51919666707) prošle su na 7409a3e.
+
+## Dodatna primjena za jedinstvenu razinu 2023.–2026.
+
+[PR 36](https://github.com/Maturiraj/skripte/pull/36) na [a935140](https://github.com/Maturiraj/skripte/blob/a935140ceaa0c3e604e6b6544e613b78d4a6d40d/app/skripte/hrv/Dokaz.jsx) dopunjava sedam ishoda s deset vlastitih primjera. [Veze na povijesne zadatke](Dodatna-primjena.csv) pokrivaju svih 18 djelomičnih dodjela iz razdoblja jedinstvene razine (2023. nema takvih zapisa). Primjer služi za uvježbavanje onoga što povijesno pitanje nije izravno ispitalo. Stupac ograničenja zadržava izvornu prosudbu. Nema pretvaranja djelomičnih veza u pune.
+
+U H31 učenik povezuje izabrani stilski postupak s učinkom na čitatelja, uspoređuje strukture, odvaja vrednovanje od provjerljivoga podatka te obrazlaže svrhu teksta. U H03 vježba književnopovijesne podatke na Juditi i Osmanu iz napomene uz tablicu 6 kataloga, bez proširivanja obveznog popisa na sve naslove iz starijih ispita. Primjeri imaju zasebne lokalne unose i ogledne odgovore. Učenik sam uspoređuje tekst, bez automatskih bodova.
+
+Na zasebnoj grani prošlo je 347 testova. [Preglednička provjera](../../../alati/hrv_dokaz.cjs) na širinama 375 i 1280 px otvorila je svih deset primjera, provjerila objašnjenje, izmjenu, glavni odgovor, zadržavanje teksta nakon osvježavanja i nepromijenjen pokazatelj napretka. Ponoviti uz `PORT=3340 node alati/hrv_dokaz.cjs` i odgovarajući lokalni sastav aplikacije. Tablicu veza generira `python alati/hrv_dodatna_primjena.py ../hrvdok27`.
+
+Zajednički lokalni sastav aplikacije 996ac36 uključio je prijedloge skripti #27, #32–36 (stablo 8792c2d28d0c2db63aa6570664b03646f28df456) i ispiti #8 d3d7c6f. Prošao je 361 test skripti i sigurnosti. Na obje širine prošla je provjera deset novih vježbi i šest iz #33, uključujući odabir svih 18 mogućnosti i povratne informacije. To je privremeni sastav, bez spajanja ili produkcijske objave.

@@ -8,7 +8,12 @@ import fitz
 from napredak import rows, root
 from prosudbe import pages, dest
 
-folder = root/'analiza/VJE/podzadatci'
+def numbers(subject,year):
+    if subject=='VJE':
+        return (13,14,15) if 2010<=year<=2016 else ()
+    assert subject=='FIL' and 2010<=year<=2026
+    return (1,2,3) if year<=2016 else (15,16) if year<=2021 else (11,12)
+
 
 @lru_cache(maxsize=1)
 def texts(h):
@@ -17,33 +22,41 @@ def texts(h):
         assert len(d) == pages(h)
         return [p.get_text() for p in d]
 
-def groups():
+def groups(subject):
     for r in rows(dest/'Dodatni/Cestice.csv'):
-        if r['Predmet']!='VJE' or not 2010<=int(r['Godina'])<=2016 or r['Broj'] not in ('13','14','15'):
+        if r['Predmet']!=subject or r['Vrsta']=='esej':
+            continue
+        n = int(r['Broj'])
+        if n not in numbers(subject,int(r['Godina'])):
             continue
         page = texts(r['SHA256'])[int(r['PDF stranica'])-1]
-        _, body = re.split(r'(?m)^\s*'+r['Broj']+r'\.\s+',page)
-        labels = re.findall(r'(?m)^[ \t]*([1-4])\.[ \t]+(.*)$',body)
-        assert [x for x,t in labels[:4]] == list('1234'),r['Čestica']
+        labels = re.findall(r'(?m)^[ \t]*(\d+)\.[ \t]+(.*)$',page)
+        # Broj skupine može biti jednak podbroju. Traži svih pet oznaka u nizu.
+        indices = [i for i in range(len(labels)-4)
+                   if [int(v) for v,_ in labels[i:i+5]]==[n,1,2,3,4]]
+        assert len(indices)==1,r['Čestica']
+        start=indices[0]+1
         picture = r['Čestica']=='VJE-2013-I-P15'
-        assert all(bool(t.strip()) != picture for x,t in labels[:4]),r['Čestica']
+        assert all(bool(t.strip()) != picture for x,t in labels[start:start+4]),r['Čestica']
         yield r, 'Simboli' if picture else 'Tekst'
 
-def main():
-    parents = {r['ID']:r for r in rows(dest/'Prosudbe.csv') if r['ID'].startswith('VJE-')}
-    outcomes = {r['ID'] for r in rows(dest/'Skripte/VJE.csv')}
-    plans = {r['Oznaka'] for r in rows('podaci/Poglavlja-2027.csv') if r['Oznaka'].startswith('VJE-')}
+def generate(subject, count):
+    folder = root/'analiza'/subject/'podzadatci'
+    parents = {r['ID']:r for r in rows(dest/'Prosudbe.csv') if r['ID'].startswith(subject+'-')}
+    outcomes = {r['ID'] for r in rows(dest/'Skripte'/(subject+'.csv'))}
+    plans = {r['Oznaka'] for r in rows('podaci/Poglavlja-2027.csv') if r['Oznaka'].startswith(subject+'-')}
     reviewed = {}
     for file in sorted(folder.glob('*.csv')):
         with file.open(encoding='utf-8-sig',newline='') as f:
             part = list(csv.DictReader(f,delimiter=';'))
-        assert len(part)==12,file
+        book=file.stem.removeprefix('Kontekst-')
+        assert {r['ID'] for r in part} == {f'{book}-P{n}.{i}' for n in numbers(subject,int(book[4:8])) for i in range(1,5)},file
         for r in part:
             k = r['ID']
             assert k not in reviewed
             reviewed[k] = r
     result = []
-    for src,kind in groups():
+    for src,kind in groups(subject):
         pid = src['Čestica']
         for i in range(1,5):
             ident = f'{pid}.{i}'
@@ -64,12 +77,13 @@ def main():
                 if status=='Potvrđeno' and reason.startswith('Djelomično.'):
                     status='Djelomična veza'
             result.append([ident,pid,kind,status,code,plan,reason,src['PDF stranica'],src['SHA256'],keypage,key,src['NCVVO']])
-    assert not reviewed and len(result)==len({r[0] for r in result})==168
-    with (dest/'Dodatni/VJE-podzadatci.csv').open('w',encoding='utf-8-sig',newline='') as f:
+    assert not reviewed and len(result)==len({r[0] for r in result})==count
+    with (dest/'Dodatni'/(subject+'-podzadatci.csv')).open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f)
         w.writerow(['ID','Skupina','Prilog','Status','Ishod','Plan','Obrazloženje','PDF stranica','Knjižica SHA256','Stranica ključa','Ključ SHA256','NCVVO'])
         w.writerows(result)
     print(Counter(r[3] for r in result))
 
 if __name__=='__main__':
-    main()
+    generate('VJE',168)
+    generate('FIL',328)

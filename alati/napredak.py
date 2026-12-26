@@ -130,11 +130,13 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
         availability=next(rows(inventory))['Dostupnost']
         if k in sources:
             cells.extend([link(len(counts[k]),sources[k]),f"P {by_status['Potvrđeno']} · D {by_status['Djelomična veza']} · A {automatic}"])
+            if by_status['Otvoreno']:
+                cells[4]+=f" · otvoreno {by_status['Otvoreno']}"
             if checked[k]:
                 audit_link=link(str(checked[k])+' pregledano',prefix+'Status-sastavnica.csv')
                 cells[3]+=' · '+audit_link
             if k=='HRV':
-                cells.extend([link('65 primjera','analiza/HRV/revizija/Provjera-PR15.csv')+' · '+link('88 dopuna','analiza/HRV/revizija/Kurikulum.csv'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15) · [eseji PR 17](analiza/HRV/pisanje/README.md) · [PR 22](https://github.com/Maturiraj/skripte/pull/22) · [poveznice #32](https://github.com/Maturiraj/skripte/pull/32) · [primjena #33](https://github.com/Maturiraj/skripte/pull/33)','—',link('Matrica i izdanja','analiza/HRV/revizija/Izdanja.md'),'Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze'])
+                cells.extend([link('65 primjera','analiza/HRV/revizija/Provjera-PR15.csv')+' · '+link('88 dopuna','analiza/HRV/revizija/Kurikulum.csv'),'[PR 15](https://github.com/Maturiraj/skripte/pull/15) · [eseji PR 17](analiza/HRV/pisanje/README.md) · [PR 22](https://github.com/Maturiraj/skripte/pull/22) · [poveznice #32](https://github.com/Maturiraj/skripte/pull/32) · [primjena #33](https://github.com/Maturiraj/skripte/pull/33) · [10 primjera #36](https://github.com/Maturiraj/skripte/pull/36)','—',link('Matrica i izdanja','analiza/HRV/revizija/Izdanja.md'),'Pronaći nedostajuće ključeve i opisivače te razriješiti djelomične veze'])
             elif k not in pilots:
                 tasks = {'GLU':'Provjeriti knjižice za 2023. i 2024. te prava na zvuk',
                          'LIU':'Usporediti ponovljene oznake sa slikovnim prilozima',
@@ -146,10 +148,12 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                          'LAT':'Provjeriti inačicu teksta i prijevod',
                          'GRK':'Provjeriti grčko pismo i prijevod'}
                 default='Povezati slušanje i ključeve' if '/Jezici/' in sources[k] else 'Usporediti povijesne razine i pisanje'
-                if k=='VJE':
-                    subs='rokovi-obradeni/Dodatni/VJE-podzadatci.csv'
-                    covered=sum(r['Status']!='Za pregled' for r in rows(subs))
-                    cells[3]+=' · '+link(f'{covered}/168 podzadataka u 42 skupine',subs)
+                if k in ('VJE','FIL'):
+                    subs=f'rokovi-obradeni/Dodatni/{k}-podzadatci.csv'
+                    parts=list(rows(subs))
+                    covered=sum(r['Status']!='Za pregled' for r in parts)
+                    groups=len({r['Skupina'] for r in parts})
+                    cells[3]+=' · '+link(f'{covered}/{len(parts)} podzadataka povezivanja ({groups} skupine)',subs)
                 if k=='NJEM-B':
                     default='Potražiti dijelove 1–4 za 2014-II'
                 elif k=='SPA-A':
