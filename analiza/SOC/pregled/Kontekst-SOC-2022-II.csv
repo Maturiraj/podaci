@@ -1,0 +1,39 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2022-II-P1;4;4;SOC-09-006;S05;Ponuđeno se obilježje razvrstava prema razlikovanju tradicionalnog i modernog društva.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P2;4;4;SOC-09-013;S08;Djelomično. Provjerava se koje je autore zaokupljala podjela rada, bez opisa njihova tumačenja.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P3;4;4;SOC-09-003;S03;Prepoznaje se metoda prikladna za kvantitativno ispitivanje većeg broja ljudi.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P4;5;5;SOC-09-003;S03;Metoda se razlikuje prema uporabi kontrolne skupine.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P5;5;5;SOC-09-012;S07;Teoretičar se prepoznaje po shvaćanju sukoba kao posljedice klasne dominacije.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P6;5;5;SOC-09-013;S08;Weberovo metodološko sredstvo identificira se prema funkciji uspoređivanja društvenih institucija.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P7;5;5;SOC-10-022;S18;Vrsta zajednice razlikuje se prema suživotu bez formalnoga braka.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P8;6;6;SOC-10-016;S17;Obitelj se prepoznaje prema raspodjeli moći među supružnicima.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P9;6;6;SOC-10-005;S12;Teorija devijantnosti identificira se prema usvajanju ponašanja učenjem.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P10;6;6;SOC-10-010;S15;Primjer se razvrstava prema smjeru promjene i promjeni unutar života iste osobe.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P11;7;7;SOC-10-011;S16;Primarni identitet razlikuje se prema pripadnosti koju pojedinac najranije stječe.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P12;7;7;SOC-11-006;S22;Slučajna gomila prepoznaje se po okolnostima spontanog i kratkotrajnog okupljanja.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P13;7;7;SOC-10-002;S10;Djelomično. Iz primjera se prepoznaje ritualna radnja, bez usporedbe među društvima.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P14;7;7;SOC-11-009;S23;Učenje u praksi razvrstava se prema pripremi za buduću profesionalnu ulogu.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P15;8;8;SOC-11-012;S24;Sastavnice poput društvenih položaja i odnosa povezuju se sa strukturom društva.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P16;8;8;SOC-11-021;S26;Suvremeni društveni proces prepoznaje se preko Beckova pojma i njegova autorstva.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P17;9;9;SOC-09-013;S08;Durkheimova vrsta solidarnosti povezuje se s obilježjima tradicionalnog društva.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P18;9;9;SOC-09-011;S08;Perspektiva se primjenjuje na pregovaranje o značenju situacije u interakciji među učenicima.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P19;9;9;SOC-10-004;S11;Ponašanje se prepoznaje po odstupanju od utvrđenih normi i očekivanja.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P20;10;10;SOC-10-001;S09;Sastavnica kulture određuje se prema različitim značenjima istog čina u različitim društvima.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P21;10;10;SOC-11-017;S24;Društveni položaj razvrstava se prema ulozi postignuća i rada u njegovu stjecanju.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P22;10;10;SOC-10-011;S16;Vrsta identiteta utvrđuje se prema zajedničkom podrijetlu, jeziku i pripadnosti.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P23;10;10;SOC-10-016;S17;Obitelj se klasificira prema unutrašnjoj raspodjeli moći.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P24;10;10;SOC-11-004;S21;Primarna grupa prepoznaje se prema obiteljskim vezama i bliskosti članova.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P25;11;11;SOC-11-009;S23;Učenje u terapijskoj grupi određuje se prema izmjeni prethodno naučenih obrazaca.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P26;11;11;SOC-11-009;S23;Učenje u obitelji razvrstava se prema smjeru prijenosa znanja između naraštaja.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P27;11;11;SOC-11-013;S24;U opisu se prepoznaju istodobni i neusklađeni zahtjevi dviju društvenih uloga.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P28;11;11;SOC-11-007;S22;Vrsta pokreta razlikuje se prema sredstvima kojima aktivisti nastoje postići cilj.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;1;Potvrđeno
+SOC-2022-II-P29.1;12;12;SOC-11-005;S22;Prema tekstu treba navesti obilježje kolektivnog ponašanja koje takvo okupljanje razlikuje od stabilne grupe.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;2;Potvrđeno
+SOC-2022-II-P29.2;12;12;SOC-11-006;S22;U zadnjem se odlomku prepoznaje oblik gomile prema ponašanju njezinih sudionika.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;2;Potvrđeno
+SOC-2022-II-P30.1;13;13;SOC-10-010;S15;Uspoređuju se položaji dvaju naraštaja te se određuje smjer promjene.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;2;Potvrđeno
+SOC-2022-II-P30.2;13;13;SOC-10-011;S16;Osobni izbori glazbe i sportskog kluba povezuju se s načinom stjecanja identiteta.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;2;Potvrđeno
+SOC-2022-II-P31.1;14;14;SOC-10-007;S13;Djelomično. Očitavaju se dobna i spolna obilježja u grafikonu o riziku od siromaštva. Traži se usporedba podataka, pa je zadatak prikladan i za S28.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;2;Potvrđeno
+SOC-2022-II-P31.2;14;14;SOC-10-008;S14;Perspektiva se utvrđuje prema objašnjenju siromaštva kao posljedice društvenoga sukoba.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;2;Potvrđeno
+SOC-2022-II-P32.1;16;17;SOC-10-020;S19;Promjenu bračnosti treba povezati sa širom društvenom promjenom opisanom u tekstu.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;2;Potvrđeno
+SOC-2022-II-P32.2;16;17;SOC-10-017;S17;Treba prepoznati funkciju obitelji i objasniti zašto ju je prema zadnjem odlomku teže ostvarivati u suvremenome društvu.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;2;Potvrđeno
+SOC-2022-II-P33.1;18;19;SOC-09-003;S03;Metoda se određuje prema načinu na koji je istraživač prikupio iskaze navijača.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;2;Potvrđeno
+SOC-2022-II-P33.2;18;19;SOC-10-005;S12;Teorija se primjenjuje na pripisivanje devijantnosti pojedincima na temelju pripadnosti grupi.;ffb4c9e45630e9ec0391068c47d5e258d67b13272bb980d1be7bed01fa3e8dc1;2;Potvrđeno

@@ -1,0 +1,63 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-A-2021-II-1;4;4;MAT-A-11-009;MAT-A P04;Odnos petine prevodi se u ekvivalentnu tvrdnju o dvama brojevima.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-2;4;4;MAT-A-11-001|MAT-A-11-008;MAT-A P01;Ponuđene se vrijednosti provjeravaju prema dvama negativnim rubovima intervala.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-3;4;4;MAT-A-11-009;MAT-A P04;Linearnim sustavom određuje se vrijednost jedne varijable.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-4;5;5;MAT-A-13-008;MAT-A P09;Polovina osnovice i kut uz osnovicu daju krak iz kosinusa.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-5;5;5;MAT-A-11-012;MAT-A P04|MAT-A P07;Umnožak korijena izvodi se iz koeficijenata kvadratne jednadžbe.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-6;5;5;MAT-A-13-011|MAT-A-11-009;MAT-A N3|MAT-A P04;Zajednički se prosjek računa ponderiranjem prema veličinama dviju skupina.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-7;6;6;MAT-A-11-009;MAT-A P04;Broj radnih dana i ukupan iznos određuju sustav za raspodjelu smjena i traženu zaradu.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-8;6;6;MAT-A-13-013|MAT-A-11-004;MAT-A P15|MAT-A P02;Koeficijent člana u potenciji binoma određuje se kombinatornim izborom faktora.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-9;6;6;MAT-A-12-004|MAT-A-11-004;MAT-A P06|MAT-A P02;Kompozicija se računa uvrštavanjem eksponencijalne vrijednosti u vanjsku funkciju.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-10;7;7;MAT-A-12-003|MAT-A-12-005;MAT-A P07|MAT-A P06;Faktorizirani zapis prepoznaje se na grafu po položaju nultočaka i obliku parabole.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-11;8;8;MAT-A-13-005;MAT-A P12;Kut dvaju vektora računa se iz skalarnog umnoška i njihovih modula.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-12;8;8;MAT-A-13-003;MAT-A P13;Put dobiven iz brzine i vremena dijeli se opsegom kružne staze radi punih krugova.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-13;8;8;MAT-A-13-010;MAT-A P11;Jednakost visine i brida baze omogućuje inverzni izračun dimenzije iz volumena piramide.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-14;9;9;MAT-A-13-009|MAT-A-13-008;MAT-A P09;Podatci sa skice određuju nedostajuće stranice trokuta potrebne za opseg.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-15;9;9;MAT-A-12-003;MAT-A P07;Položaj osi simetrije parabole omogućuje usporedbu vrijednosti za ponuđene argumente.;be1e2b17545fae298598f7fdc4ffef27425586eafb89c84eefd65236a3098e38;1;Potvrđeno
+MAT-A-2021-II-16;10;10;MAT-A-11-007|MAT-A-12-012|MAT-A-13-006;MAT-A P03|MAT-A P14|MAT-A P10;Odvojeno se preuređuje formula i određuju koordinate točke.;;;Skupina
+MAT-A-2021-II-16.1;10;10;MAT-A-11-007|MAT-A-12-012;MAT-A P03|MAT-A P14;Iz formule koja povezuje dva člana aritmetičkog niza izdvaja se redni broj.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-16.2;10;10;MAT-A-13-006;MAT-A P10;Djelomično. Točka na ordinatnoj osi ima apscisu nula, a udaljenost određuje apsolutnu vrijednost ordinate.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-17;10;10;MAT-A-11-010|MAT-A-11-008|MAT-A-11-011;MAT-A P04|MAT-A P01|MAT-A P07;Rješavaju se linearna i kvadratna nejednadžba u odvojenim česticama.;;;Skupina
+MAT-A-2021-II-17.1;10;10;MAT-A-11-010;MAT-A P04;Linearna se nejednadžba s razlomcima rješava uklanjanjem nazivnika.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-17.2;10;10;MAT-A-11-008|MAT-A-11-011;MAT-A P01|MAT-A P04|MAT-A P07;Kvadratna nejednadžba prevodi se u zatvoreni interval pomoću dviju nultočaka.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-18;11;11;MAT-A-11-009|MAT-A-11-001;MAT-A P04|MAT-A P01;Odvojeno se računaju jedinične cijene i zadani razred ostataka.;;;Skupina
+MAT-A-2021-II-18.1;11;11;MAT-A-11-009;MAT-A P04;Izračunavaju se dvije jedinične cijene te ukupna cijena drugih količina.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-18.2;11;11;MAT-A-11-001;MAT-A P01;Spajaju se uvjet ostatka pri dijeljenju i djeljivosti te traži najmanji četveroznamenkasti primjer.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-19;11;11;MAT-A-11-004|MAT-A-11-007;MAT-A P02|MAT-A P03;Dva izraza sređuju se pravilima potenciranja i računom s razlomcima.;;;Skupina
+MAT-A-2021-II-19.1;11;11;MAT-A-11-004;MAT-A P02;Iz poznate vrijednosti jedne potencije izvodi se vrijednost druge potencije iste baze.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-19.2;11;11;MAT-A-11-007;MAT-A P03;Zbrajanjem i faktorizacijom razlomaka dolazi se do sređenog oblika uz početnu domenu.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-20;12;12;MAT-A-13-005|MAT-A-13-007;MAT-A P12|MAT-A P10;Vektorska suprotnost i presjek konika dva su zasebna zadatka.;;;Skupina
+MAT-A-2021-II-20.1;12;12;MAT-A-13-005;MAT-A P12;S mreže se očitava vektor i određuju suprotne vrijednosti njegovih komponenata.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-20.2;12;12;MAT-A-13-007;MAT-A P10;Djelomično. Analizira se zajedničko rješenje kružnice i hiperbole. Hiperbola nije obuhvaćena zasebnim ishodom.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-21;13;13;;;Zasebno se ispituju direktrisa parabole i žarište elipse.;;;Skupina
+MAT-A-2021-II-21.1;13;13;;;Udaljenost tjemena od direktrise određuje se iz kanonske jednadžbe parabole kao konike. Katalog ne predviđa direktrisu.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Povijesna iznimka
+MAT-A-2021-II-21.2;13;13;;;Iz položaja žarišta i poluosi određuje se parametar elipse. Žarišta elipse nisu predmet kataloga.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Povijesna iznimka
+MAT-A-2021-II-22;13;13;MAT-A-12-003|MAT-A-12-004;MAT-A P07|MAT-A P06;Zasebno se određuju interval rasta parabole i nultočka zadane funkcije.;;;Skupina
+MAT-A-2021-II-22.1;13;13;MAT-A-12-003;MAT-A P07;Interval rasta parabole određuje se prema tjemenu i smjeru otvaranja.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-22.2;13;13;MAT-A-12-004;MAT-A P06;Nultočka sastavljene vrijednosti nalazi se iz nule vanjskog izraza i pripadne unutarnje vrijednosti.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-23;14;14;MAT-A-12-012;MAT-A P14;Ispituju se članovi geometrijskoga i aritmetičkog niza u odvojenim česticama.;;;Skupina
+MAT-A-2021-II-23.1;14;14;MAT-A-12-012;MAT-A P14;Srednji pozitivni član određuje se kao geometrijska sredina rubnih članova.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-23.2;14;14;MAT-A-12-012;MAT-A P14;Poznati članovi određuju razliku aritmetičkoga niza, zatim sljedeću vrijednost.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-24;14;14;MAT-A-13-010|MAT-A-13-009;MAT-A P11|MAT-A P09;Zasebno se računaju oplošje rotacijskoga tijela i stranica trokuta.;;;Skupina
+MAT-A-2021-II-24.1;14;14;MAT-A-13-010;MAT-A P11;Rotacija oko katete određuje stožac kojemu se iz kateta i hipotenuze računa oplošje.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-24.2;14;14;MAT-A-13-009;MAT-A P09;Određuje se najmanji unutarnji kut i potom nasuprotna stranica poučkom o sinusima.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-25;15;15;MAT-A-12-003|MAT-A-12-004|MAT-A-12-015;MAT-A P07|MAT-A P06|MAT-A P17;Skupina obuhvaća jednadžbu nacrtane parabole, maksimum i derivaciju.;;;Skupina
+MAT-A-2021-II-25.1;15;15;MAT-A-12-003;MAT-A P07;Iz skice se očitavaju karakteristične točke parabole radi određivanja njezine jednadžbe.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-25.2;15;15;MAT-A-12-004;MAT-A P06;Maksimum pomaknute funkcije apsolutne vrijednosti daje položaj vrha.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-25.3;15;15;MAT-A-12-015;MAT-A P17;Djelomično. Derivira se sinus s linearnim argumentom kao predvještina veze derivacije s tangentom ili brzinom.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-26;16;16;MAT-A-12-006|MAT-A-11-013|MAT-A-11-005|MAT-A-11-011;MAT-A P08|MAT-A P02|MAT-A P04|MAT-A P07;Zasebno se provode logaritamsko preuređivanje i rješavanje dviju jednadžbi.;;;Skupina
+MAT-A-2021-II-26.1;16;16;MAT-A-12-006;MAT-A P08;Međusobno inverzne logaritamska i eksponencijalna operacija pojednostavnjuju izraz.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-26.2;16;16;MAT-A-11-013;MAT-A P08;Eksponencijalna jednadžba svodi se na jednu bazu i rješava po eksponentu.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-26.3;16;16;MAT-A-11-005|MAT-A-11-011;MAT-A P02|MAT-A P04|MAT-A P07;Jednadžba s korijenom pretvara se u algebarski uvjet uz provjeru dopuštenih korijena.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-27;17;17;MAT-A-12-004|MAT-A-12-008|MAT-A-12-009|MAT-A-12-005;MAT-A P06|MAT-A P09;Zasebno se određuju domena, slika i graf triju funkcija.;;;Skupina
+MAT-A-2021-II-27.1;17;17;MAT-A-12-004;MAT-A P06;Prirodna se domena određuje prema dopuštenosti zadanoga razlomljenog pravila.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-27.2;17;17;MAT-A-12-008|MAT-A-12-009;MAT-A P09;Slika pomaknute sinusoide računa se iz amplitude i okomitog pomaka.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-27.3;17;17;MAT-A-12-005;MAT-A P06;Vrh i krakovi određuju crtež pomaknutoga grafa apsolutne vrijednosti. Ključ je grafički.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-28;18;18;MAT-A-12-017;MAT-A P17;Nultočke derivacije i vrijednosti polinoma u kandidatima služe za izbor minimuma.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;1;Potvrđeno
+MAT-A-2021-II-29;19;23;MAT-A-11-002|MAT-A-11-009|MAT-A-12-006|MAT-A-13-003|MAT-A-13-008|MAT-A-13-006|MAT-A-11-014|MAT-A-12-008;MAT-A P05|MAT-A P04|MAT-A P08|MAT-A P13|MAT-A P09|MAT-A P10;U skupini su kompleksna jednadžba, sustav, kružni odsječak, zrcaljenje i trigonometrijska jednadžba.;;;Skupina
+MAT-A-2021-II-29.1;19;19;MAT-A-11-002;MAT-A P05;Kompleksna jednakost dijeli se na realni i imaginarni dio radi određivanja parametara.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;2;Potvrđeno
+MAT-A-2021-II-29.2;20;20;MAT-A-11-009|MAT-A-12-006;MAT-A P04|MAT-A P08;Logaritamski uvjet iz sustava preuređuje se i povezuje s linearnom jednadžbom uz provjeru domene.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;2;Potvrđeno
+MAT-A-2021-II-29.3;21;21;MAT-A-13-003|MAT-A-13-008;MAT-A P13|MAT-A P09;Površina manjeg odsječka dobiva se razlikom površine kružnog isječka i pripadnog trokuta.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;2;Potvrđeno
+MAT-A-2021-II-29.4;22;22;MAT-A-13-006;MAT-A P10;Okomica na os simetrije i svojstvo polovišta daju koordinate zrcalne točke.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;2;Potvrđeno
+MAT-A-2021-II-29.5;23;23;MAT-A-11-014|MAT-A-12-008;MAT-A P09;Adicijska formula preoblikuje jednadžbu sinusa i kosinusa u jedan trigonometrijski uvjet.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;2;Potvrđeno
+MAT-A-2021-II-30;24;25;MAT-A-11-013|MAT-A-12-007;MAT-A P08;Dva uzastopna eksponencijalna režima povezuju se na granici razdoblja i određuje se prvi mjesec ispod praga.;274768edbb818f0072e2e9909acba4900a37ffb92e2cb1db9bb7287110201c92;2;Potvrđeno

@@ -1,0 +1,63 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-A-2022-II-1;4;4;MAT-A-11-001|MAT-A-11-005;MAT-A P01|MAT-A P02;Izraz s drugim korijenom vrednuje se i zaokružuje na zadani broj decimala.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-2;4;4;MAT-A-11-004|MAT-A-11-009;MAT-A P02|MAT-A P04;Razmjer između promjera i pretvorba milimetara daju znanstveni zapis rezultata.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-3;4;4;MAT-A-11-007;MAT-A P03;Provjerava se ekvivalentnost zapisa algebarskih razlomaka u njihovoj domeni.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-4;5;5;MAT-A-12-002;MAT-A P06;Konstantni član linearnog modela pretvorbe tumači se kao trošak neovisan o iznosu.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-5;5;5;MAT-A-11-009|MAT-A-12-012;MAT-A P04|MAT-A P14;Zbrajaju se udjeli triju minuta, pri čemu se svaki novi udio množi faktorom relativnog povećanja.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-6;5;5;MAT-A-12-001;MAT-A P06;Stalna razlika uzastopnih ordinata u tablici omogućuje upis nedostajuće ordinatne vrijednosti.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-7;6;6;MAT-A-13-005;MAT-A P12;Iz nacrtanih strelica izvodi se linearna kombinacija vektora.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-8;6;6;MAT-A-13-007;MAT-A P10;Iz standardnog oblika jednadžbe kružnice očitavaju se središte i polumjer.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-9;7;7;MAT-A-11-007;MAT-A P03;Prepoznaje se faktor nakon grupiranja članova zadanoga izraza.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-10;7;7;MAT-A-11-004|MAT-A-11-001;MAT-A P02|MAT-A P01;Potencije se rastavljaju na faktore radi određivanja broja znamenaka nula.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-11;7;7;MAT-A-13-012;MAT-A P21;Usporedba kalendarskih događaja zahtijeva model raspodjele rođenja. Ponuđeni ključ pretpostavlja približno uniforman kalendarski model, koji zadatak ne daje.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Otvoreno
+MAT-A-2022-II-12;7;7;MAT-A-11-010;MAT-A P04;Odnosi godišnjih uroda daju linearnu nejednadžbu za početni urod.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-13;8;8;MAT-A-13-001;MAT-A N1;Uspoređuju se svojstva stranica, kutova i karakterističnih točaka jednakostraničnoga trokuta.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-14;8;8;MAT-A-13-004;MAT-A N2;Na prostornoj skici prepoznaje se obris tijela pri gledanju iz zadanih smjerova.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-15;8;8;MAT-A-13-003|MAT-A-13-008;MAT-A P13|MAT-A P09;Obodni kut određuje pripadni središnji kut, a polutetiva i kut određuju polumjer.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-16;9;9;MAT-A-13-008;MAT-A P09;Dvije tangensne relacije s jednakom visinom daju potrebno približavanje mjernog instrumenta.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-17;9;9;MAT-A-13-010|MAT-A-11-009;MAT-A P11|MAT-A P04;Računa se volumen vode u valjku pri zadanoj visini pa se razmjerno određuje masa klora.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-18;9;9;MAT-A-13-010;MAT-A P11;Djelomično. Rotacijom trokuta prepoznaju se tijela rotacije i njihov zajednički presjek. Zadatak ne traži volumen ili oplošje.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-19;10;10;MAT-A-13-010;MAT-A P11;Odnos osnovnog brida i visine daje visinu pobočke potrebnu za oplošje piramide.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-20;10;10;MAT-A-12-013;MAT-A P14;Limes racionalnog niza određuje se usporedbom vodećih članova.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-21;10;10;MAT-A-12-003;MAT-A P07;Gornja granica slike daje ordinatu tjemena i nepoznati slobodni koeficijent.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-22;11;11;MAT-A-12-017;MAT-A P17;Nultočke i predznak derivacije određuju broj lokalnih ekstrema polinoma.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-23;11;11;MAT-A-11-013|MAT-A-12-006;MAT-A P08;Logaritamska pravila i domena služe nalaženju jedinog dopuštenog rješenja i njegova intervala.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-24;11;11;MAT-A-11-013|MAT-A-12-007;MAT-A P08;Eksponencijalni model rasta povezuje se s ciljnim brojem bakterija radi određivanja vremena.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-25;12;12;MAT-A-11-001;MAT-A P01;Kvocijent suprotnih brojeva određuje početnu vrijednost za zbroj i recipročno računanje.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-26;12;12;MAT-A-11-008;MAT-A P01;Traži se primjer para elemenata izvan isključenog intervala.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-27;12;12;MAT-A-11-002;MAT-A P05;Iz zadanoga konjugiranog kompleksnog broja određuje se izvorni broj.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-28;12;12;MAT-A-12-012;MAT-A P14;Prvi članovi određuju kvocijent i opći član geometrijskoga niza.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-29;13;13;MAT-A-11-007|MAT-A-11-006;MAT-A P03|MAT-A P02;Odvojeno se preuređuje formula i zapis potencije kao korijena.;;;Skupina
+MAT-A-2022-II-29.1;13;13;MAT-A-11-007;MAT-A P03;Tražena varijabla izdvaja se preuređivanjem linearne formule.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-29.2;13;13;MAT-A-11-006;MAT-A P02;Kvocijent se preuređuje pravilima racionalnih eksponenata i zapisuje kao jedan korijen.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-30;13;13;MAT-A-11-009|MAT-A-12-006;MAT-A P04|MAT-A P08;Pretvorba stare mjerne jedinice i račun iz logaritma zasebne su čestice.;;;Skupina
+MAT-A-2022-II-30.1;13;13;MAT-A-11-009;MAT-A P04;Najprije se pretvaraju kubni metri, a zatim izračunava broj starih jedinica volumena.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-30.2;13;13;MAT-A-12-006;MAT-A P08;Iz zadanoga dekadskog logaritma dobiva se pripadni broj eksponenciranjem.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-31;14;14;MAT-A-11-007;MAT-A P03;Odvojeno se očitava koeficijent nakon sređivanja i rastavlja kvadratni izraz.;;;Skupina
+MAT-A-2022-II-31.1;14;14;MAT-A-11-007;MAT-A P03;Otvaranjem zagrada i reduciranjem članova traži se koeficijent uz linearnu potenciju.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-31.2;14;14;MAT-A-11-007;MAT-A P03;Homogeni kvadratni izraz rastavlja se na dva binomna faktora.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-32;14;15;MAT-A-13-011;MAT-A N3;Iz istog prikaza temperature računaju se raspon i prosjek najviših vrijednosti.;;;Skupina
+MAT-A-2022-II-32.1;15;15;MAT-A-13-011;MAT-A N3;Iz mjerenja se uzimaju najveća i najmanja vrijednost radi računanja raspona.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-32.2;15;15;MAT-A-13-011;MAT-A N3;Odabire se pet najviših očitanih vrijednosti i računa njihov prosjek.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-33;15;15;MAT-A-11-009;MAT-A P04;U različitim kontekstima primjenjuju se udjeli, omjeri i postotci.;;;Skupina
+MAT-A-2022-II-33.1;15;15;MAT-A-11-009;MAT-A P04;Uzastopne podjele prema dvama omjerima daju traženi broj učenica.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-33.2;15;15;MAT-A-11-009;MAT-A P04;Odnos početnih cijena određuje jedinične cijene, a novi se iznos računa primjenom popusta.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-34;16;16;MAT-A-12-008|MAT-A-11-014;MAT-A P09;Jedna podčestica koristi prikaz brojevne kružnice, druga sinusnu jednadžbu.;;;Skupina
+MAT-A-2022-II-34.1;16;16;MAT-A-12-008;MAT-A P09;Sinus određuje ordinatu, a predznak kosinusa bira položaj na brojevnoj kružnici. Ključ je grafički.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-34.2;16;16;MAT-A-11-014;MAT-A P09;Rješava se sinusna jednadžba s linearnim argumentom uz zadano ograničenje intervala.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-35;17;17;MAT-A-13-006|MAT-A-13-007;MAT-A P10;Zasebno se određuju parametar paralelnih pravaca i jednadžba kružnice.;;;Skupina
+MAT-A-2022-II-35.1;17;17;MAT-A-13-006;MAT-A P10;Jednakost nagiba dvaju pravaca određuje parametar u općoj jednadžbi.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-35.2;17;17;MAT-A-13-007;MAT-A P10;Iz nacrtane kružnice očitavaju se središte i polumjer za njezinu jednadžbu.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-36;18;18;MAT-A-13-008|MAT-A-13-002;MAT-A P09|MAT-A N1;Zasebno se prepoznaju oznake pravokutnog trokuta i računa stranica umetnutog romba.;;;Skupina
+MAT-A-2022-II-36.1;18;18;MAT-A-13-008;MAT-A P09;Djelomično. Iz Pitagorina poučka prepoznaje se hipotenuza i popunjavaju se oznake kateta, bez trigonometrijskih omjera.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-36.2;18;18;MAT-A-13-002;MAT-A N1;Umetnuti romb i usporedni bridovi daju slične trokute i jednadžbu za duljinu stranice romba.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-37;19;19;MAT-A-12-008|MAT-A-12-009|MAT-A-12-015;MAT-A P09|MAT-A P17;Zasebno se određuju slika kosinusne funkcije i derivacija polinoma.;;;Skupina
+MAT-A-2022-II-37.1;19;19;MAT-A-12-008|MAT-A-12-009;MAT-A P09;Slika kosinusne funkcije određuje se prema amplitudi.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-37.2;19;19;MAT-A-12-015;MAT-A P17;Djelomično. Derivira se algebarski izraz kao predvještina veze derivacije s tangentom ili brzinom.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-38;20;21;MAT-A-11-007|MAT-A-12-004|MAT-A-12-012|MAT-A-13-010;MAT-A P03|MAT-A P06|MAT-A P14|MAT-A P11;Zasebno se pojednostavnjuje funkcijski izraz i broje se članovi niza bridova.;;;Skupina
+MAT-A-2022-II-38.1;20;20;MAT-A-11-007|MAT-A-12-004;MAT-A P03|MAT-A P06;Zadano se pravilo pojednostavnjuje prije vrednovanja za veliki argument.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-38.2;21;21;MAT-A-12-012|MAT-A-13-010;MAT-A P14|MAT-A P11;Iz volumena male kocke dobiva se posljednji brid, a krajnji bridovi daju broj članova aritmetičkog niza.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-39;22;23;MAT-A-13-009|MAT-A-13-008|MAT-A-12-003|MAT-A-11-012;MAT-A P09|MAT-A P07|MAT-A P04;Zasebno se računa površina zemljišta i projektira parametar strogo negativne funkcije.;;;Skupina
+MAT-A-2022-II-39.1;22;22;MAT-A-13-009|MAT-A-13-008;MAT-A P09;Zemljište se dijeli na trokute. Zadane se duljine i kutovi povezuju u račun površine.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-39.2;23;23;MAT-A-12-003|MAT-A-11-012;MAT-A P07|MAT-A P04;Uvjet da je parabola ispod osi prevodi se na predznak vodećeg koeficijenta i diskriminante, uz rubni slučaj.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
+MAT-A-2022-II-40;24;25;MAT-A-12-016|MAT-A-13-006;MAT-A P17|MAT-A P10;Površina trokuta s pozitivnim odsječcima neomeđena je kada pravac postaje gotovo paralelan jednoj osi. Službeni ključ potvrđuje da maksimum ne postoji.;43a561163204ccac6abfa9bd65d6bc805e94eaf89b3a6fddd801a0dd1ed9bf2e;1;Potvrđeno
