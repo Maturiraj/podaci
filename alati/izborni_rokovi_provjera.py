@@ -1,0 +1,125 @@
+"""Neovisna provjera ključeva, stranicâ i referenci spremljenog izvatka."""
+
+from collections import Counter
+import re
+
+from izborni_rokovi import OUT, ROOT, SUBJECTS, rows
+
+
+def main():
+    units = rows(OUT / "Cestice.csv")
+    books = rows(OUT / "Knjizice.csv")
+    edges = rows(OUT / "Veze.csv")
+    sessions = rows(OUT / "Rokovi.csv")
+    reverse = rows(OUT / "Ishodi.csv")
+    pdfs = rows(ROOT / "podaci/PDF.csv")
+    catalog = {
+        subject: {row["ID"] for row in rows(ROOT / "analiza" / subject / "Katalog.csv")}
+        for subject in SUBJECTS
+    }
+    plans = {
+        subject: {
+            row["Poglavlje"] for row in rows(ROOT / "analiza" / subject / "Plan.csv")
+        }
+        for subject in SUBJECTS
+    }
+
+    indexed_pdfs = {
+        (row["Paket"], row["Datoteka"], row["SHA256"]): int(row["Broj stranica"])
+        for row in pdfs
+    }
+    indexed_sessions = {
+        (subject, src["Godina"], src["Rok"], src["ID paketa"]): src["URL"]
+        for subject in SUBJECTS
+        for src in rows(ROOT / "rokovi" / f"{subject}.csv")
+    }
+    by_book = {row["Knjižica ID"]: row for row in books}
+    by_unit = {row["Čestica"]: row for row in units}
+    assert len(books) == len(by_book) and len(units) == len(by_unit)
+    worklist = {
+        (subject, year, session) for subject, year, session, _ in indexed_sessions
+    }
+    assert len(sessions) == len(worklist)
+    assert {(row["Predmet"], row["Godina"], row["Rok"]) for row in sessions} == worklist
+
+    by_unit_counts = Counter(row["Knjižica ID"] for row in units)
+    by_session_counts = Counter(
+        (row["Predmet"], row["Godina"], row["Rok"]) for row in units
+    )
+    for book in books:
+        key = book["Paket"], book["Datoteka"], book["SHA256"]
+        assert indexed_pdfs[key] == int(book["PDF stranica ukupno"])
+        assert by_unit_counts[book["Knjižica ID"]] == int(book["Izdvojene čestice"])
+    for row in units:
+        book = by_book[row["Knjižica ID"]]
+        for field in (
+            "Predmet",
+            "Godina",
+            "Rok",
+            "Paket",
+            "SHA256",
+            "NCVVO",
+            "Datoteka",
+        ):
+            assert row[field] == book[field]
+        assert int(row["PDF stranica"]) in range(
+            1, int(book["PDF stranica ukupno"]) + 1
+        )
+        assert (
+            indexed_sessions[row["Predmet"], row["Godina"], row["Rok"], row["Paket"]]
+            == row["NCVVO"]
+        )
+        assert re.fullmatch(r"[1-9]\d?(?:\.[1-9]\d?)?", row["Broj"])
+        assert row["Čestica"] == row["Knjižica ID"] + "-P" + row["Broj"]
+        assert not row["Nadređena oznaka"] or row["Broj"].startswith(
+            row["Nadređena oznaka"] + "."
+        )
+    for session in sessions:
+        assert by_session_counts[
+            session["Predmet"], session["Godina"], session["Rok"]
+        ] == int(session["Izdvojene čestice"])
+
+    assert set(by_unit) == {row["Čestica"] for row in edges}
+    assert len(edges) == len(
+        {(row["Čestica"], row["Ishod"], row["Poglavlje"]) for row in edges}
+    )
+    for row in edges:
+        subject = by_unit[row["Čestica"]]["Predmet"]
+        assert row["Predmet"] == subject and row["Dokaz"]
+        assert not row["Ishod"] or row["Ishod"] in catalog[subject]
+        assert not row["Poglavlje"] or row["Poglavlje"] in plans[subject]
+        if row["Status"] == "Bez prijedloga":
+            assert not row["Ishod"] and not row["Poglavlje"]
+
+    assert {row["Ishod"] for row in reverse} == set.union(*catalog.values())
+    outcomes = Counter(
+        (row["Ishod"], row["Status"] == "Ručni pilot-prijedlog")
+        for row in edges
+        if row["Ishod"]
+    )
+    for row in reverse:
+        assert outcomes[row["Ishod"], True] == int(row["Ručni primjeri"])
+        assert outcomes[row["Ishod"], False] == int(row["Strojni prijedlozi"])
+
+    pilot = {
+        r["Čestica"]: r
+        for r in rows(ROOT / "pilot/Cestice.csv")
+        if r["Plan"] in SUBJECTS
+    }
+    differing = [
+        identifier
+        for identifier, source in pilot.items()
+        if identifier not in by_unit
+        or any(by_unit[identifier][f] != source[f] for f in ("PDF stranica", "SHA256"))
+    ]
+    print(
+        f"{len(units)} čestica, {len(books)} knjižica, {len(sessions)} rokova, {len(edges)} redaka veza."
+    )
+    print(
+        f"Pilot: {len(pilot) - len(differing)} od {len(pilot)} istih oznaka, stranica i otisaka PDF-a."
+    )
+    print("Odstupanja u pilotu:", " | ".join(differing) if differing else "nema")
+
+
+if __name__ == "__main__":
+    main()

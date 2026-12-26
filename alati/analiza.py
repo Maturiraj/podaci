@@ -16,7 +16,7 @@ def faza(folder):
         return "Analiza postoji"
     pilot = Path("pilot/Cestice.csv")
     if pilot.exists() and folder.name in {r[1] for r in read(pilot)}:
-        return "Pilot 2026. I. rok"
+        return "Pilot i povijesni rokovi" if Path("rokovi-obradeni", folder.name.split("-")[0] if "-" in folder.name else "Izborni", "README.md").exists() else "Pilot 2026. I. rok"
     return "Pripremljeni ulazi"
 
 

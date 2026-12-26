@@ -1,5 +1,7 @@
 # Matura 2027 · podaci za skripte
 
+[Tablica napretka svih osam faza za 35 planova](NAPREDAK.md) · [Katalozi i vremenici](rokovi-obradeni/Katalozi/README.md)
+
 **Faze 3–6** · [Hrvatski i provjere](analiza/HRV/Faze.md) · [32 cjeline za učenje](analiza/HRV/skripta/README.md) · [Prvi rok za deset drugih predmeta](pilot/README.md)
 
 **28 predmeta · 35 planova · 809 predloženih poglavlja** za školsku godinu 2026./2027. Razdvojene su razine matematike, engleskog, francuskog, njemačkog, španjolskog, talijanskog i latinskog jezika. Manjinski programi obuhvaćaju češki, srpski, mađarski te talijanski jezik i književnost. Talijanski kao strani jezik ima zaseban katalog.

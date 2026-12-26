@@ -1,13 +1,13 @@
 ﻿Plan,Predmet,Paketi,PDF,Stavke s dodatcima,Poglavlja,Faza
-SOC,Sociologija,62,225,60,29,Pilot 2026. I. rok
+SOC,Sociologija,62,225,60,29,Pilot i povijesni rokovi
 HRV,Hrvatski jezik,98,516,153,32,Radna matrica i dopune
-MAT-A,Matematika · A,110,491,45,26,Pilot 2026. I. rok
-MAT-B,Matematika · B,143,624,27,24,Pilot 2026. I. rok
-ENG-A,Engleski jezik · A,122,643,30,21,Pilot 2026. I. rok
-ENG-B,Engleski jezik · B,132,550,26,16,Pilot 2026. I. rok
-KEM,Kemija,93,452,123,45,Pilot 2026. I. rok
-FIZ,Fizika,91,458,191,32,Pilot 2026. I. rok
-BIO,Biologija,98,407,258,28,Pilot 2026. I. rok
+MAT-A,Matematika · A,110,491,45,26,Pilot i povijesni rokovi
+MAT-B,Matematika · B,143,624,27,24,Pilot i povijesni rokovi
+ENG-A,Engleski jezik · A,122,643,30,21,Pilot i povijesni rokovi
+ENG-B,Engleski jezik · B,132,550,26,16,Pilot i povijesni rokovi
+KEM,Kemija,93,452,123,45,Pilot i povijesni rokovi
+FIZ,Fizika,91,458,191,32,Pilot i povijesni rokovi
+BIO,Biologija,98,407,258,28,Pilot i povijesni rokovi
 FRA-A,Francuski jezik · A,54,243,25,21,Pripremljeni ulazi
 FRA-B,Francuski jezik · B,28,102,22,17,Pripremljeni ulazi
 LAT-A,Latinski jezik · A,37,107,57,24,Pripremljeni ulazi
@@ -19,11 +19,11 @@ FIL,Filozofija,60,267,52,24,Pripremljeni ulazi
 SPA-A,Španjolski jezik · A,56,248,27,20,Pripremljeni ulazi
 SPA-B,Španjolski jezik · B,26,90,26,17,Pripremljeni ulazi
 LOG,Logika,52,185,38,21,Pripremljeni ulazi
-POV,Povijest,83,278,134,31,Pilot 2026. I. rok
-PSI,Psihologija,85,287,54,24,Pilot 2026. I. rok
-INF,Informatika,89,300,13,24,Pilot 2026. I. rok
+POV,Povijest,83,278,134,31,Pilot i povijesni rokovi
+PSI,Psihologija,85,287,54,24,Pilot i povijesni rokovi
+INF,Informatika,89,300,13,24,Pilot i povijesni rokovi
 PIG,Politika i gospodarstvo,87,284,50,23,Pripremljeni ulazi
-GEO,Geografija,63,226,158,26,Pilot 2026. I. rok
+GEO,Geografija,63,226,158,26,Pilot i povijesni rokovi
 GRK,Grčki jezik,32,80,94,21,Pripremljeni ulazi
 TAL-A,Talijanski jezik · A,51,229,22,21,Pripremljeni ulazi
 TAL-B,Talijanski jezik · B,43,183,21,17,Pripremljeni ulazi

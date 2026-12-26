@@ -1,0 +1,65 @@
+15-001|Pronađi točnu rečenicu s podatkom. U iskazu „U ponoć je vlak prošao Zagreb” grad je Zagreb, ali odredište ostaje nepoznato.
+15-002|Odvoji o čemu tekst govori, zašto je napisan i što tvrdi. „Pišem o strahu da te utješim. Strah prolazi.” daje temu straha, svrhu utjehe i misao o prolaznosti.
+15-003|Zamijeni veznik „jer” izrazom „zato je” i obrni red. „Ostala je jer je sniježilo” postaje „Sniježilo je, zato je ostala”.
+15-004|Temu oblikuj kao kratku imensku skupinu. Ako se brat i sestra prepiru oko prodaje kuće, zajednička je tema sukob oko obiteljskoga nasljeđa.
+15-005|Osnovnu misao izreci cijelom rečenicom koja povezuje više pojedinosti. „Pomirenje” je tema, a „Pomirenje započinje slušanjem” moguća je misao.
+15-006|Izdvoji predmet i trenutak kad se pojavljuje. Ključ koji junakinja pruža gostu na rastanku može pokazati da ga želi ponovno vidjeti.
+15-007|Umetni zamjenski izraz bez promjene događaja. „Prekinuo je vezu” uz telefonski razgovor znači da je prekinuo poziv, a u ljubavnoj priči može značiti rastanak.
+15-008|Provjeri je li doslovna slika moguća. U „tišina je progutala pitanje” izostanak odgovora ostavlja govornika bez potvrde da je saslušan.
+15-009|Sačuvaj govornikovu namjeru, osobu i doseg tvrdnje. „Možda dođem sutra” prenesi kao „Najavio je moguć dolazak idućeg dana”.
+15-010|Vrati imenicu na mjesto zamjenice. U „Lana je uzela torbu i otvorila je” otvorila je torbu. Rod i broj su tragovi, a glagol provjerava smisao.
+15-011|Odvoji red pripovijedanja od vremena događaja. „Danas se vraćam. Lani sam otišla.” počinje povratkom, pa se vraća na odlazak.
+16-001|Pitaj čije su misli dostupne. „Činilo mi se da je ljut” otkriva dojam promatrača. Ljutnja drugoga lika ostaje pretpostavka.
+16-002|Za razdoblje pronađi dva povezana obilježja. Opis duga i odluka lika da zbog duga prihvati posao zajedno pokazuju društvenu motivaciju.
+16-003|Promijeni redoslijed i usporedi učinak. Ako na početku saznamo tko je ukrao prsten, pozornost prelazi na to kako će lopov biti otkriven.
+17-001|Podcrtaj broj, jedinicu i vrijeme. „U svibnju je bilo 60 prijava” govori o prijavama. Jedna osoba može poslati više prijava.
+17-002|Poveži odluku s podatkom koji je mijenja. Za odluku o vremenu polaska izleta važan je početak obilaska, dok boja autobusa ne pomaže.
+17-003|Potraži izričitu vezu. U „Zbog kvara odgođen je polazak” kvar je uzrok. U „Nakon pregleda odgođen je polazak” znamo samo redoslijed.
+17-004|Provjeri skupine i mjerilo. Ako je A brži od B, iz teksta se ne može izvesti koliko je puta brži bez dodatnih brojeva.
+17-005|Prepoznaj što se od čitatelja očekuje. „Pošaljite prijedlog do petka” poziva na djelovanje, dok „Rok istječe u petak” prvenstveno obavještava.
+17-006|Suzuj temu dok ne obuhvati upravo taj tekst. „Promet” obuhvaća previše, a „učinak nove linije na trajanje putovanja” povezuje predmet i istraženo pitanje.
+17-007|Kada uzrok nije napisan, poveži dva podatka i zadrži ogradu. Ako prodaja kišobrana raste u kišnome tjednu, kiša je moguće objašnjenje.
+17-008|Odvoji primjer od tvrdnje koju podupire. Opis učenika koji nema internet može poduprijeti ideju da škola treba osigurati pristup mreži.
+17-009|Promijeni sintaksu uz očuvanje omjera. „Svaki četvrti sudionik” može postati „četvrtina sudionika”. Ne mijenjaj naziv skupine.
+17-010|Provjeri značenje u struci. „Uzorak” u istraživanju označuje odabrani dio populacije, a u tekstilu može označavati raspored motiva.
+17-011|Pročitaj i prethodnu rečenicu. U „Anketa je završila. Njezini su rezultati objavljeni.” posvojna zamjenica povezuje rezultate s anketom.
+17-012|Najprije odaberi nazivnik. Ako je od 200 putovanja 50 obavljeno vikendom, vikend čini 25 % putovanja. Ne znamo broj putnika.
+17-013|Izdvoji vrijednosne riječi. „Samo pet dana” pokazuje da autor razdoblje smatra kratkim. „Pet dana” daje trajanje bez takve procjene.
+17-014|Provjerljiv podatak možeš usporediti s evidencijom. „Dvorana ima 60 mjesta” može se provjeriti brojanjem, a „dvorana je ugodna” izražava dojam.
+17-015|Pitajući čime je tvrdnja potkrijepljena razlikuj brojke, primjere i mišljenja stručnjaka. Rečenica o smanjenju otpada dobiva potporu u usporedbi dvaju mjerenja.
+17-016|Imenuj postupak i predvidi učinak. Pitanje „Tko želi čekati satima?” poziva čitatelja da vlastito iskustvo poveže s prijedlogom promjene.
+17-017|Uz svaki odlomak napiši njegovu ulogu. Niz „teškoća, podatci, prijedlog” vodi čitatelja od prepoznavanja problema prema mogućem rješenju.
+17-018|Ocijeni postupak prema publici i namjeni. Upozoravajući usklik može privući pozornost na plakatu, ali djelovati pristrano u izvještaju.
+17-019|Ukloni jedan odlomak pa procijeni posljedicu. Bez opisa uzorka anketa je kraća, ali čitatelj teže prosuđuje na koga se nalazi odnose.
+17-020|Provjeri autora, interes, uzorak i drugi izvor. Tvrdnju prodavača o zadovoljstvu svih korisnika usporedi s neovisnim istraživanjem koje uključuje i bivše korisnike.
+18-001|Povezuj autora, naslov i vrstu. Primjerice, Sofoklo je napisao Antigonu, tragediju u kojoj se sukobljavaju različita shvaćanja dužnosti.
+18-002|Pojam objasni obilježjem po kojem se razlikuje od susjednoga pojma. Didaskalija usmjerava izvedbu, a replika je govor lika.
+18-003|Zaključi iz nekoliko znakova. Osamljen pobunjenik i krajolik koji odražava njegove osjećaje zajedno mogu upućivati na romantizam.
+18-004|Poveži postupak s primjerom. U iskazu „Svakome je ustupila svoje mjesto” o obzirnosti lika zaključujemo iz postupka, pa je karakterizacija neizravna.
+18-005|Sastavi niz od prepoznatljiva prizora do naslova i pisca. Sukob oko pokopa Polinika upućuje na Antigonu i Sofokla.
+19-001|Na novom primjeru primijeni pravilo reda surečenica. „Ako uspijem, javit ću se” ima zarez jer zavisna surečenica prethodi glavnoj.
+19-002|Ista riječ može mijenjati vrstu. U „tiho dijete” riječ tiho opisuje imenicu, a u „dijete govori tiho” pobliže određuje način govorenja.
+19-003|Zamijeni dvosmislen oblik drugom imenicom i odredi službu. „Vidio je selo” usporedi s „Vidio je kuću”. Oba su objekta u akuzativu.
+19-004|Usporedi polazni i izvedeni oblik pa potraži ponovljivu promjenu. U „sladak – slatka” glas d ispred bezvučnoga k prelazi u t nakon ispadanja nepostojanoga a.
+19-005|Uskladi osobu i broj. „Mi bi došli” ispravlja se u „Mi bismo došli” jer prvi dio kondicionala ima različite oblike za različite osobe.
+19-006|Odredi odnos prije izbora veznika. „Otišao je kad je svanulo” izražava vrijeme, a „Otišao je jer je svanulo” uzrok.
+19-007|Provjeri preneseno značenje cijeloga izraza. „Progledati komu kroz prste” znači svjesno zanemariti nečiji propust.
+19-008|Poredaj spomenike i objasni funkciju. Glagoljski prvotisak iz 1483. pripada tiskanoj knjizi, dok su kameni natpisi klesani.
+20-001|Temu unesi u uvod jednom rečenicom. „Autor razmatra posljedice ukidanja autobusne linije” određuje i problem i kut promatranja.
+20-002|Odaberi glagol koji prenosi namjeru. Kad tekst navodi korake prijave, autor upućuje čitatelja kako se prijaviti.
+20-003|Pripiši procjenu autoru. „Autorica ocjenjuje da su promjene korisne” prenosi njezin stav bez dodavanja vlastite prosudbe.
+20-004|Sažmi svaki odlomak u jednu misao pa spoji srodne misli. Dva primjera kašnjenja mogu zajedno poduprijeti tvrdnju o nepouzdanosti voznog reda.
+20-005|Zadrži pojedinost koja čitatelju omogućuje provjeru glavne tvrdnje. U prilog padu potrošnje navedu se početna i završna vrijednost.
+20-006|Izostavi detalj i pitaj mijenja li se zaključak. U izvještaju o anketi dob ispitanika može biti presudna, a boja obrasca sporedna.
+20-007|Promijeni gledište i ustroj rečenice. „Prijavite se do petka” prenosi se kao „Autor poziva čitatelje na prijavu do petka”.
+20-008|Provjeri slaganje, glagolske oblike i pravopis. „Učenici su željeli” primjer je pravilnoga oblika glagola željeti u množini.
+20-009|Odnos misli pokaži veznom riječju. „Troškovi su pali, ali se produljilo čekanje” ističe ograničenje prve tvrdnje.
+21-001|U tezi odmah odgovori na pitanje. Ako tvrdiš da junaka vodi strah, pokaži kako strah najprije mijenja odluku, zatim i njegov odnos s drugim likom.
+21-002|U oba prizora prati isti kriterij. Usporedi što lik zna prije i poslije susreta pa objasni kako je novo znanje utjecalo na odluku.
+21-003|Za ulomak označi motiv, mjesto u radnji i jezični znak. Ponavljanje pitanja prije odluke može ritmom govora dočarati kolebanje.
+21-004|Poveži ulomak s djelom u cjelini. U sukobu savjesti i vlasti razmotri kako prizor priprema rasplet i koje vrijednosti razdoblja dovodi u pitanje.
+21-005|Uvodi tvrdnju koju zatim dokazuješ. Ako razrada pokazuje dvije posljedice šutnje, zaključak treba objasniti kako zajedno mijenjaju odnos likova.
+21-006|Svaki odlomak otvori tvrdnjom, podupri je prizorom i protumači dokaz. Prijelaz „Dok u prvome prizoru sumnja raste, u drugome…” jasno uvodi usporedbu.
+21-007|Razgovorni izraz zamijeni preciznim glagolom. „Lik se pravi da ništa ne zna” može se preoblikovati u „Lik prikriva što je saznao”.
+21-008|Pojam upotrijebi za tumačenje učinka. „Retoričko pitanje naglašava bespomoćnost govornika” korisnije je od nabrajanja figura bez obrazloženja.
+21-009|Pri završnom čitanju posebno provjeri imena, upitnu česticu i red riječi. U zavisnom pitanju pravilno je „Pita se može li vjerovati”.
