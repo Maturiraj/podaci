@@ -7,13 +7,13 @@ Pregled je zaseban od [prvog povijesnog izvatka](../Izborni/README.md). Uključu
 | Predmet | Knjižice | Čestice | Strojni ishod | Samo poglavlje | Okvir eseja | Pisani trag slušanja | Bez prijedloga |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | LOG | 34 | 1.784 | 778 | 37 | 0 | 0 | 969 |
-| FIL | 64 | 906 | 0 | 27 | 34 | 0 | 845 |
+| FIL | 64 | 906 | 0 | 29 | 34 | 0 | 843 |
 | PIG | 34 | 1.940 | 322 | 58 | 0 | 0 | 1.560 |
 | VJE | 34 | 1.248 | 408 | 35 | 0 | 0 | 805 |
 | ETI | 64 | 914 | 27 | 9 | 34 | 0 | 844 |
 | LIU | 64 | 2.220 | 349 | 18 | 10 | 0 | 1.843 |
 | GLU | 60 | 1.518 | 38 | 23 | 0 | 900 | 557 |
-| **Ukupno** | 354 | 10.530 | 1.922 | 207 | 78 | 900 | 7.423 |
+| **Ukupno** | 354 | 10.530 | 1.922 | 209 | 78 | 900 | 7.421 |
 
 Obrađena su 234 roka s dostupnim knjižicama. Od 494 kataloške ili dodatne stavke za 191 postoje strojni kandidati, a za 303 ovaj izvadak još nema poveznicu. Dodatna skupina nije bila u ručnom pilotu.
 
@@ -33,3 +33,9 @@ Iz korijena repozitorija pokreni obradu s lokalnom arhivom i instaliranim PyMuPD
 python alati/izborni_rokovi.py ../izvori-skripti --skupina Dodatni
 python alati/izborni_rokovi_provjera.py --skupina Dodatni
 ```
+
+## Numeracija i dodatna provjera izvora
+
+U jedinstvenim knjižicama Filozofije 2025. i 2026. opće upute dolaze tek na stranici 9. Prva četiri zadatka u sva četiri roka preindeksirana su na stranice 10 i 11. Obrasci ocjenjivača na početku knjižice nisu pitanja. Ocjenjivački obrazac za esej služi za provjeru kategorija, a nije zaseban ključ ili cjelovita ljestvica s opisivačima.
+
+U Vjeronauku [168 podzadataka](VJE-podzadatci.csv) pripada skupinama 13–15 iz 14 knjižica od 2010. do 2016. Oznaka iza točke identificira pojedinu vezu. Broj 1.248 iz gornje tablice uključuje 42 skupine. Pri brojanju pojedinačnih zadataka povezivanja umjesto tih 42 skupine uzimaju se 168 veza. Ostale oblike zadataka još treba provjeriti prema raspodjeli bodova. U zadatku 15 na prvom roku 2013. potrebne su i slike simbola. [Provjera](../../alati/vje_podzadatci.py) traži četiri otisnute oznake u knjižici te za ocijenjene veze provjerava izvore i odgovarajuće oznake kataloga.

@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+VJE-2012-I-P13.1;8;8;VJE-11-013;VJE-02;Aletološki argument prepoznaje se prema promišljanju nužnih istina.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P13.2;8;8;VJE-11-013|VJE-12-015;VJE-02|VJE-13;Deontološki argument polazi od iskustva moralne obveze.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P13.3;8;8;VJE-11-013;VJE-02;Ontološki argument razlikuje se po polazištu u samom pojmu Boga.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P13.4;8;8;VJE-11-013|VJE-09-016;VJE-02|VJE-04;Teleološki argument tumači se prema dojmu uređenosti i svrhovitosti svijeta.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P14.1;9;9;VJE-09-008|VJE-10-018;VJE-07|VJE-09;Ivanovo se evanđelje razlikuje prema tradicionalnom ikonografskom simbolu.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P14.2;9;9;VJE-09-008|VJE-10-018;VJE-07|VJE-09;Lukino se evanđelje identificira prema simbolu iz tetramorfa.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P14.3;9;9;VJE-09-008|VJE-10-018;VJE-07|VJE-09;Markovo se evanđelje određuje prema likovnom atributu njegova autora.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P14.4;9;9;VJE-09-008|VJE-10-018;VJE-07|VJE-09;Matejevo se evanđelje povezuje s tradicionalnim čovjekolikim simbolom.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P15.1;10;10;VJE-11-019|VJE-14-001;VJE-10|VJE-18;Petrov se susret prepoznaje prema razgovoru o ljubavi i obnovi poslanja.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P15.2;10;10;VJE-11-019|VJE-14-001;VJE-10|VJE-18;Tomina se scena razlikuje prema sumnji i prepoznavanju raspetoga Krista.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P15.3;10;10;VJE-11-019|VJE-14-001;VJE-10|VJE-18;Marija Magdalena povezuje se s traženjem i prepoznavanjem Isusa uz grob.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno
+VJE-2012-I-P15.4;10;10;VJE-11-019|VJE-14-001;VJE-10|VJE-18;Emaus se prepoznaje prema hodu, tumačenju Pisma i prepoznavanju Isusa.;e7a20bcf0d58a8b6e9106aed1b0fc1c1946e6f3dafd304e6d71db70576c091fb;1;Potvrđeno

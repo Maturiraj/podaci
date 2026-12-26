@@ -146,6 +146,10 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                          'LAT':'Provjeriti inačicu teksta i prijevod',
                          'GRK':'Provjeriti grčko pismo i prijevod'}
                 default='Povezati slušanje i ključeve' if '/Jezici/' in sources[k] else 'Usporediti povijesne razine i pisanje'
+                if k=='VJE':
+                    subs='rokovi-obradeni/Dodatni/VJE-podzadatci.csv'
+                    covered=sum(r['Status']!='Za pregled' for r in rows(subs))
+                    cells[3]+=' · '+link(f'{covered}/168 podzadataka u 42 skupine',subs)
                 if k=='NJEM-B':
                     default='Potražiti dijelove 1–4 za 2014-II'
                 elif k=='SPA-A':

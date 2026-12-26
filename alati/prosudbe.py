@@ -22,7 +22,8 @@ def inventory():
         for r in rows(dest/group/'Cestice.csv'):
             k=r['Čestica']
             b=prior[k]
-            yield k,r['Knjižica ID'],r['Predmet'],'Knjižica',r['Paket'],r['SHA256'],r['NCVVO'],b['Ishod'],b['Poglavlje']
+            essay = r['Predmet']=='FIL' and r['Vrsta']=='esej'
+            yield k,r['Knjižica ID'],r['Predmet'],'Pisanje' if essay else 'Knjižica',r['Paket'],r['SHA256'],r['NCVVO'],b['Ishod'],b['Poglavlje']
     books={r['ID roka']:r for r in rows(dest/'MAT/Rokovi.csv')}
     for r in rows(dest/'MAT/Zadatci.csv'):
         e=r['ID roka']
@@ -84,7 +85,13 @@ def generate():
                         # Odluka NCVVO-a može biti zaseban paket (PIG 2023., prvi rok).
                         source_pack = credit[k]['Paket'] if k in credit and key == credit[k]['SHA256'] else pack
                         assert (source_pack,key) in packets and 1<=int(page)<=pages(key),(k,key)
-                        if key==sha:
+                        if key==sha and plan=='FIL':
+                            # List ocjenjivača nije rješenje ni potpuna ljestvica s opisivačima.
+                            assert part=='Pisanje' and k.endswith('-E1') and int(page)<int(r['Od stranice']),k
+                            with fitz.open(root.parent/'izvori-skripti'/'objekti'/key[:2]/key,filetype='pdf') as doc:
+                                form=' '.join(doc[int(page)-1].get_text().lower().split())
+                            assert 'zadatak esejskoga tipa' in form and 'ocjenjiva' in form and 'argumentacija' in form,k
+                        elif key==sha:
                             # Ljetna BIO 2010. sadrži rukopisna rješenja na istoj stranici skena.
                             assert e=='BIO-2010-I-K2' and sha=='eabfe8f6e0bd96c5339f88b7460ee5ac221aa3e4c45c211bbf2888220ba574ec',k
                             assert int(r['Od stranice'])<=int(page)<=int(r['Do stranice']),k

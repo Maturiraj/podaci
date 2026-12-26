@@ -399,7 +399,8 @@ def extract_book(subject, objects, source, index):
         raise ValueError("Predmet nije potvrđen na naslovnici ili u nazivu")
     early_pages = defaultdict(list)
     for line in lines:
-        if line.page <= 6:
+        # FIL 2025.–2026. ima ocjenjivačke obrasce prije uputa na 9. stranici.
+        if line.page <= (9 if subject == "FIL" and part == 0 else 6):
             early_pages[line.page].append(line.text)
     intro_pages = [
         page

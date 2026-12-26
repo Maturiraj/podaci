@@ -1,0 +1,13 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+VJE-2016-I-P13.1;8;8;VJE-13-007;VJE-13;Hotimičnu sumnju prepoznaje prema svjesnoj odluci o zadržavanju dvojbe oko sadržaja Objave.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno
+VJE-2016-I-P13.2;8;8;VJE-13-007;VJE-13;Potpuno odbacivanje primljene kršćanske vjere razlikuje od dvojbe o pojedinom učenju.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno
+VJE-2016-I-P13.3;8;8;VJE-13-007|VJE-10-007;VJE-13|VJE-02;Ključ nevjeru svodi na nijekanje Boga ili nezainteresiranost. Katolički katekizam 2089 razlikuje nevjeru kao zanemarivanje objavljene istine ili odbijanje pristanka od ateizma.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Otvoreno
+VJE-2016-I-P13.4;8;8;VJE-13-007;VJE-13;Krivovjerje prepoznaje prema odnosu prema nauku o vjeri. Katoličko određenje posebno traži uporno nijekanje ili sumnju nakon krštenja.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno
+VJE-2016-I-P14.1;9;9;VJE-14-020;VJE-19;Deizam razlikuje prema shvaćanju Stvoritelja koji nakon stvaranja ne intervenira u svijet.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno
+VJE-2016-I-P14.2;9;9;VJE-14-020;VJE-19;Liberalizam prepoznaje prema naglasku na osobnim pravima i slobodama.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno
+VJE-2016-I-P14.3;9;9;VJE-14-020;VJE-19;Racionalizam povezuje s prvenstvom razuma u spoznaji.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno
+VJE-2016-I-P14.4;9;9;VJE-10-006;VJE-02;Sekularizaciju razlikuje prema autonomiji svjetovnih ustanova i slabljenju institucionalne uloge religije.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno
+VJE-2016-I-P15.1;10;10;VJE-13-004;VJE-15;Bioetiku prepoznaje prema moralnoj prosudbi djelovanja koje utječe na život.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno
+VJE-2016-I-P15.2;10;10;VJE-12-008;VJE-13;Etiku razlikuje prema razumskoj analizi dobroga življenja i postupanja.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno
+VJE-2016-I-P15.3;10;10;VJE-12-008|VJE-12-014;VJE-13;Kršćanski moral prepoznaje prema utemeljenju moralne prosudbe na Kristu.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno
+VJE-2016-I-P15.4;10;10;VJE-12-008;VJE-13;Moral povezuje s načelima i pravilima koja uređuju ponašanje i međuljudske odnose.;c15a6cb43869f2e702bc79b3aae43b5ebfacdefbb4ed33f66bbf26525be32df6;1;Potvrđeno

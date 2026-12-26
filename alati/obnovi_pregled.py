@@ -29,6 +29,7 @@ def main():
     run('kem_revizija')
     run('prijepisi')
     run('prosudbe')
+    run('vje_podzadatci')
     run('usporedi_poglavlja')
     run('soc_revizija')
     run('napredak')
