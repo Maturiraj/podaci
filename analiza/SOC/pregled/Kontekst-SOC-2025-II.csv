@@ -1,0 +1,39 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+SOC-2025-II-P1;6;6;SOC-09-001;S01;Među ponuđenim područjima treba odabrati primjer proučavanja društvenih odnosa.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P2;6;6;SOC-09-003;S03;Metoda se prepoznaje po korištenju prethodno prikupljenih podataka za novo istraživačko pitanje.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P3;6;6;SOC-09-006;S05;Tip se društva određuje prema obilježjima koja ga razlikuju od tradicionalnoga.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P4;6;6;SOC-09-007;S06;Širi društveni obrazac treba razlikovati od interakcija pojedinaca i malih skupina.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P5;7;7;SOC-09-012;S08;Traži se utemeljitelj određene teorijske perspektive.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P6;7;7;SOC-09-013;S08;Postupak razumijevanja društvenoga djelovanja povezuje se s klasičnim autorom.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P7;7;7;SOC-10-001;S09;Sastavnica kulture izdvaja se prema ulozi u sporazumijevanju.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P8;7;7;SOC-10-008;S14;U funkcionalističkom pristupu treba prepoznati kriterij raspodjele viših položaja.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P9;8;8;SOC-10-014;S16;Položaj u hijerarhiji povezuje se s dobnim obilježjem i njegovom kulturnom vrijednošću.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P10;8;8;SOC-10-016;S17;Djelomično. Traži se smjer računanja srodstva i nasljeđivanja, bez usporedbe obiteljskih oblika u konkretnim primjerima.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P11;8;8;SOC-10-017;S17;Doprinos obiteljskom proračunu služi prepoznavanju funkcije obitelji.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P12;9;9;SOC-11-006;S22;Vrsta okupljanja određuje se prema okolnosti da ljudi privremeno čekaju prijevoz na javnom mjestu.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P13;9;9;SOC-11-007;S22;Pokret se prepoznaje po cilju održivoga razvoja.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P14;9;9;SOC-11-010;S23;Određuje se čimbenik socijalizacije čija važnost raste zbog uporabe digitalnih tehnologija.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P15;9;9;SOC-11-012;S24;Uloge, položaji, grupe i institucije povezuju se s nadređenim pojmom.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P16;10;10;SOC-11-021;S26;Djelomično. Grafikon pokazuje promjenu odnosa između dviju serija od jedne godine do druge. Ključ odgovara očitanju na kraju intervala, dok pitanje traži trend kroz cijeli interval.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Otvoreno
+SOC-2025-II-P17;11;11;SOC-09-005;S04;Imenovanje etape izvodi se prema ulozi tvrdnje o očekivanoj vezi varijabla u istraživanju.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P18;11;11;SOC-09-008;S05;Teorijski pristup treba odrediti prema Comteovu slijedu stadija razvoja društva.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P19;11;11;SOC-10-002;S10;Djelomično. U polaznom se primjeru prepoznaje obred koji označava promjenu statusa, bez usporedbe obreda različitih društava.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P20;12;12;SOC-10-005;S12;Teorija devijantnosti identificira se prema usvajanju obrazaca osobe koja služi kao uzor.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P21;12;12;SOC-10-010;S15;Promjena društvenog položaja razmatra se prema smjeru kretanja i odnosu prema položaju roditelja.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P22;12;12;SOC-10-008;S14;Iz opisa nejednako nagrađenih poslova prepoznaje se perspektiva koja stratifikaciju povezuje s kvalifikacijama i odgovornošću.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P23;12;12;SOC-10-011;S16;Zajedničko podrijetlo, jezik i kultura u opisu određuju vrstu grupnog identiteta.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P24;13;13;SOC-11-004;S21;Vrsta grupe prepoznaje se prema organiziranom radu za zajednički javni cilj.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P25;13;13;SOC-11-001;S20;Pojam se određuje prema tome kako pojedinac usmjerava svoje djelovanje prema drugima.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P26;13;13;SOC-11-007;S22;Imenovanje počiva na organiziranom okupljanju ljudi radi društvene promjene.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P27;13;13;SOC-11-013;S24;Istodobno obavljanje više uloga promatra se u odnosu na isti društveni položaj.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P28;13;13;SOC-11-015;S25;Treba identificirati instituciju odgovornu za formalna znanja i sekundarnu socijalizaciju.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;1;Potvrđeno
+SOC-2025-II-P29.1;14;14;SOC-09-011;S08;Perspektiva se prepoznaje po načinu tumačenja interakcija i odnosa u malim grupama.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;2;Potvrđeno
+SOC-2025-II-P29.2;14;14;SOC-11-004;S21;Dijade iz teksta razvrstavaju se prema bliskosti članova.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;2;Potvrđeno
+SOC-2025-II-P30.1;15;15;SOC-10-011;S16;Identitet se izvodi iz pripadnosti obitelji. Ključ prihvaća više pojmovnih formulacija ovisno o imenovanoj dimenziji te pripadnosti.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;2;Potvrđeno
+SOC-2025-II-P30.2;15;15;SOC-10-016;S17;Tip obitelji određuje se prema raspodjeli moći.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;2;Potvrđeno
+SOC-2025-II-P31.1;16;16;SOC-10-021;S18;Tip braka prepoznaje se prema broju istodobnih supružnika.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;2;Potvrđeno
+SOC-2025-II-P31.2;16;16;SOC-10-016;S17;Vrsta obitelji određuje se prema tome koji naraštaji i članovi čine kućanstvo.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;2;Potvrđeno
+SOC-2025-II-P32.1;18;19;SOC-10-007;S13;Traži se naziv za strukturiranu nejednakost povezanu sa zdravljem u polaznom tekstu.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;2;Potvrđeno
+SOC-2025-II-P32.2;18;19;SOC-11-012|SOC-10-007;S24|S13;Zadatak povezuje imenovanje sastavnice društvene strukture s objašnjenjem njezina utjecaja na mortalitet i životne uvjete.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;2;Potvrđeno
+SOC-2025-II-P33.1;20;21;SOC-11-023;S26;Djelomično. Iz teksta se izdvaja tehnološka inovacija povezana sa širenjem kulturne navike. Samo izdvajanje ne traži objašnjenje promjene.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;2;Potvrđeno
+SOC-2025-II-P33.2;20;21;SOC-11-023;S26;Treba imenovati proces kulturne promjene i objasniti ga širenjem uzgoja i pripreme napitka iz teksta.;2c362d6262c66637e9f4350cd40cc62fe75699276c9fcf377537efeefb8d8825;3;Potvrđeno

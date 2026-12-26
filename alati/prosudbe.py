@@ -57,10 +57,12 @@ def generate():
                     assert e==edition and plan[:3]==subject and k not in result,k
                     assert (pack,sha) in packets and 1<=int(r['Od stranice'])<=int(r['Do stranice'])<=pages(sha),k
                     status=r['Status']
-                    assert status in ('Potvrđeno','Otvoreno','Pisanje','Skupina') and bool(r['Obrazloženje'].strip()),k
+                    assert status in ('Potvrđeno','Otvoreno','Pisanje','Skupina','Povijesna iznimka') and bool(r['Obrazloženje'].strip()),k
                     assert (part=='Pisanje')==(status=='Pisanje'),k
                     codes,chapter=r['Ishod'],r['Plan']
-                    if status not in ('Otvoreno','Skupina') or codes:
+                    if status=='Povijesna iznimka':
+                        assert not codes and not chapter and r['Ključ SHA256'],k
+                    if status not in ('Otvoreno','Skupina','Povijesna iznimka') or codes:
                         assert set(codes.split('|'))<=catalog[plan],(k,codes)
                         assert all((x.startswith(plan+' ') or x.startswith(plan+'-') or (plan=='SOC' and x.startswith('S') and x[1:].isdigit())) and x in chapters for x in chapter.split('|')),(k,chapter)
                     key,page=r['Ključ SHA256'],r['Stranica ključa']
@@ -88,7 +90,7 @@ def generate():
         totals[plan,exam,part][result[k][3] if k in result else 'Preostalo']+=1
     with (dest/'Status-sastavnica.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f)
-        groups=['Potvrđeno','Djelomična veza','Otvoreno','Pisanje','Skupina','Bod svima','Preostalo']
+        groups=['Potvrđeno','Djelomična veza','Otvoreno','Pisanje','Skupina','Povijesna iznimka','Bod svima','Preostalo']
         w.writerow(['Plan','Ispit','Sastavnica','Zapisa',*groups])
         for key,c in sorted(totals.items()):
             w.writerow([*key,c.total(),*(c[x] for x in groups)])

@@ -68,7 +68,7 @@ def report():
         assert row['ID'] in counts[plan]
         checked[plan]+=1
         mapped[plan].discard(row['ID'])
-        if row['Status'] not in ('Otvoreno','Skupina') and row['Ishod'] and row['Poglavlje']:
+        if row['Status'] not in ('Otvoreno','Skupina','Povijesna iznimka') and row['Ishod'] and row['Poglavlje']:
             mapped[plan].add(row['ID'])
     yield f"[Pregled po sastavnicama](rokovi-obradeni/Status-sastavnica.csv) · [pojedinačne prosudbe](rokovi-obradeni/Prosudbe.csv). Pregledano je {sum(checked.values())} zapisa. Uključene su otvorene dvojbe, upute za pisanje i zajednički uvodi u podzadatke. Slušanje se provjerava zasebno.\n"
     yield "[Revizija Sociologije](analiza/SOC/Revizija.md) · 60 kataloških stavki, 57 različitih formulacija i jedno dostupno poglavlje.\n"
