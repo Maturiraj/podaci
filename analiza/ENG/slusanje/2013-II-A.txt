@@ -1,0 +1,25 @@
+A 0 92 239 12 Odvojiti primjer prijateljeva djeteta i buduća očekivanja od postupka koji je osobi potreban pri vlastitom učenju.
+A 0 121 268 13 Razlučiti što je govornika potaknulo da ustraje u učenju od koristi koju mu je znanje poslije donijelo.
+A 0 148 295 12 Usporediti iskustvo na tečaju i nakon njegova završetka te utvrditi gdje je jezik zaista počeo služiti komunikaciji.
+A 0 178 325 12 Povezati promjenu u učenju s novim svakodnevnim iskustvom i razlučiti je od učiteljeva savjeta i kasnijeg uspjeha u školi.
+A 0 205 352 12 Razlikovati što govornik danas čita radi posla od ranijeg iskustva nakon kojeg je počeo bolje vladati jezikom.
+A 0 461 489 14 Razlikovati kako Reece vrednuje novo filmsko iskustvo od njegova stava prema mogućem doslovnom remakeu i izvorniku.
+A 0 515 542 14 Odvojiti što je Emiliju navelo na odlazak u kupnju od usputnih poslova koje je ondje obavila.
+A 0 568 599 14 Razlikovati nedostatak koji bi se obukom mogao nadoknaditi od onoga što je presudilo u procjeni kandidata.
+A 0 631 664 11 Promatrati čemu služe najava toplijeg vremena i dogovor oko odlaska u trgovine kako bi se prepoznala središnja tema.
+A 0 696 726 14 Razlučiti što je Jessica osjećala dok je čekala rezultate i kako reagira sada kad ih zna.
+A 0 755 785 14 Iz Jackova opisa isprobavanja zaključiti što ga je zaustavilo premda ga je dizajn privukao i prihvatio bi cijenu.
+A 0 816 849 13 Razlikovati pronalazak same stranice, traženje pojedinog podatka na njoj i valjanost tog podatka.
+A 0 881 914 13 Povezati pospanost s usporedbom domaćeg i mjesnog doba dana te razlikovati uzrok od drugih neugodnosti na okupljanju.
+A 0 1022 1191 14 Razlikovati priču o životu u ranijem razdoblju od dokumentarne priče o ekspediciji i pregleda povijesti izuma.
+A 0 1091 1260 13 Obratiti pozornost na stvarne vizualne priloge uz povijesnu priču i na to što sugovornik misli kad kaže da drugo djelo nešto ilustrira.
+A 0 1028 1197 13 Odvojiti postojeću filmsku prilagodbu od zamisli o filmu i poglavlja koje govori o kinematografiji.
+A 0 1144 1313 14 Razlikovati zahtjevnost izražavanja od sitnog tiska i emocionalne težine sadržaja.
+A 0 1108 1277 13 Razlikovati izdanje koje je nastalo prevođenjem od opaske o drugim jezičnim izdanjima i prenesenoga značenja glagola prevesti.
+A 0 1158 1327 14 Razlikovati osobnu preporuku što bi Bridget trebala pročitati od zahtjeva vezanoga uz njezin studij.
+A 0 1411 1572 13 Odvojiti prvi poticaj za fotografiranje od samostalnog učenja tehnike i kasnijeg usavršavanja na poslu.
+A 0 1434 1595 14 Odvojiti nekadašnje motive od toga što Ray danas želi ostvariti fotografijom.
+A 0 1458 1619 14 Iz objašnjenja o odabiru kadra i ulozi promatrača izvesti što Ray otkriva fotografiranjem.
+A 0 1483 1644 14 Razlikovati opće vještine potrebne fotografima od sposobnosti kojom Ray objašnjava vrhunski rad.
+A 0 1508 1669 14 Razlučiti opću tvrdnju o hobijima od Rayova stava o tome što fotografija čini s načinom opažanja.
+A 0 1534 1695 13 Razlikovati ono čime se Ray već bavi od onoga što mu se sada otvara kao mogućnost.

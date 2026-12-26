@@ -1,0 +1,20 @@
+B 0 88 152 5 Razlikovati osobni savjet o odlasku na zabavu od izričite zabrane.
+B 0 100 164 5 Zaključiti iz izravnog zahtjeva i odbacivanja isprika koliko je važno doći.
+B 0 112 176 5 Razlučiti što je govornik prenio kao pravilo o usponu i kako opisuje razlog za njega.
+B 0 123 187 5 Prepoznati što govornik predlaže slušatelju zbog situacije u kojoj se nalazi treća osoba.
+B 0 134 198 5 Razlikovati trenerovu odluku o prisutnosti od osobne odluke onoga tko ostavlja poruku.
+B 0 278 300 7 Pratiti izgovorena slova imena jer se ponuđeni zapisi razlikuju u samo nekoliko slova.
+B 0 321 359 7 ?Pratiti koji su parking odabrali i odvojiti tarifu od besplatnog prijevoza. Snimka navodi satnicu i planiranih pola sata. Način obračuna započetog sata nije naveden.
+B 0 394 426 7 Razlikovati zašto Jessica traži vrt od upozorenja o njegovu održavanju i naknadnog prijedloga za njegovu uporabu.
+B 0 456 489 8 Iz opisa soba i obitelji koja vodi smještaj zaključiti gdje je Oliver boravio. Odvojiti opis osjećaja od stvarne vrste smještaja.
+B 0 520 564 7 Izdvojiti što Sophie smatra nepraktičnim i razlučiti to od cijene te veličine lokala.
+B 0 669 769 7 Razlikovati prvotni cilj odlaska u grad od naknadnog razgledavanja i slučajnog susreta.
+B 0 690 790 7 Razlikovati Janiceinu osobinu od Kateine reakcije na susret i okolnosti u kojima su razgovarale.
+B 0 707 807 7 Usporediti Katein opći komentar o prolasku vremena s njezinim konkretnim opažanjem o Janice.
+B 0 732 832 8 Razlikovati s kim Janice sada živi od obiteljskih odnosa na staroj fotografiji i povremene pomoći roditelja.
+B 0 751 851 8 Odvojiti kako se Kate osjeća zbog ponovnog susreta i rastave od onoga što očekuje i priželjkuje za Janice ubuduće.
+B 0 937 1036 7 Pratiti kako vodič razlikuje ulicu muzeja, skretanje i ulicu u kojoj je označeno parkiralište.
+B 0 957 1056 7 Razlikovati što vodič posebno preporučuje da kušaju od druge ponude hrane u istom lokalu.
+B 0 976 1075 8 Zaključiti kako se stiže do kuće prema opisu pješačke zone i ne zamijeniti taj dio rute autobusom ili taksijem za druge dionice.
+B 0 1002 1101 7 Izdvojiti vrijeme povratka do mjesta okupljanja i povezati govorni izraz s vremenom napisanim brojkama.
+B 0 1009 1108 7 Razlikovati dostupnu ugostiteljsku ponudu od toga gdje je vodič predvidio stanku uz pripremljeni obrok.

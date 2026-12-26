@@ -1,0 +1,20 @@
+B 0 86 147 5 Odvoji obavijest o odlasku na posao od ponude upućene osobi kojoj je poruka namijenjena.
+B 0 98 159 5 Razlikuj objašnjenje nesporazuma oko termina od postupka koji govornik traži na kraju poruke.
+B 0 110 171 5 Iz pitanja na kraju zaključi što govornik želi doznati o domaćoj zadaći.
+B 0 121 182 5 Poveži opis predložene promjene putovanja s reakcijom govornika na tu ideju.
+B 0 135 196 5 Odvoji opis vremena na odmoru od obavijesti o tome kada govornika mogu očekivati kod kuće.
+B 0 270 303 7 ?Izravno provjeri slovkanje prezimena. Radni prijepis drukčije zapisuje izgovorenu riječ i pojedina slova.
+B 0 336 365 7 Razlikuj redovnu cijenu tečaja, iznos koji je Helen platila i cijenu po osobi ako se prijave dvije osobe.
+B 0 394 423 7 Prati redoslijed odbačenih prijedloga i dogovorenih zaustavljanja. Utvrdi kamo odlaze prije ručka.
+B 0 453 482 8 Iz primjera postupanja prema učenicima zaključi kakvim govornici smatraju nastavnika. Odvoji dojmove o šalama i prvoj nastavi.
+B 0 509 538 7 Razlikuj stvarni razlog odlaska u drugu školu od onoga što je Matt rekao razredu i od ranijih odnosa s kolegama.
+B 0 631 742 7 Odvoji što je Kate kuhanje značilo nakon posla od onoga što je o kuhanju naučila tijekom natjecanja.
+B 0 652 763 7 Razlikuj razlog prijave od pohvala prijatelja i nagrade koju je poslije osvojila.
+B 0 671 782 8 Iz Kateina pristupa natjecanju izvedi kako se osjećala. Odvoji njezin opis od onoga što govori o reakcijama drugih sudionika.
+B 0 687 798 7 Prepoznaj koji broj označava dob najmlađeg djeteta i poveži ga sa spomenom ostale djece da bi dobio njihov ukupan broj.
+B 0 707 818 8 Razlikuj desert kojim se natjecala i onaj koji djeca vole od izbora s kojim se Kate na kraju slaže.
+B 0 919 1025 7 ?U zvuku provjeri izgovor vremena dolaska. Radni prijepis u oba prolaza dvojbeno zapisuje izraz. Odvoji vrijeme dolaska od otvaranja muzeja i početka obilaska.
+B 0 931 1037 7 Odvoji cijenu posebne izložbe od ukupnog novca koji trebaju ponijeti i od podatka o ulazu u muzej.
+B 0 945 1051 7 Razlikuj zonu u kojoj će se okupiti od mjesta gdje će im se pridružiti vodič i gdje počinje vođeni obilazak.
+B 0 984 1090 7 Razluči preporuku za samostalan obilazak od mjesta u kojem dobivaju radne listove i od susjednog odjela.
+B 0 1001 1107 7 Poredaj poslijepodnevne aktivnosti unatoč tomu što je jedno zaustavljanje spomenuto naknadno.

@@ -88,46 +88,74 @@ def key_location(exam, book, key, n):
 
 
 def main():
-    audio={(r['Ispit'],int(r['Broj dijela'])):r for r in rows('rokovi-obradeni/Raspored-snimki.csv') if r['Status']=='Numerirani dio'}
+    locations = {r['Ispit']:r for r in rows('analiza/ENG/slusanje/Lokacije.csv')}
+    audio = {}
+    for r in rows('rokovi-obradeni/Raspored-snimki.csv'):
+        if r['Status'] not in ('Numerirani dio','Jedna snimka') or not r['Ispit'].startswith('ENG-'):
+            continue
+        part = r['Broj dijela']
+        assert (r['Status']=='Jedna snimka') == (part=='')
+        k = (r['Ispit'], part or '0')
+        assert k not in audio, k
+        audio[k] = r
     items={r['Čestica']:r for r in rows('rokovi-obradeni/ENG/Cestice.csv') if r['Sastavnica']=='Slušanje'}
     keys=list(rows('rokovi-obradeni/Kandidati-kljuceva.csv'))
     requirements={r['ID']:r for p in 'AB' for r in rows(f'rokovi-obradeni/Skripte/ENG-{p}.csv')}
     result=[]
     for f in sorted(directory.glob('20*.txt')):
         counts=Counter()
+        period, sep, only = f.stem.rpartition('-')
+        if only not in ('A','B'):
+            period, only = f.stem, ''
+
         for line in f.read_text().splitlines():
             level,part,start,repeat,outcome,note=line.split(' ',5)
-            exam='ENG-'+level+'-'+f.stem
+            exam='ENG-'+level+'-'+period
             counts[exam]+=1
             n=counts[exam]
             ident=exam+'-L'+str(n)
             item=items[ident]
-            row=audio[exam,int(part)]
+            row=audio[exam,part]
             book=item['SHA256']
             h=row['Snimka SHA256']
-            assert int(item['Skupina'])*2==int(part) and book==row['Knjižica SHA256']
+            group = int(item['Skupina'])
+            assert book==row['Knjižica SHA256'] and 1 <= group <= 4
+            if part=='0':
+                assert locations[exam]['Knjižica SHA256']==book
+            else:
+                assert int(part)==2*group
             assert 0<=int(start)<int(repeat)<duration(h)
             page=int(item['PDF stranica'])
             text=pages(book)[page-1]
-            if part=='2':
+            if group==1:
                 assert n<=5 and re.search(r'Questions 1[-–]5',text),ident
             else:
                 number=re.compile(r'(?<![-–])\b'+str(n)+r' (?=[A-Za-z])')
                 if not number.search(text):
                     assert number.search(pages(book)[page]),ident
                     page+=1
-            candidates = [k['SHA256 kandidata'] for k in keys if k['SHA256 ispita']==book
-                          and k['Signal'].startswith('Ključ') and k['Paket']==item['Paket']]
-            # Za prvi rok 2012. čitanje i slušanje imaju odvojene listove u istom paketu.
-            if exam in SCANS:
-                candidates = [hkey for hkey in candidates if hkey == SCANS[exam][1]]
-            key, = candidates
-            key_page = key_location(exam, book, key, n)
+            candidates = [k for k in keys if k['SHA256 ispita']==book and k['Paket']==item['Paket']
+                          and k['Ispit ili knjižica']==exam]
+            if part=='0':
+                key = locations[exam]['Ključ SHA256']
+                assert any(k['SHA256 kandidata']==key for k in candidates)
+                key_page = int(locations[exam]['Stranica ključa'])
+                assert 1 <= key_page <= len(pages(key))
+                if ident=='ENG-A-2013-I-L25':
+                    assert note.startswith('?') and 'svima' in note, ident
+            else:
+                selected = [k['SHA256 kandidata'] for k in candidates if k['Signal'].startswith('Ključ')]
+                if exam in SCANS:
+                    selected = [hkey for hkey in selected if hkey == SCANS[exam][1]]
+                key, = selected
+                key_page = key_location(exam, book, key, n)
             code=('ENG-A-10-' if level=='A' else 'ENG-B-46-')+outcome.zfill(3)
             chapter='ENG-A N1' if level=='A' else 'ENG-B 11'
             assert chapter in requirements[code]['Poglavlja'].split(', ')
             result.append([ident,part,start,repeat,'Dvojba' if note.startswith('?') else 'Za preslušavanje',code,chapter,note.lstrip('?'),page,key_page,h,book,key,row['NCVVO']])
-        assert counts=={'ENG-A-'+f.stem:25,'ENG-B-'+f.stem:20}, f
+        expected = {'ENG-'+l+'-'+period:25 if l=='A' else 20 for l in (only or 'AB')}
+        assert counts == expected, f
+    assert len({r[0] for r in result}) == len(result), 'Dvostruka oznaka čestice'
     with (directory/'Vremena.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f)
         w.writerow(['ID','Dio','Prvi prolaz s','Ponavljanje s','Status','Prijedlog ishoda','Prijedlog poglavlja','Provjeriti','PDF stranica','Stranica ključa','Snimka SHA256','Knjižica SHA256','Ključ SHA256','Paket NCVVO'])
