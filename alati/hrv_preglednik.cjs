@@ -1,7 +1,9 @@
 // Pokreni protiv lokalnog integracijskog poslužitelja uz instaliran Playwright i Chromium.
 const { chromium } = require('playwright')
 const assert = require('node:assert/strict')
-const chapters = require('../../skripte/app/skripte/data/hrv-components/vjezbe2027.json')
+const chapters = process.argv[2] ? require(require('node:path').resolve(process.argv[2])) : require('../../skripte/app/skripte/data/hrv-components/vjezbe2027.json')
+const hints = Object.values(chapters).flatMap(c=>c.tasks).filter(t=>t.hint).length
+assert.ok([65,105,153].includes(hints))
 const base = 'http://localhost:' + (process.env.PORT || 3336) + '/skripte/hrv/'
 
 async function verify(browser, width, group) {
@@ -55,8 +57,8 @@ async function verify(browser, width, group) {
   try {
     await Promise.all([375,1280].map(async w=>{
       const [a,b] = await Promise.all([0,1].map(g=>verify(browser,w,g)))
-      assert.equal(a[0]+b[0],process.env.SAMO_ISHODI ? 65 : 206)
-      assert.equal(a[1]+b[1],65)
+      assert.equal(a[0]+b[0],process.env.SAMO_ISHODI ? hints : 206)
+      assert.equal(a[1]+b[1],hints)
       console.log('OK',w,a[0]+b[0],a[1]+b[1])
     }))
   }

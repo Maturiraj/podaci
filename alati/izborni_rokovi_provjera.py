@@ -14,6 +14,14 @@ def main():
     directory = OUT.parent / args.skupina
     subjects = GROUPS[args.skupina]
     units = rows(directory / "Cestice.csv")
+    if args.skupina == "Izborni":
+        # U tim knjižicama zadnja dva broja izlaze iz ranije granice 90.
+        pages = {r["Čestica"]:int(r["PDF stranica"]) for r in units}
+        for year,first,second in [(2018,34,36),(2019,36,34),(2020,46,48),(2021,48,34)]:
+            for term,start in [("I",first),("II",second)]:
+                for n in (91,92):
+                    key=f"GEO-{year}-{term}-K2-P{n}"
+                    assert pages[key]==start+2*(n-91),key
     books = rows(directory / "Knjizice.csv")
     edges = rows(directory / "Veze.csv")
     sessions = rows(directory / "Rokovi.csv")

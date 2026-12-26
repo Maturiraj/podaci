@@ -1,0 +1,38 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+MAT-B-2011-I-1;4;4;MAT-B-09-003|MAT-B-09-006;MAT-B P03|MAT-B P01;Približna vrijednost korijenskog izraza smješta se u odgovarajući interval.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-2;4;4;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Postotak se dijeli sa sto i zapisuje decimalno.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-3;5;5;MAT-B-09-007;MAT-B P02;Zadani omjer sa zadanom vrijednošću jednoga člana određuje drugi član.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-4;5;5;MAT-B-09-007;MAT-B P02;Opis zbroja, polovice i dvostruke vrijednosti prevodi se u linearnu jednadžbu.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-5;5;5;MAT-B-09-002|MAT-B-10-004;MAT-B P03|MAT-B P08|MAT-B P09|MAT-B P10;Argument se uvrštava u eksponent i računa se potencija broja deset.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-6;6;6;MAT-B-09-007;MAT-B P02;Od primitaka se odbijaju postotno zadane režije i ostali fiksni troškovi.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-7;6;6;MAT-B-09-003|MAT-B-09-005;MAT-B P03|MAT-B P04;Kvadrati dvaju konjugiranih izraza grupiraju se radi primjene razlike kvadrata.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-8;6;6;MAT-B-09-007;MAT-B P02;Druga se nepoznanica eliminira iz linearnog sustava radi izračuna prve.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-9;7;7;MAT-B-09-007;MAT-B P02;Nakon djelomičnog istovara ponovno se računaju masa tereta i ukupna masa za postotak.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-10;7;7;MAT-B-09-007|MAT-B-09-005;MAT-B P02|MAT-B P04;Iz formule se izdvaja nepoznanica oduzimanjem slobodnog člana i dijeljenjem.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-11;8;8;MAT-B-10-003;MAT-B P09;Najveća vrijednost funkcije očitava se kao ordinata tjemena nacrtane parabole.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-12;8;8;MAT-B-09-005|MAT-B-09-002;MAT-B P04|MAT-B P03;Kvadrat binoma razvija se uz račun potencije prvoga člana.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-13;9;9;MAT-B-09-007;MAT-B P02;Svačija se dob uvećava za isti broj godina i izjednačavaju se tražene vrijednosti.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-14;9;9;MAT-B-10-014|MAT-B-10-009;MAT-B P14|MAT-B N2;Dimenzije kvadra koriste se za provjeru obujma, površine i dviju vrsta dijagonala.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-15;10;10;MAT-B-09-005;MAT-B P04;Razlika racionalnih izraza svodi se na zajednički nazivnik i krati.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-16;10;10;;;Kut na skici dobiva se iz kutova kvadrata i jednakostraničnoga trokuta. Takav račun nema zaseban ishod.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Povijesna iznimka
+MAT-B-2011-I-17;11;11;MAT-B-09-001;MAT-B P01;Decimalna vrijednost pretvara se u razlomak prije sređivanja i množenja.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-18;11;11;MAT-B-09-007;MAT-B P02;Razlika plaćenog i vraćenog iznosa dijeli se brojem jednakih bilježnica.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-19;11;11;MAT-B-09-001;MAT-B P01;Trajanje se računa zbrojem dijela vremena do ponoći i dijela od ponoći.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-20;11;11;MAT-B-09-007;MAT-B P02;Sjedala se grupiraju prema razmjeru popunjenih i praznih mjesta.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-21;12;12;MAT-B-09-007|MAT-B-09-001;MAT-B P02|MAT-B P01;Članovi početnog razlomka višekratnici su skraćenih članova, a njihova razlika određuje faktor.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-22;12;12;MAT-B-09-009|MAT-B-09-003;MAT-B P06|MAT-B P03;Kvadratna jednadžba rješava se u točnom obliku s korijenom.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-23;12;12;MAT-B-10-011|MAT-B-10-001;MAT-B P08;Poznati paralelni pravac određuje nagib, a nova točka odsječak i crtež. Ključ uključuje graf.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;1;Potvrđeno
+MAT-B-2011-I-24;13;13;MAT-B-09-007;MAT-B P02;Zadani tečaj popunjava tablicu iznosima preračunatim u dva smjera.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;2;Potvrđeno
+MAT-B-2011-I-25;13;13;MAT-B-09-007|MAT-B-09-008;MAT-B P02|MAT-B P05;Linearna jednadžba i nejednadžba sređuju se zasebno.;;;Skupina
+MAT-B-2011-I-25.1;13;13;MAT-B-09-007;MAT-B P02;Otvaraju se zagrade pa se izdvajaju članovi s nepoznanicom.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;2;Potvrđeno
+MAT-B-2011-I-25.2;13;13;MAT-B-09-008;MAT-B P05;Nazivnici se uklanjaju kako bi se riješila linearna nejednadžba.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;2;Potvrđeno
+MAT-B-2011-I-26;13;13;MAT-B-09-007;MAT-B P02;Faktor pretvorbe duljina primjenjuje se iz inča u centimetre i obratno.;;;Skupina
+MAT-B-2011-I-26.1;13;13;MAT-B-09-007;MAT-B P02;Zadan broj inča množi se faktorom pretvorbe u centimetre.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;2;Potvrđeno
+MAT-B-2011-I-26.2;13;13;MAT-B-09-007;MAT-B P02;Za obrnutu pretvorbu iz centimetra u inče primjenjuje se recipročni faktor.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;2;Potvrđeno
+MAT-B-2011-I-27;14;14;MAT-B-10-001|MAT-B-10-010;MAT-B P08|MAT-B P11;Skica igrališta koristi se za koordinate, duljinu puta i površinu njegova dijela.;;;Skupina
+MAT-B-2011-I-27.1;14;14;MAT-B-10-001;MAT-B P08;Iz koordinatnog prikaza očitavaju se apscisa i ordinata označene točke.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;2;Potvrđeno
+MAT-B-2011-I-27.2;14;14;MAT-B-10-010;MAT-B P11;Djelomično. Sa skice se određuje udaljenost krajnjih točaka kao duljina koordinatne spojnice.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;2;Potvrđeno
+MAT-B-2011-I-27.3;14;14;;;Površina dijela igrališta izvodi se iz trokuta nacrtanog na mreži. Račun površine takvog lika nije zaseban ishod.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;2;Povijesna iznimka
+MAT-B-2011-I-28;15;15;MAT-B-09-001|MAT-B-09-007;MAT-B P01|MAT-B P02;Iz pravila bodovanja i poznatoga rezultata izvode se mogući bodovi i broj točnih odgovora.;;;Skupina
+MAT-B-2011-I-28.1;15;15;MAT-B-09-001|MAT-B-09-007;MAT-B P01|MAT-B P02;Bodovi za točan odgovor množe se ukupnim brojem pitanja.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;2;Potvrđeno
+MAT-B-2011-I-28.2;15;15;MAT-B-09-007;MAT-B P02;Dobitci za točne i odbitci za netočne odgovore daju linearnu jednadžbu za broj pogodaka.;2cac77eed859ef6ff9420c0424b528fec0afb03a12c54fc88e37a61328ac1627;2;Potvrđeno

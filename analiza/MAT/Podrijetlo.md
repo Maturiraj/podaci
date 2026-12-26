@@ -13,5 +13,5 @@ Ponovna provjera naredbom `python alati/mat_podrijetlo.py` koristi određene rev
 
 - [Katalog, stranice 9–13](https://www.ncvvo.hr/wp-content/uploads/2026/09/MAT-2027.pdf#page=9) određuje ishode i ispitna područja. Uklonjena su obećanja o prolazu nakon pet tema i fiksnim bodovima po poglavlju. Na osnovnoj razini svih 18 uvoda sada ima primjer iz odgovarajuće teme.
 - Na višoj razini P18 označen je kao dodatak. P19 i P20 upozoravaju na dodatne primjere s integralima. Pri izradi simulatora treba ih isključiti iz bodovanja. U P19 navode se pretpostavke derivabilnosti i unutarnje točke za nužan uvjet lokalnog ekstrema.
-- U P18–P20 zapis derivacije razbijao je niz znakova i onemogućivao rad kviza. Dodan je test sintakse skripti u sva 44 poglavlja. Provjeru stvarnog klika vode [testovi u pregledniku](../../alati/upute_preglednik.cjs).
+- U P18–P20 zapis derivacije razbijao je niz znakova i onemogućivao rad kviza. Pri usklađivanju s PR-om 19 zadržan je njegov popravak zapisa derivacije. Dodan je test sintakse skripti u sva 44 poglavlja. Provjeru stvarnog klika vode [testovi u pregledniku](../../alati/upute_preglednik.cjs).
 - Razriješiti pogrešan prikaz napretka pri prebacivanju kartica na višoj razini. U P19 se postoci 94, 96 i 99 postavljaju prema kartici bez provjere riješenih zadataka. Provjeriti da se spremanje između razina ne preklapa.

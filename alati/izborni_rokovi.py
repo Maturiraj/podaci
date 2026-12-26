@@ -178,7 +178,7 @@ def anchors_from_lines(lines):
         if not found or found[1].startswith("0"):
             continue
         number, sub = int(found[1]), int(found[2] or 0)
-        if not 1 <= number <= 90 or sub > 30:
+        if not 1 <= number <= 99 or sub > 30:
             continue
         suffix = line.text[found.end() :].lstrip()
         following = (

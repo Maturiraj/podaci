@@ -6,13 +6,15 @@ Pregled obuhvaća prvi i drugi rok od 2010. do 2026. za sociologiju, kemiju, fiz
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | SOC | 34 | 1.594 | 4 | 423 | 147 | 1.020 |
 | KEM | 64 | 2.661 | 5 | 1.357 | 60 | 1.239 |
-| FIZ | 64 | 1.219 | 5 | 348 | 60 | 806 |
+| FIZ | 64 | 1.219 | 5 | 355 | 60 | 799 |
 | BIO | 64 | 2.946 | 4 | 372 | 82 | 2.488 |
 | INF | 34 | 1.280 | 5 | 99 | 46 | 1.130 |
 | POV | 34 | 2.626 | 3 | 282 | 112 | 2.229 |
-| GEO | 58 | 2.529 | 4 | 823 | 42 | 1.660 |
+| GEO | 58 | 2.545 | 4 | 825 | 45 | 1.671 |
 | PSI | 34 | 1.592 | 5 | 264 | 44 | 1.279 |
-| **Ukupno** | **386** | **16.447** | **35** | **3.968** | **593** | **11.851** |
+| **Ukupno** | **386** | **16.463** | **35** | **3.977** | **596** | **11.855** |
+
+U osam drugih knjižica Geografije od 2018. do 2021. potvrđeni su brojevi 91 i 92. Prvotno je ograničenje preskakalo tih 16 čestica.
 
 Svih 401 čestica iz pilota za ovih osam predmeta podudara se po identifikatoru, fizičkoj stranici i SHA-256 knjižice. Sadržajno pravilo na 35 ručno povezanih pilot-čestica predložilo je pojedinačan ishod u 11 slučajeva. U pet se podudaralo s ručnim pilotom. Zato strojni prijedlozi služe kao kandidati za predmetni pregled. Obrnuti indeks ima 991 katalošku ili dodatnu stavku. Za 34 postoji ručni uzorak, za 410 samo strojni prijedlozi, a za 547 ovaj izvadak još nema poveznicu.
 
