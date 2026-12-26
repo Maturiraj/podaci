@@ -174,9 +174,12 @@ Crtica znači da u ovom pregledu nema potvrde izvršenja faze. Postojeće funkci
                     broj,dokument=skripte_pr[k]
                     edit=f'[PR {broj}](https://github.com/Maturiraj/skripte/pull/{broj})'
                     audit+=' · '+link('dopune','analiza/Uvoz/'+dokument+'.md')
+                if k=='PSI':
+                    audit=link('54 zahtjeva · 85 veza s vježbama','analiza/PSI/Lekcije-PR11.csv')+' · '+link('provjera','analiza/Uvoz/Psihologija-ugradnja.md')
+                    pending='Dopuniti usporedbu modela i pristupa (B17, B19), primjenu istraživanja (C15) i nastaviti stručni pregled.'
                 if availability=='Samo najava':
                     audit+=' · '+link('najava',inventory)
-                cells.extend([audit,edit,'—',link('CI i preglednik','analiza/SOC/Provjera-PR27.md') if k=='SOC' else 'CI i lokalno' if trial else (link('lokalno','analiza/KEM/Revizija.md') if k=='KEM' else '—'),pending])
+                cells.extend([audit,edit,'—',link('CI i preglednik','analiza/SOC/Provjera-PR27.md') if k=='SOC' else link('6 poglavlja lokalno','analiza/Uvoz/Psihologija-ugradnja.md') if k=='PSI' else 'CI i lokalno' if trial else (link('lokalno','analiza/KEM/Revizija.md') if k=='KEM' else '—'),pending])
         else:
             cells.extend(['—']*6+['Razvrstati knjižice i ključeve te izdvojiti zadatke'])
         yield '| '+' | '.join(cells)+' |'

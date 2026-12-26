@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+PIG-2022-I-P1;4;4;PIG-09-004;PIG-04;Prepoznaje interesno zagovaranje pri utjecanju na političke odluke.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P2;4;4;PIG-09-005;PIG-05;Procjenjuje ukidanje javne mjere prema učincima i proračunskom trošku.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P3;4;4;PIG-09-011;PIG-06;Razlikuje izborni rezultat od legitimnosti prema uvjetima političke konkurencije.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P4;5;5;PIG-09-008;PIG-03;Prepoznaje izopačeni oblik vlasti u Aristotelovoj klasifikaciji.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P5;5;5;PIG-09-010;PIG-06;Djelomično. Tumači raspuštanje parlamenta kao moguću nadležnost šefa države. Uvjeti ovise o ustavnom poretku.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P6;5;5;PIG-09-013;PIG-02;Razlikuje ravnopravnost kanala i sudionika slobodnih i poštenih izbora.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P7;5;5;PIG-09-015;PIG-16;Povezuje privatno protupravno postupanje dužnosnika s javnom odgovornošću.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P8;6;6;PIG-09-014;PIG-16;Tumači poštovanje vladavine prava među državama članicama EU-a.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P9;6;6;PIG-10-009;PIG-14;Prepoznaje javna dobra prema uvjetima dostupnosti.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P10;6;6;PIG-10-002;PIG-09;Iz ograničene ulazne komponente izvodi posljedicu za proizvodnju.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P11;6;6;PIG-10-007;PIG-10;Povezuje rast burzovne cijene s promjenom odnosa ponude i potražnje.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P12;7;7;PIG-10-007;PIG-10;Iz porasta ponude i dane potražnje izvodi promjenu cijene.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P13;7;7;PIG-10-008;PIG-11;Prepoznaje mjerilo poslovne uspješnosti po odnosu učinka i troška.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P14;7;7;PIG-10-009;PIG-14;Povezuje porezne prihode s financiranjem javne potrošnje.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P15;7;7;PIG-10-013;PIG-15;Razlikuje međunarodne gospodarske institucije prema cilju smanjenja siromaštva.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P16;8;8;PIG-10-010;PIG-14;Razlikuje ekonomsku prepreku društveno odgovornom poslovanju.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P17;8;8;PIG-09-015;PIG-16;Prepoznaje primjer privatnog interesa u javnom dodjeljivanju poslova.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P18;8;8;PIG-11-002;PIG-21;Povezuje udruživanje radnika sa zaštitom njihovih prava.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P19;8;8;PIG-11-010;PIG-18;Razlikuje civilni sektor od državnoga i gospodarskoga.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P20;9;9;PIG-12-005;PIG-06;Povezuje neuspjeh sastavljanja vlade s ustavnim pravilima povjeravanja mandata.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P21;9;9;PIG-12-003;PIG-07;Povezuje napredovanje sudaca s institucionalnom odgovornošću.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P22;9;9;PIG-09-012;PIG-07;Razlikuje nadležnosti u nadzoru zakonitosti lokalnih izbora.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P23;10;10;PIG-09-013;PIG-02;Prepoznaje ustroj zastupljenosti birača izvan Hrvatske u Hrvatskom saboru.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P24;10;10;PIG-12-009;PIG-15;Povezuje gospodarski sustav prije tranzicije s oblikom upravljanja poduzećima.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P25;10;10;PIG-12-003;PIG-07;Razlikuje poslove lokalne samouprave od ovlasti drugih razina.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P26;11;11;PIG-09-013;PIG-02;Razlikuje mogućnost kandidiranja od prava glasovanja.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P27;11;11;PIG-11-007;PIG-16;Prepoznaje instituciju zaštite prava pri uskrati zdravstvene usluge.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P28;11;11;PIG-09-007;PIG-03;Razlikuje teritorijalni model države prema nositelju suverenosti.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P29;11;11;PIG-09-011;PIG-06;Prepoznaje ustavni izvor suverenosti u demokratskoj republici.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P30;12;12;PIG-09-013;PIG-02;Povezuje vođenje evidencije s ostvarivanjem biračkoga prava.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P31;12;12;PIG-09-014;PIG-16;Prepoznaje institucionalni nadzor jedinstvenog tumačenja prava EU-a.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P32;12;12;PIG-09-014;PIG-16;Prepoznaje povredu jednakosti pred zakonom pri korištenju pomorskoga dobra.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P33;12;12;PIG-10-007;PIG-10;Razlikuje tržišnu strukturu prema broju proizvođača i kontroli cijene.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P34;13;13;PIG-10-002;PIG-09;Iz ograničenosti prirodnog resursa izvodi ograničenje proizvodnje.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P35;13;13;PIG-10-008;PIG-11;Razlikuje oblik kapitala prema strojevima, zalihama i prostoru.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P36;13;13;PIG-10-008;PIG-11;Povezuje dizajn vozila sa sastavnicom marketinškoga spleta.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P37;13;13;PIG-11-001;PIG-13;Povezuje reguliranje količine novca sa središnjom bankom.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;1;Potvrđeno
+PIG-2022-I-P38;13;13;PIG-11-003;PIG-22;Povezuje gospodarski napredak i očuvanje resursa.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P39;14;14;PIG-11-009;PIG-17;Tumači odbijanje pristupačnosti na temelju dobi i invaliditeta.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P40;14;14;PIG-12-003;PIG-07;Povezuje ustavni nadzor djelovanja političke stranke s nadležnim sudom.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P41;14;14;PIG-12-004;PIG-06;Povezuje ustavnu neovisnost s funkcijom sudbene vlasti.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P42;14;14;PIG-12-003;PIG-07;Razlikuje uloge ustavnih tijela u postavljanju veleposlanika.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P43;14;14;PIG-12-003|PIG-12-007;PIG-07|PIG-22;Povezuje upravljanje vodnim dobrom s ovlastima državnih tijela.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P44;15;15;PIG-12-004|PIG-12-003;PIG-06|PIG-07;Povezuje sukob grana vlasti s institucijom koja o njemu odlučuje.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P45;15;15;PIG-09-014;PIG-16;Uspoređuje pravnu snagu Ustava i međunarodnog ugovora. Ključ navodi ugovor, ali prema ustavnom poretku međunarodni ugovor ima snagu iznad zakona, a ispod Ustava.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Otvoreno
+PIG-2022-I-P46;15;15;PIG-09-010;PIG-06;Povezuje tadašnje hrvatsko predsjedanje s odgovarajućim tijelom EU-a.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P47;15;15;PIG-11-007;PIG-16;Djelomično. Prepoznaje europsko sredstvo zaštite prava. Dopuštenost ovisi o iscrpljenju djelotvornih domaćih pravnih sredstava.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P48;16;17;PIG-09-015|PIG-11-011;PIG-16|PIG-18;Iz prikazanog problema predlaže građanski i institucionalni odgovor na korupciju.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P49;18;18;PIG-10-008;PIG-11;Na primjeru autonomne taksi-usluge identificira i objašnjava sastavnice marketinškoga spleta.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;2;Potvrđeno
+PIG-2022-I-P50;19;19;PIG-09-012|PIG-09-014;PIG-07|PIG-16;Objašnjava zašto je žalba legitimna i povezuje izborni nadzor s demokratskim postupkom.;feb22f673fed5a5eb2bb14744476803532bbc8c411a059eae5449bf06a374013;3;Potvrđeno

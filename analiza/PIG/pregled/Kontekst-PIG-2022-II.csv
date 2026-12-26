@@ -1,0 +1,51 @@
+ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+PIG-2022-II-P1;4;4;PIG-09-002;PIG-01;Razlikuje sadržajnu dimenziju političkoga odlučivanja od djelovanja i institucija.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P2;4;4;PIG-11-012;PIG-19;Iz scenarija izdvaja strateško usmjeravanje medijske pozornosti.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P3;4;4;PIG-09-007;PIG-03;Razlikuje oblike države od drugih kategorija političkih poredaka.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P4;4;4;PIG-09-004;PIG-04;Povezuje narodnu inicijativu s neposrednim demokratskim mehanizmom.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P5;5;5;PIG-09-011;PIG-06;Razlikuje tradicionalni izvor legitimnosti prema Weberovoj klasifikaciji.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P6;5;5;PIG-11-007;PIG-16;Povezuje zaštitu učeničkih prava s nadležnom institucijom.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P7;5;5;PIG-09-015;PIG-16;Povezuje navode o podmićivanju s nadležnošću tijela za kazneni progon.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P8;6;6;PIG-09-014;PIG-16;Prepoznaje načelo jednakosti u postupku koji uključuje nepotizam.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P9;6;6;PIG-10-003;PIG-10;Povezuje individualni interes s tržišnom koordinacijom prema Smithu.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P10;6;6;PIG-10-005;PIG-09;Djelomično. Prepoznaje oblik društva prema vlasništvu i tadašnjem kapitalnom pragu iskazanom u kunama.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P11;7;7;PIG-10-005;PIG-09;Razlikuje financiranje vlasničkim vrijednosnicama od financiranja dugom.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P12;7;7;PIG-10-008;PIG-11;Povezuje nagradnu igru s instrumentom marketinškoga spleta.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P13;7;7;PIG-10-009;PIG-14;Povezuje više porezne stope s preraspodjelom dohotka.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P14;7;7;PIG-10-003;PIG-10;Djelomično. Klasificira inflaciju prema stopi, pri čemu brojčane granice takvih kategorija nisu univerzalne.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P15;8;8;PIG-11-001;PIG-13;Djelomično. Povezuje intervenciju središnje banke s tadašnjim režimom kune.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P16;8;8;PIG-11-003;PIG-22;Prepoznaje postupak nespojiv s očuvanjem resursa.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P17;8;8;PIG-11-007;PIG-16;Djelomično. Prepoznaje međunarodnu organizaciju prema osnivanju i nadležnostima. Čestica ne provjerava mehanizam zaštite prava.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P18;8;8;PIG-11-009;PIG-17;Prepoznaje diskriminacijsko izdvajanje učenika prema etničkoj pripadnosti.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P19;9;9;PIG-11-010;PIG-18;Razlikuje aktivnosti civilnoga sektora prema načinu organiziranja.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P20;9;9;PIG-12-003;PIG-07;Povezuje postupak skidanja imuniteta s nadležnošću državnog tijela.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P21;9;9;PIG-12-004;PIG-06;Prepoznaje miješanje izvršne vlasti u neovisni pravosudni postupak.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P22;10;10;PIG-12-003;PIG-07;Povezuje podmirivanje obveza javnoga zdravstva s nadležnošću izvršne vlasti.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P23;10;10;PIG-09-014;PIG-16;Prepoznaje pravno sredstvo protiv nižestupanjske sudske odluke.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P24;10;10;PIG-12-003;PIG-07;Djelomično. Razlikuje prekršajnu nadležnost. Ustroj sudova ne svodi se na zaseban prekršajni sud u svakoj sredini.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P25;10;10;PIG-12-009;PIG-15;Razlikuje promjenu pravnoga vlasničkog statusa u tranziciji od drugih procesa.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P26;11;11;PIG-09-002;PIG-01;Prepoznaje model političke kulture prema niskom stupnju političke orijentacije.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P27;11;11;PIG-09-004;PIG-04;Razlikuje političko zagovaranje interesa od drugih oblika djelovanja.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P28;11;11;PIG-09-008;PIG-03;Prepoznaje model demokracije prema vladavini većine i zaštiti manjina.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P29;12;12;PIG-09-007;PIG-03;Prepoznaje državni oblik prema uređenju vrha izvršne vlasti.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P30;12;12;PIG-09-013;PIG-02;Razlikuje osobni izbor kandidata od potpore stranačkoj listi.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P31;12;12;PIG-12-003;PIG-07;Povezuje upravljanje javnom imovinom s ovlašću donošenja uredbe.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P32;12;12;PIG-09-013;PIG-02;Povezuje izborni prag sa stjecanjem prava na sudjelovanje u raspodjeli mandata.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P33;13;13;PIG-10-007;PIG-10;Tumači prilagodbu ponude i potražnje prema novoj tržišnoj ravnoteži.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P34;13;13;PIG-10-005;PIG-09;Prepoznaje poslovni stil upravljanja prema uključivanju niže razine u odlučivanje.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P35;13;13;PIG-10-007;PIG-10;Razlikuje tržište s jednim proizvođačem od konkurentskih struktura.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P36;13;13;PIG-10-002;PIG-09;Iz proračunske odluke prepoznaje vrijednost propuštene alternative.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P37;14;14;PIG-11-001;PIG-13;Djelomično. Povezuje pripreme središnje banke s tadašnjom zamjenom nacionalne valute.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;1;Potvrđeno
+PIG-2022-II-P38;14;14;PIG-11-003;PIG-22;Povezuje očuvanje okoliša i društvenu uključenost s dugoročnim gospodarskim razvojem.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P39;14;14;PIG-11-006;PIG-16;Prepoznaje povredu privatnosti pri prodaji osjetljivih osobnih podataka.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P40;14;14;PIG-12-002;PIG-06;Razlikuje ustavno ograničenje broja predsjedničkih mandata.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P41;14;14;PIG-12-002;PIG-06;Povezuje ustavni način financiranja predsjedničkog ureda s izvorom javnih prihoda.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P42;15;15;PIG-09-014;PIG-16;Razlikuje međunarodne ugovore s učinkom u domaćem poretku prema pravnoj snazi.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P43;15;15;PIG-12-003;PIG-07;Djelomično. Povezuje provedbu tadašnjih mjera dvojnog iskazivanja cijena s nadležnošću izvršne vlasti.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P44;15;15;PIG-12-003|PIG-12-007;PIG-07|PIG-22;Povezuje uređivanje gospodarskih odnosa i korištenje općega dobra s ustavnom nadležnošću.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P45;15;15;PIG-12-005;PIG-06;Povezuje odluku o nepovjerenju s ustavnim pravilom saborske većine.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P46;16;16;PIG-12-003;PIG-07;Razlikuje korake postupka donošenja zakona i ustavni rok proglašenja.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P47;16;16;PIG-12-005;PIG-06;Prepoznaje ustavni čin konstituiranja parlamenta.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P48;18;18;PIG-09-015;PIG-16;Objašnjava razinu odgovornosti dužnosnika i razlikuje je od pravne i političke.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P49;19;19;PIG-10-007;PIG-10;Na temelju izvora primjenjuje zakon potražnje i razlikuje učinke cijena, dohotka i očekivanja.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;2;Potvrđeno
+PIG-2022-II-P50;20;20;PIG-11-011|PIG-12-007;PIG-18|PIG-22;Predlaže legitimne oblike građanskog djelovanja i institucionalne zaštite šume.;0d26b4d89b2ecb75af287b5dc5228778734cfdaf45d8cc1fd3c8ee55e5be0cb9;3;Potvrđeno

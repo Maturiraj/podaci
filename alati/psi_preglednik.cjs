@@ -4,7 +4,10 @@ const path = require('node:path')
 const url = 'http://localhost:' + (process.env.PORT || 3338) + '/skripte?sub=psi'
 ;(async () => {
   const {psychologyModules} = await import(path.resolve(process.argv[2]))
-  const mod=psychologyModules[2]
+  const cases=['nacrt-istrazivanja','osobine-i-ispitivanje-licnosti','stavovi-i-predrasude','grupa-i-socijalni-utjecaj','operantno-i-socijalno-ucenje','pojam-i-mjerenje-inteligencije'].map(slug=>{
+    const mod=psychologyModules.find(m=>m._chapters.some(c=>c.slug===slug))
+    return [mod,mod._chapters.find(c=>c.slug===slug)]
+  })
   assert.equal(psychologyModules.filter(m => m._chapters?.length).length,10)
   const b=await chromium.launch({executablePath:process.env.CHROMIUM || '/usr/bin/chromium', args:['--no-sandbox']})
   try {
@@ -12,11 +15,12 @@ const url = 'http://localhost:' + (process.env.PORT || 3338) + '/skripte?sub=psi
       const p=await b.newPage({viewport:{width,height:820},reducedMotion:'reduce'})
       const errors=[]
       p.on('pageerror',e=>errors.push(e.message))
-      for(const ch of mod._chapters.filter(c=>c.slug==='operantno-i-socijalno-ucenje')) {
+      for(const [mod,ch] of cases) {
         assert.equal((await p.goto(url,{waitUntil:'domcontentloaded',timeout:90000})).status(),200)
         await p.getByText(mod.title,{exact:true}).click()
         await p.getByText(ch.title,{exact:true}).click()
-        await p.getByText('Kako odrediti posljedicu ponašanja?',{exact:false}).first().waitFor()
+        if(ch.slug.startsWith('pojam-')) await p.getByText(/prilagodbeno ponašanje/).first().waitFor()
+        else if(ch.slug.startsWith('operantno')) await p.getByText('Kako odrediti posljedicu ponašanja?',{exact:false}).first().waitFor()
         for(const t of ch.tasks){
           await p.getByText(t.q,{exact:true}).click()
           await p.getByText('✓ Odgovor: '+t.answer,{exact:true}).waitFor()
