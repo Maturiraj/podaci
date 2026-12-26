@@ -1,0 +1,41 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2010-I-K1-P1;4;4;KEM-18-008;KEM-20;Uspoređuje vodljivost otopina prema jakosti elektrolita.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P2;4;4;KEM-11-001;KEM-05;Prepoznaje spoj s kovalentnom vezom.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P3;4;4;;;Traži broj atoma u elementarnoj ćeliji kristala, što katalog ne obuhvaća.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Povijesna iznimka
+KEM-2010-I-K1-P4;4;4;KEM-12-009;KEM-13;Određuje konjugiranu kiselinu zadane jedinke.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P5;5;5;KEM-14-013;KEM-05;Bira niz u kojem su svi spojevi kovalentni.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P6;5;5;KEM-11-001;KEM-05;Uspoređuje jakost ionske veze u halogenidima.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P7;5;5;KEM-12-001;KEM-41;Uspoređuje tališta tvari prema vrsti veze.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P8;5;5;KEM-12-005;KEM-08;Uspoređuje gustoće plinova pri jednakim uvjetima.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P9;5;5;KEM-14-014;KEM-05;Prepoznaje molekulu linearne građe.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P10;6;6;KEM-14-003;KEM-05;Prepoznaje jedinku u kojoj središnji atom nema oktet.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P11;6;6;KEM-15-005;KEM-41;Prepoznaje tvar čije se molekule povezuju vodikovim vezama.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P12;6;6;KEM-15-003;KEM-03;Prepoznaje konfiguraciju koja nije osnovno stanje.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P13;6;6;KEM-11-005;KEM-06;Uspoređuje brojnosti atoma u uzorcima jednake mase.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P14;6;6;KEM-11-006;KEM-08;Procjenjuje uvjete najmanjega volumena plina.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P15;7;7;KEM-15-003;KEM-03;Bira konfiguraciju osnovnoga stanja zadanoga atoma.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P16;7;7;KEM-14-005;KEM-02;Određuje što je zajedničko izobarima.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P17;7;7;KEM-11-007;KEM-09;Računa masenu koncentraciju iz masenoga udjela i gustoće.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P18;7;7;KEM-11-005;KEM-06;Računa masu iz množine molekula.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P19;7;7;KEM-11-004;KEM-06;Određuje formulu hidrata iz masa vode i bezvodne soli.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P20;8;8;KEM-16-002;KEM-07;Računa volumen plinovitoga produkta iz množine reaktanta.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P21;8;8;KEM-12-010;KEM-19;Računa koncentraciju hidroksidnih iona iz pH.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P22;8;8;KEM-18-004;KEM-18;Procjenjuje koja promjena povećava udio produkta u ravnoteži.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P23;9;9;KEM-19-002;KEM-43;Prepoznaje egzotermnu promjenu.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P24;9;9;KEM-17-010;KEM-42;Određuje porast brzine iz reda reakcije.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P25;9;9;KEM-18-004;KEM-18;Procjenjuje utjecaj temperature na ravnotežu.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P26;9;9;KEM-17-010;KEM-42;Određuje kada je brzina reakcije najveća.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P27;10;10;KEM-18-004;KEM-18;Prepoznaje reakciju na čiju ravnotežu tlak ne utječe.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P28;10;10;KEM-18-004;KEM-18;Procjenjuje promjenu koja povećava udio produkta.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P29;10;10;KEM-17-011;KEM-42;Određuje na što djeluje katalizator.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P30;11;11;KEM-17-010;KEM-42;Prepoznaje čimbenik koji ubrzava reakciju.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P31;11;11;KEM-18-003;KEM-17;Bira grafički prikaz odnosa brzina u dinamičkoj ravnoteži.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P32;11;11;KEM-13-001;KEM-19;Zaključuje o kiselosti otopine iz boje lakmusa.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P33;12;12;KEM-12-010;KEM-19;Računa volumen vode za zadanu promjenu pH.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P34;12;12;KEM-12-011;KEM-19;Predviđa koja sol ne mijenja pH otopine.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P35;12;12;KEM-12-011;KEM-19;Bira pH najkiselije otopine.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P36;12;12;KEM-16-007;KEM-13;Prepoznaje jednadžbu neutralizacije.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P37;12;12;KEM-11-005;KEM-06;Na listu za odgovore nema oznake, a po provjeri nijedna ponuđena vrijednost ne odgovara računu.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Otvoreno
+KEM-2010-I-K1-P38;13;13;KEM-20-004;KEM-26;Određuje anodni proces pri elektrolizi vodene otopine.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P39;13;13;KEM-17-008;KEM-42;Bira ispravan izraz za brzinu reakcije.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno
+KEM-2010-I-K1-P40;13;13;KEM-11-005;KEM-06;Računa brojnost atoma iz mase spoja.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;1;Potvrđeno

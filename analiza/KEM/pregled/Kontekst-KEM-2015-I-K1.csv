@@ -1,0 +1,41 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2015-I-K1-P1;4;4;KEM-11-002;KEM-45;Razlikuje svojstvo koje ovisi o veličini uzorka.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P2;4;4;KEM-12-001;KEM-41;Određuje tip kristala prema električnoj vodljivosti.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P3;4;4;KEM-10-002;KEM-09;Razvrstava koloidni sustav prema agregacijskim stanjima faza.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P4;4;4;KEM-16-007;KEM-14;Prepoznaje tvar koja kemijski reagira s vodom.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P5;5;5;KEM-12-002;KEM-41;Bira tvar koja se miješa s vodom prema međučestičnom djelovanju.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P6;5;5;KEM-10-001;KEM-09;Prepoznaje homogenu smjesu.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P7;5;5;KEM-12-006;KEM-09;Opisuje osmozu kroz membranu stanice u hipotoničnoj otopini.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P8;5;5;KEM-10-001;KEM-09;Razlikuje čistu tvar od smjesa.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P9;6;6;KEM-14-002;KEM-29;Određuje stereogene centre u strukturnoj formuli.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P10;6;6;KEM-15-001;KEM-29;Određuje vrstu izomerije dvaju alkana.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P11;6;6;KEM-13-004;KEM-27;Djelomično. Broji tercijarne ugljikove atome u formuli s veznim crticama.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P12;7;7;KEM-14-001;KEM-31;Prepoznaje anhidrid kiseline među spojevima.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P13;7;7;KEM-14-001;KEM-35;Određuje funkcijske skupine aminokiselina.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P14;7;7;KEM-16-002;KEM-07;Određuje alkan iz množine vode nastale izgaranjem.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P15;7;7;KEM-13-014;KEM-27;Iz formule s veznim crticama određuje molekulsku formulu.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P16;8;8;KEM-11-008;KEM-09;Određuje postupak pripreme otopine zadanoga masenog udjela.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P17;8;8;KEM-11-004;KEM-06;Određuje molekulsku formulu iz empirijske formule i molekulske mase.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P18;8;8;KEM-13-011;KEM-07;Iz čestičnoga crteža određuje jednadžbu reakcije.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P19;8;8;KEM-17-002;KEM-31;Predviđa produkt jake oksidacije primarnoga alkohola.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P20;9;9;KEM-16-007;KEM-14;Predviđa produkt reakcije alkalijskoga metala s vodom.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P21;9;9;KEM-17-002;KEM-28;Imenuje vrstu spoja nastaloga adicijom vode na alken.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P22;9;9;KEM-17-005;KEM-30;Određuje vrstu reakcije dehidratacije alkohola.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P23;9;9;KEM-14-001;KEM-30;Prepoznaje vrstu spoja prema skupinama na istom ugljikovu atomu.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P24;9;9;KEM-17-007;KEM-35;Predviđa obojenje u reakciji za dokazivanje proteina.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P25;10;10;KEM-17-006;KEM-33;Određuje vrstu spoja koja se dokazuje Fehlingovim reagensom.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P26;10;10;KEM-19-002;KEM-43;Određuje predznak entalpije pri kondenzaciji.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P27;10;10;KEM-19-004;KEM-43;Računa entalpiju nastajanja primjenom Hessova zakona.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P28;10;10;KEM-13-004;KEM-35;Djelomično. Razvrstava amilazu u skupinu biomolekula.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P29;11;11;KEM-18-003;KEM-17;Računa ravnotežne množine iz stehiometrije.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P30;11;11;KEM-18-004;KEM-18;Procjenjuje učinak uklanjanja produkta na ravnotežu.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P31;11;11;KEM-18-004;KEM-18;Predviđa pomak ravnoteže nakon dodatka produkta.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P32;12;12;KEM-12-011;KEM-19;Prepoznaje sol koja ne mijenja pH.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P33;12;12;KEM-12-009;KEM-13;Određuje Brønsted-Lowryjeve baze u ravnoteži.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P34;12;12;KEM-13-001;KEM-19;Određuje koja otopina mijenja boju plavoga lakmusa.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P35;12;12;KEM-12-010;KEM-19;Uspoređuje koncentracije oksonijevih iona za dvije pH vrijednosti.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P36;13;13;KEM-12-009;KEM-35;Prepoznaje amfoternu organsku molekulu.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P37;13;13;KEM-18-004;KEM-18;Bira sol koja pomiče ravnotežu indikatora prema disociranom obliku.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P38;13;13;KEM-12-011;KEM-19;Uspoređuje pH otopina jednakih koncentracija.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P39;13;13;KEM-12-008;KEM-13;Prepoznaje jednadžbu neutralizacije.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Potvrđeno
+KEM-2015-I-K1-P40;14;14;;;Traži primjenu kiseline u akumulatoru, što katalog ne obuhvaća.;be08394ff5c383776188931a0d8e906f67fbe7009f214076edc5bd66a6d18ff8;1;Povijesna iznimka

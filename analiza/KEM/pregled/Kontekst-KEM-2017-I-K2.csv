@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2017-I-K2-P1.1;4;4;KEM-13-015;KEM-31;Imenuje sol karboksilne kiseline.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;2;Potvrđeno
+KEM-2017-I-K2-P1.2;4;4;KEM-13-012;KEM-16;Piše formulu kisele soli iz naziva.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;2;Potvrđeno
+KEM-2017-I-K2-P2.1;5;5;KEM-18-006;KEM-20;Računa koncentraciju lužine iz titracije jakom kiselinom.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;2;Potvrđeno
+KEM-2017-I-K2-P2.2;5;5;KEM-12-010;KEM-19;Računa pH razrijeđene dvoprotonske kiseline.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;2;Potvrđeno
+KEM-2017-I-K2-P2.3;5;5;KEM-12-009;KEM-13;Piše jednadžbu u kojoj se anion ponaša kao kiselina.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;2;Potvrđeno
+KEM-2017-I-K2-P2.4;5;5;KEM-14-014;KEM-05;Prikazuje prostornu građu molekule vode.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;2;Potvrđeno
+KEM-2017-I-K2-P3.1;6;6;KEM-16-008;KEM-42;Piše jednadžbu katalizirane razgradnje vodikova peroksida.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;2;Potvrđeno
+KEM-2017-I-K2-P3.2;6;6;KEM-13-011;KEM-45;Iz slike pokusa zaključuje o svojstvima nastaloga plina.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;2;Potvrđeno
+KEM-2017-I-K2-P3.3;7;7;KEM-11-006;KEM-08;Računa gustoću plina pri zadanom tlaku i temperaturi.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;2;Potvrđeno
+KEM-2017-I-K2-P3.4;7;7;KEM-16-007;KEM-12;Predviđa produkt gorenja željeza u kisiku, a oksid u ključu je stručno sporan jer pritom pretežno nastaje željezov(II,III) oksid.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;2;Otvoreno
+KEM-2017-I-K2-P4.1;8;8;KEM-17-008;KEM-42;Piše izraz za prosječnu brzinu reakcije.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P4.2;8;8;KEM-17-009;KEM-42;Računa prosječnu brzinu trošenja reaktanta iz dijagrama.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P4.3;9;9;KEM-17-010;KEM-42;Predviđa brzinu reakcije nakon utroška reaktanta.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P4.4;9;9;KEM-17-010;KEM-42;Objašnjava utjecaj koncentracije na brzinu reakcije.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P5.1;10;10;KEM-16-008;KEM-13;Piše jednadžbu otapanja plinovite kiseline u vodi.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P5.2;10;10;KEM-11-007;KEM-09;Računa množinsku koncentraciju iz masenoga udjela i gustoće.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P5.3;10;10;KEM-16-008;KEM-15;Piše ionsku jednadžbu dokazivanja klorida.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P6.1;11;11;KEM-17-003;KEM-30;Piše jednadžbu potpunoga izgaranja ketona.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P6.2;11;11;KEM-17-003;KEM-30;Piše jednadžbu hidrogeniranja ketona.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P6.3;11;11;KEM-17-005;KEM-30;Određuje vrstu reakcije hidrogeniranja.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P7.1;12;12;KEM-13-011;KEM-42;Djelomično. Crta graf ovisnosti koncentracije o vremenu iz tablice.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P7.2;13;13;KEM-11-006;KEM-08;Računa parcijalne tlakove plinova u smjesi.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P7.3;13;13;KEM-10-002;KEM-09;Imenuje pojavu raspršenja svjetlosti u koloidu.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;3;Potvrđeno
+KEM-2017-I-K2-P8.1;13;13;KEM-17-010;KEM-42;Procjenjuje utjecaj usitnjavanja na brzinu reakcije.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P8.2;13;13;KEM-18-001;KEM-17;Piše tlačnu konstantu heterogene ravnoteže.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P9.1;14;14;KEM-11-005;KEM-06;Računa broj atoma ugljika u uzorku soli hidrata.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P9.2;14;14;KEM-12-009;KEM-13;Određuje konjugiranu kiselinu zadanoga aniona.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P10.1;15;15;KEM-19-004;KEM-43;Iz oslobođene topline određuje reakcijsku entalpiju.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P10.2;15;15;KEM-19-002;KEM-43;Razvrstava reakciju prema izmjeni topline.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P11.1;16;16;KEM-20-004;KEM-26;Piše ukupnu jednadžbu elektrolize vode.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P11.2;16;16;KEM-20-007;KEM-26;Računa ukupni volumen plinova iz protekloga naboja.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P12.1;17;17;KEM-17-003;KEM-31;Piše jednadžbu esterifikacije aromatske kiseline.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P12.2;17;17;KEM-17-003;KEM-31;Piše jednadžbu lužnate hidrolize estera.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P13.1;17;17;KEM-18-002;KEM-17;Računa tlačnu konstantu ravnoteže.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P13.2;17;17;KEM-18-004;KEM-18;Predviđa pomak ravnoteže pri smanjenju tlaka.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;4;Potvrđeno
+KEM-2017-I-K2-P14.1;18;18;KEM-13-014;KEM-32;Iz strukturne formule određuje molekulsku formulu amina.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;5;Potvrđeno
+KEM-2017-I-K2-P14.2;18;18;KEM-14-002;KEM-29;Označava asimetrične ugljikove atome.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;5;Potvrđeno
+KEM-2017-I-K2-P15.1;19;19;KEM-10-003;KEM-09;Predlaže postupak razdvajanja dviju soli prema topljivosti.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;5;Potvrđeno
+KEM-2017-I-K2-P15.2;19;19;KEM-11-007;KEM-09;Računa molalnost otopine.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;5;Potvrđeno
+KEM-2017-I-K2-P16.1;20;20;KEM-11-008;KEM-07;Računa volumen odmjerne tikvice za pripremu otopine.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;5;Potvrđeno
+KEM-2017-I-K2-P16.2;20;20;KEM-13-011;KEM-45;Očitava volumen na bireti.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;5;Potvrđeno
+KEM-2017-I-K2-P17.1;21;21;KEM-16-001;KEM-07;Skicira promjenu parcijalnoga tlaka reaktanta do ravnoteže.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;6;Potvrđeno
+KEM-2017-I-K2-P17.2;21;21;KEM-16-008;KEM-12;Piše jednadžbu reakcije kiseloga oksida s vodom.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;6;Potvrđeno
+KEM-2017-I-K2-P18.1;22;22;KEM-16-008;KEM-12;Piše jednadžbu gorenja metala na zraku.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;6;Potvrđeno
+KEM-2017-I-K2-P18.2;22;22;KEM-16-003;KEM-10;Određuje mjerodavni reaktant i reaktant u suvišku.;cc301133bed07c3e60c31d077c647c2bcd8d36b865dc6133834380192800783c;6;Potvrđeno

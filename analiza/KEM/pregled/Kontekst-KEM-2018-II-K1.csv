@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2018-II-K1-P1;4;4;KEM-13-009;KEM-45;Iz piktograma opasnosti određuje potrebnu mjeru opreza.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P2;4;4;KEM-13-012;KEM-16;Povezuje naziv soli s kemijskom formulom.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P3;4;4;KEM-10-001;KEM-09;Prepoznaje suspenziju među disperznim sustavima.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P4;5;5;KEM-15-003;KEM-03;Prema elektronskoj konfiguraciji određuje atomsku vrstu.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P5;5;5;KEM-14-014;KEM-05;Predviđa prostornu građu molekule prema VSEPR modelu.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P6;5;5;KEM-14-001;KEM-35;Prepoznaje funkcijske skupine u prikazanoj molekuli.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P7;5;5;KEM-15-001;KEM-29;Prepoznaje strukturni izomer cikličkoga ugljikovodika.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P8;6;6;KEM-12-006;KEM-09;Uspoređuje vrelišta otopina različitih otopljenih tvari jednake množine.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P9;6;6;KEM-12-002;KEM-41;Uspoređuje vrelišta hidrida prema međučestičnim djelovanjima.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P10;6;6;KEM-20-005;KEM-24;Prema elektrokemijskome nizu određuje najjači reducens.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P11;6;6;KEM-16-005;KEM-04;Procjenjuje reaktivnost metala prema položaju u periodnome sustavu.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P12;7;7;KEM-16-009;KEM-22;Određuje kemijsku vrstu koja se oksidira.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P13;7;7;KEM-16-008;KEM-12;Prepoznaje jednadžbu nastajanja superoksida.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P14;7;7;KEM-17-006;KEM-30;Odabire spoj koji reagira s Tollensovim reagensom.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P15;8;8;KEM-17-002;KEM-30;Predviđa produkt oksidacije sekundarnoga alkohola.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P16;8;8;KEM-17-002;KEM-30;Određuje vrstu spoja nastalog redukcijom karboksilne kiseline.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P17;9;9;KEM-17-003;KEM-27;Odabire jednadžbu nepotpunoga gorenja aromatskoga ugljikovodika.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P18;9;9;KEM-17-003;KEM-28;Odabire jednadžbu alkiliranja benzena halogenalkanom.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P19;10;10;KEM-14-013;KEM-05;Određuje niz spojeva u kojima postoji samo ionska veza.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P20;10;10;KEM-13-002;KEM-21;Djelomično. Prepoznaje sastojak puferskoga sustava krvi.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P21;10;10;KEM-15-005;KEM-41;Prepoznaje molekulu koja s vodom ostvaruje vodikovu vezu.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P22;10;10;KEM-12-009;KEM-13;Određuje konjugiranu kiselinu zadane baze.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P23;10;10;KEM-19-003;KEM-44;Prepoznaje promjenu agregacijskoga stanja pri kojoj se oslobađa toplina.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P24;11;11;KEM-20-007;KEM-26;Računa naboj potreban za izlučivanje zadane mase metala.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P25;11;11;KEM-16-006;KEM-24;Djelomično. Odabire metal za katodnu zaštitu željeza.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P26;11;11;KEM-20-003;KEM-25;Računa napon galvanskoga članka iz standardnih potencijala.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P27;12;12;KEM-17-008;KEM-42;Povezuje brzine trošenja i nastajanja sudionika s brzinom reakcije.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P28;12;12;KEM-12-010;KEM-19;Računa pH nakon promjene koncentracije hidroksidnih iona.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P29;12;12;KEM-17-011;KEM-42;Objašnjava djelovanje katalizatora na tijek reakcije.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P30;12;12;KEM-10-003;KEM-09;Odabire postupak razdvajanja smjese dviju čvrstih tvari.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P31;13;13;KEM-14-003;KEM-05;Prepoznaje molekulu s trostrukom kovalentnom vezom.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P32;13;13;KEM-17-011;KEM-42;Djelomično. Procjenjuje tvrdnje o djelovanju enzima.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P33;13;13;KEM-13-011;KEM-42;Iz grafa koncentracije procjenjuje gdje je brzina reakcije najmanja.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P34;14;14;KEM-19-007;KEM-43;Iz promjene topljivosti s temperaturom zaključuje o energijskoj promjeni otapanja.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P35;14;14;KEM-18-004;KEM-18;Procjenjuje čimbenik koji pomiče ravnotežu prema produktu.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P36;15;15;KEM-12-003;KEM-09;Djelomično. Određuje ovisnost topljivosti plina o temperaturi.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P37;15;15;KEM-18-004;KEM-18;Procjenjuje učinak tlaka na ravnotežni sastav.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P38;16;16;KEM-12-009;KEM-35;Djelomično. Određuje oblik aminokiseline u lužnatoj otopini.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P39;16;16;KEM-18-005;KEM-20;Iz ionskoga produkta vode određuje pH i koncentracije iona.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P40;17;17;KEM-18-008;KEM-20;Uspoređuje jakost kiselina prema konstantama ionizacije.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P41;17;17;KEM-11-007;KEM-09;Djelomično. Preračunava množinsku koncentraciju u drugu jedinicu.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P42;17;17;KEM-11-008;KEM-07;Računa masu soli potrebnu za pripravu otopine.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P43;17;17;KEM-13-010;KEM-45;Određuje prvi korak pripreme otopine u odmjernoj tikvici.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P44;18;18;KEM-12-001;KEM-41;Uspoređuje električnu vodljivost čvrstih tvari prema vrsti veze.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno
+KEM-2018-II-K1-P45;18;18;KEM-13-011;KEM-45;Djelomično. Iz tablice mjerenja računa srednju vrijednost.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;1;Potvrđeno

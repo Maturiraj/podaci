@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2022-I-K1-P1;4;4;KEM-13-013;KEM-06;Prepoznaje zapis zadanoga broja višeatomnih molekula.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P2;4;4;KEM-11-008;KEM-07;Računa volumen koncentrirane kiseline potreban za pripravu otopine.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P3;4;4;KEM-14-005;KEM-02;Prepoznaje izoelektronsku kemijsku vrstu.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P4;4;4;KEM-10-005;KEM-04;Uspoređuje energije ionizacije prema položaju u periodnome sustavu.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P5;5;5;KEM-11-001;KEM-05;Iz razlike elektronegativnosti procjenjuje vrstu veze.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P6;5;5;KEM-14-001;KEM-31;Prepoznaje ester prema funkcijskoj skupini.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P7;5;5;KEM-12-001;KEM-41;Uspoređuje električnu vodljivost tvari prema vrsti veze i agregacijskome stanju.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P8;6;6;KEM-11-006;KEM-08;Računa volumen plina primjenom jednadžbe stanja.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P9;6;6;KEM-12-007;KEM-09;Računa osmotski tlak otopine elektrolita.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P10;7;7;KEM-16-001;KEM-07;Iz dijagrama koncentracija određuje množinski omjer reaktanata.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P11;7;7;KEM-16-002;KEM-07;Računa množinu lužine iz podataka titracije.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P12;8;8;KEM-10-004;KEM-04;Uspoređuje bazičnost oksida elemenata iste periode.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P13;8;8;KEM-16-008;KEM-07;Prepoznaje reakciju sinteze.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P14;8;8;KEM-16-007;KEM-39;Određuje produkt reakcije vodika i dušika uz katalizator.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P15;8;8;KEM-16-008;KEM-07;Prepoznaje reakciju toplinskoga raspada.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P16;9;9;KEM-17-003;KEM-27;Odabire jednadžbu nepotpunoga gorenja cikloalkana.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P17;9;9;KEM-17-002;KEM-28;Prepoznaje spoj koji s halogenovodikom daje halogenalkan.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P18;9;9;KEM-16-009;KEM-22;Tumači promjenu oksidacijskoga broja pri redukciji iona.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P19;9;9;KEM-12-003;KEM-38;Procjenjuje utjecaj temperature na topljivost plina i gustoću vode.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P20;10;10;KEM-17-001;KEM-23;Odabire polureakciju oksidacije.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P21;10;10;KEM-17-006;KEM-30;Određuje promjenu boje pri oksidaciji alkohola dikromatom.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P22;10;10;KEM-16-005;KEM-04;Prema položaju u periodnome sustavu određuje element koji s kisikom daje ionski spoj.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P23;10;10;KEM-19-002;KEM-43;Prepoznaje endotermnu fizikalnu promjenu.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P24;11;11;KEM-19-004;KEM-43;Iz toplinskoga kapaciteta računa reakcijsku entalpiju.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P25;11;11;KEM-14-010;KEM-40;Djelomično. Iz vremena poluraspada i omjera izotopa procjenjuje starost uzorka.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P26;11;11;KEM-20-004;KEM-25;Određuje polureakciju na negativnome polu akumulatora.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P27;12;12;KEM-20-005;KEM-24;Prema elektrokemijskome nizu određuje s kojim ionima bakar reagira.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P28;12;12;KEM-20-001;KEM-25;Djelomično. Prepoznaje elektrokemijski članak koji napaja mobilne uređaje.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P29;12;12;KEM-17-010;KEM-42;Objašnjava utjecaj temperature na brzinu reakcije.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P30;12;12;KEM-17-011;KEM-42;Objašnjava djelovanje katalizatora preko energije aktivacije.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P31;13;13;KEM-18-002;KEM-17;Računa tlačnu konstantu ravnoteže iz parcijalnih tlakova.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P32;13;13;KEM-18-004;KEM-18;Procjenjuje učinak smanjenja volumena na ravnotežu.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P33;13;13;KEM-18-008;KEM-20;Uspoređuje jakost baza prema konstantama ionizacije.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P34;14;14;KEM-13-010;KEM-45;Odabire pribor za mjerenje volumena.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno
+KEM-2022-I-K1-P35;14;14;KEM-13-011;KEM-45;Iz dijagrama ovisnosti mase o volumenu uspoređuje gustoće.;8901d2d3d88768c2f8a3eb555f7848b417e6acd8928108d6f8774ff137d8caed;1;Potvrđeno

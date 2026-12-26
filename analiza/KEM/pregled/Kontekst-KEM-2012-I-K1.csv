@@ -1,0 +1,41 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2012-I-K1-P1;4;4;KEM-10-004;KEM-04;Prepoznaje halogeni element tekućega agregacijskog stanja.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P2;4;4;KEM-12-011;KEM-19;Prepoznaje svojstvo otopine soli iz svakodnevne uporabe.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P3;4;4;KEM-10-003;KEM-09;Određuje postupak koji se ne rabi pri dobivanju soli iz mora.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P4;5;5;KEM-13-011;KEM-45;Očitava topljivost soli iz dijagrama.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P5;5;5;KEM-10-002;KEM-09;Prepoznaje smjesu koja nije koloid.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P6;6;6;KEM-13-011|KEM-12-002;KEM-41;Iz dijagrama tlaka pare određuje tvar najnižega vrelišta.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P7;6;6;KEM-15-003;KEM-03;Određuje najveći broj nesparenih elektrona u podljusci.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P8;6;6;KEM-14-005;KEM-02;Određuje formulu spoja od iona izoelektronskih s plemenitim plinom.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P9;7;7;KEM-13-013;KEM-27;Određuje najveći mogući broj dvostrukih veza iz formule.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P10;7;7;KEM-14-005;KEM-02;Imenuje atome istoga elementa različitih masenih brojeva.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P11;7;7;KEM-10-005;KEM-04;Formulacija o prva četiri elementa skupine uključuje i vodik pa označeni odgovor nije jednoznačan.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Otvoreno
+KEM-2012-I-K1-P12;7;7;KEM-15-003;KEM-03;Dopunjava skraćeni zapis elektronske konfiguracije.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P13;7;7;KEM-15-004;KEM-04;Određuje skupinu elementa iz konfiguracije.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P14;8;8;KEM-14-014;KEM-05;Među ponuđenima su dvije polarne molekule pa zadatak nema jednoznačan odgovor.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Otvoreno
+KEM-2012-I-K1-P15;8;8;KEM-14-003;KEM-05;Broji vezne elektronske parove središnjega atoma.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P16;8;8;KEM-15-005;KEM-41;Dvije ponuđene tvari ne stvaraju međusobne vodikove veze pa zadatak nema jednoznačan odgovor.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Otvoreno
+KEM-2012-I-K1-P17;8;8;KEM-14-001;KEM-30;Prepoznaje funkcijsku skupinu na modelu molekule.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P18;9;9;KEM-11-003;KEM-06;Računa maseni udio elementa u spoju.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P19;9;9;KEM-11-005;KEM-06;Računa broj atoma iz mase uzorka.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P20;9;9;KEM-12-010;KEM-19;Računa koncentraciju oksonijevih iona iz pOH.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P21;9;9;KEM-16-008;KEM-15;Djelomično. Imenuje vrstu reakcije koju pokreće svjetlost.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P22;9;9;KEM-20-005;KEM-26;Bira metal koji u kiselini daje zadanu reakciju.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P23;10;10;KEM-17-002;KEM-30;Predviđa produkt adicije alkohola na aldehid.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P24;10;10;KEM-17-005;KEM-28;Određuje vrstu organske reakcije.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P25;10;10;KEM-16-007;KEM-15;Prepoznaje sol koja nastaje neutralizacijom.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P26;10;10;KEM-17-004;KEM-33;Određuje produkte hidrolize disaharida.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P27;10;10;KEM-17-007;KEM-35;Imenuje vezu koju dokazuje zadana reakcija.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P28;11;11;KEM-19-006;KEM-44;Bira entalpijski dijagram promjene bez toplinskoga učinka.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P29;11;11;KEM-19-002;KEM-43;Prepoznaje egzotermnu fizikalnu promjenu.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P30;11;11;KEM-17-010;KEM-42;Prepoznaje čimbenik koji ne utječe na brzinu reakcije.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P31;12;12;KEM-17-011;KEM-42;Uspoređuje brzine katalizirane i nekatalizirane reakcije.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P32;12;12;KEM-18-004;KEM-18;Predlaže promjenu koja povećava udio produkta.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P33;12;12;KEM-12-010;KEM-19;Određuje na koju se vrstu iona odnosi pH.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P34;13;13;KEM-19-006|KEM-17-011;KEM-44;Bira dijagram katalizirane egzotermne promjene.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P35;13;13;KEM-12-009;KEM-13;Određuje konjugiranu bazu slabe kiseline.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P36;13;13;KEM-13-001;KEM-19;Zaključuje o kiselosti otopine iz boje indikatora.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P37;14;14;KEM-12-011;KEM-19;Predviđa koja sol daje lužnatu otopinu.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P38;14;14;KEM-16-009;KEM-22;Određuje oksidacijski broj elementa u ionu.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P39;15;15;KEM-20-002;KEM-25;Prepoznaje ispražnjeni akumulator prema stanju elektroda.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno
+KEM-2012-I-K1-P40;16;16;KEM-20-004;KEM-26;Određuje anodni produkt pri elektrolizi vodene otopine.;00d2c5c84f881e4955eacf8370a69e88245caeeb39202b14056b2e491af8e332;1;Potvrđeno

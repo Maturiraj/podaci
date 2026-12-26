@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2024-II-K1-P1;6;6;KEM-10-001;KEM-09;Razlikuje kemijski spoj od smjesa prema sastavu.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P2;6;6;KEM-10-003;KEM-09;Bira postupak izdvajanja hlapljivog ulja iz biljke.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P3;6;6;KEM-10-005;KEM-04;Uspoređuje elektronegativnost atoma prema položaju.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P4;6;6;KEM-11-002;KEM-45;Razlikuje ekstenzivno od intenzivnih svojstava.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P5;7;7;KEM-11-006;KEM-08;Računa parcijalni tlak iz množinskog udjela.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P6;7;7;KEM-11-007;KEM-09;Računa maseni udio otopine iz množine, volumena i gustoće.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P7;7;7;KEM-11-008;KEM-09;Računa masu soli za pripremu otopine zadanog udjela.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P8;8;8;KEM-11-011;KEM-09;Iz grafa topljivosti određuje zasićenost smjese nakon hlađenja.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P9;8;8;KEM-12-002;KEM-41;Uspoređuje vrelišta spojeva prema međumolekulskim silama.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P10;9;9;KEM-11-008;KEM-09;Računa volumen koncentrirane kiseline za razrjeđivanje.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P11;9;9;KEM-12-009;KEM-13;Prepoznaje jedinku koja vodi može predati proton.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P12;9;9;KEM-13-001;KEM-19;Određuje boju indikatora u lužnatoj otopini.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P13;9;9;KEM-13-005;KEM-30;Prepoznaje spoj koji se koristi u dezinfekciji.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P14;10;10;KEM-13-009;KEM-45;Prepoznaje znak opasnosti za nagrizajuće tvari.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P15;10;10;KEM-13-013;KEM-06;Broji atome u formulskim jedinkama.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P16;10;10;KEM-14-013;KEM-05;Određuje vrstu veze u dvoatomnoj molekuli.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P17;11;11;KEM-15-006;KEM-41;Prepoznaje amorfnu tvar.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P18;11;11;KEM-16-001;KEM-07;Iz grafa koncentracija određuje stehiometrijski koeficijent.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P19;12;12;KEM-16-004;KEM-11;Računa iskorištenje uz mjerodavni reaktant.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P20;12;12;KEM-16-007;KEM-12;Prepoznaje amfoterni oksid prema reakcijama.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P21;12;12;KEM-13-007;KEM-37;Prepoznaje tvar koja oštećuje ozonski sloj.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P22;12;12;KEM-17-006;KEM-30;Bira reagens za dokazivanje alkohola.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P23;13;13;KEM-17-007;KEM-33;Bira reagens za dokazivanje šećera s aldehidnom skupinom.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P24;13;13;KEM-17-008;KEM-42;Bira izraz za prosječnu brzinu reakcije.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P25;13;13;KEM-17-010;KEM-42;Prepoznaje čimbenik koji usporava reakciju.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P26;14;14;KEM-17-011;KEM-42;Računa energiju aktivacije katalizirane reakcije.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P27;14;14;KEM-18-005;KEM-20;Računa pH vode iz ionskog produkta.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P28;14;14;KEM-18-006;KEM-20;Računa koncentraciju lužine iz titracije.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P29;15;15;KEM-18-008;KEM-20;Uspoređuje jakost baza prema pKb.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P30;15;15;KEM-19-001;KEM-43;Opisuje izmjenu energije sustava i okoline pri hlađenju.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P31;16;16;KEM-19-005;KEM-43;Traži entalpiju nastajanja samo iz entalpija veza i zanemaruje atomizaciju ugljika, a vrijednost veze C-F je nerealna.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Otvoreno
+KEM-2024-II-K1-P32;16;16;KEM-19-007;KEM-43;Iz entalpijskog dijagrama zaključuje o toplinskom učinku otapanja.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P33;17;17;KEM-20-002;KEM-25;Iz napona članka određuje promjenu na pozitivnom polu.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P34;17;17;KEM-20-003;KEM-25;Računa napon galvanskog članka.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno
+KEM-2024-II-K1-P35;17;17;KEM-20-005;KEM-26;Prepoznaje reakciju koja nije spontana.;e5e01f4cd8562ea81be938a23a54bcfac38a37e37c2249162f2ad2a1f5fdc193;1;Potvrđeno

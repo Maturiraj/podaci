@@ -1,0 +1,32 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2022-II-K2-P1.1;4;4;KEM-13-014;KEM-30;Crta strukturnu formulu alkohola prema nazivu.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;2;Potvrđeno
+KEM-2022-II-K2-P1.2;4;4;KEM-13-012;KEM-16;Piše formulu kristalohidrata prema nazivu.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;2;Potvrđeno
+KEM-2022-II-K2-P2;5;5;KEM-18-007|KEM-12-010;KEM-20;Iz pKa i koncentracije računa pOH otopine slabe kiseline.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;2;Potvrđeno
+KEM-2022-II-K2-P3;6;6;KEM-18-002;KEM-17;Računa tlačnu konstantu ravnoteže iz početnih i ravnotežnih tlakova.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;2;Potvrđeno
+KEM-2022-II-K2-P4.1;7;7;KEM-19-006;KEM-44;Crta entalpijski dijagram reakcije gorenja.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;3;Potvrđeno
+KEM-2022-II-K2-P4.2;7;7;KEM-19-005;KEM-43;Iz reakcijske entalpije i entalpija veza računa nepoznatu entalpiju veze.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;3;Potvrđeno
+KEM-2022-II-K2-P5;8;8;KEM-16-003;KEM-10;Određuje mjerodavni reaktant.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;3;Potvrđeno
+KEM-2022-II-K2-P6.1;9;9;KEM-12-007;KEM-09;Računa tlak para otapala iznad otopine.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;3;Potvrđeno
+KEM-2022-II-K2-P6.2;9;9;KEM-12-007;KEM-09;Iz množinskoga udjela određuje molarnu masu otopljene tvari.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;3;Potvrđeno
+KEM-2022-II-K2-P6.3;9;9;KEM-17-003;KEM-30;Piše jednadžbu dobivanja alkohola iz oksida i vodika.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;3;Potvrđeno
+KEM-2022-II-K2-P7.1;10;10;KEM-11-009;KEM-09;Računa masu soli otopljene u zadanoj masi vode.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P7.2;10;10;KEM-11-010;KEM-09;Računa maseni udio soli u zasićenoj otopini.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P7.3;10;11;KEM-16-007;KEM-15;Iz taložne reakcije određuje naziv soli.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P8.1;11;11;KEM-20-003;KEM-25;Iz napona članka i standardnoga potencijala određuje metal.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P8.2;11;11;KEM-20-004;KEM-25;Piše polureakciju u bakrovu polučlanku.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P9.1;12;12;KEM-16-008;KEM-14;Piše jednadžbu neutralizacije s agregacijskim stanjima.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P9.2;12;12;KEM-13-001;KEM-19;Prema promjeni boje određuje indikator.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P9.3;12;13;KEM-13-011;KEM-45;Očitava volumen s crteža birete.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P9.4;12;13;KEM-18-006;KEM-20;Računa koncentraciju kiseline iz rezultata titracije.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P10.1;14;14;KEM-14-013;KEM-05;Određuje vrste kemijskih veza u soli.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P10.2;14;14;KEM-14-003;KEM-03;Lewisovom simbolikom prikazuje poliatomski kation.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P10.3;14;14;KEM-14-014;KEM-05;Predviđa prostornu građu iona.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;4;Potvrđeno
+KEM-2022-II-K2-P10.4;15;15;KEM-11-003;KEM-06;Računa maseni udio vodika u soli.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;5;Potvrđeno
+KEM-2022-II-K2-P11.1;16;16;KEM-13-011;KEM-42;Djelomično. Iz tablice crta ovisnost koncentracije o vremenu.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;5;Potvrđeno
+KEM-2022-II-K2-P11.2;16;16;KEM-17-008;KEM-42;Piše izraz za prosječnu brzinu reakcije preko produkta.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;5;Potvrđeno
+KEM-2022-II-K2-P11.3;16;17;KEM-17-009;KEM-42;Računa prosječnu brzinu trošenja reaktanta.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;5;Potvrđeno
+KEM-2022-II-K2-P11.4;16;17;KEM-17-010;KEM-42;Određuje utjecaj temperature na brzinu reakcije.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;5;Potvrđeno
+KEM-2022-II-K2-P12.1;18;18;KEM-17-002;KEM-30;Predviđa produkt dehidratacije cikličkoga alkohola.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;5;Potvrđeno
+KEM-2022-II-K2-P12.2;18;18;KEM-17-002;KEM-30;Predviđa produkt reakcije alkohola s natrijem.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;5;Potvrđeno
+KEM-2022-II-K2-P12.3;18;19;KEM-17-002;KEM-30;Predviđa produkt reakcije alkohola s halogenovodikom.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;5;Potvrđeno
+KEM-2022-II-K2-P12.4;18;19;KEM-17-005;KEM-30;Određuje vrstu reakcije dehidratacije alkohola.;438c8efde68f82c45d844bdf2a246df85ce41b2250d386aeb327cc03e0189fd5;5;Potvrđeno

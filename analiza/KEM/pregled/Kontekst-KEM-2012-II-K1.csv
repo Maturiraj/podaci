@@ -1,0 +1,41 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2012-II-K1-P1;4;4;KEM-16-007;KEM-15;Bira otopinu za neutralizaciju viška kiseline.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P2;4;4;KEM-11-012;KEM-41;Prepoznaje proces koji nije promjena agregacijskoga stanja.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P3;4;4;KEM-16-006;KEM-07;Prepoznaje prirodnu pojavu s kemijskom promjenom.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P4;5;5;KEM-10-003;KEM-09;Prema slici postupka bira smjesu koja se tako razdvaja.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P5;6;6;KEM-13-011;KEM-45;Iz dijagrama određuje sol čija topljivost pada s temperaturom.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P6;7;7;KEM-13-011|KEM-12-002;KEM-41;Iz dijagrama tlaka pare prepoznaje krivulju zadane tvari.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P7;7;7;;;Traži naziv kristalnoga sustava, što katalog ne obuhvaća.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Povijesna iznimka
+KEM-2012-II-K1-P8;7;7;KEM-15-003;KEM-03;Nijedna ponuđena konfiguracija ne odgovara zadanom ionu pa je kandidat odgovora pogrešan.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Otvoreno
+KEM-2012-II-K1-P9;8;8;KEM-10-005;KEM-04;Bira najelektronegativniji atom.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P10;8;8;KEM-14-013;KEM-05;Prepoznaje tvar s kovalentnom vezom.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P11;8;8;KEM-11-001;KEM-05;Procjenjuje vrstu veze iz elektronegativnosti.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P12;8;8;KEM-13-004;KEM-27;Određuje opću formulu ugljikovodika s dvije dvostruke veze.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P13;8;8;KEM-14-013;KEM-27;Broji pi veze u strukturnoj formuli ugljikovodika.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P14;9;9;KEM-14-001;KEM-31;Određuje broj ugljikovih atoma najjednostavnijega estera.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P15;9;9;KEM-14-013;KEM-05;Imenuje vezu među atomima unutar molekule.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P16;9;9;KEM-14-002;KEM-29;Određuje broj stereoizomera spoja s asimetričnim atomom.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P17;9;9;KEM-13-004;KEM-33;Prepoznaje ugljikohidrat iz projekcijske formule.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P18;10;10;KEM-13-013;KEM-06;Broji atome u formulskoj jedinki soli.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P19;10;10;KEM-11-005;KEM-06;Računa broj protona iz množine atoma.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P20;10;10;KEM-11-007;KEM-09;Računa maseni udio iz množinskih udjela smjese.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P21;10;10;KEM-11-008;KEM-07;Računa masu koncentrirane otopine za razrjeđivanje.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P22;11;11;KEM-19-007;KEM-43;Iz entalpijskih dijagrama određuje sol najmanje topljivosti.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P23;11;11;KEM-17-010;KEM-42;Računa promjenu brzine pri promjeni volumena posude.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P24;11;11;KEM-17-010;KEM-42;Procjenjuje utjecaj miješanja na heterogenu reakciju.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P25;12;12;KEM-17-011;KEM-42;Određuje učinak inhibitora na brzinu.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P26;12;12;KEM-18-007;KEM-20;Računa stupanj ionizacije slabe kiseline.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P27;12;12;KEM-18-004;KEM-18;Predlaže promjenu koja povećava udio produkta.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P28;12;12;KEM-18-004;KEM-18;Bira reakciju kojoj viši tlak najviše povećava iskorištenje.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P29;12;12;KEM-18-004;KEM-18;Predlaže promjenu koja povećava koncentraciju produkta.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P30;13;13;KEM-16-007;KEM-15;Bira sol koja sa sulfatnim ionima daje talog.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P31;13;13;KEM-12-010;KEM-19;Uspoređuje koncentracije vodikovih iona iz pH.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P32;13;13;KEM-12-009;KEM-13;Određuje konjugiranu bazu zadanoga iona.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P33;13;13;KEM-12-011;KEM-19;Bira smjesu s lužnatom pH-vrijednošću.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P34;13;13;KEM-16-009;KEM-23;Prepoznaje polureakciju oksidacije.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P35;14;14;KEM-16-009;KEM-22;Određuje promjenu oksidacijskoga broja pri redukciji.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P36;14;14;KEM-16-009;KEM-22;Prepoznaje reakciju u kojoj je vodik oksidans.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P37;14;14;KEM-20-002;KEM-25;Opisuje anodu galvanskoga članka.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P38;14;14;KEM-20-004|KEM-20-005;KEM-25;Određuje reakciju u članku od dvaju metala.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno
+KEM-2012-II-K1-P39;14;14;KEM-20-007;KEM-26;Po računu potrebnoga naboja nijedna ponuđena vrijednost nije točna pa je kandidat odgovora pogrešan.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Otvoreno
+KEM-2012-II-K1-P40;15;15;KEM-20-002;KEM-25;Prepoznaje puni akumulator prema stanju elektroda.;d18217c2e8399c5a462c3956d4389547116df3219c92de48c7874a4dcf707e49;1;Potvrđeno

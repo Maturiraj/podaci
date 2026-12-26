@@ -1,0 +1,41 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2011-I-K1-P1;4;4;KEM-13-009;KEM-45;Prepoznaje znak za štetne i nadražujuće tvari.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P2;4;4;KEM-11-002;KEM-45;Prepoznaje intenzivnu veličinu.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P3;4;4;KEM-10-001;KEM-09;Razlikuje čistu tvar od smjesa.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P4;5;5;KEM-12-006;KEM-09;Predviđa promjenu temperature smjese leda i soli.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P5;5;5;KEM-10-003;KEM-09;Predlaže postupak izdvajanja otopljene tvari iz vodene otopine.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P6;5;5;KEM-14-003;KEM-03;Bira ispravnu Lewisovu strukturu molekule.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P7;6;6;KEM-14-001;KEM-32;Prepoznaje funkcijsku skupinu u dijelu polimera.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P8;6;6;KEM-14-001;KEM-31;Određuje vrstu spoja iz strukturne formule lijeka.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P9;7;7;KEM-13-013;KEM-06;Određuje molekulsku formulu iz strukturne.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P10;7;7;KEM-15-003;KEM-03;Broji elektrone u s-orbitalama atoma.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P11;7;7;KEM-15-003;KEM-03;Određuje elektronsku konfiguraciju iona.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P12;7;7;KEM-14-003;KEM-03;Uspoređuje broj nevezanih elektronskih parova u molekulama.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P13;8;8;KEM-17-004;KEM-35;Djelomično. Određuje ionski oblik aminokiseline u kiselome mediju.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P14;8;8;KEM-15-002;KEM-41;Objašnjava razliku vrelišta međumolekulskim silama.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P15;8;8;KEM-14-005;KEM-02;Prepoznaje izobarni par nuklida.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P16;9;9;KEM-14-005;KEM-02;Određuje što je jednako u izoelektronskim jedinkama.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P17;9;9;KEM-15-001;KEM-29;Prepoznaje definiciju konstitucijskih izomera.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P18;9;9;KEM-13-004;KEM-34;Određuje vrstu biomolekule iz strukturne formule.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P19;10;10;KEM-11-007;KEM-09;Računa množinsku koncentraciju iz masenoga udjela i gustoće.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P20;10;10;KEM-16-002;KEM-07;Računa volumen kisika za izgaranje.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P21;10;10;KEM-11-008;KEM-07;Računa volumen otopine nakon razrjeđivanja.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P22;10;10;KEM-20-007;KEM-26;Računa jakost struje iz mase izlučenoga metala.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P23;11;11;KEM-12-010;KEM-19;Izračunana pH-vrijednost ne podudara se točno ni s jednom ponuđenom, iako je označeni odgovor najbliži.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Otvoreno
+KEM-2011-I-K1-P24;11;11;KEM-16-007;KEM-15;Predviđa koja tvar stvara talog sa srebrovim ionima.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P25;11;11;KEM-16-005;KEM-04;Predviđa reakciju halogena s halogenidom.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P26;11;11;KEM-17-005;KEM-28;Određuje vrstu organske reakcije redukcije.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P27;12;12;KEM-19-006;KEM-44;Tumači entalpijski dijagram otapanja.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P28;12;12;KEM-16-007;KEM-12;Određuje drugi produkt izgaranja metala na zraku.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P29;12;12;KEM-19-003;KEM-44;Zaključuje o temperaturi sustava pri nastajanju veza.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P30;13;13;KEM-18-004;KEM-18;Procjenjuje utjecaj temperature na ravnotežu.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P31;13;13;KEM-18-004;KEM-18;Procjenjuje utjecaj tlaka na ravnotežu.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P32;14;14;KEM-17-010;KEM-42;Objašnjava utjecaj usitnjenosti na brzinu reakcije.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P33;14;14;KEM-16-001;KEM-07;Određuje jednadžbu reakcije iz grafa koncentracija.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P34;15;15;KEM-16-006;KEM-07;Određuje produkt djelovanja kiselih kiša na mramor.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P35;15;15;KEM-12-009;KEM-13;Određuje konjugirane baze u zadanoj reakciji.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P36;15;15;KEM-12-012;KEM-19;Određuje anion koji uzrokuje lužnatost otopine.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P37;15;15;KEM-12-008;KEM-14;Imenuje tvar koja reagira i kao kiselina i kao baza.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P38;16;16;KEM-16-009;KEM-22;Određuje oksidacijski broj elementa u soli.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P39;16;16;KEM-20-004;KEM-26;Određuje anodni proces pri elektrolizi.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno
+KEM-2011-I-K1-P40;16;16;KEM-20-005;KEM-26;Zaključuje o potencijalima iz reakcije istiskivanja metala.;2950940c6ae93058b5750225accb0f44eaef5d77d23909092a6929ecd90219f7;1;Potvrđeno

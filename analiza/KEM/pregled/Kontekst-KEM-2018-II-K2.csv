@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2018-II-K2-P1.1;4;4;KEM-13-012;KEM-16;Imenuje kiselu sol prema formuli.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;2;Potvrđeno
+KEM-2018-II-K2-P1.2;4;4;KEM-13-014;KEM-32;Crta strukturnu formulu amida prema nazivu.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;2;Potvrđeno
+KEM-2018-II-K2-P2.1;4;5;KEM-16-001;KEM-07;Iz dijagrama parcijalnih tlakova postavlja jednadžbu reakcije.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;2;Potvrđeno
+KEM-2018-II-K2-P2.2;4;5;KEM-17-009;KEM-42;Računa prosječnu brzinu trošenja reaktanta iz dijagrama.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;2;Potvrđeno
+KEM-2018-II-K2-P2.3;4;5;KEM-11-006;KEM-08;Iz ravnotežnoga parcijalnog tlaka računa broj molekula produkta.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;2;Potvrđeno
+KEM-2018-II-K2-P2.4;4;5;KEM-17-010;KEM-42;Određuje utjecaj temperature na brzinu reakcije.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;2;Potvrđeno
+KEM-2018-II-K2-P3.1;6;6;KEM-17-005;KEM-28;Određuje vrstu organske reakcije iz sheme.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;2;Potvrđeno
+KEM-2018-II-K2-P3.2;6;6;KEM-17-003;KEM-28;Piše jednadžbu adicije halogenovodika na alken.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;2;Potvrđeno
+KEM-2018-II-K2-P3.3;6;6;KEM-17-002;KEM-30;Predviđa produkt hidratacije alkena.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;2;Potvrđeno
+KEM-2018-II-K2-P3.4;6;6;KEM-16-004;KEM-11;Računa iskorištenje iz volumena i gustoće dobivenoga produkta.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;2;Potvrđeno
+KEM-2018-II-K2-P4.1;7;7;KEM-16-007;KEM-13;Određuje elementarnu tvar nastalu oksidacijom klorovodične kiseline.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;3;Potvrđeno
+KEM-2018-II-K2-P4.2;7;7;KEM-16-008;KEM-15;Piše jednadžbu istiskivanja halogena iz halogenida.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;3;Potvrđeno
+KEM-2018-II-K2-P4.3;7;7;KEM-17-001;KEM-23;Piše polureakciju oksidacije u lužnatome mediju.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;3;Potvrđeno
+KEM-2018-II-K2-P4.4;7;7;KEM-16-003;KEM-10;Određuje mjerodavni reaktant iz zadanih masa.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;3;Potvrđeno
+KEM-2018-II-K2-P5.1;8;8;KEM-11-010;KEM-09;Iskazuje topljivost množinskom koncentracijom.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;3;Potvrđeno
+KEM-2018-II-K2-P5.2;8;8;KEM-11-011;KEM-09;Procjenjuje zasićenost otopine prema tabličnoj topljivosti.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;3;Potvrđeno
+KEM-2018-II-K2-P5.3;8;8;KEM-11-009;KEM-09;Računa masu soli koja se istaloži hlađenjem.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;3;Potvrđeno
+KEM-2018-II-K2-P6.1;9;9;KEM-20-004;KEM-25;Piše ukupnu reakciju galvanskoga članka.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;4;Potvrđeno
+KEM-2018-II-K2-P6.2;9;9;KEM-20-002;KEM-25;Određuje pozitivnu elektrodu članka.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;4;Potvrđeno
+KEM-2018-II-K2-P6.3;9;9;KEM-20-001;KEM-25;Shematski prikazuje galvanski članak.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;4;Potvrđeno
+KEM-2018-II-K2-P7.1;10;10;KEM-16-002;KEM-07;Računa volumen plina iz mase reaktanta.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;4;Potvrđeno
+KEM-2018-II-K2-P7.2;10;10;KEM-16-007;KEM-12;Određuje spoj koji zamućuje vapnenu vodu.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;4;Potvrđeno
+KEM-2018-II-K2-P7.3;10;11;KEM-16-008;KEM-15;Piše jednadžbu otapanja karbonata u vodi s ugljikovim dioksidom.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;4;Potvrđeno
+KEM-2018-II-K2-P8.1;11;11;KEM-16-002;KEM-07;Računa množinu kiseline potrebnu za neutralizaciju.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;4;Potvrđeno
+KEM-2018-II-K2-P8.2;11;11;KEM-12-011;KEM-19;Uspoređuje pH otopina različitih soli.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;4;Potvrđeno
+KEM-2018-II-K2-P9.1;12;12;KEM-13-011;KEM-17;Djelomično. Iz tablice očitava ravnotežnu koncentraciju produkta.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;4;Potvrđeno
+KEM-2018-II-K2-P9.2;12;12;KEM-18-002;KEM-17;Tablični podatci krše stehiometriju reakcije (prirast produkta ne odgovara potrošnji reaktanata), pa konstanta nije pouzdano određena.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;4;Otvoreno
+KEM-2018-II-K2-P10.1;13;13;KEM-16-008;KEM-15;Piše jednadžbu nastajanja soli iz elemenata.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;5;Potvrđeno
+KEM-2018-II-K2-P10.2;13;13;KEM-19-002;KEM-43;Razvrstava promjenu prema izmjeni energije s okolinom.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;5;Potvrđeno
+KEM-2018-II-K2-P11.1;14;14;KEM-19-004;KEM-43;Određuje entalpiju stvaranja iz entalpije razgradnje.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;5;Potvrđeno
+KEM-2018-II-K2-P11.2;14;14;KEM-19-004;KEM-43;Računa reakcijsku entalpiju gorenja Hessovim zakonom.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;5;Potvrđeno
+KEM-2018-II-K2-P12.1;15;15;KEM-14-003;KEM-03;Crta Lewisovu formulu poliatomskoga aniona.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;5;Potvrđeno
+KEM-2018-II-K2-P12.2;15;15;KEM-19-006;KEM-44;Crta entalpijski dijagram otapanja s energijom rešetke i hidratacije.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;5;Potvrđeno
+KEM-2018-II-K2-P13.1;16;16;KEM-11-012;KEM-41;Iz faznoga dijagrama određuje agregacijsko stanje područja.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;6;Potvrđeno
+KEM-2018-II-K2-P13.2;16;16;KEM-11-012;KEM-41;Očitava trojnu točku s faznoga dijagrama.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;6;Potvrđeno
+KEM-2018-II-K2-P14.1;17;17;KEM-13-001;KEM-19;Iz boje indikatora zaključuje o kiselosti otopine.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;6;Potvrđeno
+KEM-2018-II-K2-P14.2;17;17;KEM-12-012;KEM-19;Jednadžbom hidrolize aniona objašnjava pH otopine.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;6;Potvrđeno
+KEM-2018-II-K2-P15.1;18;18;KEM-13-011;KEM-42;Djelomično. Iz tablice crta ovisnost volumena plina o vremenu.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;6;Potvrđeno
+KEM-2018-II-K2-P15.2;18;19;KEM-11-006|KEM-16-002;KEM-08;Iz volumena plina računa množinu utrošenoga metala.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;6;Potvrđeno
+KEM-2018-II-K2-P16.1;20;20;KEM-14-006;KEM-06;Računa masu jedne molekule.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;7;Potvrđeno
+KEM-2018-II-K2-P16.2;20;20;KEM-12-007;KEM-09;Računa povišenje vrelišta otopine.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;7;Potvrđeno
+KEM-2018-II-K2-P17.1;21;21;KEM-17-004;KEM-35;Piše jednadžbu nastajanja dipeptida.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;7;Potvrđeno
+KEM-2018-II-K2-P17.2;21;21;KEM-17-004;KEM-35;Inzulin je građen od dva lanca pa broj nastalih molekula vode iz ključa (kao za jedan lanac) nije točan.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;7;Otvoreno
+KEM-2018-II-K2-P18.1;22;22;KEM-14-009;KEM-03;Navodi boju plamena karakterističnu za element.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;7;Potvrđeno
+KEM-2018-II-K2-P18.2;22;22;KEM-12-005;KEM-41;Računa gustoću metala iz jedinične ćelije.;ca56cd54d21dec0685548b8824502fbc333612b5c81aeddc74ee254f3db8f39b;7;Potvrđeno

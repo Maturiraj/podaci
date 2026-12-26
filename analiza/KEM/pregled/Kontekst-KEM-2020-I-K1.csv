@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2020-I-K1-P1;4;4;KEM-11-004;KEM-06;Iz masenih udjela određuje formulu spoja.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P2;4;4;KEM-11-012;KEM-41;Određuje faze u ravnoteži u trojnoj točki.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P3;4;4;KEM-12-001;KEM-41;Uspoređuje tališta ionskih spojeva.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P4;5;5;KEM-16-001;KEM-07;Iz dijagrama koncentracija određuje jednadžbu reakcije.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P5;5;5;KEM-11-005;KEM-06;Računa brojnost atoma iz mase plina.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P6;6;6;KEM-16-002;KEM-07;Računa množinu kiseline iz podataka titracije.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P7;6;6;KEM-16-004|KEM-16-003;KEM-11;Određuje mjerodavni reaktant i računa iskorištenje.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P8;6;6;KEM-16-005;KEM-04;Procjenjuje reaktivnost metala prema položaju u periodnome sustavu.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P9;6;6;KEM-16-007;KEM-13;Predviđa plinoviti produkt reakcije metala s oksidirajućom kiselinom.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P10;7;7;KEM-16-009;KEM-22;Određuje oksidacijski broj kroma u spojevima.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P11;7;7;KEM-16-009;KEM-22;Tumači promjenu oksidacijskoga broja pri redukciji iona.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P12;7;7;KEM-16-009;KEM-22;Određuje oksidacijsko sredstvo.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P13;8;8;KEM-17-001;KEM-23;Odabire polureakciju oksidacije.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P14;8;8;KEM-17-005;KEM-27;Prepoznaje reakciju pirolize.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P15;9;9;KEM-17-005;KEM-28;Prepoznaje reakciju eliminacije.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P16;9;9;KEM-17-002;KEM-30;Predviđa produkt adicije vode na dien.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P17;9;9;KEM-17-006;KEM-33;Odabire tvar koja se dokazuje Fehlingovim reagensom.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P18;10;10;KEM-15-005;KEM-41;Prepoznaje molekule koje se povezuju vodikovim vezama.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P19;10;10;KEM-19-006;KEM-44;Iz entalpijskoga dijagrama zaključuje o promjeni temperature pri otapanju.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P20;11;11;KEM-19-003;KEM-44;Opisuje izmjenu energije pri sublimaciji.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P21;11;11;KEM-19-004;KEM-43;Računa reakcijsku entalpiju iz oslobođene topline.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P22;12;12;KEM-20-002;KEM-25;Određuje ulogu označene elektrode u galvanskome članku.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P23;12;12;KEM-16-006;KEM-26;Djelomično. Prepoznaje metal koji se štiti eloksiranjem.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P24;12;12;KEM-20-007;KEM-26;Računa masu metala izlučenoga elektrolizom taline.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P25;13;13;KEM-17-010;KEM-42;Procjenjuje utjecaj usitnjenosti reaktanta na brzinu.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P26;13;13;KEM-17-011;KEM-42;Određuje utjecaj katalizatora na brzinu reakcije.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P27;13;13;KEM-12-003;KEM-09;Povezuje promjenu tlaka s topljivošću plinova u krvi.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P28;13;13;KEM-11-009;KEM-09;Računa masu soli topljivu u zadanoj masi vode.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P29;14;14;KEM-18-005;KEM-20;Djelomično. Primjenjuje stalnost ionskoga produkta vode pri razrjeđivanju.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P30;14;14;KEM-12-010;KEM-19;Računa pOH iz koncentracije oksonijevih iona.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P31;14;14;KEM-12-011;KEM-19;Predviđa koja sol mijenja pH otopine.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P32;14;14;KEM-12-009;KEM-13;Određuje konjugiranu kiselinu zadanoga aniona.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P33;14;14;KEM-13-002;KEM-21;Djelomično. Povezuje karbonatni pufer s tjelesnom tekućinom.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P34;15;15;KEM-12-007;KEM-09;Prepoznaje značenje veličine u izrazu za osmotski tlak.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno
+KEM-2020-I-K1-P35;15;15;KEM-13-005;KEM-37;Djelomično. Prepoznaje spoj s fungicidnim djelovanjem.;7a28a30c2dd0ab77a1fd32a20e8d6961e66969806c72181fed1b7a186909736f;1;Potvrđeno

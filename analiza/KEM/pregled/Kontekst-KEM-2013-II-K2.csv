@@ -1,0 +1,51 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2013-II-K2-P1;4;4;KEM-13-012|KEM-13-014;KEM-16;Imenuje zadane spojeve i piše formule iz naziva.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P2.1;5;5;KEM-14-013;KEM-05;Razvrstava spoj prema vrsti veze u njemu.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P2.2;5;5;KEM-14-001;KEM-31;Razvrstava spoj među derivate karboksilnih kiselina.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P2.3;5;5;KEM-10-001;KEM-41;Razvrstava elementarnu tvar molekulske građe.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P2.4;5;5;KEM-14-013;KEM-05;Razvrstava spoj među ionske spojeve.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P2.5;5;5;KEM-14-002;KEM-29;Prepoznaje kiralnu molekulu.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P2.6;5;5;KEM-14-001;KEM-32;Razvrstava amid među derivate karboksilnih kiselina.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P3.1;6;6;KEM-13-013;KEM-06;Određuje molekulsku formulu iz strukturne.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P3.2;6;6;KEM-14-001;KEM-31;Prepoznaje funkcijsku skupinu u molekuli.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P3.3;6;6;KEM-14-014;KEM-05;Djelomično. Određuje hibridizaciju atoma u aromatskom prstenu.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P3.4;6;6;KEM-11-003;KEM-06;Računa maseni udio elementa u spoju.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P4.1;7;7;KEM-12-007;KEM-09;Računa vrelište otopine iz broja otopljenih molekula.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P4.2;7;7;KEM-14-001;KEM-30;Razvrstava alkohol prema broju funkcijskih skupina.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;2;Potvrđeno
+KEM-2013-II-K2-P5.1;8;8;KEM-16-001;KEM-42;Crta graf koncentracija reaktanta i produkta.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;3;Potvrđeno
+KEM-2013-II-K2-P5.2;8;9;KEM-17-009;KEM-42;Računa prosječnu brzinu trošenja reaktanta.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;3;Potvrđeno
+KEM-2013-II-K2-P5.3;8;9;KEM-18-002;KEM-17;Računa konstantu ravnoteže iz tabličnih podataka.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;3;Potvrđeno
+KEM-2013-II-K2-P6.1;10;10;KEM-13-015;KEM-30;Imenuje spoj prema modelu molekule.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P6.2;10;10;;;Uvodni nalog za funkcijske izomere čiji su odgovori zasebni podzadatci.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Skupina
+KEM-2013-II-K2-P6.3;10;10;KEM-15-001;KEM-29;Piše formulu funkcijskoga izomera.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P6.4;10;10;KEM-15-001;KEM-29;Piše formulu funkcijskoga izomera.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P6.5;10;10;KEM-15-001;KEM-29;Piše formulu funkcijskoga izomera.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P6.6;10;10;KEM-15-001;KEM-29;Piše formulu funkcijskoga izomera.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P6.7;10;10;KEM-13-015;KEM-30;Imenuje alkohol od kojega nastaje zadani eter.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P7.1;11;11;KEM-16-008;KEM-23;Piše jednadžbu dobivanja klora redoks reakcijom.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P7.2;11;11;KEM-16-008;KEM-15;Piše jednadžbu istiskivanja halogena iz soli.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P7.3;11;11;KEM-16-008;KEM-15;Piše jednadžbu istiskivanja halogena iz soli.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P7.4;12;12;KEM-16-008;KEM-15;Piše jednadžbu reakcije metala s klorom.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P7.5;12;12;;;Uvodna tvrdnja za podzadatke 7.6 i 7.7 bez vlastitoga pitanja.;;;Skupina
+KEM-2013-II-K2-P7.6;12;12;KEM-16-009;KEM-23;Imenuje vrstu redoks reakcije jednoga elementa.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P7.7;12;12;KEM-16-008;KEM-23;Piše ionsku jednadžbu reakcije halogena s lužinom.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P8.1;13;13;KEM-16-008|KEM-12-012;KEM-14;Piše jednadžbu otapanja plina baze u vodi.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P8.2;13;13;KEM-12-009|KEM-12-012;KEM-13;Piše protolitičku reakciju i određuje konjugirane parove.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;4;Potvrđeno
+KEM-2013-II-K2-P9.1;14;14;KEM-20-006;KEM-26;Piše jednadžbu reakcije metala s otopinom soli.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P9.2;14;14;KEM-16-009;KEM-22;Određuje oksidans u reakciji.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P9.3;14;14;KEM-20-004;KEM-26;Piše anodnu polureakciju elektrolize.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P9.4;14;14;KEM-20-005;KEM-26;Obrazlaže hoće li se metalni ion reducirati.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P10.1;15;15;KEM-11-012;KEM-41;Određuje faznu promjenu iz faznoga dijagrama.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P10.2;15;15;KEM-11-012;KEM-41;Imenuje krivulju faznoga dijagrama.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P10.3;15;15;KEM-15-005;KEM-41;Određuje međumolekulske sile u tekućoj vodi.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P10.4;15;15;KEM-11-012;KEM-41;Određuje krivulju ravnoteže tekućine i pare.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P10.5;15;15;KEM-11-012;KEM-41;Određuje trojnu točku na dijagramu.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P10.6;15;15;KEM-11-012;KEM-41;Opisuje promjene tlaka i temperature za fazni prijelaz.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P11.1;16;16;KEM-16-007;KEM-15;Određuje netopljivu sol nastalu miješanjem otopina.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P11.2;16;16;KEM-16-008;KEM-15;Piše jednadžbu dokazne reakcije za ion.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P11.3;16;16;KEM-14-003;KEM-03;Crta Lewisovu strukturu aniona.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P11.4;16;16;KEM-16-006;KEM-38;Piše jednadžbu prirodnoga otapanja vapnenca.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;5;Potvrđeno
+KEM-2013-II-K2-P12.1;17;17;KEM-13-009;KEM-45;Tumači znak opasnosti.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;6;Potvrđeno
+KEM-2013-II-K2-P12.2;17;17;KEM-13-009;KEM-45;Tumači znak opasnosti.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;6;Potvrđeno
+KEM-2013-II-K2-P12.3;17;17;KEM-13-009;KEM-45;Tumači znak opasnosti.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;6;Potvrđeno
+KEM-2013-II-K2-P12.4;17;17;KEM-13-009;KEM-45;Tumači znak opasnosti.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;6;Potvrđeno

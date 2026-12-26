@@ -1,0 +1,41 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2010-II-K1-P1;4;4;KEM-13-009;KEM-45;Prepoznaje znak opasnosti na proizvodu u spreju.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P2;4;4;KEM-14-003;KEM-05;Prepoznaje molekulu u kojoj središnji atom nema oktet.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P3;4;4;KEM-14-004;KEM-02;Računa broj neutrona iz zapisa nuklida.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P4;5;5;;;Razlikuje fizikalnu od kemijske promjene, za što katalog nema izravan ishod.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Povijesna iznimka
+KEM-2010-II-K1-P5;5;5;KEM-16-008;KEM-15;Djelomično. Određuje vrstu reakcije razlaganja iz jednadžbe.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P6;5;5;KEM-12-011;KEM-19;Predviđa koja sol daje lužnatu otopinu.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P7;5;5;KEM-12-002;KEM-41;Uspoređuje vrelišta organskih spojeva prema međumolekulskim silama.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P8;6;6;KEM-10-005;KEM-04;Uspoređuje polumjere iona i atoma.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P9;6;6;KEM-14-013;KEM-05;Bira niz spojeva s ionskim i kovalentnim vezama.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P10;6;6;KEM-18-003;KEM-17;Uspoređuje brzine reakcija u dinamičkoj ravnoteži.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P11;6;6;KEM-20-005;KEM-26;Bira metal koji iz kiseline istiskuje vodik.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P12;6;6;KEM-17-011;KEM-42;Imenuje tvari koje povećavaju energiju aktivacije.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P13;7;7;KEM-12-009;KEM-13;Određuje koja jedinka djeluje kao Brønstedova kiselina.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P14;7;7;KEM-12-005;KEM-08;Uspoređuje gustoće plinova pri jednakim uvjetima.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P15;7;7;KEM-16-007;KEM-14;Određuje produkte reakcije metala s vodom.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P16;7;7;KEM-13-001;KEM-19;Bira tvar prema boji indikatora.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P17;7;7;KEM-11-012;KEM-41;Zaključuje o temperaturi vode tijekom vrenja.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P18;8;8;KEM-11-012;KEM-41;Procjenjuje ledište vode pri povišenom tlaku.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P19;8;8;KEM-16-007;KEM-12;Prepoznaje oksid koji s vodom ne daje kiselu otopinu.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P20;8;8;KEM-10-003;KEM-09;Određuje svojstvo na kojem se temelji ekstrakcija.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P21;8;8;KEM-12-011;KEM-19;Bira neutralnu otopinu među svakodnevnim primjerima.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P22;8;8;KEM-19-007;KEM-43;Predviđa utjecaj temperature na topljivost iz entalpije otapanja.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P23;9;9;KEM-11-005;KEM-06;Uspoređuje broj molekula u uzorcima jednake mase.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P24;9;9;KEM-12-009;KEM-13;Određuje konjugiranu bazu zadanoga iona.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P25;9;9;KEM-11-002;KEM-45;Prepoznaje ekstenzivno svojstvo.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P26;9;9;KEM-15-003;KEM-03;Određuje konfiguraciju valentne ljuske iona.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P27;9;9;KEM-11-001;KEM-05;Procjenjuje vrstu veze iz elektronegativnosti.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P28;10;10;KEM-14-005;KEM-02;Prepoznaje par izobara.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P29;10;10;KEM-14-003;KEM-05;Prepoznaje molekulu s dvostrukom vezom.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P30;10;10;KEM-20-004;KEM-26;Određuje katodni produkt elektrolize vodene otopine.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P31;10;10;KEM-17-002;KEM-30;Predviđa produkte reakcije halogenalkana s alkoksidom.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P32;10;10;KEM-16-002;KEM-07;Računa množinu produkta potpunoga izgaranja.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P33;11;11;KEM-16-002;KEM-07;Određuje brojnost kiseline za neutralizaciju zadane brojnosti baze.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P34;11;11;KEM-17-002;KEM-28;Predviđa produkt adicije na alken.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P35;11;11;KEM-13-010;KEM-45;Navodi što se mjeri areometrom.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P36;11;11;KEM-14-014;KEM-05;Bira niz u kojem su sve molekule polarne.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P37;11;11;KEM-20-004;KEM-26;Određuje anodni proces pri elektrolizi vodene otopine.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P38;12;12;KEM-19-002;KEM-43;Određuje predznak entalpije otapanja iz opažanja.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P39;12;12;KEM-12-009;KEM-13;Prepoznaje poliprotonsku kiselinu.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno
+KEM-2010-II-K1-P40;12;12;KEM-12-010;KEM-19;Računa pOH iz koncentracije jake kiseline.;138d7b8bbde6d8fd01a28e27d7b0d508f4cd9af91651897a529eb2f83b18aa6f;1;Potvrđeno

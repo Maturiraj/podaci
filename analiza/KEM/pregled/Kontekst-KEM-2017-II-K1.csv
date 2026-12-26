@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2017-II-K1-P1;4;4;KEM-10-002;KEM-09;Prepoznaje grubo disperzni sustav.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P2;4;4;KEM-11-003;KEM-06;Računa maseni udio kisika u hidratu.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P3;4;4;KEM-15-004;KEM-04;Iz konfiguracije prepoznaje element zadane skupine.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P4;5;5;KEM-14-001;KEM-35;Razvrstava aminokiselinu prema funkcijskoj skupini.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P5;5;5;KEM-13-004;KEM-33;Prepoznaje položaj glikozidne veze u disaharidu.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P6;6;6;KEM-12-002;KEM-41;Iz svojstava i modela određuje tip kristala.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P7;6;6;KEM-10-005;KEM-04;Uspoređuje polumjere atoma i iona.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P8;6;6;KEM-11-006;KEM-08;Primjenom plinske jednadžbe procjenjuje promjenu tlaka.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P9;7;7;KEM-11-006;KEM-08;Računa molarni volumen plina pri zadanim uvjetima.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P10;7;7;KEM-19-003;KEM-44;Određuje fazne promjene voska pri gorenju svijeće.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P11;7;7;KEM-16-002;KEM-07;Računa masu kisika potrebnoga za oksidaciju alkana.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P12;7;7;KEM-12-006;KEM-09;Povezuje pojavu kapljica s osmotskim tlakom.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P13;8;8;KEM-17-003;KEM-30;Bira jednadžbu gorenja etera.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P14;9;9;KEM-17-002;KEM-30;Određuje produkt oksidacije sekundarnoga alkohola.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P15;10;10;KEM-17-002;KEM-30;Predviđa produkte zagrijavanja alkohola s kiselinom.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P16;10;10;KEM-17-005;KEM-28;Prepoznaje nukleofilnu supstituciju.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P17;11;11;KEM-16-009;KEM-22;Određuje oksidacijsko sredstvo u Fehlingovoj reakciji.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P18;11;11;KEM-16-007;KEM-07;Djelomično. Prepoznaje reakciju analize.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P19;11;11;KEM-16-009;KEM-23;Prepoznaje redoks reakciju.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P20;11;11;KEM-16-005;KEM-12;Uspoređuje kiselost oksida prema položaju elemenata.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P21;12;12;KEM-19-006;KEM-44;Tumači entalpijski dijagram otapanja soli.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P22;13;13;KEM-11-006;KEM-08;Djelomično. Bira prikaz gibanja čestica plina pri višoj temperaturi.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P23;14;14;KEM-19-002;KEM-43;Određuje promjenu pri kojoj sustav prima toplinu.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P24;14;14;KEM-15-005;KEM-41;Prepoznaje molekulu koja s vodom ne stvara vodikovu vezu.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P25;14;14;KEM-15-002;KEM-41;Određuje međudjelovanje molekula ugljikovodika.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P26;15;15;KEM-20-002;KEM-25;Opisuje promjene na elektrodama galvanskoga članka.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P27;15;15;KEM-20-003;KEM-25;Računa razliku potencijala galvanskoga članka.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P28;15;15;KEM-20-005;KEM-24;Određuje metal koji ne reagira s otopinom soli.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P29;15;15;KEM-20-007;KEM-26;Određuje kako povećati masu izlučenoga metala.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P30;15;15;;;Pita za izvor energije s obnovljivim člankom, što katalog ne obuhvaća.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Povijesna iznimka
+KEM-2017-II-K1-P31;16;16;KEM-17-010;KEM-42;Objašnjava utjecaj temperature na brzinu reakcije.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P32;16;17;KEM-17-011;KEM-42;Bira energijski dijagram s djelovanjem katalizatora.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P33;17;17;KEM-17-010;KEM-42;Procjenjuje udio čestica iznad energije aktivacije pri višoj temperaturi.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P34;18;19;KEM-17-010;KEM-42;Bira graf promjene brzine reakcije tijekom vremena.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P35;20;21;KEM-18-004;KEM-18;Bira graf odgovora ravnoteže na dodatak produkta.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P36;21;21;KEM-18-004;KEM-18;Predviđa učinak povećanja tlaka na ravnotežu nastajanja ozona.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P37;22;22;KEM-11-009;KEM-09;Računa masu vode za zasićenu otopinu.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P38;22;22;KEM-11-010;KEM-09;Računa masenu koncentraciju zasićene otopine iz grafa i gustoće.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P39;22;22;KEM-18-007;KEM-20;Računa stupanj ionizacije slabe kiseline.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P40;23;23;KEM-12-008;KEM-14;Prepoznaje niz tvari koje su sve lužine.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P41;23;23;KEM-12-010;KEM-19;Računa pH lužine iz koncentracije hidroksidnih iona.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P42;23;23;KEM-11-007;KEM-09;Računa nepoznatu koncentraciju pri miješanju otopina.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P43;24;24;;;Računa srednju vrijednost mjerenja, što katalog ne obuhvaća.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Povijesna iznimka
+KEM-2017-II-K1-P44;24;24;KEM-16-008;KEM-42;Bira jednadžbu katalizirane razgradnje vodikova peroksida.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno
+KEM-2017-II-K1-P45;25;25;KEM-13-010;KEM-45;Imenuje prikazani laboratorijski postupak.;205db5bed62d4c7c7787435f38661bc821ff0c9cf8af34fe5e64065ea4b5d55e;1;Potvrđeno

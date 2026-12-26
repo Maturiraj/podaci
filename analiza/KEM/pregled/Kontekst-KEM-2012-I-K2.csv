@@ -1,0 +1,50 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2012-I-K2-P1;4;4;KEM-13-012|KEM-13-014;KEM-16;Imenuje zadane spojeve i piše formule iz naziva.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;1;Potvrđeno
+KEM-2012-I-K2-P2.1;5;5;KEM-11-004;KEM-06;Određuje molekulsku formulu etera iz sastava.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;1;Potvrđeno
+KEM-2012-I-K2-P2.2;5;5;KEM-13-014;KEM-30;Piše sažetu formulu etera iz naziva.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;1;Potvrđeno
+KEM-2012-I-K2-P2.3;5;5;KEM-15-001;KEM-29;Određuje formulu alkohola izomernoga eteru.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;1;Potvrđeno
+KEM-2012-I-K2-P2.4;5;5;KEM-14-001;KEM-30;Razvrstava alkohole prema položaju funkcijske skupine.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;1;Potvrđeno
+KEM-2012-I-K2-P2.5;5;5;KEM-17-003;KEM-30;Piše jednadžbu potpunoga izgaranja.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;1;Potvrđeno
+KEM-2012-I-K2-P3.1;6;6;KEM-16-008;KEM-39;Piše jednadžbu sinteze amonijaka.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;1;Potvrđeno
+KEM-2012-I-K2-P3.2;6;6;KEM-18-004;KEM-18;Procjenjuje utjecaj tlaka na sintezu amonijaka.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;1;Potvrđeno
+KEM-2012-I-K2-P3.3;6;6;KEM-18-001;KEM-17;Piše tlačni izraz za konstantu ravnoteže.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;1;Potvrđeno
+KEM-2012-I-K2-P3.4;6;6;KEM-18-002;KEM-17;Računa ravnotežnu koncentraciju iz konstante ravnoteže.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;2;Potvrđeno
+KEM-2012-I-K2-P3.5;6;6;KEM-14-003;KEM-03;Crta Lewisovu strukturu iona.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;2;Potvrđeno
+KEM-2012-I-K2-P3.6;6;6;KEM-14-014;KEM-05;Određuje prostornu građu iona.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;2;Potvrđeno
+KEM-2012-I-K2-P4.1;7;7;KEM-20-001;KEM-25;Imenuje dio koji nedostaje u galvanskom članku.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;2;Potvrđeno
+KEM-2012-I-K2-P4.2;7;7;KEM-20-001;KEM-25;Piše shemu galvanskoga članka.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;2;Potvrđeno
+KEM-2012-I-K2-P4.3;7;7;KEM-20-004;KEM-25;Piše anodnu polureakciju u članku.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;2;Potvrđeno
+KEM-2012-I-K2-P4.4;7;7;KEM-20-004;KEM-25;Piše ukupnu jednadžbu reakcije u članku.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;2;Potvrđeno
+KEM-2012-I-K2-P4.5;7;7;KEM-20-003;KEM-25;Računa napon članka iz standardnih potencijala.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;2;Potvrđeno
+KEM-2012-I-K2-P4.6;7;7;KEM-20-002;KEM-25;Određuje smjer gibanja elektrona.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;2;Potvrđeno
+KEM-2012-I-K2-P5.1;8;8;KEM-16-009;KEM-23;Pridružuje redoks reakciju jednadžbi.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;3;Potvrđeno
+KEM-2012-I-K2-P5.2;8;8;KEM-16-007;KEM-13;Pridružuje neutralizaciju jednadžbi.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;3;Potvrđeno
+KEM-2012-I-K2-P5.3;8;8;KEM-16-007;KEM-15;Pridružuje disocijaciju jednadžbi.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;3;Potvrđeno
+KEM-2012-I-K2-P6.1;8;8;KEM-13-005;KEM-37;Prepoznaje spoj koji djeluje kao krvni otrov.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;3;Potvrđeno
+KEM-2012-I-K2-P6.2;8;8;KEM-16-006;KEM-07;Prepoznaje reaktant fotosinteze.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;3;Potvrđeno
+KEM-2012-I-K2-P6.3;8;8;KEM-16-006;KEM-07;Prepoznaje produkt fotosinteze.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;3;Potvrđeno
+KEM-2012-I-K2-P7.1;9;9;KEM-16-008;KEM-12;Piše jednadžbu vezanja kiseloga oksida lužinom.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;3;Potvrđeno
+KEM-2012-I-K2-P7.2;9;9;KEM-12-011;KEM-19;Predviđa kiselost otopine soli.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;3;Potvrđeno
+KEM-2012-I-K2-P7.3;9;9;KEM-16-002;KEM-07;Računa masu hidroksida potrebnu za vezanje plina.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;3;Potvrđeno
+KEM-2012-I-K2-P8.1;10;10;KEM-16-001;KEM-07;Određuje jednadžbu reakcije iz grafa koncentracija.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P8.2;10;10;KEM-17-011;KEM-42;Imenuje tvar koja ubrzava reakciju.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P8.3;11;11;KEM-16-003;KEM-10;Iz grafa određuje reaktant u suvišku.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P8.4;11;11;KEM-17-009;KEM-42;Računa srednju brzinu reakcije iz grafa.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P9.1;12;12;;;Traži naziv elementarne ćelije, što katalog ne obuhvaća.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Povijesna iznimka
+KEM-2012-I-K2-P9.2;12;12;;;Traži broj atoma u elementarnoj ćeliji, što katalog ne obuhvaća.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Povijesna iznimka
+KEM-2012-I-K2-P9.3;12;12;;;Traži naziv elementarne ćelije, što katalog ne obuhvaća.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Povijesna iznimka
+KEM-2012-I-K2-P9.4;12;12;;;Traži broj atoma u elementarnoj ćeliji, što katalog ne obuhvaća.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Povijesna iznimka
+KEM-2012-I-K2-P9.5;12;12;;;Traži naziv elementarne ćelije, što katalog ne obuhvaća.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Povijesna iznimka
+KEM-2012-I-K2-P9.6;12;12;;;Traži broj atoma u elementarnoj ćeliji, što katalog ne obuhvaća.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Povijesna iznimka
+KEM-2012-I-K2-P10.1;13;13;KEM-17-002;KEM-28;Određuje produkt adicije na alken.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P10.2;13;13;KEM-13-015;KEM-28;Imenuje halogenalkan.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P10.3;13;13;KEM-17-002;KEM-32;Određuje produkt reakcije halogenalkana s amonijakom.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P10.4;13;13;KEM-13-015;KEM-32;Imenuje dobiveni amin.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P10.5;13;13;KEM-17-002;KEM-28;Određuje produkt alkiliranja benzena.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P10.6;13;13;KEM-13-015;KEM-27;Imenuje alkilirani aromatski ugljikovodik.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P11.1;14;14;KEM-12-009;KEM-13;Pridružuje kiselini konjugiranu bazu.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P11.2;14;14;KEM-12-009;KEM-13;Pridružuje kiselini konjugiranu bazu.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P11.3;14;14;KEM-12-009;KEM-13;Pridružuje kiselini konjugiranu bazu.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P12.1;14;14;KEM-17-002;KEM-30;Povezuje eter s reakcijom kojom nastaje.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P12.2;14;14;KEM-17-002;KEM-30;Povezuje alkohol s reakcijom kojom nastaje.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno
+KEM-2012-I-K2-P12.3;14;14;KEM-17-002;KEM-31;Povezuje ester s reakcijom kojom nastaje.;8c8b2dab429416e46340090e4eed4c24e021c6ba0da0276d20fa3b6a53a43a2b;4;Potvrđeno

@@ -1,0 +1,31 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2019-II-K2-P1.1;4;4;KEM-13-012;KEM-16;Imenuje sol prema formuli.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;2;Potvrđeno
+KEM-2019-II-K2-P1.2;4;4;KEM-13-014;KEM-31;Crta strukturnu formulu estera prema nazivu.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;2;Potvrđeno
+KEM-2019-II-K2-P2.1;5;5;KEM-13-011;KEM-41;Djelomično. Iz modela određuje tip kubične jedinične ćelije.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;2;Potvrđeno
+KEM-2019-II-K2-P2.2;5;5;KEM-12-005;KEM-41;Računa volumen atoma iz brida i popunjenosti jedinične ćelije.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;2;Potvrđeno
+KEM-2019-II-K2-P3.1;6;6;KEM-11-005;KEM-06;Računa brojnost iona iz množine spoja.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;2;Potvrđeno
+KEM-2019-II-K2-P3.2;6;6;KEM-16-002;KEM-07;Računa volumen plinovitoga reaktanta prema stehiometriji.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;2;Potvrđeno
+KEM-2019-II-K2-P4.1;7;7;KEM-17-002;KEM-28;Predviđa alken koji adicijom daje zadani halogenalkan.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;3;Potvrđeno
+KEM-2019-II-K2-P4.2;7;7;KEM-17-002;KEM-28;Predviđa produkt alkiliranja aromata.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;3;Potvrđeno
+KEM-2019-II-K2-P4.3;7;7;KEM-17-002;KEM-28;Predviđa produkt nukleofilne supstitucije halogenalkana.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;3;Potvrđeno
+KEM-2019-II-K2-P4.4;7;7;KEM-17-005;KEM-28;Određuje vrstu reakcije alkiliranja aromatskoga spoja.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;3;Potvrđeno
+KEM-2019-II-K2-P5.1;8;8;KEM-15-004;KEM-04;Određuje skupinu periodnoga sustava kojoj pripada nastali plin.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;3;Potvrđeno
+KEM-2019-II-K2-P5.2;8;8;KEM-16-008;KEM-15;Piše jednadžbu reakcije metala i halogena s agregacijskim stanjima.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;3;Potvrđeno
+KEM-2019-II-K2-P5.3;8;8;KEM-16-008|KEM-17-001;KEM-23;Piše jednadžbu disproporcioniranja halogena u lužini.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;3;Potvrđeno
+KEM-2019-II-K2-P5.4;8;8;KEM-16-007;KEM-15;Određuje produkt istiskivanja halogena iz halogenida.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;3;Potvrđeno
+KEM-2019-II-K2-P6.1;9;9;KEM-11-006;KEM-08;Računa ukupni tlak smjese Daltonovim zakonom.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;3;Potvrđeno
+KEM-2019-II-K2-P6.2;9;9;KEM-11-006;KEM-08;Djelomično. Određuje utjecaj temperature na kinetičku energiju čestica plina.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;3;Potvrđeno
+KEM-2019-II-K2-P7.1;10;10;KEM-20-004;KEM-26;Piše reakciju na katodi pri galvanizaciji.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;4;Potvrđeno
+KEM-2019-II-K2-P7.2;10;10;KEM-20-007;KEM-26;Računa trajanje elektrolize iz mase izlučenoga metala.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;4;Potvrđeno
+KEM-2019-II-K2-P7.3;10;10;KEM-20-006;KEM-24;Prema Voltinu nizu piše oksidaciju metala koji prvi korodira.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;4;Potvrđeno
+KEM-2019-II-K2-P7.4;10;10;KEM-20-006;KEM-24;Piše polureakciju koja objašnjava zaštitu željeza aktivnijim metalom.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;4;Potvrđeno
+KEM-2019-II-K2-P8.1;11;11;KEM-13-011;KEM-45;Djelomično. Iz tablice crta ovisnost utrošene mase o vremenu.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;4;Potvrđeno
+KEM-2019-II-K2-P8.2;11;11;KEM-17-010;KEM-42;Procjenjuje utjecaj koncentracije kisika na brzinu korozije.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;4;Potvrđeno
+KEM-2019-II-K2-P9.1;12;12;KEM-11-011;KEM-09;Iz dijagrama topljivosti određuje kada je otopina nezasićena.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;5;Potvrđeno
+KEM-2019-II-K2-P9.2;12;13;KEM-11-009;KEM-09;Iz dijagrama računa masu soli za zasićenu otopinu.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;5;Potvrđeno
+KEM-2019-II-K2-P10;13;13;KEM-18-007|KEM-18-001;KEM-20;Piše izraz i računa konstantu ionizacije slabe kiseline iz pH.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;5;Potvrđeno
+KEM-2019-II-K2-P11.1;14;14;KEM-17-001;KEM-23;Piše polureakciju oksidacije metala.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;6;Potvrđeno
+KEM-2019-II-K2-P11.2;14;14;KEM-17-001;KEM-23;Piše polureakciju redukcije nitratnoga iona.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;6;Potvrđeno
+KEM-2019-II-K2-P11.3;14;14;KEM-17-001;KEM-23;Piše ukupnu jednadžbu redoks reakcije s koeficijentima.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;6;Potvrđeno
+KEM-2019-II-K2-P12.1;15;15;KEM-16-008;KEM-15;Upisuje agregacijska stanja sudionika reakcije soli i kiseline.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;6;Potvrđeno
+KEM-2019-II-K2-P12.2;15;15;KEM-16-003;KEM-10;Određuje mjerodavni reaktant i množinu suviška.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;6;Potvrđeno

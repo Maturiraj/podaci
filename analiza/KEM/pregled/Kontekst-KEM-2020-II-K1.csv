@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2020-II-K1-P1;4;4;KEM-10-001;KEM-09;Prepoznaje homogenu smjesu.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P2;4;4;KEM-13-013;KEM-06;Djelomično. Prepoznaje zapis peroksidnoga iona.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P3;4;4;KEM-10-005;KEM-04;Uspoređuje atomske polumjere prema položaju u periodnome sustavu.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P4;4;4;KEM-12-001;KEM-41;Uspoređuje tališta ionskih spojeva.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P5;5;5;KEM-16-002;KEM-07;Računa množinu kiseline za neutralizaciju dvovalentne lužine.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P6;5;5;KEM-15-004;KEM-04;Iz elektronske konfiguracije prepoznaje najizraženiji nemetal.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P7;5;5;KEM-16-008;KEM-07;Prepoznaje reakciju sinteze iz elementarnih tvari.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P8;5;5;KEM-16-007;KEM-15;Određuje plin nastao toplinskim raspadom hidrogenkarbonata.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P9;6;6;KEM-16-008;KEM-15;Odabire jednadžbu dokazivanja amonijaka.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P10;6;6;KEM-12-012;KEM-19;Odabire jednadžbe hidrolize soli slabe kiseline i slabe baze.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P11;6;6;KEM-16-009;KEM-22;Određuje oksidacijski broj označenoga ugljikova atoma.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P12;7;7;KEM-16-009;KEM-22;Određuje oksidacijsko sredstvo.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P13;7;7;KEM-17-001;KEM-23;Odabire polureakciju redukcije.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P14;7;7;KEM-17-003;KEM-27;Odabire jednadžbu potpunoga gorenja aromatskoga ugljikovodika.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P15;8;8;KEM-17-006;KEM-33;Prepoznaje tvar koja reducira Fehlingov reagens.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P16;8;8;KEM-20-002;KEM-25;Određuje ulogu označene elektrode u galvanskome članku.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P17;8;8;KEM-20-005;KEM-26;Predviđa koji se metal oksidira na dodiru dvaju metala.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P18;9;9;KEM-13-005;KEM-25;Djelomično. Procjenjuje ekološku prihvatljivost izvora struje.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P19;9;9;KEM-20-007;KEM-26;Računa broj atoma izlučenih elektrolizom.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P20;9;9;KEM-17-010;KEM-42;Iz volumena plina zaključuje o usitnjenosti reaktanta.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P21;9;9;KEM-17-010;KEM-42;Objašnjava utjecaj temperature na brzinu reakcije.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P22;10;10;KEM-18-001;KEM-17;Odabire izraz za tlačnu konstantu ravnoteže.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P23;10;10;KEM-18-004;KEM-18;Procjenjuje uvjete tlaka i temperature koji pomiču ravnotežu udesno.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P24;11;11;KEM-11-010;KEM-09;Računa maseni udio soli u zasićenoj otopini.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P25;11;11;KEM-18-005;KEM-20;Računa ionski produkt vode iz koncentracije iona.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P26;11;11;KEM-18-008;KEM-20;Uspoređuje jakost kiselina prema pKa vrijednostima.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P27;12;12;KEM-13-011;KEM-19;Djelomično. Prepoznaje titracijsku krivulju jake kiseline s jakom lužinom.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P28;13;13;KEM-12-009;KEM-35;Djelomično. Određuje oblik aminokiseline pri pH iznad izoelektrične točke.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P29;13;13;KEM-12-009;KEM-13;Određuje Brønsted-Lowryjeve kiseline u ravnoteži.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P30;14;14;KEM-12-009;KEM-13;Određuje konjugiranu kiselinu zadanoga aniona.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P31;14;14;KEM-13-002;KEM-21;Prepoznaje pufer koji održava pH krvi.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P32;14;14;KEM-11-006;KEM-08;Iz plinske jednadžbe izvodi izraz za gustoću plina.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P33;15;15;KEM-13-010;KEM-45;Odabire pribor za ekstrakciju.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P34;15;15;KEM-13-009;KEM-45;Prepoznaje značenje piktograma opasnosti.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno
+KEM-2020-II-K1-P35;16;16;KEM-13-011;KEM-45;Djelomično. Računa relativnu pogrešku mjerenja.;ce62616f0807b742caa93af0d08be08bd1ca2758437ef5c05cce070d3a50c2f1;1;Potvrđeno

@@ -1,0 +1,41 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2013-II-K1-P1;4;4;KEM-12-001;KEM-41;Određuje vrstu kristala prema svojstvima tvari.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P2;4;4;KEM-10-003;KEM-09;Bira postupak razdvajanja sastojaka otopine.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P3;4;4;KEM-12-003;KEM-41;Procjenjuje utjecaj tlaka na topljivost plina.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P4;4;4;KEM-10-002;KEM-09;Prepoznaje što nije koloidni sustav.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P5;5;5;;;Traži elementarnu ćeliju s određenim brojem atoma, što katalog ne obuhvaća.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Povijesna iznimka
+KEM-2013-II-K1-P6;5;5;KEM-14-005;KEM-02;Određuje zajedničko izotopima i njihovim ionima.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P7;5;5;KEM-15-003;KEM-03;Prepoznaje jedinku iz prikaza popunjenih orbitala.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P8;5;5;KEM-13-015;KEM-27;Imenuje nezasićeni ugljikovodik iz strukture.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P9;5;5;KEM-11-005;KEM-06;Uspoređuje broj molekula u uzorcima jednake mase.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P10;6;6;KEM-11-005;KEM-06;Računa volumen plina iz množine pri normalnim uvjetima.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P11;6;6;KEM-20-007;KEM-26;Računa naboj za oksidaciju iona pri elektrolizi.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P12;6;6;KEM-12-010;KEM-19;Računa pH lužine iz koncentracije.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P13;6;6;KEM-17-002;KEM-27;Određuje produkte potpunoga izgaranja alkana.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P14;6;6;KEM-17-002;KEM-28;Predviđa produkt kloriranja cikloalkana.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P15;7;7;KEM-17-005;KEM-28;Određuje vrstu reakcije alkena s klorom.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P16;7;7;KEM-17-007;KEM-33;Prosuđuje specifičnost reagensa za monosaharide.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P17;7;7;KEM-14-001;KEM-31;Prepoznaje funkcijske skupine na modelu molekule.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P18;8;8;KEM-13-004;KEM-33;Prepoznaje ugljikohidrat iz projekcijske formule.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P19;8;8;KEM-17-007;KEM-35;Imenuje reakciju za dokazivanje proteina.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P20;8;8;KEM-18-004;KEM-18;Procjenjuje utjecaj dovođenja topline na ravnotežu.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P21;9;9;KEM-19-002;KEM-43;Određuje predznak entalpije i vrstu promjene.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P22;9;9;KEM-19-002;KEM-43;Predviđa promjenu temperature pri egzotermnom otapanju.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P23;9;9;KEM-19-004;KEM-43;Računa entalpiju stvaranja iz termokemijskih podataka.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P24;10;10;KEM-18-002;KEM-17;Računa ravnotežnu množinu reaktanta.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P25;10;10;KEM-18-004;KEM-18;Procjenjuje utjecaj uklanjanja produkta na konstantu.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P26;10;10;KEM-18-004;KEM-18;Određuje čimbenik koji utječe na heterogenu ravnotežu.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P27;11;11;KEM-18-004;KEM-18;Predviđa boju sustava nakon dodavanja reaktanta.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P28;11;11;KEM-18-004;KEM-18;Bira uvjete koji pogoduju nastajanju produkta.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P29;11;11;KEM-16-007;KEM-13;Prepoznaje tvar koja u vodi daje jaku kiselinu.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P30;11;11;KEM-12-009;KEM-13;Prepoznaje jedinku koja može biti Brønstedova baza.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P31;12;12;KEM-12-009;KEM-13;Određuje konjugiranu bazu kompleksnoga kationa.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P32;12;12;KEM-12-011;KEM-19;Predviđa pH otopine soli.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P33;12;12;KEM-12-011;KEM-19;Uspoređuje pH jake i slabe kiseline.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P34;13;13;KEM-17-004;KEM-35;Djelomično. Određuje ionski oblik aminokiseline pri visokom pH.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P35;13;13;KEM-16-009;KEM-22;Uspoređuje oksidacijske brojeve sumpora.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P36;13;13;KEM-16-009;KEM-22;Određuje oksidacijski broj ugljika u alkoholu.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P37;14;14;KEM-16-009;KEM-22;Određuje oksidacijsko sredstvo u reakciji.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P38;14;14;KEM-20-004;KEM-26;Određuje katodni produkt elektrolize vodene otopine.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P39;14;14;KEM-20-005;KEM-26;Predviđa koroziju oštećene metalne prevlake.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno
+KEM-2013-II-K1-P40;15;15;KEM-16-002;KEM-26;Računa količinu produkta elektrolize iz mase soli.;7802715b26e1c7e97220aef072c0e98fe9215ffa78678fc446b18bbb652e1939;1;Potvrđeno

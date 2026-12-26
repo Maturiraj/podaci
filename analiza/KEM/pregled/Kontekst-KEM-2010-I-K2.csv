@@ -1,0 +1,45 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2010-I-K2-P1.1;4;4;KEM-13-012;KEM-16;Imenuje anorgansku sol iz formule.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;3;Potvrđeno
+KEM-2010-I-K2-P1.2;4;4;KEM-13-012;KEM-16;Imenuje binarni spoj iz formule.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;3;Potvrđeno
+KEM-2010-I-K2-P1.3;4;4;KEM-13-015;KEM-31;Imenuje karboksilnu kiselinu iz formule.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;3;Potvrđeno
+KEM-2010-I-K2-P1.4;4;4;KEM-13-014;KEM-30;Prikazuje formulu alkohola iz naziva.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;3;Potvrđeno
+KEM-2010-I-K2-P1.5;4;4;KEM-13-012;KEM-16;Piše formulu soli iz naziva.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;3;Potvrđeno
+KEM-2010-I-K2-P1.6;4;4;KEM-13-012;KEM-16;Piše formulu soli iz naziva.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;3;Potvrđeno
+KEM-2010-I-K2-P2.1;5;5;KEM-10-005;KEM-04;Kandidat odgovora stručno je sporan jer najveći elektronski afinitet ima drugi element iste skupine.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;4;Otvoreno
+KEM-2010-I-K2-P2.2;5;5;KEM-15-004;KEM-04;Određuje element iz broja otpuštenih elektrona i periode.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;4;Potvrđeno
+KEM-2010-I-K2-P2.3;5;5;KEM-10-005;KEM-04;Određuje element najvećega atomskog polumjera u periodi.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;4;Potvrđeno
+KEM-2010-I-K2-P2.4;5;5;KEM-10-005;KEM-04;Određuje element najveće energije ionizacije u periodi.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;4;Potvrđeno
+KEM-2010-I-K2-P2.5;5;5;KEM-16-005;KEM-04;Određuje najreaktivniji metal prema položaju u sustavu.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;4;Potvrđeno
+KEM-2010-I-K2-P2.6;5;5;KEM-15-004;KEM-04;Određuje element iz konfiguracije valentne ljuske.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;4;Potvrđeno
+KEM-2010-I-K2-P3.1;6;6;KEM-13-011;KEM-45;Očitava masu produkta iz grafa.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;5;Potvrđeno
+KEM-2010-I-K2-P3.2;6;6;KEM-16-008;KEM-15;Piše jednadžbu termičke razgradnje karbonata.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;5;Potvrđeno
+KEM-2010-I-K2-P3.3;6;6;KEM-19-004;KEM-43;Računa reakcijsku entalpiju iz entalpija stvaranja.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;5;Potvrđeno
+KEM-2010-I-K2-P3.4;7;7;KEM-19-002;KEM-43;Imenuje proces s pozitivnom reakcijskom entalpijom.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;6;Potvrđeno
+KEM-2010-I-K2-P3.5;6;7;KEM-19-006;KEM-44;Crta entalpijski dijagram reakcije.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;6;Potvrđeno
+KEM-2010-I-K2-P4.1;8;8;KEM-12-001;KEM-41;Predlaže dokaz ionske građe tvari.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;7;Potvrđeno
+KEM-2010-I-K2-P4.2;8;8;KEM-14-009;KEM-03;Navodi boju plamena natrijeve soli.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;7;Potvrđeno
+KEM-2010-I-K2-P4.3;8;8;KEM-16-007;KEM-15;Imenuje reagens za taložni dokaz iona.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;7;Potvrđeno
+KEM-2010-I-K2-P4.4;8;8;KEM-16-008;KEM-15;Piše jednadžbu taložne reakcije s agregacijskim stanjima.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;7;Potvrđeno
+KEM-2010-I-K2-P4.5;8;8;KEM-10-005;KEM-04;Uspoređuje polumjere dvaju iona.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;7;Potvrđeno
+KEM-2010-I-K2-P5.1;9;9;KEM-16-005;KEM-04;Prepoznaje reaktivni metal iz opisa pokusa.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;8;Potvrđeno
+KEM-2010-I-K2-P5.2;9;9;KEM-16-008;KEM-14;Piše jednadžbu reakcije metala s vodom.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;8;Potvrđeno
+KEM-2010-I-K2-P5.3;9;9;KEM-16-002|KEM-11-006;KEM-07;Računa masu metala iz volumena razvijenoga plina.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;8;Potvrđeno
+KEM-2010-I-K2-P6.1;10;10;KEM-14-009;KEM-03;Određuje vrstu koja daje boju otopini.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;9;Potvrđeno
+KEM-2010-I-K2-P6.2;10;10;KEM-14-009;KEM-03;Navodi boju otopine nakon redukcije.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;9;Potvrđeno
+KEM-2010-I-K2-P6.3;10;10;KEM-17-001;KEM-23;Izjednačuje redoks reakciju polureakcijama.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;9;Potvrđeno
+KEM-2010-I-K2-P6.4;10;10;KEM-16-002;KEM-07;Određuje množinski omjer reaktanata.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;9;Potvrđeno
+KEM-2010-I-K2-P6.5;10;10;KEM-16-002;KEM-07;Računa maseni omjer reaktanata.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;9;Potvrđeno
+KEM-2010-I-K2-P7.1;11;11;KEM-20-004;KEM-25;Piše polureakciju u prvom polučlanku.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;10;Potvrđeno
+KEM-2010-I-K2-P7.2;11;11;KEM-20-004;KEM-25;Piše polureakciju u drugom polučlanku.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;10;Potvrđeno
+KEM-2010-I-K2-P7.3;11;11;KEM-16-009;KEM-22;Određuje redukcijsko sredstvo u članku.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;10;Potvrđeno
+KEM-2010-I-K2-P7.4;11;11;KEM-20-002;KEM-25;Određuje naboj elektrode na kojoj se zbiva oksidacija.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;10;Potvrđeno
+KEM-2010-I-K2-P7.5;11;11;KEM-20-002;KEM-25;Imenuje elektrodu na kojoj se zbiva oksidacija.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;10;Potvrđeno
+KEM-2010-I-K2-P7.6;11;11;KEM-20-003;KEM-25;Računa napon članka iz standardnih potencijala.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;10;Potvrđeno
+KEM-2010-I-K2-P8;12;12;KEM-11-007|KEM-16-008;KEM-09;Računa udio kiseline u smjesi otopina i piše stupnjeve ionizacije.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;11;Potvrđeno
+KEM-2010-I-K2-P9.1;13;13;KEM-12-007;KEM-09;Računa osmotski tlak otopine.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;12;Potvrđeno
+KEM-2010-I-K2-P9.2;13;13;KEM-12-007;KEM-09;Računa ledište otopine iz molalnosti.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;12;Potvrđeno
+KEM-2010-I-K2-P10.1;14;14;KEM-12-011;KEM-19;Predviđa kiselost otopine soli.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;13;Potvrđeno
+KEM-2010-I-K2-P10.2;14;14;KEM-12-012;KEM-19;Obrazlaže lužnatost jednadžbom hidrolize.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;13;Potvrđeno
+KEM-2010-I-K2-P10.3;14;14;KEM-12-012;KEM-19;Obrazlaže reakciju otopina kiselih soli jednadžbama.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;13;Potvrđeno
+KEM-2010-I-K2-P10.4;14;14;KEM-14-003;KEM-03;Crta Lewisovu strukturu oksokiseline.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;13;Potvrđeno
+KEM-2010-I-K2-P10.5;14;14;KEM-14-014;KEM-05;Određuje prostornu građu molekule.;f2d0a91fb7e2d91546dead6a3051c9bf2ddc5fac133a6d75be20e05357ebb687;13;Potvrđeno

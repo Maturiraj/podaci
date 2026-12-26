@@ -1,0 +1,34 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2024-I-K2-P1.1;4;4;KEM-13-015;KEM-30;Imenuje nezasićeni alkohol prema strukturnoj formuli.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;2;Potvrđeno
+KEM-2024-I-K2-P1.2;4;4;KEM-13-012;KEM-16;Piše formulu soli prema nazivu.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;2;Potvrđeno
+KEM-2024-I-K2-P2;5;5;KEM-11-004;KEM-06;Iz masenih udjela određuje metal i formulu drugog oksida.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;2;Potvrđeno
+KEM-2024-I-K2-P3.1;6;6;KEM-11-010;KEM-09;Računa masenu koncentraciju zasićene otopine.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;2;Potvrđeno
+KEM-2024-I-K2-P3.2;6;6;KEM-12-007;KEM-09;Računa tlak pare iznad otopine neelektrolita.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;2;Potvrđeno
+KEM-2024-I-K2-P4.1;7;7;KEM-18-001;KEM-20;Iz izraza za konstantu ionizacije piše jednadžbu reakcije.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;3;Potvrđeno
+KEM-2024-I-K2-P4.2;7;7;KEM-18-007;KEM-20;Računa konstantu ionizacije iz stupnja ionizacije.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;3;Potvrđeno
+KEM-2024-I-K2-P5.1;8;8;KEM-11-010;KEM-09;Iz grafa topljivosti određuje temperaturu za zadani maseni udio.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;3;Potvrđeno
+KEM-2024-I-K2-P5.2;8;9;KEM-11-011;KEM-09;Prema grafu topljivosti procjenjuje zasićenost otopine.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;3;Potvrđeno
+KEM-2024-I-K2-P6.1;10;10;KEM-19-004;KEM-43;Računa oslobođenu toplinu iz reakcijske entalpije.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;3;Potvrđeno
+KEM-2024-I-K2-P6.2;10;10;KEM-19-006;KEM-44;Crta entalpijski dijagram izgaranja.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;4;Potvrđeno
+KEM-2024-I-K2-P6.3;11;11;KEM-11-006;KEM-08;Računa volumen plina pri visokom tlaku.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;4;Potvrđeno
+KEM-2024-I-K2-P7.1;12;12;KEM-17-003;KEM-28;Piše jednadžbu adicije na alkin strukturnim formulama.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;4;Potvrđeno
+KEM-2024-I-K2-P7.2;12;12;KEM-16-002;KEM-07;Računa množinu produkta izgaranja iz mase spoja.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;4;Potvrđeno
+KEM-2024-I-K2-P7.3;12;12;KEM-17-011;KEM-42;Ključ opisuje samo inhibiciju daljnje adicije i ne navodi katalitičku ulogu živinih iona, što je stručno sporno.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;4;Otvoreno
+KEM-2024-I-K2-P8.1;13;13;KEM-20-004;KEM-26;Piše anodne polureakcije pri elektrolizi.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;4;Potvrđeno
+KEM-2024-I-K2-P8.2;13;13;KEM-20-007;KEM-26;Računa masu metala u serijski spojenom elektroliznom članku.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P9.1;14;14;KEM-16-008;KEM-13;Piše jednadžbu neutralizacije slabe kiseline lužinom.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P9.2;14;14;KEM-12-010;KEM-19;Iz titracijske krivulje očitava pH i računa koncentraciju iona.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P9.3;14;15;KEM-13-001;KEM-19;Određuje boju indikatora u zadanoj točki titracije.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P9.4;14;15;KEM-12-012;KEM-19;Jednadžbom objašnjava lužnatost u točki ekvivalencije.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P10.1;16;16;KEM-18-001;KEM-17;Iz izraza za konstantu piše jednadžbu reakcije.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P10.2;16;16;KEM-18-002;KEM-17;Računa ravnotežni parcijalni tlak iz konstante.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P10.3;16;16;KEM-18-004;KEM-18;Procjenjuje utjecaj temperature na ravnotežu.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P10.4;16;16;KEM-12-009;KEM-13;Određuje konjugiranu kiselinu.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P11.1;17;17;KEM-17-005;KEM-28;Određuje vrstu reakcije alkena.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P11.2;17;17;KEM-17-002;KEM-28;Predviđa produkt adicije halogena.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;5;Potvrđeno
+KEM-2024-I-K2-P11.3;17;17;KEM-17-006;KEM-27;Opisuje promjenu boje pri dokazivanju nezasićenosti.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;6;Potvrđeno
+KEM-2024-I-K2-P11.4;17;17;KEM-13-014;KEM-29;Crta trans izomer alkena.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;6;Potvrđeno
+KEM-2024-I-K2-P12.1;18;18;KEM-17-001;KEM-23;Piše polureakciju redukcije.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;6;Potvrđeno
+KEM-2024-I-K2-P12.2;18;18;KEM-14-003;KEM-05;Crta Lewisovu strukturu molekule.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;6;Potvrđeno
+KEM-2024-I-K2-P12.3;18;18;KEM-17-009;KEM-42;Računa prosječnu brzinu reakcije iz tablice.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;6;Potvrđeno
+KEM-2024-I-K2-P12.4;19;19;KEM-14-014;KEM-05;Predviđa prostorni raspored atoma u ionu.;5210d6b43b863e1aa80d2082e25eccc0cd5539ec8ff8929dee7919b878dbe441;6;Potvrđeno

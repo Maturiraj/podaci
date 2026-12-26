@@ -1,0 +1,36 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2019-II-K1-P1;4;4;KEM-10-001;KEM-09;Prepoznaje homogenu smjesu.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P2;4;4;KEM-11-003;KEM-06;Računa maseni udio sumpora iz strukturne formule.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P3;4;4;KEM-10-002;KEM-09;Imenuje pojavu raspršenja svjetlosti na koloidnim česticama.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P4;5;5;KEM-14-004;KEM-02;Uspoređuje broj subatomskih čestica atoma i aniona.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P5;5;5;KEM-11-001;KEM-05;Iz razlike elektronegativnosti procjenjuje vrstu veze i polarnost.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P6;5;5;KEM-13-015;KEM-31;Imenuje nezasićenu aromatsku karboksilnu kiselinu.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P7;6;6;KEM-15-001;KEM-29;Prepoznaje konstitucijski izomer cikličkoga alkohola.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P8;6;6;KEM-14-002;KEM-29;Određuje broj asimetrično supstituiranih ugljikovih atoma.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P9;6;6;KEM-12-002;KEM-41;Uspoređuje vrelišta tetrahalogenmetana prema međumolekulskim silama.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P10;7;7;KEM-12-006;KEM-09;Uspoređuje vrelišta otopina jednake molalnosti.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P11;7;7;KEM-16-001;KEM-07;Povezuje jednadžbu reakcije s dijagramom koncentracija.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P12;8;8;KEM-16-004|KEM-16-003;KEM-11;Određuje mjerodavni reaktant i računa iskorištenje.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P13;8;8;KEM-16-007;KEM-15;Prepoznaje reakciju kojom nastaje sol.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P14;8;8;KEM-16-009;KEM-22;Određuje redukcijsko sredstvo.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P15;8;8;KEM-17-003;KEM-27;Odabire jednadžbu pirolize alkana.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P16;8;8;KEM-17-005;KEM-31;Određuje vrstu reakcije hidrolize estera.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P17;9;9;KEM-17-006;KEM-30;Prepoznaje skupinu spojeva koja se dokazuje Tollensovim reagensom.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P18;9;9;KEM-12-001;KEM-41;Procjenjuje svojstva ionskih tvari.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P19;9;9;KEM-15-002;KEM-41;Određuje prevladavajuće međumolekulsko djelovanje alkohola.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P20;9;9;KEM-19-004;KEM-43;Računa entalpiju stvaranja Hessovim zakonom.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P21;10;10;KEM-17-009;KEM-42;Računa prosječnu brzinu reakcije iz promjene koncentracije.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P22;10;10;KEM-17-008;KEM-42;Povezuje brzinu nastajanja produkta s brzinom trošenja reaktanta.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P23;10;10;KEM-17-010|KEM-17-011;KEM-42;Prepoznaje promjenu koja usporava reakciju.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P24;10;10;KEM-17-011;KEM-42;Djelomično. Određuje koju reakciju ubrzava zadani enzim.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P25;11;11;KEM-18-002;KEM-17;Računa ravnotežnu koncentraciju iz konstante ravnoteže.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P26;11;11;KEM-12-003;KEM-09;Procjenjuje utjecaj uvjeta na topljivost plina.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P27;11;11;KEM-12-010;KEM-19;Računa pH iz koncentracije hidroksidnih iona.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P28;11;11;KEM-18-008;KEM-20;Uspoređuje jakost kiselina i pH njihovih otopina.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P29;12;12;KEM-18-008;KEM-20;Određuje najjaču kiselinu prema konstantama ionizacije.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P30;12;12;KEM-12-009;KEM-35;Djelomično. Određuje oblik aminokiseline u jako kiseloj otopini.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P31;12;12;KEM-12-009;KEM-14;Određuje ulogu amonijaka prema Brønsted-Lowryjevoj teoriji.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P32;13;13;KEM-11-002;KEM-45;Prepoznaje ekstenzivno svojstvo.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P33;13;13;KEM-13-010;KEM-45;Određuje ispravan redoslijed razrjeđivanja jake kiseline.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P34;14;14;KEM-13-009;KEM-45;Prepoznaje piktogram za nagrizajuće tvari.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno
+KEM-2019-II-K1-P35;14;14;KEM-13-011;KEM-45;Djelomično. Računa srednju vrijednost mjerenja iz tablice.;962a6a63ac330e4ddfe930190a376f8a66f6fcdc2127394a4ef18669a4ac9e23;1;Potvrđeno

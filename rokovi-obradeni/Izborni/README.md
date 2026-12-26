@@ -18,6 +18,8 @@ U osam drugih knjižica Geografije od 2018. do 2021. potvrđeni su brojevi 91 i 
 
 Svih 401 čestica iz pilota za ovih osam predmeta podudara se po identifikatoru, fizičkoj stranici i SHA-256 knjižice. Sadržajno pravilo na 35 ručno povezanih pilot-čestica predložilo je pojedinačan ishod u 11 slučajeva. U pet se podudaralo s ručnim pilotom. Zato strojni prijedlozi služe kao kandidati za predmetni pregled. Obrnuti indeks ima 991 katalošku ili dodatnu stavku. Za 34 postoji ručni uzorak, za 410 samo strojni prijedlozi, a za 547 ovaj izvadak još nema poveznicu.
 
+Pregledom Kemije u [popis je naknadno dodana 31 čestica](../../analiza/Dopune-cestica.csv) koju je strojno izdvajanje preskočilo. Tablica gore opisuje polazni izvadak, a Kemija sada ima 2.692 čestice. Nakon ponovnoga izdvajanja pokreni `python alati/dopuna_cestica.py`.
+
 ## Datoteke
 
 - [Čestice](Cestice.csv) navode predmet, godinu, rok, broj otisnut u knjižici, fizičku stranicu PDF-a, naziv knjižice, SHA-256 i službeni paket. Oznaka K1 ili K2 označava zasebnu knjižicu. Decimalna oznaka broji pojedini podzadatak, a redak nadređenog zadatka ne broji se dvaput.

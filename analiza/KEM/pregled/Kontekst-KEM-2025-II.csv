@@ -1,0 +1,71 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2025-II-P1;6;6;KEM-10-001;KEM-09;Prepoznaje elementarnu tvar među ponuđenima.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P2;6;6;KEM-10-003;KEM-09;Bira postupak izdvajanja joda iz smjese s pijeskom.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P3;6;6;KEM-10-005;KEM-04;Iz elektronskog afiniteta zaključuje o polumjeru atoma.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P4;7;7;KEM-11-001;KEM-05;Iz elektronegativnosti procjenjuje vrstu i polarnost veze.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P5;7;7;KEM-11-002;KEM-45;Razlikuje ekstenzivno od intenzivnih svojstava.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P6;7;7;KEM-11-005;KEM-06;Uspoređuje broj molekula u uzorcima preko množine.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P7;7;7;KEM-11-006;KEM-08;Računa parcijalni tlak plina u smjesi.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P8;8;8;KEM-11-012;KEM-41;Iz faznog dijagrama određuje uvjete čvrstog stanja.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P9;8;8;KEM-12-001;KEM-41;Uspoređuje tališta ionskih spojeva.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P10;8;8;KEM-12-005;KEM-09;Računa volumen uzorka iz mase i gustoće.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P11;9;9;KEM-13-001;KEM-19;Određuje boju indikatora pri zadanom pH.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P12;9;9;KEM-13-004;KEM-31;Uspoređuje agregacijska stanja organskih kiselina.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P13;9;9;KEM-13-007;KEM-37;Prepoznaje plin iz goriva koji uzrokuje kisele kiše.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P14;9;9;KEM-14-005;KEM-02;Traži molekulu izoelektronsku s kationom.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P15;10;10;KEM-13-009;KEM-45;Prepoznaje znak opasnosti za oksidirajuće tvari.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P16;10;10;KEM-14-012;KEM-03;Računa energiju fotona iz valne duljine.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P17;10;10;KEM-15-004;KEM-04;Iz elektronske konfiguracije određuje skupinu elementa.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P18;11;11;KEM-15-005;KEM-41;Prepoznaje spoj čije se molekule povezuju vodikovim vezama.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P19;11;11;KEM-16-002;KEM-07;Računa množinu produkta izgaranja.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P20;11;11;KEM-16-003;KEM-10;Računa množinu reaktanta u suvišku.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P21;12;12;KEM-18-003;KEM-17;Bira graf koji prikazuje uspostavu nove ravnoteže nakon dodatka reaktanta.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P22;13;13;KEM-16-002|KEM-16-004;KEM-11;Računa volumen plina uz zadano iskorištenje reakcije.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P23;13;13;KEM-16-005;KEM-04;Uspoređuje redukcijsku sposobnost elemenata.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P24;13;13;KEM-17-001;KEM-23;Bira polureakciju redukcije dušikove kiseline.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P25;13;13;KEM-17-005;KEM-30;Određuje vrstu reakcije redukcije aldehida u alkohol.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P26;14;14;KEM-17-009;KEM-42;Računa brzinu trošenja reaktanta iz brzine nastajanja produkta.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P27;14;14;KEM-17-010;KEM-42;Prepoznaje zahvat koji ne ubrzava reakciju.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P28;14;14;KEM-17-011;KEM-42;Opisuje djelovanje inhibitora.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P29;14;14;KEM-18-005;KEM-20;Računa pH vode iz ionskog produkta.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P30;15;15;KEM-18-006;KEM-20;Računa koncentraciju lužine iz titracije.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P31;15;15;KEM-18-008;KEM-20;Uspoređuje jakost baza prema konstantama.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P32;15;15;KEM-19-002;KEM-43;Prepoznaje endotermnu faznu promjenu.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P33;16;16;KEM-20-005;KEM-24;Uspoređuje reaktivnost metala s kiselinom.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P34;16;16;KEM-20-005;KEM-26;Prepoznaje spontanu reakciju prema elektrokemijskom nizu.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P35;16;16;KEM-20-007;KEM-26;Računa volumen plina nastalog elektrolizom.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;1;Potvrđeno
+KEM-2025-II-P36.1;17;17;KEM-13-015;KEM-27;Imenuje supstituirani cikloalkan prema formuli.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;2;Potvrđeno
+KEM-2025-II-P36.2;17;17;KEM-13-012;KEM-16;Piše formulu kisele soli prema nazivu.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;2;Potvrđeno
+KEM-2025-II-P37.1;18;18;KEM-12-010;KEM-19;Računa pH otopine jake lužine.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;2;Potvrđeno
+KEM-2025-II-P37.2;18;18;KEM-11-008;KEM-09;Računa volumen otopine potreban za razrjeđivanje.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;2;Potvrđeno
+KEM-2025-II-P38.1;19;19;KEM-18-007;KEM-20;Računa stupanj ionizacije iz pH.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;2;Potvrđeno
+KEM-2025-II-P38.2;19;19;KEM-14-013;KEM-05;Određuje vrstu veze u molekuli.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;2;Potvrđeno
+KEM-2025-II-P39.1;19;19;KEM-14-010;KEM-40;Određuje nuklid nastao beta raspadom.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;3;Potvrđeno
+KEM-2025-II-P39.2;19;19;KEM-15-003;KEM-03;Piše elektronsku konfiguraciju atoma.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;3;Potvrđeno
+KEM-2025-II-P40.1;20;20;KEM-16-002|KEM-11-003;KEM-07;Računa maseni udio metala u uzorku iz mase taloga.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;3;Potvrđeno
+KEM-2025-II-P40.2;20;20;KEM-18-001;KEM-17;Piše izraz za konstantu otapanja taloga.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;3;Potvrđeno
+KEM-2025-II-P41.1;21;21;KEM-17-008;KEM-42;Piše izraz za brzinu reakcije preko parcijalnog tlaka.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;3;Potvrđeno
+KEM-2025-II-P41.2;21;21;KEM-18-004;KEM-18;Procjenjuje utjecaj tlaka na ravnotežu.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;3;Potvrđeno
+KEM-2025-II-P41.3;21;21;KEM-12-009;KEM-14;Prepoznaje Brønsted-Lowryjeve baze u jednadžbi.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;3;Potvrđeno
+KEM-2025-II-P42.1;22;22;KEM-11-009;KEM-09;Iz grafa topljivosti računa najveću masu otopljene soli.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;3;Potvrđeno
+KEM-2025-II-P42.2;22;22;KEM-11-011;KEM-09;Računa masu neotopljene soli iz topljivosti.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;3;Potvrđeno
+KEM-2025-II-P42.3;22;22;KEM-12-011;KEM-19;Predviđa pH otopine soli.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;3;Potvrđeno
+KEM-2025-II-P43.1;23;23;KEM-12-007;KEM-09;Računa osmotski tlak otopine.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;4;Potvrđeno
+KEM-2025-II-P43.2;23;23;KEM-17-007;KEM-33;Imenuje reagens za dokazivanje glukoze.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;4;Potvrđeno
+KEM-2025-II-P43.3;23;23;KEM-12-006;KEM-09;Imenuje otopine jednakog osmotskog tlaka.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;4;Potvrđeno
+KEM-2025-II-P44.1;24;24;KEM-17-002;KEM-30;Određuje alkohol iz kojeg oksidacijom nastaje aldehid.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;4;Potvrđeno
+KEM-2025-II-P44.2;24;24;KEM-15-001;KEM-29;Crta ketonski izomer aldehida.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;4;Potvrđeno
+KEM-2025-II-P44.3;24;24;KEM-14-001;KEM-31;Imenuje funkcijsku skupinu kiseline.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;4;Potvrđeno
+KEM-2025-II-P44.4;24;24;KEM-17-003;KEM-31;Piše jednadžbu esterifikacije strukturnim formulama.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;4;Potvrđeno
+KEM-2025-II-P45.1;25;25;KEM-16-007;KEM-12;Imenuje produkt toplinskog raspada karbonata.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;4;Potvrđeno
+KEM-2025-II-P45.2;25;25;KEM-16-008;KEM-12;Piše jednadžbu dokazivanja ugljikova dioksida.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;4;Potvrđeno
+KEM-2025-II-P45.3;25;25;KEM-16-007;KEM-15;Određuje formulu soli nastale otapanjem karbonata.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;4;Potvrđeno
+KEM-2025-II-P45.4;25;25;KEM-14-003;KEM-05;Crta Lewisovu strukturu iona.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;5;Potvrđeno
+KEM-2025-II-P46.1;26;26;KEM-20-003;KEM-25;Iz napona članka određuje nepoznati metal.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;5;Potvrđeno
+KEM-2025-II-P46.2;26;26;KEM-20-001;KEM-25;Shematski prikazuje galvanski članak.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;5;Potvrđeno
+KEM-2025-II-P46.3;26;27;KEM-20-004;KEM-25;Piše ukupnu jednadžbu reakcije u članku.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;5;Potvrđeno
+KEM-2025-II-P46.4;26;27;KEM-16-009;KEM-22;Ključ uz ispravnu vrstu priznaje i produkt oksidacije kao oksidacijsko sredstvo, što je stručno pogrešno.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;5;Otvoreno
+KEM-2025-II-P47.1;28;28;KEM-19-006;KEM-44;Iz entalpijskog dijagrama piše termokemijsku jednadžbu.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;5;Potvrđeno
+KEM-2025-II-P47.2;28;28;KEM-19-004;KEM-43;Računa promjenu entalpije za zadanu množinu produkta.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;5;Potvrđeno
+KEM-2025-II-P47.3;29;29;KEM-19-002;KEM-43;Određuje toplinski karakter razrjeđivanja kiseline.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;5;Potvrđeno
+KEM-2025-II-P47.4;29;29;KEM-13-003;KEM-21;Piše ravnotežnu reakciju pufera nakon dodatka kiseline.;b52abf4914fe447ea0816622864447f2176d0dc5dbd83fbb75a1421246aaf08f;5;Potvrđeno

@@ -1,19 +1,24 @@
 """Lokalni strojni prijepis snimki slušanja u ../rad-pregled/zvuk (izvan repozitorija).
 
-python alati/prijepis_govora.py NJEM-A SPA-A [--model small] [--dretve 4]
+python alati/prijepis_govora.py NJEM-A SPA-A [--procesi 4]
 
+Model Parakeet TDT 0.6b v3 (int8, sherpa-onnx) preuzima se s Hugging Facea u ../rad-pregled/modeli.
 Radni dokaz za pregled čestica. Nije službeni prijepis i ne sprema se u repozitorij.
 """
 import argparse
 import csv
 import json
+from multiprocessing import Pool
 from pathlib import Path
 import subprocess
 import time
+import numpy as np
 
 root=Path(__file__).resolve().parents[1]
-cache=root.parent/'rad-pregled'/'zvuk'
-LANGUAGE={'NJEM':'de','SPA':'es','TAL':'it','FRA':'fr','ENG':'en'}
+work=root.parent/'rad-pregled'
+cache=work/'zvuk'
+RATE=16000
+model=None
 
 def schedule(plans):
     with (root/'rokovi-obradeni/Raspored-snimki.csv').open(encoding='utf-8-sig',newline='') as f:
@@ -21,36 +26,60 @@ def schedule(plans):
             if r['Ispit'].rsplit('-',2)[0] in plans and not r['Status'].startswith(('Isključiti','Zasebna')):
                 yield r['Ispit'],int(r['Broj dijela'] or 0),r['Snimka SHA256']
 
+def start():
+    global model
+    import sherpa_onnx
+    d=work/'modeli'/'parakeet'
+    model=sherpa_onnx.OfflineRecognizer.from_transducer(encoder=str(d/'encoder.int8.onnx'),decoder=str(d/'decoder.int8.onnx'),joiner=str(d/'joiner.int8.onnx'),tokens=str(d/'tokens.txt'),num_threads=1,model_type='nemo_transducer')
+
+def speech(pcm):
+    """Odsječci govora do 28 s, odvojeni najmanje 0,6 s tišine."""
+    step=RATE//10
+    n=len(pcm)//step
+    level=np.sqrt((pcm[:n*step].reshape(n,step)**2).mean(1))
+    active=level>max(0.004,np.percentile(level,95)*0.03)
+    begin=last=None
+    for i in range(n):
+        if active[i]:
+            if begin is None:
+                begin=i
+            last=i
+        if begin is not None and (i-last>=6 or i-begin>=280 or i==n-1):
+            if last-begin>=3:
+                yield max(0,begin-2)*step,min(n,last+4)*step
+            begin=last=None
+
+def transcribe(job):
+    exam,part,digest=job
+    source=root.parent/'izvori-skripti'/'objekti'/digest[:2]/digest
+    pcm=np.frombuffer(subprocess.check_output(['ffmpeg','-loglevel','error','-i',str(source),'-f','f32le','-ac','1','-ar',str(RATE),'-']),dtype='<f4')
+    result=[]
+    for a,b in speech(pcm):
+        stream=model.create_stream()
+        stream.accept_waveform(RATE,pcm[a:b])
+        model.decode_stream(stream)
+        if stream.result.text.strip():
+            result.append([round(a/RATE,1),round(b/RATE,1),stream.result.text.strip()])
+    out=cache/(digest+'.json')
+    temporary=out.with_suffix('.tmp')
+    temporary.write_text(json.dumps(result,ensure_ascii=False),encoding='utf-8')
+    temporary.replace(out)
+    return exam,part,len(pcm)/RATE
+
 def main():
     cli=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
     cli.add_argument('planovi',nargs='+')
-    cli.add_argument('--model',default='small')
-    cli.add_argument('--dretve',type=int,default=4)
-    cli.add_argument('--najvise',type=int,default=0)
+    cli.add_argument('--procesi',type=int,default=4)
     a=cli.parse_args()
-    from faster_whisper import WhisperModel,BatchedInferencePipeline
-    folder=cache/a.model
-    folder.mkdir(parents=True,exist_ok=True)
-    jobs=[x for p in a.planovi for x in sorted(schedule([p])) if not (folder/(x[2]+'.json')).exists()]
-    model=BatchedInferencePipeline(WhisperModel(a.model,device='cpu',compute_type='int8',cpu_threads=a.dretve))
-    import numpy as np
-    begin=time.time()
-    total=0
-    for n,(exam,part,digest) in enumerate(jobs,1):
-        if a.najvise and n>a.najvise:
-            break
-        out=folder/(digest+'.json')
-        source=root.parent/'izvori-skripti'/'objekti'/digest[:2]/digest
-        if out.exists() or not source.exists():
-            continue
-        pcm=subprocess.check_output(['ffmpeg','-loglevel','error','-i',str(source),'-f','f32le','-ac','1','-ar','16000','-'])
-        segments,info=model.transcribe(np.frombuffer(pcm,dtype='<f4'),language=LANGUAGE[exam.split('-')[0]],beam_size=1,batch_size=8,vad_filter=True,without_timestamps=False)
-        result=[[round(s.start,1),round(s.end,1),s.text.strip()] for s in segments]
-        temporary=out.with_suffix('.tmp')
-        temporary.write_text(json.dumps(result,ensure_ascii=False),encoding='utf-8')
-        temporary.replace(out)
-        total+=info.duration
-        print(f'{n}/{len(jobs)} {exam} {part} {info.duration:.0f}s ukupno {total/(time.time()-begin):.1f}x',flush=True)
+    cache.mkdir(parents=True,exist_ok=True)
+    from huggingface_hub import snapshot_download
+    snapshot_download('csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8',local_dir=work/'modeli'/'parakeet',allow_patterns=['*.onnx','tokens.txt'])
+    jobs=list(dict.fromkeys(x for p in a.planovi for x in sorted(schedule([p])) if not (cache/(x[2]+'.json')).exists()))
+    begin,total=time.time(),0
+    with Pool(a.procesi,start) as pool:
+        for n,(exam,part,seconds) in enumerate(pool.imap_unordered(transcribe,jobs),1):
+            total+=seconds
+            print(f'{n}/{len(jobs)} {exam} {part} {seconds:.0f}s ukupno {total/(time.time()-begin):.1f}x',flush=True)
 
 if __name__=='__main__':
     main()

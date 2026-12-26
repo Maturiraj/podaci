@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2016-I-K1-P1;4;4;KEM-10-001;KEM-09;Razlikuje čistu tvar od smjesa.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P2;4;4;KEM-10-001;KEM-09;Razlikuje elementarnu tvar od smjese.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P3;4;4;KEM-11-008;KEM-09;Računa volumen otopine potreban za smjesu zadane koncentracije.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P4;5;5;KEM-10-002;KEM-09;Djelomično. Objašnjava raspršenje svjetlosti u magli.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P5;5;5;KEM-14-004;KEM-02;Iz broja elektrona i neutrona određuje nuklid.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P6;5;5;KEM-15-003;KEM-03;Određuje elektronsku konfiguraciju kationa prijelaznoga metala.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P7;5;5;KEM-11-001;KEM-05;Iz elektronegativnosti određuje vrstu i polarnost veze.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P8;6;6;KEM-14-001;KEM-30;Prepoznaje označenu funkcijsku skupinu.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P9;6;6;KEM-12-002;KEM-41;Uspoređuje topljivost organskih tvari u vodi.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P10;6;6;KEM-11-006;KEM-08;Računa gustoću plina iz jednadžbe stanja.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P11;7;7;KEM-12-003;KEM-41;Djelomično. Odabire ispravan tijek gustoće vode s temperaturom.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P12;7;7;KEM-12-006;KEM-09;Uspoređuje sniženje ledišta različitih otopina.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P13;7;7;KEM-11-005;KEM-06;Računa broj iona u uzorku soli.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P14;8;8;KEM-12-009;KEM-13;Određuje par kiseline i konjugirane baze.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P15;8;8;KEM-16-009;KEM-22;Određuje oksidacijski broj ugljika.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P16;8;8;KEM-16-005;KEM-04;Prepoznaje metal koji burno reagira s vodom.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P17;8;8;KEM-16-007;KEM-07;Djelomično. Prepoznaje reakciju analize među jednadžbama.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P18;9;9;KEM-17-001;KEM-23;Bira polureakciju oksidacije aldehida u lužnatoj sredini.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P19;9;9;KEM-17-003;KEM-27;Određuje produkte potpunoga izgaranja alkana.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P20;9;9;KEM-17-005;KEM-28;Određuje vrstu reakcije nitriranja.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P21;9;9;KEM-17-002;KEM-31;Određuje produkt esterifikacije.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P22;9;9;KEM-17-007;KEM-35;Bira reagens za dokazivanje peptidne veze.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P23;10;10;KEM-15-002;KEM-41;Prepoznaje međumolekulsku interakciju sa slike.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P24;10;10;KEM-15-002;KEM-41;Određuje međudjelovanje molekula alkana.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P25;10;10;KEM-15-005;KEM-41;Prepoznaje molekulu koja stvara vodikove veze.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P26;10;10;KEM-19-003;KEM-44;Opisuje prijenos topline pri smrzavanju.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P27;11;11;KEM-19-001;KEM-43;Procjenjuje promjenu energije sustava pri egzotermnoj promjeni.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P28;11;11;KEM-19-002;KEM-43;Iz izmjerenih temperatura zaključuje o toplinskom učinku otapanja.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P29;11;11;KEM-20-007;KEM-26;Djelomično. Opisuje pretvorbu energije u elektroliznom članku.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P30;12;12;KEM-20-002;KEM-25;Određuje promjenu na elektrodi galvanskoga članka.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P31;12;12;KEM-20-005;KEM-24;Djelomično. Procjenjuje u kojim uvjetima željezo najbrže korodira.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P32;13;13;KEM-17-008;KEM-42;Bira izraz za brzinu trošenja reaktanta.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P33;13;13;KEM-17-009;KEM-42;Računa brzinu trošenja reaktanta iz brzine nastajanja produkta.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P34;13;13;KEM-17-011;KEM-42;Procjenjuje učinak katalizatora na energiju aktivacije.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P35;13;13;KEM-17-010;KEM-42;Objašnjava utjecaj temperature na brzinu reakcije.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P36;14;14;KEM-17-011;KEM-42;Određuje točnu tvrdnju o katalizatorima.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P37;14;14;KEM-18-001;KEM-17;Djelomično. Prepoznaje oznaku ravnoteže u jednadžbi.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P38;14;14;KEM-18-004;KEM-18;Određuje uvjete koji povećavaju topljivost plina.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P39;14;14;KEM-18-004;KEM-18;Određuje uvjet koji povećava iskorištenje endotermne sinteze.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P40;15;15;KEM-12-010;KEM-19;Računa pOH iz koncentracije oksonijevih iona.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P41;15;15;KEM-18-005;KEM-19;Prepoznaje izraz za konstantu ionizacije vode.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P42;16;16;KEM-12-009;KEM-35;Određuje oblik aminokiseline u kiseloj otopini.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P43;16;16;KEM-11-007;KEM-09;Preračunava mjernu jedinicu masene koncentracije.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P44;17;17;KEM-13-010;KEM-45;Imenuje prikazani laboratorijski pribor.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno
+KEM-2016-I-K1-P45;17;17;KEM-13-009;KEM-45;Tumači prikazani piktogram opasnosti.;3b7a39f6a30c6aa086277769039da20f61863c7e9f8918ab394481375a627e8f;1;Potvrđeno

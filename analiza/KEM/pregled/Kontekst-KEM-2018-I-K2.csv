@@ -1,0 +1,46 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2018-I-K2-P1.1;4;4;KEM-13-015;KEM-27;Imenuje aldehid prikazan strukturnom formulom.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;2;Potvrđeno
+KEM-2018-I-K2-P1.2;4;4;KEM-13-012;KEM-16;Piše formulu soli na temelju naziva.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;2;Potvrđeno
+KEM-2018-I-K2-P2.1;4;5;KEM-13-011;KEM-42;Djelomično. Iz tabličnih podataka crta dijagram koncentracije u vremenu.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;2;Potvrđeno
+KEM-2018-I-K2-P2.2;5;5;KEM-17-010;KEM-42;Određuje utjecaj početne koncentracije reaktanta na brzinu.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;2;Potvrđeno
+KEM-2018-I-K2-P2.3;4;5;KEM-16-002;KEM-07;Iz potrošene množine reaktanta računa ukupnu masu nastalih produkata.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;2;Potvrđeno
+KEM-2018-I-K2-P2.4;4;5;KEM-17-010;KEM-42;Skicira utjecaj više temperature na tijek reakcije.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;2;Potvrđeno
+KEM-2018-I-K2-P3.1;6;6;KEM-13-010;KEM-45;Imenuje dio laboratorijske aparature sa slike.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Potvrđeno
+KEM-2018-I-K2-P3.2;6;6;KEM-14-003;KEM-03;Lewisovom simbolikom prikazuje plinoviti produkt reakcije.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Potvrđeno
+KEM-2018-I-K2-P3.3;6;6;KEM-15-006;KEM-41;Imenuje pojavu više kristalnih oblika iste tvari.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Potvrđeno
+KEM-2018-I-K2-P3.4;7;7;KEM-12-005;KEM-09;Djelomično. Preračunava zadanu gustoću u drugu mjernu jedinicu.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Potvrđeno
+KEM-2018-I-K2-P4.1;8;8;KEM-13-011;KEM-20;Očitava ionski produkt vode s dijagrama.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Potvrđeno
+KEM-2018-I-K2-P4.2;8;9;KEM-18-001;KEM-20;Piše izraz za konstantu ravnoteže ionizacije vode.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Potvrđeno
+KEM-2018-I-K2-P4.3;9;9;KEM-18-005;KEM-20;Iz ionskoga produkta računa pH čiste vode pri zadanoj temperaturi.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Potvrđeno
+KEM-2018-I-K2-P4.4;9;9;KEM-18-005;KEM-19;Djelomično. Određuje omjer koncentracija iona u čistoj vodi.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Potvrđeno
+KEM-2018-I-K2-P5.1;10;10;KEM-16-009;KEM-22;Određuje oksidacijski broj ugljikova atoma u alkoholu.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Potvrđeno
+KEM-2018-I-K2-P5.2;10;10;KEM-17-003;KEM-30;Piše jednadžbu potpunoga gorenja alkohola.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Potvrđeno
+KEM-2018-I-K2-P5.3;10;10;KEM-12-007;KEM-09;Formula povišenja vrelišta primijenjena je na hlapljivu otopljenu tvar (propan-2-ol), pa zadatak i ključ stručno nisu održivi.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;3;Otvoreno
+KEM-2018-I-K2-P6.1;11;11;KEM-16-008;KEM-15;Piše jednadžbu toplinskoga raspada hidrogenkarbonata.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;4;Potvrđeno
+KEM-2018-I-K2-P6.2;11;11;KEM-16-007;KEM-12;Određuje talog koji nastaje uvođenjem ugljikova dioksida u vapnenu vodu.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;4;Potvrđeno
+KEM-2018-I-K2-P6.3;11;11;KEM-10-001;KEM-12;Djelomično. Objašnjava gašenje plamena svojstvima ugljikova dioksida.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;4;Potvrđeno
+KEM-2018-I-K2-P7.1;12;12;KEM-16-008;KEM-15;Piše ionsku jednadžbu taloženja teško topljive soli s agregacijskim stanjima.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;4;Potvrđeno
+KEM-2018-I-K2-P7.2;12;12;KEM-18-002;KEM-17;Iz konstante produkta topljivosti računa koncentraciju zasićene otopine.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;4;Potvrđeno
+KEM-2018-I-K2-P7.3;12;12;KEM-18-004;KEM-18;Procjenjuje utjecaj zajedničkoga iona na količinu taloga.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;4;Potvrđeno
+KEM-2018-I-K2-P8.1;13;13;KEM-19-006;KEM-44;Djelomično. Na energijskome dijagramu označava energiju aktivacije.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;4;Potvrđeno
+KEM-2018-I-K2-P8.2;13;13;KEM-17-010;KEM-42;Određuje utjecaj veličine čestica čvrstoga reaktanta na brzinu.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;4;Potvrđeno
+KEM-2018-I-K2-P9.1;14;14;KEM-16-008;KEM-15;Piše jednadžbu dokazivanja kationa taloženjem sulfata.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;4;Potvrđeno
+KEM-2018-I-K2-P9.2;14;14;KEM-11-005;KEM-06;Računa broj atoma sumpora u zadanoj otopini.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;4;Potvrđeno
+KEM-2018-I-K2-P10.1;15;15;KEM-19-004;KEM-43;Iz entalpija izgaranja računa reakcijsku entalpiju nastajanja ugljikovodika.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;5;Potvrđeno
+KEM-2018-I-K2-P10.2;15;15;KEM-19-006;KEM-44;Crta entalpijski dijagram za reakciju gorenja.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;5;Potvrđeno
+KEM-2018-I-K2-P11.1;16;16;KEM-16-001;KEM-17;Crta dijagram koncentracija sudionika do uspostave ravnoteže.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;6;Potvrđeno
+KEM-2018-I-K2-P11.2;16;16;KEM-19-001;KEM-43;Opisuje izmjenu tvari i energije zatvorenoga sustava s okolinom.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;6;Potvrđeno
+KEM-2018-I-K2-P12.1;17;17;KEM-17-003;KEM-28;Piše jednadžbu adicije halogena na alken.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;6;Potvrđeno
+KEM-2018-I-K2-P12.2;17;17;KEM-17-005;KEM-28;Određuje vrstu organske reakcije.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;6;Potvrđeno
+KEM-2018-I-K2-P13.1;17;17;KEM-11-010;KEM-09;Iskazuje topljivost soli masenim udjelom.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;6;Potvrđeno
+KEM-2018-I-K2-P13.2;17;17;KEM-11-009;KEM-09;Računa masu soli koja se izluči hlađenjem zasićene otopine.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;6;Potvrđeno
+KEM-2018-I-K2-P14.1;18;18;KEM-16-002;KEM-07;Računa masu produkta iz mase metala.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;7;Potvrđeno
+KEM-2018-I-K2-P14.2;18;18;KEM-16-004;KEM-11;Računa iskorištenje reakcije.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;7;Potvrđeno
+KEM-2018-I-K2-P15.1;19;19;KEM-13-011;KEM-09;Djelomično. Iz tablice crta krivulju topljivosti i označava osi.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;7;Potvrđeno
+KEM-2018-I-K2-P15.2;19;19;KEM-14-003;KEM-03;Lewisovom simbolikom prikazuje ione soli.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;7;Potvrđeno
+KEM-2018-I-K2-P16.1;20;20;KEM-16-002|KEM-11-006;KEM-08;Računa volumen razvijenoga plina primjenom stehiometrije i plinske jednadžbe.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;8;Potvrđeno
+KEM-2018-I-K2-P16.2;20;20;KEM-16-008;KEM-15;Piše jednadžbu nastajanja hidrida iz elemenata.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;8;Potvrđeno
+KEM-2018-I-K2-P17.1;21;21;KEM-11-008;KEM-09;Računa volumen vode za razrjeđivanje otopine zadanoga volumnog udjela.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;8;Potvrđeno
+KEM-2018-I-K2-P17.2;21;21;KEM-13-010;KEM-45;Navodi posuđe za odmjeravanje pri razrjeđivanju.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;8;Potvrđeno
+KEM-2018-I-K2-P18.1;22;22;KEM-16-003;KEM-10;Određuje mjerodavni reaktant iz masa obaju reaktanata.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;8;Potvrđeno
+KEM-2018-I-K2-P18.2;22;22;KEM-11-007;KEM-09;Računa množinsku koncentraciju kalijevih iona u nastaloj otopini.;6c19d9f5ec0d70a971f46f3484659b565396601554ae07172693edceb8b1d563;8;Potvrđeno

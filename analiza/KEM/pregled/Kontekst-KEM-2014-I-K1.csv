@@ -1,0 +1,41 @@
+﻿ID;Od stranice;Do stranice;Ishod;Plan;Obrazloženje;Ključ SHA256;Stranica ključa;Status
+KEM-2014-I-K1-P1;4;4;KEM-16-007;KEM-13;Bira otopinu kisele tvari koja otapa naslage kamenca.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P2;4;4;KEM-10-001;KEM-09;Razlikuje homogenu smjesu od čistih tvari i heterogene smjese.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P3;4;4;KEM-15-006;KEM-41;Djelomično. Prepoznaje tip kubične jedinične ćelije prema broju atoma u njoj.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P4;4;4;KEM-12-007;KEM-09;Računa promjenu osmotskoga tlaka pri promjeni temperature.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P5;5;5;KEM-12-006;KEM-09;Prepoznaje koje je svojstvo otopine koligativno.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P6;5;5;KEM-14-004;KEM-02;Određuje broj protona i neutrona u jezgri nuklida.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P7;5;5;KEM-14-008;KEM-03;Opisuje što se događa pri povratku pobuđenoga atoma u osnovno stanje.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P8;5;5;KEM-15-005;KEM-41;Prepoznaje molekule koje se udružuju vodikovim vezama.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P9;5;5;KEM-15-004;KEM-04;Iz elektronske konfiguracije prepoznaje atom sa zadanim brojem valentnih elektrona.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P10;6;6;KEM-10-005;KEM-04;Djelomično. Računa kovalentni polumjer atoma iz zadanih duljina veza.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P11;6;6;KEM-18-008;KEM-20;Djelomično. Uspoređuje jakost karboksilnih kiselina prema strukturi bez zadanih konstanti.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P12;6;6;KEM-14-005;KEM-02;Prepoznaje par izoelektronskih čestica.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P13;6;6;KEM-14-002;KEM-29;Iz Fischerovih projekcija prepoznaje optički neaktivan spoj s asimetričnim atomima.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P14;7;7;KEM-13-013;KEM-06;Tumači zapis koji označava zadani broj atoma nekoga elementa.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P15;7;7;KEM-11-001;KEM-05;Procjenjuje koji spoj ima najveći ionski karakter veze.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P16;7;7;KEM-11-005;KEM-06;Uspoređuje masu, množinu i brojnost dvaju uzoraka.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P17;7;7;KEM-16-007;KEM-15;Predviđa produkte termičke razgradnje karbonata.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P18;7;7;KEM-17-005;KEM-28;Prepoznaje elektrofil u supstituciji na aromatskom prstenu.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P19;8;8;KEM-17-002;KEM-30;Određuje reakciju alkohola kojom nastaje aldehid.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P20;8;8;KEM-17-002;KEM-30;Predviđa produkte reakcije alkohola s alkalijskim metalom.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P21;8;8;KEM-14-009;KEM-03;Prepoznaje metal prema boji plamena.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P22;8;8;KEM-19-002;KEM-43;Prepoznaje endotermnu promjenu agregacijskoga stanja.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P23;9;9;KEM-19-004;KEM-43;Računa reakcijsku entalpiju iz entalpija stvaranja.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P24;9;9;KEM-17-010;KEM-42;Određuje čimbenik koji ubrzava reakciju.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P25;9;9;KEM-11-007;KEM-09;Prepoznaje mjernu jedinicu masene koncentracije.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P26;10;10;KEM-18-001;KEM-17;Povezuje konstante ravnoteže izravne i povratne reakcije.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P27;10;10;KEM-18-005;KEM-19;Računa koncentraciju oksonijevih iona iz ionskoga produkta vode.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P28;10;10;KEM-11-005;KEM-09;Računa ukupnu množinu iona u otopini soli.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P29;10;10;KEM-12-010;KEM-19;Računa pH iz koncentracije oksonijevih iona.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P30;11;11;KEM-16-007;KEM-12;Predviđa kiselinu koja nastaje iz kiseloga oksida i vode.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P31;11;11;KEM-16-005;KEM-12;Razvrstava oksid metala prema kiselinsko-baznim svojstvima.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P32;11;11;KEM-12-011;KEM-19;Predviđa koja sol povisuje pH vode.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P33;11;11;KEM-12-009;KEM-13;Određuje konjugiranu bazu zadanoga iona.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P34;11;11;KEM-12-008;KEM-13;Razlikuje neutralizaciju od druge vrste reakcije.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P35;12;12;KEM-13-001;KEM-19;Djelomično. Bira oblik molekule indikatora koji prevladava u vrlo kiseloj sredini.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P36;12;12;KEM-16-009;KEM-22;Uspoređuje oksidacijske brojeve sumpora u različitim jedinkama.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P37;12;12;KEM-20-004;KEM-26;Određuje produkte elektrolize vodene otopine klorida.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P38;13;13;KEM-16-009;KEM-22;Određuje redukcijsko sredstvo u reakciji.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P39;13;13;KEM-16-009;KEM-22;Određuje element kojemu raste oksidacijski broj.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
+KEM-2014-I-K1-P40;13;13;KEM-20-005;KEM-24;Predviđa koje se jedinke reduciraju pri dodiru metala i otopine soli drugoga metala.;78c7bfa7eb44302d7f34aa0d886be6ed6f20a49f5ac37839c72fb3855b39e274;1;Potvrđeno
